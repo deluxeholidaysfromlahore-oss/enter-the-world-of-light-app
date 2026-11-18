@@ -1,14 +1,191 @@
 {
-  "currentCycle": 1,
-  "cycleTitle": "Day 1: A (Apple) • الف (انار) • Number 1 • Sparrow Tale",
-  "categoryTheme": "Day 1: Letter A, Harf Alif & Counting Starter",
+  "currentCycle": 6,
+  "cycleTitle": "Day 6: F (Fish) • ث (ثمر) • Number 6 • Sparrow Journey",
+  "categoryTheme": "Day 6: Letter F, Harf Say & Ocean Explorers",
   "activeSpotlightSlugs": [
-    "short_a_apple",
-    "short_urdu_alif",
-    "short_num_1_sun",
+    "short_f_fish",
+    "short_urdu_say",
+    "short_num_6_apples",
     "story_bird_part1"
   ],
   "activeItems": [
+    {
+      "contentId": "KID-SHORT-ENG-F",
+      "category": "Alphabet",
+      "topic": "F for Fish (3D Phonics Short)",
+      "topicSlug": "short_f_fish",
+      "targetAge": "2-7 years",
+      "language": "en",
+      "durationSeconds": 7.8,
+      "script": {
+        "hook": "F is for Fish! A sparkling swimming fish!",
+        "body": "Adorable 3D Pixar baby mascot explores F for Fish (3D Phonics Short)",
+        "phonics": "F for Fish (3D Phonics Short)",
+        "outro": "Splashing in clear water! F... Fish! 🐟"
+      },
+      "voiceText": "F is for Fish! A sparkling swimming fish splashing in clear water! F... Fish! Splendid!",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Intro to F for Fish (3D Phonics Short)",
+          "visualType": "3d_pixar_intro",
+          "duration": 3.8,
+          "subtitles": "F is for Fish! A sparkling swimming fish!",
+          "displayWord": "F for Fish (3D Phonics Short)",
+          "displayUrdu": "ایف - مچھلی"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Displaying F for Fish (3D Phonics Short) Board",
+          "visualType": "3d_pixar_proud_smile",
+          "duration": 4,
+          "subtitles": "Splashing in clear water! F... Fish! 🐟",
+          "displayWord": "F for Fish (3D Phonics Short)",
+          "displayUrdu": "ایف - مچھلی"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/short_f_fish.mp4",
+      "audioUrl": "/storage/kids_videos/short_f_fish.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_f_fish_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-11-09T15:10:00.000Z"
+      },
+      "creationDate": "2026-11-09T15:10:00.000Z",
+      "completedAt": "2026-11-09T15:10:00.000Z",
+      "youtubeSeoTitle": "F for Fish (3D Phonics Short) | 3D Pixar Kids Phonics & Learning #Shorts",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: F for Fish (3D Phonics Short)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
+      "topicId": "KID-SHORT-ENG-F",
+      "videoSrc": "/storage/kids_videos/short_f_fish.mp4",
+      "audioSrc": "/storage/kids_videos/short_f_fish.mp3",
+      "narrationSrc": "/storage/kids_videos/short_f_fish.mp3",
+      "title": "F for Fish (3D Phonics Short)",
+      "contentType": "Alphabet",
+      "verificationStatus": "verified",
+      "shortUrdu": "ایف - مچھلی",
+      "urduTitle": "ایف - مچھلی (Fish)",
+      "urduMeaning": "مچھلی (Fish)"
+    },
+    {
+      "contentId": "KID-SHORT-URDU-SAY",
+      "category": "UrduQaida",
+      "topic": "Say se Samar (ث - ثمر)",
+      "topicSlug": "short_urdu_say",
+      "targetAge": "2-7 years",
+      "language": "ur",
+      "durationSeconds": 7.5,
+      "script": {
+        "hook": "ث سے ثمر! میٹھے اور رسیلے پھل!",
+        "body": "Adorable 3D Pixar baby mascot explores Say se Samar (ث - ثمر)",
+        "phonics": "Say se Samar (ث - ثمر)",
+        "outro": "ث سے ثمر! 🍇 شاباش پیارے بچو!"
+      },
+      "voiceText": "Say se Samar! Meethay aur khush-zaaiqa phalon ka tohfa! Say se Samar! Shabaash!",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Intro to Say se Samar (ث - ثمر)",
+          "visualType": "3d_pixar_intro",
+          "duration": 3.6,
+          "subtitles": "ث سے ثمر! میٹھے اور رسیلے پھل!",
+          "displayWord": "Say se Samar (ث - ثمر)",
+          "displayUrdu": "ث - ثمر"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Displaying Say se Samar (ث - ثمر) Board",
+          "visualType": "3d_pixar_proud_smile",
+          "duration": 3.9,
+          "subtitles": "ث سے ثمر! 🍇 شاباش پیارے بچو!",
+          "displayWord": "Say se Samar (ث - ثمر)",
+          "displayUrdu": "ث - ثمر"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/short_urdu_say.mp4",
+      "audioUrl": "/storage/kids_videos/short_urdu_say.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_urdu_say_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-11-11T00:46:00.000Z"
+      },
+      "creationDate": "2026-11-11T00:46:00.000Z",
+      "completedAt": "2026-11-11T00:46:00.000Z",
+      "youtubeSeoTitle": "Say se Samar (ث - ثمر) | 3D Pixar Kids Phonics & Learning #Shorts",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: Say se Samar (ث - ثمر)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
+      "topicId": "KID-SHORT-URDU-SAY",
+      "videoSrc": "/storage/kids_videos/short_urdu_say.mp4",
+      "audioSrc": "/storage/kids_videos/short_urdu_say.mp3",
+      "narrationSrc": "/storage/kids_videos/short_urdu_say.mp3",
+      "title": "Say se Samar (ث - ثمر)",
+      "contentType": "UrduQaida",
+      "verificationStatus": "verified",
+      "shortUrdu": "ث - ثمر",
+      "urduTitle": "ث - ثمر (Fruits)",
+      "urduMeaning": "ثمر (Fruits)"
+    },
+    {
+      "contentId": "KID-STORY-001-P1",
+      "category": "Kids Stories",
+      "topic": "The Kind Little Bird (Part 1 - The Sweet Song)",
+      "topicSlug": "story_bird_part1",
+      "targetAge": "2-8 years",
+      "language": "en",
+      "durationSeconds": 5.5,
+      "script": {
+        "hook": "Story Time! A little blue bird sang a sweet song in the green tree.",
+        "body": "Baby in cozy peach pajamas sits in warm reading nook with glowing lamp, reading an illustrated open book with clear readable story text!",
+        "phonics": "Kindness & Nature",
+        "outro": "To be continued in Part 2!"
+      },
+      "voiceText": "Story Time! A little blue bird sang a sweet song in the green tree.",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Baby Reading Open Storybook",
+          "visualType": "3d_pixar_storybook_reading",
+          "duration": 5.5,
+          "subtitles": "Story Time! A little blue bird sang a sweet song in the green tree.",
+          "displayWord": "THE LITTLE BIRD",
+          "displayUrdu": "ننھی چڑیا کا گیت"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/story_bird_part1.mp4",
+      "audioUrl": "/storage/kids_videos/story_bird_part1.mp3",
+      "thumbnailUrl": "/storage/kids_videos/story_bird_part1_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-10-06T15:03:00.000Z"
+      },
+      "creationDate": "2026-10-06T13:38:00.000Z",
+      "completedAt": "2026-10-06T13:38:00.000Z",
+      "youtubeSeoTitle": "The Kind Little Bird (Part 1 - The Sweet Song) 🐦 | Moral Bedtime Story for Kids #Shorts #KidsStories",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: The Kind Little Bird (Part 1 - The Sweet Song) (Kids Stories)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Kids Stories\n• Voice Narration: \"Story Time! A little blue bird sang a sweet song in the green tree.\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #BedtimeStories #MoralStories #KidsAnimation #ShortStories #Fairytales #Storytime\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-STORY-001-P1",
+      "videoSrc": "/storage/kids_videos/story_bird_part1.mp4",
+      "audioSrc": "/storage/kids_videos/story_bird_part1.mp3",
+      "narrationSrc": "/storage/kids_videos/story_bird_part1.mp3",
+      "title": "The Kind Little Bird (Part 1 - The Sweet Song)",
+      "contentType": "Kids Stories",
+      "verificationStatus": "verified",
+      "shortUrdu": "ننھی چڑیا - ۱",
+      "urduTitle": "ننھی چڑیا کا میٹھا گیت (حصہ ۱)",
+      "urduMeaning": "چڑیا کا گیت"
+    },
     {
       "contentId": "KID-SHORT-001-A",
       "category": "Alphabet",
@@ -70,190 +247,13 @@
       "shortUrdu": "اے - سیب",
       "urduTitle": "سیب (Apple)",
       "urduMeaning": "سیب"
-    },
-    {
-      "contentId": "KID-SHORT-URDU-1",
-      "category": "Urdu Letters",
-      "topic": "Alif se Anaar (ا - انار)",
-      "topicSlug": "short_urdu_alif",
-      "targetAge": "2-7 years",
-      "language": "ur",
-      "durationSeconds": 5.5,
-      "script": {
-        "hook": "Hmm... Alif se Anaar!",
-        "body": "Baby in white & emerald kurta sits on traditional rug with wooden Takhti slate, then displays 'ا - انار' calligraphy with shiny red pomegranate!",
-        "phonics": "الف سے انار",
-        "outro": "Alif se Anaar! Meetha meetha laal anaar!"
-      },
-      "voiceText": "Hmm... Alif se Anaar! Alif se Anaar! Meetha meetha laal anaar!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Urdu Takhti: Alif Thought Bubble",
-          "visualType": "3d_pixar_urdu_takhti",
-          "duration": 2.7,
-          "subtitles": "Hmm... Alif se Anaar!",
-          "displayWord": "الف",
-          "displayUrdu": "الف (Alif)"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Displaying Takhti: Alif se Anaar",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 2.8,
-          "subtitles": "Alif se Anaar! Meetha meetha laal anaar! 🍎",
-          "displayWord": "انار",
-          "displayUrdu": "انار (Pomegranate)"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_urdu_alif.mp4",
-      "audioUrl": "/storage/kids_videos/short_urdu_alif.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_urdu_alif_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-10-06T15:03:00.000Z"
-      },
-      "creationDate": "2026-10-06T15:03:00.000Z",
-      "completedAt": "2026-10-06T15:03:00.000Z",
-      "youtubeSeoTitle": "الف سے انار (Alif se Anaar) 🍎 | Learn Urdu Haroof for Kids #Shorts #UrduQaida",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Alif se Anaar (ا - انار) (Urdu Letters)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Urdu Letters\n• Voice Narration: \"Hmm... Alif se Anaar! Alif se Anaar! Meetha meetha laal anaar!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #UrduQaida #UrduHaroof #LearnUrdu #AlifSeAnaar #KidsUrdu #EnterTheWorldOfLightAndLaughter\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-SHORT-URDU-1",
-      "videoSrc": "/storage/kids_videos/short_urdu_alif.mp4",
-      "audioSrc": "/storage/kids_videos/short_urdu_alif.mp3",
-      "narrationSrc": "/storage/kids_videos/short_urdu_alif.mp3",
-      "title": "Alif se Anaar (ا - انار)",
-      "contentType": "Urdu Letters",
-      "verificationStatus": "verified",
-      "shortUrdu": "الف - انار",
-      "urduTitle": "الف سے انار (Pomegranate)",
-      "urduMeaning": "انار"
-    },
-    {
-      "contentId": "KID-SHORT-NUM-1",
-      "category": "Numbers",
-      "topic": "Number 1 - One Bright Sun (3D Counting)",
-      "topicSlug": "short_num_1_sun",
-      "targetAge": "2-6 years",
-      "language": "en",
-      "durationSeconds": 5.5,
-      "script": {
-        "hook": "Show me one finger! Number 1!",
-        "body": "Baby in pastel lavender shirt sitting on wooden chair by rainbow abacus, holds up 1 finger, then displays 1 and Sun drawing!",
-        "phonics": "Number 1",
-        "outro": "1 for One! One bright shining sun!"
-      },
-      "voiceText": "Show me one finger! Number 1! 1 for One! One bright shining sun!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Counting 1 with Rainbow Abacus",
-          "visualType": "3d_pixar_counting_setup",
-          "duration": 2.7,
-          "subtitles": "Show me one finger! Number 1!",
-          "displayWord": "ONE",
-          "displayUrdu": "ایک (One)"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Displaying 1 - Sun Drawing",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 2.8,
-          "subtitles": "1 for One! One bright shining sun! ☀️",
-          "displayWord": "ONE",
-          "displayUrdu": "ایک"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_num_1_sun.mp4",
-      "audioUrl": "/storage/kids_videos/short_num_1_sun.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_num_1_sun_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-10-06T15:03:00.000Z"
-      },
-      "creationDate": "2026-10-06T12:42:00.000Z",
-      "completedAt": "2026-10-06T12:42:00.000Z",
-      "youtubeSeoTitle": "Number 1 - One Bright Sun (3D Counting) 🔢 | Learn Counting 1 to 10 for Toddlers #Shorts #LearnNumbers",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Number 1 - One Bright Sun (3D Counting) (Numbers)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Numbers\n• Voice Narration: \"Show me one finger! Number 1! 1 for One! One bright shining sun!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #YouTubeShorts #CountingForKids #LearnNumbers #Number1 #PreschoolMath #ToddlerFun\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-SHORT-NUM-1",
-      "videoSrc": "/storage/kids_videos/short_num_1_sun.mp4",
-      "audioSrc": "/storage/kids_videos/short_num_1_sun.mp3",
-      "narrationSrc": "/storage/kids_videos/short_num_1_sun.mp3",
-      "title": "Number 1 - One Bright Sun (3D Counting)",
-      "contentType": "Numbers",
-      "verificationStatus": "verified",
-      "shortUrdu": "۱ - ایک سورج",
-      "urduTitle": "نمبر ۱ - ایک سورج (One Sun)",
-      "urduMeaning": "ایک"
-    },
-    {
-      "contentId": "KID-STORY-001-P1",
-      "category": "Kids Stories",
-      "topic": "The Kind Little Bird (Part 1 - The Sweet Song)",
-      "topicSlug": "story_bird_part1",
-      "targetAge": "2-8 years",
-      "language": "en",
-      "durationSeconds": 5.5,
-      "script": {
-        "hook": "Story Time! A little blue bird sang a sweet song in the green tree.",
-        "body": "Baby in cozy peach pajamas sits in warm reading nook with glowing lamp, reading an illustrated open book with clear readable story text!",
-        "phonics": "Kindness & Nature",
-        "outro": "To be continued in Part 2!"
-      },
-      "voiceText": "Story Time! A little blue bird sang a sweet song in the green tree.",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Baby Reading Open Storybook",
-          "visualType": "3d_pixar_storybook_reading",
-          "duration": 5.5,
-          "subtitles": "Story Time! A little blue bird sang a sweet song in the green tree.",
-          "displayWord": "THE LITTLE BIRD",
-          "displayUrdu": "ننھی چڑیا کا گیت"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/story_bird_part1.mp4",
-      "audioUrl": "/storage/kids_videos/story_bird_part1.mp3",
-      "thumbnailUrl": "/storage/kids_videos/story_bird_part1_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-10-06T15:03:00.000Z"
-      },
-      "creationDate": "2026-10-06T13:38:00.000Z",
-      "completedAt": "2026-10-06T13:38:00.000Z",
-      "youtubeSeoTitle": "The Kind Little Bird (Part 1 - The Sweet Song) 🐦 | Moral Bedtime Story for Kids #Shorts #KidsStories",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: The Kind Little Bird (Part 1 - The Sweet Song) (Kids Stories)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Kids Stories\n• Voice Narration: \"Story Time! A little blue bird sang a sweet song in the green tree.\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #BedtimeStories #MoralStories #KidsAnimation #ShortStories #Fairytales #Storytime\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-STORY-001-P1",
-      "videoSrc": "/storage/kids_videos/story_bird_part1.mp4",
-      "audioSrc": "/storage/kids_videos/story_bird_part1.mp3",
-      "narrationSrc": "/storage/kids_videos/story_bird_part1.mp3",
-      "title": "The Kind Little Bird (Part 1 - The Sweet Song)",
-      "contentType": "Kids Stories",
-      "verificationStatus": "verified",
-      "shortUrdu": "ننھی چڑیا - ۱",
-      "urduTitle": "ننھی چڑیا کا میٹھا گیت (حصہ ۱)",
-      "urduMeaning": "چڑیا کا گیت"
     }
   ],
   "archivedItemsCount": 24,
   "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-11-11T08:49:04.079Z",
-  "nextRotationDueAt": "2026-11-12T08:49:04.079Z",
-  "hoursRemaining": 22.8,
+  "lastRotatedAt": "2026-11-16T08:49:04.079Z",
+  "nextRotationDueAt": "2026-11-17T08:49:04.079Z",
+  "hoursRemaining": 18.5,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",
     "apiProject": "enter-the-world-web-app",

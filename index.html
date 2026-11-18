@@ -18,11 +18,19 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="author" content="Enter the World of Light & Laughter" />
     <meta name="theme-color" content="#0284c7" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="LightWorld" />
     <link rel="canonical" href="https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/" />
 
-    <!-- Web App Manifest (PWA Installability) -->
+    <!-- Web App Manifest (PWA Installability) & App Icons -->
     <link rel="manifest" href="/manifest.json" />
-    <link rel="apple-touch-icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/pwa-512x512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
     <!-- OpenGraph / Facebook / WhatsApp Social Card -->
     <meta property="og:type" content="website" />
@@ -33,9 +41,9 @@
       property="og:description"
       content="Multi-purpose educational and cultural platform: Learn • Play • Practice and Read • Listen • Explore with kids learning, poetry, stories, games, and videos."
     />
-    <meta property="og:image" content="https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/storage/kids_videos/short_animal_lion_thumb.jpg" />
-    <meta property="og:image:width" content="1080" />
-    <meta property="og:image:height" content="1920" />
+    <meta property="og:image" content="https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/app-logo.png" />
+    <meta property="og:image:width" content="1254" />
+    <meta property="og:image:height" content="1254" />
     <meta property="og:locale" content="en_US" />
 
     <!-- Twitter / X Card -->
@@ -46,7 +54,7 @@
       name="twitter:description"
       content="Multi-purpose educational and cultural platform: Learn • Play • Practice and Read • Listen • Explore with kids learning, poetry, stories, games, and videos."
     />
-    <meta name="twitter:image" content="https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/storage/kids_videos/short_animal_lion_thumb.jpg" />
+    <meta name="twitter:image" content="https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/app-logo.png" />
 
     <!-- Typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,9 +97,69 @@
         cookie_flags: 'SameSite=None;Secure'
       });
     </script>
+    <style>
+      @keyframes ewllSpin { to { transform: rotate(360deg); } }
+      #ewll-splash-loader {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at top, #0369a1 0%, #0f172a 70%);
+        color: #ffffff;
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      #ewll-splash-loader .logo-wrap {
+        position: relative;
+        width: 108px;
+        height: 108px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+      #ewll-splash-loader .ring {
+        position: absolute;
+        inset: -6px;
+        border-radius: 9999px;
+        border: 3px solid rgba(251, 191, 36, 0.25);
+        border-top-color: #fbbf24;
+        animation: ewllSpin 1s linear infinite;
+      }
+      #ewll-splash-loader img {
+        width: 100px;
+        height: 100px;
+        border-radius: 9999px;
+        object-fit: cover;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      }
+      #ewll-splash-loader h1 {
+        font-size: 20px;
+        font-weight: 800;
+        margin: 0 0 6px;
+        letter-spacing: -0.02em;
+      }
+      #ewll-splash-loader p {
+        font-size: 13px;
+        color: #bae6fd;
+        margin: 0;
+        font-weight: 600;
+      }
+    </style>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-100 selection:text-amber-900">
-    <div id="root"></div>
+    <div id="root">
+      <div id="ewll-splash-loader">
+        <div class="logo-wrap">
+          <div class="ring"></div>
+          <img src="/pwa-192x192.png" alt="Enter the World of Light & Laughter" />
+        </div>
+        <h1>Enter the World of Light &amp; Laughter</h1>
+        <p>Learn &bull; Play &bull; Practice &bull; Read &bull; Listen &bull; Explore</p>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

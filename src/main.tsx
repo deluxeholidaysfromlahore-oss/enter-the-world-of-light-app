@@ -2,12 +2,14 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import { AppErrorBoundary } from './components/common/AppErrorBoundary.tsx';
+import { MobileAppSyncOverlay } from './components/pwa/MobileAppSyncOverlay.tsx';
 import './index.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <AppErrorBoundary>
       <App />
+      <MobileAppSyncOverlay />
     </AppErrorBoundary>
   </StrictMode>,
 );

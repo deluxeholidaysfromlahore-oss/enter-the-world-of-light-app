@@ -33,6 +33,7 @@ import { BrandLogo } from './BrandLogo';
 import { ScreenType } from '../../types';
 import { AppPromotionModal } from './AppPromotionModal';
 import { reloadApp } from '../../services/contentService';
+import { PWAInstallButton } from '../pwa/PWAInstallButton';
 
 interface HeaderProps {
   currentScreen: ScreenType;
@@ -194,6 +195,9 @@ export const Header: React.FC<HeaderProps> = ({
             <MessageCircle className="w-4 h-4" />
             <span className="hidden xl:inline">WhatsApp</span>
           </a>
+
+          {/* Download the App (Direct 1-Tap PWA Install / Backend Link) */}
+          <PWAInstallButton variant="header" label="Download the App" />
 
           {/* Promote & Share App Button */}
           <button
@@ -365,7 +369,7 @@ export const Header: React.FC<HeaderProps> = ({
                 setIsMobileMenuOpen(false);
                 onToggleKidsMode();
               }}
-              className="p-3.5 bg-gradient-to-r from-amber-400 to-amber-500 text-amber-950 rounded-2xl shadow-sm cursor-pointer flex items-center justify-between transition-transform active:scale-98"
+              className="p-3.5 bg-gradient-to-r from-amber-400 to-amber-500 text-amber-950 rounded-2xl shadow-sm cursor-pointer flex items-center justify-between transition-transform active:scale-95"
             >
               <div className="flex items-center gap-2.5">
                 <div className="w-9 h-9 rounded-xl bg-white/30 backdrop-blur-xs flex items-center justify-center text-lg">
@@ -508,6 +512,13 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
                 <ExternalLink className="w-3.5 h-3.5 opacity-60" />
               </a>
+
+              {/* Download the App inside Mobile Drawer */}
+              <PWAInstallButton
+                variant="menu"
+                label="Download the App"
+                onAfterClick={() => setIsMobileMenuOpen(false)}
+              />
 
               {/* Promote & Share App Modal Trigger */}
               <button

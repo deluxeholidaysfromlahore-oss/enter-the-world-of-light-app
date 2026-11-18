@@ -13,6 +13,7 @@ import {
   Heart,
   MessageCircle,
 } from 'lucide-react';
+import { PWAInstallButton } from '../pwa/PWAInstallButton';
 
 interface AppPromotionModalProps {
   isOpen: boolean;
@@ -225,18 +226,43 @@ export const AppPromotionModal: React.FC<AppPromotionModalProps> = ({ isOpen, on
             <div className="p-3 bg-sky-50 rounded-2xl border border-sky-200 flex items-start gap-2.5">
               <Smartphone className="w-5 h-5 text-sky-600 shrink-0 mt-0.5" />
               <div>
-                <h4 className="font-black text-sky-950">Add to Home Screen (PWA):</h4>
+                <h4 className="font-black text-sky-950">Download the App (Direct Mobile Install):</h4>
                 <p className="text-[11px] text-sky-800 mt-1">
-                  You can install this app directly on Android or iPhone without needing Play Store or App Store!
+                  Android aur iPhone par seedha install karein — har nayi update khud ba khud auto-sync hogi!
                 </p>
               </div>
             </div>
 
+            <PWAInstallButton
+              label="Download the App"
+              className="w-full justify-center"
+            />
+
+            <div className="grid grid-cols-2 gap-2">
+              <a
+                href={`https://www.pwabuilder.com/reportcard?site=${encodeURIComponent(publicAppUrl)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[11px] flex items-center justify-center gap-1.5"
+              >
+                <Download className="w-3.5 h-3.5" />
+                <span>Build .apk (PWABuilder)</span>
+              </a>
+              <a
+                href={`${publicAppUrl}/download-app`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-[11px] flex items-center justify-center gap-1.5"
+              >
+                <ExternalLink className="w-3.5 h-3.5" />
+                <span>Direct App Link</span>
+              </a>
+            </div>
+
             <ol className="list-decimal list-inside space-y-1.5 p-3 bg-slate-50 rounded-2xl border border-slate-200 text-[11px]">
-              <li>Open this page in Google Chrome (Android) or Safari (iPhone/iPad).</li>
-              <li>Tap the browser menu button <strong>(⋮ or Share ⎋)</strong>.</li>
-              <li>Select <strong>“Add to Home screen”</strong> or <strong>“Install App”</strong>.</li>
-              <li>The app icon will appear on your home screen for quick daily access!</li>
+              <li>Tap <strong>Download the App</strong> button above (ya Chrome menu <strong>⋮</strong> / Safari Share <strong>⎋</strong> kholein).</li>
+              <li>Select <strong>“Install App”</strong> or <strong>“Add to Home screen”</strong>.</li>
+              <li>Home screen par icon ban jayega aur updates automatic aayengi!</li>
             </ol>
           </div>
         )}

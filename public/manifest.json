@@ -1,9 +1,12 @@
 {
+  "id": "/",
   "name": "Enter the World of Light & Laughter",
-  "short_name": "World of Light",
+  "short_name": "LightWorld",
   "description": "Multi-purpose educational and cultural platform: Learn • Play • Practice and Read • Listen • Explore with kids learning, poetry, stories, games, and videos.",
-  "start_url": "/",
+  "start_url": "/?source=pwa&auto_sync=1",
+  "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "background_color": "#0f172a",
   "theme_color": "#0284c7",
   "orientation": "portrait-primary",
@@ -12,9 +15,71 @@
   "dir": "ltr",
   "icons": [
     {
-      "src": "/favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Home Hub",
+      "short_name": "Home",
+      "description": "Open main learning hub",
+      "url": "/?source=pwa",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Learn & Curriculum",
+      "short_name": "Learn",
+      "description": "Bilingual Urdu & English lessons",
+      "url": "/learn?source=pwa",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Kids Light World",
+      "short_name": "Kids Mode",
+      "description": "Child-safe 3D learning portal",
+      "url": "/kids?source=pwa",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Videos & Shorts",
+      "short_name": "Videos",
+      "description": "Educational videos and shorts",
+      "url": "/videos?source=pwa",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Poetry Chamber",
+      "short_name": "Poetry",
+      "description": "Classical Urdu and English poetry",
+      "url": "/poetry?source=pwa",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ],
   "share_target": {
@@ -25,5 +90,18 @@
       "text": "text",
       "url": "url"
     }
-  }
+  },
+  "screenshots": [
+    {
+      "src": "/app_showcase_hero.png",
+      "sizes": "1130x631",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Enter the World of Light & Laughter Learning Hub"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "prefer_related_applications": false
 }

@@ -39,6 +39,7 @@ Every development chat operates under strict **Scope Security Rules**:
 | **13** | `13 — KIDS LIGHT WORLD (Happy Learning & Wonder)` | `src/components/screens/KidsModeScreen.tsx`, chunky joyful UI, 4 pillars (Learn, Play, Practice, Stories), Star reward system, child-safe Sunny AI guide, parental controls. |
 | **14** | `14 — ADMIN PANEL` | `src/components/screens/AdminPanelScreen.tsx`, CMS, content management, audit reports. |
 | **15** | `15 — GOOGLE BLOGGER & CONTENT SYNDICATION` | `src/services/bloggerService.ts`, `src/types/blogger.ts`, `bloggerPosts`, `bloggerPages`, Google Blogger Posts & Static Pages, YouTube Shorts embedding, App database record syncing, SEO syndication templates. |
+| **16** | `16 — MOBILE APP DOWNLOAD & AUTO-UPDATE SYNC` | VitePWA (`registerType: 'autoUpdate'`), `public/manifest.json`, `usePWAInstall`, `PWAInstallButton`, Android TWA/APK & iOS Home Screen install flows, `/api/app/version` & `/api/app/tabs-registry` live sync across all Chats 00–15. |
 
 ---
 
@@ -75,4 +76,18 @@ Every development chat operates under strict **Scope Security Rules**:
 5. **Child Safety & Parental Locks:**
    - Single-click exit guard, zero adult/unfiltered web content, no external ad trackers.
    - Integration with AI Companion "Sunny" in kid-safe mode (`isKidsMode: true`).
+
+---
+
+## 5. CHAT 16 SPECIFICATION: MOBILE APP DOWNLOAD & AUTO-UPDATE SYNC ENGINE
+
+### Backend Snapshot Verified Across All Tabs (`public/storage/chats/app_tabs_registry.json`):
+- **16 Main Tabs Scanned & Linked**: `splash`, `home`, `learn`, `play`, `practice`, `poetry`, `stories`, `explore`, `videos`, `shorts`, `daily`, `ai` (Chat #13), `profile`, `kids` (Chat #13 Portal), `admin`, `blogger` (Chat #15).
+- **12 Kids Mode Sub-Tabs Scanned & Linked**: `learn`, `videos`, `play`, `practice`, `stories`, `create`, `think`, `grow`, `music`, `sunny`, `myworld`, `parent`.
+- **Official Shared Logo Asset**: `/assets/aistudio/ChatGPT_Image_Sep_30__2026__07_30_56_PM_62b7c946.png` (linked to YouTube `@EntertheWorldofLight` in new tab).
+- **Live Auto-Sync Guarantees**:
+  - `vite-plugin-pwa` with `registerType: 'autoUpdate'`, `skipWaiting`, and `clientsClaim`.
+  - Backend `/api/app/version` & `/api/app/tabs-registry` polling ensures installed mobile apps automatically pick up every update made in Chats `00–15` without manual re-download.
+  - Supports Android Chrome 1-tap Install (WebAPK), iOS Safari Add to Home Screen guide, and Play Store TWA / APK readiness.
+
 

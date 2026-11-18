@@ -18,6 +18,10 @@ import {
   Volume2,
   Maximize2,
   Smile,
+  ChevronLeft,
+  ChevronRight,
+  SkipBack,
+  SkipForward,
 } from 'lucide-react';
 import { ContentItem, ScreenType } from '../../types';
 import { SectionHeader } from '../common/SectionHeader';
@@ -64,6 +68,46 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   const [activeShortModal, setActiveShortModal] = useState<any | null>(null);
   const [showCreatorSeoHome, setShowCreatorSeoHome] = useState<boolean>(false);
   const [homeCopiedField, setHomeCopiedField] = useState<'title' | 'desc' | 'tags' | 'all' | null>(null);
+  const [homeAutoNext, setHomeAutoNext] = useState<boolean>(true);
+
+  const homeShortIndex = activeShortModal
+    ? kidsShorts.findIndex(
+        (s) =>
+          (s.contentId && s.contentId === activeShortModal.contentId) ||
+          (s.topicSlug && s.topicSlug === activeShortModal.topicSlug) ||
+          (s.id && s.id === activeShortModal.id)
+      )
+    : -1;
+
+  const handleNextHomeShort = () => {
+    if (kidsShorts.length === 0) return;
+    const nextIdx = homeShortIndex >= 0 ? (homeShortIndex + 1) % kidsShorts.length : 0;
+    setActiveShortModal(kidsShorts[nextIdx]);
+  };
+
+  const handlePrevHomeShort = () => {
+    if (kidsShorts.length === 0) return;
+    const prevIdx =
+      homeShortIndex >= 0
+        ? (homeShortIndex - 1 + kidsShorts.length) % kidsShorts.length
+        : kidsShorts.length - 1;
+    setActiveShortModal(kidsShorts[prevIdx]);
+  };
+
+  React.useEffect(() => {
+    if (!activeShortModal) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'ArrowRight') {
+        handleNextHomeShort();
+      } else if (e.key === 'ArrowLeft') {
+        handlePrevHomeShort();
+      } else if (e.key === 'Escape') {
+        setActiveShortModal(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [activeShortModal, kidsShorts, homeShortIndex]);
 
   React.useEffect(() => {
     // 1. Fetch 24-Hour Active Rotation Batch to sync Home Screen frame with Kids Mode
@@ -197,9 +241,21 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   {/* Kids Screen Top Header */}
                   <div className="flex items-center justify-between gap-2 pb-3 border-b border-white/20">
                     <div className="flex items-center gap-2">
-                      <div className="w-9 h-9 rounded-2xl bg-amber-400 text-slate-900 flex items-center justify-center font-black text-lg shadow-md ring-2 ring-white/40">
-                        ☀️
-                      </div>
+                      <a
+                        href="https://www.youtube.com/@EntertheWorldofLight"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        title="Visit Official YouTube Channel (@EntertheWorldofLight)"
+                        aria-label="Enter the World of Light & Laughter Official YouTube Channel"
+                        className="w-9 h-9 rounded-full overflow-hidden bg-white shadow-md ring-2 ring-amber-300/80 shrink-0 transition-transform hover:scale-105 cursor-pointer block"
+                      >
+                        <img
+                          src="/assets/aistudio/ChatGPT_Image_Sep_30__2026__07_30_56_PM_62b7c946.png"
+                          alt="Enter the World of Light & Laughter Logo"
+                          className="w-full h-full object-cover rounded-full"
+                        />
+                      </a>
                       <div>
                         <div className="text-xs font-black leading-tight text-white flex items-center gap-1">
                           <span>Sunny Kids Mode</span>
@@ -785,17 +841,84 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
             <div className="relative aspect-[9/16] w-full bg-black flex items-center justify-center overflow-hidden">
               <video
-                key={activeShortModal.contentId || activeShortModal.id}
+                key={activeShortModal.contentId || activeShortModal.id || activeShortModal.topicSlug}
                 src={activeShortModal.videoUrl}
                 preload="metadata"
                 controls
                 autoPlay
                 playsInline
                 className="w-full h-full object-contain"
+                onEnded={() => {
+                  if (homeAutoNext) {
+                    handleNextHomeShort();
+                  }
+                }}
               />
+
+              {/* Floating Prev / Next Chevron Arrows */}
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handlePrevHomeShort();
+                }}
+                className="absolute left-2.5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-900/80 hover:bg-amber-400 text-white hover:text-slate-950 flex items-center justify-center shadow-xl border border-white/20 transition-all z-20 cursor-pointer active:scale-90"
+                title="Previous Short (پچھلی شارٹ)"
+                aria-label="Previous Short"
+              >
+                <ChevronLeft className="w-6 h-6 -translate-x-0.5" />
+              </button>
+
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleNextHomeShort();
+                }}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-900/80 hover:bg-amber-400 text-white hover:text-slate-950 flex items-center justify-center shadow-xl border border-white/20 transition-all z-20 cursor-pointer active:scale-90"
+                title="Next Short (اگلی شارٹ)"
+                aria-label="Next Short"
+              >
+                <ChevronRight className="w-6 h-6 translate-x-0.5" />
+              </button>
             </div>
 
             <div className="p-4 bg-slate-950 space-y-3">
+              {/* Back / Next Navigation Bar */}
+              <div className="flex items-center justify-between gap-2 p-2 bg-slate-900 rounded-2xl border border-slate-800">
+                <button
+                  onClick={handlePrevHomeShort}
+                  className="flex-1 py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 active:scale-95 text-white font-black text-xs flex items-center justify-center gap-1.5 transition-all border border-slate-700 cursor-pointer shadow-xs"
+                  title="Previous Short (پچھلی شارٹ)"
+                >
+                  <SkipBack className="w-3.5 h-3.5 text-amber-400" />
+                  <span>← Back (پچھلی)</span>
+                </button>
+
+                <div className="flex flex-col items-center justify-center px-2 shrink-0">
+                  <span className="text-[11px] font-black text-amber-300 font-mono">
+                    Short {homeShortIndex >= 0 ? homeShortIndex + 1 : 1} / {kidsShorts.length}
+                  </span>
+                  <button
+                    onClick={() => setHomeAutoNext(!homeAutoNext)}
+                    className={`text-[9px] font-bold px-2 py-0.5 rounded-full transition-all flex items-center gap-1 cursor-pointer mt-0.5 ${
+                      homeAutoNext
+                        ? 'bg-emerald-950 text-emerald-400 border border-emerald-700'
+                        : 'bg-slate-800 text-slate-400 border border-slate-700'
+                    }`}
+                  >
+                    <span className={`w-1.5 h-1.5 rounded-full ${homeAutoNext ? 'bg-emerald-400 animate-pulse' : 'bg-slate-500'}`} />
+                    <span>Auto: {homeAutoNext ? 'ON ✓' : 'OFF'}</span>
+                  </button>
+                </div>
+
+                <button
+                  onClick={handleNextHomeShort}
+                  className="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 active:scale-95 text-slate-950 font-black text-xs flex items-center justify-center gap-1.5 transition-all shadow-md cursor-pointer"
+                  title="Next Short (اگلی شارٹ)"
+                >
+                  <span>Next (اگلی) →</span>
+                  <SkipForward className="w-3.5 h-3.5 text-slate-950" />
+                </button>
+              </div>
               <div className="flex items-center justify-between gap-2 text-xs">
                 <button
                   onClick={() => {

@@ -30,6 +30,7 @@ import { logoutUser } from '../../services/firebase';
 import { clearAppCache, CacheClearResult } from '../../services/contentService';
 import { activityPointsService } from '../../services/activityPointsService';
 import { UserStats, MilestoneBadge } from '../../types/achievements';
+import { PWAInstallButton } from '../pwa/PWAInstallButton';
 
 interface ProfileScreenProps {
   onNavigate: (screen: ScreenType) => void;
@@ -535,6 +536,21 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({
               <span className="text-slate-700 font-medium">Auto-play Audio Pronunciation</span>
               <input type="checkbox" className="w-4 h-4 text-sky-600" />
             </label>
+          </div>
+
+          {/* Mobile App Download & Auto-Sync Card */}
+          <div className="pt-4 border-t border-slate-100">
+            <div className="p-4 bg-sky-50/80 border border-sky-200 rounded-2xl space-y-3">
+              <div>
+                <h4 className="text-sm font-black text-sky-950">Download the App (Mobile App + Auto-Update)</h4>
+                <p className="text-xs text-sky-800 mt-0.5">
+                  Phone par standalone mobile app install karein. Tamam updates bina uninstall kiye khud sync hoti hain.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <PWAInstallButton label="Download the App" />
+              </div>
+            </div>
           </div>
 
           {/* Public Storage & Memory Optimizer */}

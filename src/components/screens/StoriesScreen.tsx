@@ -1,23 +1,28 @@
 import React, { useState } from 'react';
-import { BookOpen, Sparkles, Clock, LayoutGrid, ScrollText } from 'lucide-react';
+import { BookOpen, Clock, LayoutGrid, ScrollText, Library } from 'lucide-react';
 import { ContentItem } from '../../types';
 import { SectionHeader } from '../common/SectionHeader';
 import { STORIES_ITEMS } from '../../data/mockData';
 import { STORIES_PROFILES } from '../../data/directoryData';
 import { CategoryDirectory } from '../common/CategoryDirectory';
+import { ChildrenStoriesLibrary } from '../stories/ChildrenStoriesLibrary';
 
 interface StoriesScreenProps {
   onSelectStory: (item: ContentItem) => void;
   onFavorite?: (item: ContentItem) => void;
   favorites?: Record<string, boolean>;
+  isAdmin?: boolean;
+  ownerEmail?: string;
 }
 
 export const StoriesScreen: React.FC<StoriesScreenProps> = ({
   onSelectStory,
   onFavorite,
   favorites = {},
+  isAdmin = false,
+  ownerEmail,
 }) => {
-  const [activeTab, setActiveTab] = useState<'directory' | 'feed'>('directory');
+  const [activeTab, setActiveTab] = useState<'library' | 'directory' | 'feed'>('library');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
 
   const categories = [
@@ -47,19 +52,30 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
 
   return (
     <div className="space-y-8 pb-16">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <SectionHeader
           kicker="Moral & Fable Chamber"
-          title="Stories & Tales"
-          titleUrdu="کہانیاں اور داستانیں"
-          description="Imaginative, heartwarming fables that foster empathy, resilience, curiosity, and good manners."
+          title="Children's Stories & Tales"
+          titleUrdu="بچوں کی کہانیاں اور داستانیں"
+          description="Explore 33 curated story categories in English, Urdu, and Roman Urdu — fostering empathy, wisdom, and imagination."
         />
 
         {/* View Mode Switcher */}
-        <div className="shrink-0 flex items-center gap-1.5 p-1 bg-stone-100 rounded-xl border border-stone-200/60 self-start sm:self-center">
+        <div className="shrink-0 flex flex-wrap items-center gap-1.5 p-1 bg-stone-100 rounded-xl border border-stone-200/60 self-start lg:self-center">
+          <button
+            onClick={() => setActiveTab('library')}
+            className={`px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer flex items-center gap-1.5 ${
+              activeTab === 'library'
+                ? 'bg-white text-stone-900 shadow-2xs font-bold'
+                : 'text-stone-600 hover:text-stone-900'
+            }`}
+          >
+            <Library className="w-3.5 h-3.5" />
+            <span>33 Story Categories</span>
+          </button>
           <button
             onClick={() => setActiveTab('directory')}
-            className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer flex items-center gap-1.5 ${
+            className={`px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer flex items-center gap-1.5 ${
               activeTab === 'directory'
                 ? 'bg-white text-stone-900 shadow-2xs font-bold'
                 : 'text-stone-600 hover:text-stone-900'
@@ -70,7 +86,7 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
           </button>
           <button
             onClick={() => setActiveTab('feed')}
-            className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer flex items-center gap-1.5 ${
+            className={`px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer flex items-center gap-1.5 ${
               activeTab === 'feed'
                 ? 'bg-white text-stone-900 shadow-2xs font-bold'
                 : 'text-stone-600 hover:text-stone-900'
@@ -82,7 +98,14 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
         </div>
       </div>
 
-      {activeTab === 'directory' ? (
+      {activeTab === 'library' ? (
+        <ChildrenStoriesLibrary
+          onFavorite={onFavorite}
+          favorites={favorites}
+          isAdmin={isAdmin}
+          ownerEmail={ownerEmail}
+        />
+      ) : activeTab === 'directory' ? (
         /* REUSABLE CATEGORY DIRECTORY COMPONENT FOR STORIES */
         <CategoryDirectory
           profiles={STORIES_PROFILES}

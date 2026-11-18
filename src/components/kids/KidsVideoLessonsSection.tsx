@@ -22,6 +22,10 @@ import {
   ExternalLink,
   HardDrive,
   ShieldCheck,
+  ChevronLeft,
+  ChevronRight,
+  SkipBack,
+  SkipForward,
 } from 'lucide-react';
 import { KidsVideoItem } from '../../types/kidsVideo';
 import { fetchKidsVideoPipeline, triggerKidsVideoGeneration } from '../../services/kidsVideoService';
@@ -179,6 +183,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
   const [showAppsScriptModal, setShowAppsScriptModal] = useState<boolean>(false);
   const [showCreatorHubModal, setShowCreatorHubModal] = useState<boolean>(false);
   const [hubSelectedVideo, setHubSelectedVideo] = useState<KidsVideoItem | null>(null);
+  const [autoNextEnabled, setAutoNextEnabled] = useState<boolean>(true);
 
   // Google Drive state
   const [isDriveSyncing, setIsDriveSyncing] = useState<boolean>(false);
@@ -320,6 +325,45 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
       : (selectedCategory === 'All'
           ? videos
           : videos.filter((v) => v.category.toLowerCase() === selectedCategory.toLowerCase()));
+
+  // Active playlist for modal popup navigation & auto-advance
+  const activePlaylist = displayedVideos.length > 0 ? displayedVideos : videos;
+  const currentVideoIndex = activeVideo
+    ? activePlaylist.findIndex((v) => (v.contentId && v.contentId === activeVideo.contentId) || (v.topicSlug && v.topicSlug === activeVideo.topicSlug))
+    : -1;
+
+  const handleNextVideo = () => {
+    if (activePlaylist.length === 0) return;
+    const nextIdx = currentVideoIndex >= 0 ? (currentVideoIndex + 1) % activePlaylist.length : 0;
+    kidsAudio.playPopSound();
+    setActiveVideo(activePlaylist[nextIdx]);
+  };
+
+  const handlePrevVideo = () => {
+    if (activePlaylist.length === 0) return;
+    const prevIdx =
+      currentVideoIndex >= 0
+        ? (currentVideoIndex - 1 + activePlaylist.length) % activePlaylist.length
+        : activePlaylist.length - 1;
+    kidsAudio.playPopSound();
+    setActiveVideo(activePlaylist[prevIdx]);
+  };
+
+  // Keyboard navigation for video player modal (Left arrow = Prev, Right arrow = Next, Esc = Close)
+  useEffect(() => {
+    if (!activeVideo) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'ArrowRight') {
+        handleNextVideo();
+      } else if (e.key === 'ArrowLeft') {
+        handlePrevVideo();
+      } else if (e.key === 'Escape') {
+        setActiveVideo(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [activeVideo, activePlaylist, currentVideoIndex]);
 
   const categories = ['All', 'Alphabet', 'Numbers', 'Kids Stories', 'Urdu Letters', 'Animals', 'Fruits', 'Colors'];
 
@@ -781,24 +825,90 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
             {/* Video Player Display */}
             <div className="relative bg-black flex-1 flex items-center justify-center overflow-hidden">
               <video
-                key={activeVideo.contentId}
+                key={activeVideo.contentId || activeVideo.topicSlug}
                 src={activeVideo.videoUrl}
                 preload="metadata"
                 controls
                 autoPlay
                 playsInline
-                className="w-full h-full max-h-[65vh] object-contain"
+                className="w-full h-full max-h-[62vh] object-contain"
                 onEnded={() => {
                   kidsAudio.playCelebrationFanfare();
                   if (onEarnStar) onEarnStar();
+                  if (autoNextEnabled) {
+                    handleNextVideo();
+                  }
                 }}
               >
                 Your browser does not support HTML5 video tag.
               </video>
+
+              {/* Floating Prev / Next Chevron Arrows on sides of video */}
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handlePrevVideo();
+                }}
+                className="absolute left-2.5 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-slate-900/80 hover:bg-amber-400 text-white hover:text-slate-950 flex items-center justify-center shadow-2xl border-2 border-white/20 hover:border-amber-400 transition-all z-20 cursor-pointer backdrop-blur-xs active:scale-90"
+                title="Previous Short (پچھلی شارٹ)"
+                aria-label="Previous Short"
+              >
+                <ChevronLeft className="w-6 h-6 -translate-x-0.5" />
+              </button>
+
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleNextVideo();
+                }}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-slate-900/80 hover:bg-amber-400 text-white hover:text-slate-950 flex items-center justify-center shadow-2xl border-2 border-white/20 hover:border-amber-400 transition-all z-20 cursor-pointer backdrop-blur-xs active:scale-90"
+                title="Next Short (اگلی شارٹ)"
+                aria-label="Next Short"
+              >
+                <ChevronRight className="w-6 h-6 translate-x-0.5" />
+              </button>
             </div>
 
             {/* Bottom Meta & Interactive Actions */}
             <div className="p-4 bg-slate-950 text-white space-y-3 shrink-0 border-t border-slate-800">
+              {/* Dedicated Back / Next Navigation Controls Bar */}
+              <div className="flex items-center justify-between gap-2 p-2 bg-slate-900/90 rounded-2xl border border-slate-800 shadow-inner">
+                <button
+                  onClick={handlePrevVideo}
+                  className="flex-1 py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 active:scale-95 text-white font-black text-xs flex items-center justify-center gap-1.5 transition-all border border-slate-700/80 cursor-pointer shadow-xs"
+                  title="Previous Short (پچھلی شارٹ)"
+                >
+                  <SkipBack className="w-4 h-4 text-amber-400" />
+                  <span>← Back (پچھلی)</span>
+                </button>
+
+                <div className="flex flex-col items-center justify-center px-2 shrink-0">
+                  <span className="text-[11px] font-black text-amber-300 tracking-wider font-mono">
+                    Short {currentVideoIndex >= 0 ? currentVideoIndex + 1 : 1} / {activePlaylist.length}
+                  </span>
+                  <button
+                    onClick={() => setAutoNextEnabled(!autoNextEnabled)}
+                    className={`text-[9px] font-bold px-2 py-0.5 rounded-full transition-all flex items-center gap-1 cursor-pointer mt-0.5 ${
+                      autoNextEnabled
+                        ? 'bg-emerald-950 text-emerald-400 border border-emerald-700'
+                        : 'bg-slate-800 text-slate-400 border border-slate-700'
+                    }`}
+                    title="Toggle automatic switch to next short when finished"
+                  >
+                    <span className={`w-1.5 h-1.5 rounded-full ${autoNextEnabled ? 'bg-emerald-400 animate-pulse' : 'bg-slate-500'}`} />
+                    <span>Auto: {autoNextEnabled ? 'ON ✓' : 'OFF'}</span>
+                  </button>
+                </div>
+
+                <button
+                  onClick={handleNextVideo}
+                  className="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 active:scale-95 text-slate-950 font-black text-xs flex items-center justify-center gap-1.5 transition-all shadow-md cursor-pointer"
+                  title="Next Short (اگلی شارٹ)"
+                >
+                  <span>Next (اگلی) →</span>
+                  <SkipForward className="w-4 h-4 text-slate-950" />
+                </button>
+              </div>
               {/* Narration Script Box */}
               <div className="p-3 rounded-2xl bg-slate-900 border border-slate-800 text-xs space-y-1">
                 <div className="flex items-center justify-between text-amber-400 font-bold">

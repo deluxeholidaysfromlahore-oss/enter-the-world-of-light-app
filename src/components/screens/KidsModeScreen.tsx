@@ -52,6 +52,7 @@ import { KidsNotificationsModal } from '../kids/KidsNotificationsModal';
 import { KidsSearchModal } from '../kids/KidsSearchModal';
 import { KidsLanguageModal } from '../kids/KidsLanguageModal';
 import { KidsAudioButton } from '../kids/KidsAudioButton';
+import { FooterSocialLinks } from '../common/FooterSocialLinks';
 import { User as FirebaseUser } from 'firebase/auth';
 import { KidsVideoLessonsSection } from '../kids/KidsVideoLessonsSection';
 
@@ -63,6 +64,51 @@ interface KidsModeScreenProps {
   isAdmin?: boolean;
 }
 
+const VALID_KIDS_SECTIONS: KidsSectionType[] = [
+  'learn',
+  'videos',
+  'play',
+  'practice',
+  'stories',
+  'create',
+  'think',
+  'grow',
+  'music',
+  'sunny',
+  'myworld',
+  'parent',
+];
+
+function resolveKidsSectionFromLocation(): KidsSectionType {
+  if (typeof window === 'undefined') return 'learn';
+  try {
+    const url = new URL(window.location.href);
+    let raw = (
+      url.searchParams.get('tab') ||
+      url.searchParams.get('section') ||
+      ''
+    )
+      .toLowerCase()
+      .trim();
+
+    if (!raw) {
+      const segments = url.pathname
+        .toLowerCase()
+        .split('/')
+        .filter(Boolean);
+      if (segments[0] === 'kids' && segments[1]) {
+        raw = segments[1];
+      }
+    }
+
+    if (raw === 'games') raw = 'play';
+    if (raw && VALID_KIDS_SECTIONS.includes(raw as KidsSectionType)) {
+      return raw as KidsSectionType;
+    }
+  } catch {}
+  return 'learn';
+}
+
 const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
   onExit,
   onSelectStory,
@@ -72,8 +118,11 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
 }) => {
   const { currentTheme, nextTheme, themeIndex } = useKidsTheme();
 
-  // Navigation & View State
-  const [activeSection, setActiveSection] = useState<KidsSectionType>('learn');
+  // Navigation & View State (URL-aware)
+  const initialSection = resolveKidsSectionFromLocation();
+  const [activeSection, setActiveSection] = useState<KidsSectionType>(
+    initialSection === 'parent' ? 'learn' : initialSection
+  );
   const [activeStory, setActiveStory] = useState<KidsStoryItem | null>(null);
 
   // Gamification & Quest State
@@ -209,6 +258,13 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
     setPendingGateAction(null);
   };
 
+  useEffect(() => {
+    if (initialSection === 'parent') {
+      setPendingGateAction('parent_area');
+      setIsParentGateOpen(true);
+    }
+  }, []);
+
   const handleSelectNavSection = (sec: KidsSectionType) => {
     if (sec === 'parent') {
       triggerParentGate('parent_area');
@@ -216,6 +272,10 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
     }
     setActiveStory(null);
     setActiveSection(sec);
+    try {
+      const targetUrl = sec === 'learn' ? '/kids' : `/kids?tab=${sec}`;
+      window.history.replaceState(null, '', targetUrl);
+    } catch {}
     kidsAudio.playPopSound();
   };
 
@@ -290,13 +350,22 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
     >
       {/* 1. PROFESSIONAL KIDS HEADER WITH DYNAMIC GRADIENT AND MAGIC PALETTE SWITCHER */}
       <header className="bg-white/95 backdrop-blur-md p-3 sm:p-4 rounded-3xl shadow-sm border-2 border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
-        {/* Brand / Logo */}
+        {/* Brand / Logo (Links to Official YouTube Channel in New Tab) */}
         <div className="flex items-center gap-2.5 sm:gap-3">
-          <div
-            className={`w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br ${currentTheme.gradient} text-white flex items-center justify-center text-2xl shadow-sm shrink-0 transition-all duration-700`}
+          <a
+            href="https://www.youtube.com/@EntertheWorldofLight"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Visit Official YouTube Channel (@EntertheWorldofLight)"
+            aria-label="Enter the World of Light & Laughter Official YouTube Channel"
+            className="w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden shadow-md ring-2 ring-amber-300/90 bg-white shrink-0 transition-transform hover:scale-105 cursor-pointer block"
           >
-            ☀️
-          </div>
+            <img
+              src="/assets/aistudio/ChatGPT_Image_Sep_30__2026__07_30_56_PM_62b7c946.png"
+              alt="Enter the World of Light & Laughter Logo"
+              className="w-full h-full object-cover rounded-full"
+            />
+          </a>
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-base sm:text-xl font-black text-slate-900 tracking-tight">
@@ -793,6 +862,26 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
           </>
         )}
       </main>
+
+      {/* Kids Mode Official Footer with Social Media Links */}
+      <footer className="bg-white/95 backdrop-blur-md rounded-3xl border-2 border-slate-200/80 shadow-sm p-5 sm:p-6 mt-6">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div className="text-center md:text-left">
+            <p className="font-black text-base text-slate-900">
+              Enter the World of Light & Laughter
+            </p>
+            <p className="text-xs sm:text-sm text-slate-500 mt-1 font-medium">
+              Learn • Play • Practice &bull; Read • Listen • Explore
+            </p>
+            <FooterSocialLinks className="mt-2.5" />
+          </div>
+          <div className="text-center md:text-right">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full text-xs font-black border border-emerald-200">
+              ☀️ Kids Safe Portal
+            </span>
+          </div>
+        </div>
+      </footer>
 
       {/* Parental Gate Modal */}
       <KidsParentGate

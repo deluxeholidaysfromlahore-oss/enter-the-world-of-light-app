@@ -8,7 +8,9 @@ const __dirname = path.dirname(__filename);
 const CHATS_STORAGE_DIR = path.resolve(process.cwd(), 'public/storage/chats');
 const CHAT_13_FILE = path.join(CHATS_STORAGE_DIR, 'chat_13.json');
 const CHAT_15_FILE = path.join(CHATS_STORAGE_DIR, 'chat_15.json');
+const CHAT_16_FILE = path.join(CHATS_STORAGE_DIR, 'chat_16.json');
 const LINKED_CONTEXT_FILE = path.join(CHATS_STORAGE_DIR, 'linked_context.json');
+const APP_TABS_REGISTRY_FILE = path.join(CHATS_STORAGE_DIR, 'app_tabs_registry.json');
 
 // Ensure directory exists
 try {
@@ -21,23 +23,25 @@ try {
 
 export interface StoredChatMessage {
   id: string;
-  chatId: '13' | '15';
+  chatId: '13' | '15' | '16';
   sender: 'user' | 'ai';
   text: string;
   urdu?: string;
   time: string;
   timestamp: number;
-  linkedFromChat?: '13' | '15';
-  workflow?: 'page' | 'post' | 'general' | 'poetry' | 'quiz';
+  linkedFromChat?: '13' | '15' | '16';
+  workflow?: 'page' | 'post' | 'general' | 'poetry' | 'quiz' | 'mobile_pwa';
   generatedRecord?: any;
 }
 
 export interface LinkedChatContext {
   lastUpdated: string;
   activeTopic: string;
+  linkedChats?: string[];
+  appTabsRegistryFile?: string;
   sharedDraft?: string;
   sharedPayload?: any;
-  sourceChatId?: '13' | '15';
+  sourceChatId?: '13' | '15' | '16';
   crossReferences: {
     chat13MessageId?: string;
     chat15RecordId?: string;
@@ -73,8 +77,23 @@ const SEED_CHAT_15: StoredChatMessage[] = [
   },
 ];
 
+const SEED_CHAT_16: StoredChatMessage[] = [
+  {
+    id: 'msg-16-init',
+    chatId: '16',
+    sender: 'ai',
+    text: 'Mobile App Download & Auto-Update Sync Engine (Chat #16) initialized and linked with all Chats (00-15) and full App Tabs Registry.',
+    urdu: 'موبائل ایپ ڈاؤن لوڈ اور آٹو اپڈیٹ سسٹم (چیٹ 16) تمام چیٹس (00 تا 15) اور بیک اینڈ کے ساتھ منسلک ہو گیا ہے۔',
+    time: '05:46 AM',
+    timestamp: Date.now(),
+    workflow: 'mobile_pwa',
+  },
+];
+
 function getFilePath(chatId: string): string {
-  return chatId === '15' ? CHAT_15_FILE : CHAT_13_FILE;
+  if (chatId === '15') return CHAT_15_FILE;
+  if (chatId === '16') return CHAT_16_FILE;
+  return CHAT_13_FILE;
 }
 
 // Auto-seed files on startup if not present
@@ -84,6 +103,9 @@ try {
   }
   if (!fs.existsSync(CHAT_15_FILE)) {
     fs.writeFileSync(CHAT_15_FILE, JSON.stringify(SEED_CHAT_15, null, 2), 'utf-8');
+  }
+  if (!fs.existsSync(CHAT_16_FILE)) {
+    fs.writeFileSync(CHAT_16_FILE, JSON.stringify(SEED_CHAT_16, null, 2), 'utf-8');
   }
 } catch (e) {
   console.warn('[ChatStorage] Error initializing seed files:', e);
@@ -101,7 +123,7 @@ export function getChatHistory(chatId: string): StoredChatMessage[] {
   }
 
   // Fallback to seed
-  const seed = chatId === '15' ? SEED_CHAT_15 : SEED_CHAT_13;
+  const seed = chatId === '15' ? SEED_CHAT_15 : chatId === '16' ? SEED_CHAT_16 : SEED_CHAT_13;
   saveChatHistory(chatId, seed);
   return seed;
 }
@@ -115,7 +137,7 @@ export function saveChatHistory(chatId: string, messages: StoredChatMessage[]): 
   }
 }
 
-export function appendChatMessage(chatId: '13' | '15', message: Omit<StoredChatMessage, 'id' | 'timestamp'>): StoredChatMessage {
+export function appendChatMessage(chatId: '13' | '15' | '16', message: Omit<StoredChatMessage, 'id' | 'timestamp'>): StoredChatMessage {
   const history = getChatHistory(chatId);
   const newMsg: StoredChatMessage = {
     id: `msg-${chatId}-${Date.now()}-${Math.random().toString(36).substring(2, 5)}`,
@@ -130,7 +152,7 @@ export function appendChatMessage(chatId: '13' | '15', message: Omit<StoredChatM
 }
 
 export function clearChatHistory(chatId: string): void {
-  const seed = chatId === '15' ? SEED_CHAT_15 : SEED_CHAT_13;
+  const seed = chatId === '15' ? SEED_CHAT_15 : chatId === '16' ? SEED_CHAT_16 : SEED_CHAT_13;
   saveChatHistory(chatId, seed);
 }
 
@@ -159,8 +181,8 @@ export function saveLinkedContext(context: LinkedChatContext): void {
 }
 
 export function transferContextBetweenChats(
-  fromChat: '13' | '15',
-  toChat: '13' | '15',
+  fromChat: '13' | '15' | '16',
+  toChat: '13' | '15' | '16',
   topic: string,
   contentDraft: string,
   payload?: any
@@ -184,6 +206,8 @@ export function transferContextBetweenChats(
   const note =
     fromChat === '13'
       ? `🔗 Linked Context received from AI Assistant (Chat #13):\n\nTopic: ${topic}\nContent: "${contentDraft.substring(0, 200)}..."`
+      : fromChat === '16'
+      ? `🔗 Linked Context received from Mobile Download & Auto-Sync (Chat #16):\n\nUpdate: ${topic}`
       : `🔗 Linked Context received from Blogger Studio (Chat #15):\n\nArticle: ${topic}`;
 
   appendChatMessage(toChat, {
@@ -195,4 +219,15 @@ export function transferContextBetweenChats(
   });
 
   return { success: true, context };
+}
+
+export function getAppTabsRegistry(): any {
+  try {
+    if (fs.existsSync(APP_TABS_REGISTRY_FILE)) {
+      return JSON.parse(fs.readFileSync(APP_TABS_REGISTRY_FILE, 'utf-8'));
+    }
+  } catch (err) {
+    console.error('[ChatStorage] Error reading app_tabs_registry:', err);
+  }
+  return null;
 }

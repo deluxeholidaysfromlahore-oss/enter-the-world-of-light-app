@@ -1,0 +1,183 @@
+{
+  "appTitle": "Enter the World of Light & Laughter",
+  "appletId": "94a7d0a1-b800-40fb-bb96-0aedd26257d9",
+  "sharedAppUrl": "https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app",
+  "developmentAppUrl": "https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app",
+  "firestoreProjectId": "ai-studio-entertheworldofl-94a7d0a1-b800-40fb-bb96-0aedd26257d9",
+  "googleDriveFolderId": "1xF20AGja1DPmxS1NV1sXWOt84LLi3wN4",
+  "youtubeChannel": "https://www.youtube.com/@EntertheWorldofLight",
+  "whatsappChannel": "https://whatsapp.com/channel/0029VasZV4a60eBd8TwfTg1f",
+  "bloggerUrl": "https://entertheworldoflightandlaughter.blogspot.com",
+  "officialLogoAsset": "/assets/aistudio/ChatGPT_Image_Sep_30__2026__07_30_56_PM_62b7c946.png",
+  "lastScannedAt": "2026-11-16T05:46:00.000Z",
+  "chatsRegistry": [
+    "00 — MASTER BLUEPRINT & ARCHITECTURE",
+    "01 — HOME",
+    "02 — LEARN",
+    "03 — PLAY",
+    "04 — PRACTICE",
+    "05 — POETRY",
+    "06 — STORIES",
+    "07 — EXPLORE",
+    "08 — VIDEOS",
+    "09 — SHORTS",
+    "10 — DAILY",
+    "11 — AI ASSISTANT",
+    "12 — PROFILE & USER SYSTEM",
+    "13 — KIDS LIGHT WORLD (Happy Learning & Wonder)",
+    "14 — ADMIN PANEL",
+    "15 — GOOGLE BLOGGER & CONTENT SYNDICATION",
+    "16 — MOBILE APP DOWNLOAD & AUTO-UPDATE SYNC ENGINE"
+  ],
+  "mainTabs": [
+    {
+      "id": "splash",
+      "chatId": "00",
+      "route": "/splash",
+      "file": "src/components/screens/SplashScreen.tsx",
+      "title": "Splash / Welcome Edition",
+      "summary": "Hero welcome gateway with official circular BrandLogo (linked to YouTube), dual taglines (Learn • Play • Practice / Read • Listen • Explore), 4 feature pillars, Get Started & Sign In CTAs."
+    },
+    {
+      "id": "home",
+      "chatId": "01",
+      "route": "/",
+      "file": "src/components/screens/HomeScreen.tsx",
+      "title": "Home Hub",
+      "summary": "Hero banner with Open Kids Portal CTA, interactive Kids Tablet simulator (Qaida, Phonics, Games, Stories), 24-hour active rotating Kids Shorts preview synced with /api/kids-video/daily-rotation, Quick Access 8-tile grid, featured poetry, stories, videos & collections."
+    },
+    {
+      "id": "learn",
+      "chatId": "02",
+      "route": "/learn",
+      "file": "src/components/screens/LearnScreen.tsx",
+      "title": "Learning Hub",
+      "summary": "Multi-subject bilingual curriculum with category filters (All, Kids, English, Urdu, Math, Science, General Knowledge), level selector, live search, and ReaderModal integration tracked in profile history."
+    },
+    {
+      "id": "play",
+      "chatId": "03",
+      "route": "/play",
+      "file": "src/components/screens/PlayScreen.tsx",
+      "title": "Play & Challenge Arena",
+      "summary": "Interactive Memory Match card minigame, timed Knowledge & Speed Quizzes with XP rewards synced via activityPointsService, and filterable Games & Challenges catalog (Quizzes, Games, Puzzles, Memory, Word, Number, Challenges)."
+    },
+    {
+      "id": "practice",
+      "chatId": "04",
+      "route": "/practice",
+      "file": "src/components/screens/PracticeScreen.tsx",
+      "title": "Practice Studio",
+      "summary": "Interactive bilingual Flashcard & Spelling Recall drill with flip animation, category filters (Writing, Spelling, Vocabulary, English, Urdu, Daily), and curated Practice Worksheets modal."
+    },
+    {
+      "id": "poetry",
+      "chatId": "05",
+      "route": "/poetry",
+      "file": "src/components/screens/PoetryScreen.tsx",
+      "title": "Urdu & English Poetry Chamber",
+      "summary": "Dual-mode view: Reusable CategoryDirectory for hundreds of poets (Allama Iqbal, Ghalib, Faiz, Faraz, etc.) + Classic Verses Feed with Noto Nastaliq typography, tag filters, quick copy, favorite toggle, and full ReaderModal."
+    },
+    {
+      "id": "stories",
+      "chatId": "06",
+      "route": "/stories",
+      "file": "src/components/screens/StoriesScreen.tsx",
+      "title": "Stories & Fables Chamber",
+      "summary": "Dual-mode Traditions CategoryDirectory + Stories Feed covering Kids Stories, Moral Stories, Urdu Stories, English Stories, Bedtime & Short Stories with ReaderModal & bookmarks."
+    },
+    {
+      "id": "explore",
+      "chatId": "07",
+      "route": "/explore",
+      "file": "src/components/screens/ExploreScreen.tsx",
+      "title": "Explore Everything Hub",
+      "summary": "Multi-domain CategoryDirectory switcher (Cosmos & Science, Master Poets, Fables & Traditions), 11 topic quick-jump pills, literary/narrative/video gateway cards, Featured Collections, and full Brand Ecosystem social links."
+    },
+    {
+      "id": "videos",
+      "chatId": "08",
+      "route": "/videos",
+      "file": "src/components/screens/VideosScreen.tsx",
+      "title": "Video Gallery & Shorts Spotlight",
+      "summary": "Top Gold-stroked 9:16 Featured YouTube Short interactive player (subscribe + WhatsApp links, like/mute/next/prev controls) synced with /api/youtube + Full Video Broadcasts grid with VideoPlayerModal."
+    },
+    {
+      "id": "shorts",
+      "chatId": "09",
+      "route": "/shorts",
+      "file": "src/components/screens/ShortsScreen.tsx",
+      "title": "Shorts Chamber",
+      "summary": "1080x1920 vertical MP4 App Promotion Shorts pipeline (/api/promo-video/pipeline), category filters, full-screen video modal player, and direct MP4 download endpoint."
+    },
+    {
+      "id": "daily",
+      "chatId": "10",
+      "route": "/daily",
+      "file": "src/components/screens/DailyScreen.tsx",
+      "title": "Daily Enlightenment Feed",
+      "summary": "7-Day Active Streak tracker, Daily Completion percentage ring, and 6 daily XP tasks (Learning, Quiz, Poetry, Quote, Story, Challenge) with completion toggles."
+    },
+    {
+      "id": "ai",
+      "chatId": "11",
+      "route": "/ai",
+      "file": "src/components/screens/AIAssistantScreen.tsx",
+      "title": "Light & Laughter AI Assistant (Chat #13 Backend)",
+      "summary": "Google Gemini 3.8 Flash bilingual tutor with General, Poetry, Quiz & Blogger modes, persistent history (/api/chat/messages/13), Google Drive sync status, and 1-click context transfer to Blogger Chat (#15)."
+    },
+    {
+      "id": "profile",
+      "chatId": "12",
+      "route": "/profile",
+      "file": "src/components/screens/ProfileScreen.tsx",
+      "title": "Profile & User Progress System",
+      "summary": "Firebase Auth user profile, Learning Progress Badge & XP Tier bar, Milestones & Badges drawer, Favorites, Watch & Read History, Preferences, and Public App Memory & Cache Cleaner."
+    },
+    {
+      "id": "kids",
+      "chatId": "13",
+      "route": "/kids",
+      "file": "src/components/screens/KidsModeScreen.tsx",
+      "title": "Kids Light World (Dedicated Child-Safe Portal)",
+      "summary": "Child-safe isolated experience with auto-rotating themes, multilingual voice switcher, Star reward points, Daily Quests, Screen Time Limiter, Parental Gate PIN, and 12 dedicated sub-tabs."
+    },
+    {
+      "id": "admin",
+      "chatId": "14",
+      "route": "/admin",
+      "file": "src/components/screens/AdminPanelScreen.tsx",
+      "title": "Admin Console (Protected)",
+      "summary": "AdminLockGate protected workspace featuring Auto SEO & Discovery Command Center, Google Blogger Marketing Manager, Live Integration Audit (Firebase, Gemini, YouTube), Content & Users management."
+    },
+    {
+      "id": "blogger",
+      "chatId": "15",
+      "route": "/blogger",
+      "file": "src/components/chat/BloggerChatScreen.tsx",
+      "title": "Google Blogger & Shorts Syndication (Chat #15)",
+      "summary": "Admin-protected bidirectional syndication studio generating Workflow 1 (Static Pillar Pages) & Workflow 2 (Shorts Posts) with Firestore persistence, Google 2026 HTML export, and linked context from Chat #13."
+    }
+  ],
+  "kidsSubTabs": [
+    { "id": "learn", "route": "/kids", "component": "KidsLearnSection.tsx", "description": "Interactive bilingual ABC, Urdu Qaida, Numbers, Animals & Planets with voice audio." },
+    { "id": "videos", "route": "/kids?tab=videos", "component": "KidsVideoLessonsSection.tsx", "description": "24h auto-rotating 3D educational MP4 video lessons & Google Drive synced shorts." },
+    { "id": "play", "route": "/kids?tab=play", "component": "KidsGameShell.tsx", "description": "Non-violent colorful educational games with Star rewards." },
+    { "id": "practice", "route": "/kids?tab=practice", "component": "KidsTracingCanvas.tsx", "description": "Interactive handwriting canvas for English ABC, Urdu Haroof & numbers." },
+    { "id": "stories", "route": "/kids?tab=stories", "component": "KidsStoryReader.tsx", "description": "Bilingual illustrated moral bedtime stories (3min/5min/10min) with comprehension quiz." },
+    { "id": "create", "route": "/kids?tab=create", "component": "KidsCreateCanvas.tsx", "description": "Digital drawing & coloring canvas studio for kids." },
+    { "id": "think", "route": "/kids?tab=think", "component": "KidsThinkShell.tsx", "description": "Brain puzzles, logic challenges & riddles." },
+    { "id": "grow", "route": "/kids?tab=grow", "component": "KidsGrowSection.tsx", "description": "Emotions, good habits, kindness, safety & sharing character lessons." },
+    { "id": "music", "route": "/kids?tab=music", "component": "KidsMusicSection.tsx", "description": "Kids Duas, Nazms & nasheed audio player." },
+    { "id": "sunny", "route": "/kids?tab=sunny", "component": "SunnyKidsMode.tsx", "description": "Child-safe AI companion Sunny." },
+    { "id": "myworld", "route": "/kids?tab=myworld", "component": "KidsMyWorldSection.tsx", "description": "Saved items, favorites, earned stars & badges." },
+    { "id": "parent", "route": "/kids?tab=parent", "component": "KidsParentArea.tsx", "description": "PIN-protected Parent Area for screen time limits, voice controls & monitoring." }
+  ],
+  "globalInfrastructure": {
+    "header": "src/components/common/Header.tsx (BrandLogo -> YouTube new tab, Search, Free Memory, Reload App, Kids Mode, Promote App, Auth)",
+    "navigation": ["src/components/common/AppSubNav.tsx", "src/components/common/BottomNav.tsx"],
+    "modals": ["ReaderModal.tsx", "VideoPlayerModal.tsx", "SearchModal.tsx", "NotificationModal.tsx", "AuthModal.tsx", "CacheCleanerModal.tsx", "AppPromotionModal.tsx", "AchievementsDrawer.tsx"],
+    "pwaAndMemory": ["public/manifest.json", "src/components/common/AppErrorBoundary.tsx", "src/services/contentService.ts (clearAppCache & reloadApp)"],
+    "serverAPIs": ["/api/chat/messages/:chatId", "/api/chat/link/context", "/api/chat/link/transfer", "/api/app/tabs-registry", "/api/kids-video/daily-rotation", "/api/promo-video/pipeline", "/api/seo/*", "/api/blogger/*", "/api/youtube/*", "/api/cache/clear"]
+  }
+}

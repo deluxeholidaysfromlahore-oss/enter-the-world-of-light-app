@@ -17,14 +17,14 @@ export const BRAND_LINKS: BrandLink[] = [
   },
   {
     name: 'Instagram',
-    url: 'https://instagram.com/entertheworldoflight',
+    url: 'https://www.instagram.com/entertheworldoflight',
     icon: 'Instagram',
     color: '#EC4899',
     description: 'Daily visual cards, behind-the-scenes & mini reels',
   },
   {
     name: 'Facebook',
-    url: 'https://facebook.com/EntertheWorldofLight',
+    url: 'https://www.facebook.com/EntertheWorldofLight',
     icon: 'Facebook',
     color: '#3B82F6',
     description: 'Community discussions, updates & family learning events',

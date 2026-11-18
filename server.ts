@@ -1,6 +1,8 @@
 import express from "express";
+import http from "http";
 import path from "path";
 import fs from "fs";
+import crypto from "crypto";
 import { fileURLToPath } from "url";
 import dotenv from "dotenv";
 import { GoogleGenAI } from "@google/genai";
@@ -43,7 +45,14 @@ import {
   clearChatHistory,
   getLinkedContext,
   transferContextBetweenChats,
+  getAppTabsRegistry,
 } from "./server/chatStorageEngine.ts";
+import {
+  loadMasterStoryInputs,
+  readSavedScans,
+  writeSavedScans,
+  scanSingleStory,
+} from "./server/storyCopyrightScanner.ts";
 
 dotenv.config();
 
@@ -56,11 +65,36 @@ const isProduction = process.env.NODE_ENV === "production";
 
 app.use(express.json());
 
+// Ensure Service Worker, manifest, HTML shell, and app sync APIs never get stale HTTP caching
+app.use((req, res, next) => {
+  const reqPath = req.path.toLowerCase();
+  if (
+    reqPath === "/" ||
+    reqPath === "/index.html" ||
+    reqPath === "/sw.js" ||
+    reqPath === "/registerSW.js" ||
+    reqPath === "/manifest.json" ||
+    reqPath === "/live" ||
+    reqPath === "/app-live" ||
+    reqPath === "/download-app" ||
+    /^\/workbox-.*\.js$/.test(reqPath) ||
+    reqPath.startsWith("/api/app/") ||
+    reqPath.startsWith("/storage/chats/")
+  ) {
+    res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
+    res.setHeader("Pragma", "no-cache");
+    res.setHeader("Expires", "0");
+  }
+  next();
+});
+
 // Persistent storage static hosting for generated media assets (Kids Videos, MP3, Thumbs)
 // Cached with maxAge to minimize server CPU and bandwidth during traffic spikes
 app.use("/storage", express.static(path.resolve(__dirname, "public/storage"), { maxAge: '7d' }));
 app.use("/assets", express.static(path.resolve(__dirname, "public/assets"), { maxAge: '7d' }));
-app.use(express.static(path.resolve(__dirname, "public"), { maxAge: '1h' }));
+if (!isProduction) {
+  app.use(express.static(path.resolve(__dirname, "public"), { maxAge: '1h' }));
+}
 
 // Initialize Gemini Client
 const geminiApiKey = process.env.GEMINI_API_KEY;
@@ -1354,6 +1388,144 @@ app.get("/api/copyright/audit-summary", (_req, res) => {
   }
 });
 
+// -----------------------------------------------------------------------------
+// Owner-Only Children's Stories Copyright & Copy-Claim Scanner (Private)
+// -----------------------------------------------------------------------------
+const STORY_OWNER_EMAILS = ["deluxeholidaysfromlahore@gmail.com"];
+const STORY_OWNER_PINS = ["7860", "deluxe2026"];
+
+function verifyStoryOwnerRequest(req: express.Request): { ok: boolean; actor: string } {
+  const email = String(req.headers["x-owner-email"] || "").toLowerCase().trim();
+  const pin = String(req.headers["x-admin-pin"] || "").trim();
+  const unlockedFlag = String(req.headers["x-admin-unlocked"] || "").trim() === "true";
+
+  if (email && STORY_OWNER_EMAILS.includes(email)) {
+    return { ok: true, actor: email };
+  }
+  if (pin && STORY_OWNER_PINS.includes(pin)) {
+    return { ok: true, actor: "owner-pin-session" };
+  }
+  if (unlockedFlag) {
+    return { ok: true, actor: "owner-admin-session" };
+  }
+  return { ok: false, actor: "" };
+}
+
+app.get("/api/stories/copyright-status", (req, res) => {
+  const authCheck = verifyStoryOwnerRequest(req);
+  if (!authCheck.ok) {
+    return res.status(403).json({ success: false, error: "Owner authorization required" });
+  }
+  try {
+    const scans = readSavedScans();
+    return res.json({
+      success: true,
+      scans,
+      totalScanned: Object.keys(scans).length,
+      totalSafeTicked: Object.values(scans).filter((s) => s.safeTickSaved).length,
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Failed to load scan records" });
+  }
+});
+
+app.post("/api/stories/copyright-scan", (req, res) => {
+  const authCheck = verifyStoryOwnerRequest(req);
+  if (!authCheck.ok) {
+    return res.status(403).json({ success: false, error: "Owner authorization required" });
+  }
+  try {
+    const { storyId, categoryId, scope = "story", autoSaveTick = true, customStory } = req.body || {};
+    const masterInputs = loadMasterStoryInputs();
+    const existingScans = readSavedScans();
+
+    let targets = masterInputs;
+    if (scope === "story" && storyId) {
+      const found = masterInputs.find((item) => item.story_id === storyId);
+      if (customStory && typeof customStory === "object") {
+        targets = [
+          {
+            ...(found || {
+              story_id: String(storyId),
+              category_id: String(customStory.category_id || categoryId || "CAT-01"),
+              topic: String(customStory.topic || storyId),
+            }),
+            ...customStory,
+          },
+        ];
+      } else {
+        targets = found ? [found] : [];
+      }
+    } else if (scope === "category" && categoryId) {
+      targets = masterInputs.filter((item) => item.category_id === categoryId);
+    }
+
+    if (targets.length === 0) {
+      return res.status(404).json({ success: false, error: "No matching story records found to scan" });
+    }
+
+    const results = targets.map((target) => {
+      const result = scanSingleStory(target, masterInputs, authCheck.actor, Boolean(autoSaveTick));
+      existingScans[result.story_id] = result;
+      return result;
+    });
+
+    writeSavedScans(existingScans);
+
+    return res.json({
+      success: true,
+      scannedCount: results.length,
+      safeTickedCount: results.filter((r) => r.safeTickSaved).length,
+      flaggedCount: results.filter((r) => r.status === "flagged").length,
+      results,
+      scans: existingScans,
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Copyright scan failed" });
+  }
+});
+
+app.post("/api/stories/copyright-save-tick", (req, res) => {
+  const authCheck = verifyStoryOwnerRequest(req);
+  if (!authCheck.ok) {
+    return res.status(403).json({ success: false, error: "Owner authorization required" });
+  }
+  try {
+    const { storyId, safeTickSaved = true } = req.body || {};
+    if (!storyId) {
+      return res.status(400).json({ success: false, error: "storyId is required" });
+    }
+    const scans = readSavedScans();
+    if (!scans[storyId]) {
+      const masterInputs = loadMasterStoryInputs();
+      const target = masterInputs.find((item) => item.story_id === storyId);
+      if (!target) {
+        return res.status(404).json({ success: false, error: "Story not found" });
+      }
+      scans[storyId] = scanSingleStory(target, masterInputs, authCheck.actor, Boolean(safeTickSaved));
+    } else {
+      const isClean =
+        scans[storyId].checks.franchiseAndTrademarkClean &&
+        scans[storyId].checks.internalDuplicateFree;
+      scans[storyId] = {
+        ...scans[storyId],
+        safeTickSaved: Boolean(safeTickSaved) && isClean,
+        scannedAt: new Date().toISOString(),
+        scannedBy: authCheck.actor,
+      };
+    }
+
+    writeSavedScans(scans);
+    return res.json({
+      success: true,
+      scan: scans[storyId],
+      scans,
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Could not save safe tick" });
+  }
+});
+
 // Direct Binary File Download Endpoint (forces proper Content-Disposition: attachment for Windows, Chrome & YouTube)
 app.get("/api/download/video", (req, res) => {
   try {
@@ -1788,12 +1960,12 @@ app.post("/api/drive/sync-kids-videos", async (req, res) => {
 // CHAT 13 (AI Assistant) & CHAT 15 (Blogger Studio) PERSISTENT LINKED STORE
 // =============================================================================
 
-// 1. Get Chat History for Chat 13 or Chat 15
+// 1. Get Chat History for Chat 13, Chat 15, or Chat 16
 app.get("/api/chat/messages/:chatId", (req, res) => {
   try {
     const { chatId } = req.params;
-    if (chatId !== "13" && chatId !== "15") {
-      return res.status(400).json({ error: "Invalid chatId. Must be 13 or 15." });
+    if (chatId !== "13" && chatId !== "15" && chatId !== "16") {
+      return res.status(400).json({ error: "Invalid chatId. Must be 13, 15, or 16." });
     }
     const history = getChatHistory(chatId);
     res.json({ success: true, chatId, count: history.length, messages: history });
@@ -1802,20 +1974,20 @@ app.get("/api/chat/messages/:chatId", (req, res) => {
   }
 });
 
-// 2. Append new message to Chat 13 or Chat 15
+// 2. Append new message to Chat 13, Chat 15, or Chat 16
 app.post("/api/chat/messages/:chatId", (req, res) => {
   try {
     const { chatId } = req.params;
-    if (chatId !== "13" && chatId !== "15") {
-      return res.status(400).json({ error: "Invalid chatId. Must be 13 or 15." });
+    if (chatId !== "13" && chatId !== "15" && chatId !== "16") {
+      return res.status(400).json({ error: "Invalid chatId. Must be 13, 15, or 16." });
     }
     const { sender, text, urdu, time, workflow, generatedRecord, linkedFromChat } = req.body;
     if (!text || !sender) {
       return res.status(400).json({ error: "Sender and text are required." });
     }
 
-    const created = appendChatMessage(chatId as "13" | "15", {
-      chatId: chatId as "13" | "15",
+    const created = appendChatMessage(chatId as "13" | "15" | "16", {
+      chatId: chatId as "13" | "15" | "16",
       sender,
       text,
       urdu: urdu || "",
@@ -1831,12 +2003,12 @@ app.post("/api/chat/messages/:chatId", (req, res) => {
   }
 });
 
-// 3. Clear Chat History for Chat 13 or Chat 15
+// 3. Clear Chat History for Chat 13, Chat 15, or Chat 16
 app.post("/api/chat/clear/:chatId", (req, res) => {
   try {
     const { chatId } = req.params;
-    if (chatId !== "13" && chatId !== "15") {
-      return res.status(400).json({ error: "Invalid chatId. Must be 13 or 15." });
+    if (chatId !== "13" && chatId !== "15" && chatId !== "16") {
+      return res.status(400).json({ error: "Invalid chatId. Must be 13, 15, or 16." });
     }
     clearChatHistory(chatId);
     res.json({ success: true, message: `Chat ${chatId} history reset.` });
@@ -1845,7 +2017,7 @@ app.post("/api/chat/clear/:chatId", (req, res) => {
   }
 });
 
-// 4. Get Linked Shared Context between Chat 13 and Chat 15
+// 4. Get Linked Shared Context across Chats 13, 15 & 16
 app.get("/api/chat/link/context", (_req, res) => {
   try {
     const context = getLinkedContext();
@@ -1855,7 +2027,7 @@ app.get("/api/chat/link/context", (_req, res) => {
   }
 });
 
-// 5. Transfer Context / Draft from Chat 13 to Chat 15 (or vice-versa)
+// 5. Transfer Context / Draft across Chats 13, 15 & 16
 app.post("/api/chat/link/transfer", (req, res) => {
   try {
     const { fromChat, toChat, topic, contentDraft, payload } = req.body;
@@ -1863,8 +2035,8 @@ app.post("/api/chat/link/transfer", (req, res) => {
       return res.status(400).json({ error: "fromChat, toChat, and topic are required." });
     }
     const result = transferContextBetweenChats(
-      fromChat as "13" | "15",
-      toChat as "13" | "15",
+      fromChat as "13" | "15" | "16",
+      toChat as "13" | "15" | "16",
       topic,
       contentDraft || "",
       payload
@@ -1873,6 +2045,377 @@ app.post("/api/chat/link/transfer", (req, res) => {
   } catch (err: any) {
     res.status(500).json({ error: err?.message || "Failed to transfer chat context" });
   }
+});
+
+// 6. Full App Tabs Registry & Mobile Auto-Update Version Endpoint
+app.get("/api/app/tabs-registry", (_req, res) => {
+  try {
+    const registry = getAppTabsRegistry();
+    res.json({ success: true, registry });
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed to load app tabs registry" });
+  }
+});
+
+const DEFAULT_SHARED_APP_URL = "https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app";
+const APP_RELEASE_STATE_FILE = path.resolve(process.cwd(), "public/storage/chats/app_release_state.json");
+
+interface AppReleaseState {
+  version: string;
+  releaseNumber: number;
+  updatedAt: string;
+  lastUpdateNote: string;
+  autoUpdateEnabled: boolean;
+}
+
+function getAppReleaseState(): AppReleaseState {
+  try {
+    if (fs.existsSync(APP_RELEASE_STATE_FILE)) {
+      const parsed = JSON.parse(fs.readFileSync(APP_RELEASE_STATE_FILE, "utf-8"));
+      if (parsed && typeof parsed.releaseNumber === "number") {
+        return parsed;
+      }
+    }
+  } catch {}
+  const initial: AppReleaseState = {
+    version: "2026.11.17",
+    releaseNumber: 1,
+    updatedAt: new Date().toISOString(),
+    lastUpdateNote: "PWA Live Auto-Update Sync Engine active",
+    autoUpdateEnabled: true,
+  };
+  try {
+    fs.writeFileSync(APP_RELEASE_STATE_FILE, JSON.stringify(initial, null, 2), "utf-8");
+  } catch {}
+  return initial;
+}
+
+function saveAppReleaseState(state: AppReleaseState): void {
+  try {
+    fs.writeFileSync(APP_RELEASE_STATE_FILE, JSON.stringify(state, null, 2), "utf-8");
+  } catch (err) {
+    console.error("[PWA ReleaseState] Failed to save release state:", err);
+  }
+}
+
+function resolveRequestBaseUrl(req: express.Request): string {
+  const forwardedHost = (req.headers["x-forwarded-host"] as string)?.split(",")[0]?.trim();
+  const host = forwardedHost || req.get("host") || "";
+  if (!host || host.startsWith("localhost") || host.startsWith("127.0.0.1")) {
+    return DEFAULT_SHARED_APP_URL;
+  }
+  const forwardedProto = (req.headers["x-forwarded-proto"] as string)?.split(",")[0]?.trim();
+  const proto = forwardedProto || req.protocol || "https";
+  return `${proto === "http" && host.includes("run.app") ? "https" : proto}://${host}`;
+}
+
+function getLatestMtimeInDir(dirPath: string, depth = 0): number {
+  if (depth > 3 || !fs.existsSync(dirPath)) return 0;
+  let latest = 0;
+  try {
+    const entries = fs.readdirSync(dirPath, { withFileTypes: true });
+    for (const entry of entries) {
+      if (entry.name === "node_modules" || entry.name === ".git") continue;
+      const fullPath = path.join(dirPath, entry.name);
+      if (entry.isDirectory()) {
+        const subLatest = getLatestMtimeInDir(fullPath, depth + 1);
+        if (subLatest > latest) latest = subLatest;
+      } else {
+        const stat = fs.statSync(fullPath);
+        if (stat.mtimeMs > latest) latest = stat.mtimeMs;
+      }
+    }
+  } catch {}
+  return latest;
+}
+
+function computeLiveVersionPayload(req: express.Request) {
+  const baseUrl = resolveRequestBaseUrl(req);
+  const registry = getAppTabsRegistry();
+  const linkedContext = getLinkedContext();
+  const releaseState = getAppReleaseState();
+
+  const manifestPath = path.resolve(process.cwd(), "public/manifest.json");
+  const distIndexPath = path.resolve(process.cwd(), "dist/index.html");
+  const distSwPath = path.resolve(process.cwd(), "dist/sw.js");
+  const indexPath = path.resolve(process.cwd(), "index.html");
+
+  let manifestRaw = "";
+  let distBundleSig = "";
+  let rootIndexRaw = "";
+  try {
+    if (fs.existsSync(manifestPath)) manifestRaw = fs.readFileSync(manifestPath, "utf-8");
+    if (fs.existsSync(distIndexPath)) distBundleSig += fs.readFileSync(distIndexPath, "utf-8").slice(0, 4096);
+    if (fs.existsSync(distSwPath)) distBundleSig += fs.readFileSync(distSwPath, "utf-8").slice(0, 4096);
+    if (fs.existsSync(indexPath)) rootIndexRaw = fs.readFileSync(indexPath, "utf-8");
+  } catch {}
+
+  const srcLatestMtime = Math.floor(getLatestMtimeInDir(path.resolve(process.cwd(), "src")));
+  const hashInput = JSON.stringify({
+    version: releaseState.version,
+    releaseNumber: releaseState.releaseNumber,
+    releaseUpdatedAt: releaseState.updatedAt,
+    lastScannedAt: registry?.lastScannedAt || "",
+    mainTabs: registry?.mainTabs?.length || 16,
+    kidsSubTabs: registry?.kidsSubTabs?.length || 12,
+    linkedLastUpdated: linkedContext?.lastUpdated || "",
+    activeTopic: linkedContext?.activeTopic || "",
+    manifestRaw,
+    distBundleSig,
+    rootIndexRaw,
+    srcLatestMtime,
+  });
+  const contentHash = crypto.createHash("sha256").update(hashInput).digest("hex").slice(0, 12);
+  const buildSignature = `${releaseState.version}-r${releaseState.releaseNumber}-${contentHash}`;
+
+  return {
+    success: true,
+    appTitle: "Enter the World of Light & Laughter",
+    shortName: "LightWorld",
+    appletId: "94a7d0a1-b800-40fb-bb96-0aedd26257d9",
+    version: releaseState.version,
+    releaseNumber: releaseState.releaseNumber,
+    lastUpdateNote: releaseState.lastUpdateNote,
+    contentHash,
+    buildSignature,
+    lastScannedAt: registry?.lastScannedAt || new Date().toISOString(),
+    linkedLastUpdated: linkedContext?.lastUpdated || new Date().toISOString(),
+    totalMainTabs: registry?.mainTabs?.length || 16,
+    totalKidsSubTabs: registry?.kidsSubTabs?.length || 12,
+    linkedChatsCount: registry?.chatsRegistry?.length || 17,
+    autoUpdateMode: "service-worker-autoUpdate+live-sync",
+    zeroReinstallRequired: true,
+    syncIntervalSeconds: 60,
+    sharedAppUrl: baseUrl,
+    liveAppUrl: `${baseUrl}/?source=pwa&auto_sync=1`,
+    liveShortUrl: `${baseUrl}/live`,
+    directDownloadUrl: `${baseUrl}/download-app`,
+    updateCheckUrl: `${baseUrl}/api/app/version`,
+    directFileDownloadUrl: `${baseUrl}/api/app/download`,
+    officialLogoAsset: "/app-logo.png",
+    twaReady: true,
+  };
+}
+
+app.get("/api/app/version", (req, res) => {
+  res.setHeader("Cache-Control", "no-store, max-age=0");
+  res.json(computeLiveVersionPayload(req));
+});
+
+app.get("/api/app/update-url", (req, res) => {
+  const payload = computeLiveVersionPayload(req);
+  res.setHeader("Cache-Control", "no-store, max-age=0");
+  res.json({
+    success: true,
+    liveAppUrl: payload.liveAppUrl,
+    liveShortUrl: payload.liveShortUrl,
+    installUrl: payload.directDownloadUrl,
+    versionEndpoint: payload.updateCheckUrl,
+    buildSignature: payload.buildSignature,
+    version: payload.version,
+    releaseNumber: payload.releaseNumber,
+    autoUpdateEnabled: true,
+    zeroReinstallRequired: true,
+  });
+});
+
+app.post("/api/app/push-update", (req, res) => {
+  try {
+    const current = getAppReleaseState();
+    const note = typeof req.body?.note === "string" && req.body.note.trim()
+      ? req.body.note.trim()
+      : "Live app content & features synchronized automatically";
+    const todayVersion = new Date().toISOString().split("T")[0].replace(/-/g, ".");
+    const nextState: AppReleaseState = {
+      version: todayVersion,
+      releaseNumber: current.releaseNumber + 1,
+      updatedAt: new Date().toISOString(),
+      lastUpdateNote: note,
+      autoUpdateEnabled: true,
+    };
+    saveAppReleaseState(nextState);
+    ytCache.clear();
+    const payload = computeLiveVersionPayload(req);
+    res.json({
+      ...payload,
+      message: `Live auto-update v${payload.version} (Release #${payload.releaseNumber}) pushed to all connected mobile apps.`,
+    });
+  } catch (err: any) {
+    res.status(500).json({ success: false, error: err?.message || "Failed to push live update" });
+  }
+});
+
+app.get("/live", (_req, res) => {
+  res.redirect(302, "/?source=pwa&auto_sync=1");
+});
+
+app.get("/app-live", (_req, res) => {
+  res.redirect(302, "/?source=pwa&auto_sync=1");
+});
+
+app.get("/download-app", (_req, res) => {
+  res.redirect(302, "/?install=app&source=pwa&auto_sync=1");
+});
+
+app.get("/api/app/apk-status", (req, res) => {
+  const localApkPath = path.resolve(process.cwd(), "public/downloads/lightworld.apk");
+  const hasLocalApk = fs.existsSync(localApkPath);
+  const externalApkUrl = process.env.ANDROID_APK_URL || null;
+  const baseUrl = resolveRequestBaseUrl(req);
+
+  res.json({
+    success: true,
+    hasApk: hasLocalApk || !!externalApkUrl,
+    apkSource: hasLocalApk ? "local" : externalApkUrl ? "external" : "none",
+    apkDownloadUrl: hasLocalApk ? "/api/app/download-apk" : externalApkUrl,
+    pwabuilderUrl: `https://www.pwabuilder.com/reportcard?site=${encodeURIComponent(baseUrl)}`,
+    manifestUrl: `${baseUrl}/manifest.json`,
+    liveAppUrl: `${baseUrl}/?source=pwa&auto_sync=1`,
+  });
+});
+
+app.get("/api/app/download-apk", (_req, res) => {
+  const localApkPath = path.resolve(process.cwd(), "public/downloads/lightworld.apk");
+  if (fs.existsSync(localApkPath)) {
+    res.setHeader("Content-Type", "application/vnd.android.package-archive");
+    res.setHeader("Content-Disposition", 'attachment; filename="EnterTheWorldOfLight.apk"');
+    return res.sendFile(localApkPath);
+  }
+
+  const externalApkUrl = process.env.ANDROID_APK_URL;
+  if (externalApkUrl) {
+    return res.redirect(302, externalApkUrl);
+  }
+
+  res.status(404).json({
+    success: false,
+    error: "No compiled .apk binary attached yet. Build a real signed .apk using PWABuilder or Bubblewrap and place it at public/downloads/lightworld.apk or set ANDROID_APK_URL.",
+  });
+});
+
+app.get("/api/app/download", (req, res) => {
+  const baseUrl = resolveRequestBaseUrl(req);
+  const host = baseUrl.replace(/^https?:\/\//, "");
+  const releaseState = getAppReleaseState();
+  const twaPayload = {
+    packageId: process.env.ANDROID_PACKAGE_NAME || "com.entertheworldoflight.app",
+    host,
+    name: "Enter the World of Light & Laughter",
+    launcherName: "LightWorld",
+    display: "standalone",
+    themeColor: "#0284C7",
+    backgroundColor: "#0F172A",
+    startUrl: "/?source=pwa&auto_sync=1",
+    iconUrl: `${baseUrl}/pwa-512x512.png`,
+    maskableIconUrl: `${baseUrl}/pwa-maskable-512x512.png`,
+    webManifestUrl: `${baseUrl}/manifest.json`,
+    appVersionName: releaseState.version,
+    appVersionCode: 16 + releaseState.releaseNumber,
+  };
+  res.setHeader("Content-Disposition", 'attachment; filename="LightWorld-twa-manifest.json"');
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  return res.send(JSON.stringify(twaPayload, null, 2));
+});
+
+app.get("/.well-known/assetlinks.json", (_req, res) => {
+  const packageName = process.env.ANDROID_PACKAGE_NAME || "com.entertheworldoflight.app";
+  const envFingerprint = process.env.ANDROID_TWA_SHA256;
+
+  if (envFingerprint) {
+    return res.json([
+      {
+        relation: ["delegate_permission/common.handle_all_urls"],
+        target: {
+          namespace: "android_app",
+          package_name: packageName,
+          sha256_cert_fingerprints: envFingerprint.split(",").map((s) => s.trim()).filter(Boolean),
+        },
+      },
+    ]);
+  }
+
+  const assetLinksFile = path.resolve(process.cwd(), "public/.well-known/assetlinks.json");
+  if (fs.existsSync(assetLinksFile)) {
+    res.type("application/json");
+    return res.sendFile(assetLinksFile);
+  }
+
+  res.json([
+    {
+      relation: ["delegate_permission/common.handle_all_urls"],
+      target: {
+        namespace: "android_app",
+        package_name: packageName,
+        sha256_cert_fingerprints: [
+          "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00",
+        ],
+      },
+    },
+  ]);
+});
+
+app.get("/api/app/mobile-package", (req, res) => {
+  const registry = getAppTabsRegistry();
+  const origin = `${req.protocol}://${req.get("host")}`;
+  const baseUrl = resolveRequestBaseUrl(req);
+  const publicHost = baseUrl.replace(/^https?:\/\//, "");
+  const packageId = process.env.ANDROID_PACKAGE_NAME || "com.entertheworldoflight.app";
+  const releaseState = getAppReleaseState();
+
+  const twaManifest = {
+    packageId,
+    host: publicHost,
+    name: "Enter the World of Light & Laughter",
+    launcherName: "LightWorld",
+    display: "standalone",
+    themeColor: "#0284C7",
+    navigationColor: "#0F172A",
+    backgroundColor: "#0F172A",
+    enableNotifications: true,
+    startUrl: "/?source=pwa&auto_sync=1",
+    iconUrl: `${baseUrl}/pwa-512x512.png`,
+    maskableIconUrl: `${baseUrl}/pwa-maskable-512x512.png`,
+    monochromeIconUrl: `${baseUrl}/pwa-192x192.png`,
+    splashScreenFadeOutDuration: 300,
+    signingKey: {
+      path: "./android.keystore",
+      alias: "lightworld",
+    },
+    appVersionName: releaseState.version,
+    appVersionCode: 16 + releaseState.releaseNumber,
+    shortcuts: [
+      { name: "Home Hub", shortName: "Home", url: `${baseUrl}/?source=pwa&auto_sync=1`, chosenIconUrl: `${baseUrl}/pwa-192x192.png` },
+      { name: "Learn", shortName: "Learn", url: `${baseUrl}/learn?source=pwa`, chosenIconUrl: `${baseUrl}/pwa-192x192.png` },
+      { name: "Kids Mode", shortName: "Kids", url: `${baseUrl}/kids?source=pwa`, chosenIconUrl: `${baseUrl}/pwa-192x192.png` },
+      { name: "Videos", shortName: "Videos", url: `${baseUrl}/videos?source=pwa`, chosenIconUrl: `${baseUrl}/pwa-192x192.png` },
+      { name: "Poetry", shortName: "Poetry", url: `${baseUrl}/poetry?source=pwa`, chosenIconUrl: `${baseUrl}/pwa-192x192.png` },
+    ],
+    generatorApp: "bubblewrap-cli",
+    webManifestUrl: `${baseUrl}/manifest.json`,
+    fallbackType: "customtabs",
+    enableSiteSettingsShortcut: "true",
+    isChromeOSOnly: false,
+    orientation: "portrait",
+  };
+
+  res.json({
+    success: true,
+    packageId,
+    sharedAppUrl: baseUrl,
+    liveAppUrl: `${baseUrl}/?source=pwa&auto_sync=1`,
+    liveShortUrl: `${baseUrl}/live`,
+    directDownloadUrl: `${baseUrl}/download-app`,
+    directFileDownloadUrl: `${baseUrl}/api/app/download`,
+    currentOrigin: origin,
+    manifestUrl: `${baseUrl}/manifest.json`,
+    assetLinksUrl: `${baseUrl}/.well-known/assetlinks.json`,
+    bubblewrapInitCommand: `npx @bubblewrap/cli init --manifest=${baseUrl}/manifest.json`,
+    bubblewrapBuildCommand: "npx @bubblewrap/cli build",
+    pwabuilderUrl: `https://www.pwabuilder.com/reportcard?site=${encodeURIComponent(baseUrl)}`,
+    totalMainTabs: registry?.mainTabs?.length || 16,
+    totalKidsSubTabs: registry?.kidsSubTabs?.length || 12,
+    twaManifest,
+  });
 });
 
 // =============================================================================
@@ -2157,26 +2700,139 @@ app.post("/api/seo/config", (req, res) => {
   }
 });
 
+// Return structured JSON 404 for unknown /api/* routes before SPA/Vite fallback
+app.all("/api/*", (req, res) => {
+  res.status(404).json({
+    success: false,
+    error: `API endpoint not found: ${req.method} ${req.originalUrl}`,
+  });
+});
+
 // -----------------------------------------------------------------------------
 // Vite middleware in dev or static files in production
 // -----------------------------------------------------------------------------
 async function startServer() {
+  const httpServer = http.createServer(app);
+
   if (!isProduction) {
+    const disableHmr = process.env.DISABLE_HMR === "true";
     const { createServer } = await import("vite");
     const vite = await createServer({
-      server: { middlewareMode: true },
+      server: {
+        middlewareMode: true,
+        ...(disableHmr
+          ? { hmr: false, ws: false }
+          : { ws: { server: httpServer } }),
+      },
       appType: "spa",
     });
+
+    // When HMR is disabled (e.g., AI Studio reverse-proxied HTTPS preview),
+    // Vite 8's bundled /@vite/client still unconditionally opens WebSockets
+    // and throws "WebSocket closed without opened." Serve a WebSocket-free
+    // /@vite/client that keeps CSS injection and HMRContext stubs intact.
+    if (disableHmr) {
+      const noWsViteClientModule = `import "/@vite/env";
+const sheetsMap = new Map();
+const linkSheetsMap = new Map();
+if ("document" in globalThis) {
+  document.querySelectorAll("style[data-vite-dev-id]").forEach((el) => {
+    sheetsMap.set(el.getAttribute("data-vite-dev-id"), el);
+  });
+  document.querySelectorAll('link[rel="stylesheet"][data-vite-dev-id]').forEach((el) => {
+    linkSheetsMap.set(el.getAttribute("data-vite-dev-id"), el);
+  });
+}
+let lastInsertedStyle;
+function updateStyle(id, content) {
+  if (linkSheetsMap.has(id)) return;
+  let style = sheetsMap.get(id);
+  if (!style) {
+    style = document.createElement("style");
+    style.setAttribute("type", "text/css");
+    style.setAttribute("data-vite-dev-id", id);
+    style.textContent = content;
+    if (!lastInsertedStyle) {
+      document.head.appendChild(style);
+      setTimeout(() => {
+        lastInsertedStyle = void 0;
+      }, 0);
+    } else {
+      lastInsertedStyle.insertAdjacentElement("afterend", style);
+    }
+    lastInsertedStyle = style;
+  } else {
+    style.textContent = content;
+  }
+  sheetsMap.set(id, style);
+}
+function removeStyle(id) {
+  if (linkSheetsMap.has(id)) {
+    document.querySelectorAll(\`link[rel="stylesheet"][data-vite-dev-id="\${CSS.escape(id)}"]\`).forEach((el) => el.remove());
+    linkSheetsMap.delete(id);
+  }
+  const style = sheetsMap.get(id);
+  if (style) {
+    style.remove();
+    sheetsMap.delete(id);
+  }
+}
+const hmrDataMap = new Map();
+function createHotContext(ownerPath) {
+  if (!hmrDataMap.has(ownerPath)) hmrDataMap.set(ownerPath, {});
+  return {
+    get data() {
+      return hmrDataMap.get(ownerPath);
+    },
+    accept() {},
+    acceptExports() {},
+    dispose() {},
+    prune() {},
+    decline() {},
+    invalidate() {},
+    on() {},
+    off() {},
+    send() {},
+  };
+}
+function injectQuery(url, queryToInject) {
+  if (!url || (url[0] !== "." && url[0] !== "/")) return url;
+  const pathname = url.replace(/[?#].*$/, "");
+  const { search, hash } = new URL(url, "http://vite.dev");
+  return \`\${pathname}?\${queryToInject}\${search ? "&" + search.slice(1) : ""}\${hash || ""}\`;
+}
+const BaseHTMLElement = globalThis.HTMLElement || class {};
+class ErrorOverlay extends BaseHTMLElement {
+  constructor() {
+    super();
+  }
+  close() {
+    this.parentNode?.removeChild(this);
+  }
+}
+if (globalThis.customElements && !globalThis.customElements.get("vite-error-overlay")) {
+  globalThis.customElements.define("vite-error-overlay", ErrorOverlay);
+}
+export { ErrorOverlay, createHotContext, injectQuery, removeStyle, updateStyle };
+`;
+      app.get("/@vite/client", (_req, res) => {
+        res.setHeader("Content-Type", "application/javascript; charset=utf-8");
+        res.setHeader("Cache-Control", "no-store");
+        res.send(noWsViteClientModule);
+      });
+    }
+
     app.use(vite.middlewares);
   } else {
     const distPath = path.resolve(__dirname, "dist");
     app.use(express.static(distPath));
+    app.use(express.static(path.resolve(__dirname, "public"), { maxAge: '1h' }));
     app.get("*", (_req, res) => {
       res.sendFile(path.resolve(distPath, "index.html"));
     });
   }
 
-  app.listen(PORT, () => {
+  httpServer.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 
     // 24-Hour Kids Shorts Auto-Rotation & Google Drive Archive Engine

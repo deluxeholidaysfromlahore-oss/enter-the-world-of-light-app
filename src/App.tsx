@@ -14,6 +14,7 @@ import { VideoPlayerModal } from './components/common/VideoPlayerModal';
 import { SearchModal } from './components/common/SearchModal';
 import { NotificationModal } from './components/common/NotificationModal';
 import { AuthModal } from './components/common/AuthModal';
+import { BrandLogo } from './components/common/BrandLogo';
 
 // Screens
 import { SplashScreen } from './components/screens/SplashScreen';
@@ -36,6 +37,7 @@ import { CacheCleanerModal } from './components/common/CacheCleanerModal';
 import { AdminLockGate } from './components/common/AdminLockGate';
 import { SEOHead } from './components/common/SEOHead';
 import { BlogPromotionHub } from './components/common/BlogPromotionHub';
+import { FooterSocialLinks } from './components/common/FooterSocialLinks';
 
 // Firebase services
 import {
@@ -46,9 +48,69 @@ import {
   logWatchHistory,
 } from './services/firebase';
 
+const VALID_SCREENS: ScreenType[] = [
+  'splash',
+  'home',
+  'learn',
+  'play',
+  'practice',
+  'explore',
+  'poetry',
+  'stories',
+  'videos',
+  'shorts',
+  'daily',
+  'profile',
+  'kids',
+  'ai',
+  'blogger',
+  'admin',
+];
+
+function resolveScreenFromLocation(): ScreenType {
+  if (typeof window === 'undefined') return 'home';
+  try {
+    const url = new URL(window.location.href);
+    const paramScreen = (
+      url.searchParams.get('screen') ||
+      url.searchParams.get('page') ||
+      ''
+    )
+      .toLowerCase()
+      .trim();
+
+    if (paramScreen && VALID_SCREENS.includes(paramScreen as ScreenType)) {
+      return paramScreen as ScreenType;
+    }
+
+    const segments = url.pathname
+      .toLowerCase()
+      .split('/')
+      .filter(Boolean);
+
+    if (segments.length > 0) {
+      const firstSegment = segments[0];
+      if (firstSegment === 'kids') return 'kids';
+      if (VALID_SCREENS.includes(firstSegment as ScreenType)) {
+        return firstSegment as ScreenType;
+      }
+    }
+
+    const tabParam = (url.searchParams.get('tab') || '').toLowerCase().trim();
+    if (tabParam && VALID_SCREENS.includes(tabParam as ScreenType)) {
+      return tabParam as ScreenType;
+    }
+  } catch {}
+  return 'home';
+}
+
 export default function App() {
-  const [currentScreen, setCurrentScreen] = useState<ScreenType>('home');
-  const [isKidsMode, setIsKidsMode] = useState<boolean>(false);
+  const [currentScreen, setCurrentScreen] = useState<ScreenType>(() =>
+    resolveScreenFromLocation()
+  );
+  const [isKidsMode, setIsKidsMode] = useState<boolean>(
+    () => resolveScreenFromLocation() === 'kids'
+  );
   const [currentUser, setCurrentUser] = useState<User | null>(null);
   const [isAdminUnlocked, setIsAdminUnlocked] = useState<boolean>(false);
 
@@ -71,6 +133,17 @@ export default function App() {
     'poet-1': true,
     'story-1': true,
   });
+
+  // Sync browser Back/Forward navigation
+  useEffect(() => {
+    const handlePopState = () => {
+      const resolved = resolveScreenFromLocation();
+      setCurrentScreen(resolved);
+      setIsKidsMode(resolved === 'kids');
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
 
   // Subscribe to real Firebase Authentication
   useEffect(() => {
@@ -134,6 +207,15 @@ export default function App() {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, []);
 
+  const syncBrowserUrl = (screen: ScreenType) => {
+    try {
+      const targetUrl = screen === 'home' ? '/' : `/${screen}`;
+      if (window.location.pathname !== targetUrl) {
+        window.history.pushState(null, '', targetUrl);
+      }
+    } catch {}
+  };
+
   const handleNavigate = (screen: ScreenType) => {
     if (screen === 'kids') {
       setIsKidsMode(true);
@@ -141,6 +223,7 @@ export default function App() {
       setIsKidsMode(false);
     }
     setCurrentScreen(screen);
+    syncBrowserUrl(screen);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -148,9 +231,11 @@ export default function App() {
     if (!isKidsMode) {
       setIsKidsMode(true);
       setCurrentScreen('kids');
+      syncBrowserUrl('kids');
     } else {
       setIsKidsMode(false);
       setCurrentScreen('home');
+      syncBrowserUrl('home');
     }
   };
 
@@ -249,6 +334,8 @@ export default function App() {
             onSelectStory={(item) => setActiveReaderItem(item)}
             onFavorite={toggleFavorite}
             favorites={favorites}
+            isAdmin={isAdmin}
+            ownerEmail={currentUser?.email || undefined}
           />
         )}
 
@@ -366,13 +453,17 @@ export default function App() {
       {!isKidsMode && (
         <footer className="w-full bg-white border-t border-slate-200/90 mt-20 py-8 text-sm text-slate-600">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-5">
-            <div className="text-center md:text-left">
-              <p className="font-bold text-base text-slate-900">
-                Enter the World of Light & Laughter
-              </p>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1 font-medium">
-                Learn • Play • Practice &bull; Read • Listen • Explore
-              </p>
+            <div className="flex flex-col sm:flex-row items-center md:items-start gap-3.5 text-center md:text-left">
+              <BrandLogo size="md" showText={false} className="shrink-0" />
+              <div>
+                <p className="font-bold text-base text-slate-900">
+                  Enter the World of Light & Laughter
+                </p>
+                <p className="text-xs sm:text-sm text-slate-500 mt-1 font-medium">
+                  Learn • Play • Practice &bull; Read • Listen • Explore
+                </p>
+                <FooterSocialLinks className="mt-2.5" />
+              </div>
             </div>
 
             {/* Quick Screen Switcher for reviewing all screens */}
