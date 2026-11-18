@@ -9,9 +9,14 @@ import {
   Type,
   BookOpen,
   ExternalLink,
+  CheckCircle2,
+  Circle,
+  Sparkles,
+  Award,
 } from 'lucide-react';
 import { ContentItem } from '../../types';
 import { activityPointsService } from '../../services/activityPointsService';
+import { readingProgressService, ReadingProgressItem } from '../../services/readingProgressService';
 
 interface ReaderModalProps {
   item: ContentItem | null;
@@ -31,16 +36,44 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [activeTab, setActiveTab] = useState<'all' | 'urdu' | 'english'>('all');
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [savedProgress, setSavedProgress] = useState<ReadingProgressItem | null>(null);
+  const [readCount, setReadCount] = useState<number>(() => readingProgressService.getReadCount());
+  const [celebrateMessage, setCelebrateMessage] = useState<string | null>(null);
 
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const trackedItemsRef = useRef<Set<string>>(new Set());
+  const hasUserScrolledRef = useRef<boolean>(false);
+
+  // Subscribe to persistent reading progress updates
+  useEffect(() => {
+    const unsub = readingProgressService.subscribe((allItems) => {
+      setReadCount(Object.values(allItems).filter((entry) => entry.isRead).length);
+      if (item) {
+        setSavedProgress(allItems[item.id] || null);
+      } else {
+        setSavedProgress(null);
+      }
+    });
+    return () => unsub();
+  }, [item?.id]);
 
   // Reset scroll and progress when item or activeTab changes, and track activity
   useEffect(() => {
+    hasUserScrolledRef.current = false;
+    setCelebrateMessage(null);
+
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollTop = 0;
     }
-    setScrollProgress(0);
+
+    if (item) {
+      const existing = readingProgressService.getItemProgress(item.id);
+      setSavedProgress(existing);
+      setScrollProgress(existing?.isRead ? 100 : existing?.scrollProgress || 0);
+    } else {
+      setSavedProgress(null);
+      setScrollProgress(0);
+    }
 
     if (item && !trackedItemsRef.current.has(item.id)) {
       trackedItemsRef.current.add(item.id);
@@ -49,16 +82,18 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
         item.subcategory?.toLowerCase().includes('urdu') ||
         Boolean(item.contentBodyUrdu);
 
-      activityPointsService.trackActivity({
-        category: 'reading',
-        itemId: item.id,
-        title: item.title,
-        isUrduStory: isUrdu,
-        xpEarned: isUrdu ? 35 : 25,
-      }).catch(() => {});
+      activityPointsService
+        .trackActivity({
+          category: 'reading',
+          itemId: item.id,
+          title: item.title,
+          isUrduStory: isUrdu,
+          xpEarned: isUrdu ? 35 : 25,
+        })
+        .catch(() => {});
     }
 
-    // After render, check if the content already fits without scroll
+    // After render, check if the content already fits without scroll (visual progress only — do NOT auto-mark isRead on mount)
     const timer = setTimeout(() => {
       calculateProgress();
     }, 50);
@@ -67,7 +102,7 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
 
   const calculateProgress = () => {
     const el = scrollContainerRef.current;
-    if (!el) return;
+    if (!el || !item) return;
 
     const scrollTop = el.scrollTop;
     const scrollHeight = el.scrollHeight;
@@ -75,29 +110,64 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
     const maxScroll = scrollHeight - clientHeight;
 
     if (maxScroll <= 0) {
-      setScrollProgress(100);
+      setScrollProgress((prev) => Math.max(prev, 100));
     } else {
       const percentage = Math.min(100, Math.max(0, Math.round((scrollTop / maxScroll) * 100)));
-      setScrollProgress(percentage);
+      const savedMax = savedProgress?.scrollProgress || 0;
+      setScrollProgress(Math.max(percentage, savedMax));
     }
   };
 
   const handleScroll = (e: UIEvent<HTMLDivElement>) => {
+    if (!item) return;
+    hasUserScrolledRef.current = true;
     const target = e.currentTarget;
     const scrollTop = target.scrollTop;
     const scrollHeight = target.scrollHeight;
     const clientHeight = target.clientHeight;
     const maxScroll = scrollHeight - clientHeight;
 
-    if (maxScroll <= 0) {
+    const percentage =
+      maxScroll <= 0
+        ? 100
+        : Math.min(100, Math.max(0, Math.round((scrollTop / maxScroll) * 100)));
+
+    setScrollProgress((prev) => Math.max(prev, percentage));
+    readingProgressService.updateScrollProgress(item, percentage);
+
+    if (hasUserScrolledRef.current && percentage >= 95 && !readingProgressService.isItemRead(item.id)) {
+      readingProgressService.setReadStatus(item, true, percentage).then((res) => {
+        setCelebrateMessage(
+          res.xpAwarded > 0
+            ? `Great job! Marked as Read (+${res.xpAwarded} XP)`
+            : 'Marked as Read ✓'
+        );
+        setTimeout(() => setCelebrateMessage(null), 3500);
+      });
+    }
+  };
+
+  const handleToggleMarkAsRead = async () => {
+    if (!item) return;
+    const nextRead = !Boolean(savedProgress?.isRead);
+    const res = await readingProgressService.setReadStatus(item, nextRead, scrollProgress);
+    if (nextRead) {
       setScrollProgress(100);
+      setCelebrateMessage(
+        res.xpAwarded > 0
+          ? `Awesome reading! +${res.xpAwarded} XP earned`
+          : 'Completed · Marked as Read ✓'
+      );
+      setTimeout(() => setCelebrateMessage(null), 3500);
     } else {
-      const percentage = Math.min(100, Math.max(0, Math.round((scrollTop / maxScroll) * 100)));
-      setScrollProgress(percentage);
+      setCelebrateMessage(null);
     }
   };
 
   if (!item) return null;
+
+  const isRead = Boolean(savedProgress?.isRead);
+  const displayProgress = isRead ? 100 : Math.max(scrollProgress, savedProgress?.scrollProgress || 0);
 
   const handleCopy = () => {
     const textToCopy = `${item.title}\n\n${item.contentBodyUrdu ? item.contentBodyUrdu + '\n\n' : ''}${item.contentBody || ''}\n\n— Enter the World of Light & Laughter`;
@@ -154,14 +224,27 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            {/* Reading Progress Pill in Header */}
+            {/* Reading Progress / Completed Pill in Header */}
             <div
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200/90 text-xs font-bold text-slate-700 shadow-2xs"
-              title="Reading Progress"
+              className={`hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold shadow-2xs transition-colors ${
+                isRead
+                  ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
+                  : 'bg-white border-slate-200/90 text-slate-700'
+              }`}
+              title={isRead ? 'Completed Reading' : 'Reading Progress'}
             >
-              <BookOpen className="w-3.5 h-3.5 text-sky-600" />
-              <span className="font-mono text-sky-700">{scrollProgress}%</span>
-              <span className="text-slate-400 font-normal">read</span>
+              {isRead ? (
+                <>
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                  <span>✓ Read</span>
+                </>
+              ) : (
+                <>
+                  <BookOpen className="w-3.5 h-3.5 text-sky-600" />
+                  <span className="font-mono text-sky-700">{displayProgress}%</span>
+                  <span className="text-slate-400 font-normal">read</span>
+                </>
+              )}
             </div>
 
             {/* Audio Read Mockup */}
@@ -238,20 +321,45 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
           </div>
         </div>
 
-        {/* Dynamic Reading Progress Bar at the top of the content */}
+        {/* Dynamic Reading Progress Bar with milestone markers */}
         <div
           role="progressbar"
-          aria-valuenow={scrollProgress}
+          aria-valuenow={displayProgress}
           aria-valuemin={0}
           aria-valuemax={100}
           aria-label="Reading progress"
-          className="w-full h-1.5 bg-slate-100 relative overflow-hidden shrink-0"
+          className="w-full h-2 bg-slate-100 relative overflow-hidden shrink-0"
         >
           <div
-            className="h-full bg-gradient-to-r from-sky-500 via-sky-600 to-indigo-600 transition-[width] duration-150 ease-out"
-            style={{ width: `${scrollProgress}%` }}
+            className={`h-full transition-[width] duration-200 ease-out ${
+              isRead || displayProgress >= 95
+                ? 'bg-gradient-to-r from-emerald-400 via-emerald-500 to-teal-500'
+                : 'bg-gradient-to-r from-sky-500 via-sky-600 to-indigo-600'
+            }`}
+            style={{ width: `${displayProgress}%` }}
+          />
+          {/* Subtle 25%, 50%, 75% milestone markers */}
+          <span
+            aria-hidden="true"
+            className="absolute top-0 bottom-0 left-1/4 w-0.5 bg-white/70 pointer-events-none"
+          />
+          <span
+            aria-hidden="true"
+            className="absolute top-0 bottom-0 left-1/2 w-0.5 bg-white/70 pointer-events-none"
+          />
+          <span
+            aria-hidden="true"
+            className="absolute top-0 bottom-0 left-3/4 w-0.5 bg-white/70 pointer-events-none"
           />
         </div>
+
+        {/* Celebration Notice when item is completed */}
+        {celebrateMessage && (
+          <div className="px-6 py-2 bg-emerald-50 border-b border-emerald-200 text-emerald-800 text-xs font-extrabold flex items-center justify-center gap-2 animate-in fade-in duration-200">
+            <Sparkles className="w-4 h-4 text-emerald-600 shrink-0" />
+            <span>{celebrateMessage}</span>
+          </div>
+        )}
 
         {/* Scrollable Reader Content */}
         <div
@@ -368,24 +476,49 @@ export const ReaderModal: React.FC<ReaderModalProps> = ({
           )}
         </div>
 
-        {/* Footer info bar with reading completion indicator */}
-        <div className="px-6 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs sm:text-sm text-slate-600 font-medium">
-          <div className="flex items-center gap-2">
-            <span className="font-semibold text-slate-800">Reading Progress:</span>
-            <span className="font-mono font-bold text-sky-700 bg-sky-50 px-2 py-0.5 rounded-md border border-sky-200/80">
-              {scrollProgress}%
+        {/* Footer info bar with learning journey stats & interactive Mark as Read button */}
+        <div className="px-4 sm:px-6 py-3.5 bg-slate-50 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-slate-600 font-medium">
+          <div className="flex items-center gap-2.5 flex-wrap">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-50 border border-amber-200/80 text-amber-900 font-bold text-xs">
+              <Award className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+              <span>{readCount} Completed</span>
             </span>
-            {scrollProgress >= 95 ? (
-              <span className="text-emerald-700 font-bold flex items-center gap-1">
-                <Check className="w-3.5 h-3.5" /> Complete
+
+            <div className="flex items-center gap-1.5">
+              <span className="font-semibold text-slate-700 hidden sm:inline">Progress:</span>
+              <span
+                className={`font-mono font-bold px-2 py-0.5 rounded-md border text-xs ${
+                  isRead || displayProgress >= 95
+                    ? 'text-emerald-700 bg-emerald-50 border-emerald-200'
+                    : 'text-sky-700 bg-sky-50 border-sky-200/80'
+                }`}
+              >
+                {displayProgress}%
               </span>
-            ) : (
-              <span className="text-slate-400 hidden sm:inline">
-                Scroll to continue reading
-              </span>
-            )}
+            </div>
           </div>
-          <span className="text-slate-500 font-medium">Enter the World of Light</span>
+
+          <button
+            type="button"
+            onClick={handleToggleMarkAsRead}
+            className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold flex items-center gap-2 transition-all cursor-pointer shadow-2xs active:scale-95 ${
+              isRead
+                ? 'bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-600'
+                : 'bg-white hover:bg-sky-50 text-sky-800 border border-sky-300'
+            }`}
+          >
+            {isRead ? (
+              <>
+                <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
+                <span>Completed · Read ✓</span>
+              </>
+            ) : (
+              <>
+                <Circle className="w-4 h-4 text-sky-600 shrink-0" />
+                <span>Mark as Read</span>
+              </>
+            )}
+          </button>
         </div>
       </div>
     </div>

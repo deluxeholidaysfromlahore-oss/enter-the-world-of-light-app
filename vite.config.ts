@@ -15,7 +15,6 @@ export default defineConfig(() => {
         includeAssets: [
           'manifest.json',
           'favicon.ico',
-          'app-logo.png',
           'pwa-192x192.png',
           'pwa-512x512.png',
           'pwa-maskable-192x192.png',
@@ -26,10 +25,20 @@ export default defineConfig(() => {
           skipWaiting: true,
           clientsClaim: true,
           cleanupOutdatedCaches: true,
-          // Memory-safe precaching: core app shell JS/CSS/HTML + PWA icons from includeAssets (prevents Chrome OOM)
+          // Memory-safe precaching: core app shell JS/CSS/HTML + lightweight PWA icons
           globPatterns: ['**/*.{js,css,html,ico,woff2}'],
-          globIgnores: ['**/storage/**', '**/assets/aistudio/**', '**/*.mp4', '**/*.mp3', '**/*.wav', 'sw.js', 'workbox-*.js'],
-          maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
+          globIgnores: [
+            '**/storage/**',
+            '**/assets/aistudio/**',
+            '**/assets/images/**',
+            '**/app-logo.png',
+            '**/*.mp4',
+            '**/*.mp3',
+            '**/*.wav',
+            'sw.js',
+            'workbox-*.js',
+          ],
+          maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
           navigateFallback: '/index.html',
           navigateFallbackDenylist: [/^\/api\//, /^\/storage\//, /^\/assets\//, /^\/\.well-known\//, /^\/live$/, /^\/app-live$/, /^\/download-app$/],
           runtimeCaching: [
@@ -82,7 +91,7 @@ export default defineConfig(() => {
               options: {
                 cacheName: 'brand-assets-lite',
                 expiration: {
-                  maxEntries: 24,
+                  maxEntries: 16,
                   maxAgeSeconds: 60 * 60 * 24 * 7,
                 },
                 cacheableResponse: {
@@ -93,7 +102,7 @@ export default defineConfig(() => {
           ],
         },
         devOptions: {
-          enabled: true,
+          enabled: false,
           type: 'classic',
         },
       }),
@@ -127,7 +136,10 @@ export default defineConfig(() => {
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
-      watch: process.env.DISABLE_HMR === 'true' ? null : {},
+      watch:
+        process.env.DISABLE_HMR === 'true'
+          ? null
+          : { ignored: ['**/src/assets/**', '**/public/storage/**', '**/dev-dist/**', '**/dist/**'] },
     },
   };
 });

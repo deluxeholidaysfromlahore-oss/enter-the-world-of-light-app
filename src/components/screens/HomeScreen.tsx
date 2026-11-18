@@ -251,8 +251,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                         className="w-9 h-9 rounded-full overflow-hidden bg-white shadow-md ring-2 ring-amber-300/80 shrink-0 transition-transform hover:scale-105 cursor-pointer block"
                       >
                         <img
-                          src="/assets/aistudio/ChatGPT_Image_Sep_30__2026__07_30_56_PM_62b7c946.png"
+                          src="/pwa-192x192.png"
                           alt="Enter the World of Light & Laughter Logo"
+                          decoding="async"
                           className="w-full h-full object-cover rounded-full"
                         />
                       </a>
@@ -764,6 +765,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   <img
                     src={thumb}
                     alt={title}
+                    loading="lazy"
+                    decoding="async"
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
                   />
                 )}

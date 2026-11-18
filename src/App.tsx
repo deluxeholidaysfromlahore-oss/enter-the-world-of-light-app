@@ -3,43 +3,44 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { User } from 'firebase/auth';
 import { ScreenType, ContentItem } from './types';
 import { Header } from './components/common/Header';
 import { AppSubNav } from './components/common/AppSubNav';
 import { BottomNav } from './components/common/BottomNav';
-import { ReaderModal } from './components/common/ReaderModal';
-import { VideoPlayerModal } from './components/common/VideoPlayerModal';
-import { SearchModal } from './components/common/SearchModal';
-import { NotificationModal } from './components/common/NotificationModal';
-import { AuthModal } from './components/common/AuthModal';
 import { BrandLogo } from './components/common/BrandLogo';
-
-// Screens
-import { SplashScreen } from './components/screens/SplashScreen';
 import { HomeScreen } from './components/screens/HomeScreen';
-import { LearnScreen } from './components/screens/LearnScreen';
-import { PlayScreen } from './components/screens/PlayScreen';
-import { PracticeScreen } from './components/screens/PracticeScreen';
-import { ExploreScreen } from './components/screens/ExploreScreen';
-import { PoetryScreen } from './components/screens/PoetryScreen';
-import { StoriesScreen } from './components/screens/StoriesScreen';
-import { VideosScreen } from './components/screens/VideosScreen';
-import { ShortsScreen } from './components/screens/ShortsScreen';
-import { DailyScreen } from './components/screens/DailyScreen';
-import { ProfileScreen } from './components/screens/ProfileScreen';
-import { KidsModeScreen } from './components/screens/KidsModeScreen';
-import { AIAssistantScreen } from './components/screens/AIAssistantScreen';
-import { AdminPanelScreen } from './components/screens/AdminPanelScreen';
-import { BloggerChatScreen } from './components/chat/BloggerChatScreen';
-import { CacheCleanerModal } from './components/common/CacheCleanerModal';
-import { AdminLockGate } from './components/common/AdminLockGate';
 import { SEOHead } from './components/common/SEOHead';
 import { BlogPromotionHub } from './components/common/BlogPromotionHub';
 import { FooterSocialLinks } from './components/common/FooterSocialLinks';
 
-// Firebase services
+// Code-split secondary screens & heavy modals so initial boot only loads HomeScreen
+const SplashScreen = lazy(() => import('./components/screens/SplashScreen').then((m) => ({ default: m.SplashScreen })));
+const LearnScreen = lazy(() => import('./components/screens/LearnScreen').then((m) => ({ default: m.LearnScreen })));
+const PlayScreen = lazy(() => import('./components/screens/PlayScreen').then((m) => ({ default: m.PlayScreen })));
+const PracticeScreen = lazy(() => import('./components/screens/PracticeScreen').then((m) => ({ default: m.PracticeScreen })));
+const ExploreScreen = lazy(() => import('./components/screens/ExploreScreen').then((m) => ({ default: m.ExploreScreen })));
+const PoetryScreen = lazy(() => import('./components/screens/PoetryScreen').then((m) => ({ default: m.PoetryScreen })));
+const StoriesScreen = lazy(() => import('./components/screens/StoriesScreen').then((m) => ({ default: m.StoriesScreen })));
+const VideosScreen = lazy(() => import('./components/screens/VideosScreen').then((m) => ({ default: m.VideosScreen })));
+const ShortsScreen = lazy(() => import('./components/screens/ShortsScreen').then((m) => ({ default: m.ShortsScreen })));
+const DailyScreen = lazy(() => import('./components/screens/DailyScreen').then((m) => ({ default: m.DailyScreen })));
+const ProfileScreen = lazy(() => import('./components/screens/ProfileScreen').then((m) => ({ default: m.ProfileScreen })));
+const KidsModeScreen = lazy(() => import('./components/screens/KidsModeScreen').then((m) => ({ default: m.KidsModeScreen })));
+const AIAssistantScreen = lazy(() => import('./components/screens/AIAssistantScreen').then((m) => ({ default: m.AIAssistantScreen })));
+const AdminPanelScreen = lazy(() => import('./components/screens/AdminPanelScreen').then((m) => ({ default: m.AdminPanelScreen })));
+const BloggerChatScreen = lazy(() => import('./components/chat/BloggerChatScreen').then((m) => ({ default: m.BloggerChatScreen })));
+const AdminLockGate = lazy(() => import('./components/common/AdminLockGate').then((m) => ({ default: m.AdminLockGate })));
+const ReaderModal = lazy(() => import('./components/common/ReaderModal').then((m) => ({ default: m.ReaderModal })));
+const VideoPlayerModal = lazy(() => import('./components/common/VideoPlayerModal').then((m) => ({ default: m.VideoPlayerModal })));
+const SearchModal = lazy(() => import('./components/common/SearchModal').then((m) => ({ default: m.SearchModal })));
+const NotificationModal = lazy(() => import('./components/common/NotificationModal').then((m) => ({ default: m.NotificationModal })));
+const AuthModal = lazy(() => import('./components/common/AuthModal').then((m) => ({ default: m.AuthModal })));
+const CacheCleanerModal = lazy(() => import('./components/common/CacheCleanerModal').then((m) => ({ default: m.CacheCleanerModal })));
+const DailyWisdomToast = lazy(() => import('./components/common/DailyWisdomToast').then((m) => ({ default: m.DailyWisdomToast })));
+
+// Services
 import {
   subscribeToAuth,
   getFavorites,
@@ -47,6 +48,8 @@ import {
   removeFavorite,
   logWatchHistory,
 } from './services/firebase';
+import { dailyWisdomService, DailyWisdomSnapshot } from './services/dailyWisdomService';
+import { readingProgressService } from './services/readingProgressService';
 
 const VALID_SCREENS: ScreenType[] = [
   'splash',
@@ -128,11 +131,26 @@ export default function App() {
   const [isAuthOpen, setIsAuthOpen] = useState(false);
   const [isCacheCleanerOpen, setIsCacheCleanerOpen] = useState(false);
 
+  // Daily Wisdom first-visit state
+  const [wisdomSnap, setWisdomSnap] = useState<DailyWisdomSnapshot>(() =>
+    dailyWisdomService.getSnapshot()
+  );
+
   // Favorites state
   const [favorites, setFavorites] = useState<Record<string, boolean>>({
     'poet-1': true,
     'story-1': true,
   });
+
+  // Check for first visit of the calendar day & subscribe to Daily Wisdom updates
+  useEffect(() => {
+    const initialSnap = dailyWisdomService.checkAndTriggerFirstDailyVisit();
+    setWisdomSnap(initialSnap);
+    const unsubWisdom = dailyWisdomService.subscribe((snap) => {
+      setWisdomSnap(snap);
+    });
+    return () => unsubWisdom();
+  }, []);
 
   // Sync browser Back/Forward navigation
   useEffect(() => {
@@ -150,6 +168,7 @@ export default function App() {
     const unsubscribe = subscribeToAuth(async (user) => {
       setCurrentUser(user);
       if (user) {
+        readingProgressService.loadFromFirebase(user.uid).catch(() => {});
         try {
           const userFavs = await getFavorites(user.uid);
           if (userFavs && userFavs.length > 0) {
@@ -239,23 +258,32 @@ export default function App() {
     }
   };
 
+  const screenFallback = (
+    <div className="min-h-[50vh] flex flex-col items-center justify-center gap-3 text-slate-500">
+      <div className="w-9 h-9 rounded-full border-3 border-sky-200 border-t-sky-600 animate-spin" />
+      <p className="text-xs font-bold tracking-wide">Loading module...</p>
+    </div>
+  );
+
   // If user chooses Splash Screen preview
   if (currentScreen === 'splash') {
     return (
-      <>
+      <Suspense fallback={screenFallback}>
         <SplashScreen
           onGetStarted={() => setCurrentScreen('home')}
           onSignIn={() => setIsAuthOpen(true)}
         />
-        <AuthModal
-          isOpen={isAuthOpen}
-          onClose={() => setIsAuthOpen(false)}
-          onSuccess={() => {
-            setIsAuthOpen(false);
-            setCurrentScreen('home');
-          }}
-        />
-      </>
+        {isAuthOpen && (
+          <AuthModal
+            isOpen={isAuthOpen}
+            onClose={() => setIsAuthOpen(false)}
+            onSuccess={() => {
+              setIsAuthOpen(false);
+              setCurrentScreen('home');
+            }}
+          />
+        )}
+      </Suspense>
     );
   }
 
@@ -274,6 +302,7 @@ export default function App() {
           onOpenCacheCleaner={() => setIsCacheCleanerOpen(true)}
           isKidsMode={isKidsMode}
           onToggleKidsMode={handleToggleKidsMode}
+          unreadCount={1 + (wisdomSnap.unread ? 1 : 0)}
           user={currentUser}
           onOpenAuth={() => setIsAuthOpen(true)}
           isAdmin={isAdmin}
@@ -291,113 +320,115 @@ export default function App() {
 
       {/* Screen Router with responsive padding for mobile bottom nav */}
       <main className="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 pt-3 sm:pt-6 pb-28 lg:pb-12">
-        {currentScreen === 'home' && (
-          <HomeScreen
-            onNavigate={handleNavigate}
-            onSelectContent={(item) => setActiveReaderItem(item)}
-            onSelectPoetry={(item) => setActiveReaderItem(item)}
-            onSelectVideo={handleSelectVideo}
-            onToggleKidsMode={handleToggleKidsMode}
-          />
-        )}
-
-        {currentScreen === 'learn' && (
-          <LearnScreen
-            onSelectContent={(item) => setActiveReaderItem(item)}
-          />
-        )}
-
-        {currentScreen === 'play' && <PlayScreen />}
-
-        {currentScreen === 'practice' && <PracticeScreen />}
-
-        {currentScreen === 'explore' && (
-          <ExploreScreen
-            onNavigate={handleNavigate}
-            onSelectContent={(item) => setActiveReaderItem(item)}
-            onSelectPoetry={(item) => setActiveReaderItem(item)}
-            onFavorite={toggleFavorite}
-            favorites={favorites}
-          />
-        )}
-
-        {currentScreen === 'poetry' && (
-          <PoetryScreen
-            onSelectPoetry={(item) => setActiveReaderItem(item)}
-            onFavorite={toggleFavorite}
-            favorites={favorites}
-          />
-        )}
-
-        {currentScreen === 'stories' && (
-          <StoriesScreen
-            onSelectStory={(item) => setActiveReaderItem(item)}
-            onFavorite={toggleFavorite}
-            favorites={favorites}
-            isAdmin={isAdmin}
-            ownerEmail={currentUser?.email || undefined}
-          />
-        )}
-
-        {currentScreen === 'videos' && (
-          <VideosScreen
-            onSelectVideo={handleSelectVideo}
-          />
-        )}
-
-        {currentScreen === 'shorts' && <ShortsScreen />}
-
-        {currentScreen === 'daily' && <DailyScreen />}
-
-        {currentScreen === 'profile' && (
-          <ProfileScreen
-            onNavigate={handleNavigate}
-            user={currentUser}
-            onOpenAuth={() => setIsAuthOpen(true)}
-            favoritesCount={Object.values(favorites).filter(Boolean).length}
-          />
-        )}
-
-        {currentScreen === 'kids' && (
-          <KidsModeScreen
-            onExit={() => {
-              setIsKidsMode(false);
-              setCurrentScreen('home');
-            }}
-            onSelectStory={(item) => setActiveReaderItem(item)}
-            onSelectContent={(item) => setActiveReaderItem(item)}
-            currentUser={currentUser}
-            isAdmin={isAdmin}
-          />
-        )}
-
-        {currentScreen === 'ai' && (
-          <AIAssistantScreen isKidsMode={isKidsMode} onNavigate={handleNavigate} />
-        )}
-
-        {currentScreen === 'blogger' &&
-          (isAdmin ? (
-            <BloggerChatScreen onNavigate={handleNavigate} />
-          ) : (
-            <AdminLockGate
-              currentUser={currentUser}
-              onOpenAuth={() => setIsAuthOpen(true)}
-              onNavigateHome={() => handleNavigate('home')}
-              onAdminVerified={() => setIsAdminUnlocked(true)}
+        <Suspense fallback={screenFallback}>
+          {currentScreen === 'home' && (
+            <HomeScreen
+              onNavigate={handleNavigate}
+              onSelectContent={(item) => setActiveReaderItem(item)}
+              onSelectPoetry={(item) => setActiveReaderItem(item)}
+              onSelectVideo={handleSelectVideo}
+              onToggleKidsMode={handleToggleKidsMode}
             />
-          ))}
+          )}
 
-        {currentScreen === 'admin' &&
-          (isAdmin ? (
-            <AdminPanelScreen />
-          ) : (
-            <AdminLockGate
-              currentUser={currentUser}
-              onOpenAuth={() => setIsAuthOpen(true)}
-              onNavigateHome={() => handleNavigate('home')}
-              onAdminVerified={() => setIsAdminUnlocked(true)}
+          {currentScreen === 'learn' && (
+            <LearnScreen
+              onSelectContent={(item) => setActiveReaderItem(item)}
             />
-          ))}
+          )}
+
+          {currentScreen === 'play' && <PlayScreen />}
+
+          {currentScreen === 'practice' && <PracticeScreen />}
+
+          {currentScreen === 'explore' && (
+            <ExploreScreen
+              onNavigate={handleNavigate}
+              onSelectContent={(item) => setActiveReaderItem(item)}
+              onSelectPoetry={(item) => setActiveReaderItem(item)}
+              onFavorite={toggleFavorite}
+              favorites={favorites}
+            />
+          )}
+
+          {currentScreen === 'poetry' && (
+            <PoetryScreen
+              onSelectPoetry={(item) => setActiveReaderItem(item)}
+              onFavorite={toggleFavorite}
+              favorites={favorites}
+            />
+          )}
+
+          {currentScreen === 'stories' && (
+            <StoriesScreen
+              onSelectStory={(item) => setActiveReaderItem(item)}
+              onFavorite={toggleFavorite}
+              favorites={favorites}
+              isAdmin={isAdmin}
+              ownerEmail={currentUser?.email || undefined}
+            />
+          )}
+
+          {currentScreen === 'videos' && (
+            <VideosScreen
+              onSelectVideo={handleSelectVideo}
+            />
+          )}
+
+          {currentScreen === 'shorts' && <ShortsScreen />}
+
+          {currentScreen === 'daily' && <DailyScreen />}
+
+          {currentScreen === 'profile' && (
+            <ProfileScreen
+              onNavigate={handleNavigate}
+              user={currentUser}
+              onOpenAuth={() => setIsAuthOpen(true)}
+              favoritesCount={Object.values(favorites).filter(Boolean).length}
+            />
+          )}
+
+          {currentScreen === 'kids' && (
+            <KidsModeScreen
+              onExit={() => {
+                setIsKidsMode(false);
+                setCurrentScreen('home');
+              }}
+              onSelectStory={(item) => setActiveReaderItem(item)}
+              onSelectContent={(item) => setActiveReaderItem(item)}
+              currentUser={currentUser}
+              isAdmin={isAdmin}
+            />
+          )}
+
+          {currentScreen === 'ai' && (
+            <AIAssistantScreen isKidsMode={isKidsMode} onNavigate={handleNavigate} />
+          )}
+
+          {currentScreen === 'blogger' &&
+            (isAdmin ? (
+              <BloggerChatScreen onNavigate={handleNavigate} />
+            ) : (
+              <AdminLockGate
+                currentUser={currentUser}
+                onOpenAuth={() => setIsAuthOpen(true)}
+                onNavigateHome={() => handleNavigate('home')}
+                onAdminVerified={() => setIsAdminUnlocked(true)}
+              />
+            ))}
+
+          {currentScreen === 'admin' &&
+            (isAdmin ? (
+              <AdminPanelScreen />
+            ) : (
+              <AdminLockGate
+                currentUser={currentUser}
+                onOpenAuth={() => setIsAuthOpen(true)}
+                onNavigateHome={() => handleNavigate('home')}
+                onAdminVerified={() => setIsAdminUnlocked(true)}
+              />
+            ))}
+        </Suspense>
       </main>
 
       {/* Mobile Fixed Bottom Navigation (Tabs neche ajate hai) */}
@@ -409,42 +440,66 @@ export default function App() {
         />
       )}
 
-      {/* Global Modals & Drawers */}
-      <ReaderModal
-        item={activeReaderItem}
-        onClose={() => setActiveReaderItem(null)}
-        onFavorite={toggleFavorite}
-        isFavorited={activeReaderItem ? !!favorites[activeReaderItem.id] : false}
-      />
+      {/* Global Modals & Drawers (Lazy-mounted only when opened) */}
+      <Suspense fallback={null}>
+        {activeReaderItem && (
+          <ReaderModal
+            item={activeReaderItem}
+            onClose={() => setActiveReaderItem(null)}
+            onFavorite={toggleFavorite}
+            isFavorited={!!favorites[activeReaderItem.id]}
+          />
+        )}
 
-      <VideoPlayerModal
-        item={activeVideoItem}
-        onClose={() => setActiveVideoItem(null)}
-      />
+        {activeVideoItem && (
+          <VideoPlayerModal
+            item={activeVideoItem}
+            onClose={() => setActiveVideoItem(null)}
+          />
+        )}
 
-      <SearchModal
-        isOpen={isSearchOpen}
-        onClose={() => setIsSearchOpen(false)}
-        onSelectContent={(item) => setActiveReaderItem(item)}
-        onNavigate={handleNavigate}
-      />
+        {isSearchOpen && (
+          <SearchModal
+            isOpen={isSearchOpen}
+            onClose={() => setIsSearchOpen(false)}
+            onSelectContent={(item) => setActiveReaderItem(item)}
+            onNavigate={handleNavigate}
+          />
+        )}
 
-      <NotificationModal
-        isOpen={isNotificationsOpen}
-        onClose={() => setIsNotificationsOpen(false)}
-        onNavigateToDaily={() => handleNavigate('daily')}
-      />
+        {isNotificationsOpen && (
+          <NotificationModal
+            isOpen={isNotificationsOpen}
+            onClose={() => setIsNotificationsOpen(false)}
+            onNavigateToDaily={() => handleNavigate('daily')}
+          />
+        )}
 
-      <AuthModal
-        isOpen={isAuthOpen}
-        onClose={() => setIsAuthOpen(false)}
-        onSuccess={() => setIsAuthOpen(false)}
-      />
+        {isAuthOpen && (
+          <AuthModal
+            isOpen={isAuthOpen}
+            onClose={() => setIsAuthOpen(false)}
+            onSuccess={() => setIsAuthOpen(false)}
+          />
+        )}
 
-      <CacheCleanerModal
-        isOpen={isCacheCleanerOpen}
-        onClose={() => setIsCacheCleanerOpen(false)}
-      />
+        {isCacheCleanerOpen && (
+          <CacheCleanerModal
+            isOpen={isCacheCleanerOpen}
+            onClose={() => setIsCacheCleanerOpen(false)}
+          />
+        )}
+
+        {!isKidsMode && wisdomSnap.shouldShowBanner && (
+          <DailyWisdomToast
+            snapshot={wisdomSnap}
+            onNavigateToDaily={() => {
+              dailyWisdomService.markAsRead();
+              handleNavigate('daily');
+            }}
+          />
+        )}
+      </Suspense>
 
       {/* Official Blogger Network & SEO Promotion Hub */}
       {!isKidsMode && <BlogPromotionHub />}

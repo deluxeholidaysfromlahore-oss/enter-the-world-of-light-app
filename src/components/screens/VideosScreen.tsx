@@ -324,6 +324,8 @@ export const VideosScreen: React.FC<VideosScreenProps> = ({ onSelectVideo }) => 
                     <img
                       src={currentShort.imageUrl || currentShort.thumbnailUrl}
                       alt={currentShort.title}
+                      loading="lazy"
+                      decoding="async"
                       className="absolute inset-0 w-full h-full object-cover opacity-70 z-0"
                     />
                   )

@@ -1,6 +1,6 @@
 import React from 'react';
 
-export const APP_LOGO_URL = '/app-logo.png';
+export const APP_LOGO_URL = '/pwa-192x192.png';
 export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@EntertheWorldofLight';
 
 interface BrandLogoProps {
@@ -58,8 +58,9 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         }`}
       >
         <img
-          src={APP_LOGO_URL}
+          src={size === 'splash' ? '/pwa-512x512.png' : APP_LOGO_URL}
           alt="Enter the World of Light & Laughter Logo"
+          decoding="async"
           className="w-full h-full object-cover rounded-full"
         />
       </a>

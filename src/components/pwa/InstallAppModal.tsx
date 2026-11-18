@@ -23,7 +23,7 @@ import {
 } from '../../services/pwaAutoSync';
 
 const DEFAULT_SHARED_APP_URL = 'https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app';
-const OFFICIAL_LOGO = '/app-logo.png';
+const OFFICIAL_LOGO = '/pwa-192x192.png';
 
 function getActiveAppBaseUrl(): string {
   if (typeof window !== 'undefined') {
@@ -171,6 +171,7 @@ export const InstallAppModal: React.FC<InstallAppModalProps> = ({ isOpen, onClos
             <img
               src={OFFICIAL_LOGO}
               alt="Enter the World of Light & Laughter"
+              decoding="async"
               className="w-14 h-14 rounded-2xl object-cover shadow-md ring-2 ring-amber-300 shrink-0"
             />
             <div>

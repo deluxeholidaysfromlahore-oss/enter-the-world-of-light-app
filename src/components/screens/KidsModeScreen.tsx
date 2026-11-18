@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
 import {
   Star,
   LogOut,
@@ -34,27 +34,27 @@ import { kidsAudio, KIDS_SUPPORTED_LANGUAGES, KidsVoiceLang } from '../../servic
 import { kidsStorage } from '../../services/kidsStorage';
 import { KidsThemeProvider, useKidsTheme } from '../../services/kidsTheme';
 
-// Subcomponents
-import { KidsLearnSection } from '../kids/KidsLearnSection';
-import { KidsGameShell } from '../kids/KidsGameShell';
-import { KidsThinkShell } from '../kids/KidsThinkShell';
-import { KidsTracingCanvas } from '../kids/KidsTracingCanvas';
-import { KidsStoryReader } from '../kids/KidsStoryReader';
-import { KidsCreateCanvas } from '../kids/KidsCreateCanvas';
-import { SunnyKidsMode } from '../kids/SunnyKidsMode';
-import { KidsGrowSection } from '../kids/KidsGrowSection';
-import { KidsMusicSection } from '../kids/KidsMusicSection';
-import { KidsMyWorldSection } from '../kids/KidsMyWorldSection';
-import { KidsParentArea } from '../kids/KidsParentArea';
-import { KidsParentGate } from '../kids/KidsParentGate';
+// Subcomponents (lazy-loaded per active tab/modal to keep browser RAM minimal)
+const KidsLearnSection = lazy(() => import('../kids/KidsLearnSection').then((m) => ({ default: m.KidsLearnSection })));
+const KidsGameShell = lazy(() => import('../kids/KidsGameShell').then((m) => ({ default: m.KidsGameShell })));
+const KidsThinkShell = lazy(() => import('../kids/KidsThinkShell').then((m) => ({ default: m.KidsThinkShell })));
+const KidsTracingCanvas = lazy(() => import('../kids/KidsTracingCanvas').then((m) => ({ default: m.KidsTracingCanvas })));
+const KidsStoryReader = lazy(() => import('../kids/KidsStoryReader').then((m) => ({ default: m.KidsStoryReader })));
+const KidsCreateCanvas = lazy(() => import('../kids/KidsCreateCanvas').then((m) => ({ default: m.KidsCreateCanvas })));
+const SunnyKidsMode = lazy(() => import('../kids/SunnyKidsMode').then((m) => ({ default: m.SunnyKidsMode })));
+const KidsGrowSection = lazy(() => import('../kids/KidsGrowSection').then((m) => ({ default: m.KidsGrowSection })));
+const KidsMusicSection = lazy(() => import('../kids/KidsMusicSection').then((m) => ({ default: m.KidsMusicSection })));
+const KidsMyWorldSection = lazy(() => import('../kids/KidsMyWorldSection').then((m) => ({ default: m.KidsMyWorldSection })));
+const KidsParentArea = lazy(() => import('../kids/KidsParentArea').then((m) => ({ default: m.KidsParentArea })));
+const KidsParentGate = lazy(() => import('../kids/KidsParentGate').then((m) => ({ default: m.KidsParentGate })));
 import { KidsDailyQuest } from '../kids/KidsDailyQuest';
-import { KidsNotificationsModal } from '../kids/KidsNotificationsModal';
-import { KidsSearchModal } from '../kids/KidsSearchModal';
-import { KidsLanguageModal } from '../kids/KidsLanguageModal';
+const KidsNotificationsModal = lazy(() => import('../kids/KidsNotificationsModal').then((m) => ({ default: m.KidsNotificationsModal })));
+const KidsSearchModal = lazy(() => import('../kids/KidsSearchModal').then((m) => ({ default: m.KidsSearchModal })));
+const KidsLanguageModal = lazy(() => import('../kids/KidsLanguageModal').then((m) => ({ default: m.KidsLanguageModal })));
 import { KidsAudioButton } from '../kids/KidsAudioButton';
 import { FooterSocialLinks } from '../common/FooterSocialLinks';
 import { User as FirebaseUser } from 'firebase/auth';
-import { KidsVideoLessonsSection } from '../kids/KidsVideoLessonsSection';
+const KidsVideoLessonsSection = lazy(() => import('../kids/KidsVideoLessonsSection').then((m) => ({ default: m.KidsVideoLessonsSection })));
 
 interface KidsModeScreenProps {
   onExit: () => void;
@@ -361,8 +361,9 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
             className="w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden shadow-md ring-2 ring-amber-300/90 bg-white shrink-0 transition-transform hover:scale-105 cursor-pointer block"
           >
             <img
-              src="/assets/aistudio/ChatGPT_Image_Sep_30__2026__07_30_56_PM_62b7c946.png"
+              src="/pwa-192x192.png"
               alt="Enter the World of Light & Laughter Logo"
+              decoding="async"
               className="w-full h-full object-cover rounded-full"
             />
           </a>
@@ -610,6 +611,14 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
 
       {/* 4. DYNAMIC CONTENT CANVAS */}
       <main className="space-y-6 pb-28 sm:pb-8">
+        <Suspense
+          fallback={
+            <div className="min-h-[40vh] flex flex-col items-center justify-center gap-2 text-slate-600">
+              <div className="w-8 h-8 rounded-full border-3 border-amber-200 border-t-amber-500 animate-spin" />
+              <p className="text-xs font-bold">Loading Kids Activity...</p>
+            </div>
+          }
+        >
         {/* Story Reader Fullscreen View */}
         {activeStory ? (
           <KidsStoryReader
@@ -861,6 +870,7 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
             )}
           </>
         )}
+        </Suspense>
       </main>
 
       {/* Kids Mode Official Footer with Social Media Links */}
@@ -883,54 +893,61 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
         </div>
       </footer>
 
-      {/* Parental Gate Modal */}
-      <KidsParentGate
-        isOpen={isParentGateOpen}
-        onSuccess={handleGateSuccess}
-        onClose={() => {
-          setIsParentGateOpen(false);
-          setPendingGateAction(null);
-        }}
-      />
+      {/* Modals (Lazy-mounted only when open) */}
+      <Suspense fallback={null}>
+        {isParentGateOpen && (
+          <KidsParentGate
+            isOpen={isParentGateOpen}
+            onSuccess={handleGateSuccess}
+            onClose={() => {
+              setIsParentGateOpen(false);
+              setPendingGateAction(null);
+            }}
+          />
+        )}
 
-      {/* Kids Announcements Modal */}
-      <KidsNotificationsModal
-        isOpen={isNotificationsOpen}
-        onClose={() => setIsNotificationsOpen(false)}
-        notifications={notifications}
-        onMarkAsRead={(id) => {
-          const updated = kidsStorage.markNotificationAsRead(id);
-          setNotifications(updated);
-        }}
-        onMarkAllAsRead={() => {
-          const updated = kidsStorage.markAllNotificationsAsRead();
-          setNotifications(updated);
-        }}
-        onClear={(id) => {
-          const updated = kidsStorage.clearNotification(id);
-          setNotifications(updated);
-        }}
-        onSelectAction={(notif) => {
-          setIsNotificationsOpen(false);
-          if (notif.type === 'story') setActiveSection('stories');
-          else if (notif.type === 'quest') setActiveSection('learn');
-          else if (notif.type === 'practice') setActiveSection('practice');
-        }}
-      />
+        {isNotificationsOpen && (
+          <KidsNotificationsModal
+            isOpen={isNotificationsOpen}
+            onClose={() => setIsNotificationsOpen(false)}
+            notifications={notifications}
+            onMarkAsRead={(id) => {
+              const updated = kidsStorage.markNotificationAsRead(id);
+              setNotifications(updated);
+            }}
+            onMarkAllAsRead={() => {
+              const updated = kidsStorage.markAllNotificationsAsRead();
+              setNotifications(updated);
+            }}
+            onClear={(id) => {
+              const updated = kidsStorage.clearNotification(id);
+              setNotifications(updated);
+            }}
+            onSelectAction={(notif) => {
+              setIsNotificationsOpen(false);
+              if (notif.type === 'story') setActiveSection('stories');
+              else if (notif.type === 'quest') setActiveSection('learn');
+              else if (notif.type === 'practice') setActiveSection('practice');
+            }}
+          />
+        )}
 
-      {/* Internal Safe Search Modal */}
-      <KidsSearchModal
-        isOpen={isSearchOpen}
-        onClose={() => setIsSearchOpen(false)}
-        onSelectItem={handleOpenFromSearch}
-      />
+        {isSearchOpen && (
+          <KidsSearchModal
+            isOpen={isSearchOpen}
+            onClose={() => setIsSearchOpen(false)}
+            onSelectItem={handleOpenFromSearch}
+          />
+        )}
 
-      {/* Multilingual Voice Language Selector Modal */}
-      <KidsLanguageModal
-        isOpen={isLanguageModalOpen}
-        onClose={() => setIsLanguageModalOpen(false)}
-        onLanguageChanged={(newLang) => setVoiceLang(newLang)}
-      />
+        {isLanguageModalOpen && (
+          <KidsLanguageModal
+            isOpen={isLanguageModalOpen}
+            onClose={() => setIsLanguageModalOpen(false)}
+            onLanguageChanged={(newLang) => setVoiceLang(newLang)}
+          />
+        )}
+      </Suspense>
 
       {/* Screen Time Expiration Gentle Rest Break Overlay */}
       {isTimeExpired && (

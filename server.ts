@@ -2115,7 +2115,16 @@ function getLatestMtimeInDir(dirPath: string, depth = 0): number {
   try {
     const entries = fs.readdirSync(dirPath, { withFileTypes: true });
     for (const entry of entries) {
-      if (entry.name === "node_modules" || entry.name === ".git") continue;
+      if (
+        entry.name === "node_modules" ||
+        entry.name === ".git" ||
+        entry.name === "assets" ||
+        entry.name === "storage" ||
+        entry.name === "dist" ||
+        entry.name === "dev-dist"
+      ) {
+        continue;
+      }
       const fullPath = path.join(dirPath, entry.name);
       if (entry.isDirectory()) {
         const subLatest = getLatestMtimeInDir(fullPath, depth + 1);
@@ -2129,43 +2138,54 @@ function getLatestMtimeInDir(dirPath: string, depth = 0): number {
   return latest;
 }
 
+let cachedFsSig: { hashInput: string; contentHash: string } | null = null;
+let cachedFsSigAt = 0;
+
 function computeLiveVersionPayload(req: express.Request) {
   const baseUrl = resolveRequestBaseUrl(req);
   const registry = getAppTabsRegistry();
   const linkedContext = getLinkedContext();
   const releaseState = getAppReleaseState();
 
-  const manifestPath = path.resolve(process.cwd(), "public/manifest.json");
-  const distIndexPath = path.resolve(process.cwd(), "dist/index.html");
-  const distSwPath = path.resolve(process.cwd(), "dist/sw.js");
-  const indexPath = path.resolve(process.cwd(), "index.html");
+  const now = Date.now();
+  let contentHash: string;
+  if (cachedFsSig && now - cachedFsSigAt < 30_000) {
+    contentHash = cachedFsSig.contentHash;
+  } else {
+    const manifestPath = path.resolve(process.cwd(), "public/manifest.json");
+    const distIndexPath = path.resolve(process.cwd(), "dist/index.html");
+    const distSwPath = path.resolve(process.cwd(), "dist/sw.js");
+    const indexPath = path.resolve(process.cwd(), "index.html");
 
-  let manifestRaw = "";
-  let distBundleSig = "";
-  let rootIndexRaw = "";
-  try {
-    if (fs.existsSync(manifestPath)) manifestRaw = fs.readFileSync(manifestPath, "utf-8");
-    if (fs.existsSync(distIndexPath)) distBundleSig += fs.readFileSync(distIndexPath, "utf-8").slice(0, 4096);
-    if (fs.existsSync(distSwPath)) distBundleSig += fs.readFileSync(distSwPath, "utf-8").slice(0, 4096);
-    if (fs.existsSync(indexPath)) rootIndexRaw = fs.readFileSync(indexPath, "utf-8");
-  } catch {}
+    let manifestRaw = "";
+    let distBundleSig = "";
+    let rootIndexRaw = "";
+    try {
+      if (fs.existsSync(manifestPath)) manifestRaw = fs.readFileSync(manifestPath, "utf-8");
+      if (fs.existsSync(distIndexPath)) distBundleSig += fs.readFileSync(distIndexPath, "utf-8").slice(0, 4096);
+      if (fs.existsSync(distSwPath)) distBundleSig += fs.readFileSync(distSwPath, "utf-8").slice(0, 4096);
+      if (fs.existsSync(indexPath)) rootIndexRaw = fs.readFileSync(indexPath, "utf-8");
+    } catch {}
 
-  const srcLatestMtime = Math.floor(getLatestMtimeInDir(path.resolve(process.cwd(), "src")));
-  const hashInput = JSON.stringify({
-    version: releaseState.version,
-    releaseNumber: releaseState.releaseNumber,
-    releaseUpdatedAt: releaseState.updatedAt,
-    lastScannedAt: registry?.lastScannedAt || "",
-    mainTabs: registry?.mainTabs?.length || 16,
-    kidsSubTabs: registry?.kidsSubTabs?.length || 12,
-    linkedLastUpdated: linkedContext?.lastUpdated || "",
-    activeTopic: linkedContext?.activeTopic || "",
-    manifestRaw,
-    distBundleSig,
-    rootIndexRaw,
-    srcLatestMtime,
-  });
-  const contentHash = crypto.createHash("sha256").update(hashInput).digest("hex").slice(0, 12);
+    const srcLatestMtime = Math.floor(getLatestMtimeInDir(path.resolve(process.cwd(), "src")));
+    const hashInput = JSON.stringify({
+      version: releaseState.version,
+      releaseNumber: releaseState.releaseNumber,
+      releaseUpdatedAt: releaseState.updatedAt,
+      lastScannedAt: registry?.lastScannedAt || "",
+      mainTabs: registry?.mainTabs?.length || 16,
+      kidsSubTabs: registry?.kidsSubTabs?.length || 12,
+      linkedLastUpdated: linkedContext?.lastUpdated || "",
+      activeTopic: linkedContext?.activeTopic || "",
+      manifestRaw,
+      distBundleSig,
+      rootIndexRaw,
+      srcLatestMtime,
+    });
+    contentHash = crypto.createHash("sha256").update(hashInput).digest("hex").slice(0, 12);
+    cachedFsSig = { hashInput, contentHash };
+    cachedFsSigAt = now;
+  }
   const buildSignature = `${releaseState.version}-r${releaseState.releaseNumber}-${contentHash}`;
 
   return {

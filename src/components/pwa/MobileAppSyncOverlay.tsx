@@ -1,8 +1,11 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, lazy, Suspense } from 'react';
 import { RefreshCw, X } from 'lucide-react';
 import { PWAInstallButton } from './PWAInstallButton';
-import { InstallAppModal } from './InstallAppModal';
 import { OfflineIndicator } from './OfflineIndicator';
+
+const InstallAppModal = lazy(() =>
+  import('./InstallAppModal').then((m) => ({ default: m.InstallAppModal }))
+);
 import { usePWAInstall } from '../../hooks/usePWAInstall';
 import {
   initPWAAutoSync,
@@ -87,10 +90,14 @@ export const MobileAppSyncOverlay: React.FC = () => {
       )}
 
       {/* Auto-opened Download Modal when arriving via /download-app or ?install=app */}
-      <InstallAppModal
-        isOpen={isAutoModalOpen}
-        onClose={() => setIsAutoModalOpen(false)}
-      />
+      {isAutoModalOpen && (
+        <Suspense fallback={null}>
+          <InstallAppModal
+            isOpen={isAutoModalOpen}
+            onClose={() => setIsAutoModalOpen(false)}
+          />
+        </Suspense>
+      )}
     </>
   );
 };

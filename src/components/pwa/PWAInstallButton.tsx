@@ -1,7 +1,10 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Download, Smartphone } from 'lucide-react';
 import { usePWAInstall } from '../../hooks/usePWAInstall';
-import { InstallAppModal } from './InstallAppModal';
+
+const InstallAppModal = lazy(() =>
+  import('./InstallAppModal').then((m) => ({ default: m.InstallAppModal }))
+);
 
 interface PWAInstallButtonProps {
   className?: string;
@@ -37,6 +40,12 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
     setIsModalOpen(true);
   };
 
+  const modalPortal = isModalOpen ? (
+    <Suspense fallback={null}>
+      <InstallAppModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+    </Suspense>
+  ) : null;
+
   if (variant === 'menu') {
     return (
       <>
@@ -51,7 +60,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
           <span className="text-[10px] bg-white/20 px-2 py-0.5 rounded-full">Install</span>
         </button>
 
-        <InstallAppModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+        {modalPortal}
       </>
     );
   }
@@ -70,7 +79,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
           <span className="sm:hidden text-[11px] font-black">Get App</span>
         </button>
 
-        <InstallAppModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+        {modalPortal}
       </>
     );
   }
@@ -92,7 +101,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
         <span>{buttonLabel}</span>
       </button>
 
-      <InstallAppModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      {modalPortal}
     </>
   );
 };

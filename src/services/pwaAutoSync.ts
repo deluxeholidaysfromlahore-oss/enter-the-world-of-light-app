@@ -61,14 +61,44 @@ let updateSWFn: ((reloadPage?: boolean) => Promise<void>) | null = null;
 let swUpdateTimer: number | null = null;
 const stateListeners = new Set<(state: PWASyncState) => void>();
 
+function isEmbeddedIframe(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    return window.self !== window.top;
+  } catch {
+    return true;
+  }
+}
+
 function notifyListeners() {
   const snapshot = { ...syncState };
   stateListeners.forEach((cb) => cb(snapshot));
 }
 
 /**
+ * Unregisters stale dev Service Workers (e.g. /dev-sw.js) so Chrome never holds
+ * unbundled Vite ESM modules + inline sourcemaps in Service Worker CacheStorage / RAM.
+ */
+async function cleanupDevServiceWorkers(): Promise<void> {
+  if (typeof window === 'undefined' || !('serviceWorker' in navigator)) return;
+  try {
+    const registrations = await navigator.serviceWorker.getRegistrations();
+    await Promise.all(
+      registrations.map(async (reg) => {
+        const scriptUrl = reg.active?.scriptURL || reg.installing?.scriptURL || reg.waiting?.scriptURL || '';
+        if (import.meta.env.DEV || scriptUrl.includes('dev-sw.js')) {
+          await reg.unregister().catch(() => {});
+        }
+      })
+    );
+  } catch {
+    // Non-fatal
+  }
+}
+
+/**
  * Memory-safe CacheStorage pruning to avoid Chrome "Aw, Snap! Out of Memory" crashes.
- * Preserves active Workbox precaches and capped runtime caches while removing stale caches.
+ * Preserves active Workbox precaches and capped runtime caches in production while removing stale caches.
  */
 export async function pruneStaleRuntimeCaches(clearMetadataCache = false): Promise<number> {
   if (typeof window === 'undefined' || !('caches' in window)) return 0;
@@ -76,6 +106,11 @@ export async function pruneStaleRuntimeCaches(clearMetadataCache = false): Promi
   try {
     const names = await caches.keys();
     for (const name of names) {
+      if (import.meta.env.DEV) {
+        await caches.delete(name);
+        deleted++;
+        continue;
+      }
       const isWorkboxCore = name.startsWith('workbox-precache');
       const isAllowedRuntime = ALLOWED_RUNTIME_CACHES.has(name);
       if ((!isWorkboxCore && !isAllowedRuntime) || (clearMetadataCache && name === 'app-sync-metadata')) {
@@ -89,11 +124,18 @@ export async function pruneStaleRuntimeCaches(clearMetadataCache = false): Promi
   return deleted;
 }
 
-function triggerSafeReload() {
+function triggerSafeReload(manual = false) {
   if (typeof window === 'undefined') return;
+  // Never force-reload automatically inside Vite dev server or embedded AI Studio iframe
+  // to prevent Chrome renderer OOM loops when switching between Code / Assistant / Preview.
+  if (!manual && (import.meta.env.DEV || isEmbeddedIframe())) {
+    syncState = { ...syncState, isUpdating: false };
+    notifyListeners();
+    return;
+  }
   try {
     const last = Number(sessionStorage.getItem(RELOAD_GUARD_KEY) || '0');
-    if (Date.now() - last < 12_000) {
+    if (Date.now() - last < 30_000) {
       syncState = { ...syncState, isUpdating: false, updateAvailable: false };
       notifyListeners();
       return;
@@ -105,12 +147,12 @@ function triggerSafeReload() {
 
 /**
  * Fetches /api/app/version and /api/app/tabs-registry from backend.
- * Detects updates across app builds, backend releases, & Chats 00-16 and auto-updates seamlessly.
+ * Detects updates across app builds, backend releases, & Chats 00-16.
  */
 export async function checkForAppUpdateNow(force = false): Promise<PWASyncState> {
   if (typeof window === 'undefined') return syncState;
   const now = Date.now();
-  if (!force && now - lastCheckTimestamp < 15_000) {
+  if (!force && now - lastCheckTimestamp < 120_000) {
     return syncState;
   }
   lastCheckTimestamp = now;
@@ -133,57 +175,63 @@ export async function checkForAppUpdateNow(force = false): Promise<PWASyncState>
         versionInfo: data,
       };
 
-      // Sync lightweight tabs registry snapshot for instant standalone offline routing metadata
-      try {
-        const regRes = await fetch(`/api/app/tabs-registry?_t=${now}`, { cache: 'no-store' });
-        if (regRes.ok) {
-          const regJson = await regRes.json();
-          if (regJson?.registry) {
-            localStorage.setItem(
-              TABS_REGISTRY_CACHE_KEY,
-              JSON.stringify({
-                lastScannedAt: regJson.registry.lastScannedAt,
-                mainTabsCount: regJson.registry.mainTabs?.length || 16,
-                kidsSubTabsCount: regJson.registry.kidsSubTabs?.length || 12,
-              })
-            );
+      // Sync lightweight tabs registry snapshot only when forced or missing
+      if (force || !localStorage.getItem(TABS_REGISTRY_CACHE_KEY)) {
+        try {
+          const regRes = await fetch(`/api/app/tabs-registry?_t=${now}`, { cache: 'no-store' });
+          if (regRes.ok) {
+            const regJson = await regRes.json();
+            if (regJson?.registry) {
+              localStorage.setItem(
+                TABS_REGISTRY_CACHE_KEY,
+                JSON.stringify({
+                  lastScannedAt: regJson.registry.lastScannedAt,
+                  mainTabsCount: regJson.registry.mainTabs?.length || 16,
+                  kidsSubTabsCount: regJson.registry.kidsSubTabs?.length || 12,
+                })
+              );
+            }
           }
+        } catch {
+          // Non-fatal in offline mode
         }
-      } catch {
-        // Non-fatal in offline mode
       }
 
       if (!prevSignature) {
         localStorage.setItem(SYNC_SIGNATURE_KEY, newSignature);
       } else if (prevSignature !== newSignature) {
         localStorage.setItem(SYNC_SIGNATURE_KEY, newSignature);
-        syncState = {
-          ...syncState,
-          updateAvailable: true,
-          isUpdating: true,
-          updateReason: data.lastUpdateNote || 'New app update detected — syncing automatically',
-        };
-        notifyListeners();
+        // In dev mode, just update the signature quietly without triggering reload loops
+        if (!import.meta.env.DEV) {
+          syncState = {
+            ...syncState,
+            updateAvailable: true,
+            isUpdating: !isEmbeddedIframe(),
+            updateReason: data.lastUpdateNote || 'New app update detected — syncing automatically',
+          };
+          notifyListeners();
 
-        await pruneStaleRuntimeCaches(true);
+          await pruneStaleRuntimeCaches(true);
 
-        if (swRegistration) {
-          try {
-            await swRegistration.update();
-            if (swRegistration.waiting) {
-              swRegistration.waiting.postMessage({ type: 'SKIP_WAITING' });
+          if (swRegistration) {
+            try {
+              await swRegistration.update();
+              if (swRegistration.waiting) {
+                swRegistration.waiting.postMessage({ type: 'SKIP_WAITING' });
+              }
+            } catch (err) {
+              console.warn('[PWA AutoSync] SW background update check notice:', err);
             }
-          } catch (err) {
-            console.warn('[PWA AutoSync] SW background update check notice:', err);
+          }
+
+          window.dispatchEvent(new CustomEvent('ewll:app-updated', { detail: data }));
+
+          if (!isEmbeddedIframe()) {
+            setTimeout(() => {
+              triggerSafeReload(false);
+            }, 1500);
           }
         }
-
-        window.dispatchEvent(new CustomEvent('ewll:app-updated', { detail: data }));
-
-        // Seamless reload into latest version if SW didn't already trigger reload
-        setTimeout(() => {
-          triggerSafeReload();
-        }, 1500);
       }
 
       notifyListeners();
@@ -212,7 +260,7 @@ export async function applyPendingAppUpdate(): Promise<void> {
   } finally {
     syncState = { ...syncState, isUpdating: false, updateAvailable: false };
     notifyListeners();
-    triggerSafeReload();
+    triggerSafeReload(true);
   }
 }
 
@@ -227,84 +275,105 @@ export function subscribeToPWASync(listener: (state: PWASyncState) => void): () 
 export function initPWAAutoSync(): () => void {
   if (typeof window === 'undefined') return () => {};
 
+  const inIframe = isEmbeddedIframe();
+
   if (!initialized) {
     initialized = true;
 
-    try {
-      updateSWFn = registerSW({
-        immediate: true,
-        onRegisteredSW(_swUrl, registration) {
-          swRegistration = registration;
-          if (registration && swUpdateTimer === null) {
-            // Check Service Worker for updated bundle every 60 seconds
-            swUpdateTimer = window.setInterval(() => {
-              registration.update().catch(() => {});
-            }, 60 * 1000);
-          }
-        },
-        onNeedReload() {
-          syncState = {
-            ...syncState,
-            updateAvailable: false,
-            isUpdating: false,
-          };
-          notifyListeners();
-          triggerSafeReload();
-        },
-        onNeedRefresh() {
-          syncState = {
-            ...syncState,
-            updateAvailable: true,
-            isUpdating: true,
-            updateReason: 'App updated to latest version automatically',
-          };
-          notifyListeners();
-          setTimeout(() => {
-            applyPendingAppUpdate().catch(() => {});
-          }, 1200);
-        },
-        onOfflineReady() {
-          syncState = {
-            ...syncState,
-            offlineReady: true,
-          };
-          notifyListeners();
-        },
-        onRegisterError(error) {
-          console.warn('[PWA AutoSync] Service worker registration error:', error);
-        },
-      });
-    } catch (err) {
-      console.warn('[PWA AutoSync] SW register skipped:', err);
+    if (import.meta.env.DEV) {
+      // Dev mode inside AI Studio preview iframe: actively clear any stale dev SWs & caches
+      void cleanupDevServiceWorkers();
+      void pruneStaleRuntimeCaches(true);
+    } else {
+      try {
+        updateSWFn = registerSW({
+          immediate: true,
+          onRegisteredSW(_swUrl, registration) {
+            swRegistration = registration;
+            if (registration && swUpdateTimer === null) {
+              // Check Service Worker for updated bundle every 5 minutes in production
+              swUpdateTimer = window.setInterval(() => {
+                registration.update().catch(() => {});
+              }, 5 * 60 * 1000);
+            }
+          },
+          onNeedReload() {
+            syncState = {
+              ...syncState,
+              updateAvailable: inIframe,
+              isUpdating: false,
+            };
+            notifyListeners();
+            if (!inIframe) {
+              triggerSafeReload(false);
+            }
+          },
+          onNeedRefresh() {
+            syncState = {
+              ...syncState,
+              updateAvailable: true,
+              isUpdating: !inIframe,
+              updateReason: 'App updated to latest version automatically',
+            };
+            notifyListeners();
+            if (!inIframe) {
+              setTimeout(() => {
+                applyPendingAppUpdate().catch(() => {});
+              }, 1200);
+            }
+          },
+          onOfflineReady() {
+            syncState = {
+              ...syncState,
+              offlineReady: true,
+            };
+            notifyListeners();
+          },
+          onRegisterError(error) {
+            console.warn('[PWA AutoSync] Service worker registration error:', error);
+          },
+        });
+      } catch (err) {
+        console.warn('[PWA AutoSync] SW register skipped:', err);
+      }
     }
 
-    // Immediate version & tabs sync on launch
-    checkForAppUpdateNow(true);
+    // Deferred initial version sync so first paint stays snappy
+    setTimeout(() => {
+      void checkForAppUpdateNow(false);
+    }, 3000);
   }
 
   const handleFocusOrVisibility = () => {
-    if (document.visibilityState === 'visible') {
-      checkForAppUpdateNow(false);
-      swRegistration?.update().catch(() => {});
+    if (document.visibilityState === 'visible' && !import.meta.env.DEV) {
+      void checkForAppUpdateNow(false);
     }
   };
 
   const handleOnline = () => {
-    checkForAppUpdateNow(true);
-    swRegistration?.update().catch(() => {});
+    if (!import.meta.env.DEV) {
+      void checkForAppUpdateNow(false);
+      swRegistration?.update().catch(() => {});
+    }
   };
 
   window.addEventListener('focus', handleFocusOrVisibility);
   window.addEventListener('online', handleOnline);
   document.addEventListener('visibilitychange', handleFocusOrVisibility);
   const pollTimer = window.setInterval(() => {
-    checkForAppUpdateNow(false);
-  }, 60 * 1000);
+    if (!import.meta.env.DEV) {
+      void checkForAppUpdateNow(false);
+    }
+  }, 5 * 60 * 1000);
 
   return () => {
     window.removeEventListener('focus', handleFocusOrVisibility);
     window.removeEventListener('online', handleOnline);
     document.removeEventListener('visibilitychange', handleFocusOrVisibility);
     window.clearInterval(pollTimer);
+    if (swUpdateTimer !== null) {
+      window.clearInterval(swUpdateTimer);
+      swUpdateTimer = null;
+    }
   };
 }

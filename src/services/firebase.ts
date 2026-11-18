@@ -220,13 +220,17 @@ export async function getFavorites(userId: string): Promise<FavoriteRecord[]> {
   }
 }
 
+function sanitizeDocId(raw: string): string {
+  return raw.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 128);
+}
+
 export async function addFavorite(
   userId: string,
   contentId: string,
   contentType: string,
   title: string
 ): Promise<void> {
-  const id = `${userId}_${contentId}`;
+  const id = sanitizeDocId(`${userId}_${contentId}`);
   const path = `favorites/${id}`;
   try {
     const record: FavoriteRecord = {
@@ -244,7 +248,7 @@ export async function addFavorite(
 }
 
 export async function removeFavorite(userId: string, contentId: string): Promise<void> {
-  const id = `${userId}_${contentId}`;
+  const id = sanitizeDocId(`${userId}_${contentId}`);
   const path = `favorites/${id}`;
   try {
     await deleteDoc(doc(db, 'favorites', id));
@@ -264,7 +268,7 @@ export async function saveProgress(
   xpEarned: number = 0,
   scrollProgress: number = 0
 ): Promise<void> {
-  const id = `${userId}_${moduleType}_${moduleId}`;
+  const id = sanitizeDocId(`${userId}_${moduleType}_${moduleId}`);
   const path = `progress/${id}`;
   try {
     const record: LearningProgressRecord = {
@@ -294,7 +298,7 @@ export async function logWatchHistory(
   watchedSeconds: number = 0,
   completed: boolean = false
 ): Promise<void> {
-  const id = `${userId}_${videoId}`;
+  const id = sanitizeDocId(`${userId}_${videoId}`);
   const path = `watchHistory/${id}`;
   try {
     const record: WatchHistoryRecord = {
@@ -320,7 +324,7 @@ export async function logLearningHistory(
   itemId: string,
   title: string
 ): Promise<void> {
-  const id = `${userId}_${itemId}`;
+  const id = sanitizeDocId(`${userId}_${itemId}`);
   const path = `learningHistory/${id}`;
   try {
     await setDoc(

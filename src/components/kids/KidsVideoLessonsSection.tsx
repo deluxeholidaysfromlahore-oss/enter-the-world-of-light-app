@@ -184,6 +184,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
   const [showCreatorHubModal, setShowCreatorHubModal] = useState<boolean>(false);
   const [hubSelectedVideo, setHubSelectedVideo] = useState<KidsVideoItem | null>(null);
   const [autoNextEnabled, setAutoNextEnabled] = useState<boolean>(true);
+  const [archiveVisibleCount, setArchiveVisibleCount] = useState<number>(12);
 
   // Google Drive state
   const [isDriveSyncing, setIsDriveSyncing] = useState<boolean>(false);
@@ -272,8 +273,8 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
     try {
       const list = await fetchKidsVideoPipeline();
       setVideos(list);
-      if (list && list.length > 0 && !activeVideo) {
-        setActiveVideo(list[0]);
+      if (list && list.length > 0 && !hubSelectedVideo) {
+        setHubSelectedVideo(list[0]);
       }
     } catch (err) {
       console.error('Failed to load videos:', err);
@@ -580,6 +581,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
             onClick={() => {
               kidsAudio.playPopSound();
               setActiveTabMode('all');
+              setArchiveVisibleCount(12);
             }}
             className={`px-4 py-2 rounded-xl text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer ${
               activeTabMode === 'all'
@@ -632,6 +634,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
                 onClick={() => {
                   kidsAudio.playPopSound();
                   setSelectedCategory(cat);
+                  setArchiveVisibleCount(12);
                 }}
                 className={`px-4 py-2 rounded-2xl text-xs font-black transition-all shrink-0 cursor-pointer ${
                   isSelected
@@ -685,8 +688,9 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
             </button>
           </div>
         ) : (
+          <>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            {displayedVideos.map((vid) => (
+            {(activeTabMode === 'all' ? displayedVideos.slice(0, archiveVisibleCount) : displayedVideos).map((vid) => (
               <div
                 key={vid.contentId}
                 onClick={() => {
@@ -700,6 +704,8 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
                   <img
                     src={vid.thumbnailUrl}
                     alt={vid.topic}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     onError={(e) => {
                       // Fallback placeholder
@@ -780,6 +786,21 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
               </div>
             ))}
           </div>
+          {activeTabMode === 'all' && displayedVideos.length > archiveVisibleCount && (
+            <div className="pt-4 flex justify-center">
+              <button
+                type="button"
+                onClick={() => {
+                  kidsAudio.playPopSound();
+                  setArchiveVisibleCount((c) => c + 12);
+                }}
+                className="px-5 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-black shadow-sm transition-all cursor-pointer"
+              >
+                Load More Videos ({displayedVideos.length - archiveVisibleCount} remaining)
+              </button>
+            </div>
+          )}
+          </>
         )}
       </div>
 
