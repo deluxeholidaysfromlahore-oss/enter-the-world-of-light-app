@@ -1,6 +1,8 @@
-export type StoryLanguageCode = 'en' | 'ur' | 'roman';
+export type StoryLanguageCode = 'en' | 'ur' | 'rmu';
 
 export interface StoryLanguageContent {
+  lang_code: string; // e.g. "CS-001-EN" | "CS-001-UR" | "CS-001-RMU"
+  dir: 'ltr' | 'rtl';
   title: string;
   story: string;
   moral: string;
@@ -9,7 +11,7 @@ export interface StoryLanguageContent {
 
 export interface StoryImageAsset {
   image_id: string;
-  story_id: string;
+  story_code: string;
   image_path: string;
   image_source: string;
   license_status: 'original' | 'licensed' | 'pending';
@@ -17,17 +19,21 @@ export interface StoryImageAsset {
 }
 
 export interface StoryRecord {
-  story_id: string;
-  category_id: string;
+  category_code: string; // C-001 .. C-033
   category_name: string;
-  story_number: number;
+  story_code: string; // CS-001 .. CS-191
+  story_number_in_category: number;
   topic: string;
   age_group: string;
   reading_time_minutes: number;
   languages: {
     en: StoryLanguageContent;
     ur: StoryLanguageContent;
-    roman: StoryLanguageContent;
+    rmu: StoryLanguageContent;
+  };
+  seo_keywords: {
+    en: string[];
+    ur_rmu: string[];
   };
   content_status: 'pending_story' | 'draft' | 'completed';
   originality_review: 'pending' | 'passed' | 'flagged';
@@ -39,16 +45,17 @@ export interface StoryRecord {
 }
 
 export interface StoryCategoryRecord {
-  category_id: string;
+  category_code: string; // C-001 .. C-033
   category_number: number;
   category_name: string;
   category_name_ur: string;
-  category_name_roman: string;
+  category_name_rmu: string;
   category_order: number;
   category_description: string;
   category_description_ur: string;
-  category_description_roman: string;
+  category_description_rmu: string;
   folder_slug: string;
+  expected_story_count: number;
   story_count: number;
 }
 
@@ -56,15 +63,15 @@ export interface StoryValidationResult {
   wordCounts: {
     en: number;
     ur: number;
-    roman: number;
+    rmu: number;
   };
   valid: boolean;
 }
 
 export interface CopyrightScanResult {
-  story_id: string;
+  story_code: string;
   topic: string;
-  category_id: string;
+  category_code: string;
   status: 'safe' | 'flagged' | 'pending_content';
   safeTickSaved: boolean;
   scannedAt: string;
@@ -73,11 +80,11 @@ export interface CopyrightScanResult {
     franchiseAndTrademarkClean: boolean;
     franchiseHits: string[];
     internalDuplicateFree: boolean;
-    overlapMatches: Array<{ storyId: string; similarityPct: number }>;
+    overlapMatches: Array<{ storyCode: string; similarityPct: number }>;
     wordCounts: {
       en: number;
       ur: number;
-      roman: number;
+      rmu: number;
     };
     wordCountValid: boolean;
     allLanguagesPopulated: boolean;
@@ -95,7 +102,7 @@ export function validateStory(story: StoryRecord): StoryValidationResult {
   const wordCounts = {
     en: countWords(story.languages.en.story),
     ur: countWords(story.languages.ur.story),
-    roman: countWords(story.languages.roman.story),
+    rmu: countWords(story.languages.rmu.story),
   };
 
   const valid = Object.values(wordCounts).every(

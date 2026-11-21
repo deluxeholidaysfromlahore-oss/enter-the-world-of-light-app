@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-02",
+  "category_code": "C-001",
+  "story_codes": ["CS-006", "CS-007", "CS-008", "CS-009", "CS-010"],
+  "stories": [
+    {
+      "story_code": "CS-006",
+      "category_code": "C-001",
+      "story_number_in_category": 6,
+      "topic": "The Lion and the Mouse",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-006-EN",
+          "dir": "ltr",
+          "title": "Babar and the Lost Path",
+          "story": "In a sunny green valley lived a strong lion named Babar and a tiny mouse named Mimi. One windy afternoon, a sudden gust blew Mimi's small pile of soft dry grass straight into a deep muddy ditch. Poor Mimi tried pulling it out, yet the wet pile was far too heavy for her tiny paws. Seeing her struggle, kind Babar stepped over and carefully lifted the grass pile out with his big strong paw, placing it gently under a warm dry tree. \"Thank you, Babar! Maybe one day I can help you too,\" Mimi squeaked happily. Babar smiled warmly, wondering how such a tiny mouse could ever help a big lion. Three days later, thick low clouds covered the rocky hills while Babar searched for his playful little cub, Sheru. Stepping inside a dark winding cave, Babar quickly lost his way in the deep darkness and could not find the narrow door back outside! Hearing Babar call worriedly, brave Mimi hurried straight into the dark cave. Using her sensitive whiskers to feel the smooth rocks, Mimi guided big Babar step by step until he stepped safely out into the bright moonlight where Sheru was waiting. Babar thanked little Mimi with a happy smile.",
+          "moral": "Never look down on anyone; even the smallest friend can help in a big way.",
+          "word_count": 203
+        },
+        "ur": {
+          "lang_code": "CS-006-UR",
+          "dir": "rtl",
+          "title": "بابر اور گمشدہ راستہ",
+          "story": "ایک ہری بھری وادی میں بابر نام کا ایک طاقتور شیر اور میمی نام کی ایک ننھی چوہیا رہتے تھے۔ ایک تیز ہوا والی دوپہر کو میمی کی نرم سوکھی گھاس کا ڈھیر اڑ کر گہرے کیچڑ والے گڑھے میں جا گرا۔ بیچاری میمی نے اسے نکالنے کی کوشش کی، مگر گیلی گھاس اس کے ننھے پنجوں کے لیے بہت بھاری تھی۔ رحم دل بابر نے آگے بڑھ کر اپنے بڑے پنجے سے گھاس احتیاط سے باہر نکالی اور ایک سوکھے درخت کے نیچے رکھ دی۔ میمی نے خوشی سے کہا، \"شکریہ بابر! شاید کسی دن میں بھی آپ کے کام آ سکوں۔\" بابر مسکرایا اور سوچا کہ اتنی چھوٹی سی چوہیا بڑے شیر کی کیا مدد کرے گی۔ تین دن بعد پہاڑیوں پر گہرے سفید بادل چھا گئے جب بابر اپنے شرارتی بچے شیرو کو ڈھونڈ رہا تھا۔ ایک اندھیرے اور ٹیڑھے میڑھے غار میں جا کر بابر گھپ اندھیرے میں راستہ بھٹک گیا اور باہر نکلنے کا تنگ دروازہ نہ ڈھونڈ سکا! بابر کی پریشان آواز سن کر بہادر میمی فوراً اندر دوڑی۔ اپنی مونچھوں سے چٹانوں کا راستہ محسوس کرتے ہوئے میمی نے بابر کو قدم بہ قدم باہر چاندنی میں پہنچا دیا جہاں شیرو اس کا انتظار کر رہا تھا۔ بابر نے خوشی سے مسکرا کر ننھی میمی کا شکریہ ادا کیا۔",
+          "moral": "کسی کو چھوٹا مت سمجھو؛ مشکل وقت میں چھوٹا دوست بھی بڑی مدد کر سکتا ہے۔",
+          "word_count": 216
+        },
+        "rmu": {
+          "lang_code": "CS-006-RMU",
+          "dir": "ltr",
+          "title": "Babar Aur Gumshuda Rasta",
+          "story": "Ek hari bhari wadi mein Babar naam ka ek taqatwar sher aur Mimi naam ki ek nanhi chuhiya rehte the. Ek tez hawa wali dopehar ko Mimi ki narm sookhi ghaas ka dher ud kar gehre keechad wale garhe mein ja gira. Bechaari Mimi ne use nikaalne ki koshish ki, magar geeli ghaas uske nanhe panjon ke liye bohot bhaari thi. Rehamdil Babar ne aage badh kar apne bade panje se ghaas ehtiyat se bahar nikaali aur ek sookhe darakht ke neeche rakh di. Mimi ne khushi se kaha, \"Shukriya Babar! Shayad kisi din main bhi aapke kaam aa sakoon.\" Babar muskuraya aur socha ke itni choti si chuhiya bade sher ki kya madad kare gi. Teen din baad pahadiyon par gehre safed badal chha gaye jab Babar apne shararti bache Sheru ko dhoond raha tha. Ek andhere aur tedhe medhe ghaar mein ja kar Babar ghup andhere mein rasta bhatak gaya aur bahar nikalne ka tang darwaza na dhoond saka! Babar ki pareshan aawaz sun kar bahadur Mimi fauran andar daudi. Apni moonchon se chattanon ka rasta mehsoos karte hue Mimi ne Babar ko qadam ba qadam bahar chandni mein pohancha diya jahan Sheru uska intezar kar raha tha. Babar ne khushi se muskura kar nanhi Mimi ka shukriya ada kiya.",
+          "moral": "Kisi ko chota mat samjho; mushkil waqt mein chota dost bhi badi madad kar sakta hai.",
+          "word_count": 212
+        }
+      },
+      "seo_keywords": {
+        "en": ["lion and mouse original story", "kindness story for kids", "bedtime moral stories app", "animal moral tales for children"],
+        "ur_rmu": ["شیر اور چوہا نئی کہانی", "بچوں کی آسان کہانیاں", "sher aur chuhiya kahani", "choti madad badi neki story"]
+      }
+    },
+    {
+      "story_code": "CS-007",
+      "category_code": "C-001",
+      "story_number_in_category": 7,
+      "topic": "The Ant and the Grasshopper",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-007-EN",
+          "dir": "ltr",
+          "title": "Noor's Rainy Day Roof",
+          "story": "In a bright flower garden lived a busy little ant named Noor and a cheerful green grasshopper named Zuzu. Every morning before noon, Noor carried smooth pebbles and broad leaves to build a strong little roof over her dry home. She also stored sweet flower seeds neatly inside for rainy days ahead. Meanwhile, Zuzu spent every sunny hour hopping from rose to rose, whistling happy tunes on tall grass blades. \"Why waste lovely sunshine working?\" Zuzu laughed. \"Come sing with me, Noor!\" Noor smiled gently and replied, \"Dark monsoon clouds will arrive soon, Zuzu. You should build a dry shelter before the rain begins.\" Zuzu just waved his feelers and kept playing until sunset. Two weeks later, dark grey clouds filled the sky, and heavy rain poured down for three days! Rushing rainwater washed away Zuzu's open leaf bed, leaving him cold and soaked on a wet stone. Looking up, Zuzu saw Noor's cozy dry shelter under a garden root. Kind Noor waved him inside, shared dry seeds, and gave him a warm moss towel. Safe and dry, Zuzu promised to prepare early before the next rainy season arrived.",
+          "moral": "Prepare early through hard work, so hard times find you ready.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-007-UR",
+          "dir": "rtl",
+          "title": "نور کی بارش والی چھت",
+          "story": "پھولوں کے ایک خوبصورت باغ میں نور نام کی ایک محنتی چیونٹی اور زوزو نام کا ایک خوش مزاج ہرا ٹڈا رہتے تھے۔ ہر صبح نور چھوٹے پتھر اور چوڑے پتے لا کر اپنے گھر کے اوپر مضبوط چھت بناتی اور آنے والی بارشوں کے لیے میٹھے بیج جمع کرتی۔ ادھر زوزو سارا دن گلاب کے پھولوں پر اچھلتا کودتا اور گھاس کے تنکوں سے میٹھی دھنیں بجاتا رہتا۔ زوزو ہنس کر کہتا، \"اتنی پیاری دھوپ کام میں کیوں ضائع کرتی ہو؟ آؤ میرے ساتھ گانا گاؤ!\" نور نرمی سے کہتی، \"زوزو، جلد ہی بارش کے کالے بادل آنے والے ہیں۔ تمہیں بھی بارش سے پہلے اپنا خشک گھر بنا لینا چاہیے۔\" مگر زوزو شام تک کھیلتا رہا۔ دو ہفتے بعد آسمان پر کالے بادل چھا گئے اور تین دن تک تیز بارش برستی رہی! پانی کے بہاؤ نے زوزو کا کھلا پتے والا بستر بہا دیا اور وہ گیلے پتھر پر سردی سے کانپنے لگا۔ زوزو نے اوپر جڑ کے نیچے نور کا گرم اور خشک گھر دیکھا۔ مہربان نور نے اسے اندر بلایا، کھانے کو خشک بیج دیے اور نرم تولیہ دیا۔ محفوظ بیٹھے زوزو نے وعدہ کیا کہ وہ اگلی بارشوں سے پہلے وقت پر تیاری کرے گا۔",
+          "moral": "وقت پر محنت اور تیاری کرنے سے مشکل دن آسانی سے گزر جاتے ہیں۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-007-RMU",
+          "dir": "ltr",
+          "title": "Noor Ki Barish Wali Chhat",
+          "story": "Phoolon ke ek khoobsurat bagh mein Noor naam ki ek mehnati cheenti aur Zuzu naam ka ek khush-mizaj hara tidda rehte the. Har subah Noor chote pathar aur chaude patte la kar apne ghar ke upar mazboot chhat banati aur aane wali barishon ke liye meethe beej jama karti. Idhar Zuzu saara din gulab ke phoolon par uchhalta koodta aur ghaas ke tinkon se meethi dhunein bajata rehta. Zuzu hans kar kehta, \"Itni pyari dhoop kaam mein kyun zaya karti ho? Aao mere sath gana gao!\" Noor narmi se kehti, \"Zuzu, jald hi barish ke kaale badal aane wale hain. Tumhein bhi barish se pehle apna khushk ghar bana lena chahiye.\" Magar Zuzu shaam tak khelta raha. Do hafte baad aasman par kaale badal chha gaye aur teen din tak tez barish barasti rahi! Paani ke bahao ne Zuzu ka khula patte wala bistar baha diya aur woh geele pathar par sardi se kaampne laga. Zuzu ne upar jad ke neeche Noor ka garam aur khushk ghar dekha. Meherban Noor ne use andar bulaya, khane ko khushk beej diye aur narm tauliya diya. Mehfooz baithe Zuzu ne wada kiya ke woh agli barishon se pehle waqt par tayari kare ga.",
+          "moral": "Waqt par mehnat aur tayari karne se mushkil din aasani se guzar jaate hain.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": ["ant and grasshopper new story", "hard work moral story for kids", "children story app", "ages 6 to 10 reading"],
+        "ur_rmu": ["چیونٹی اور ٹڈا کہانی", "وقت پر محنت کی کہانی", "cheenti aur tidda story in urdu", "waqt par mehnat kahani"]
+      }
+    },
+    {
+      "story_code": "CS-008",
+      "category_code": "C-001",
+      "story_number_in_category": 8,
+      "topic": "The Fox and the Grapes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-008-EN",
+          "dir": "ltr",
+          "title": "Romi and the Island Grapes",
+          "story": "In the middle of a clear shallow stream sat a tiny green island covered with sweet purple grapes. To reach the island, forest animals stepped carefully across three flat stones. One sunny morning, a proud fox named Romi walked past with a gentle little squirrel named Kiku. \"Watch me!\" Romi boasted loudly. \"I do not need stepping stones like little animals. I can leap right onto that island in one big jump!\" Romi backed up, sprinted fast, and jumped high, yet her back paw slipped on wet mud, sending her splashing straight into the cool stream! Dripping wet from ears to tail, Romi scrambled back onto the muddy bank. Meanwhile, calm Kiku walked carefully across the three flat stones, picked two juicy purple grapes, and smiled happily. Too embarrassed to admit her mistake, proud Romi lifted her chin and muttered, \"Who wants those silly grapes anyway? They look sour and awful!\" Gentle Kiku stepped back across the stones and offered Romi one sweet grape. \"Do not call good grapes sour just because your jump slipped, Romi,\" Kiku smiled kindly. Blushing quietly, Romi tasted the sweet grape and said sorry for making foolish excuses.",
+          "moral": "Do not blame good things or make excuses when you fail; learn instead.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-008-UR",
+          "dir": "rtl",
+          "title": "رومی اور جزیرے کے انگور",
+          "story": "ایک صاف ندی کے بیچ ایک چھوٹا ہرا جزیرہ تھا جس پر میٹھے جامنی انگوروں کی بیل پھیلی ہوئی تھی۔ وہاں جانے کے لیے جانور تین چپٹے پتھروں پر قدم رکھ کر پار جاتے۔ ایک صبح رومی نام کی ایک مغرور لومڑی اپنی چھوٹی دوست گلہری کیکو کے ساتھ وہاں سے گزری۔ رومی نے شیخی مارتے ہوئے کہا، \"دیکھو! مجھے چھوٹے جانوروں کی طرح پتھروں کی ضرورت نہیں۔ میں ایک ہی لمبی چھلانگ میں اس جزیرے پر پہنچ جاؤں گی!\" رومی نے دوڑ کر اونچی چھلانگ لگائی، مگر اس کا پچھلا پاؤں گیلی مٹی پر پھسل گیا اور وہ چھپاک سے ٹھنڈے پانی میں جا گری! سر سے دم تک بھیگ کر رومی کنارے پر نکلی۔ ادھر کیکو آرام سے تینوں پتھروں پر چل کر جزیرے پر پہنچی اور دو رسیلے انگور توڑ کر مسکرائی۔ اپنی غلطی ماننے سے شرماتے ہوئے رومی نے ناک چڑھا کر کہا، \"یہ بے کار انگور کسے چاہئیں؟ یہ تو کچے اور کھٹے لگتے ہیں!\" نرم دل کیکو واپس آئی اور رومی کو ایک میٹھا انگور دیتے ہوئے بولی، \"رومی، چھلانگ پھسلنے پر اچھے انگوروں کو کھٹا مت کہو۔\" رومی نے شرمندہ ہو کر میٹھا انگور کھایا اور جھوٹے بہانے بنانے پر معافی مانگی۔",
+          "moral": "اپنی ناکامی چھپانے کے لیے اچھی چیزوں کو برا مت کہو، بلکہ اپنی غلطی سے سیکھو۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-008-RMU",
+          "dir": "ltr",
+          "title": "Romi Aur Jazeere Ke Angoor",
+          "story": "Ek saaf nadi ke beech ek chota hara jazeera tha jis par meethe jamni angooron ki bel phaili hui thi. Wahan jaane ke liye janwar teen chapte patharon par qadam rakh kar paar jaate. Ek subah Romi naam ki ek maghroor lomri apni choti dost gilahri Kiku ke sath wahan se guzri. Romi ne sheikhi maarte hue kaha, \"Dekho! Mujhe chote janwaron ki tarah patharon ki zaroorat nahi. Main ek hi lambi chhalang mein us jazeere par pohanch jaoongi!\" Romi ne daud kar oonchi chhalang lagayi, magar uska pichla paon geeli mitti par phisal gaya aur woh chhapaak se thande paani mein ja giri! Sar se dum tak bheeg kar Romi kinare par nikli. Idhar Kiku aaram se teeno patharon par chal kar jazeere par pohanchi aur do raseele angoor tod kar muskurayi. Apni ghalti maanne se sharmate hue Romi ne naak chadha kar kaha, \"Yeh bekaar angoor kise chahiyein? Yeh toh kache aur khattay lagte hain!\" Narm dil Kiku wapas aayi aur Romi ko ek meetha angoor dete hue boli, \"Romi, chhalang phisalne par ache angooron ko khatta mat kaho.\" Romi ne sharminda ho kar meetha angoor khaya aur jhoote bahane banane par maafi maangi.",
+          "moral": "Apni nakaami chhupane ke liye achi cheezon ko bura mat kaho, balke apni ghalti se seekho.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": ["fox and grapes kids story", "don't make excuses story", "short moral stories in English", "kids story app Pakistan"],
+        "ur_rmu": ["لومڑی اور انگور نئی کہانی", "جھوٹے بہانے مت بناؤ", "lomri aur angoor kahani", "bachon ki moral stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-009",
+      "category_code": "C-001",
+      "story_number_in_category": 9,
+      "topic": "The Little Red Hen",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-009-EN",
+          "dir": "ltr",
+          "title": "Lali's Mango Tree Swing",
+          "story": "In a sunny yard lived a hardworking little red hen named Lali, along with three lazy friends: a grey cat named Momo, a white duck named Billo, and a brown puppy named Toby. One warm morning, Lali decided to build a pretty wooden swing under the big mango tree and make cool berry juice. \"Who will help me clean this smooth wooden board?\" Lali asked brightly. \"Not me, I am sleepy,\" yawned Momo. \"Not me, my feet hurt,\" quacked Billo. \"Not me, I am busy chasing butterflies,\" barked Toby. So Lali cleaned the wood all by herself. Next, she asked, \"Who will help me paint the seat yellow and pick fresh berries?\" Once again, all three friends refused and stayed napping in the cool shade. Working cheerfully alone, Lali painted the swing bright yellow, tied it strongly to a thick branch, and pressed fresh sweet berry juice into clay cups. At evening, seeing the shiny swing and cold juice, Momo, Billo, and Toby ran over shouting, \"Let us swing and drink first!\" Lali smiled firmly and replied, \"I did all the work alone, so I will enjoy them first. Next time, please lend a helping hand!\"",
+          "moral": "Those who put in real work deserve to enjoy the reward first.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-009-UR",
+          "dir": "rtl",
+          "title": "لالی کا آم کے درخت والا جھولا",
+          "story": "ایک دھوپ والے صحن میں لالی نام کی ایک محنتی ننھی لال مرغی اپنے تین سست دوستوں کے ساتھ رہتی تھی: مومو بلی، بلو بطخ اور ٹوبی پلا۔ ایک گرم صبح لالی نے بڑے آم کے درخت کے نیچے لکڑی کا پیارا جھولا بنانے اور ٹھنڈا شربت تیار کرنے کا سوچا۔ اس نے خوشی سے پوچھا، \"لکڑی کا یہ تختہ صاف کرنے میں کون مدد کرے گا؟\" مومو نے جمائی لے کر کہا، \"میں نہیں، مجھے نیند آ رہی ہے۔\" بلو بولی، \"میں نہیں، میرے پاؤں دکھ رہے ہیں۔\" ٹوبی نے کہا، \"میں تتلیاں پکڑنے میں مصروف ہوں۔\" چنانچہ لالی نے اکیلے ہی لکڑی صاف کی۔ پھر اس نے پوچھا، \"جھولے پر پیلا رنگ کرنے اور تازہ پھل توڑنے میں کون ہاتھ بٹائے گا؟\" تینوں دوستوں نے پھر انکار کر دیا اور سائے میں سوتے رہے۔ لالی نے اکیلے ہی تختے پر پیلا رنگ کیا، اسے مضبوط شاخ سے باندھا اور مٹی کے پیالوں میں میٹھا شربت نکالا۔ شام کو چمکتا جھولا اور ٹھنڈا شربت دیکھ کر تینوں دوڑ کر بولے، \"پہلے ہم جھولیں گے اور شربت پئیں گے!\" لالی نے مسکرا کر صاف کہا، \"ساری محنت میں نے اکیلے کی ہے، اس لیے پہلے مزہ بھی میں ہی لوں گی۔ اگلی بار ضرور مدد کرنا!\"",
+          "moral": "جو لوگ محنت کرتے ہیں، پھل کا مزہ اٹھانے کا سب سے پہلا حق انہی کا ہوتا ہے۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-009-RMU",
+          "dir": "ltr",
+          "title": "Lali Ka Aam Ke Darakht Wala Jhoola",
+          "story": "Ek dhoop wale sehan mein Lali naam ki ek mehnati nanhi laal murghi apne teen sust doston ke sath rehti thi: Momo billi, Billo batakh aur Toby pilla. Ek garam subah Lali ne bade aam ke darakht ke neeche lakri ka pyara jhoola banane aur thanda sharbat tayar karne ka socha. Usne khushi se poocha, \"Lakri ka yeh takhta saaf karne mein kaun madad kare ga?\" Momo ne jamai le kar kaha, \"Main nahi, mujhe neend aa rahi hai.\" Billo boli, \"Main nahi, mere paon dukh rahe hain.\" Toby ne kaha, \"Main titliyan pakadne mein masroof hoon.\" Chunanche Lali ne akele hi lakri saaf ki. Phir usne poocha, \"Jhoole par peela rang karne aur taza phal todne mein kaun haath bataye ga?\" Teeno doston ne phir inkaar kar diya aur saye mein sote rahe. Lali ne akele hi takhte par peela rang kiya, use mazboot shaakh se baandha aur mitti ke pyalon mein meetha sharbat nikaala. Shaam ko chamakta jhoola aur thanda sharbat dekh kar teeno daud kar bole, \"Pehle hum jhoolein ge aur sharbat piyein ge!\" Lali ne muskura kar saaf kaha, \"Saari mehnat maine akele ki hai, isliye pehle maza bhi main hi loon gi. Agli baar zaroor madad karna!\"",
+          "moral": "Jo log mehnat karte hain, phal ka maza uthane ka sab se pehla haq unhi ka hota hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": ["little red hen modern story", "hard work pays off story for kids", "bedtime stories 6 to 10 years", "kids learning app"],
+        "ur_rmu": ["ننھی لال مرغی کی کہانی", "محنت کا پھل کہانی", "nanhi laal murghi story", "mehnat karne wala kamyab hota hai"]
+      }
+    },
+    {
+      "story_code": "CS-010",
+      "category_code": "C-001",
+      "story_number_in_category": 10,
+      "topic": "The Emperor's New Clothes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-010-EN",
+          "dir": "ltr",
+          "title": "The Empty Royal Frame",
+          "story": "Proud King Shahzeb loved collecting rare gifts in his sunny marble palace. One spring morning, a tricky traveler named Zaman arrived carrying a large wooden picture frame covered with red cloth. Bowing low, Zaman smiled smoothly, \"Your Majesty, inside this frame is a magic peacock painting! Only wise people can see its bright feathers, while foolish people see nothing at all!\" Secretly, the wooden frame held nothing inside, it was completely empty! Curious, the king's three ministers stepped close, stared straight at the plain white wall behind the frame, yet gasped loudly in fear of looking silly. \"Oh, what lovely golden wings!\" they lied together. King Shahzeb squinted hard, saw only the blank wall, yet nodded proudly so nobody would think him foolish. That afternoon, the king showed the empty frame to the whole town during the garden fair. Everyone whispered fake praise, too scared to speak up, until eight-year-old Amina stepped forward politely. \"Excuse me, Your Majesty,\" Amina said clearly, \"there is no bird inside that frame! I can see the white wall straight through it!\" Hearing Amina's brave truth, everyone smiled in relief. King Shahzeb laughed softly, thanked honest Amina, and sent the tricky traveler away.",
+          "moral": "Always have the courage to speak the simple truth honestly.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-010-UR",
+          "dir": "rtl",
+          "title": "بادشاہ کا خالی فریم",
+          "story": "مغرور بادشاہ شاہ زیب کو اپنے خوبصورت محل میں انوکھے تحفے جمع کرنے کا بہت شوق تھا۔ بہار کی ایک صبح زمان نام کا ایک چالاک مسافر لال کپڑے میں لپٹا لکڑی کا بڑا فریم لے کر آیا۔ زمان نے جھک کر میٹھے لہجے میں کہا، \"بادشاہ سلامت، اس میں جادوئی مور کی تصویر ہے! یہ صرف عقلمند لوگوں کو نظر آتی ہے، بے وقوفوں کو کچھ دکھائی نہیں دیتا!\" اصل میں وہ فریم اندر سے بالکل خالی تھا! بادشاہ کے تینوں وزیروں نے قریب جا کر فریم کے پیچھے خالی سفید دیوار دیکھی، مگر بے وقوف کہلانے کے ڈر سے جھوٹ بول دیا، \"واہ، کتنے پیارے سنہری پر ہیں!\" بادشاہ کو بھی صرف سفید دیوار نظر آئی، مگر شرم کے مارے اس نے بھی سر ہلا کر تعریف کی۔ دوپہر کو باغ کے میلے میں بادشاہ نے سب لوگوں کو خالی فریم دکھایا۔ ڈر کی وجہ سے سب جھوٹی تعریفیں کر رہے تھے، مگر اچانک آٹھ سالہ آمنہ ادب سے آگے بڑھی۔ آمنہ نے صاف آواز میں کہا، \"معاف کیجیے بادشاہ سلامت، اس فریم میں کوئی پرندہ نہیں ہے! مجھے تو آر پار سفید دیوار نظر آ رہی ہے!\" آمنہ کی سچی بات سن کر سب نے سکون کا سانس لیا۔ بادشاہ مسکرایا، سچی آمنہ کا شکریہ ادا کیا اور چالاک مسافر کو باہر بھیج دیا۔",
+          "moral": "ہمیشہ سچ بولنے کی ہمت رکھو، چاہے باقی سب خاموش ہوں۔",
+          "word_count": 217
+        },
+        "rmu": {
+          "lang_code": "CS-010-RMU",
+          "dir": "ltr",
+          "title": "Badshah Ka Khali Frame",
+          "story": "Maghroor Badshah Shahzeb ko apne khoobsurat mahal mein anokhe tohfe jama karne ka bohot shauq tha. Bahar ki ek subah Zaman naam ka ek chalak musafir laal kapray mein lipta lakri ka bada frame le kar aaya. Zaman ne jhuk kar meethe lehje mein kaha, \"Badshah salamat, is mein jadui mor ki tasweer hai! Yeh sirf aqalmand logon ko nazar aati hai, bewakoofon ko kuch dikhai nahi deta!\" Asal mein woh frame andar se bilkul khali tha! Badshah ke teeno wazeeron ne qareeb ja kar frame ke peeche khali safed deewar dekhi, magar bewakoof kehlane ke dar se jhoot bol diya, \"Wah, kitne pyare sunehri par hain!\" Badshah ko bhi sirf safed deewar nazar aayi, magar sharm ke maare usne bhi sar hila kar tareef ki. Dopehar ko bagh ke mele mein Badshah ne sab logon ko khali frame dikhaya. Dar ki wajah se sab jhooti tareefein kar rahe the, magar achanak aath saala Amina adab se aage badhi. Amina ne saaf aawaz mein kaha, \"Maaf kijiye Badshah salamat, is frame mein koi parinda nahi hai! Mujhe toh aar paar safed deewar nazar aa rahi hai!\" Amina ki sachi baat sun kar sab ne sukoon ka saans liya. Badshah muskuraya, sachi Amina ka shukriya ada kiya aur chalak musafir ko bahar bhej diya.",
+          "moral": "Hamesha sach bolne ki himmat rakho, chahe baqi sab khamosh hon.",
+          "word_count": 213
+        }
+      },
+      "seo_keywords": {
+        "en": ["speak the truth story for kids", "emperor's new clothes new version", "honest child moral story", "kids story app"],
+        "ur_rmu": ["سچ بولنے کی ہمت کہانی", "بادشاہ اور سچی بچی", "sach bolne ki himmat kahani", "bachon ki dilchasp kahaniyan"]
+      }
+    }
+  ]
+}

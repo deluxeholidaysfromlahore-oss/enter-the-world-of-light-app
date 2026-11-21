@@ -7,12 +7,14 @@ const __dirname = path.dirname(__filename);
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const CATEGORIES_JSON_PATH = path.join(ROOT_DIR, 'children-stories', 'categories', 'categories.json');
+const TOPICS_INDEX_PATH = path.join(ROOT_DIR, 'children-stories', 'categories', 'topics-index.json');
+const BATCHES_DIR = path.join(ROOT_DIR, 'children-stories', 'batches');
 const REPORTS_DIR = path.join(ROOT_DIR, 'children-stories', 'reports');
 const SCANS_FILE_PATH = path.join(REPORTS_DIR, 'copyright-scans.json');
 
 export interface StoryScanInput {
-  story_id: string;
-  category_id: string;
+  story_code: string;
+  category_code: string;
   topic: string;
   en_title?: string;
   en_story?: string;
@@ -20,15 +22,15 @@ export interface StoryScanInput {
   ur_title?: string;
   ur_story?: string;
   ur_moral?: string;
-  roman_title?: string;
-  roman_story?: string;
-  roman_moral?: string;
+  rmu_title?: string;
+  rmu_story?: string;
+  rmu_moral?: string;
 }
 
 export interface StoredCopyrightScan {
-  story_id: string;
+  story_code: string;
   topic: string;
-  category_id: string;
+  category_code: string;
   status: 'safe' | 'flagged' | 'pending_content';
   safeTickSaved: boolean;
   scannedAt: string;
@@ -37,11 +39,11 @@ export interface StoredCopyrightScan {
     franchiseAndTrademarkClean: boolean;
     franchiseHits: string[];
     internalDuplicateFree: boolean;
-    overlapMatches: Array<{ storyId: string; similarityPct: number }>;
+    overlapMatches: Array<{ storyCode: string; similarityPct: number }>;
     wordCounts: {
       en: number;
       ur: number;
-      roman: number;
+      rmu: number;
     };
     wordCountValid: boolean;
     allLanguagesPopulated: boolean;
@@ -137,32 +139,89 @@ function jaccardSimilarity(a: Set<string>, b: Set<string>): number {
   return union === 0 ? 0 : Math.round((intersection / union) * 100);
 }
 
+function loadBatchStoriesMap(): Map<string, any> {
+  const map = new Map<string, any>();
+  if (!fs.existsSync(BATCHES_DIR)) return map;
+  const files = fs
+    .readdirSync(BATCHES_DIR)
+    .filter((f) => /^batch-.*\.json$/i.test(f))
+    .sort();
+  for (const file of files) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(BATCHES_DIR, file), 'utf-8'));
+      const list = Array.isArray(raw) ? raw : Array.isArray(raw?.stories) ? raw.stories : [];
+      for (const item of list) {
+        if (item?.story_code) {
+          map.set(item.story_code, item);
+        }
+      }
+    } catch {
+      // ignore invalid batch file during scan load
+    }
+  }
+  return map;
+}
+
 export function loadMasterStoryInputs(): StoryScanInput[] {
   if (!fs.existsSync(CATEGORIES_JSON_PATH)) return [];
   try {
-    const raw = JSON.parse(fs.readFileSync(CATEGORIES_JSON_PATH, 'utf-8'));
-    const categories = Array.isArray(raw?.categories) ? raw.categories : [];
+    const catRaw = JSON.parse(fs.readFileSync(CATEGORIES_JSON_PATH, 'utf-8'));
+    const categories = Array.isArray(catRaw?.categories) ? catRaw.categories : [];
+    const validCategoryCodes = new Set<string>(
+      categories.map((c: any) => String(c.category_code || '')).filter(Boolean)
+    );
+
+    const batchMap = loadBatchStoriesMap();
     const items: StoryScanInput[] = [];
-    for (const cat of categories) {
-      const topics = Array.isArray(cat.topics) ? cat.topics : [];
+    const seenCodes = new Set<string>();
+
+    if (fs.existsSync(TOPICS_INDEX_PATH)) {
+      const idxRaw = JSON.parse(fs.readFileSync(TOPICS_INDEX_PATH, 'utf-8'));
+      const topics = Array.isArray(idxRaw?.topics) ? idxRaw.topics : [];
       for (const topic of topics) {
-        const storyId = `${cat.story_prefix}-${String(topic.story_number).padStart(3, '0')}`;
+        const storyCode = String(topic.story_code || '');
+        const categoryCode = String(topic.category_code || '');
+        if (!storyCode || (validCategoryCodes.size > 0 && !validCategoryCodes.has(categoryCode))) {
+          continue;
+        }
+        seenCodes.add(storyCode);
+        const batch = batchMap.get(storyCode);
         items.push({
-          story_id: storyId,
-          category_id: cat.category_id,
-          topic: topic.en,
-          en_title: topic.en || '',
-          en_story: topic.story_en || '',
-          en_moral: topic.moral_en || '',
-          ur_title: topic.ur || '',
-          ur_story: topic.story_ur || '',
-          ur_moral: topic.moral_ur || '',
-          roman_title: topic.roman || '',
-          roman_story: topic.story_roman || '',
-          roman_moral: topic.moral_roman || '',
+          story_code: storyCode,
+          category_code: categoryCode,
+          topic: String(batch?.topic || topic.en || ''),
+          en_title: batch?.languages?.en?.title || topic.en || '',
+          en_story: batch?.languages?.en?.story || '',
+          en_moral: batch?.languages?.en?.moral || '',
+          ur_title: batch?.languages?.ur?.title || topic.ur || '',
+          ur_story: batch?.languages?.ur?.story || '',
+          ur_moral: batch?.languages?.ur?.moral || '',
+          rmu_title: batch?.languages?.rmu?.title || topic.rmu || '',
+          rmu_story: batch?.languages?.rmu?.story || '',
+          rmu_moral: batch?.languages?.rmu?.moral || '',
         });
       }
     }
+
+    // Fallback: include any batch-only story records not listed in topics-index.json
+    for (const [storyCode, batch] of batchMap.entries()) {
+      if (seenCodes.has(storyCode)) continue;
+      items.push({
+        story_code: storyCode,
+        category_code: String(batch?.category_code || ''),
+        topic: String(batch?.topic || batch?.languages?.en?.title || ''),
+        en_title: batch?.languages?.en?.title || '',
+        en_story: batch?.languages?.en?.story || '',
+        en_moral: batch?.languages?.en?.moral || '',
+        ur_title: batch?.languages?.ur?.title || '',
+        ur_story: batch?.languages?.ur?.story || '',
+        ur_moral: batch?.languages?.ur?.moral || '',
+        rmu_title: batch?.languages?.rmu?.title || '',
+        rmu_story: batch?.languages?.rmu?.story || '',
+        rmu_moral: batch?.languages?.rmu?.moral || '',
+      });
+    }
+
     return items;
   } catch {
     return [];
@@ -207,9 +266,9 @@ export function scanSingleStory(
     target.ur_title,
     target.ur_story,
     target.ur_moral,
-    target.roman_title,
-    target.roman_story,
-    target.roman_moral,
+    target.rmu_title,
+    target.rmu_story,
+    target.rmu_moral,
   ]
     .filter(Boolean)
     .join(' ')
@@ -225,18 +284,18 @@ export function scanSingleStory(
     }
   }
 
-  // 2. Internal cross-story similarity check on story bodies (only when story text exists)
-  const targetBodyCombined = [target.en_story, target.roman_story]
+  // 2. Internal cross-story similarity check on story bodies
+  const targetBodyCombined = [target.en_story, target.rmu_story]
     .filter(Boolean)
     .join(' ')
     .trim();
 
-  const overlapMatches: Array<{ storyId: string; similarityPct: number }> = [];
+  const overlapMatches: Array<{ storyCode: string; similarityPct: number }> = [];
   if (targetBodyCombined.length > 40) {
     const targetShingles = buildShingles(targetBodyCombined, 5);
     for (const other of allStories) {
-      if (other.story_id === target.story_id) continue;
-      const otherBody = [other.en_story, other.roman_story]
+      if (other.story_code === target.story_code) continue;
+      const otherBody = [other.en_story, other.rmu_story]
         .filter(Boolean)
         .join(' ')
         .trim();
@@ -244,7 +303,7 @@ export function scanSingleStory(
       const otherShingles = buildShingles(otherBody, 5);
       const similarityPct = jaccardSimilarity(targetShingles, otherShingles);
       if (similarityPct >= 25) {
-        overlapMatches.push({ storyId: other.story_id, similarityPct });
+        overlapMatches.push({ storyCode: other.story_code, similarityPct });
       }
     }
   }
@@ -253,19 +312,19 @@ export function scanSingleStory(
   const wordCounts = {
     en: countWords(target.en_story || ''),
     ur: countWords(target.ur_story || ''),
-    roman: countWords(target.roman_story || ''),
+    rmu: countWords(target.rmu_story || ''),
   };
 
   const allLanguagesPopulated =
-    wordCounts.en > 0 && wordCounts.ur > 0 && wordCounts.roman > 0;
+    wordCounts.en > 0 && wordCounts.ur > 0 && wordCounts.rmu > 0;
   const wordCountValid =
     allLanguagesPopulated &&
     wordCounts.en >= 180 &&
     wordCounts.en <= 220 &&
     wordCounts.ur >= 180 &&
     wordCounts.ur <= 220 &&
-    wordCounts.roman >= 180 &&
-    wordCounts.roman <= 220;
+    wordCounts.rmu >= 180 &&
+    wordCounts.rmu <= 220;
 
   const franchiseAndTrademarkClean = franchiseHits.length === 0;
   const internalDuplicateFree = overlapMatches.length === 0;
@@ -290,25 +349,25 @@ export function scanSingleStory(
   }
   if (!internalDuplicateFree) {
     notesParts.push(
-      `Internal overlap found with ${overlapMatches.map((m) => `${m.storyId} (${m.similarityPct}%)`).join(', ')}`
+      `Internal overlap found with ${overlapMatches.map((m) => `${m.storyCode} (${m.similarityPct}%)`).join(', ')}`
     );
   } else {
     notesParts.push('Zero internal copy overlap');
   }
   if (!allLanguagesPopulated) {
-    notesParts.push('Heading verified clean; full EN/UR/ROMAN story body pending submission');
+    notesParts.push('Heading verified clean; full EN/UR/RMU story body pending batch import');
   } else if (!wordCountValid) {
     notesParts.push(
-      `Word count outside 180-220 target (EN:${wordCounts.en}, UR:${wordCounts.ur}, ROMAN:${wordCounts.roman})`
+      `Word count outside 180-220 target (EN:${wordCounts.en}, UR:${wordCounts.ur}, RMU:${wordCounts.rmu})`
     );
   } else {
     notesParts.push('All 3 languages populated & within 180-220 word target');
   }
 
   return {
-    story_id: target.story_id,
+    story_code: target.story_code,
     topic: target.topic,
-    category_id: target.category_id,
+    category_code: target.category_code,
     status,
     safeTickSaved,
     scannedAt: new Date().toISOString(),

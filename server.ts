@@ -1435,20 +1435,26 @@ app.post("/api/stories/copyright-scan", (req, res) => {
     return res.status(403).json({ success: false, error: "Owner authorization required" });
   }
   try {
-    const { storyId, categoryId, scope = "story", autoSaveTick = true, customStory } = req.body || {};
+    const body = req.body || {};
+    const targetStoryCode = body.storyCode || body.storyId;
+    const targetCategoryCode = body.categoryCode || body.categoryId;
+    const scope = body.scope || "story";
+    const autoSaveTick = body.autoSaveTick !== undefined ? Boolean(body.autoSaveTick) : true;
+    const customStory = body.customStory;
+
     const masterInputs = loadMasterStoryInputs();
     const existingScans = readSavedScans();
 
     let targets = masterInputs;
-    if (scope === "story" && storyId) {
-      const found = masterInputs.find((item) => item.story_id === storyId);
+    if (scope === "story" && targetStoryCode) {
+      const found = masterInputs.find((item) => item.story_code === targetStoryCode);
       if (customStory && typeof customStory === "object") {
         targets = [
           {
             ...(found || {
-              story_id: String(storyId),
-              category_id: String(customStory.category_id || categoryId || "CAT-01"),
-              topic: String(customStory.topic || storyId),
+              story_code: String(targetStoryCode),
+              category_code: String(customStory.category_code || targetCategoryCode || "C-001"),
+              topic: String(customStory.topic || targetStoryCode),
             }),
             ...customStory,
           },
@@ -1456,8 +1462,8 @@ app.post("/api/stories/copyright-scan", (req, res) => {
       } else {
         targets = found ? [found] : [];
       }
-    } else if (scope === "category" && categoryId) {
-      targets = masterInputs.filter((item) => item.category_id === categoryId);
+    } else if (scope === "category" && targetCategoryCode) {
+      targets = masterInputs.filter((item) => item.category_code === targetCategoryCode);
     }
 
     if (targets.length === 0) {
@@ -1465,8 +1471,8 @@ app.post("/api/stories/copyright-scan", (req, res) => {
     }
 
     const results = targets.map((target) => {
-      const result = scanSingleStory(target, masterInputs, authCheck.actor, Boolean(autoSaveTick));
-      existingScans[result.story_id] = result;
+      const result = scanSingleStory(target, masterInputs, authCheck.actor, autoSaveTick);
+      existingScans[result.story_code] = result;
       return result;
     });
 
@@ -1491,25 +1497,27 @@ app.post("/api/stories/copyright-save-tick", (req, res) => {
     return res.status(403).json({ success: false, error: "Owner authorization required" });
   }
   try {
-    const { storyId, safeTickSaved = true } = req.body || {};
-    if (!storyId) {
-      return res.status(400).json({ success: false, error: "storyId is required" });
+    const body = req.body || {};
+    const targetStoryCode = body.storyCode || body.storyId;
+    const safeTickSaved = body.safeTickSaved !== undefined ? Boolean(body.safeTickSaved) : true;
+    if (!targetStoryCode) {
+      return res.status(400).json({ success: false, error: "storyCode is required" });
     }
     const scans = readSavedScans();
-    if (!scans[storyId]) {
+    if (!scans[targetStoryCode]) {
       const masterInputs = loadMasterStoryInputs();
-      const target = masterInputs.find((item) => item.story_id === storyId);
+      const target = masterInputs.find((item) => item.story_code === targetStoryCode);
       if (!target) {
         return res.status(404).json({ success: false, error: "Story not found" });
       }
-      scans[storyId] = scanSingleStory(target, masterInputs, authCheck.actor, Boolean(safeTickSaved));
+      scans[targetStoryCode] = scanSingleStory(target, masterInputs, authCheck.actor, safeTickSaved);
     } else {
       const isClean =
-        scans[storyId].checks.franchiseAndTrademarkClean &&
-        scans[storyId].checks.internalDuplicateFree;
-      scans[storyId] = {
-        ...scans[storyId],
-        safeTickSaved: Boolean(safeTickSaved) && isClean,
+        scans[targetStoryCode].checks.franchiseAndTrademarkClean &&
+        scans[targetStoryCode].checks.internalDuplicateFree;
+      scans[targetStoryCode] = {
+        ...scans[targetStoryCode],
+        safeTickSaved: safeTickSaved && isClean,
         scannedAt: new Date().toISOString(),
         scannedBy: authCheck.actor,
       };
@@ -1518,7 +1526,7 @@ app.post("/api/stories/copyright-save-tick", (req, res) => {
     writeSavedScans(scans);
     return res.json({
       success: true,
-      scan: scans[storyId],
+      scan: scans[targetStoryCode],
       scans,
     });
   } catch (error: any) {

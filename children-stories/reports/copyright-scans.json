@@ -1,6 +1,247 @@
 {
-  "updatedAt": "2026-11-17T00:00:00.000Z",
-  "totalScanned": 0,
-  "totalSafeTicked": 0,
-  "scans": {}
+  "updatedAt": "2026-11-21T12:58:24.206Z",
+  "totalScanned": 10,
+  "totalSafeTicked": 10,
+  "scans": {
+    "CS-001": {
+      "story_code": "CS-001",
+      "topic": "The Honest Woodcutter",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.158Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 210,
+          "rmu": 209
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-002": {
+      "story_code": "CS-002",
+      "topic": "The Boy Who Cried Wolf",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.167Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 203,
+          "ur": 210,
+          "rmu": 207
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-003": {
+      "story_code": "CS-003",
+      "topic": "The Hen That Laid the Golden Eggs",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.174Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 213,
+          "rmu": 207
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-004": {
+      "story_code": "CS-004",
+      "topic": "The Bundle of Sticks",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.183Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 206,
+          "rmu": 204
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-005": {
+      "story_code": "CS-005",
+      "topic": "The Magic Seed",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.189Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 196,
+          "ur": 211,
+          "rmu": 207
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-006": {
+      "story_code": "CS-006",
+      "topic": "The Lion and the Mouse",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.193Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 203,
+          "ur": 216,
+          "rmu": 212
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-007": {
+      "story_code": "CS-007",
+      "topic": "The Ant and the Grasshopper",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.196Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 201,
+          "rmu": 200
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-008": {
+      "story_code": "CS-008",
+      "topic": "The Fox and the Grapes",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.199Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 199,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-009": {
+      "story_code": "CS-009",
+      "topic": "The Little Red Hen",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.203Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 196,
+          "ur": 206,
+          "rmu": 202
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-010": {
+      "story_code": "CS-010",
+      "topic": "The Emperor's New Clothes",
+      "category_code": "C-001",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-21T12:58:24.206Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 198,
+          "ur": 217,
+          "rmu": 213
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    }
+  }
 }

@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect, useRef } from 'react';
+import React, { useState, useMemo, useEffect, useRef, UIEvent } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -12,9 +12,9 @@ import {
   ShieldCheck,
   AlertTriangle,
   Loader2,
-  Type,
   ChevronLeft,
   ChevronRight,
+  Sparkles,
 } from 'lucide-react';
 import { ContentItem } from '../../types';
 import {
@@ -27,6 +27,10 @@ import {
   CHILDREN_STORY_CATEGORIES,
   CHILDREN_STORIES_MASTER,
 } from '../../data/childrenStoriesData';
+import {
+  readingProgressService,
+  ReadingProgressItem,
+} from '../../services/readingProgressService';
 
 interface ChildrenStoriesLibraryProps {
   onFavorite?: (item: ContentItem) => void;
@@ -37,12 +41,12 @@ interface ChildrenStoriesLibraryProps {
 
 const LANGUAGE_OPTIONS: Array<{
   code: StoryLanguageCode;
-  label: string;
+  shortLabel: string;
   nativeLabel: string;
 }> = [
-  { code: 'en', label: 'English', nativeLabel: 'English' },
-  { code: 'ur', label: 'Urdu', nativeLabel: 'اردو' },
-  { code: 'roman', label: 'Roman Urdu', nativeLabel: 'Roman Urdu' },
+  { code: 'en', shortLabel: 'EN', nativeLabel: 'EN · English' },
+  { code: 'ur', shortLabel: 'URDU', nativeLabel: 'اردو' },
+  { code: 'rmu', shortLabel: 'ROMAN', nativeLabel: 'ROMAN Urdu' },
 ];
 
 export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
@@ -51,20 +55,25 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   isAdmin = false,
   ownerEmail,
 }) => {
-  // Navigation state: Category Grid -> Category Headings -> Story Detail
-  const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
-  const [selectedStoryId, setSelectedStoryId] = useState<string | null>(null);
+  // Navigation state: Category Grid (C-001..C-033) -> Category Headings -> Story Detail (CS-001..CS-191)
+  const [selectedCategoryCode, setSelectedCategoryCode] = useState<string | null>(null);
+  const [selectedStoryCode, setSelectedStoryCode] = useState<string | null>(null);
 
-  // Selected reading/browsing language (EN | Urdu | Roman Urdu)
+  // Selected reading/browsing language (en | ur | rmu)
   const [selectedLanguage, setSelectedLanguage] = useState<StoryLanguageCode>('en');
 
-  // Search filter
+  // Search & Age Group filters
   const [searchQuery, setSearchQuery] = useState('');
+  const [selectedAgeGroup, setSelectedAgeGroup] = useState<string>('ALL');
 
   // Reader UI controls
   const [fontSize, setFontSize] = useState<'normal' | 'large' | 'huge'>('normal');
-  const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [readingProgress, setReadingProgress] = useState<number>(0);
+  const [copiedCode, setCopiedCode] = useState<string | null>(null);
+  const [readingProgressMap, setReadingProgressMap] = useState<
+    Record<string, ReadingProgressItem>
+  >(() => readingProgressService.getAllItems());
+  const [liveScrollProgress, setLiveScrollProgress] = useState<number>(0);
+  const [celebrateMsg, setCelebrateMsg] = useState<string | null>(null);
   const storyBodyRef = useRef<HTMLDivElement>(null);
 
   // Owner-only Copyright & Copy-Claim Scanner state (never shown to public)
@@ -85,6 +94,16 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     return headers;
   }, [isAdmin, ownerEmail]);
 
+  // Subscribe to reading progress updates
+  useEffect(() => {
+    const unsub = readingProgressService.subscribe((items) => {
+      setReadingProgressMap(items);
+    });
+    return () => {
+      unsub();
+    };
+  }, []);
+
   // Load saved copyright scan records only for owner
   useEffect(() => {
     if (!isAdmin) return;
@@ -102,49 +121,138 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     };
   }, [isAdmin, ownerHeaders]);
 
-  // Reset scroll progress when opening or switching stories/languages
-  useEffect(() => {
-    setReadingProgress(0);
-    const timer = setTimeout(() => {
-      if (storyBodyRef.current) {
-        const el = storyBodyRef.current;
-        if (el.scrollHeight <= el.clientHeight + 20) {
-          setReadingProgress(100);
-        }
-      }
-    }, 60);
-    return () => clearTimeout(timer);
-  }, [selectedStoryId, selectedLanguage]);
+  const ageGroupOptions = useMemo(() => {
+    const groups = new Set<string>();
+    CHILDREN_STORIES_MASTER.forEach((s) => {
+      if (s.age_group) groups.add(s.age_group);
+    });
+    return ['ALL', ...Array.from(groups).sort()];
+  }, []);
 
   const selectedCategory: StoryCategoryRecord | null = useMemo(() => {
-    if (!selectedCategoryId) return null;
+    if (!selectedCategoryCode) return null;
     return (
-      CHILDREN_STORY_CATEGORIES.find((c) => c.category_id === selectedCategoryId) ||
-      null
+      CHILDREN_STORY_CATEGORIES.find(
+        (c) => c.category_code === selectedCategoryCode
+      ) || null
     );
-  }, [selectedCategoryId]);
+  }, [selectedCategoryCode]);
 
   const categoryStories: StoryRecord[] = useMemo(() => {
-    if (!selectedCategoryId) return [];
-    return CHILDREN_STORIES_MASTER.filter(
-      (s) => s.category_id === selectedCategoryId
-    ).sort((a, b) => a.story_number - b.story_number);
-  }, [selectedCategoryId]);
+    if (!selectedCategoryCode) return [];
+    return CHILDREN_STORIES_MASTER.filter((s) => {
+      if (s.category_code !== selectedCategoryCode) return false;
+      if (selectedAgeGroup !== 'ALL' && s.age_group !== selectedAgeGroup) {
+        return false;
+      }
+      if (searchQuery.trim()) {
+        const q = searchQuery.trim().toLowerCase();
+        return (
+          s.story_code.toLowerCase().includes(q) ||
+          s.languages.en.title.toLowerCase().includes(q) ||
+          s.languages.ur.title.toLowerCase().includes(q) ||
+          s.languages.rmu.title.toLowerCase().includes(q) ||
+          s.seo_keywords.en.some((k) => k.toLowerCase().includes(q)) ||
+          s.seo_keywords.ur_rmu.some((k) => k.toLowerCase().includes(q))
+        );
+      }
+      return true;
+    }).sort((a, b) => a.story_number_in_category - b.story_number_in_category);
+  }, [selectedCategoryCode, selectedAgeGroup, searchQuery]);
 
   const selectedStory: StoryRecord | null = useMemo(() => {
-    if (!selectedStoryId) return null;
+    if (!selectedStoryCode) return null;
     return (
-      CHILDREN_STORIES_MASTER.find((s) => s.story_id === selectedStoryId) || null
+      CHILDREN_STORIES_MASTER.find((s) => s.story_code === selectedStoryCode) ||
+      null
     );
-  }, [selectedStoryId]);
+  }, [selectedStoryCode]);
+
+  const toContentItem = (story: StoryRecord): ContentItem => ({
+    id: story.story_code,
+    title: story.languages.en.title,
+    titleUrdu: story.languages.ur.title,
+    category: story.category_name,
+    description: story.languages.en.story || story.topic,
+    descriptionUrdu: story.languages.ur.story || story.languages.ur.title,
+    author: 'Children Story Library',
+    readTime: `${story.reading_time_minutes} min read`,
+    tags: [story.category_name, `Ages ${story.age_group}`, story.story_code],
+    gradient: 'from-sky-600 to-indigo-800',
+    contentBody: story.languages.en.story,
+    contentBodyUrdu: story.languages.ur.story,
+  });
+
+  // Reset scroll progress when opening or switching stories/languages
+  useEffect(() => {
+    setCelebrateMsg(null);
+    if (!selectedStory) {
+      setLiveScrollProgress(0);
+      return;
+    }
+    const existing = readingProgressMap[selectedStory.story_code];
+    setLiveScrollProgress(existing?.isRead ? 100 : existing?.scrollProgress || 0);
+
+    if (storyBodyRef.current) {
+      storyBodyRef.current.scrollTop = 0;
+    }
+    const timer = setTimeout(() => {
+      const el = storyBodyRef.current;
+      const hasBody =
+        selectedStory.languages[selectedLanguage].story.trim().length > 0;
+      if (el && hasBody && el.scrollHeight <= el.clientHeight + 16) {
+        setLiveScrollProgress(100);
+        readingProgressService.updateScrollProgress(
+          toContentItem(selectedStory),
+          100
+        );
+      }
+    }, 80);
+    return () => clearTimeout(timer);
+  }, [selectedStoryCode, selectedLanguage]);
+
+  const handleStoryBodyScroll = (e: UIEvent<HTMLDivElement>) => {
+    if (!selectedStory) return;
+    const hasBody =
+      selectedStory.languages[selectedLanguage].story.trim().length > 0;
+    if (!hasBody) return;
+
+    const target = e.currentTarget;
+    const maxScroll = target.scrollHeight - target.clientHeight;
+    const pct =
+      maxScroll <= 0
+        ? 100
+        : Math.min(100, Math.max(0, Math.round((target.scrollTop / maxScroll) * 100)));
+    setLiveScrollProgress(pct);
+    readingProgressService.updateScrollProgress(toContentItem(selectedStory), pct);
+  };
+
+  const handleToggleReadStatus = async (story: StoryRecord) => {
+    const isCurrentlyRead = Boolean(readingProgressMap[story.story_code]?.isRead);
+    const nextRead = !isCurrentlyRead;
+    const result = await readingProgressService.setReadStatus(
+      toContentItem(story),
+      nextRead,
+      liveScrollProgress
+    );
+    if (result.isRead) {
+      setLiveScrollProgress(100);
+      setCelebrateMsg(
+        result.xpAwarded > 0
+          ? `Story completed! +${result.xpAwarded} XP earned`
+          : 'Story marked as Read ✓'
+      );
+      setTimeout(() => setCelebrateMsg(null), 3000);
+    }
+  };
 
   // Previous / Next story inside current category
   const { prevStory, nextStory } = useMemo(() => {
     if (!selectedStory) return { prevStory: null, nextStory: null };
     const list = CHILDREN_STORIES_MASTER.filter(
-      (s) => s.category_id === selectedStory.category_id
-    ).sort((a, b) => a.story_number - b.story_number);
-    const idx = list.findIndex((s) => s.story_id === selectedStory.story_id);
+      (s) => s.category_code === selectedStory.category_code
+    ).sort((a, b) => a.story_number_in_category - b.story_number_in_category);
+    const idx = list.findIndex((s) => s.story_code === selectedStory.story_code);
     return {
       prevStory: idx > 0 ? list[idx - 1] : null,
       nextStory: idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null,
@@ -154,41 +262,56 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   // Filtered categories & quick-matched headings when searching
   const filteredCategories = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    if (!q) return CHILDREN_STORY_CATEGORIES;
     return CHILDREN_STORY_CATEGORIES.filter((cat) => {
+      const catStories = CHILDREN_STORIES_MASTER.filter(
+        (s) =>
+          s.category_code === cat.category_code &&
+          (selectedAgeGroup === 'ALL' || s.age_group === selectedAgeGroup)
+      );
+      if (catStories.length === 0) return false;
+      if (!q) return true;
+
       const catMatch =
         cat.category_name.toLowerCase().includes(q) ||
         cat.category_name_ur.toLowerCase().includes(q) ||
-        cat.category_name_roman.toLowerCase().includes(q) ||
-        cat.category_id.toLowerCase().includes(q);
+        cat.category_name_rmu.toLowerCase().includes(q) ||
+        cat.category_code.toLowerCase().includes(q);
       if (catMatch) return true;
-      return CHILDREN_STORIES_MASTER.some(
+
+      return catStories.some(
         (s) =>
-          s.category_id === cat.category_id &&
-          (s.languages.en.title.toLowerCase().includes(q) ||
-            s.languages.ur.title.toLowerCase().includes(q) ||
-            s.languages.roman.title.toLowerCase().includes(q) ||
-            s.story_id.toLowerCase().includes(q))
+          s.languages.en.title.toLowerCase().includes(q) ||
+          s.languages.ur.title.toLowerCase().includes(q) ||
+          s.languages.rmu.title.toLowerCase().includes(q) ||
+          s.story_code.toLowerCase().includes(q) ||
+          s.seo_keywords.en.some((k) => k.toLowerCase().includes(q)) ||
+          s.seo_keywords.ur_rmu.some((k) => k.toLowerCase().includes(q))
       );
     });
-  }, [searchQuery]);
+  }, [searchQuery, selectedAgeGroup]);
 
   const matchedStoriesFromSearch = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q || q.length < 2) return [];
-    return CHILDREN_STORIES_MASTER.filter(
-      (s) =>
+    return CHILDREN_STORIES_MASTER.filter((s) => {
+      if (selectedAgeGroup !== 'ALL' && s.age_group !== selectedAgeGroup) {
+        return false;
+      }
+      return (
         s.languages.en.title.toLowerCase().includes(q) ||
         s.languages.ur.title.toLowerCase().includes(q) ||
-        s.languages.roman.title.toLowerCase().includes(q) ||
-        s.story_id.toLowerCase().includes(q)
-    ).slice(0, 12);
-  }, [searchQuery]);
+        s.languages.rmu.title.toLowerCase().includes(q) ||
+        s.story_code.toLowerCase().includes(q) ||
+        s.seo_keywords.en.some((k) => k.toLowerCase().includes(q)) ||
+        s.seo_keywords.ur_rmu.some((k) => k.toLowerCase().includes(q))
+      );
+    }).slice(0, 12);
+  }, [searchQuery, selectedAgeGroup]);
 
   // Helpers for displaying category name & description in selected language
   const getCategoryTitle = (cat: StoryCategoryRecord, lang: StoryLanguageCode) => {
     if (lang === 'ur') return cat.category_name_ur;
-    if (lang === 'roman') return cat.category_name_roman;
+    if (lang === 'rmu') return cat.category_name_rmu;
     return cat.category_name;
   };
 
@@ -197,54 +320,39 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     lang: StoryLanguageCode
   ) => {
     if (lang === 'ur') return cat.category_description_ur;
-    if (lang === 'roman') return cat.category_description_roman;
+    if (lang === 'rmu') return cat.category_description_rmu;
     return cat.category_description;
   };
 
-  const handleOpenCategory = (categoryId: string) => {
-    setSelectedCategoryId(categoryId);
-    setSelectedStoryId(null);
+  const handleOpenCategory = (categoryCode: string) => {
+    setSelectedCategoryCode(categoryCode);
+    setSelectedStoryCode(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleOpenStory = (story: StoryRecord) => {
-    setSelectedCategoryId(story.category_id);
-    setSelectedStoryId(story.story_id);
+    setSelectedCategoryCode(story.category_code);
+    setSelectedStoryCode(story.story_code);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleBackToCategories = () => {
-    setSelectedCategoryId(null);
-    setSelectedStoryId(null);
+    setSelectedCategoryCode(null);
+    setSelectedStoryCode(null);
     setScanFeedback(null);
   };
 
   const handleBackToHeadings = () => {
-    setSelectedStoryId(null);
+    setSelectedStoryCode(null);
     setScanFeedback(null);
   };
-
-  const toContentItem = (story: StoryRecord): ContentItem => ({
-    id: story.story_id,
-    title: story.languages.en.title,
-    titleUrdu: story.languages.ur.title,
-    category: story.category_name,
-    description: story.languages.en.story || story.topic,
-    descriptionUrdu: story.languages.ur.story || story.languages.ur.title,
-    author: 'Children Story Library',
-    readTime: `${story.reading_time_minutes} min read`,
-    tags: [story.category_name, `Ages ${story.age_group}`],
-    gradient: 'from-sky-600 to-indigo-800',
-    contentBody: story.languages.en.story,
-    contentBodyUrdu: story.languages.ur.story,
-  });
 
   const handleCopyStory = (story: StoryRecord) => {
     const langBlock = story.languages[selectedLanguage];
     const moralPrefix =
       selectedLanguage === 'ur'
         ? 'سبق'
-        : selectedLanguage === 'roman'
+        : selectedLanguage === 'rmu'
         ? 'Sabaq'
         : 'Moral of the Story';
 
@@ -258,22 +366,22 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       .join('\n');
 
     navigator.clipboard?.writeText(text);
-    setCopiedId(story.story_id);
-    setTimeout(() => setCopiedId(null), 2000);
+    setCopiedCode(story.story_code);
+    setTimeout(() => setCopiedCode(null), 2000);
   };
 
   // Owner-only scan trigger
   const handleRunCopyrightScan = async (
     scope: 'story' | 'category' | 'all',
-    storyId?: string,
-    categoryId?: string
+    storyCode?: string,
+    categoryCode?: string
   ) => {
     if (!isAdmin) return;
     setIsScanning(true);
     setScanFeedback(null);
     try {
-      const targetStory = storyId
-        ? CHILDREN_STORIES_MASTER.find((s) => s.story_id === storyId)
+      const targetStory = storyCode
+        ? CHILDREN_STORIES_MASTER.find((s) => s.story_code === storyCode)
         : undefined;
 
       const res = await fetch('/api/stories/copyright-scan', {
@@ -281,13 +389,13 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
         headers: ownerHeaders,
         body: JSON.stringify({
           scope,
-          storyId,
-          categoryId,
+          storyCode,
+          categoryCode,
           autoSaveTick: true,
           customStory: targetStory
             ? {
-                story_id: targetStory.story_id,
-                category_id: targetStory.category_id,
+                story_code: targetStory.story_code,
+                category_code: targetStory.category_code,
                 topic: targetStory.topic,
                 en_title: targetStory.languages.en.title,
                 en_story: targetStory.languages.en.story,
@@ -295,9 +403,9 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 ur_title: targetStory.languages.ur.title,
                 ur_story: targetStory.languages.ur.story,
                 ur_moral: targetStory.languages.ur.moral,
-                roman_title: targetStory.languages.roman.title,
-                roman_story: targetStory.languages.roman.story,
-                roman_moral: targetStory.languages.roman.moral,
+                rmu_title: targetStory.languages.rmu.title,
+                rmu_story: targetStory.languages.rmu.story,
+                rmu_moral: targetStory.languages.rmu.moral,
               }
             : undefined,
         }),
@@ -320,13 +428,13 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     }
   };
 
-  const handleToggleSafeTick = async (storyId: string, nextValue: boolean) => {
+  const handleToggleSafeTick = async (storyCode: string, nextValue: boolean) => {
     if (!isAdmin) return;
     try {
       const res = await fetch('/api/stories/copyright-save-tick', {
         method: 'POST',
         headers: ownerHeaders,
-        body: JSON.stringify({ storyId, safeTickSaved: nextValue }),
+        body: JSON.stringify({ storyCode, safeTickSaved: nextValue }),
       });
       const data = await res.json();
       if (res.ok && data?.success && data.scans) {
@@ -342,7 +450,15 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     [scanMap]
   );
 
-  // Reusable Language Switcher Bar (English | اردو | Roman Urdu)
+  const totalReadStories = useMemo(
+    () =>
+      CHILDREN_STORIES_MASTER.filter((s) =>
+        Boolean(readingProgressMap[s.story_code]?.isRead)
+      ).length,
+    [readingProgressMap]
+  );
+
+  // Reusable Language Switcher Bar (EN | اردو | ROMAN)
   const renderLanguageBar = (compact = false) => (
     <div
       role="tablist"
@@ -365,7 +481,11 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 : 'text-slate-700 hover:bg-white/70 hover:text-slate-900'
             }`}
           >
-            <span className={lang.code === 'ur' ? 'font-urdu text-base leading-none py-0.5' : ''}>
+            <span
+              className={
+                lang.code === 'ur' ? 'font-urdu text-base leading-none py-0.5' : ''
+              }
+            >
               {lang.nativeLabel}
             </span>
           </button>
@@ -375,14 +495,17 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   );
 
   // ============================================================================
-  // LEVEL 3: STORY DETAIL / READING VIEW (Language-Specific)
+  // LEVEL 3: STORY DETAIL / READING VIEW (Language-Specific + Reading Progress)
   // ============================================================================
   if (selectedStory && selectedCategory) {
     const langContent = selectedStory.languages[selectedLanguage];
-    const isUrdu = selectedLanguage === 'ur';
-    const isFav = Boolean(favorites[selectedStory.story_id]);
+    const isUrdu = langContent.dir === 'rtl' || selectedLanguage === 'ur';
+    const isFav = Boolean(favorites[selectedStory.story_code]);
     const hasStoryBody = langContent.story.trim().length > 0;
-    const scanResult = scanMap[selectedStory.story_id];
+    const scanResult = scanMap[selectedStory.story_code];
+    const storyProgress = readingProgressMap[selectedStory.story_code];
+    const isRead = Boolean(storyProgress?.isRead);
+    const displayProgress = isRead ? 100 : liveScrollProgress;
 
     const bodySizeClass =
       fontSize === 'huge'
@@ -403,36 +526,46 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     > = {
       en: {
         heading: 'English Story Ready for Publishing',
-        body: 'This topic heading is registered in the Children’s Story Library. Once the original 180–220 word English story text is added, it will appear right here with its moral lesson.',
+        body: 'This topic heading is registered under strict code ' +
+          langContent.lang_code +
+          '. Once the 180–220 word English JSON batch is imported, the full story and moral lesson will display right here.',
         moralLabel: 'Moral of the Story',
       },
       ur: {
         heading: 'اردو کہانی شامل کرنے کے لیے تیار ہے',
-        body: 'یہ عنوان چلڈرن اسٹوری لائبریری میں محفوظ کر دیا گیا ہے۔ جیسے ہی ۱۸۰ سے ۲۲۰ الفاظ پر مشتمل اصل اردو کہانی شامل کی جائے گی، مکمل کہانی اور سبق یہاں ظاہر ہو جائیں گے۔',
+        body:
+          'یہ عنوان کوڈ ' +
+          langContent.lang_code +
+          ' کے تحت محفوظ کر دیا گیا ہے۔ جیسے ہی ۱۸۰ سے ۲۲۰ الفاظ پر مشتمل اردو کہانی کا بیچ شامل ہوگا، مکمل کہانی اور سبق یہاں ظاہر ہو جائیں گے۔',
         moralLabel: 'سبق',
       },
-      roman: {
+      rmu: {
         heading: 'Roman Urdu Kahani Shamil Hone Ke Liye Tayyar Hai',
-        body: 'Yeh unwan Children’s Story Library mein mehfooz kar diya gaya hai. Jaise hi 180 se 220 alfaaz par mushtamil asal Roman Urdu kahani shamil ki jayegi, mukammal kahani aur sabaq yahan nazar aayenge.',
+        body:
+          'Yeh unwan code ' +
+          langContent.lang_code +
+          ' ke tehat mehfooz kar diya gaya hai. Jaise hi 180 se 220 alfaaz ka Roman Urdu JSON batch import hoga, mukammal kahani aur sabaq yahan nazar aayenge.',
         moralLabel: 'Sabaq',
       },
     };
 
     return (
       <div className="space-y-6">
-        {/* Top Navigation + Language Switcher */}
+        {/* Top Navigation + Language Switcher (EN | اردو | ROMAN) */}
         <div className="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
             <button
               onClick={handleBackToHeadings}
-              className="px-3.5 py-2 min-h-[40px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors cursor-pointer"
+              className="px-3.5 py-2 min-h-[42px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>Back to {selectedCategory.category_name}</span>
+              <span>
+                Back to {selectedCategory.category_code} · {selectedCategory.category_name}
+              </span>
             </button>
-            <div className="hidden sm:flex items-center gap-2 text-xs text-slate-500 truncate">
-              <span className="font-mono font-semibold text-slate-700">
-                {selectedStory.story_id}
+            <div className="hidden md:flex items-center gap-2 text-xs text-slate-500 truncate">
+              <span className="font-mono font-bold text-slate-800">
+                {selectedStory.story_code}
               </span>
               <span aria-hidden="true">·</span>
               <span>Ages {selectedStory.age_group}</span>
@@ -448,11 +581,19 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
 
         {/* Reading Canvas */}
         <article className="bg-white rounded-3xl border border-slate-200/90 shadow-xs overflow-hidden">
-          {/* Progress Bar */}
-          <div className="h-1 bg-slate-100 w-full">
+          {/* Live Reading Progress Bar */}
+          <div
+            role="progressbar"
+            aria-valuenow={displayProgress}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            className="h-1.5 bg-slate-100 w-full"
+          >
             <div
-              className="h-full bg-sky-600 transition-all duration-200"
-              style={{ width: `${readingProgress}%` }}
+              className={`h-full transition-all duration-200 ${
+                isRead ? 'bg-emerald-500' : 'bg-sky-600'
+              }`}
+              style={{ width: `${displayProgress}%` }}
             />
           </div>
 
@@ -463,17 +604,40 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 {getCategoryTitle(selectedCategory, selectedLanguage)}
               </span>
               <span aria-hidden="true">·</span>
-              <span className="tabular-nums">
-                Story {String(selectedStory.story_number).padStart(2, '0')}
+              <span className="font-mono tabular-nums">
+                {langContent.lang_code}
               </span>
               <span aria-hidden="true">·</span>
               <span className="inline-flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5 text-slate-400" />
                 {selectedStory.reading_time_minutes} min read
               </span>
+              <span aria-hidden="true">·</span>
+              <span className="tabular-nums font-semibold text-slate-700">
+                {isRead ? '✓ Read' : `${displayProgress}% read`}
+              </span>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              {/* Mark as Read / Completed Button */}
+              {hasStoryBody && (
+                <button
+                  onClick={() => handleToggleReadStatus(selectedStory)}
+                  className={`px-3 py-2 min-h-[40px] rounded-xl border text-xs font-bold flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors ${
+                    isRead
+                      ? 'bg-emerald-50 border-emerald-300 text-emerald-800'
+                      : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
+                  }`}
+                >
+                  <CheckCircle2
+                    className={`w-4 h-4 ${
+                      isRead ? 'text-emerald-600' : 'text-slate-400'
+                    }`}
+                  />
+                  <span>{isRead ? 'Read ✓' : 'Mark Read'}</span>
+                </button>
+              )}
+
               {/* Font Size Switcher */}
               <div className="flex items-center bg-white border border-slate-200 rounded-xl p-0.5">
                 {(['normal', 'large', 'huge'] as const).map((sz, i) => (
@@ -510,7 +674,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 onClick={() => handleCopyStory(selectedStory)}
                 className="px-3 py-2 min-h-[40px] rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
               >
-                {copiedId === selectedStory.story_id ? (
+                {copiedCode === selectedStory.story_code ? (
                   <>
                     <Check className="w-4 h-4 text-emerald-600" />
                     <span>Copied</span>
@@ -525,17 +689,25 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             </div>
           </div>
 
+          {celebrateMsg && (
+            <div className="px-6 py-2 bg-emerald-50 border-b border-emerald-200 text-emerald-800 text-xs font-bold flex items-center justify-center gap-2">
+              <Sparkles className="w-4 h-4 text-emerald-600 shrink-0" />
+              <span>{celebrateMsg}</span>
+            </div>
+          )}
+
           {/* Story Content Body (Strictly matches selected language & direction) */}
           <div
             ref={storyBodyRef}
-            dir={isUrdu ? 'rtl' : 'ltr'}
-            className={`px-6 sm:px-10 py-8 sm:py-10 max-w-3xl mx-auto ${
+            onScroll={handleStoryBodyScroll}
+            dir={langContent.dir}
+            className={`px-6 sm:px-10 py-8 sm:py-10 max-w-3xl mx-auto max-h-[65vh] overflow-y-auto ${
               isUrdu ? 'text-right' : 'text-left'
             }`}
           >
             <p className="text-xs font-mono font-semibold text-slate-400 mb-2" dir="ltr">
-              {selectedStory.story_id} · {selectedLanguage.toUpperCase()} · AGES{' '}
-              {selectedStory.age_group}
+              {selectedStory.category_code} · {selectedStory.story_code} ·{' '}
+              {langContent.lang_code} · AGES {selectedStory.age_group}
             </p>
 
             <h1
@@ -570,7 +742,9 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                       </p>
                       <p
                         className={`font-semibold text-slate-900 ${
-                          isUrdu ? 'font-urdu text-xl leading-[2.2]' : 'text-base sm:text-lg'
+                          isUrdu
+                            ? 'font-urdu text-xl leading-[2.2]'
+                            : 'text-base sm:text-lg'
                         }`}
                       >
                         {langContent.moral}
@@ -605,7 +779,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             <button
               disabled={!prevStory}
               onClick={() => prevStory && handleOpenStory(prevStory)}
-              className={`px-4 py-2.5 min-h-[40px] rounded-xl text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap transition-colors ${
+              className={`px-4 py-2.5 min-h-[42px] rounded-xl text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap transition-colors ${
                 prevStory
                   ? 'bg-white border border-slate-200 text-slate-800 hover:bg-slate-100 cursor-pointer'
                   : 'bg-slate-100 text-slate-400 cursor-not-allowed'
@@ -618,7 +792,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             <button
               disabled={!nextStory}
               onClick={() => nextStory && handleOpenStory(nextStory)}
-              className={`px-4 py-2.5 min-h-[40px] rounded-xl text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap transition-colors ${
+              className={`px-4 py-2.5 min-h-[42px] rounded-xl text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap transition-colors ${
                 nextStory
                   ? 'bg-sky-600 text-white hover:bg-sky-700 cursor-pointer shadow-xs'
                   : 'bg-slate-100 text-slate-400 cursor-not-allowed'
@@ -640,7 +814,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   <span>Owner Private Verification · Hidden From Public</span>
                 </div>
                 <h3 className="text-base sm:text-lg font-bold text-white">
-                  Copyright &amp; Copy-Claim Scanner ({selectedStory.story_id})
+                  Copyright &amp; Copy-Claim Scanner ({selectedStory.story_code})
                 </h3>
               </div>
 
@@ -649,8 +823,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   onClick={() =>
                     handleRunCopyrightScan(
                       'story',
-                      selectedStory.story_id,
-                      selectedStory.category_id
+                      selectedStory.story_code,
+                      selectedStory.category_code
                     )
                   }
                   disabled={isScanning}
@@ -668,7 +842,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   <button
                     onClick={() =>
                       handleToggleSafeTick(
-                        selectedStory.story_id,
+                        selectedStory.story_code,
                         !scanResult.safeTickSaved
                       )
                     }
@@ -735,8 +909,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   <span className="text-slate-400 block">Word Count (180–220)</span>
                   <span className="font-mono font-bold text-slate-200 tabular-nums">
                     EN:{scanResult.checks.wordCounts.en} · UR:
-                    {scanResult.checks.wordCounts.ur} · RM:
-                    {scanResult.checks.wordCounts.roman}
+                    {scanResult.checks.wordCounts.ur} · RMU:
+                    {scanResult.checks.wordCounts.rmu}
                   </span>
                 </div>
 
@@ -773,23 +947,26 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
           <div className="flex items-center gap-3">
             <button
               onClick={handleBackToCategories}
-              className="px-3.5 py-2 min-h-[40px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
+              className="px-3.5 py-2 min-h-[42px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />
               <span>All 33 Categories</span>
             </button>
-            <span className="text-xs font-mono font-bold text-slate-400">
-              {selectedCategory.category_id} · {categoryStories.length} Headings
+            <span className="text-xs font-mono font-bold text-slate-500">
+              {selectedCategory.category_code} · {categoryStories.length} Stories
             </span>
           </div>
 
-          {/* Language Switcher at the TOP inside the Category */}
           <div className="flex flex-wrap items-center gap-3">
             {renderLanguageBar()}
             {isAdmin && (
               <button
                 onClick={() =>
-                  handleRunCopyrightScan('category', undefined, selectedCategory.category_id)
+                  handleRunCopyrightScan(
+                    'category',
+                    undefined,
+                    selectedCategory.category_code
+                  )
                 }
                 disabled={isScanning}
                 className="px-3.5 py-2 min-h-[40px] rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-300 text-xs font-bold flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
@@ -820,8 +997,11 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             isUrdu ? 'text-right' : 'text-left'
           }`}
         >
-          <p className="text-xs font-bold uppercase tracking-wider text-sky-700 mb-1" dir="ltr">
-            Category {String(selectedCategory.category_number).padStart(2, '0')} ·{' '}
+          <p
+            className="text-xs font-bold uppercase tracking-wider text-sky-700 mb-1"
+            dir="ltr"
+          >
+            {selectedCategory.category_code} ·{' '}
             {selectedLanguage === 'en'
               ? 'English'
               : selectedLanguage === 'ur'
@@ -839,7 +1019,9 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
           </h2>
           <p
             className={`text-slate-600 mt-2 max-w-2xl ${
-              isUrdu ? 'font-urdu text-lg sm:text-xl leading-[2.2]' : 'text-sm sm:text-base'
+              isUrdu
+                ? 'font-urdu text-lg sm:text-xl leading-[2.2]'
+                : 'text-sm sm:text-base'
             }`}
           >
             {getCategoryDescription(selectedCategory, selectedLanguage)}
@@ -849,15 +1031,17 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
         {/* Headings Grid / List in the Selected Language */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {categoryStories.map((story) => {
-            const headingTitle = story.languages[selectedLanguage].title;
-            const hasBody = story.languages[selectedLanguage].story.trim().length > 0;
-            const scan = scanMap[story.story_id];
+            const langBlock = story.languages[selectedLanguage];
+            const hasBody = langBlock.story.trim().length > 0;
+            const scan = scanMap[story.story_code];
+            const progress = readingProgressMap[story.story_code];
+            const isRead = Boolean(progress?.isRead);
 
             return (
               <button
-                key={story.story_id}
+                key={story.story_code}
                 onClick={() => handleOpenStory(story)}
-                dir={isUrdu ? 'rtl' : 'ltr'}
+                dir={langBlock.dir}
                 className={`group bg-white rounded-2xl border border-slate-200/90 hover:border-sky-400 hover:shadow-md p-5 transition-all cursor-pointer flex items-center justify-between gap-4 ${
                   isUrdu ? 'text-right' : 'text-left'
                 }`}
@@ -865,37 +1049,52 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 <div className="min-w-0 flex-1 space-y-1.5">
                   <div
                     dir="ltr"
-                    className={`flex items-center gap-2 text-xs text-slate-500 ${
+                    className={`flex flex-wrap items-center gap-2 text-xs text-slate-500 ${
                       isUrdu ? 'justify-end' : 'justify-start'
                     }`}
                   >
                     <span className="font-mono font-bold text-sky-700 tabular-nums">
-                      {String(story.story_number).padStart(2, '0')}
+                      {story.story_code}
                     </span>
                     <span aria-hidden="true">·</span>
-                    <span className="font-mono">{story.story_id}</span>
+                    <span>{langBlock.lang_code}</span>
                     <span aria-hidden="true">·</span>
-                    <span>{hasBody ? 'Ready to Read' : 'Heading Added'}</span>
+                    <span>Ages {story.age_group}</span>
+                    <span aria-hidden="true">·</span>
+                    <span>{hasBody ? 'Ready to Read' : 'Pending Story JSON'}</span>
+
+                    {isRead && (
+                      <>
+                        <span aria-hidden="true">·</span>
+                        <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
+                          <CheckCircle2 className="w-3.5 h-3.5" />
+                          Read ✓
+                        </span>
+                      </>
+                    )}
 
                     {/* Owner-only Safe Tick Indicator */}
                     {isAdmin && scan?.safeTickSaved && (
                       <>
                         <span aria-hidden="true">·</span>
                         <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
-                          <CheckCircle2 className="w-3.5 h-3.5" />
+                          <ShieldCheck className="w-3.5 h-3.5" />
                           Safe ✓
                         </span>
                       </>
                     )}
-                    {isAdmin && scan && !scan.safeTickSaved && scan.status === 'flagged' && (
-                      <>
-                        <span aria-hidden="true">·</span>
-                        <span className="inline-flex items-center gap-1 text-rose-600 font-bold">
-                          <AlertTriangle className="w-3.5 h-3.5" />
-                          Flagged
-                        </span>
-                      </>
-                    )}
+                    {isAdmin &&
+                      scan &&
+                      !scan.safeTickSaved &&
+                      scan.status === 'flagged' && (
+                        <>
+                          <span aria-hidden="true">·</span>
+                          <span className="inline-flex items-center gap-1 text-rose-600 font-bold">
+                            <AlertTriangle className="w-3.5 h-3.5" />
+                            Flagged
+                          </span>
+                        </>
+                      )}
                   </div>
 
                   <h3
@@ -905,13 +1104,13 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                         : 'text-base sm:text-lg leading-snug'
                     }`}
                   >
-                    {headingTitle}
+                    {langBlock.title}
                   </h3>
                 </div>
 
                 <span
                   aria-hidden="true"
-                  className="w-9 h-9 rounded-xl bg-slate-100 group-hover:bg-sky-50 text-slate-600 group-hover:text-sky-700 flex items-center justify-center shrink-0 transition-colors"
+                  className="w-10 h-10 rounded-xl bg-slate-100 group-hover:bg-sky-50 text-slate-600 group-hover:text-sky-700 flex items-center justify-center shrink-0 transition-colors"
                 >
                   {isUrdu ? (
                     <ArrowLeft className="w-4 h-4" />
@@ -928,7 +1127,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   }
 
   // ============================================================================
-  // LEVEL 1: ALL 33 CATEGORIES DIRECTORY VIEW
+  // LEVEL 1: ALL 33 CATEGORIES DIRECTORY VIEW (C-001 .. C-033)
   // ============================================================================
   const isUrdu = selectedLanguage === 'ur';
 
@@ -957,7 +1156,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
           <button
             onClick={() => handleRunCopyrightScan('all')}
             disabled={isScanning}
-            className="px-4 py-2.5 min-h-[40px] rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2 whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-60 transition-colors"
+            className="px-4 py-2.5 min-h-[42px] rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2 whitespace-nowrap shrink-0 cursor-pointer disabled:opacity-60 transition-colors"
           >
             {isScanning ? (
               <Loader2 className="w-4 h-4 animate-spin" />
@@ -969,24 +1168,51 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
         </div>
       )}
 
-      {/* Search & Language Filter Toolbar */}
-      <div className="bg-white rounded-2xl border border-slate-200/90 p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div className="relative flex-1">
-          <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search 33 categories or 191 story headings (English, Urdu, Roman)..."
-            className="w-full pl-10 pr-4 py-2.5 min-h-[42px] bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-sky-500"
-          />
+      {/* Search, Age Group Filter & Language Switcher Toolbar */}
+      <div className="bg-white rounded-2xl border border-slate-200/90 p-4 space-y-3">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div className="relative flex-1">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search C-001..C-033, CS-001..CS-191, headings, or keywords..."
+              className="w-full pl-10 pr-4 py-2.5 min-h-[42px] bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-sky-500"
+            />
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between sm:justify-end gap-2.5">
+            {/* Age Group Filter */}
+            <div className="flex items-center gap-1.5 bg-slate-100 rounded-xl p-1 border border-slate-200/70">
+              {ageGroupOptions.map((age) => (
+                <button
+                  key={age}
+                  onClick={() => setSelectedAgeGroup(age)}
+                  className={`px-3 py-1.5 min-h-[36px] rounded-lg text-xs font-bold whitespace-nowrap cursor-pointer transition-colors ${
+                    selectedAgeGroup === age
+                      ? 'bg-white text-slate-900 shadow-2xs'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }`}
+                >
+                  {age === 'ALL' ? 'All Ages' : `Ages ${age}`}
+                </button>
+              ))}
+            </div>
+
+            {renderLanguageBar(true)}
+          </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between sm:justify-end gap-3">
-          <span className="text-xs font-semibold text-slate-500 tabular-nums whitespace-nowrap">
-            {filteredCategories.length} Categories · {CHILDREN_STORIES_MASTER.length} Topics
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 text-xs font-semibold text-slate-500 tabular-nums">
+          <span>
+            {filteredCategories.length} Categories (C-001–C-033) ·{' '}
+            {CHILDREN_STORIES_MASTER.length} Stories (CS-001–CS-191)
           </span>
-          {renderLanguageBar(true)}
+          <span>
+            Reading Progress: {totalReadStories} / {CHILDREN_STORIES_MASTER.length}{' '}
+            Read
+          </span>
         </div>
       </div>
 
@@ -997,27 +1223,35 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             Matching Story Headings ({matchedStoriesFromSearch.length})
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-            {matchedStoriesFromSearch.map((story) => (
-              <button
-                key={story.story_id}
-                onClick={() => handleOpenStory(story)}
-                dir={isUrdu ? 'rtl' : 'ltr'}
-                className={`p-3 rounded-xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-300 transition-colors cursor-pointer ${
-                  isUrdu ? 'text-right' : 'text-left'
-                }`}
-              >
-                <span className="block text-[11px] font-mono text-sky-700 font-bold" dir="ltr">
-                  {story.story_id} · {story.category_name}
-                </span>
-                <span
-                  className={`block font-bold text-slate-900 mt-0.5 ${
-                    isUrdu ? 'font-urdu text-lg leading-[2.1]' : 'text-sm'
+            {matchedStoriesFromSearch.map((story) => {
+              const langBlock = story.languages[selectedLanguage];
+              return (
+                <button
+                  key={story.story_code}
+                  onClick={() => handleOpenStory(story)}
+                  dir={langBlock.dir}
+                  className={`p-3 rounded-xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-300 transition-colors cursor-pointer ${
+                    langBlock.dir === 'rtl' ? 'text-right' : 'text-left'
                   }`}
                 >
-                  {story.languages[selectedLanguage].title}
-                </span>
-              </button>
-            ))}
+                  <span
+                    className="block text-[11px] font-mono text-sky-700 font-bold"
+                    dir="ltr"
+                  >
+                    {story.category_code} · {story.story_code} · {langBlock.lang_code}
+                  </span>
+                  <span
+                    className={`block font-bold text-slate-900 mt-0.5 ${
+                      langBlock.dir === 'rtl'
+                        ? 'font-urdu text-lg leading-[2.1]'
+                        : 'text-sm'
+                    }`}
+                  >
+                    {langBlock.title}
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </div>
       )}
@@ -1025,9 +1259,12 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       {/* 33 Categories Grid */}
       {filteredCategories.length === 0 ? (
         <div className="bg-white rounded-2xl border border-slate-200/90 p-10 text-center space-y-2">
-          <p className="text-base font-bold text-slate-800">No matching categories found</p>
+          <p className="text-base font-bold text-slate-800">
+            No matching categories found
+          </p>
           <p className="text-sm text-slate-500">
-            Try clearing your search query to browse all 33 story categories.
+            Try clearing your search query or age filter to browse all 33 story
+            categories.
           </p>
         </div>
       ) : (
@@ -1035,18 +1272,21 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
           {filteredCategories.map((cat) => {
             const catTitle = getCategoryTitle(cat, selectedLanguage);
             const catDesc = getCategoryDescription(cat, selectedLanguage);
+            const catStories = CHILDREN_STORIES_MASTER.filter(
+              (s) => s.category_code === cat.category_code
+            );
+            const catReadCount = catStories.filter((s) =>
+              Boolean(readingProgressMap[s.story_code]?.isRead)
+            ).length;
             const catSafeCount = isAdmin
-              ? CHILDREN_STORIES_MASTER.filter(
-                  (s) =>
-                    s.category_id === cat.category_id &&
-                    scanMap[s.story_id]?.safeTickSaved
-                ).length
+              ? catStories.filter((s) => scanMap[s.story_code]?.safeTickSaved)
+                  .length
               : 0;
 
             return (
               <button
-                key={cat.category_id}
-                onClick={() => handleOpenCategory(cat.category_id)}
+                key={cat.category_code}
+                onClick={() => handleOpenCategory(cat.category_code)}
                 dir={isUrdu ? 'rtl' : 'ltr'}
                 className={`group bg-white rounded-2xl border border-slate-200/90 hover:border-sky-400 hover:shadow-lg p-5 sm:p-6 transition-all cursor-pointer flex flex-col justify-between gap-4 ${
                   isUrdu ? 'text-right' : 'text-left'
@@ -1060,10 +1300,10 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                     }`}
                   >
                     <span className="font-mono font-bold text-sky-700 tabular-nums">
-                      {String(cat.category_number).padStart(2, '0')} · {cat.category_id}
+                      {cat.category_code}
                     </span>
                     <span className="font-semibold text-slate-500 tabular-nums">
-                      {cat.story_count} Headings
+                      {cat.story_count} Stories
                     </span>
                   </div>
 
@@ -1096,11 +1336,18 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 >
                   {isAdmin && catSafeCount > 0 ? (
                     <span className="inline-flex items-center gap-1 font-bold text-emerald-700 tabular-nums">
-                      <CheckCircle2 className="w-3.5 h-3.5" />
+                      <ShieldCheck className="w-3.5 h-3.5" />
                       {catSafeCount}/{cat.story_count} Safe ✓
                     </span>
+                  ) : catReadCount > 0 ? (
+                    <span className="inline-flex items-center gap-1 font-bold text-emerald-700 tabular-nums">
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                      {catReadCount}/{cat.story_count} Read
+                    </span>
                   ) : (
-                    <span className="text-slate-400 font-medium">EN · اردو · Roman</span>
+                    <span className="text-slate-400 font-medium">
+                      EN · اردو · ROMAN
+                    </span>
                   )}
 
                   <span className="font-bold text-sky-600 group-hover:text-sky-700 inline-flex items-center gap-1 whitespace-nowrap">

@@ -1,0 +1,1732 @@
+{
+  "descriptions": {
+    "C-001": {
+      "en": "Timeless tales teaching honesty, kindness, hard work, and wise choices.",
+      "ur": "سچائی، ایمانداری، محنت اور اچھے اخلاق سکھانے والی سبق آموز کہانیاں۔",
+      "rmu": "Sachai, imaandari, mehnat aur ache akhlaq sikhane wali sabaq aamoz kahaniyan.",
+      "folder_slug": "moral"
+    },
+    "C-002": {
+      "en": "Playful animal kingdom adventures filled with wit, patience, and friendship.",
+      "ur": "جانوروں کی دنیا کے دلچسپ قصے جو عقلمندی، صبر اور دوستی سکھاتے ہیں۔",
+      "rmu": "Janwaron ki duniya ke dilchasp qisse jo aqalmandi, sabr aur dosti sikhate hain.",
+      "folder_slug": "animal"
+    },
+    "C-003": {
+      "en": "Gentle, soothing nighttime tales for peaceful dreams.",
+      "ur": "رات کو سونے سے پہلے پڑھنے کے لیے پُرسکون اور خوابوں بھری کہانیاں۔",
+      "rmu": "Raat ko sone se pehle parhne ke liye pursukoon aur khwabon bhari kahaniyan.",
+      "folder_slug": "bedtime"
+    },
+    "C-004": {
+      "en": "Witty, humorous stories celebrating quick thinking and laughter.",
+      "ur": "ہنسی مذاق، حاضر جوابی اور ذہانت سے بھرپور مزیدار کہانیاں۔",
+      "rmu": "Hansi mazaq, hazir jawabi aur zahanat se bharpoor mazedar kahaniyan.",
+      "folder_slug": "clever-funny"
+    },
+    "C-005": {
+      "en": "Everyday stories inspiring cleanliness, sharing, gratitude, and healthy living.",
+      "ur": "صفائی، شکر گزاری، چیزیں بانٹنے اور اچھی عادات اپنانے کی کہانیاں۔",
+      "rmu": "Safai, shukar guzari, cheezein baantne aur achi aadaat apnane ki kahaniyan.",
+      "folder_slug": "good-habits"
+    },
+    "C-006": {
+      "en": "Outdoor journeys through rivers, gardens, skies, and forests.",
+      "ur": "قدرت کے حسین نظاروں، باغات، ندیوں اور ننھی مہمات پر مبنی کہانیاں۔",
+      "rmu": "Qudrat ke haseen nazaron, baghaat, nadiyon aur nanhi muhimaat par mabni kahaniyan.",
+      "folder_slug": "adventure-nature"
+    },
+    "C-007": {
+      "en": "Classroom friendships, teamwork, honesty, and school-day lessons.",
+      "ur": "اسکول کے دوستوں، کلاس روم کی سرگرمیوں اور محنت و دوستی کی کہانیاں۔",
+      "rmu": "School ke doston, classroom ki sargarmiyon aur mehnat o dosti ki kahaniyan.",
+      "folder_slug": "school-life"
+    },
+    "C-008": {
+      "en": "Heartwarming stories about faith, charity, truthfulness, and keeping promises.",
+      "ur": "ایمان، صدقہ، دیانتداری، روزے اور وعدے کی پابندی سکھانے والی کہانیاں۔",
+      "rmu": "Imaan, sadqa, diyanatdari, roze aur waade ki pabandi sikhane wali kahaniyan.",
+      "folder_slug": "islamic-spiritual"
+    },
+    "C-009": {
+      "en": "Tender tales celebrating love for parents, grandparents, and family bonds.",
+      "ur": "والدین، دادا دادی اور گھر والوں کی محبت و احترام پر مبنی دل کو چھو لینے والی کہانیاں۔",
+      "rmu": "Walidain, dada dadi aur ghar walon ki mohabbat o ehtiram par mabni kahaniyan.",
+      "folder_slug": "family-emotional"
+    },
+    "C-010": {
+      "en": "Curiosity-sparking mysteries with secret maps, clues, and gentle thrills.",
+      "ur": "پرانے نقشوں، خفیہ سرنگوں اور ذہنی کھوج سے بھرپور پراسرار کہانیاں۔",
+      "rmu": "Purane naqshon, khufiya surangon aur zehni khoj se bharpoor purasrar kahaniyan.",
+      "folder_slug": "mystery-adventure"
+    },
+    "C-011": {
+      "en": "Curious young explorers discovering rainbows, stars, robotics, and nature's laws.",
+      "ur": "سائنس، ستاروں، روبوٹس اور انسانی جسم کے حیرت انگیز رازوں کی کہانیاں۔",
+      "rmu": "Science, sitaron, robots aur insani jism ke hairat angez raazon ki kahaniyan.",
+      "folder_slug": "science-discovery"
+    },
+    "C-012": {
+      "en": "Stories rooted in Pakistani heritage, villages, kites, gardens, and history.",
+      "ur": "پاکستان کی ثقافت، گاؤں کی زندگی، ٹیکسلا اور وطن سے محبت کی کہانیاں۔",
+      "rmu": "Pakistan ki saqafat, gaon ki zindagi, Taxila aur watan se mohabbat ki kahaniyan.",
+      "folder_slug": "pakistan-cultural"
+    },
+    "C-013": {
+      "en": "Original child-friendly retellings inspired by timeless fairytale themes.",
+      "ur": "شہزادیوں، جادوئی محلوں اور نیکی کی جیت پر مبنی خوبصورت کہانیاں۔",
+      "rmu": "Shehzadiyon, jaadui mehlon aur neki ki jeet par mabni khubsurat kahaniyan.",
+      "folder_slug": "fairy-tales"
+    },
+    "C-014": {
+      "en": "Friendly dragons, gentle giants, unicorns, and sparkles of imagination.",
+      "ur": "نرم دل اژدہے، یک سینگ گھوڑے، پریوں اور جادوئی دنیا کی کہانیاں۔",
+      "rmu": "Narm dil azdahe, unicorn, pariyon aur jaadui duniya ki kahaniyan.",
+      "folder_slug": "magical-creatures"
+    },
+    "C-015": {
+      "en": "Voyages under sparkling waves with dolphins, whales, and coral reefs.",
+      "ur": "نیلے سمندر کی تہہ میں ڈولفن، وہیل اور رنگین مرجانی چٹانوں کی کہانیاں۔",
+      "rmu": "Neele samandar ki teh mein dolphin, whale aur rangeen marjani chatanon ki kahaniyan.",
+      "folder_slug": "sea-ocean"
+    },
+    "C-016": {
+      "en": "Kind-hearted sailors, star maps, singing parrots, and shared treasures.",
+      "ur": "خزانے کے نقشوں، ستاروں کی رہنمائی اور سمندری جہازوں کی دلچسپ کہانیاں۔",
+      "rmu": "Khazane ke naqshon, sitaron ki rehnumai aur samandari jahazon ki kahaniyan.",
+      "folder_slug": "pirates-treasure"
+    },
+    "C-017": {
+      "en": "Prehistoric valleys with gentle baby dinosaurs, picnics, and courage.",
+      "ur": "ننھے ڈائنوسارز، ان کے دوستانہ قصوں اور وادیٔ قدیم کی کہانیاں۔",
+      "rmu": "Nanhe dinosaurs, unke dostana qisson aur wadi-e-qadeem ki kahaniyan.",
+      "folder_slug": "dinosaur"
+    },
+    "C-018": {
+      "en": "Playful midnight adventures inside the toy chest and clockwork shelf.",
+      "ur": "بولتے کھلونوں، ٹیڈی بیئر، گڑیا اور گھڑیوں کی جادوئی کہانیاں۔",
+      "rmu": "Bolte khilonon, teddy bear, guriya aur ghariyon ki jaadui kahaniyan.",
+      "folder_slug": "toys-objects"
+    },
+    "C-019": {
+      "en": "Helpful trains, patient race cars, flying bicycles, and farm tractors.",
+      "ur": "ننھی ٹرین، تیز کار، اڑنے والی سائیکل اور محنتی ٹریکٹر کی کہانیاں۔",
+      "rmu": "Nanhi train, tez car, urne wali cycle aur mehnati tractor ki kahaniyan.",
+      "folder_slug": "cars-trains-machines"
+    },
+    "C-020": {
+      "en": "Team spirit, sportsmanship, fair play, and practice on the field.",
+      "ur": "کرکٹ، فٹبال، شطرنج اور کھیلوں میں ایمانداری و ٹیم ورک کی کہانیاں۔",
+      "rmu": "Cricket, football, shatranj aur khelon mein imaandari o teamwork ki kahaniyan.",
+      "folder_slug": "sports-games"
+    },
+    "C-021": {
+      "en": "Empowering children to understand worries, speak bravely, and grow from mistakes.",
+      "ur": "بچوں میں خود اعتمادی، ہمت، اور خوف و پریشانی پر قابو پانے کی کہانیاں۔",
+      "rmu": "Bachon mein khud aitmaadi, himmat aur khauf o pareshani par qabu pane ki kahaniyan.",
+      "folder_slug": "feelings-emotions"
+    },
+    "C-022": {
+      "en": "Joyful stories of Eid, winter snowmen, spring blossoms, lanterns, and lights.",
+      "ur": "عید کے چاند، سردی کی برفباری، بہار کے پھولوں اور خوشی کے تہواروں کی کہانیاں۔",
+      "rmu": "Eid ke chaand, sardi ki barfbari, bahar ke phoolon aur tehwaron ki kahaniyan.",
+      "folder_slug": "festivals-seasons"
+    },
+    "C-023": {
+      "en": "Classic global folk themes celebrating generosity, cleverness, and honesty.",
+      "ur": "دنیا بھر کی مشہور لوک داستانیں جو سخاوت، محنت اور سچائی سکھاتی ہیں۔",
+      "rmu": "Duniya bhar ki mashhoor lok dastaanein jo sakhawat, mehnat aur sachai sikhate hain.",
+      "folder_slug": "world-folktales"
+    },
+    "C-024": {
+      "en": "Appreciating firefighters, doctors, bakers, postmen, and astronauts.",
+      "ur": "فائر فائٹر، ڈاکیہ، بیکر، ڈاکٹر اور خلا نورد کی محنت اور خدمت کی کہانیاں۔",
+      "rmu": "Firefighter, dakiya, baker, doctor aur khala naward ki mehnat o khidmat ki kahaniyan.",
+      "folder_slug": "community-helpers"
+    },
+    "C-025": {
+      "en": "Journeys across snowy peaks, deserts, floating cities, and postcards worldwide.",
+      "ur": "برفیلے پہاڑوں، صحراؤں اور نئے شہروں کی سیر پر مبنی کہانیاں۔",
+      "rmu": "Barfeele paharon, sehraon aur naye shehron ki sair par mabni kahaniyan.",
+      "folder_slug": "travel-exploration"
+    },
+    "C-026": {
+      "en": "Original everyday heroes using kindness, courage, and light to help others.",
+      "ur": "نیکی، بہادری اور روشنی کی طاقت سے دوسروں کی مدد کرنے والے اصل سپر ہیروز۔",
+      "rmu": "Neki, bahaduri aur roshni ki taqat se madad karne wale asli superheroes.",
+      "folder_slug": "superhero"
+    },
+    "C-027": {
+      "en": "Wonder-filled classrooms, shifting hallways, spell books, and friendly magic.",
+      "ur": "جادوئی کتابوں، بدلتے کمروں اور انوکھے اسکول کے دلچسپ قصے۔",
+      "rmu": "Jaadui kitabon, badalte kamron aur anokhe school ke dilchasp qisse.",
+      "folder_slug": "magic-school"
+    },
+    "C-028": {
+      "en": "Cosmic friendships with gentle aliens, talking planets, and moon mysteries.",
+      "ur": "سیاروں، ستاروں اور پیارے خلائی دوستوں کی سائنسی و تفریحی کہانیاں۔",
+      "rmu": "Siyaron, sitaron aur pyare khalai doston ki scienci o tafreehi kahaniyan.",
+      "folder_slug": "space-alien"
+    },
+    "C-029": {
+      "en": "Cozy, funny adventures with curious kittens, playful puppies, parrots, and pets.",
+      "ur": "پیاری بلیوں، پِلّوں، طوطوں اور پالتو جانوروں کی دلچسپ شرارتیں۔",
+      "rmu": "Pyari billiyon, pillon, toton aur paltu janwaron ki dilchasp shararatein.",
+      "folder_slug": "cat-pet"
+    },
+    "C-030": {
+      "en": "Sparkling palaces, fish schools, bubble kingdoms, and crystal crowns beneath the sea.",
+      "ur": "سمندر کے نیچے آباد جادوئی شہروں، مچھلیوں کے اسکول اور مرجانی محلوں کی کہانیاں۔",
+      "rmu": "Samandar ke neeche aabad jaadui shehron, machhliyon ke school aur mehlon ki kahaniyan.",
+      "folder_slug": "underwater-kingdom"
+    },
+    "C-031": {
+      "en": "Royal animal councils, jungle Olympics, golden waterfalls, and teamwork in the wild.",
+      "ur": "جنگل کے بادشاہ، جانوروں کی مجلس، اولمپکس اور قدرتی وادیوں کی کہانیاں۔",
+      "rmu": "Jungle ke badshah, janwaron ki majlis, Olympics aur qudrati wadiyon ki kahaniyan.",
+      "folder_slug": "jungle-kingdom"
+    },
+    "C-032": {
+      "en": "Stepping into history and tomorrow through magic clocks and time doors.",
+      "ur": "ماضی اور مستقبل کی دنیا میں لے جانے والی وقت کے سفر کی حیرت انگیز کہانیاں۔",
+      "rmu": "Maazi aur mustaqbil ki duniya mein le jane wali waqt ke safar ki kahaniyan.",
+      "folder_slug": "time-travel"
+    },
+    "C-033": {
+      "en": "Smart homes, flying buses, eco-machines, and bright young inventors of 2050.",
+      "ur": "نئی ایجادات، روبوٹس، ماحول دوست مشینوں اور سال 2050 کی روشن دنیا کی کہانیاں۔",
+      "rmu": "Nayi ijaadaat, robots, mahol dost machino aur 2050 ki roshan duniya ki kahaniyan.",
+      "folder_slug": "inventions-future"
+    }
+  },
+  "topics": [
+    {
+      "category_code": "C-001",
+      "story_code": "CS-001",
+      "story_number_in_category": 1,
+      "en": "The Honest Woodcutter",
+      "ur": "ایماندار لکڑہارا",
+      "rmu": "Imaandar Lakarhara"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-002",
+      "story_number_in_category": 2,
+      "en": "The Boy Who Cried Wolf",
+      "ur": "جھوٹا چرواہا اور بھیڑیا",
+      "rmu": "Jhootha Charwaha Aur Bheriya"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-003",
+      "story_number_in_category": 3,
+      "en": "The Hen That Laid the Golden Eggs",
+      "ur": "سونے کے انڈے دینے والی مرغی",
+      "rmu": "Sone Ke Ande Dene Wali Murghi"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-004",
+      "story_number_in_category": 4,
+      "en": "The Bundle of Sticks",
+      "ur": "لکڑیوں کا گٹھا اور اتفاق",
+      "rmu": "Lakriyon Ka Gatha Aur Ittefaq"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-005",
+      "story_number_in_category": 5,
+      "en": "The Magic Seed",
+      "ur": "جادوئی بیج",
+      "rmu": "Jaadui Beej"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-006",
+      "story_number_in_category": 6,
+      "en": "The Lion and the Mouse",
+      "ur": "شیر اور چوہا",
+      "rmu": "Sher Aur Chooha"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-007",
+      "story_number_in_category": 7,
+      "en": "The Ant and the Grasshopper",
+      "ur": "چیونٹی اور ٹڈا",
+      "rmu": "Cheenti Aur Tidda"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-008",
+      "story_number_in_category": 8,
+      "en": "The Fox and the Grapes",
+      "ur": "لومڑی اور کھٹے انگور",
+      "rmu": "Lomri Aur Khatte Angoor"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-009",
+      "story_number_in_category": 9,
+      "en": "The Little Red Hen",
+      "ur": "ننھی سرخ مرغی",
+      "rmu": "Nanhi Surkh Murghi"
+    },
+    {
+      "category_code": "C-001",
+      "story_code": "CS-010",
+      "story_number_in_category": 10,
+      "en": "The Emperor's New Clothes",
+      "ur": "بادشاہ کا نیا لباس",
+      "rmu": "Badshah Ka Naya Libas"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-011",
+      "story_number_in_category": 1,
+      "en": "The Thirsty Crow",
+      "ur": "پیاسا کوا",
+      "rmu": "Pyasa Kawwa"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-012",
+      "story_number_in_category": 2,
+      "en": "The Hare and the Tortoise",
+      "ur": "خرگوش اور کچھوا",
+      "rmu": "Khargosh Aur Kachhwa"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-013",
+      "story_number_in_category": 3,
+      "en": "The Clever Rabbit and the Lion",
+      "ur": "چالاک خرگوش اور شیر",
+      "rmu": "Chalak Khargosh Aur Sher"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-014",
+      "story_number_in_category": 4,
+      "en": "The Ant and the Elephant",
+      "ur": "چیونٹی اور ہاتھی",
+      "rmu": "Cheenti Aur Hathi"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-015",
+      "story_number_in_category": 5,
+      "en": "The Monkey and the Crocodile",
+      "ur": "بندر اور مگرمچھ",
+      "rmu": "Bandar Aur Magarmach"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-016",
+      "story_number_in_category": 6,
+      "en": "The Ant and the Dove",
+      "ur": "چیونٹی اور فاختہ",
+      "rmu": "Cheenti Aur Fakhta"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-017",
+      "story_number_in_category": 7,
+      "en": "The Fox and the Stork",
+      "ur": "لومڑی اور سارس",
+      "rmu": "Lomri Aur Saras"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-018",
+      "story_number_in_category": 8,
+      "en": "The Dog and the Bone",
+      "ur": "لالچی کتا اور ہڈی",
+      "rmu": "Lalchi Kutta Aur Haddi"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-019",
+      "story_number_in_category": 9,
+      "en": "The Town Mouse and the Country Mouse",
+      "ur": "شہری چوہا اور دیہاتی چوہا",
+      "rmu": "Shehri Chooha Aur Dehati Chooha"
+    },
+    {
+      "category_code": "C-002",
+      "story_code": "CS-020",
+      "story_number_in_category": 10,
+      "en": "The Frog and the Ox",
+      "ur": "مینڈک اور بیل",
+      "rmu": "Mendak Aur Bail"
+    },
+    {
+      "category_code": "C-003",
+      "story_code": "CS-021",
+      "story_number_in_category": 1,
+      "en": "The Little Cloud Who Wanted to Rain",
+      "ur": "ننھا بادل جو برسنا چاہتا تھا",
+      "rmu": "Nanha Badal Jo Barasna Chahta Tha"
+    },
+    {
+      "category_code": "C-003",
+      "story_code": "CS-022",
+      "story_number_in_category": 2,
+      "en": "The Sleepy Little Star",
+      "ur": "نیند میں ڈوبا ننھا ستارہ",
+      "rmu": "Neend Mein Dooba Nanha Sitara"
+    },
+    {
+      "category_code": "C-003",
+      "story_code": "CS-023",
+      "story_number_in_category": 3,
+      "en": "The Moon's Lullaby",
+      "ur": "چاند کی لوری",
+      "rmu": "Chaand Ki Lori"
+    },
+    {
+      "category_code": "C-003",
+      "story_code": "CS-024",
+      "story_number_in_category": 4,
+      "en": "The Whispering Trees",
+      "ur": "سرگوشیاں کرتے درخت",
+      "rmu": "Sargoshiyan Karte Darakht"
+    },
+    {
+      "category_code": "C-003",
+      "story_code": "CS-025",
+      "story_number_in_category": 5,
+      "en": "The Dream Catcher Bear",
+      "ur": "خواب سمیٹنے والا بھالو",
+      "rmu": "Khwab Samaitne Wala Bhalu"
+    },
+    {
+      "category_code": "C-004",
+      "story_code": "CS-026",
+      "story_number_in_category": 1,
+      "en": "The Missing Ring (Akbar-Birbal)",
+      "ur": "گمشدہ انگوٹھی (اکبر و بیربل)",
+      "rmu": "Gumshuda Angoothi (Akbar-Birbal)"
+    },
+    {
+      "category_code": "C-004",
+      "story_code": "CS-027",
+      "story_number_in_category": 2,
+      "en": "Sheikh Chilli's Daydream",
+      "ur": "شیخ چلی کے خیالی پلاؤ",
+      "rmu": "Sheikh Chilli Ke Khayali Pulao"
+    },
+    {
+      "category_code": "C-004",
+      "story_code": "CS-028",
+      "story_number_in_category": 3,
+      "en": "The Two Silly Goats",
+      "ur": "دو ضدی بکریاں",
+      "rmu": "Do Ziddi Bakriyan"
+    },
+    {
+      "category_code": "C-004",
+      "story_code": "CS-029",
+      "story_number_in_category": 4,
+      "en": "The Clever Fox and the Crow",
+      "ur": "چالاک لومڑی اور کوا",
+      "rmu": "Chalak Lomri Aur Kawwa"
+    },
+    {
+      "category_code": "C-004",
+      "story_code": "CS-030",
+      "story_number_in_category": 5,
+      "en": "The Parrot Who Forgot His Words",
+      "ur": "اپنے الفاظ بھول جانے والا طوطا",
+      "rmu": "Apne Alfaaz Bhool Jane Wala Tota"
+    },
+    {
+      "category_code": "C-005",
+      "story_code": "CS-031",
+      "story_number_in_category": 1,
+      "en": "Zain's Tidy Room",
+      "ur": "زین کا صاف ستھرا کمرہ",
+      "rmu": "Zain Ka Saaf Suthra Kamra"
+    },
+    {
+      "category_code": "C-005",
+      "story_code": "CS-032",
+      "story_number_in_category": 2,
+      "en": "The Magic Words: Sorry & Thank You",
+      "ur": "جادوئی الفاظ: معاف کیجیے اور شکریہ",
+      "rmu": "Jaadui Alfaaz: Sorry Aur Thank You"
+    },
+    {
+      "category_code": "C-005",
+      "story_code": "CS-033",
+      "story_number_in_category": 3,
+      "en": "Mina Shares Her Toys",
+      "ur": "مینا اپنے کھلونے بانٹتی ہے",
+      "rmu": "Mina Apne Khilone Baantti Hai"
+    },
+    {
+      "category_code": "C-005",
+      "story_code": "CS-034",
+      "story_number_in_category": 4,
+      "en": "The Junk Food Monster",
+      "ur": "جنک فوڈ کا جن",
+      "rmu": "Junk Food Ka Jin"
+    },
+    {
+      "category_code": "C-005",
+      "story_code": "CS-035",
+      "story_number_in_category": 5,
+      "en": "Grandpa's Glasses",
+      "ur": "دادا جان کی عینک",
+      "rmu": "Dada Jaan Ki Ainak"
+    },
+    {
+      "category_code": "C-006",
+      "story_code": "CS-036",
+      "story_number_in_category": 1,
+      "en": "The Journey of a Water Drop",
+      "ur": "پانی کے ایک قطرے کا سفر",
+      "rmu": "Pani Ke Ek Qatre Ka Safar"
+    },
+    {
+      "category_code": "C-006",
+      "story_code": "CS-037",
+      "story_number_in_category": 2,
+      "en": "The Lost Puppy",
+      "ur": "کھویا ہوا پلا",
+      "rmu": "Khoya Hua Pilla"
+    },
+    {
+      "category_code": "C-006",
+      "story_code": "CS-038",
+      "story_number_in_category": 3,
+      "en": "The Hidden Garden",
+      "ur": "چھپا ہوا باغ",
+      "rmu": "Chhupa Hua Bagh"
+    },
+    {
+      "category_code": "C-006",
+      "story_code": "CS-039",
+      "story_number_in_category": 4,
+      "en": "The Brave Little Butterfly",
+      "ur": "بہادر ننھی تتلی",
+      "rmu": "Bahadur Nanhi Titli"
+    },
+    {
+      "category_code": "C-006",
+      "story_code": "CS-040",
+      "story_number_in_category": 5,
+      "en": "The Paper Boat's Adventure",
+      "ur": "کاغذ کی کشتی کا سفر",
+      "rmu": "Kaghaz Ki Kashti Ka Safar"
+    },
+    {
+      "category_code": "C-007",
+      "story_code": "CS-041",
+      "story_number_in_category": 1,
+      "en": "The New Student",
+      "ur": "نیا طالب علم",
+      "rmu": "Naya Talib-e-Ilm"
+    },
+    {
+      "category_code": "C-007",
+      "story_code": "CS-042",
+      "story_number_in_category": 2,
+      "en": "The Lost Homework",
+      "ur": "گمشدہ ہوم ورک",
+      "rmu": "Gumshuda Homework"
+    },
+    {
+      "category_code": "C-007",
+      "story_code": "CS-043",
+      "story_number_in_category": 3,
+      "en": "The Empty Lunchbox",
+      "ur": "خالی لنچ باکس",
+      "rmu": "Khaali Lunchbox"
+    },
+    {
+      "category_code": "C-007",
+      "story_code": "CS-044",
+      "story_number_in_category": 4,
+      "en": "The Science Fair Mystery",
+      "ur": "سائنس میلے کا معمہ",
+      "rmu": "Science Mele Ka Muamma"
+    },
+    {
+      "category_code": "C-007",
+      "story_code": "CS-045",
+      "story_number_in_category": 5,
+      "en": "The Class Monitor",
+      "ur": "کلاس مانیٹر",
+      "rmu": "Class Monitor"
+    },
+    {
+      "category_code": "C-008",
+      "story_code": "CS-046",
+      "story_number_in_category": 1,
+      "en": "Bilal's First Fast",
+      "ur": "بلال کا پہلا روزہ",
+      "rmu": "Bilal Ka Pehla Roza"
+    },
+    {
+      "category_code": "C-008",
+      "story_code": "CS-047",
+      "story_number_in_category": 2,
+      "en": "The Three Eidi Boxes",
+      "ur": "عیدی کے تین ڈبے",
+      "rmu": "Eidi Ke Teen Dabbay"
+    },
+    {
+      "category_code": "C-008",
+      "story_code": "CS-048",
+      "story_number_in_category": 3,
+      "en": "The Little Boy's Charity",
+      "ur": "ننھے لڑکے کی نیکی",
+      "rmu": "Nanhe Larke Ki Neki"
+    },
+    {
+      "category_code": "C-008",
+      "story_code": "CS-049",
+      "story_number_in_category": 4,
+      "en": "The Honest Shopkeeper",
+      "ur": "ایماندار دکاندار",
+      "rmu": "Imaandar Dukandaar"
+    },
+    {
+      "category_code": "C-008",
+      "story_code": "CS-050",
+      "story_number_in_category": 5,
+      "en": "The Promise Keeper",
+      "ur": "وعدہ نبھانے والا",
+      "rmu": "Waada Nibhane Wala"
+    },
+    {
+      "category_code": "C-009",
+      "story_code": "CS-051",
+      "story_number_in_category": 1,
+      "en": "Grandmother's Old Diary",
+      "ur": "دادی اماں کی پرانی ڈائری",
+      "rmu": "Dadi Amma Ki Purani Diary"
+    },
+    {
+      "category_code": "C-009",
+      "story_code": "CS-052",
+      "story_number_in_category": 2,
+      "en": "A Gift for Mother",
+      "ur": "امی کے لیے تحفہ",
+      "rmu": "Ammi Ke Liye Tohfa"
+    },
+    {
+      "category_code": "C-009",
+      "story_code": "CS-053",
+      "story_number_in_category": 3,
+      "en": "The Lonely Grandfather",
+      "ur": "تنہا دادا جان",
+      "rmu": "Tanha Dada Jaan"
+    },
+    {
+      "category_code": "C-009",
+      "story_code": "CS-054",
+      "story_number_in_category": 4,
+      "en": "The Broken Toy",
+      "ur": "ٹوٹا ہوا کھلونا",
+      "rmu": "Toota Hua Khilona"
+    },
+    {
+      "category_code": "C-009",
+      "story_code": "CS-055",
+      "story_number_in_category": 5,
+      "en": "The Birthday Surprise",
+      "ur": "سالگرہ کا سرپرائز",
+      "rmu": "Saalgirah Ka Surprise"
+    },
+    {
+      "category_code": "C-010",
+      "story_code": "CS-056",
+      "story_number_in_category": 1,
+      "en": "The Mystery of the Museum",
+      "ur": "عجائب گھر کا معمہ",
+      "rmu": "Ajaib Ghar Ka Muamma"
+    },
+    {
+      "category_code": "C-010",
+      "story_code": "CS-057",
+      "story_number_in_category": 2,
+      "en": "The Old Map",
+      "ur": "پرانا نقشہ",
+      "rmu": "Purana Naqsha"
+    },
+    {
+      "category_code": "C-010",
+      "story_code": "CS-058",
+      "story_number_in_category": 3,
+      "en": "The Secret Tunnel",
+      "ur": "خفیہ سرنگ",
+      "rmu": "Khufiya Surang"
+    },
+    {
+      "category_code": "C-010",
+      "story_code": "CS-059",
+      "story_number_in_category": 4,
+      "en": "The Midnight Adventure",
+      "ur": "آدھی رات کی مہم",
+      "rmu": "Aadhi Raat Ki Muhim"
+    },
+    {
+      "category_code": "C-010",
+      "story_code": "CS-060",
+      "story_number_in_category": 5,
+      "en": "The Missing Library Book",
+      "ur": "لائبریری کی گمشدہ کتاب",
+      "rmu": "Library Ki Gumshuda Kitaab"
+    },
+    {
+      "category_code": "C-011",
+      "story_code": "CS-061",
+      "story_number_in_category": 1,
+      "en": "The Little Scientist",
+      "ur": "ننھا سائنسدان",
+      "rmu": "Nanha Sciencedaan"
+    },
+    {
+      "category_code": "C-011",
+      "story_code": "CS-062",
+      "story_number_in_category": 2,
+      "en": "The Robot Who Learned Kindness",
+      "ur": "نرم دلی سیکھنے والا روبوٹ",
+      "rmu": "Narm Dili Seekhne Wala Robot"
+    },
+    {
+      "category_code": "C-011",
+      "story_code": "CS-063",
+      "story_number_in_category": 3,
+      "en": "The Secret of the Rainbow",
+      "ur": "قوسِ قزح کا راز",
+      "rmu": "Qaus-e-Qazah Ka Raaz"
+    },
+    {
+      "category_code": "C-011",
+      "story_code": "CS-064",
+      "story_number_in_category": 4,
+      "en": "The Journey Inside the Human Body",
+      "ur": "انسانی جسم کے اندر کا سفر",
+      "rmu": "Insani Jism Ke Andar Ka Safar"
+    },
+    {
+      "category_code": "C-011",
+      "story_code": "CS-065",
+      "story_number_in_category": 5,
+      "en": "The Girl Who Loved Stars",
+      "ur": "ستاروں سے محبت کرنے والی لڑکی",
+      "rmu": "Sitaron Se Mohabbat Karne Wali Larki"
+    },
+    {
+      "category_code": "C-012",
+      "story_code": "CS-066",
+      "story_number_in_category": 1,
+      "en": "The Little Hero of Pakistan",
+      "ur": "پاکستان کا ننھا ہیرو",
+      "rmu": "Pakistan Ka Nanha Hero"
+    },
+    {
+      "category_code": "C-012",
+      "story_code": "CS-067",
+      "story_number_in_category": 2,
+      "en": "The First Day in a Village",
+      "ur": "گاؤں میں پہلا دن",
+      "rmu": "Gaon Mein Pehla Din"
+    },
+    {
+      "category_code": "C-012",
+      "story_code": "CS-068",
+      "story_number_in_category": 3,
+      "en": "The Story of Three Kites",
+      "ur": "تین پتنگوں کی کہانی",
+      "rmu": "Teen Patangon Ki Kahani"
+    },
+    {
+      "category_code": "C-012",
+      "story_code": "CS-069",
+      "story_number_in_category": 4,
+      "en": "The Treasure of Taxila",
+      "ur": "ٹیکسلا کا خزانہ",
+      "rmu": "Taxila Ka Khazana"
+    },
+    {
+      "category_code": "C-012",
+      "story_code": "CS-070",
+      "story_number_in_category": 5,
+      "en": "The Little Gardener of Pakistan",
+      "ur": "پاکستان کا ننھا مالی",
+      "rmu": "Pakistan Ka Nanha Maali"
+    },
+    {
+      "category_code": "C-013",
+      "story_code": "CS-071",
+      "story_number_in_category": 1,
+      "en": "Cinderella",
+      "ur": "سنڈریلا",
+      "rmu": "Cinderella"
+    },
+    {
+      "category_code": "C-013",
+      "story_code": "CS-072",
+      "story_number_in_category": 2,
+      "en": "Snow White and the Seven Dwarfs",
+      "ur": "اسنو وائٹ اور سات بونے",
+      "rmu": "Snow White Aur Saat Bone"
+    },
+    {
+      "category_code": "C-013",
+      "story_code": "CS-073",
+      "story_number_in_category": 3,
+      "en": "Rapunzel",
+      "ur": "ریپنزل",
+      "rmu": "Rapunzel"
+    },
+    {
+      "category_code": "C-013",
+      "story_code": "CS-074",
+      "story_number_in_category": 4,
+      "en": "Sleeping Beauty",
+      "ur": "سوتی ہوئی شہزادی",
+      "rmu": "Soti Hui Shehzadi"
+    },
+    {
+      "category_code": "C-013",
+      "story_code": "CS-075",
+      "story_number_in_category": 5,
+      "en": "The Frog Prince",
+      "ur": "مینڈک شہزادہ",
+      "rmu": "Mendak Shehzada"
+    },
+    {
+      "category_code": "C-014",
+      "story_code": "CS-076",
+      "story_number_in_category": 1,
+      "en": "The Dragon Who Wanted a Friend",
+      "ur": "دوست چاہنے والا ننھا ڈریگن",
+      "rmu": "Dost Chahne Wala Nanha Dragon"
+    },
+    {
+      "category_code": "C-014",
+      "story_code": "CS-077",
+      "story_number_in_category": 2,
+      "en": "The Unicorn and the Missing Rainbow",
+      "ur": "یونیکورن اور گمشدہ قوسِ قزح",
+      "rmu": "Unicorn Aur Gumshuda Qaus-e-Qazah"
+    },
+    {
+      "category_code": "C-014",
+      "story_code": "CS-078",
+      "story_number_in_category": 3,
+      "en": "The Fairy Who Lost Her Wings",
+      "ur": "اپنے پر کھو دینے والی پری",
+      "rmu": "Apne Par Kho Dene Wali Pari"
+    },
+    {
+      "category_code": "C-014",
+      "story_code": "CS-079",
+      "story_number_in_category": 4,
+      "en": "The Wizard's Lost Wand",
+      "ur": "جادوگر کی گمشدہ چھڑی",
+      "rmu": "Jaadugar Ki Gumshuda Chhari"
+    },
+    {
+      "category_code": "C-014",
+      "story_code": "CS-080",
+      "story_number_in_category": 5,
+      "en": "The Giant Who Was Afraid of Heights",
+      "ur": "اونچائی سے ڈرنے والا دیو",
+      "rmu": "Oonchai Se Darne Wala Deo"
+    },
+    {
+      "category_code": "C-015",
+      "story_code": "CS-081",
+      "story_number_in_category": 1,
+      "en": "The Dolphin's Rescue Mission",
+      "ur": "ڈولفن کا بچاؤ مشن",
+      "rmu": "Dolphin Ka Bachao Mission"
+    },
+    {
+      "category_code": "C-015",
+      "story_code": "CS-082",
+      "story_number_in_category": 2,
+      "en": "The Little Mermaid's Pearl",
+      "ur": "ننھی جل پری کا موتی",
+      "rmu": "Nanhi Jal Pari Ka Moti"
+    },
+    {
+      "category_code": "C-015",
+      "story_code": "CS-083",
+      "story_number_in_category": 3,
+      "en": "The Octopus Who Painted the Sea",
+      "ur": "سمندر میں رنگ بھرنے والا آکٹوپس",
+      "rmu": "Samandar Mein Rang Bharne Wala Octopus"
+    },
+    {
+      "category_code": "C-015",
+      "story_code": "CS-084",
+      "story_number_in_category": 4,
+      "en": "The Secret of Coral Castle",
+      "ur": "مرجانی قلعے کا راز",
+      "rmu": "Marjani Qile Ka Raaz"
+    },
+    {
+      "category_code": "C-015",
+      "story_code": "CS-085",
+      "story_number_in_category": 5,
+      "en": "The Baby Whale's First Journey",
+      "ur": "ننھی وہیل کا پہلا سفر",
+      "rmu": "Nanhi Whale Ka Pehla Safar"
+    },
+    {
+      "category_code": "C-016",
+      "story_code": "CS-086",
+      "story_number_in_category": 1,
+      "en": "The Pirate Who Shared His Treasure",
+      "ur": "اپنا خزانہ بانٹنے والا بحری ملاح",
+      "rmu": "Apna Khazana Baantne Wala Behri Mallah"
+    },
+    {
+      "category_code": "C-016",
+      "story_code": "CS-087",
+      "story_number_in_category": 2,
+      "en": "The Map Hidden in a Seashell",
+      "ur": "سیپی میں چھپا ہوا نقشہ",
+      "rmu": "Seepi Mein Chhupa Hua Naqsha"
+    },
+    {
+      "category_code": "C-016",
+      "story_code": "CS-088",
+      "story_number_in_category": 3,
+      "en": "Captain Star and the Lost Compass",
+      "ur": "کیپٹن اسٹار اور گمشدہ قطب نما",
+      "rmu": "Captain Star Aur Gumshuda Qutub Numa"
+    },
+    {
+      "category_code": "C-016",
+      "story_code": "CS-089",
+      "story_number_in_category": 4,
+      "en": "The Island of Singing Parrots",
+      "ur": "گاتے ہوئے طوطوں کا جزیرہ",
+      "rmu": "Gaate Hue Toton Ka Jazeera"
+    },
+    {
+      "category_code": "C-016",
+      "story_code": "CS-090",
+      "story_number_in_category": 5,
+      "en": "The Ship That Followed the Stars",
+      "ur": "ستاروں کے پیچھے چلنے والا جہاز",
+      "rmu": "Sitaron Ke Peechhe Chalne Wala Jahaz"
+    },
+    {
+      "category_code": "C-017",
+      "story_code": "CS-091",
+      "story_number_in_category": 1,
+      "en": "The Baby T-Rex Who Loved Flowers",
+      "ur": "پھولوں سے پیار کرنے والا ننھا ٹی ریکس",
+      "rmu": "Phoolon Se Pyar Karne Wala Nanha T-Rex"
+    },
+    {
+      "category_code": "C-017",
+      "story_code": "CS-092",
+      "story_number_in_category": 2,
+      "en": "The Mystery of the Dinosaur Egg",
+      "ur": "ڈائنوسار کے انڈے کا معمہ",
+      "rmu": "Dinosaur Ke Ande Ka Muamma"
+    },
+    {
+      "category_code": "C-017",
+      "story_code": "CS-093",
+      "story_number_in_category": 3,
+      "en": "The Dinosaur Who Was Afraid of Roaring",
+      "ur": "دھاڑنے سے ڈرنے والا ڈائنوسار",
+      "rmu": "Dhaarne Se Darne Wala Dinosaur"
+    },
+    {
+      "category_code": "C-017",
+      "story_code": "CS-094",
+      "story_number_in_category": 4,
+      "en": "A Picnic in Dinosaur Valley",
+      "ur": "ڈائنوسار وادی میں پکنک",
+      "rmu": "Dinosaur Wadi Mein Picnic"
+    },
+    {
+      "category_code": "C-017",
+      "story_code": "CS-095",
+      "story_number_in_category": 5,
+      "en": "The Last Dinosaur's New Friend",
+      "ur": "آخری ڈائنوسار کا نیا دوست",
+      "rmu": "Aakhri Dinosaur Ka Naya Dost"
+    },
+    {
+      "category_code": "C-018",
+      "story_code": "CS-096",
+      "story_number_in_category": 1,
+      "en": "The Night the Toys Came Alive",
+      "ur": "وہ رات جب کھلونے جاگ اٹھے",
+      "rmu": "Woh Raat Jab Khilone Jaag Uthe"
+    },
+    {
+      "category_code": "C-018",
+      "story_code": "CS-097",
+      "story_number_in_category": 2,
+      "en": "The Little Toy Soldier's Big Journey",
+      "ur": "ننھے کھلونا سپاہی کا بڑا سفر",
+      "rmu": "Nanhe Khilona Sipahi Ka Bara Safar"
+    },
+    {
+      "category_code": "C-018",
+      "story_code": "CS-098",
+      "story_number_in_category": 3,
+      "en": "The Teddy Bear Who Lost His Button",
+      "ur": "بٹن کھو دینے والا ٹیڈی بیئر",
+      "rmu": "Button Kho Dene Wala Teddy Bear"
+    },
+    {
+      "category_code": "C-018",
+      "story_code": "CS-099",
+      "story_number_in_category": 4,
+      "en": "The Doll Who Wanted to Dance",
+      "ur": "ناچنے کی شوقین گڑیا",
+      "rmu": "Naachne Ki Shauqeen Guriya"
+    },
+    {
+      "category_code": "C-018",
+      "story_code": "CS-100",
+      "story_number_in_category": 5,
+      "en": "The Clock That Forgot to Tick",
+      "ur": "ٹک ٹک کرنا بھول جانے والی گھڑی",
+      "rmu": "Tik Tik Karna Bhool Jane Wali Ghari"
+    },
+    {
+      "category_code": "C-019",
+      "story_code": "CS-101",
+      "story_number_in_category": 1,
+      "en": "The Little Train's First Journey",
+      "ur": "ننھی ٹرین کا پہلا سفر",
+      "rmu": "Nanhi Train Ka Pehla Safar"
+    },
+    {
+      "category_code": "C-019",
+      "story_code": "CS-102",
+      "story_number_in_category": 2,
+      "en": "The Racing Car That Learned Patience",
+      "ur": "صبر سیکھنے والی ریسنگ کار",
+      "rmu": "Sabr Seekhne Wali Racing Car"
+    },
+    {
+      "category_code": "C-019",
+      "story_code": "CS-103",
+      "story_number_in_category": 3,
+      "en": "The Flying Bicycle",
+      "ur": "اڑنے والی سائیکل",
+      "rmu": "Urne Wali Bicycle"
+    },
+    {
+      "category_code": "C-019",
+      "story_code": "CS-104",
+      "story_number_in_category": 4,
+      "en": "The Bus That Took the Wrong Road",
+      "ur": "غلط راستے پر نکل جانے والی بس",
+      "rmu": "Ghalat Raste Par Nikal Jane Wali Bus"
+    },
+    {
+      "category_code": "C-019",
+      "story_code": "CS-105",
+      "story_number_in_category": 5,
+      "en": "The Tractor That Saved the Farm",
+      "ur": "کھیت بچانے والا ٹریکٹر",
+      "rmu": "Khet Bachane Wala Tractor"
+    },
+    {
+      "category_code": "C-020",
+      "story_code": "CS-106",
+      "story_number_in_category": 1,
+      "en": "The Little Cricketer's Big Match",
+      "ur": "ننھے کرکٹر کا بڑا میچ",
+      "rmu": "Nanhe Cricketer Ka Bara Match"
+    },
+    {
+      "category_code": "C-020",
+      "story_code": "CS-107",
+      "story_number_in_category": 2,
+      "en": "The Football Team's First Victory",
+      "ur": "فٹبال ٹیم کی پہلی جیت",
+      "rmu": "Football Team Ki Pehli Jeet"
+    },
+    {
+      "category_code": "C-020",
+      "story_code": "CS-108",
+      "story_number_in_category": 3,
+      "en": "The Girl Who Learned to Skate",
+      "ur": "اسکیٹنگ سیکھنے والی لڑکی",
+      "rmu": "Skating Seekhne Wali Larki"
+    },
+    {
+      "category_code": "C-020",
+      "story_code": "CS-109",
+      "story_number_in_category": 4,
+      "en": "The Chessboard Mystery",
+      "ur": "شطرنج کے تختے کا معمہ",
+      "rmu": "Shatranj Ke Takhte Ka Muamma"
+    },
+    {
+      "category_code": "C-020",
+      "story_code": "CS-110",
+      "story_number_in_category": 5,
+      "en": "The Race Where Everyone Was a Winner",
+      "ur": "وہ دوڑ جس میں سب جیت گئے",
+      "rmu": "Woh Daur Jis Mein Sab Jeet Gaye"
+    },
+    {
+      "category_code": "C-021",
+      "story_code": "CS-111",
+      "story_number_in_category": 1,
+      "en": "The Boy Who Was Afraid of the Dark",
+      "ur": "اندھیرے سے ڈرنے والا لڑکا",
+      "rmu": "Andhere Se Darne Wala Larka"
+    },
+    {
+      "category_code": "C-021",
+      "story_code": "CS-112",
+      "story_number_in_category": 2,
+      "en": "The Little Worry Monster",
+      "ur": "پریشانی کا ننھا عفریت",
+      "rmu": "Pareshani Ka Nanha Ifreet"
+    },
+    {
+      "category_code": "C-021",
+      "story_code": "CS-113",
+      "story_number_in_category": 3,
+      "en": "The Day I Learned to Say No",
+      "ur": "جس دن میں نے 'نہیں' کہنا سیکھا",
+      "rmu": "Jis Din Maine 'Nahi' Kehna Seekha"
+    },
+    {
+      "category_code": "C-021",
+      "story_code": "CS-114",
+      "story_number_in_category": 4,
+      "en": "The Girl Who Turned Her Mistakes into Magic",
+      "ur": "غلطیوں کو جادو میں بدلنے والی لڑکی",
+      "rmu": "Ghaltiyon Ko Jaadu Mein Badalne Wali Larki"
+    },
+    {
+      "category_code": "C-021",
+      "story_code": "CS-115",
+      "story_number_in_category": 5,
+      "en": "The Boy Who Found His Brave Voice",
+      "ur": "اپنی بہادر آواز پانے والا لڑکا",
+      "rmu": "Apni Bahadur Aawaz Pane Wala Larka"
+    },
+    {
+      "category_code": "C-022",
+      "story_code": "CS-116",
+      "story_number_in_category": 1,
+      "en": "The Eid Moon's Little Secret",
+      "ur": "عید کے چاند کا ننھا راز",
+      "rmu": "Eid Ke Chaand Ka Nanha Raaz"
+    },
+    {
+      "category_code": "C-022",
+      "story_code": "CS-117",
+      "story_number_in_category": 2,
+      "en": "The Lantern Festival Surprise",
+      "ur": "فانوس میلے کا سرپرائز",
+      "rmu": "Fanoos Mele Ka Surprise"
+    },
+    {
+      "category_code": "C-022",
+      "story_code": "CS-118",
+      "story_number_in_category": 3,
+      "en": "The Snowman's Warm Heart",
+      "ur": "برفانی پُتلے کا نرم دل",
+      "rmu": "Barfani Putle Ka Narm Dil"
+    },
+    {
+      "category_code": "C-022",
+      "story_code": "CS-119",
+      "story_number_in_category": 4,
+      "en": "The Spring Flower Festival",
+      "ur": "موسمِ بہار کا پھول میلہ",
+      "rmu": "Mausam-e-Bahar Ka Phool Mela"
+    },
+    {
+      "category_code": "C-022",
+      "story_code": "CS-120",
+      "story_number_in_category": 5,
+      "en": "The Diwali Lights in the Little Village",
+      "ur": "ننھے گاؤں میں دیوالی کی روشنیاں",
+      "rmu": "Nanhe Gaon Mein Diwali Ki Roshniyan"
+    },
+    {
+      "category_code": "C-023",
+      "story_code": "CS-121",
+      "story_number_in_category": 1,
+      "en": "Stone Soup",
+      "ur": "پتھر کا سوپ",
+      "rmu": "Pathar Ka Soup"
+    },
+    {
+      "category_code": "C-023",
+      "story_code": "CS-122",
+      "story_number_in_category": 2,
+      "en": "The Three Billy Goats Gruff",
+      "ur": "تین بہادر بکرے",
+      "rmu": "Teen Bahadur Bakre"
+    },
+    {
+      "category_code": "C-023",
+      "story_code": "CS-123",
+      "story_number_in_category": 3,
+      "en": "The Elves and the Shoemaker",
+      "ur": "ننھے مددگار اور موچی",
+      "rmu": "Nanhe Madadgar Aur Mochi"
+    },
+    {
+      "category_code": "C-023",
+      "story_code": "CS-124",
+      "story_number_in_category": 4,
+      "en": "The Empty Pot",
+      "ur": "خالی گملہ",
+      "rmu": "Khaali Gamla"
+    },
+    {
+      "category_code": "C-023",
+      "story_code": "CS-125",
+      "story_number_in_category": 5,
+      "en": "The Magic Paintbrush",
+      "ur": "جادوئی برش",
+      "rmu": "Jaadui Brush"
+    },
+    {
+      "category_code": "C-024",
+      "story_code": "CS-126",
+      "story_number_in_category": 1,
+      "en": "The Little Firefighter",
+      "ur": "ننھا فائر فائٹر",
+      "rmu": "Nanha Firefighter"
+    },
+    {
+      "category_code": "C-024",
+      "story_code": "CS-127",
+      "story_number_in_category": 2,
+      "en": "The Postman and the Mystery Parcel",
+      "ur": "ڈاکیہ اور پراسرار پارسل",
+      "rmu": "Dakiya Aur Purasrar Parcel"
+    },
+    {
+      "category_code": "C-024",
+      "story_code": "CS-128",
+      "story_number_in_category": 3,
+      "en": "The Young Baker's First Big Order",
+      "ur": "ننھے نانبائی کا پہلا بڑا آرڈر",
+      "rmu": "Nanhe Baker Ka Pehla Bara Order"
+    },
+    {
+      "category_code": "C-024",
+      "story_code": "CS-129",
+      "story_number_in_category": 4,
+      "en": "The Little Doctor's Big Promise",
+      "ur": "ننھے ڈاکٹر کا بڑا وعدہ",
+      "rmu": "Nanhe Doctor Ka Bara Waada"
+    },
+    {
+      "category_code": "C-024",
+      "story_code": "CS-130",
+      "story_number_in_category": 5,
+      "en": "A Day with an Astronaut",
+      "ur": "خلا نورد کے ساتھ ایک دن",
+      "rmu": "Khala Naward Ke Saath Ek Din"
+    },
+    {
+      "category_code": "C-025",
+      "story_code": "CS-131",
+      "story_number_in_category": 1,
+      "en": "The Postcard That Traveled the World",
+      "ur": "دنیا گھومنے والا پوسٹ کارڈ",
+      "rmu": "Duniya Ghoomne Wala Postcard"
+    },
+    {
+      "category_code": "C-025",
+      "story_code": "CS-132",
+      "story_number_in_category": 2,
+      "en": "The Little Explorer in the Snowy Mountains",
+      "ur": "برفیلے پہاڑوں میں ننھا مہم جو",
+      "rmu": "Barfeele Paharon Mein Nanha Muhim Joo"
+    },
+    {
+      "category_code": "C-025",
+      "story_code": "CS-133",
+      "story_number_in_category": 3,
+      "en": "The Passport Full of Stamps",
+      "ur": "مہروں سے بھرا پاسپورٹ",
+      "rmu": "Mohron Se Bhara Passport"
+    },
+    {
+      "category_code": "C-025",
+      "story_code": "CS-134",
+      "story_number_in_category": 4,
+      "en": "The Train Across the Desert",
+      "ur": "صحرا کے پار چلنے والی ٹرین",
+      "rmu": "Sehra Ke Paar Chalne Wali Train"
+    },
+    {
+      "category_code": "C-025",
+      "story_code": "CS-135",
+      "story_number_in_category": 5,
+      "en": "The Journey to the Floating City",
+      "ur": "تیرتے ہوئے شہر کا سفر",
+      "rmu": "Tairte Hue Shehar Ka Safar"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-136",
+      "story_number_in_category": 1,
+      "en": "The Boy with the Power of Light",
+      "ur": "روشنی کی طاقت والا لڑکا",
+      "rmu": "Roshni Ki Taqat Wala Larka"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-137",
+      "story_number_in_category": 2,
+      "en": "The Girl Who Could Talk to Animals",
+      "ur": "جانوروں سے بات کرنے والی لڑکی",
+      "rmu": "Janwaron Se Baat Karne Wali Larki"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-138",
+      "story_number_in_category": 3,
+      "en": "Captain Courage and the City of Fear",
+      "ur": "کیپٹن ہمت اور خوف کا شہر",
+      "rmu": "Captain Himmat Aur Khauf Ka Shehar"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-139",
+      "story_number_in_category": 4,
+      "en": "The Invisible Superhero",
+      "ur": "غائب رہنے والا سپر ہیرو",
+      "rmu": "Ghaib Rehne Wala Superhero"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-140",
+      "story_number_in_category": 5,
+      "en": "The Superhero Who Lost His Powers",
+      "ur": "اپنی طاقت کھو دینے والا سپر ہیرو",
+      "rmu": "Apni Taqat Kho Dene Wala Superhero"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-141",
+      "story_number_in_category": 6,
+      "en": "The Little Heroes of Tomorrow",
+      "ur": "کل کے ننھے ہیروز",
+      "rmu": "Kal Ke Nanhe Heroes"
+    },
+    {
+      "category_code": "C-026",
+      "story_code": "CS-142",
+      "story_number_in_category": 7,
+      "en": "The Secret Identity of Super Sam",
+      "ur": "سپر سام کی خفیہ شناخت",
+      "rmu": "Super Sam Ki Khufiya Shanakht"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-143",
+      "story_number_in_category": 1,
+      "en": "The School of Hidden Magic",
+      "ur": "چھپے ہوئے جادو کا اسکول",
+      "rmu": "Chhupe Hue Jaadu Ka School"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-144",
+      "story_number_in_category": 2,
+      "en": "The First Day of a Young Wizard",
+      "ur": "ننھے جادوگر کا پہلا دن",
+      "rmu": "Nanhe Jaadugar Ka Pehla Din"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-145",
+      "story_number_in_category": 3,
+      "en": "The Classroom That Changed Every Day",
+      "ur": "ہر روز بدلنے والا کمرۂ جماعت",
+      "rmu": "Har Roz Badalne Wala Classroom"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-146",
+      "story_number_in_category": 4,
+      "en": "The Magical Homework Book",
+      "ur": "جادوئی ہوم ورک کی کتاب",
+      "rmu": "Jaadui Homework Ki Kitaab"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-147",
+      "story_number_in_category": 5,
+      "en": "The Potion That Went Wrong",
+      "ur": "الٹا اثر دکھانے والا جادوئی مشروب",
+      "rmu": "Ulta Asar Dikhane Wala Jaadui Mashroob"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-148",
+      "story_number_in_category": 6,
+      "en": "The Secret Room of Spells",
+      "ur": "جادوئی کلمات کا خفیہ کمرہ",
+      "rmu": "Jaadui Kalimaat Ka Khufiya Kamra"
+    },
+    {
+      "category_code": "C-027",
+      "story_code": "CS-149",
+      "story_number_in_category": 7,
+      "en": "The Little Witch's Big Examination",
+      "ur": "ننھی جادوگرنی کا بڑا امتحان",
+      "rmu": "Nanhi Jaadugarni Ka Bara Imtehaan"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-150",
+      "story_number_in_category": 1,
+      "en": "My Best Friend from Planet Zog",
+      "ur": "سیارہ زوگ کا میرا بہترین دوست",
+      "rmu": "Siyara Zog Ka Mera Behtareen Dost"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-151",
+      "story_number_in_category": 2,
+      "en": "The Alien Who Loved Earth Food",
+      "ur": "زمین کے کھانوں کا شوقین خلائی دوست",
+      "rmu": "Zameen Ke Khanon Ka Shauqeen Khalai Dost"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-152",
+      "story_number_in_category": 3,
+      "en": "The Secret Planet of Rainbow Stars",
+      "ur": "قوسِ قزح ستاروں کا خفیہ سیارہ",
+      "rmu": "Qaus-e-Qazah Sitaron Ka Khufiya Siyara"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-153",
+      "story_number_in_category": 4,
+      "en": "The Lost Astronaut's Message",
+      "ur": "کھوئے ہوئے خلا نورد کا پیغام",
+      "rmu": "Khoye Hue Khala Naward Ka Paigham"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-154",
+      "story_number_in_category": 5,
+      "en": "The Galaxy of Talking Planets",
+      "ur": "بولتے ہوئے سیاروں کی کہکشاں",
+      "rmu": "Bolte Hue Siyaron Ki Kehkashan"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-155",
+      "story_number_in_category": 6,
+      "en": "The Little Alien's First Day on Earth",
+      "ur": "ننھے خلائی دوست کا زمین پر پہلا دن",
+      "rmu": "Nanhe Khalai Dost Ka Zameen Par Pehla Din"
+    },
+    {
+      "category_code": "C-028",
+      "story_code": "CS-156",
+      "story_number_in_category": 7,
+      "en": "The Mystery of the Missing Moon",
+      "ur": "غائب ہونے والے چاند کا معمہ",
+      "rmu": "Ghaib Hone Wale Chaand Ka Muamma"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-157",
+      "story_number_in_category": 1,
+      "en": "The Cat Who Became a Detective",
+      "ur": "جاسوس بننے والی بلی",
+      "rmu": "Jasoos Banne Wali Billi"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-158",
+      "story_number_in_category": 2,
+      "en": "The Kitten and the Magic Bell",
+      "ur": "ننھی بلی اور جادوئی گھنٹی",
+      "rmu": "Nanhi Billi Aur Jaadui Ghanti"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-159",
+      "story_number_in_category": 3,
+      "en": "The Puppy Who Wanted a Birthday Party",
+      "ur": "سالگرہ منانے کا خواہشمند پلا",
+      "rmu": "Saalgirah Manane Ka Khwahishmand Pilla"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-160",
+      "story_number_in_category": 4,
+      "en": "The Parrot's Secret Message",
+      "ur": "طوطے کا خفیہ پیغام",
+      "rmu": "Tote Ka Khufiya Paigham"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-161",
+      "story_number_in_category": 5,
+      "en": "The Hamster's Great Escape",
+      "ur": "ہیمسٹر کی حیرت انگیز دوڑ",
+      "rmu": "Hamster Ki Hairat Angez Daur"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-162",
+      "story_number_in_category": 6,
+      "en": "The Cat Who Hated Rain",
+      "ur": "بارش سے چِڑنے والی بلی",
+      "rmu": "Barish Se Chirhne Wali Billi"
+    },
+    {
+      "category_code": "C-029",
+      "story_code": "CS-163",
+      "story_number_in_category": 7,
+      "en": "The Pet Parade Surprise",
+      "ur": "پالتو جانوروں کی پریڈ کا سرپرائز",
+      "rmu": "Paltu Janwaron Ki Parade Ka Surprise"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-164",
+      "story_number_in_category": 1,
+      "en": "The Kingdom Beneath the Blue Sea",
+      "ur": "نیلے سمندر کے نیچے کی سلطنت",
+      "rmu": "Neele Samandar Ke Neeche Ki Saltanat"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-165",
+      "story_number_in_category": 2,
+      "en": "The Princess of the Coral Palace",
+      "ur": "مرجانی محل کی شہزادی",
+      "rmu": "Marjani Mehal Ki Shehzadi"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-166",
+      "story_number_in_category": 3,
+      "en": "The Secret Door of the Ocean",
+      "ur": "سمندر کا خفیہ دروازہ",
+      "rmu": "Samandar Ka Khufiya Darwaza"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-167",
+      "story_number_in_category": 4,
+      "en": "The Mermaid and the Crystal Crown",
+      "ur": "جل پری اور بلوری تاج",
+      "rmu": "Jal Pari Aur Billori Taaj"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-168",
+      "story_number_in_category": 5,
+      "en": "The Underwater School of Fish",
+      "ur": "مچھلیوں کا زیرِ آب اسکول",
+      "rmu": "Machhliyon Ka Zer-e-Aab School"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-169",
+      "story_number_in_category": 6,
+      "en": "The Battle of the Bubble Kingdom",
+      "ur": "بلبلوں کی سلطنت کا مقابلہ",
+      "rmu": "Bulbulon Ki Saltanat Ka Muqabla"
+    },
+    {
+      "category_code": "C-030",
+      "story_code": "CS-170",
+      "story_number_in_category": 7,
+      "en": "The Golden City Lost in the Ocean",
+      "ur": "سمندر میں کھویا ہوا سنہری شہر",
+      "rmu": "Samandar Mein Khoya Hua Sunehri Shehar"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-171",
+      "story_number_in_category": 1,
+      "en": "The King of the Jungle's Missing Crown",
+      "ur": "جنگل کے بادشاہ کا گمشدہ تاج",
+      "rmu": "Jungle Ke Badshah Ka Gumshuda Taaj"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-172",
+      "story_number_in_category": 2,
+      "en": "The Secret Council of Jungle Animals",
+      "ur": "جنگل کے جانوروں کی خفیہ مجلس",
+      "rmu": "Jungle Ke Janwaron Ki Khufiya Majlis"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-173",
+      "story_number_in_category": 3,
+      "en": "The Jungle Without Trees",
+      "ur": "درختوں کے بغیر جنگل",
+      "rmu": "Darakhton Ke Baghair Jungle"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-174",
+      "story_number_in_category": 4,
+      "en": "The Little Tiger Who Wanted to Fly",
+      "ur": "اڑنے کی خواہش رکھنے والا ننھا شیر",
+      "rmu": "Urne Ki Khwahish Rakhne Wala Nanha Sher"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-175",
+      "story_number_in_category": 5,
+      "en": "The Mystery of the Golden Waterfall",
+      "ur": "سنہری آبشار کا معمہ",
+      "rmu": "Sunehri Aabshar Ka Muamma"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-176",
+      "story_number_in_category": 6,
+      "en": "The Jungle Olympics",
+      "ur": "جنگل کے اولمپکس",
+      "rmu": "Jungle Ke Olympics"
+    },
+    {
+      "category_code": "C-031",
+      "story_code": "CS-177",
+      "story_number_in_category": 7,
+      "en": "The Day the Animals Changed Their Roles",
+      "ur": "وہ دن جب جانوروں نے اپنے کام بدلے",
+      "rmu": "Woh Din Jab Janwaron Ne Apne Kaam Badle"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-178",
+      "story_number_in_category": 1,
+      "en": "The Magic Clock That Could Stop Time",
+      "ur": "وقت روک دینے والی جادوئی گھڑی",
+      "rmu": "Waqt Rok Dene Wali Jaadui Ghari"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-179",
+      "story_number_in_category": 2,
+      "en": "A Journey to the Age of Dinosaurs",
+      "ur": "ڈائنوسار کے دور کا سفر",
+      "rmu": "Dinosaur Ke Daur Ka Safar"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-180",
+      "story_number_in_category": 3,
+      "en": "The Boy Who Visited Ancient Egypt",
+      "ur": "قدیم مصر کی سیر کرنے والا لڑکا",
+      "rmu": "Qadeem Misr Ki Sair Karne Wala Larka"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-181",
+      "story_number_in_category": 4,
+      "en": "The Time Machine in Grandpa's Garage",
+      "ur": "دادا جان کے گیراج میں ٹائم مشین",
+      "rmu": "Dada Jaan Ke Garage Mein Time Machine"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-182",
+      "story_number_in_category": 5,
+      "en": "The Girl Who Met Her Future Self",
+      "ur": "اپنے مستقبل سے ملنے والی لڑکی",
+      "rmu": "Apne Mustaqbil Se Milne Wali Larki"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-183",
+      "story_number_in_category": 6,
+      "en": "A Day in the Time of Kings and Queens",
+      "ur": "بادشاہوں کے زمانے میں ایک دن",
+      "rmu": "Badshahon Ke Zamane Mein Ek Din"
+    },
+    {
+      "category_code": "C-032",
+      "story_code": "CS-184",
+      "story_number_in_category": 7,
+      "en": "The Mysterious Door to the Future",
+      "ur": "مستقبل کی طرف کھلنے والا پراسرار دروازہ",
+      "rmu": "Mustaqbil Ki Taraf Khulne Wala Purasrar Darwaza"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-185",
+      "story_number_in_category": 1,
+      "en": "The Machine That Could Read Minds",
+      "ur": "دل کی بات پڑھنے والی مشین",
+      "rmu": "Dil Ki Baat Parhne Wali Machine"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-186",
+      "story_number_in_category": 2,
+      "en": "The 3D Printer of Amazing Things",
+      "ur": "حیرت انگیز چیزیں بنانے والا تھری ڈی پرنٹر",
+      "rmu": "Hairat Angez Cheezein Banane Wala 3D Printer"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-187",
+      "story_number_in_category": 3,
+      "en": "The City Run by Robots",
+      "ur": "روبوٹس کے ذریعے چلنے والا شہر",
+      "rmu": "Robots Ke Zariye Chalne Wala Shehar"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-188",
+      "story_number_in_category": 4,
+      "en": "The Garbage-Eating Machine",
+      "ur": "کچرا کھانے والی ماحول دوست مشین",
+      "rmu": "Kachra Khane Wali Mahol Dost Machine"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-189",
+      "story_number_in_category": 5,
+      "en": "The House That Could Think",
+      "ur": "سوچنے والا ذہین گھر",
+      "rmu": "Sochne Wala Zaheen Ghar"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-190",
+      "story_number_in_category": 6,
+      "en": "The Flying School Bus of 2050",
+      "ur": "2050 کی اڑنے والی اسکول بس",
+      "rmu": "2050 Ki Urne Wali School Bus"
+    },
+    {
+      "category_code": "C-033",
+      "story_code": "CS-191",
+      "story_number_in_category": 7,
+      "en": "The Inventor's Secret Laboratory",
+      "ur": "موجد کی خفیہ لیبارٹری",
+      "rmu": "Mojid Ki Khufiya Laboratory"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-01",
+  "category_code": "C-001",
+  "story_codes": ["CS-001", "CS-002", "CS-003", "CS-004", "CS-005"],
+  "stories": [
+    {
+      "story_code": "CS-001",
+      "category_code": "C-001",
+      "story_number_in_category": 1,
+      "topic": "The Honest Woodcutter",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-001-EN",
+          "dir": "ltr",
+          "title": "The Honest Woodcutter's Choice",
+          "story": "In a small green village near the hills, a young woodcutter named Tariq collected fallen dry branches to sell in the morning market. He never cut down healthy trees and always gave fair weight. One rainy Friday, old Uncle Bashir, who made wooden chairs and tables, sold Tariq a pile of old logs before visiting his sick sister. That evening, while Tariq was chopping a thick log that was empty inside, he heard a loud clink! Looking inside the hole, Tariq pulled out a small green bag filled with shiny gold coins and bangles. Tariq was shocked! He realized right away that Bashir had hidden his daughter's wedding money inside that log and forgotten it! Although Tariq's house roof leaked badly in the rain, he never thought about keeping a single coin. Picking up his lantern, Tariq walked two muddy miles uphill through the dark rain straight to Bashir's house. When Bashir saw the green bag, happy tears rolled down his cheeks. \"You saved my daughter's wedding, son!\" he cried. The next morning, Bashir happily made honest Tariq his shop partner. From that day on, Tariq fixed his roof and worked happily with Bashir.",
+          "moral": "True honesty brings respect and lasting rewards.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-001-UR",
+          "dir": "rtl",
+          "title": "ایماندار لکڑہارے کا فیصلہ",
+          "story": "پہاڑوں کے پاس ایک ہرے بھرے گاؤں میں طارق نام کا لکڑہارا سوکھی ٹہنیاں چن کر صبح کے بازار میں بیچتا تھا۔ وہ کبھی اچھے درخت نہ کاٹتا اور ہمیشہ پورا وزن دیتا۔ ایک بارش والے جمعہ کو بوڑھے بشیر چچا، جو کرسیاں اور میزیں بناتے تھے، اپنی بیمار بہن سے ملنے جانے سے پہلے طارق کو پرانی لکڑیوں کا ڈھیر بیچ گئے۔ اس شام اندر سے خالی ایک موٹی لکڑی کاٹتے وقت طارق کو کھنک کی آواز آئی! سوراخ میں سے طارق نے سونے کے سکوں اور چوڑیوں سے بھری ایک سبز تھیلی نکالی۔ طارق حیران رہ گیا! وہ فوراً سمجھ گیا کہ بشیر چچا اپنی بیٹی کی شادی کے پیسے اس لکڑی میں رکھ کر بھول گئے ہیں۔ اگرچہ بارش میں طارق کی چھت ٹپکتی تھی، مگر اس نے ایک سکہ بھی رکھنے کا نہ سوچا۔ اپنی بتی لے کر طارق اندھیری بارش اور کیچڑ میں دو میل اوپر چل کر بشیر چچا کے گھر پہنچا۔ سبز تھیلی دیکھ کر بشیر چچا کی آنکھوں میں خوشی کے آنسو آ گئے۔ وہ بولے، \"بیٹا، تم نے میری بیٹی کی شادی بچا لی!\" اگلی صبح انہوں نے ایماندار طارق کو اپنی دکان کا ساتھی بنا لیا، اور طارق نے اپنی چھت ٹھیک کرا کر خوشی سے کام شروع کر دیا۔",
+          "moral": "سچی ایمانداری عزت اور ہمیشہ رہنے والی خوشی دلاتی ہے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-001-RMU",
+          "dir": "ltr",
+          "title": "Imaandar Lakarhare Ka Faisla",
+          "story": "Pahadon ke paas ek hare bhare gaon mein Tariq naam ka lakarhara sookhi tehniyan chun kar subah ke bazaar mein bechta tha. Woh kabhi ache darakht na kaat'ta aur hamesha poora wazan deta. Ek barish wale Jummah ko boorhe Bashir Chacha, jo kursiyan aur mezein banate the, apni bimar behan se milne jaane se pehle Tariq ko purani lakriyon ka dher bech gaye. Us shaam andar se khali ek moti lakri kaat'te waqt Tariq ko khanak ki aawaz aayi! Surakh mein se Tariq ne sone ke sikkon aur chudiyon se bhari ek sabz thaili nikaali. Tariq hairan reh gaya! Woh fauran samajh gaya ke Bashir Chacha apni beti ki shadi ke paise us lakri mein rakh kar bhool gaye hain. Chahe barish mein Tariq ki chhat tapakti thi, magar usne ek sikka bhi rakhne ka na socha. Apni batti le kar Tariq andheri barish aur keechad mein do meel upar chal kar Bashir Chacha ke ghar pohancha. Sabz thaili dekh kar Bashir Chacha ki aankhon mein khushi ke aansoo aa gaye. Woh bole, \"Beta, tum ne meri beti ki shadi bacha li!\" Agli subah unhon ne imaandar Tariq ko apni dukaan ka sathi bana liya, aur Tariq ne apni chhat theek kara kar khushi se kaam shuru kar diya.",
+          "moral": "Sachi imaandari izzat aur hamesha rehne wali khushi dilati hai.",
+          "word_count": 209
+        }
+      },
+      "seo_keywords": {
+        "en": ["honest woodcutter story for kids", "moral stories for children", "kids story app", "bedtime moral stories"],
+        "ur_rmu": ["ایماندار لکڑہارے کی کہانی", "بچوں کی کہانیاں", "imaandar lakarhara kahani", "bachon ki sabaq aamoz kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-002",
+      "category_code": "C-001",
+      "story_number_in_category": 2,
+      "topic": "The Boy Who Cried Wolf",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-002-EN",
+          "dir": "ltr",
+          "title": "The Garden Bell Joke",
+          "story": "Ten-year-old Salman loved watching birds from a small wooden tower at his uncle's fruit garden beside the river. His job was simple: ring a loud brass bell if wild monkeys came to eat the fruit or if the river water rose too high. However, sitting alone all afternoon soon made Salman bored. One quiet day, he thought of a naughty joke. Standing on the wooden tower, Salman rang the bell loudly and shouted, \"Help! Lots of monkeys are destroying the garden!\" Dropping their tools, Uncle Kareem and four tired workers ran quickly through the muddy rows to save the fruit. When they reached the tower out of breath, there were no monkeys anywhere, only Salman laughing behind a tree! Uncle Kareem told him strictly never to lie about danger. Two days later, Salman got bored again and rang the false bell even louder! Once more, the workers ran over only to be fooled, leaving everyone very angry. That evening, heavy rain filled the river, and water broke through the garden gate! Scared, Salman rang the bell hard and cried, \"Water! Hurry!\" Nobody came, thinking it was another lie, and muddy water spoiled half the melons. Salman cried and apologized for breaking everyone's trust.",
+          "moral": "Never tell lies for fun, or people will stop trusting you.",
+          "word_count": 203
+        },
+        "ur": {
+          "lang_code": "CS-002-UR",
+          "dir": "rtl",
+          "title": "باغ کی گھنٹی کا جھوٹا مذاق",
+          "story": "دس سالہ سلمان کو دریا کے پاس اپنے چچا کے باغ میں لکڑی کی اونچی جگہ پر بیٹھ کر پرندے دیکھنا بہت پسند تھا۔ اس کا کام آسان تھا: اگر بندر پھل کھانے آئیں یا دریا کا پانی زیادہ بڑھے تو گھنٹی بجانا۔ مگر سارا دن اکیلے بیٹھے رہنے سے سلمان جلد ہی اکتا گیا۔ ایک دوپہر اس نے ایک شرارت سوچی۔ اس نے زور سے گھنٹی بجائی اور چلایا، \"مدد کرو! کئی بندر باغ خراب کر رہے ہیں!\" اپنے اوزار چھوڑ کر کریم چچا اور چار مزدور کیچڑ میں دوڑتے آئے۔ جب وہ ہانپتے ہوئے وہاں پہنچے تو کوئی بندر نہیں تھا، بس سلمان درخت کے پیچھے ہنس رہا تھا! کریم چچا نے سختی سے کہا کہ خطرے کا جھوٹا مذاق کبھی مت کرنا۔ دو دن بعد سلمان پھر اکتا گیا اور دوبارہ جھوٹی گھنٹی بجائی! مزدور پھر دوڑ کر آئے اور مذاق بننے پر سب بہت ناراض ہوئے۔ اسی شام تیز بارش سے دریا بھر گیا اور پانی باغ کا دروازہ توڑ کر اندر آ گیا! ڈر کر سلمان نے زور سے گھنٹی بجائی اور چلایا، \"پانی آ گیا! جلدی آؤ!\" سب نے پھر جھوٹ سمجھا اور کوئی نہ آیا، اور گندے پانی نے آدھے خربوزے خراب کر دیے۔ سلمان نے روتے ہوئے اپنی غلطی پر معافی مانگی۔",
+          "moral": "مذاق میں بھی جھوٹ نہ بولو، ورنہ لوگ تم پر بھروسہ کرنا چھوڑ دیں گے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-002-RMU",
+          "dir": "ltr",
+          "title": "Bagh Ki Ghanti Ka Jhoota Mazaaq",
+          "story": "Das saala Salman ko darya ke paas apne chacha ke bagh mein lakri ki oonchi jagah par baith kar parinde dekhna bohot pasand tha. Uska kaam aasan tha: agar bandar phal khane aayein ya darya ka paani zyada badhe toh ghanti bajana. Magar saara din akele baithe rehne se Salman jald hi ukta gaya. Ek dopehar usne ek shararat sochi. Usne zor se ghanti bajayi aur chillaya, \"Madad karo! Kai bandar bagh kharab kar rahe hain!\" Apne auzar chhod kar Kareem Chacha aur chaar mazdoor keechad mein daudte aaye. Jab woh haanpte hue wahan pohanche toh koi bandar nahi tha, bas Salman darakht ke peeche hans raha tha! Kareem Chacha ne sakhti se kaha ke khatre ka jhoota mazaaq kabhi mat karna. Do din baad Salman phir ukta gaya aur dobara jhooti ghanti bajayi! Mazdoor phir daud kar aaye aur mazaaq banne par sab bohot naraz hue. Isi shaam tez barish se darya bhar gaya aur paani bagh ka darwaza tod kar andar aa gaya! Dar kar Salman ne zor se ghanti bajayi aur chillaya, \"Paani aa gaya! Jaldi aao!\" Sab ne phir jhoot samjha aur koi na aaya, aur gande paani ne aadhe kharbooze kharab kar diye. Salman ne rote hue apni ghalti par maafi maangi.",
+          "moral": "Mazaaq mein bhi jhoot na bolo, warna log tum par bharosa karna chhod dein ge.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": ["don't lie moral story", "boy who cried wolf kids story", "short English stories for kids", "children story app"],
+        "ur_rmu": ["جھوٹ بولنے کا نقصان کہانی", "اردو کہانیاں بچوں کے لیے", "jhoot bolne ka nuqsan kahani", "roman urdu kids stories"]
+      }
+    },
+    {
+      "story_code": "CS-003",
+      "category_code": "C-001",
+      "story_number_in_category": 3,
+      "topic": "The Hen That Laid the Golden Eggs",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-003-EN",
+          "dir": "ltr",
+          "title": "Sunehri and the Greedy Boy",
+          "story": "Kind Aunt Ruqayya kept a special brown-and-white hen named Sunehri in her quiet yard. Every month on a full-moon night, after eating simple seeds and fresh grass, Sunehri laid one egg with a bright gold shell! Before moving to the city, Aunt Ruqayya gave Sunehri to her young nephew Javed and said softly, \"Take gentle care of her, feed her simple grains, and never get greedy.\" At first, Javed looked after Sunehri nicely, and her monthly gold egg paid for his books and warm winter clothes. Soon, however, Javed became greedy after seeing his rich neighbors buy shiny new bicycles. \"Why should I wait thirty days for just one egg?\" Javed grumbled angrily. Hoping to make Sunehri lay gold eggs every single morning, Javed locked her inside a hot, closed room and filled her bowl with way too much heavy food and butter! Poor Sunehri felt dizzy, scared, and very tired. On the next full-moon night, her nest was completely empty! When Javed opened the door angrily, Sunehri flew straight over the garden wall to a kind neighbor's yard. Javed stood empty-handed, realizing his greed chased away his blessing.",
+          "moral": "Be thankful for what you have; greed makes you lose it.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-003-UR",
+          "dir": "rtl",
+          "title": "سنہری اور لالچی جاوید",
+          "story": "نرم دل خالہ رقیہ اپنے گھر کے صحن میں سنہری نام کی ایک خاص بھوری سفید مرغی پالتی تھیں۔ ہر مہینے چودھویں رات کو سادہ دانے اور ہری گھاس کھا کر سنہری سونے کے چھلکے والا ایک چمکدار انڈا دیتی۔ شہر جاتے وقت خالہ نے سنہری اپنے پیارے بھانجے جاوید کو دی اور کہا، \"اس کا پیار سے خیال رکھنا، سادہ دانہ دینا اور کبھی لالچ نہ کرنا۔\" شروع میں جاوید نے اس کا اچھا خیال رکھا اور ہر مہینے ملنے والے سونے کے انڈے سے اس کی کتابیں اور گرم کپڑے آ جاتے۔ مگر جلد ہی پڑوسیوں کی نئی سائیکلیں دیکھ کر جاوید کے دل میں لالچ آ گیا۔ وہ غصے سے بولا، \"میں ایک انڈے کے لیے تیس دن انتظار کیوں کروں؟\" روز سونے کے انڈے لینے کے لالچ میں جاوید نے سنہری کو ایک گرم بند کمرے میں بند کر دیا اور اس کے کٹورے میں بہت زیادہ بھاری کھانا اور مکھن بھر دیا! بیچاری سنہری ڈر اور تھکان سے بیمار ہونے لگی۔ اگلے مہینے گھونسلہ بالکل خالی تھا! جب جاوید نے غصے سے دروازہ کھولا، تو سنہری اڑ کر دیوار کے اس پار ایک اچھے پڑوسی کے گھر چلی گئی۔ جاوید خالی ہاتھ کھڑا رہ گیا اور سمجھ گیا کہ اس کے لالچ نے اس کی خوشی چھین لی۔",
+          "moral": "جو چیز پاس ہو اس پر شکر ادا کرو؛ لالچ سے انسان سب کھو دیتا ہے۔",
+          "word_count": 213
+        },
+        "rmu": {
+          "lang_code": "CS-003-RMU",
+          "dir": "ltr",
+          "title": "Sunehri Aur Laalchi Javed",
+          "story": "Narm dil Khala Ruqayya apne ghar ke sehan mein Sunehri naam ki ek khaas bhoori safed murghi paalti thin. Har mahine chaudhwein raat ko sada daane aur hari ghaas kha kar Sunehri sone ke chhilke wala ek chamakdar anda deti. Shehar jaate waqt Khala ne Sunehri apne pyare bhanje Javed ko di aur kaha, \"Iska pyar se khayal rakhna, sada daana dena aur kabhi laalach na karna.\" Shuru mein Javed ne uska acha khayal rakha aur har mahine milne wale sone ke anday se uski kitabein aur garam kapray aa jaate. Magar jald hi padosiyon ki nayi cyclein dekh kar Javed ke dil mein laalach aa gaya. Woh ghusse se bola, \"Main ek anday ke liye tees din intezar kyun karoon?\" Roz sone ke anday lene ke laalach mein Javed ne Sunehri ko ek garam band kamre mein band kar diya aur uske katore mein bohot zyada bhaari khana aur makkhan bhar diya! Bechaari Sunehri dar aur thakaan se bimar hone lagi. Agle mahine ghonsla bilkul khali tha! Jab Javed ne ghusse se darwaza khola, toh Sunehri ud kar deewar ke us paar ek ache padosi ke ghar chali gayi. Javed khali haath khada reh gaya aur samajh gaya ke uske laalach ne uski khushi chheen li.",
+          "moral": "Jo cheez paas ho us par shukar ada karo; laalach se insaan sab kho deta hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": ["golden egg story for kids", "greed is bad moral story", "kids reading app", "3 minute bedtime stories"],
+        "ur_rmu": ["سونے کا انڈا مرغی کہانی", "لالچ بری بلا ہے", "sone ka anda murghi story in urdu", "laalach buri bala hai kahani"]
+      }
+    },
+    {
+      "story_code": "CS-004",
+      "category_code": "C-001",
+      "story_number_in_category": 4,
+      "topic": "The Bundle of Sticks",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-004-EN",
+          "dir": "ltr",
+          "title": "The Light Stand on the Hill",
+          "story": "Three friends, Amina, Bilal, and Farhan, loved making pretty things for their village fair. This year, they wanted to build a tall wooden light stand on the windy hill, yet they kept fighting over every small idea. \"My plan is best!\" shouted Bilal. \"No, mine is taller!\" said Farhan angrily, and Amina walked away holding her own sticks. Refusing to work together, each child stood alone and tried pushing thin single wooden sticks into the ground to hang their paper lights. Suddenly, a strong evening wind blew across the grass! Crack, snap! One by one, every thin stick bent and broke in half, dropping all their paper lights onto the ground. Watching quietly nearby, their elder sister Hira walked over holding a roll of strong rope. \"Try tying four thin sticks together in one tight group,\" Hira smiled warmly. Leaving their anger behind, the three friends held the sticks side by side while Hira helped tie them firmly together. When the strong wind blew again, the tied wooden stand stayed straight and strong, shining with colorful lights while everyone clapped happily. They smiled, realizing unity makes everyone strong.",
+          "moral": "When we stay united and work together, we become strong.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-004-UR",
+          "dir": "rtl",
+          "title": "پہاڑی پر روشنی کا مینار",
+          "story": "تین دوستوں آمنہ، بلال اور فرحان کو اپنے گاؤں کے میلے کے لیے پیاری چیزیں بنانا بہت اچھا لگتا تھا۔ اس سال وہ ہوا والی پہاڑی پر لکڑی کا اونچا روشنی والا مینار بنانا چاہتے تھے، مگر ہر چھوٹی بات پر آپس میں لڑنے لگے۔ بلال بولا، \"میرا طریقہ سب سے اچھا ہے!\" فرحان غصے سے بولا، \"نہیں، میرا زیادہ اونچا ہے!\" اور آمنہ اپنی لکڑیاں لے کر الگ ہو گئی۔ مل کر کام کرنے کے بجائے تینوں اکیلے کھڑے ہو گئے اور کاغذ کی بتیاں لٹکانے کے لیے پتلی پتلی لکڑیاں زمین میں لگانے لگے۔ اچانک شام کو تیز ہوا چلی! کڑاک، چٹاخ! ایک ایک کر کے ہر پتلی لکڑی ٹوٹ گئی اور ساری بتیاں گھاس پر گر گئیں۔ پاس کھڑی ان کی بڑی بہن حرا مضبوط رسی لے کر آئیں اور پیار سے بولیں، \"چار پتلی لکڑیوں کو ایک ساتھ ملا کر کس کے باندھ کر دیکھو۔\" غصہ چھوڑ کر تینوں نے لکڑیاں ساتھ پکڑیں اور حرا نے انہیں مضبوطی سے باندھ دیا۔ جب تیز ہوا دوبارہ چلی، تو بندھا ہوا لکڑی کا مینار سیدھا اور مضبوط کھڑا رہا اور رنگ برنگی روشنیوں سے چمک اٹھا۔ سب نے خوشی سے تالیاں بجائیں، اور وہ سمجھ گئے کہ مل کر رہنے سے طاقت آتی ہے۔",
+          "moral": "جب ہم سب ایک ساتھ مل کر کام کرتے ہیں تو کوئی ہمیں ہرا نہیں سکتا۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-004-RMU",
+          "dir": "ltr",
+          "title": "Pahadi Par Roshni Ka Meenar",
+          "story": "Teen dost Amina, Bilal aur Farhan ko apne gaon ke mele ke liye pyari cheezein banana bohot acha lagta tha. Is saal woh hawa wali pahadi par lakri ka ooncha roshni wala meenar banana chahte the, magar har choti baat par aapas mein ladne lage. Bilal bola, \"Mera tareeqa sab se acha hai!\" Farhan ghusse se bola, \"Nahi, mera zyada ooncha hai!\" aur Amina apni lakriyan le kar alag ho gayi. Mil kar kaam karne ke bajaye teeno akele khade ho gaye aur kaghaz ki battiyan latkane ke liye patli patli lakriyan zameen mein lagane lage. Achanak shaam ko tez hawa chali! Kadaak, chataakh! Ek ek kar ke har patli lakri toot gayi aur saari battiyan ghaas par gir gayin. Paas khadi unki badi behan Hira mazboot rassi le kar aayin aur pyar se bolin, \"Chaar patli lakriyon ko ek sath mila kar kas ke baandh kar dekho.\" Ghussa chhod kar teeno ne lakriyan sath pakdin aur Hira ne unhein mazbooti se baandh diya. Jab tez hawa dobara chali, toh bandha hua lakri ka meenar seedha aur mazboot khada raha aur rang-birangi roshniyon se chamak utha. Sab ne khushi se taliyan bajayin, aur woh samajh gaye ke mil kar rehne se taqat aati hai.",
+          "moral": "Jab hum sab ek sath mil kar kaam karte hain toh koi humein hara nahi sakta.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": ["unity is strength story for kids", "bundle of sticks moral story", "teamwork stories for children", "kids story library app"],
+        "ur_rmu": ["اتفاق میں برکت کہانی", "مل جل کر رہنے کی کہانی", "ittefaq mein barkat kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-005",
+      "category_code": "C-001",
+      "story_number_in_category": 5,
+      "topic": "The Magic Seed",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-005-EN",
+          "dir": "ltr",
+          "title": "Raza's Special Melon Seed",
+          "story": "At a lively street fair, nine-year-old Raza spent his saved pocket money on a special melon seed from an old gardener. \"Wait patiently, water it every day, and share the fruit,\" the smiling gardener advised. Raza planted the seed behind his house near a stone wall and carried cool water every morning before school. For twenty days, nothing grew out of the dirt! His noisy neighbor Shoaib leaned over the wall laughing, \"Stop wasting water on empty mud, Raza!\" Feeling sad, Raza nearly put his bucket down, yet he remembered the gardener's words and kept trying patiently. On the twenty-fourth morning, a bright green plant finally popped up! Just as yellow flowers opened, a hungry goat walked inside and ate half the soft leaves! Sad as he was, Raza did not quit; he built a small wooden fence around the plant and looked after it kindly. Within three weeks, the strong plant grew five huge, honey-sweet melons! Calling all the neighborhood kids together, Raza cut every juicy melon and gave the biggest piece to surprised Shoaib. Smiling warmly, Shoaib said sorry for laughing at him, and everyone saw that patience and kindness bring the sweetest gifts.",
+          "moral": "Patience, steady effort, and sharing bring the sweetest rewards.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-005-UR",
+          "dir": "rtl",
+          "title": "رضا کا خاص خربوزے کا بیج",
+          "story": "ایک میلے میں نو سالہ رضا نے اپنے بچائے ہوئے پیسوں سے ایک بوڑھے مالی سے خربوزے کا خاص بیج خریدا۔ مسکراتے ہوئے مالی نے کہا، \"صبر سے انتظار کرنا، روز پانی دینا اور پھل سب میں بانٹنا۔\" رضا نے گھر کے پیچھے پتھر کی دیوار کے پاس بیج لگایا اور روز پڑھائی سے پہلے ٹھنڈا پانی ڈالتا۔ بیس دن تک مٹی سے کچھ نہیں نکلا! اس کا شرارتی پڑوسی شعیب دیوار پر جھک کر ہنسنے لگا، \"رضا، خالی مٹی پر پانی ضائع مت کرو!\" رضا بہت اداس ہوا، مگر اس نے مالی کی بات یاد رکھی اور صبر سے محنت کرتا رہا۔ چوبیسویں صبح آخرکار ایک ہرا پودا نکل آیا! جیسے ہی پیلے پھول کھلے، ایک بھوکی بکری اندر گھس آئی اور آدھے نرم پتے کھا گئی! اداس ہونے کے باوجود رضا نے ہمت نہیں ہاری؛ اس نے پودے کے گرد لکڑی کی چھوٹی دیوار بنائی اور پیار سے اس کا خیال رکھا۔ تین ہفتوں میں اس مضبوط بیل پر پانچ بڑے، شہد جیسے میٹھے خربوزے لگے! رضا نے محلے کے تمام بچوں کو بلایا، خربوزے کاٹے اور سب سے بڑا ٹکڑا حیران شعیب کو دیا۔ شعیب نے مسکرا کر ہنسی اڑانے پر معافی مانگی، اور سب نے دیکھا کہ صبر اور نیکی کا پھل سب سے میٹھا ہوتا ہے۔",
+          "moral": "صبر، مسلسل محنت اور دوسروں میں خوشیاں بانٹنے سے سب سے میٹھا پھل ملتا ہے۔",
+          "word_count": 211
+        },
+        "rmu": {
+          "lang_code": "CS-005-RMU",
+          "dir": "ltr",
+          "title": "Raza Ka Khaas Kharbooze Ka Beej",
+          "story": "Ek mele mein nau saala Raza ne apne bachaye hue paison se ek boorhe maali se kharbooze ka khaas beej khareeda. Muskurate hue maali ne kaha, \"Sabar se intezar karna, roz paani dena aur phal sab mein baantna.\" Raza ne ghar ke peeche pathar ki deewar ke paas beej lagaya aur roz parhai se pehle thanda paani daalta. Bees din tak mitti se kuch nahi nikla! Uska shararti padosi Shoaib deewar par jhuk kar hansne laga, \"Raza, khali mitti par paani zaya mat karo!\" Raza bohot udaas hua, magar usne maali ki baat yaad rakhi aur sabar se mehnat karta raha. Chaubeeswein subah aakhirkar ek hara pauda nikal aaya! Jaise hi peele phool khile, ek bhooki bakri andar ghus aayi aur aadhe narm patte kha gayi! Udaas hone ke bawajood Raza ne himmat nahi haari; usne paude ke gird lakri ki choti deewar banayi aur pyar se uska khayal rakha. Teen hafton mein us mazboot bel par paanch bade, shehad jaise meethe kharbooze lage! Raza ne mohalle ke tamaam bachon ko bulaya, kharbooze kaate aur sab se bada tukda hairan Shoaib ko diya. Shoaib ne muskura kar hansi urane par maafi maangi, aur sab ne dekha ke sabar aur neki ka phal sab se meetha hota hai.",
+          "moral": "Sabar, musalsal mehnat aur doosron mein khushiyan baantne se sab se meetha phal milta hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": ["magic seed story for kids", "patience moral story", "short stories for ages 6 to 10", "kids learning stories app"],
+        "ur_rmu": ["جادوئی بیج کی کہانی", "صبر اور محنت کا پھل", "jadui beej kahani", "sabar ka phal meetha story in urdu"]
+      }
+    }
+  ]
+}
