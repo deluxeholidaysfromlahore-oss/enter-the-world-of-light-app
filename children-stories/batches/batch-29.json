@@ -1,0 +1,271 @@
+{
+  "batch_id": "batch-29",
+  "category_code": [
+    "C-026",
+    "C-027"
+  ],
+  "story_codes": [
+    "CS-141",
+    "CS-142",
+    "CS-143",
+    "CS-144",
+    "CS-145"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-141",
+      "category_code": "C-026",
+      "story_number_in_category": 6,
+      "topic": "The Little Heroes of Tomorrow",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-141-EN",
+          "dir": "ltr",
+          "title": "The Four-Friend Park Rescue",
+          "story": "In sunny River View Town, four nine-year-old classmates, Zain, Amina, Bilal, and Hira, formed an after-school helper club called \"The Little Heroes of Tomorrow.\" None of them owned flying capes or laser eyes, yet each friend brought a smart everyday skill! Zain loved fixing broken wooden benches, Amina drew clear safety signs, Bilal carried a neat first-aid kit, and Hira spotted small dangers early. One breezy Saturday afternoon at Oak Park, Hira noticed something risky right away: strong wind had knocked loose a sharp wooden plank along the toddler slide stairs, and two little kids were running straight toward it! Stepping into action immediately as one calm team, Hira waved nicely and gently invited the toddlers to play catch with her soft red ball away from the slide! Meanwhile, Amina taped a bright yellow \"Watch Out!\" paper sign onto the slide steps, Bilal stood nearby guiding parents safely, and Zain fetched Park Uncle Rashid's small hammer to nail the loose plank flat and smooth! Smiling warmly, Uncle Rashid cheered loudly for the smart club, realizing teamwork and responsibility make everyday kids real heroes.",
+          "moral": "Teamwork and everyday responsibility make ordinary kids true heroes.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-141-UR",
+          "dir": "rtl",
+          "title": "مستقبل کے ننھے ہیروز",
+          "story": "دریا کنارے روشن قصبے میں چار نو سالہ ہم جماعت زین، آمنہ، بلال اور حرا نے اسکول کے بعد مدد کرنے کی ایک ٹولی بنائی جس کا نام \"مستقبل کے ننھے ہیروز\" رکھا۔ ان میں سے کسی کے پاس اڑنے کی طاقت نہیں تھی، مگر ہر دوست کے پاس روزمرہ کی اچھی خوبی تھی! زین ٹوٹی ہوئی لکڑی کی بینچیں ٹھیک کرتا، آمنہ صاف حفاظتی نشان بناتی، بلال چھوٹا مرہم پٹی والا ڈبہ رکھتا اور حرا خطروں کو جلدی دیکھ لیتی۔ ہفتے کی دوپہر باغ میں حرا نے فوراً دیکھا کہ تیز ہوا سے چھوٹے بچوں کے جھولے کی سیڑھی کا ایک نوکیلا تختہ ڈھیلا ہو کر نکل آیا ہے اور دو چھوٹے بچے اسی طرف دوڑ رہے ہیں! چاروں نے فوراً مل کر کام کیا! حرا مسکرا کر چھوٹے بچوں کو اپنی نرم لال گیند سے کھیلنے دوسری طرف لے گئی! آمنہ نے سیڑھی پر پیلا احتیاطی کاغذ چپکایا، بلال نے والدین کو خبردار کیا، اور زین نے مالی رشید چچا کے ساتھ ہتھوڑی سے تختہ مضبوطی سے ٹھوک کر سیدھا کر دیا! رشید چچا نے خوشی سے ان کی ذمہ داری پر شاباش دی۔",
+          "moral": "مل جل کر کام کرنے اور ذمہ داری نبھانے سے عام بچے بھی اصلی ہیرو بن جاتے ہیں۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-141-RMU",
+          "dir": "ltr",
+          "title": "Mustaqbil Ke Nanhe Heroes",
+          "story": "Darya kinare roshan qasbe mein chaar nau saala hum-jamaat Zain, Amina, Bilal aur Hira ne school ke baad madad karne ki ek toli banayi jiska naam \"Mustaqbil Ke Nanhe Heroes\" rakha. Un mein se kisi ke paas udne ki taqat nahi thi, magar har dost ke paas rozmarra ki achi khoobi thi! Zain tooti hui lakri ki benchein theek karta, Amina saaf hifazati nishan banati, Bilal chota marham patti wala dabba rakhta aur Hira khatron ko jaldi dekh leti. Hafte ki dopehar bagh mein Hira ne fauran dekha ke tez hawa se chote bachon ke jhoole ki seedhi ka ek nukeela takhta dheela ho kar nikal aaya hai aur do chote bache usi taraf daud rahe hain! Chaaron ne fauran mil kar kaam kiya! Hira muskura kar chote bachon ko apni narm laal gend se khelne doosri taraf le gayi! Amina ne seedhi par peela ehtiyati kaghaz chipkaya, Bilal ne walidain ko khabardar kiya, aur Zain ne maali Rashid Chacha ke sath hathodi se takhta mazbooti se thok kar seedha kar diya! Rashid Chacha ne khushi se unki zimmedari par shabash di.",
+          "moral": "Mil jul kar kaam karne aur zimmedari nibhane se aam bache bhi asli hero ban jaate hain.",
+          "word_count": 182
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little heroes of tomorrow story",
+          "teamwork kids superhero tale",
+          "safety responsibility app",
+          "ages 6 to 10  - Urdu / Roman: مستقبل کے ننھے ہیروز کہانی",
+          "ٹیم ورک اور ذمہ داری",
+          "mustaqbil ke nanhe heroes kahani",
+          "bachon ki superhero stories"
+        ],
+        "ur_rmu": [
+          "مستقبل کے ننھے ہیروز کہانی",
+          "ٹیم ورک اور ذمہ داری",
+          "mustaqbil ke nanhe heroes kahani",
+          "bachon ki superhero stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-142",
+      "category_code": "C-026",
+      "story_number_in_category": 7,
+      "topic": "The Secret Identity of Super Sam",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-142-EN",
+          "dir": "ltr",
+          "title": "Sam's Real Secret Power",
+          "story": "Every Friday at Oakwood Primary, everyone talked excitedly about \"Super Sam,\" the mysterious classmate who left cheerful gold-star thank-you notes on lonely desks, fixed wobbly chairs cleanly, and returned lost pencils silently! Ten-year-old Sami watched quietly from his back desk, smiling softly because nobody ever guessed shy, quiet Sami was Super Sam! Why did Sami hide his kind acts? He worried louder kids might tease him for liking polite notes and tidy desks! One rainy Tuesday, Miss Nadia asked the class to vote for a Kindness Captain to lead the winter coat collection for needy mountain families. Immediately, three students called out loudly, \"Choose Super Sam! Whoever that hero is, we trust them!\" Taking a deep breath, Sami stood up slowly holding his little packet of gold-star notes in his hand. \"Actually, those notes were from me,\" Sami whispered nervously. For two seconds, the classroom stayed silent, then every single student clapped loudly! Miss Nadia smiled proudly, reminding Sami that being kind and helpful is the best identity anyone can ever show openly. Proudly, Sami led the warm coat drive happily.",
+          "moral": "Never hide your good qualities; be proud of being kind and helpful.",
+          "word_count": 181
+        },
+        "ur": {
+          "lang_code": "CS-142-UR",
+          "dir": "rtl",
+          "title": "سپر سیم کی اصلی پہچان",
+          "story": "ہر جمعہ کو اوک وڈ اسکول میں سب بچے \"سپر سیم\" کے بارے میں جوش سے باتیں کرتے تھے، وہ پراسرار ہم جماعت جو اداس بچوں کی میز پر سنہرے ستارے والے پیارے کارڈ چھوڑتا، ہلتی کرسیاں ٹھیک کرتا اور کھوئی ہوئی پنسلیں چپکے سے واپس رکھ دیتا! دس سالہ سمیع پچھلی میز سے خاموشی سے مسکراتا رہتا، کیونکہ کسی کو شک تک نہیں تھا کہ شرمیلا سمیع ہی سپر سیم ہے! سمیع اپنی نیکیاں اس لیے چھپاتا تھا کہ کہیں شور مچانے والے لڑکے اس کا مذاق نہ اڑائیں۔ منگل کی صبح استانی نادیہ نے سردیوں میں غریب خاندانوں کے لیے گرم کپڑے جمع کرنے والی ٹولی کے کپتان کا نام پوچھا۔ فوراً تین بچوں نے کہا، \"سپر سیم کو چنیں! وہ جو بھی ہے، ہم سب اس پر بھروسہ کرتے ہیں!\" گہرا سانس لے کر سمیع سنہرے ستاروں والا پیکٹ ہاتھ میں لیے آہستہ سے کھڑا ہوا اور بولا، \"دراصل وہ کارڈ میں رکھتا تھا۔\" دو سیکنڈ کی خاموشی کے بعد پوری کلاس نے خوشی سے تالیاں بجائیں! سمیع نے فخر سے گرم کپڑے جمع کرنے کی قیادت کی۔",
+          "moral": "اپنی اچھی صلاحیتوں اور نیکیوں کو پہچانو اور کبھی شرما کر مت چھپاؤ۔",
+          "word_count": 181
+        },
+        "rmu": {
+          "lang_code": "CS-142-RMU",
+          "dir": "ltr",
+          "title": "Super Sam Ki Asal Pehchan",
+          "story": "Har Jummah ki subah Oakwood school mein sab bache \"Super Sam\" ke baare mein josh se baatein karte the, woh pur-asrar hum-jamaat jo udaas bachon ki mez par sunehre sitare wale pyare card chhodta, hilti kursiyan theek karta aur khoyi hui pencilein chupke se wapas rakh deta! Das saala Sami pichli mez se khamoshi se muskurata rehta, kyunki kisi ko shak tak nahi tha ke sharmeela Sami hi Super Sam hai! Sami apni nekiyan isliye chhupata tha ke kahin shor machane wale larke uska mazaaq na urayein. Mangal ki subah ustani Nadia ne sardiyon mein ghareeb khandanon ke liye garam kapray jama karne wali toli ke kaptan ka naam poocha. Fauran teen bachon ne kaha, \"Super Sam ko chunein! Woh jo bhi hai, hum sab us par bharosa karte hain!\" Gehra saans le kar Sami sunehre sitaron wala packet haath mein liye aahista se khada hua aur bola, \"Darasal woh card main rakhta tha.\" Do second ki khamoshi ke baad poori class ne khushi se taliyan bajayin! Ustani Nadia ne fakhar se muskurate hue kaha ke neki aur madad karna hi sab se achi pehchan hai, aur Sami ne khushi se garam kapray jama karne ki qayadat ki.",
+          "moral": "Apni achi salahiyaton aur nekiyon ko pehchano aur kabhi sharma kar mat chhupao.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret identity Super Sam story",
+          "self confidence superhero tale",
+          "kids app",
+          "ages 6 to 10  - Urdu / Roman: سپر سیم کی اصلی پہچان کہانی",
+          "خود اعتمادی کی کہانی",
+          "super sam ki asal pehchan kahani",
+          "bachon ki superhero stories"
+        ],
+        "ur_rmu": [
+          "سپر سیم کی اصلی پہچان کہانی",
+          "خود اعتمادی کی کہانی",
+          "super sam ki asal pehchan kahani",
+          "bachon ki superhero stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-143",
+      "category_code": "C-027",
+      "story_number_in_category": 1,
+      "topic": "The School of Hidden Magic",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-143-EN",
+          "dir": "ltr",
+          "title": "The Willow Gate Academy",
+          "story": "Nine-year-old Sara loved feeding tired city pigeons every morning beside an old, mossy willow tree near the river wall. One foggy Tuesday, Sara noticed a gentle blue butterfly fluttering right through a tiny wooden door tucked smoothly inside the tree's thick green roots! Stepping carefully through the low door, Sara gasped in wonder! Beyond the tree stood a bright, cozy little school made of smooth white river stones, glowing flower lanterns, and neat mossy benches! Smiling warmly at the gate stood gentle Headmistress Bano, holding a silver watering can. \"Welcome to the School of Hidden Magic, Sara!\" she smiled kindly. \"Here, curious students learn nature's real magic: how seeds sprout, how birds sing weather warnings, and how gentle words heal sad hearts!\" Throughout the morning, thrilled Sara watched glowing honey-dew drops turn dry leaves green again and learned how wind whistles rain songs through hollow bamboo pipes! Before heading back home for lunch, Headmistress Bano gifted Sara a small notebook with shimmering blue corners, reminding her that learning deeply about nature is the finest magic anywhere. Smiling brightly, Sara promised to visit and learn more soon.",
+          "moral": "Curiosity and love for learning open doors to wonderful hidden knowledge.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-143-UR",
+          "dir": "rtl",
+          "title": "چھپا ہوا جادو کا اسکول",
+          "story": "نو سالہ سارہ کو ہر صبح دریا کی دیوار کے پاس پرانے درخت تلے تھکے ہوئے کبوتروں کو دانہ ڈالنا بہت پسند تھا۔ ایک دھند والے منگل کو سارہ نے دیکھا کہ ایک نیلی تتلی درخت کی جڑوں میں چھپے لکڑی کے چھوٹے دروازے کے اندر جا رہی ہے! احتیاط سے اندر قدم رکھتے ہی سارہ حیرت سے دنگ رہ گئی! درخت کے اس پار دریا کے سفید پتھروں، چمکتے پھولوں کی بتیوں اور گھاس والی بینچوں سے سجا ایک پیارا اسکول تھا! دروازے پر مہربان استانی بانو چاندی کا پانی والا ڈبہ لیے مسکرا رہی تھیں۔ انہوں نے پیار سے کہا، \"چھپے ہوئے جادو کے اسکول میں خوش آمدید، سارہ! یہاں شوقین بچے قدرت کا اصلی جادو سیکھتے ہیں: بیج کیسے اگتے ہیں، پرندے موسم کی خبر کیسے دیتے ہیں اور میٹھی باتیں اداس دلوں کو کیسے خوش کرتی ہیں!\" سارا دن سارہ نے سیکھا کہ کس طرح شبنم کے قطرے سوکھے پتوں کو ہرا کرتے ہیں اور ہوا بانس کی نلکیوں سے بارش کا گیت گاتی ہے! دوپہر کو استانی بانو نے سارہ کو نیلی چمک والی کاپی دی اور بتایا کہ سیکھنے کا شوق ہی سب سے بڑا جادو ہے۔",
+          "moral": "علم حاصل کرنے کا شوق اور تجسس دنیا کے خوبصورت ترین راز کھول دیتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-143-RMU",
+          "dir": "ltr",
+          "title": "Chhupa Hua Jadoo Ka School",
+          "story": "Nau saala Sara ko har subah darya ki deewar ke paas purane darakht tale thake hue kabootaron ko daana daalna bohot pasand tha. Ek dhund wale Mangal ko Sara ne dekha ke ek neeli titli darakht ki jadon mein chhupe lakri ke chote darwaze ke andar ja rahi hai! Ehtiyat se andar qadam rakhte hi Sara hairat se dang reh gayi! Darakht ke us paar darya ke safed patharon, chamakte phoolon ki battiyon aur ghaas wali benchon se saja ek pyara school tha! Darwaze par meherban Ustani Bano chandi ka paani wala dabba liye muskura rahi thin. Unhon ne pyar se kaha, \"Chhupe hue jadoo ke school mein khush aamdeed, Sara! Yahan shauqeen bache qudrat ka asli jadoo seekhte hain: beej kaise ugte hain, parinde mausam ki khabar kaise dete hain aur meethi baatein udaas dilon ko kaise khush karti hain!\" Saara din Sara ne seekha ke kis tarah shabnam ke qatre sookhe patton ko hara karte hain aur hawa baans ki nalkiyon se barish ka geet gaati hai! Dopehar ko Ustani Bano ne Sara ko neeli chamak wali copy di aur bataya ke seekhne ka shauq hi sab se bada jadoo hai.",
+          "moral": "Ilm haasil karne ka shauq aur tajassus duniya ke khoobsurat tareen raaz khol deta hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "school of hidden magic story",
+          "curiosity and learning kids tale",
+          "magic school app",
+          "ages 6 to 10  - Urdu / Roman: چھپی ہوئی جادو کی اسکول کہانی",
+          "علم اور تجسس کی کہانی",
+          "chhupa hua jadoo ka school kahani",
+          "bachon ki jadui kahaniyan"
+        ],
+        "ur_rmu": [
+          "چھپی ہوئی جادو کی اسکول کہانی",
+          "علم اور تجسس کی کہانی",
+          "chhupa hua jadoo ka school kahani",
+          "bachon ki jadui kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-144",
+      "category_code": "C-027",
+      "story_number_in_category": 2,
+      "topic": "The First Day of a Young Wizard",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-144-EN",
+          "dir": "ltr",
+          "title": "Faris and the Floating Feather",
+          "story": "Eight-year-old Faris clutched his wooden star pencil tightly as he walked through the arched stone gate of Cedar Hill Magic Academy for his very first day! Inside the bright sunlit classroom, smiling students floated colorful paper boats smoothly across tiny water bowls using calm focus and gentle hand waves. Feeling super nervous, Faris worried everyone else already knew fancy tricks while he knew nothing! Sitting beside friendly classmate Daniyal, Faris watched Master Karim place one soft white swan feather on every desk. \"Today's lesson needs calm patience, not speed!\" Master Karim smiled warmly. \"Breathe steadily, tap gently with your wooden pencil, and whisper 'Lift gently'!\" Excitedly, Faris tapped too fast and shouted loudly—sending his feather spinning straight backward onto the floor! Blushing shyly, Faris felt ready to quit right away. Smiling kindly, Daniyal nudged him softly and whispered, \"Try one slow breath first, Faris!\" Taking a calm slow breath, patient Faris tapped gently and whispered softly. Slowly, smoothly, the white feather floated right up into the air like a tiny cloud! Master Karim clapped proudly for Faris's brave first try.",
+          "moral": "Starting slowly with patience helps you succeed on your very first day.",
+          "word_count": 180
+        },
+        "ur": {
+          "lang_code": "CS-144-UR",
+          "dir": "rtl",
+          "title": "ننھے جادوگر کا پہلا دن",
+          "story": "آٹھ سالہ فارس لکڑی کی ستارے والی پنسل مضبوطی سے پکڑے ہوئے پہلی بار جادوئی اکیڈمی کے پتھر والے دروازے سے اندر داخل ہوا! دھوپ والے روشن کمرے میں خوش مزاج بچے پُرسکون توجہ کے ساتھ پانی کے پیالوں پر رنگین کاغذی کشتیاں تیرا رہے تھے۔ فارس بہت گھبرایا ہوا تھا کہ شاید باقی سب پہلے سے جانتے ہیں اور اسے کچھ نہیں آتا! دوستانہ ہم جماعت دانیال کے پاس بیٹھے فارس نے دیکھا کہ استاد کریم نے ہر میز پر ہنس کا ایک نرم سفید پر رکھا۔ استاد کریم نے مسکرا کر کہا، \"آج کا سبق تیزی نہیں بلکہ صبر اور سکون مانگتا ہے! آرام سے سانس لو، پنسل سے نرمی سے چھو کر آہستہ کہو: 'ہلکے سے اٹھو!'\" جلدی میں فارس نے زور سے پنسل ماری اور اونچا بولا، جس سے پر گھوم کر فرش پر جا گرا! شرمندہ ہو کر فارس ہار ماننے لگا۔ دانیال نے نرمی سے کہا، \"فارس، پہلے ایک آہستہ سانس لو!\" فارس نے گہرا سانس لے کر نرمی سے کوشش کی، اور سفید پر نرم بادل کی طرح ہوا میں تیرنے لگا! استاد کریم نے خوشی سے تالیاں بجائیں۔",
+          "moral": "نئی چیزیں سیکھتے وقت گھبرانے کے بجائے صبر اور آہستگی سے شروع کرنے پر کامیابی ملتی ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-144-RMU",
+          "dir": "ltr",
+          "title": "Nanhe Jadugar Ka Pehla Din",
+          "story": "Aath saala Faris lakri ki sitare wali pencil mazbooti se pakde hue pehli baar jadui academy ke pathar wale darwaze se andar dakhil hua! Dhoop wale roshan kamre mein khush-mizaj bache pur-sukoon tawajjo ke sath paani ke pyalon par rangeen kaghazi kashtiyan taira rahe the. Faris bohot ghabraya hua tha ke shayad baqi sab pehle se jaante hain aur use kuch nahi aata! Dostana hum-jamaat Daniyal ke paas baithe Faris ne dekha ke Ustad Kareem ne har mez par hans ka ek narm safed par rakha. Ustad Kareem ne muskura kar kaha, \"Aaj ka sabaq tezi nahi balke sabar aur sukoon maangta hai! Aaram se saans lo, pencil se narmi se chhoo kar aahista kaho: 'Halke se utho!'\" Jaldi mein Faris ne zor se pencil maari aur ooncha bola, jisse par ghoom kar farsh par ja gira! Sharminda ho kar Faris haar maanne laga. Daniyal ne narmi se kaha, \"Faris, pehle ek aahista saans lo!\" Faris ne gehra saans le kar narmi se koshish ki, aur safed par narm badal ki tarah hawa mein tairne laga! Ustad Kareem ne khushi se taliyan bajayin.",
+          "moral": "Nayi cheezein seekhte waqt ghabrane ke bajaye sabar aur aahistagi se shuru karne par kamyabi milti hai.",
+          "word_count": 183
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "first day young wizard story",
+          "learning new things kids tale",
+          "magic school app",
+          "ages 6 to 10  - Urdu / Roman: ننھے جادوگر کا پہلا دن کہانی",
+          "نئی چیزیں سیکھنے کا حوصلہ",
+          "nanhe jadugar ka pehla din kahani",
+          "bachon ki jadui kahaniyan"
+        ],
+        "ur_rmu": [
+          "ننھے جادوگر کا پہلا دن کہانی",
+          "نئی چیزیں سیکھنے کا حوصلہ",
+          "nanhe jadugar ka pehla din kahani",
+          "bachon ki jadui kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-145",
+      "category_code": "C-027",
+      "story_number_in_category": 3,
+      "topic": "The Classroom That Changed Every Day",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-145-EN",
+          "dir": "ltr",
+          "title": "Room Five's Surprise Morning",
+          "story": "At Starlight Academy, Room Five held the most exciting surprise in the whole school: every morning when teacher Miss Nadia turned the brass doorknob, the entire room transformed into a brand-new learning world! On Monday, desks sat neatly inside a quiet green forest filled with singing wooden birds to teach nature science. On Wednesday, soft blue rugs turned into a calm desert sky sparkling with floating paper planets for astronomy! However, ten-year-old Kamran hated sudden surprises! Every morning, Kamran gripped his chair nervously worrying what strange scene might wait behind the door next. On sunny Friday morning, Miss Nadia smiled warmly and handed Kamran a bright rainbow chalk stick before opening Room Five. Inside, the room stood completely bare white—blank walls, plain wooden tables, and zero decorations! Everyone gasped! \"Today,\" Miss Nadia beamed happily, \"our classroom waits for YOUR creativity to build whatever world helps us learn Math Fractions best!\" Lighting up with excitement, shy Kamran stepped boldly to the chalkboard and drew colorful giant pizza slices divided neatly into halves and quarters! Soon, every classmate joined in painting pie stands and fruit baskets, cheering joyfully for Kamran's brilliant idea.",
+          "moral": "Creativity helps you turn changes and surprises into exciting new ideas.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-145-UR",
+          "dir": "rtl",
+          "title": "روز بدلنے والا کمرہ",
+          "story": "اسٹار لائٹ اکیڈمی کے پانچویں کمرے میں پورے اسکول کا سب سے دلچسپ جادو تھا: ہر صبح جب استانی نادیہ پیتل کا دروازہ کھولتی تھیں، تو پورا کمرہ سیکھنے کی ایک نئی دنیا بن جاتا! پیر کو میزیں ہرے بھرے جنگل میں سجی ہوتیں جہاں پرندوں اور پودوں کا سبق پڑھایا جاتا۔ بدھ کو نیلا قالین ستاروں بھرا آسمان بن جاتا جہاں سیاروں کی کہانی سنائی جاتی! مگر دس سالہ کامران کو روز کی تبدیلیوں سے گھبراہٹ ہوتی تھی اور وہ کرسی پکڑے پریشان رہتا کہ کل کیا نیا ہوگا۔ جمعہ کی روشن صبح استانی نادیہ نے مسکرا کر کامران کو سات رنگوں والی چاک دی اور دروازہ کھولا۔ اندر پورا کمرہ بالکل سادہ اور خالی سفید تھا! سب بچے حیران رہ گئے! استانی نادیہ نے خوشی سے کہا، \"آج ہمارا کمرہ تمہاری تخلیق اور نئے خیالات کا منتظر ہے کہ حساب کے حصے کیسے آسانی سے سیکھے جائیں!\" کامران کے ذہن میں فوراً خیال آیا! اس نے تختے پر بڑے رنگین پیزا کے ٹکڑے بنا کر آدھا اور چوتھائی حصہ سمجھایا، اور سب دوستوں نے مل کر پورا کمرہ سجا دیا۔",
+          "moral": "نئی تبدیلیوں سے گھبرانے کے بجائے اپنے نئے خیالات اور ہنر سے انہیں خوبصورت بنایا جا سکتا ہے۔",
+          "word_count": 182
+        },
+        "rmu": {
+          "lang_code": "CS-145-RMU",
+          "dir": "ltr",
+          "title": "Roz Badalne Wala Kamra",
+          "story": "Starlight Academy ke paanchwein kamre mein poore school ka sab se dilchasp jadoo tha: har subah jab Ustani Nadia peetal ka darwaza kholti thin, toh poora kamra seekhne ki ek nayi duniya ban jata! Peer ko mezein hare bhare jungle mein saji hotin jahan parindon aur paudon ka sabaq parhaya jata. Budh ko neela qaleen sitaron bhara aasman ban jata jahan sayyaron ki kahani sunayi jaati! Magar das saala Kamran ko roz ki tabdeeliyon se ghabrahat hoti thi aur woh kursi pakde pareshan rehta ke kal kya naya hoga. Jummah ki roshan subah Ustani Nadia ne muskura kar Kamran ko saat rangon wali chalk di aur darwaza khola. Andar poora kamra bilkul sada aur khali safed tha! Sab bache hairan reh gaye! Ustani Nadia ne khushi se kaha, \"Aaj hamara kamra tumhari takhleeq aur naye khayalat ka muntazir hai ke hisaab ke hisse kaise aasani se seekhe jayein!\" Kamran ke zehan mein fauran khayal aaya! Usne takhte par bade rangeen pizza ke tukde bana kar aadha aur chauthai hissa samjhaya, aur sab doston ne mil kar poora kamra saja diya.",
+          "moral": "Nayi tabdeeliyon se ghabrane ke bajaye apne naye khayalat aur hunar se unhein khoobsurat banaya ja sakta hai.",
+          "word_count": 180
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "classroom that changed every day story",
+          "creativity magic school tale",
+          "kids app",
+          "ages 6 to 10  - Urdu / Roman: روز بدلنے والا کمرہ کہانی",
+          "تخیل اور تخلیق کی کہانی",
+          "roz badalne wala kamra kahani",
+          "bachon ki magic school stories"
+        ],
+        "ur_rmu": [
+          "روز بدلنے والا کمرہ کہانی",
+          "تخیل اور تخلیق کی کہانی",
+          "roz badalne wala kamra kahani",
+          "bachon ki magic school stories"
+        ]
+      }
+    }
+  ]
+}

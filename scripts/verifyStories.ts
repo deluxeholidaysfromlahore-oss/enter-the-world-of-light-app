@@ -55,11 +55,20 @@ export function countStoryBodyWords(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;
 }
 
+const TOTAL_CATEGORIES = 63;
+const TOTAL_STORIES = 401;
+
+const PHASE2_CATEGORY_COUNTS: Record<number, number> = {
+  34: 6, 35: 6, 36: 6, 37: 7, 38: 12, 39: 6, 40: 6, 41: 8, 42: 8, 43: 6,
+  44: 8, 45: 8, 46: 8, 47: 7, 48: 8, 49: 6, 50: 6, 51: 6, 52: 8, 53: 7,
+  54: 8, 55: 7, 56: 8, 57: 7, 58: 6, 59: 6, 60: 7, 61: 6, 62: 6, 63: 6,
+};
+
 function expectedCategoryCount(categoryNumber: number): number {
   if (categoryNumber === 1 || categoryNumber === 2) return 10;
   if (categoryNumber >= 3 && categoryNumber <= 25) return 5;
   if (categoryNumber >= 26 && categoryNumber <= 33) return 7;
-  return 0;
+  return PHASE2_CATEGORY_COUNTS[categoryNumber] || 0;
 }
 
 export interface AuditOutput {
@@ -117,15 +126,15 @@ export function runStoryLibraryAudit(options?: {
   const categoryExpectedMap = new Map<string, { start: number; end: number; count: number }>();
   let totalExpectedFromCategories = 0;
 
-  // CHECK 1, 2, 3 on categories.json (C-001..C-033)
-  if (rawCategoriesFile.total_categories !== 33 || categories.length !== 33) {
+  // CHECK 1, 2, 3 on categories.json (C-001..C-063)
+  if (rawCategoriesFile.total_categories !== TOTAL_CATEGORIES || categories.length !== TOTAL_CATEGORIES) {
     failures.push(
-      `[FAIL] CATEGORIES_TOTAL: 33 categories honi chahiyein, ${categories.length} mili hain`
+      `[FAIL] CATEGORIES_TOTAL: ${TOTAL_CATEGORIES} categories honi chahiyein, ${categories.length} mili hain`
     );
   }
-  if (rawCategoriesFile.total_stories !== 191) {
+  if (rawCategoriesFile.total_stories !== TOTAL_STORIES) {
     failures.push(
-      `[FAIL] CATEGORIES_TOTAL_STORIES: total_stories 191 honi chahiye, ${rawCategoriesFile.total_stories} mili hai`
+      `[FAIL] CATEGORIES_TOTAL_STORIES: total_stories ${TOTAL_STORIES} honi chahiye, ${rawCategoriesFile.total_stories} mili hai`
     );
   }
 
@@ -137,8 +146,8 @@ export function runStoryLibraryAudit(options?: {
       );
     } else {
       const catNum = Number(code.slice(2));
-      if (catNum < 1 || catNum > 33) {
-        failures.push(`[FAIL] ${code}: Category code range C-001 se C-033 ke bahar hai`);
+      if (catNum < 1 || catNum > TOTAL_CATEGORIES) {
+        failures.push(`[FAIL] ${code}: Category code range C-001 se C-0${TOTAL_CATEGORIES} ke bahar hai`);
       }
       const expectedCount = expectedCategoryCount(catNum);
       if (cat.expected_story_count !== expectedCount) {
@@ -189,19 +198,29 @@ export function runStoryLibraryAudit(options?: {
     totalExpectedFromCategories += Number(cat.expected_story_count || 0);
   }
 
-  if (totalExpectedFromCategories !== 191 || seenMasterStoryCodes.size !== 191) {
+  if (totalExpectedFromCategories !== TOTAL_STORIES || seenMasterStoryCodes.size !== TOTAL_STORIES) {
     failures.push(
-      `[FAIL] MASTER_STORIES_TOTAL: 191 unique story codes hone chahiyein, ${seenMasterStoryCodes.size} mile hain`
+      `[FAIL] MASTER_STORIES_TOTAL: ${TOTAL_STORIES} unique story codes hone chahiyein, ${seenMasterStoryCodes.size} mile hain`
     );
   }
 
-  // Also verify topics-index.json matches C-001..C-033 and CS-001..CS-191
+  // Also verify topics-index.json matches C-001..C-063 and CS-001..CS-401
+  const seenTopicCodes = new Set<string>();
   for (const t of indexTopics) {
     if (!storyRegex.test(t.story_code) || masterStoryCategoryMap.get(t.story_code) !== t.category_code) {
       failures.push(
         `[FAIL] ${t.story_code}: topics-index category_code (${t.category_code}) categories.json se match nahi karta`
       );
     }
+    if (seenTopicCodes.has(t.story_code)) {
+      failures.push(`[FAIL] ${t.story_code}: Duplicate story_code topics-index.json mein mila hai`);
+    }
+    seenTopicCodes.add(t.story_code);
+  }
+  if (seenTopicCodes.size !== TOTAL_STORIES) {
+    failures.push(
+      `[FAIL] TOPICS_INDEX_TOTAL: ${TOTAL_STORIES} unique topics hone chahiyein, ${seenTopicCodes.size} mile hain`
+    );
   }
 
   // Gather batch files to audit
@@ -324,6 +343,12 @@ export function runStoryLibraryAudit(options?: {
             `[FAIL] ${expectedLangCode}: Saved word_count (${langObj.word_count}) aur actual count (${actualWords}) match nahi karte`
           );
         }
+
+        if (spec.key === 'ur' && (/[A-Za-z]/.test(title) || /[A-Za-z]/.test(storyBody))) {
+          failures.push(
+            `[FAIL] ${expectedLangCode}: Urdu title ya story mein English/ASCII characters mojud hain`
+          );
+        }
       }
     }
   }
@@ -343,11 +368,16 @@ export function runStoryLibraryAudit(options?: {
 
   if (failures.length === 0) {
     passes.push(
-      `[PASS] Master verified: ${categories.length} Categories (C-001..C-033) / ${seenMasterStoryCodes.size} Story Codes (CS-001..CS-191) mein 0 ghaltiyan hain`
+      `[PASS] Master verified: ${categories.length} Categories (C-001..C-0${TOTAL_CATEGORIES}) / ${seenMasterStoryCodes.size} Story Codes (CS-001..CS-${TOTAL_STORIES}) mein 0 ghaltiyan hain`
     );
     if (batchStoriesChecked > 0) {
+      const pendingPhase2 = Math.max(0, seenMasterStoryCodes.size - batchStoriesChecked);
+      const pendingSuffix =
+        !options?.batchFilePath && pendingPhase2 > 0
+          ? ` (${pendingPhase2} Phase 2 topics pending batch import)`
+          : '';
       passes.push(
-        `[PASS] Batch verified: ${batchStoriesChecked} Stories (${languageVersionsChecked} EN/UR/RMU versions) mein 0 ghaltiyan hain`
+        `[PASS] Batch verified: ${batchStoriesChecked} Stories (${languageVersionsChecked} EN/UR/RMU versions) mein 0 ghaltiyan hain${pendingSuffix}`
       );
     } else {
       passes.push(

@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-09",
+  "category_code": "C-007",
+  "story_codes": ["CS-041", "CS-042", "CS-043", "CS-044", "CS-045"],
+  "stories": [
+    {
+      "story_code": "CS-041",
+      "category_code": "C-007",
+      "story_number_in_category": 1,
+      "topic": "The New Student",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-041-EN",
+          "dir": "ltr",
+          "title": "The Painted Boat Chart",
+          "story": "On Tuesday morning, Miss Rabia smiled warmly and introduced a quiet new girl named Nadia to Grade Four. Nadia had just moved from a seaside town, so she sat shyly near the window holding her painted wooden pencil box tightly. During morning lessons, Nadia kept her eyes on her desk, worried that nobody might want to sit beside her. Soon, Art period began, and Miss Rabia asked everyone to draw their favorite hometown scene. Nervous, Nadia reached for her bright blue crayon, yet it rolled straight off her desk and stopped beside Hira's shoe! Expecting laughter, Nadia froze quietly. Instead, cheerful Hira picked up the crayon gently and noticed Nadia's neat drawing of fishing boats and colorful seashells. \"Wow, Nadia! Your ocean boat looks amazing!\" Hira smiled brightly. Calling over her friend Zoya, Hira asked kindly, \"Would you like to join our big poster group? We need someone great at drawing blue waves!\" Nadia's shy face lit up immediately! Working happily together, the three girls painted tall waves, bright sailboats, and smiling seagulls. When Miss Rabia hung their poster on the main wall, Nadia smiled proudly, knowing she had already found wonderful new friends.",
+          "moral": "A warm welcome turns a shy stranger into a happy friend.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-041-UR",
+          "dir": "rtl",
+          "title": "کشتیوں والی خوبصورت تصویر",
+          "story": "منگل کی صبح استانی رابعہ نے مسکرا کر چوتھی جماعت میں نادیہ نام کی ایک نئی بچی کا تعارف کرایا۔ نادیہ ابھی سمندر کنارے والے شہر سے آئی تھی، اس لیے وہ شرما کر کھڑکی کے پاس لکڑی کا رنگین ڈبہ پکڑے بیٹھ گئی۔ صبح کی پڑھائی میں نادیہ میز کی طرف دیکھتی رہی، اسے فکر تھی کہ شاید کوئی اس کے پاس نہیں بیٹھے گا۔ جلد ہی تصویر بنانے کا وقت ہوا اور استانی رابعہ نے سب کو اپنے شہر کا منظر بنانے کو کہا۔ گھبراہٹ میں نادیہ کا نیلا مومی رنگ لڑھک کر حرا کے جوتے کے پاس جا رکا! نادیہ سہم گئی کہ شاید سب ہنسیں گے۔ مگر خوش مزاج حرا نے رنگ اٹھا کر نادیہ کی بنائی کشتی اور سیپیوں کی صفائی دیکھی۔ حرا مسکرا کر بولی، \"واہ نادیہ! تمہاری سمندری کشتی تو کمال کی ہے!\" حرا نے اپنی دوست زویا کو بلا کر پیار سے پوچھا، \"کیا تم ہمارے بڑے چارٹ والے گروپ میں شامل ہوگی؟ ہمیں نیلی لہریں بنانے والی ماہر دوست چاہیے!\" نادیہ کا چہرہ خوشی سے کھل اٹھا! تینوں سہیلیوں نے مل کر اونچی لہریں، کشتیاں اور سفید پرندے بنائے۔ جب استانی نے ان کا چارٹ دیوار پر لگایا تو نادیہ خوشی سے مسکرا دی۔",
+          "moral": "نئے آنے والے ساتھی کو پیار سے خوش آمدید کہنے سے سچی دوستی شروع ہوتی ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-041-RMU",
+          "dir": "ltr",
+          "title": "Kashtiyon Wali Khoobsurat Tasweer",
+          "story": "Mangal ki subah ustani Rabia ne muskura kar chauthi jamaat mein Nadia naam ki ek nayi bachi ka taaruf karaya. Nadia abhi samandar kinare wale shehar se aayi thi, isliye woh sharma kar khidki ke paas lakri ka rangeen dabba pakde baith gayi. Subah ki parhai mein Nadia mez ki taraf dekhti rahi, use fikr thi ke shayad koi uske paas nahi baithe ga. Jald hi tasweer banane ka waqt hua aur ustani Rabia ne sab ko apne shehar ka manzar banane ko kaha. Ghabrahat mein Nadia ka neela momi rang ludhak kar Hira ke joote ke paas ja ruka! Nadia seham gayi ke shayad sab hansein ge. Magar khush-mizaj Hira ne rang utha kar Nadia ki banayi kashti aur seepiyon ki safai dekhi. Hira muskura kar boli, \"Wah Nadia! Tumhari samandari kashti toh kamaal ki hai!\" Hira ne apni dost Zoya ko bula kar pyar se poocha, \"Kya tum hamari bade chart wali toli mein shamil ho gi? Humein neeli lehrein banane wali mahir dost chahiye!\" Nadia ka chehra khushi se khil utha! Teeno saheliyon ne mil kar oonchi lehrein, kashtiyan aur safed parinde banaye. Jab ustani ne unka chart deewar par lagaya toh Nadia khushi se muskura di.",
+          "moral": "Naye aane wale sathi ko pyar se khush aamdeed kehne se sachi dosti shuru hoti hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": ["new student school story", "making friends at school kids tale", "kids story app", "ages 6 to 10 reading"],
+        "ur_rmu": ["نئے طالب علم کی کہانی", "اسکول میں دوستی کی کہانی", "naya talib-e-ilm kahani", "bachon ki school stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-042",
+      "category_code": "C-007",
+      "story_number_in_category": 2,
+      "topic": "The Lost Homework",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-042-EN",
+          "dir": "ltr",
+          "title": "The Green Math Folder",
+          "story": "Nine-year-old Saad worked carefully on his Sunday math worksheet, writing every single number cleanly inside his green paper folder. Finished early, Saad placed the green folder on the dining table right beside his father's brown office papers before running outside to play ball. Early Monday morning, Saad hurried onto the school bus without checking inside his bag! During first period, Sir Tariq walked around collecting everyone's math folders. When Sir Tariq reached desk number five, Saad opened his bag and gasped! His green folder was missing, and in its place sat his father's folded newspaper! Feeling worried, Saad realized he and his father must have swapped folders on the table in the morning rush! Instead of making up a silly story, brave Saad raised his hand and spoke honestly, \"Sir, I finished my math work last night, yet my father accidentally packed my green folder!\" Sir Tariq smiled at Saad's honesty and allowed him to bring it next morning. At home, Saad's smiling father returned the safe green folder right away. Together, they hung a bright yellow school-bag hook beside the front door so school folders stayed separate forever.",
+          "moral": "Speaking the truth and staying organized help you handle mistakes wisely.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-042-UR",
+          "dir": "rtl",
+          "title": "حساب کی ہری کاپی",
+          "story": "نو سالہ سعد نے اتوار کو اپنے حساب کے گھر کے کام کی کاپی بہت صفائی سے مکمل کی اور اسے ہری جلد میں رکھ دیا۔ کام جلدی ختم کر کے سعد نے وہ کاپی کھانے کی میز پر ابو کے بھورے دفتر والے کاغذات کے پاس رکھ دی اور باہر گیند کھیلنے چلا گیا۔ پیر کی صبح سعد بستہ دیکھے بغیر جلدی سے بس میں سوار ہو گیا! پہلے پیریڈ میں استاد طارق سب بچوں سے حساب کا کام جمع کر رہے تھے۔ جب استاد پانچویں میز پر پہنچے تو سعد نے بستہ کھولا اور حیران رہ گیا! اس کی ہری کاپی غائب تھی، اور اس کی جگہ ابو کا تہہ کیا ہوا اخبار رکھا تھا! سعد فوراً سمجھ گیا کہ صبح کی جلدی میں ابو اور اس کی چیزیں آپس میں بدل گئیں! جھوٹا بہانہ بنانے کے بجائے سعد نے ہاتھ اٹھا کر سچائی سے کہا، \"استاد جی، میں نے کام رات کو کر لیا تھا، مگر غلطی سے ابو میری ہری کاپی دفتر لے گئے!\" استاد طارق نے سعد کی سچائی پر مسکرا کر اسے کل کاپی لانے کی اجازت دی۔ گھر پر ابو نے محفوظ ہری کاپی واپس کی اور دروازے کے پاس بستے کے لیے پیلی جگہ بنا دی۔",
+          "moral": "سچ بولنا اور اپنی چیزیں الگ ترتیب سے رکھنا پریشانی سے بچاتا ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-042-RMU",
+          "dir": "ltr",
+          "title": "Hisaab Ki Hari Copy",
+          "story": "Nau saala Saad ne Itwar ko apne hisaab ke ghar ke kaam ki copy bohot safai se mukammal ki aur use hari jild mein rakh diya. Kaam jaldi khatam kar ke Saad ne woh copy khane ki mez par Abbu ke bhoore daftar wale kaghazaat ke paas rakh di aur bahar gend khelne chala gaya. Peer ki subah Saad basta dekhe baghair jaldi se bus mein sawar ho gaya! Pehle ghante mein Ustad Tariq sab bachon se hisaab ka kaam jama kar rahe the. Jab ustad paanchwein mez par pohanche toh Saad ne basta khola aur hairan reh gaya! Uski hari copy ghayab thi, aur uski jagah Abbu ka teh kiya hua akhbar rakha tha! Saad fauran samajh gaya ke subah ki jaldi mein Abbu aur uski cheezein aapas mein badal gayin! Jhoota bahana banane ke bajaye Saad ne haath utha kar sachai se kaha, \"Ustad ji, maine kaam raat ko kar liya tha, magar ghalti se Abbu meri hari copy daftar le gaye!\" Ustad Tariq ne Saad ki sachai par muskura kar use kal copy laane ki ijazat di. Ghar par Abbu ne mehfooz hari copy wapas ki aur darwaze ke paas baste ke liye peeli jagah bana di.",
+          "moral": "Sach bolna aur apni cheezein alag tarteeb se rakhna pareshani se bachata hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": ["lost homework story for kids", "honesty at school moral tale", "children story app", "short school stories"],
+        "ur_rmu": ["گمشدہ ہوم ورک کی کہانی", "سچ بولنے کی عادت", "gumshuda homework kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-043",
+      "category_code": "C-007",
+      "story_number_in_category": 3,
+      "topic": "The Empty Lunchbox",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-043-EN",
+          "dir": "ltr",
+          "title": "The Neem Tree Picnic",
+          "story": "Before morning break, eight-year-old Faisal tripped slightly on the stone school steps while carrying his silver steel lunchbox. Clatter! The lid popped open, and his warm egg roll tumbled straight into a muddy rain puddle! Too embarrassed to ask anyone for food, Faisal rinsed his empty steel box cleanly at the garden tap, sat quietly beneath the shady neem tree, and opened a storybook to hide his empty stomach. Watching from the bench nearby, observant classmate Bilal saw Faisal washing the empty box and understood right away. Whispering quickly to his friends Salman and Yasir, Bilal smiled brightly and spread a clean red handkerchief on the grass near Faisal. \"Hey Faisal! Our class is starting a fun Neem Tree Picnic!\" Bilal announced cheerfully. \"Everyone puts one favorite treat in the middle to share!\" Before Faisal could feel shy, Salman placed two sweet golden dates on the cloth, Yasir shared half his soft jam sandwich, and Bilal happily divided his crisp fried chicken roll. Smiling warmly, Faisal joined his friends under the shade, realizing real classmates always lift each other up kindly. That happy afternoon, the empty steel box felt completely forgotten.",
+          "moral": "Thoughtful sharing helps friends feel cared for without embarrassment.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-043-UR",
+          "dir": "rtl",
+          "title": "نیم کے درخت تلے پکنک",
+          "story": "صبح کی تفریح سے پہلے آٹھ سالہ فیصل اسٹیل کا کھانے کا ڈبہ لیے اسکول کی سیڑھیوں پر ہلکا سا پھسل گیا۔ ڈھکن کھلا اور اس کا گرم انڈے والا رول سیدھا بارش کے گندے پانی میں جا گرا! شرم کے مارے کسی سے کھانا مانگنے کے بجائے فیصل نے نلکے پر اپنا خالی ڈبہ دھویا اور نیم کے سائے میں بیٹھ کر کہانی کی کتاب پڑھنے لگا۔ پاس بینچ پر بیٹھے بلال نے اسے خالی ڈبہ دھوتے دیکھ لیا اور فوراً ساری بات سمجھ گیا۔ بلال نے سلمان اور یاسر کے کان میں جلدی سے کچھ کہا اور فیصل کے پاس گھاس پر صاف لال رومال بچھا دیا۔ بلال نے خوشی سے کہا، \"فیصل! ہم سب نیم کے درخت تلے مزے دار پکنک منا رہے ہیں! ہر کوئی اپنی پسند کی ایک چیز بیچ میں رکھے گا!\" فیصل کچھ کہتا اس سے پہلے ہی سلمان نے دو میٹھی کھجوریں رکھیں، یاسر نے جیم والی آدھی ڈبل روٹی دی، اور بلال نے اپنا مرغا رول بانٹ لیا۔ فیصل مسکرا کر شامل ہوا اور اپنا خالی ڈبہ بھول گیا۔ اسے احساس ہوا کہ اچھے دوست ہمیشہ مشکل میں پیار سے ساتھ نبھاتے ہیں۔",
+          "moral": "پیار سے کھانا بانٹ کر کھانا دوسروں کی عزت رکھتا ہے اور دوستی گہری کرتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-043-RMU",
+          "dir": "ltr",
+          "title": "Neem Ke Darakht Tale Picnic",
+          "story": "Subah ki tafreeh se pehle aath saala Faisal steel ka khane ka dabba liye school ki seedhiyon par halka sa phisal gaya. Dhakkan khula aur uska garam anday wala roll seedha barish ke gande paani mein ja gira! Sharm ke maare kisi se khana maangne ke bajaye Faisal ne nalke par apna khali dabba dhoya aur neem ke saye mein baith kar kahani ki kitab parhne laga. Paas bench par baithe Bilal ne use khali dabba dhote dekh liya aur fauran saari baat samajh gaya. Bilal ne Salman aur Yasir ke kaan mein jaldi se kuch kaha aur Faisal ke paas ghaas par saaf laal rumaal bichha diya. Bilal ne khushi se kaha, \"Faisal! Hum sab neem ke darakht tale mazedaar picnic mana rahe hain! Har koi apni pasand ki ek cheez beech mein rakhe ga!\" Faisal kuch kehta usse pehle hi Salman ne do meethi khajoorein rakhin, Yasir ne jam wali aadhi double roti di, aur Bilal ne apna murgha roll baant liya. Faisal muskura kar shamil hua aur apna khali dabba bhool gaya. Use ehsaas hua ke ache dost hamesha mushkil mein pyar se sath nibhate hain.",
+          "moral": "Pyar se khana baant kar khana doosron ki izzat rakhta hai aur dosti gehri karta hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": ["empty lunchbox sharing story", "school friendship kids tale", "kids story library app", "bedtime reading"],
+        "ur_rmu": ["خالی لنچ باکس کی کہانی", "کھانا بانٹنے کی عادت", "khali lunchbox kahani", "bachon ki dosti ki kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-044",
+      "category_code": "C-007",
+      "story_number_in_category": 4,
+      "topic": "The Science Fair Mystery",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-044-EN",
+          "dir": "ltr",
+          "title": "The Missing Volcano Fizz",
+          "story": "Excitement filled the school courtyard for the annual Science Day! Ten-year-old Zainab and her teammate Asad spent all week painting a tall clay volcano model. To make safe red foam bubble out of the top, they needed one spoon of baking soda and one small bottle of sour white vinegar. Just five minutes before the judges reached Table Nine, Asad poured the clear liquid from their bottle into the clay top, and nothing happened! Not a single bubble! Both friends stared in shock! \"Where did the magic fizz go?\" Asad worried, afraid their whole week of hard work was ruined. Calmly, Zainab picked up the bottle, sniffed it gently, and smiled widely! \"It has no sour smell, Asad! This is plain tap water!\" Working together like little detectives, they glanced along the neighboring tables. Right next door stood Sara's green plant project, holding a clear bottle that smelled strongly of sour vinegar! During morning setup, the two similar clear bottles had accidentally been swapped! Hurrying over politely, Zainab and Asad switched bottles with laughing Sara just in time. When the judges arrived, Zainab poured the real vinegar inside, and bright red foam bubbled smoothly over the mountain while everyone cheered!",
+          "moral": "Calm teamwork and careful checking solve unexpected problems fast.",
+          "word_count": 200
+        },
+        "ur": {
+          "lang_code": "CS-044-UR",
+          "dir": "rtl",
+          "title": "سائنس میلے کا غائب جھاگ",
+          "story": "اسکول کے صحن میں سالانہ سائنس میلے کی رونق لگی تھی! دس سالہ زینب اور اس کے ساتھی اسد نے پورا ہفتہ لگا کر مٹی کا پہاڑ بنایا تھا۔ اوپر سے محفوظ لال جھاگ ابلنے کے لیے انہیں کھانے کا سوڈا اور سفید سرکہ چاہیے تھا۔ فیصلہ کرنے والوں کے میز پر آنے سے پانچ منٹ پہلے اسد نے بوتل سے صاف پانی جیسا سرکہ مٹی کے پہاڑ میں ڈالا، مگر کچھ بھی نہ ہوا! ایک بلبلہ تک نہ نکلا! دونوں حیرت سے پریشان ہو گئے۔ اسد نے فکر سے کہا، \"سارا جھاگ کہاں غائب ہو گیا؟\" زینب نے حوصلہ رکھا، بوتل اٹھا کر سونگھی اور مسکرا کر بولی، \"اسد، اس میں کھٹی بو بالکل نہیں ہے! یہ تو نل کا سادہ پانی ہے!\" دونوں نے مل کر ساتھ والی میزوں پر نظر دوڑائی۔ بالکل برابر میں سارہ کے پودوں والی میز پر ایک ایسی ہی بوتل رکھی تھی جس سے سرکے کی تیز بو آ رہی تھی! صبح چیزیں رکھتے وقت دونوں ایک جیسی بوتلیں غلطی سے آپس میں بدل گئی تھیں! زینب اور اسد نے فوراً سارہ سے بوتل بدل لی۔ جب وہ آئے تو زینب نے اصلی سرکہ ڈالا، لال جھاگ خوبصورتی سے ابل پڑا اور سب نے خوشی سے تالیاں بجائیں!",
+          "moral": "گھبرانے کے بجائے پُرسکون ہو کر مل جل کر سوچنے سے ہر الجھن سلجھ جاتی ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-044-RMU",
+          "dir": "ltr",
+          "title": "Science Mele Ka Ghayab Jhaag",
+          "story": "School ke sehan mein salana science mele ki ronaq lagi thi! Das saala Zainab aur uske sathi Asad ne poora hafta laga kar mitti ka pahad banaya tha. Upar se mehfooz laal jhaag ubalne ke liye unhein khane ka soda aur safed sirka chahiye tha. Faisla karne walon ke mez par aane se paanch minute pehle Asad ne botal se saaf paani jaisa sirka mitti ke pahad mein daala, magar kuch bhi na hua! Ek bulbula tak na nikla! Dono hairat se pareshan ho gaye. Asad ne fikr se kaha, \"Saara jhaag kahan ghayab ho gaya?\" Zainab ne hausla rakha, botal utha kar soonghi aur muskura kar boli, \"Asad, is mein khatti bu bilkul nahi hai! Yeh toh nal ka sada paani hai!\" Dono ne mil kar sath wali mezon par nazar daudayi. Bilkul barabar mein Sara ke paudon wali mez par ek aisi hi botal rakhi thi jisse sirke ki tez bu aa rahi thi! Subah cheezein rakhte waqt dono ek jaisi botlein ghalti se aapas mein badal gayi thin! Zainab aur Asad ne fauran Sara se botal badal li. Jab faisla karne wale aaye toh Zainab ne asli sirka daala aur laal jhaag khoobsurati se ubal pada aur sab ne khushi se taliyan bajayin!",
+          "moral": "Ghabrane ke bajaye pur-sukoon ho kar mil jul kar sochne se har uljhan sulajh jaati hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": ["science fair mystery kids story", "teamwork school story", "educational stories for 6 to 10 years", "kids app"],
+        "ur_rmu": ["سائنس میلے کا راز کہانی", "مل کر کام کرنے کی کہانی", "science fair kahani", "bachon ki maloomati kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-045",
+      "category_code": "C-007",
+      "story_number_in_category": 5,
+      "topic": "The Class Monitor",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-045-EN",
+          "dir": "ltr",
+          "title": "Hamza and the Library Books",
+          "story": "Every month, Sir Kamran picked one responsible student to be the Grade Five class monitor. This month, ten-year-old Hamza proudly wore the blue star badge, promising to guard the class library shelf fairly. Every afternoon before dismissal, Hamza checked that every borrowed storybook returned cleanly in order. On Thursday afternoon, Hamza's close friend and neighbor, Zubair, walked slowly up to the shelf hiding a green animal book behind his back. Seeing Hamza alone, Zubair whispered nervously, \"Hamza, please help! I spilled blue pen ink on the cover! Just slip it quietly behind the bottom books so Sir Kamran won't notice!\" Hamza stopped and thought hard. Helping his close friend hide a mistake sounded easy, yet it would break the trust Sir Kamran gave him and spoil a shared class book! Speaking gently, Hamza shook his head and replied, \"I am sorry, Zubair. Being a fair monitor means protecting every book for all students, not hiding mistakes.\" Together, they walked honestly to Sir Kamran's desk and explained the accident politely. Instead of getting angry, Sir Kamran thanked Zubair for speaking up and praised Hamza's fair leadership.",
+          "moral": "True leadership means being fair and honest, even with close friends.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-045-UR",
+          "dir": "rtl",
+          "title": "حمزہ اور کلاس کی کتابیں",
+          "story": "ہر مہینے استاد کامران پانچویں جماعت کے ایک ذمہ دار بچے کو کلاس کا نگران بناتے تھے۔ اس مہینے دس سالہ حمزہ نے خوشی سے نیلے ستارے والا بلا پہنا اور کلاس کی الماری کی کتابوں کی ایمانداری سے حفاظت کا وعدہ کیا۔ ہر دوپہر چھٹی سے پہلے حمزہ دیکھتا کہ سب کہانیوں کی کتابیں صاف ستھری واپس آ گئی ہیں۔ جمعرات کی دوپہر حمزہ کا قریبی دوست زبیر کمر کے پیچھے جانوروں والی ہری کتاب چھپائے آیا۔ حمزہ کو اکیلا دیکھ کر زبیر گھبرا کر آہستہ سے بولا، \"حمزہ، مدد کرو! مجھ سے کتاب کے اوپر قلم کی نیلی سیاہی گر گئی ہے! اسے چپکے سے نیچے والی کتابوں کے پیچھے رکھ دو تاکہ استاد کامران کو پتا نہ چلے!\" حمزہ رک کر سوچنے لگا۔ دوست کی غلطی چھپانا آسان تھا، مگر اس سے استاد کا بھروسہ ٹوٹ جاتا اور سب بچوں کی کتاب خراب رہتی! حمزہ نے نرمی سے سر ہلایا اور کہا، \"معاف کرنا زبیر، اچھا نگران وہ ہے جو سب بچوں کی کتابوں کا خیال رکھے، نہ کہ غلطی چھپائے۔\" دونوں نے استاد کے پاس جا کر سچ بتایا، اور استاد نے دونوں کی ایمانداری کی تعریف کی۔",
+          "moral": "سچی ذمہ داری کا مطلب ہے کہ قریبی دوستوں کے ساتھ بھی ہمیشہ انصاف اور سچائی سے پیش آئیں۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-045-RMU",
+          "dir": "ltr",
+          "title": "Hamza Aur Class Ki Kitabein",
+          "story": "Har mahine Ustad Kamran paanchwein jamaat ke ek zimmedar bache ko class ka nigran banate the. Is mahine das saala Hamza ne khushi se neele sitare wala billa pehna aur class ki almari ki kitabon ki imaandari se hifazat ka wada kiya. Har dopehar chhutti se pehle Hamza dekhta ke sab kahaniyon ki kitabein saaf suthri wapas aa gayi hain. Jumerat ki dopehar Hamza ka qareebi dost Zubair kamar ke peeche janwaron wali hari kitab chhupaye aaya. Hamza ko akela dekh kar Zubair ghabra kar aahista se bola, \"Hamza, madad karo! Mujh se kitab ke upar qalam ki neeli syahi gir gayi hai! Ise chupke se neeche wali kitabon ke peeche rakh do taake Ustad Kamran ko pata na chale!\" Hamza ruk kar sochne laga. Dost ki ghalti chhupana aasan tha, magar isse ustad ka bharosa toot jata aur sab bachon ki kitab kharab rehti! Hamza ne narmi se sar hilaya aur kaha, \"Maaf karna Zubair, acha nigran woh hai jo sab bachon ki kitabon ka khayal rakhe, na ke ghalti chhupaye.\" Dono ne ustad ke paas ja kar sach bataya, aur ustad ne dono ki imaandari ki tareef ki.",
+          "moral": "Sachi zimmedari ka matlab hai ke qareebi doston ke sath bhi hamesha insaaf aur sachai se pesh aayein.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": ["class monitor honesty story", "fair leadership story for kids", "school moral stories app", "children reading"],
+        "ur_rmu": ["کلاس مانیٹر کی کہانی", "انصاف اور ذمہ داری", "class monitor ka imtihan kahani", "bachon ki asaan kahaniyan"]
+      }
+    }
+  ]
+}

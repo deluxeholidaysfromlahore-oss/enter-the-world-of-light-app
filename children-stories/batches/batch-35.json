@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-35",
+  "category_code": "C-031",
+  "story_codes": [
+    "CS-171",
+    "CS-172",
+    "CS-173",
+    "CS-174",
+    "CS-175"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-171",
+      "category_code": "C-031",
+      "story_number_in_category": 1,
+      "topic": "The King of the Jungle's Missing Crown",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-171-EN",
+          "dir": "ltr",
+          "title": "Faris and the Marigold Crown",
+          "story": "Every autumn in Sunleaf Jungle, kind old lion King Rustam wore a woven crown of bright yellow marigolds and smooth amber pebbles for the morning Harvest Parade. On Thursday evening, King Rustam trusted young red fox Faris to guard the shiny crown safely inside a hollow banyan shelf overnight! Proud Faris sat outside guarding carefully, yet just before midnight, he nodded off to sleep for five short minutes! While Faris dozed, playful little squirrel Nini hopped onto the shelf searching for stored walnuts and accidentally bumped the marigold crown straight down a deep mossy rabbit burrow! Waking up right away, Faris gasped seeing the empty shelf! Faris could easily have run away or blamed Nini silently, yet he remembered his promise of responsibility. Gently waking friendly rabbit Uncle Bholu, Faris helped dig softly around the burrow entrance until they lifted the crown safely out, dusted off every tiny crumb, and straightened every yellow petal cleanly! At sunrise, Faris walked straight to King Rustam and honestly confessed nodding off on watch. Smiling warmly, King Rustam hugged brave Faris, saying honest responsibility shines brighter than gold.",
+          "moral": "Honest responsibility and admitting mistakes keep trust shining bright.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-171-UR",
+          "dir": "rtl",
+          "title": "جنگل کے بادشاہ کا گمشدہ تاج",
+          "story": "ہر خزاں میں دھوپ والے جنگل کے مہربان بادشاہ شیر رستم صبح کی خوشی والی پریڈ کے لیے پیلے گیندے کے پھولوں اور سنہری پتھروں سے بنا تاج پہنتے تھے۔ جمعرات کی شام بادشاہ رستم نے لال لومڑ فارس پر بھروسہ کر کے رات بھر برگد کے درخت کے کھوکھلے خانے میں تاج کی رکھوالی سونپی! فارس باہر بیٹھ کر احتیاط سے پہرہ دیتا رہا، مگر آدھی رات سے ذرا پہلے پانچ منٹ کے لیے اس کی آنکھ لگ گئی! اسی دوران شرارتی گلہری نینی اخروٹ ڈھونڈتی ہوئی خانے پر چڑھی اور غلطی سے تاج نیچے خرگوش کے گہرے بل میں گرا دیا! فوراً جاگنے پر خالی خانہ دیکھ کر فارس گھبرا گیا! فارس آسانی سے بھاگ سکتا تھا یا سارا الزام نینی پر لگا سکتا تھا، مگر اسے اپنی ذمہ داری کا وعدہ یاد آیا۔ اس نے پیار سے بھولو خرگوش کو جگایا، مل کر بل کے منہ سے نرم مٹی ہٹا کر تاج باہر نکالا، ساری گرد صاف کی اور پیلے پھول سیدھے کیے! صبح سورج نکلتے ہی فارس نے بادشاہ رستم کے سامنے اپنی اونگھ کا سچ بتا دیا۔ بادشاہ نے مسکرا کر فارس کو گلے لگایا اور کہا کہ ایمانداری اور ذمہ داری سونے سے زیادہ قیمتی ہیں۔",
+          "moral": "ایمانداری اور اپنی ذمہ داری نبھانا ہمیشہ سونے سے زیادہ قیمتی ہوتا ہے۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-171-RMU",
+          "dir": "ltr",
+          "title": "Jungle Ke Badshah Ka Gumshuda Taaj",
+          "story": "Har khizan mein dhoop wale jungle ke meherban Badshah Sher Rustam subah ki khushi wali parade ke liye peele gainde ke phoolon aur sunehri patharon se bana taaj pehante the. Jumerat ki shaam Badshah Rustam ne laal lomad Faris par bharosa kar ke raat bhar bargad ke darakht ke khokhle khane mein taaj ki rakhwali saunpi! Faris bahar baith kar ehtiyat se pehra deta raha, magar aadhi raat se zara pehle paanch minute ke liye uski aankh lag gayi! Isi dauran shararti gilahri Nini akhrot dhoondti hui khane par chadhi aur ghalti se taaj neeche khargosh ke gehre bil mein gira diya! Fauran jaagne par khali khana dekh kar Faris ghabra gaya! Faris aasani se bhaag sakta tha ya saara ilzam Nini par laga sakta tha, magar use apni zimmedari ka wada yaad aaya. Usne pyar se Bholu khargosh ko jagaya, mil kar bil ke munh se narm mitti hata kar taaj bahar nikaala, saari gard saaf ki aur peele phool seedhe kiye! Subah sooraj nikalte hi Faris ne Badshah Rustam ke saamne apni oongh ka sach bata diya. Badshah ne muskura kar Faris ko gale lagaya aur kaha ke imaandari aur zimmedari sone se zyada qeemti hain.",
+          "moral": "Imaandari aur apni zimmedari nibhana hamesha sone se zyada qeemti hota hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "king of jungle missing crown story",
+          "honesty responsibility kids tale",
+          "jungle stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جنگل کے بادشاہ کا گمشدہ تاج کہانی",
+          "ایمانداری اور ذمہ داری",
+          "jungle ke badshah ka gumshuda taaj kahani",
+          "bachon ki jungle stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-172",
+      "category_code": "C-031",
+      "story_number_in_category": 2,
+      "topic": "The Secret Council of Jungle Animals",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-172-EN",
+          "dir": "ltr",
+          "title": "The Moonlight Stream Council",
+          "story": "During a warm spring week, the cool stream running through Green River Woods suddenly shrank to a tiny mud trickle! Worried about thirsty babies and dry grass, wise owl Huma invited one animal from every group to a Secret Moonlight Council beside the Old Banyan Clearing. Sitting calmly in a quiet circle under silver moonlight were gentle elephant Moti, swift deer Zoya, busy beaver Koko, sharp-eyed eagle Sheroo, and tiny sharp brown mouse Mimi. At first, everyone guessed differently and talked loudly at once! Raising her soft feathered wing gently, wise Huma smiled, \"Good advice comes when every voice shares what they truly saw!\" Listening respectfully in turn, Zoya shared seeing a fallen bamboo clump blocking Upper Rock Spring. Next, Mimi squeezed into memory noting dry thorny vines wedging behind the bend, while Sheroo spotted a safe clear trail around the wet mud! Combining all their smart ideas smoothly, the council teamed up next sunrise. Moti lifted heavy bamboo trunks safely aside, Koko cleared tangled thorns neatly, and clear cold water rushed happily back down the stream for everyone. Every animal cheered warmly in the green forest for unity and wise teamwork.",
+          "moral": "Listening to each other's advice and uniting helps solve any big crisis.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-172-UR",
+          "dir": "rtl",
+          "title": "جنگل کے جانوروں کی خفیہ مجلس",
+          "story": "بہار کے ایک گرم ہفتے میں ہرے دریا والے جنگل کی ٹھنڈی ندی اچانک سوکھ کر پتلی سی دھار رہ گئی! پیاسے بچوں اور سوکھتی گھاس کی فکر میں عقلمند الو ہما نے ہر جانور کی ٹولی سے ایک ساتھی کو برگد کے پرانے میدان میں خفیہ چاندنی مجلس میں بلایا۔ چاندنی میں پُرسکون دائرے میں نرم دل ہاتھی موتی، تیز ہرن زویا، محنتی کوکو، تیز نظر والا عقاب شیرو اور ننھی چوہیا میمی بیٹھے۔ شروع میں سب نے ایک ساتھ بول کر الگ الگ اندازے لگائے! ہما نے نرمی سے پر اٹھا کر مسکراتے ہوئے کہا، \"اچھا مشورہ تب ملتا ہے جب ہر کوئی آرام سے اپنی دیکھی ہوئی بات بتائے!\" باری باری سننے پر زویا نے بتایا کہ اوپر والی چٹان کے چشمے میں بانس کا گرا ہوا گچھا پھنس گیا ہے۔ میمی نے بتایا کہ موڑ کے پیچھے سوکھی بیلیں اٹکی ہیں، جبکہ شیرو نے کیچڑ سے بچ کر محفوظ راستہ بتایا! سب کے اچھے مشوروں کو ملا کر اگلی صبح سب نے مل کر کام کیا۔ موتی نے بھاری بانس ہٹائے، کوکو نے بیلیں صاف کیں، اور صاف ٹھنڈا پانی دوبارہ بہہ نکلا۔ سب جانوروں نے اتحاد اور اچھے مشورے پر خوشی منائی۔",
+          "moral": "آپس میں مشورہ کرنے، ایک دوسرے کی بات سننے اور متحد رہنے سے ہر بڑی مشکل حل ہو جاتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-172-RMU",
+          "dir": "ltr",
+          "title": "Jungle Ke Janwaron Ki Khufiya Majlis",
+          "story": "Bahar ke ek garam hafte mein Hare Darya wale jungle ki thandi nadi achanak sookh kar patli si dhaar reh gayi! Pyase bachon aur sookhti ghaas ki fikr mein aqalmand ullu Huma ne har janwar ki toli se ek sathi ko bargad ke purane maidan mein khufiya chandni majlis mein bulaya. Chandni mein pur-sukoon daire mein narm dil haathi Moti, tez hiran Zoya, mehnati Koko, tez nazar wala uqab Sheroo aur nanhi chuhiya Mimi baithe. Shuru mein sab ne ek sath bol kar alag alag andaze lagaye! Huma ne narmi se par utha kar muskurate hue kaha, \"Acha mashwara tab milta hai jab har koi aaram se apni dekhi hui baat bataye!\" Baari baari sunne par Zoya ne bataya ke upar wali chattan ke chashme mein baans ka gira hua guchha phans gaya hai. Mimi ne bataya ke mod ke peeche sookhi belein atki hain, jabke Sheroo ne keechad se bach kar mehfooz rasta bataya! Sab ke ache mashwaron ko mila kar agli subah sab ne mil kar kaam kiya. Moti ne bhaari baans hataye, Koko ne belein saaf kein, aur saaf thanda paani dobara beh nikla. Sab janwaron ne ittehad aur ache mashware par khushi manayi.",
+          "moral": "Aapas mein mashwara karne, ek doosre ki baat sunne aur muttahid rehne se har badi mushkil hal ho jaati hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret council of jungle animals story",
+          "unity advice kids tale",
+          "jungle kingdom app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جنگل کے جانوروں کی خفیہ مجلس کہانی",
+          "اتحاد اور مشورے کی کہانی",
+          "jungle ke janwaron ki khufiya majlis kahani",
+          "bachon ki jungle stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-173",
+      "category_code": "C-031",
+      "story_number_in_category": 3,
+      "topic": "The Jungle Without Trees",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-173-EN",
+          "dir": "ltr",
+          "title": "Bringing Shade Back to Silver Leaf",
+          "story": "At the sunny edge of Silver Leaf Jungle lived playful monkey Piku and colorful parrot Chini. Once, tall shady mango and cedar trees kept the valley cool, filled with singing birds and cool breeze. Gradually, careless builders began chopping down healthy trees along the west hill to stack dry lumber boards! Within months, that hillside turned into a bare, dusty Jungle Without Trees! No cool shade sheltered resting deer from noon sunshine, dry soil cracked quickly without tree roots, and loud dust gusts blew across empty dirt! Visiting his uncle's ranger cabin nearby, ten-year-old Daniyal frowned seeing birds hopping sadly across hot bare stumps. Stepping outside beside Piku and Chini, kind Daniyal called his school friends and village elders together! \"A jungle needs living green trees, not empty dusty stumps!\" Daniyal spoke firmly. Working happily together every morning for two weeks, the children dug neat moist holes, planted fifty strong baby saplings, and built protective wooden circles around each sprout while forest animals carried water in broad leaf cups! Soon, cool green shoots rose steadily, bringing shade and sweet bird songs back home to Silver Leaf Valley.",
+          "moral": "Protecting trees and planting new saplings keeps our environment cool, green, and alive.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-173-UR",
+          "dir": "rtl",
+          "title": "درختوں کے بغیر جنگل",
+          "story": "چاندی پتے والے جنگل کے کنارے شرارتی بندر پیکو اور رنگین طوطا چنی رہتے تھے۔ پہلے اونچے سایہ دار درخت پوری وادی کو ٹھنڈا رکھتے تھے جہاں پرندے میٹھے گیت گاتے تھے۔ مگر آہستہ آہستہ لاپرواہ لوگوں نے لکڑی کے تختے بنانے کے لیے مغربی پہاڑی کے ہرے بھرے درخت کاٹنا شروع کر دیے! کچھ ہی مہینوں میں وہ پورا حصہ درختوں کے بغیر خشک اور گرد بھرا جنگل بن گیا! دوپہر کی تیز دھوپ میں ہرنوں کے لیے کوئی سایہ نہ بچا، جڑوں کے بغیر زمین سوکھ کر پھٹنے لگی اور تیز مٹی اڑنے لگی! پاس ہی اپنے چچا کے گھر آئے دس سالہ دانیال نے پرندوں کو گرم کٹے تنوں پر اداس بیٹھا دیکھا تو اسے بہت برا لگا۔ دانیال نے پیکو اور چنی کے پاس آ کر اپنے اسکول کے دوستوں اور گاؤں کے بڑوں کو بلایا اور کہا، \"جنگل کو زندہ ہرے درخت چاہئیں، خالی خشک تنے نہیں!\" دو ہفتوں تک بچوں نے پچاس نئے پودے لگائے اور جانوروں نے پتوں میں پانی لا کر پلایا، جس سے دوبارہ ٹھنڈا سایہ اور پرندوں کی خوشی لوٹ آئی اور سب نے ہر درخت کی حفاظت کا وعدہ کیا۔",
+          "moral": "ماحول کو سرسبز اور خوبصورت رکھنے کے لیے درختوں کی حفاظت کرنا اور نئے پودے لگانا بہت ضروری ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-173-RMU",
+          "dir": "ltr",
+          "title": "Darakhton Ke Baghair Jungle",
+          "story": "Chandi Patte wale jungle ke kinare shararti bandar Piku aur rangeen tota Chini rehte the. Pehle oonche sayadar darakht poori wadi ko thanda rakhte the jahan parinde meethe geet gaate the. Magar aahista aahista laparwah logon ne lakri ke takhte banane ke liye maghribi pahadi ke hare bhare darakht kaatna shuru kar diye! Kuch hi mahinon mein woh poora hissa darakhton ke baghair khushk aur gard bhara jungle ban gaya! Dopehar ki tez dhoop mein hiranon ke liye koi saya na bacha, jaron ke baghair zameen sookh kar phatne lagi aur tez mitti udne lagi! Paas hi apne chacha ke ghar aaye das saala Daniyal ne parindon ko garam kate tanon par udaas baitha dekha toh use bohot bura laga. Daniyal ne Piku aur Chini ke paas aa kar apne school ke doston aur gaon ke badon ko bulaya aur kaha, \"Jungle ko zinda hare darakht chahiyein, khali khushk tane nahi!\" Do hafton tak bachon ne pachas naye paude lagaye aur janwaron ne patton mein paani la kar pilaya, jisse dobara thanda saya aur parindon ki khushi laut aayi. Sab ne har darakht ki hifazat ka wada kiya.",
+          "moral": "Mahol ko sarsabz aur khoobsurat rakhne ke liye darakhton ki hifazat karna aur naye paude lagana bohot zaroori hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "jungle without trees story",
+          "protect environment plant trees kids tale",
+          "eco app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "درختوں کے بغیر جنگل کہانی",
+          "ماحول اور شجرکاری کی کہانی",
+          "darakhton ke baghair jungle kahani",
+          "bachon ki nature stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-174",
+      "category_code": "C-031",
+      "story_number_in_category": 4,
+      "topic": "The Little Tiger Who Wanted to Fly",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-174-EN",
+          "dir": "ltr",
+          "title": "Sheru's Orange Lightning Leap",
+          "story": "In Bamboo Hills lived a playful striped tiger cub named Sheru who watched bright hornbill birds glide high above sunny treetops every afternoon. \"How wonderful it must feel to fly cleanly through the sky!\" Sheru sighed, wishing he owned feathered wings instead of orange paws. One morning, Sheru tied two broad palm leaves onto his shoulders using vine strings, stepped onto a mossy garden boulder, and leaped proudly, only to land thump right into soft ferns! Seeing him dusty and sad, his gentle mother smiled warmly, \"Every animal has amazing gifts, Sheru! Discover yours!\" Just then, worried monkey cries echoed from across Deep Stream Gorge! A tiny baby monkey sat stuck on a steep rocky ledge far too heavy for small birds to carry across! Running swiftly toward the gorge, Sheru looked at three narrow stone pillars rising cleanly across the rushing water. Taking a deep breath, Sheru sprang cleanly from rock to rock like orange lightning! Reaching the scared baby monkey gently, Sheru carried him smoothly on his back and leaped gracefully back to safety, realizing his strong tiger leaps were just like flying!",
+          "moral": "Discover and value your own natural strengths instead of wishing for someone else's.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-174-UR",
+          "dir": "rtl",
+          "title": "اڑنے کا خواب دیکھنے والا ننھا ٹائیگر",
+          "story": "بانس کی پہاڑیوں میں شیرو نام کا ایک ننھا دھاری دار ٹائیگر رہتا تھا جو ہر دوپہر درختوں کے اوپر رنگین پرندوں کو اڑتے دیکھتا رہتا۔ شیرو آہ بھر کر کہتا، \"آسمان میں اڑنا کتنا مزے کا ہوگا!\" وہ چاہتا تھا کہ اس کے پاس بھی پر ہوتے۔ ایک صبح شیرو نے بیل کی رسی سے کھجور کے دو چوڑے پتے اپنے کندھوں پر باندھے، پتھر پر چڑھ کر چھلانگ لگائی، مگر دھم سے نرم پودوں میں جا گرا! اسے اداس دیکھ کر امی نے پیار سے کہا، \"شیرو، ہر جانور میں خاص خوبی ہوتی ہے، اپنی خوبی پہچانو!\" اتنے میں گہرے نالے کے پار سے بندروں کی پریشان آوازیں آئیں! ایک ننھا بندر اونچی چٹان پر پھنس گیا تھا اور چھوٹے پرندے اسے اٹھا نہیں سکتے تھے! شیرو فوراً دوڑا اور تیز پانی کے درمیان پتھر کے تین تنگ ستون دیکھے۔ گہرا سانس لے کر شیرو ہوا کی طرح ایک چٹان سے دوسری چٹان پر چھلانگیں لگاتا پار پہنچا! ڈرے ہوئے ننھے بندر کو پیٹھ پر بٹھا کر شیرو حفاظت سے واپس کود آیا، اور جان لیا کہ اس کی مضبوط چھلانگیں اڑنے سے کم نہیں! اور سب بندروں نے خوشی سے شیرو کا شکریہ ادا کیا۔",
+          "moral": "دوسروں جیسا بننے کی خواہش کے بجائے اپنی قدرتی خوبیوں اور طاقت کو پہچاننا چاہیے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-174-RMU",
+          "dir": "ltr",
+          "title": "Udne Ka Khwab Dekhne Wala Nanha Tiger",
+          "story": "Baans ki pahadiyon mein Sheru naam ka ek nanha dhari-dar tiger rehta tha jo har dopehar darakhton ke upar rangeen parindon ko udte dekhta rehta. Sheru aah bhar kar kehta, \"Aasman mein udna kitna maze ka hoga!\" Woh chahta tha ke uske paas bhi par hote. Ek subah Sheru ne bel ki rassi se khajoor ke do chaude patte apne kandhon par baandhe, pathar par chadh kar chhalang lagayi, magar dham se narm paudon mein ja gira! Use udaas dekh kar Ammi ne pyar se kaha, \"Sheru, har janwar mein khaas khoobi hoti hai, apni khoobi pehchano!\" Itne mein gehre naale ke paar se bandaron ki pareshan aawazein aayin! Ek nanha bandar oonchi chattan par phans gaya tha aur chote parinde use utha nahi sakte the! Sheru fauran dauda aur tez paani ke darmiyan pathar ke teen tang satoon dekhe. Gehra saans le kar Sheru hawa ki tarah ek chattan se doosri chattan par chhalangein lagata paar pohancha! Dare hue nanhe bandar ko peeth par bitha kar Sheru hifazat se wapas kood aaya, aur jaan liya ke uski mazboot chhalangein udne se kam nahi! Sab bandaron ne khushi se Sheru ka shukriya ada kiya.",
+          "moral": "Doosron jaisa banne ki khwahish ke bajaye apni qudrati khoobiyon aur taqat ko pehchanna chahiye.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little tiger wanted to fly story",
+          "discover your strengths kids tale",
+          "animal stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اڑنے کا خواب دیکھنے والا باگھ کہانی",
+          "اپنی صلاحیت پہچانو",
+          "urne ka khwab dekhne wala nanha baagh kahani",
+          "bachon ki jungle stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-175",
+      "category_code": "C-031",
+      "story_number_in_category": 5,
+      "topic": "The Mystery of the Golden Waterfall",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-175-EN",
+          "dir": "ltr",
+          "title": "Tara's Four O'Clock Waterfall Secret",
+          "story": "In Misty Cliff Jungle, every clear afternoon right at four o'clock, the tall white waterfall at Sunset Ridge suddenly turned glowing gold for ten whole minutes! Rumors whispered that a grumpy monster guarded gold bars behind the splashing water, so young animals stayed far away. Curious and brave, young leopard cub Tara and steady tortoise Dada Toto decided to investigate the mystery calmly together! Hiking up smooth mossy stones beside the roaring spray, Tara felt mist tickle her whiskers while Dada Toto reminded her to watch every wet step carefully. Reaching the sunny waterfall ledge right at four o'clock, both friends gasped in wonder! There was no scary monster anywhere! Instead, high up on the western cliff sat a smooth natural rock window that lined up perfectly with the late afternoon sun! For ten sunny minutes each day, warm golden sunbeams poured straight through that stone window onto bright yellow sparkling mica pebbles lining the clear pool bottom, turning every rushing drop pure gold! Laughing joyfully, Tara and Dada Toto climbed back down to explain the lovely sun-and-stone secret to cheering jungle friends. Everyone cheered at the clever discovery!",
+          "moral": "Brave curiosity discovers simple natural beauty behind scary rumors.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-175-UR",
+          "dir": "rtl",
+          "title": "سنہرے آبشار کا راز",
+          "story": "بادلوں بھری پہاڑیوں والے جنگل میں ہر صاف دوپہر کو ٹھیک چار بجے اونچا سفید آبشار دس منٹ کے لیے چمکتا سنہرا ہو جاتا تھا! جنگل میں افواہ تھی کہ گرتے پانی کے پیچھے کوئی غصے والا دیو سونے کی اینٹوں کی رکھوالی کرتا ہے، اس لیے چھوٹے جانور دور ہی رہتے تھے۔ متجسس اور بہادر ننھے چیتے تارا اور سمجھدار کچھوے دادا ٹوٹو نے مل کر اس راز کا پتا لگانے کا فیصلہ کیا! گرتے پانی کی آواز تیز تھی، مگر تارا نہیں ڈری۔ گیلے پتھروں پر احتیاط سے چڑھتے ہوئے دونوں ٹھیک چار بجے آبشار کے کنارے پہنچے اور حیرت سے دیکھتے رہ گئے! وہاں کوئی ڈراؤنا دیو نہیں تھا! بلکہ مغربی چٹان میں قدرتی طور پر پتھر کی ایک ہموار کھڑکی بنی تھی جو شام کے سورج کے عین سامنے آ جاتی تھی! روز دس منٹ کے لیے سورج کی سنہری کرنیں اس کھڑکی سے سیدھی صاف تالاب کے اندر پیلے چمکتے پتھروں پر پڑتیں اور ہر قطرہ سونے کی طرح چمک اٹھتا! تارا اور دادا ٹوٹو نے خوشی سے نیچے آ کر سب دوستوں کو سورج اور پتھر کا یہ خوبصورت راز بتایا، اور سب نے خوب تالیاں بجائیں۔",
+          "moral": "بہادری اور تجسس کے ساتھ حقیقت جاننے پر ڈراؤنی افواہیں ختم ہو جاتی ہیں اور قدرت کی خوبصورتی نظر آتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-175-RMU",
+          "dir": "ltr",
+          "title": "Sunehre Aabshaar Ka Raaz",
+          "story": "Badalon bhari pahadiyon wale jungle mein har saaf dopehar ko theek chaar baje ooncha safed aabshaar das minute ke liye chamakta sunehra ho jata tha! Jungle mein afwah thi ke girte paani ke peeche koi ghusse wala deo sone ki eenton ki rakhwali karta hai, isliye chote janwar door hi rehte the. Mutajassis aur bahadur nanhe cheete Tara aur samajhdar kachhue Dada Toto ne mil kar is raaz ka pata lagane ka faisla kiya! Girte paani ki aawaz tez thi, magar Tara nahi dari. Geele patharon par ehtiyat se chadhte hue dono theek chaar baje aabshaar ke kinare pohanche aur hairat se dekhte reh gaye! Wahan koi daraona deo nahi tha! Balke maghribi chattan mein qudrati taur par pathar ki ek hamwar khidki bani thi jo shaam ke sooraj ke ain saamne aa jaati thi! Roz das minute ke liye sooraj ki sunehri kirnein is khidki se seedhi saaf talaab ke andar peele chamakte patharon par padtin aur har qatra sone ki tarah chamak uthta! Tara aur Dada Toto ne khushi se neeche aa kar sab doston ko sooraj aur pathar ka yeh khoobsurat raaz bataya, aur sab ne khoob taliyan bajayin.",
+          "moral": "Bahaduri aur tajassus ke sath haqeeqat jaanne par daraoni afwahein khatam ho jaati hain aur qudrat ki khoobsurti nazar aati hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mystery of golden waterfall story",
+          "nature discovery jungle tale",
+          "kids adventure app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سنہرے آبشار کا راز کہانی",
+          "تجسس اور بہادری کی کہانی",
+          "sunehre aabshaar ka raaz kahani",
+          "bachon ki jungle stories"
+        ]
+      }
+    }
+  ]
+}

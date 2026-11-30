@@ -506,7 +506,7 @@ export default function App() {
 
       {/* Quick Nav Footer Bar for Development & Exploration */}
       {!isKidsMode && (
-        <footer className="w-full bg-white border-t border-slate-200/90 mt-20 py-8 text-sm text-slate-600">
+        <footer className="w-full bg-white border-t border-slate-200/90 mt-10 py-8 text-sm text-slate-600">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-5">
             <div className="flex flex-col sm:flex-row items-center md:items-start gap-3.5 text-center md:text-left">
               <BrandLogo size="md" showText={false} className="shrink-0" />

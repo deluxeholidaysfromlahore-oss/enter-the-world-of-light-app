@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-19",
+  "category_code": "C-017",
+  "story_codes": [
+    "CS-091",
+    "CS-092",
+    "CS-093",
+    "CS-094",
+    "CS-095"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-091",
+      "category_code": "C-017",
+      "story_number_in_category": 1,
+      "topic": "The Baby T-Rex Who Loved Flowers",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-091-EN",
+          "dir": "ltr",
+          "title": "Riki's Pink Honey-Flowers",
+          "story": "In sunny Fern Valley lived a tiny green baby T-Rex named Riki. While his big cousins loved stomping heavy feet and knocking down dry tree logs, gentle Riki preferred sniffing bright yellow sun-blossoms and watering thirsty meadow buds! Whenever loud dinosaurs shouted, \"Strong T-Rexes shouldn't play with soft flowers!\" poor Riki hid quietly behind a mossy boulder feeling sad. One windy morning, dark gray clouds blew across the valley, scattering dry dust everywhere. Little Riki noticed that a patch of rare pink honey-flowers near the rocky stream was drooping badly without shade or water! Forgetting everyone's teasing, kind Riki carefully carried cool river water inside two broad banana leaves using his tiny front claws. Gently pouring drops over the dry roots, he stood patiently shielding the delicate pink petals from the gusty wind until sunset. Next morning, hundreds of bright pink blossoms opened wide, filling the whole valley with sweet honey scent! Immediately, dozens of tired butterflies and hummingbirds returned to dance joyfully over the flowers. Even the loud bigger dinosaurs smiled softly, realizing Riki's gentle heart made Fern Valley beautiful for everyone. They thanked gentle Riki warmly.",
+          "moral": "Kindness and gentleness make the world brighter and happier for everyone.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-091-UR",
+          "dir": "rtl",
+          "title": "رکی کے گلابی پھول",
+          "story": "ہری بھری روشن وادی میں رکی نام کا ایک ننھا ہرا ٹی ریکس ڈائنوسار رہتا تھا۔ جب اس کے بڑے بھائی بھاری قدموں سے زمین ہلاتے اور درختوں کے خشک تنے گراتے، تو نرم دل رکی پیلے پھول سونگھنا اور پیاسے پودوں کو پانی دینا پسند کرتا تھا! جب بڑے ڈائنوسار چلاتے، \"طاقتور ٹی ریکس پھولوں سے نہیں کھیلتے!\" تو رکی اداس ہو کر پتھر کے پیچھے چھپ جاتا۔ ایک تیز ہوا والی صبح پوری وادی میں گرد اڑنے لگی۔ ننھے رکی نے دیکھا کہ ندی کے پاس گلابی پھولوں کی ایک پیاری کیاری سائے اور پانی نہ ملنے سے مرجھا رہی ہے! سب کی ہنسی بھول کر رکی نے کیلے کے دو چوڑے پتوں میں ندی کا ٹھنڈا پانی بھرا اور احتیاط سے پودوں کی جڑوں پر ڈالا۔ شام تک وہ خود کھڑا ہو کر ان نازک گلابی پتوں کو تیز ہوا سے بچاتا رہا۔ اگلی صبح سینکڑوں گلابی پھول کھل اٹھے اور پوری وادی میٹھی خوشبو سے مہک گئی! فوراً ہی تتلیاں اور ننھی چڑیاں خوشی سے ناچنے آ گئیں۔ بڑے ڈائنوساروں نے بھی مسکرا کر رکی کا شکریہ ادا کیا اور مانا کہ اس کے نرم دل نے وادی کو خوبصورت بنا دیا۔",
+          "moral": "نرمی اور پیار سے کی گئی دیکھ بھال دنیا کو خوبصورت اور خوشحال بناتی ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-091-RMU",
+          "dir": "ltr",
+          "title": "Riki Ke Gulabi Phool",
+          "story": "Hari bhari roshan wadi mein Riki naam ka ek nanha hara T-Rex dinosaur rehta tha. Jab uske bade bhai bhaari qadmon se zameen hilate aur darakhton ke khushk tane girate, toh narm dil Riki peele phool soonghna aur pyase paudon ko paani dena pasand karta tha! Jab bade dinosaur chillate, \"Taqatwar T-Rex phoolon se nahi khelte!\" toh Riki udaas ho kar pathar ke peeche chhup jata. Ek tez hawa wali subah poori wadi mein gard udne lagi. Nanhe Riki ne dekha ke nadi ke paas gulabi phoolon ki ek pyari kyari saye aur paani na milne se murjha rahi hai! Sab ki hansi bhool kar Riki ne kele ke do chaude patton mein nadi ka thanda paani bhara aur ehtiyat se paudon ki jaron par daala. Shaam tak woh khud khada ho kar un nazuk gulabi patton ko tez hawa se bachata raha. Agli subah sainkdon gulabi phool khil uthe aur poori wadi meethi khushboo se mehak gayi! Fauran hi titliyan aur nanhi chidiyan khushi se naachne aa gayin. Bade dinosauron ne bhi muskura kar Riki ka shukriya ada kiya aur maana ke uske narm dil ne wadi ko khoobsurat bana diya.",
+          "moral": "Narmi aur pyar se ki gayi dekh-bhaal duniya ko khoobsurat aur khush-haal banati hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "baby T-Rex loved flowers story",
+          "gentle dinosaur kids tale",
+          "dinosaur stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پھولوں سے پیار کرنے والا ڈائنوسار کہانی",
+          "نرمی اور محبت کی کہانی",
+          "baby t-rex dinosaur kahani",
+          "bachon ki dinosaur stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-092",
+      "category_code": "C-017",
+      "story_number_in_category": 2,
+      "topic": "The Mystery of the Dinosaur Egg",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-092-EN",
+          "dir": "ltr",
+          "title": "The Warm River Sand Egg",
+          "story": "Every afternoon after school, nine-year-old twins Tariq and Zoya searched for pretty river stones behind their grandfather's hillside farm. One rainy Friday, Zoya spotted a large, smooth oval stone half-buried in warm river sand, painted naturally with faint blue speckles! \"Wait, Tariq! This feels lighter than stone, almost like a giant hidden egg!\" Zoya whispered excitedly. Touching it gently, Tariq noticed it felt slightly warm! Instead of rolling it playfully down the hill or taking it inside a noisy bag, responsible Zoya stopped him calmly. \"If a baby creature is sleeping inside, shaking it might hurt it!\" Together, they built a soft nest of dry straw around the speckled oval right where they found it, shielding it safely from chilly rain with broad palm leaves. Next morning, checking quietly beside Grandpa, both children gasped in delight! Crack, crack, peep! Out popped a tiny bright-orange baby turtle-like dinosaur wearing two soft horn bumps! Moments later, a gentle long-necked mother dinosaur stepped calmly from the pine trees, nuzzling her safe baby warmly before nodding gratefully toward the smiling children. Watching the happy pair walk back into the sunny woods, Tariq and Zoya smiled proudly.",
+          "moral": "Curiosity paired with gentle care keeps living creatures safe.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-092-UR",
+          "dir": "rtl",
+          "title": "گرم ریت میں چھپا انڈا",
+          "story": "ہر دوپہر پڑھائی کے بعد نو سالہ جڑواں بہن بھائی طارق اور زویا دادا جان کے پہاڑی کھیت کے پیچھے ندی سے خوبصورت پتھر ڈھونڈتے تھے۔ ایک بارش والے جمعہ کو زویا کو گرم ریت میں آدھا دبا ہوا بڑا، گول پتھر ملا جس پر ہلکے نیلے دھبے بنے تھے! زویا نے شوق سے کہا، \"رکو طارق! یہ پتھر سے ہلکا لگتا ہے، جیسے کوئی بڑا چھپا ہوا انڈا ہو!\" طارق نے نرمی سے چھوا تو وہ ہلکا سا گرم محسوس ہوا! اسے نیچے لڑھکانے یا بستے میں ڈالنے کے بجائے ذمہ دار زویا نے پیار سے روکا، \"اگر اندر کوئی ننھا جاندار سو رہا ہے تو ہلانے سے اسے چوٹ لگ سکتی ہے!\" دونوں نے مل کر وہیں سوکھی گھاس کا نرم گھونسلا بنایا اور ٹھنڈی بارش سے بچانے کے لیے اوپر چوڑے پتے رکھ دیے۔ اگلی صبح دادا جان کے ساتھ دیکھنے پر دونوں خوشی سے چونک اٹھے! کڑک کی آواز سے انڈا ٹوٹا اور دو چھوٹے سینگوں والا پیارا نارنجی ننھا ڈائنوسار باہر نکل آیا! کچھ ہی دیر میں لمبی گردن والی ماں ڈائنوسار درختوں سے نکلی، بچے کو پیار کیا اور مسکراتے بچوں کا شکریہ ادا کرتے ہوئے جنگل میں لوٹ گئی۔",
+          "moral": "تجسس کے ساتھ ذمہ داری اور نرمی دکھانے سے ہر جاندار محفوظ رہتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-092-RMU",
+          "dir": "ltr",
+          "title": "Garam Rait Mein Chhupa Anda",
+          "story": "Har dopehar parhai ke baad nau saala judwan behan bhai Tariq aur Zoya Dada Jaan ke pahadi khet ke peeche nadi se khoobsurat pathar dhoondte the. Ek barish wale Jummah ko Zoya ko garam rait mein aadha daba hua bada, gol pathar mila jis par halke neele dhabbe bane the! Zoya ne shauq se kaha, \"Ruko Tariq! Yeh pathar se halka lagta hai, jaise koi bada chhupa hua anda ho!\" Tariq ne narmi se chhua toh woh halka sa garam mehsoos hua! Ise neeche ludhkane ya baste mein daalne ke bajaye zimmedar Zoya ne pyar se roka, \"Agar andar koi nanha jaandar so raha hai toh hilane se use chot lag sakti hai!\" Dono ne mil kar wahin sookhi ghaas ka narm ghonsla banaya aur thandi barish se bachane ke liye upar chaude patte rakh diye. Agli subah Dada Jaan ke sath dekhne par dono khushi se chaunk uthe! Kadak ki aawaz se anda toota aur do chote seengon wala pyara narangi nanha dinosaur bahar nikal aaya! Kuch hi der mein lambi gardan wali maan dinosaur darakhton se nikli, bache ko pyar kiya aur muskurate bachon ka shukriya ada karte hue jungle mein laut gayi.",
+          "moral": "Tajassus ke sath zimmedari aur narmi dikhane se har jaandar mehfooz rehta hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mystery of dinosaur egg story",
+          "caring kids adventure tale",
+          "dinosaur stories app",
+          "bedtime reading"
+        ],
+        "ur_rmu": [
+          "ڈائنوسار کے انڈے کا راز کہانی",
+          "ذمہ داری اور تجسس",
+          "dinosaur ke anday ka raaz kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-093",
+      "category_code": "C-017",
+      "story_number_in_category": 3,
+      "topic": "The Dinosaur Who Was Afraid of Roaring",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-093-EN",
+          "dir": "ltr",
+          "title": "Bruno's Brave Guiding Call",
+          "story": "In Rocky Pine Valley lived a shy spotted dinosaur named Bruno who had a surprisingly loud voice! Whenever happy dinosaurs practiced friendly echoing roars across the hills every morning, Bruno covered his mouth and whispered softly instead. His own big echoing roar scared him! He worried that making a loud sound might startle the tiny yellow birds or rattle loose pebbles. One afternoon, thick grey low clouds rolled swiftly into the valley while five little baby duck-billed dinosaurs were playing near the winding river rocks! Unable to see the safe trail home through the dense clouds, the frightened babies started crying softly near the slippery riverbank! Hearing them cry from afar, Bruno felt his knees shake. Whispering wouldn't carry across the rushing water! Taking a slow deep breath, brave Bruno thought of the lost babies instead of his own fear. Opening his mouth wide, he sent out a clear, steady, friendly call across the clouds: \"Follow my voice, little ones! Come this way!\" Guiding them step by step with calm echoing calls, Bruno led every single baby safely home to their cheering parents, smiling proudly at his helpful brave voice!",
+          "moral": "Using your special gift to help others gives you true courage.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-093-UR",
+          "dir": "rtl",
+          "title": "برونو کی مددگار آواز",
+          "story": "پتھریلی وادی میں برونو نام کا ایک شرمیلا دھبوں والا ڈائنوسار رہتا تھا جس کی آواز حیران کن طور پر بہت اونچی تھی! جب ہر صبح دوسرے ڈائنوسار پہاڑیوں پر دھاڑنے کی مشق کرتے، تو برونو اپنا منہ چھپا کر آہستہ بولتا۔ اسے اپنی ہی گونجتی ہوئی گرج سے ڈر لگتا تھا! اسے فکر رہتی کہ اونچی آواز سے پیلی چڑیاں ڈر جائیں گی یا کنکر گر پڑیں گے۔ ایک دوپہر وادی میں گہرے سرمئی بادل نیچے اتر آئے جب پانچ ننھے ڈائنوسار ندی کے پتھروں کے پاس کھیل رہے تھے! بادلوں میں گھر جانے کا راستہ نظر نہ آنے پر ڈرے ہوئے بچے رونے لگے۔ دور سے ان کا رونا سن کر برونو کے گھٹنے کانپنے لگے۔ تیز پانی کے پار دھیمی آواز نہیں پہنچ سکتی تھی! برونو نے گہرا سانس لیا اور اپنے ڈر کے بجائے بھٹکے بچوں کا سوچا۔ اس نے پوری ہمت سے اونچی اور دوستانہ آواز لگائی، \"ننھے ساتھیو، میری آواز سن کر اس طرف آؤ!\" اس کی صاف اور مضبوط آواز سن کر پانچوں بچے محفوظ گھر پہنچ گئے، اور برونو اپنی مددگار آواز پر خوشی سے مسکرا دیا۔ تمام والدین نے خوشی سے تالیاں بجائیں۔",
+          "moral": "دوسروں کی مدد کے لیے ہمت کرنے سے انسان کا اپنا ڈر ختم ہو جاتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-093-RMU",
+          "dir": "ltr",
+          "title": "Bruno Ki Madadgar Aawaz",
+          "story": "Pathreeli wadi mein Bruno naam ka ek sharmeela dhabbon wala dinosaur rehta tha jiski aawaz hairan-kun taur par bohot oonchi thi! Jab har subah doosre dinosaur pahadiyon par dahadne ki mashq karte, toh Bruno apna munh chhupa kar aahista bolta. Use apni hi goonjti hui garaj se dar lagta tha! Use fikr rehti ke oonchi aawaz se peeli chidiyan dar jayein gi ya kankar gir padein ge. Ek dopehar wadi mein gehre surmai badal neeche utar aaye jab paanch nanhe dinosaur nadi ke patharon ke paas khel rahe the! Badalon mein ghar jaane ka rasta nazar na aane par dare hue bache rone lage. Door se unka rona sun kar Bruno ke ghutne kaampne lage. Tez paani ke paar dheemi aawaz nahi pohanch sakti thi! Bruno ne gehra saans liya aur apne dar ke bajaye bhatke bachon ka socha. Usne poori himmat se oonchi aur dostana aawaz lagayi, \"Nanhe sathiyo, meri aawaz sun kar is taraf aao!\" Uski saaf aur mazboot aawaz sun kar panchon bache mehfooz ghar pohanch gaye, aur Bruno apni madadgar aawaz par khushi se muskura diya. Tamaam walidain ne khushi se taliyan bajayin.",
+          "moral": "Doosron ki madad ke liye himmat karne se insaan ka apna dar khatam ho jata hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "dinosaur afraid of roaring story",
+          "brave voice kids story",
+          "dinosaur moral app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "گرجنے سے ڈرنے والا ڈائنوسار کہانی",
+          "ڈر پر قابو پانے کی کہانی",
+          "garajne se darne wala dinosaur kahani",
+          "bachon ki dinosaur stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-094",
+      "category_code": "C-017",
+      "story_number_in_category": 4,
+      "topic": "A Picnic in Dinosaur Valley",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-094-EN",
+          "dir": "ltr",
+          "title": "The Waterfall Stone Bridge",
+          "story": "In green Dinosaur Valley, three very different friends, tall long-necked Laila, bumpy-backed Piku, and fast little runner Dino, packed baskets for an exciting waterfall picnic! Walking cheerfully along the sunny fern trail, each friend carried something special: Laila carried high sweet tree berries, Piku carried smooth cool melon slices, and speedy Dino held woven grass mats. Laughing along the warm path, they looked forward to splashing near cool mist. Halfway up the path, a rushing rainwater stream cut right across their trail after morning showers! Small Dino could not swim across the deep water alone, and Piku's short legs slipped on smooth mud. Thinking together happily, the three friends formed a smart team! Tall Laila stood calmly inside the shallow edge and lowered her long neck gently like a smooth slide, helping little Dino cross safely first! Next, sturdy Piku pushed flat dry stones into the mud to make safe steps across! Reaching Sunny Waterfall Meadow together, they spread their green grass mats, shared sweet berries and cool melons, and played joyful hide-and-seek until golden sunset. Working together turned one tricky bump into their favorite adventure ever.",
+          "moral": "Friends with different strengths make an unbeatable team together.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-094-UR",
+          "dir": "rtl",
+          "title": "ڈائنوسار وادی میں پکنک",
+          "story": "ہری بھری ڈائنوسار وادی میں تین بالکل الگ قسم کے دوست، لمبی گردن والی لیلیٰ، مضبوط کمر والا پیکو اور تیز بھاگنے والا ننھا ڈینو آبشار کے پاس پکنک منانے چلے! ہنستے مسکراتے ہوئے ہر دوست نے خاص چیز اٹھائی: لیلیٰ اونچے درختوں کے میٹھے بیر لائی، پیکو نے ٹھنڈے خربوزے کے ٹکڑے لیے اور تیز ڈینو نے گھاس کی چٹائیاں اٹھائیں۔ وہ سب خوش تھے کہ وہ ٹھنڈے پانی کے پاس کھیلیں گے۔ راستے میں صبح کی بارش کا تیز پانی بہہ رہا تھا! ننھا ڈینو اکیلے گہرا پانی پار نہیں کر سکتا تھا اور پیکو کے چھوٹے پاؤں کیچڑ میں پھسل رہے تھے۔ تینوں دوستوں نے مل کر ایک عقلمندی کی ترکیب سوچی! اونچی لیلیٰ کنارے کے کم پانی میں کھڑی ہوئی اور اپنی لمبی گردن جھکا کر نرم پھسلن جیسا پل بنایا، جس پر چڑھ کر ڈینو محفوظ پار پہنچا! پھر مضبوط پیکو نے کیچڑ میں چپٹے خشک پتھر جما کر پکے قدم بنا دیے! آبشار والے میدان میں پہنچ کر تینوں نے چٹائیاں بچھائیں، بیر اور خربوزے بانٹ کر کھائے اور شام تک چھپن چھپائی کھیلی۔ مل کر چلنے سے مشکل راستہ بھی مزے دار سفر بن گیا۔",
+          "moral": "الگ الگ خوبیوں والے دوست مل کر کام کریں تو ہر مشکل راستہ آسان ہو جاتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-094-RMU",
+          "dir": "ltr",
+          "title": "Dinosaur Wadi Mein Picnic",
+          "story": "Hari bhari Dinosaur Wadi mein teen bilkul alag qisam ke dost, lambi gardan wali Laila, mazboot kamar wala Piku aur tez bhaagne wala nanha Dino aabshaar ke paas picnic manane chale! Hanste muskurate hue har dost ne khaas cheez uthayi: Laila oonche darakhton ke meethe ber laayi, Piku ne thande kharbooze ke tukde liye aur tez Dino ne ghaas ki chatayiyan uthayin. Woh sab khush the ke woh thande paani ke paas khelein ge. Raste mein subah ki barish ka tez paani beh raha tha! Nanha Dino akele gehra paani paar nahi kar sakta tha aur Piku ke chote paon keechad mein phisal rahe the. Teeno doston ne mil kar ek aqalmandi ki tarkeeb sochi! Oonchi Laila kinare ke kam paani mein khadi hui aur apni lambi gardan jhuka kar narm phislan jaisa pul banaya, jis par chadh kar Dino mehfooz paar pohancha! Phir mazboot Piku ne keechad mein chapte khushk pathar jama kar pakke qadam bana diye! Aabshaar wale maidan mein pohanch kar teeno ne chatayiyan bichhayin, ber aur kharbooze baant kar khaye aur shaam tak chhupan-chhupai kheli. Mil kar chalne se mushkil rasta bhi mazedaar safar ban gaya.",
+          "moral": "Alag alag khoobiyon wale dost mil kar kaam karein toh har mushkil rasta aasan ho jata hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "picnic in dinosaur valley story",
+          "dinosaur friendship adventure",
+          "kids story app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ڈائنوسار وادی میں پکنک کہانی",
+          "دوستی اور ایڈونچر",
+          "dinosaur valley picnic kahani",
+          "bachon ki adventure stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-095",
+      "category_code": "C-017",
+      "story_number_in_category": 5,
+      "topic": "The Last Dinosaur's New Friend",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-095-EN",
+          "dir": "ltr",
+          "title": "Momo's Mountain Flute Friend",
+          "story": "High inside a quiet mountain valley lived Momo, the only gentle purple dinosaur for miles around. Because no other dinosaurs lived nearby, Momo spent his evenings carving pretty wooden flutes and talking softly to mountain echoes, feeling deeply lonely. One crisp autumn morning, nine-year-old explorer girl Hina wandered near the valley stream sketching rare leafy ferns in her notebook. Turning a bend quietly, Hina froze in surprise seeing big, gentle Momo sitting beside a mossy rock holding a small flute! Instead of running in fear, Hina noticed Momo's sad, lonely eyes and warm, friendly smile. Slowly stepping closer, Hina held out half of her sweet sesame-seed flatbread politely. \"Hello! Would you like to share lunch with me?\" Hina smiled warmly. Overjoyed, Momo nodded gently, nibbled the sweet flatbread happily, and played a cheerful flute tune! Soon, Hina visited Momo every weekend, teaching him funny human riddles while Momo showed her hidden mountain waterfalls and sparkling crystal caves. Though they looked completely different, Momo realized true friendship never needs someone who looks the same, only a warm heart that listens kindly. They stayed the best of friends forever.",
+          "moral": "True friendship welcomes kindness and care, even between very different friends.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-095-UR",
+          "dir": "rtl",
+          "title": "آخری ڈائنوسار کا نیا دوست",
+          "story": "ایک پُرسکون پہاڑی وادی میں مومو نام کا ایک نرم دل جامنی ڈائنوسار رہتا تھا، جو میلوں دور تک اکیلا تھا۔ آس پاس کوئی اور ڈائنوسار نہ ہونے کی وجہ سے مومو شام کو لکڑی کی پیاری بانسریاں بناتا اور تنہا اداس رہتا تھا۔ خزاں کی ایک خوشگوار صبح نو سالہ حنا وادی کی ندی کے پاس کاپی میں ہرے پودوں کی تصویریں بنا رہی تھی۔ موڑ مڑتے ہی حنا نے حیرت سے چٹان کے پاس بانسری پکڑے بیٹھے بڑے مومو کو دیکھا! ڈر کر بھاگنے کے بجائے حنا نے مومو کی اداس آنکھیں اور دوستانہ مسکراہٹ دیکھ لی۔ آہستہ سے آگے بڑھ کر حنا نے تل والی میٹھی روٹی کا آدھا ٹکڑا آگے بڑھایا اور بولی، \"آداب! کیا تم میرے ساتھ دوپہر کا کھانا کھاؤ گے؟\" خوشی سے مومو نے سر ہلایا، روٹی کھائی اور میٹھی بانسری بجائی! جلد ہی حنا ہر ہفتے مومو سے ملنے آنے لگی، اسے مزے دار پہیلیاں سکھاتی جبکہ مومو اسے آبشاریں اور چمکتی غاریں دکھاتا۔ مومو سمجھ گیا کہ سچی دوستی کے لیے ایک جیسا دکھنا ضروری نہیں، بس اچھا دل کافی ہے، اور وہ ہمیشہ بہترین دوست رہے۔",
+          "moral": "سچی دوستی میں شکل و صورت کا فرق نہیں دیکھا جاتا، بس پیار اور اپنائیت ضروری ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-095-RMU",
+          "dir": "ltr",
+          "title": "Aakhri Dinosaur Ka Naya Dost",
+          "story": "Ek pur-sukoon pahadi wadi mein Momo naam ka ek narm dil jamni dinosaur rehta tha, jo meelon door tak akela tha. Aas paas koi aur dinosaur na hone ki wajah se Momo shaam ko lakri ki pyari bansuriyan banata aur tanha udaas rehta tha. Khizan ki ek khushgawar subah nau saala Hina wadi ki nadi ke paas copy mein hare paudon ki tasweerein bana rahi thi. Mod mudte hi Hina ne hairat se chattan ke paas bansuri pakde baithe bade Momo ko dekha! Dar kar bhaagne ke bajaye Hina ne Momo ki udaas aankhein aur dostana muskurahat dekh li. Aahista se aage badh kar Hina ne til wali meethi roti ka aadha tukda aage badhaya aur boli, \"Aadab! Kya tum mere sath dopehar ka khana khao ge?\" Khushi se Momo ne sar hilaya, roti khayi aur meethi bansuri bajayi! Jald hi Hina har hafte Momo se milne aane lagi, use mazedaar paheliyan sikhati jabke Momo use aabsharein aur chamakti ghaarein dikhata. Momo samajh gaya ke sachi dosti ke liye ek jaisa dikhna zaroori nahi, bas acha dil kaafi hai, aur woh hamesha behtareen dost rahe.",
+          "moral": "Sachi dosti mein shakal-o-soorat ka farq nahi dekha jata, bas pyar aur apnayat zaroori hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "last dinosaur new friend story",
+          "friendship acceptance kids tale",
+          "dinosaur story app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "آخری ڈائنوسار کا نیا دوست کہانی",
+          "دوستی اور اپنائیت کی کہانی",
+          "aakhri dinosaur ka naya dost kahani",
+          "bachon ki dinosaur kahaniyan"
+        ]
+      }
+    }
+  ]
+}

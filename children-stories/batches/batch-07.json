@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-07",
+  "category_code": "C-005",
+  "story_codes": ["CS-031", "CS-032", "CS-033", "CS-034", "CS-035"],
+  "stories": [
+    {
+      "story_code": "CS-031",
+      "category_code": "C-005",
+      "story_number_in_category": 1,
+      "topic": "Zain's Tidy Room",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-031-EN",
+          "dir": "ltr",
+          "title": "The Missing Gold Pencils",
+          "story": "Eight-year-old Zain loved drawing bright rockets and green trees, yet he never put his things back in their places. Every afternoon, dirty socks sat on his study chair, storybooks lay open on the carpet, and crayons rolled beneath his bed. One rainy Thursday, his grandmother called happily, \"Zain, I am coming tomorrow morning to see your new school painting!\" Excitedly, Zain searched his messy room for his special gold and silver pencils to finish the stars on his painting. He tossed pillows off the bed, kicked piles of clothes aside, and crawled under the desk, yet he only found one broken pencil stub! Even worse, when he stepped backward quickly, his heel crushed his favorite blue paint tube, spilling wet blue paint straight across his neat drawing paper! Zain sat on the floor feeling ready to cry. Seeing him upset, his mother stepped inside gently and said, \"Clean spaces help you find things fast, Zain.\" Together, they folded every shirt, placed all books upright on the shelf, and swept under the bed. Right inside a fallen shoe, Zain found his missing gold and silver pencils! Happiness returned instantly as Zain finished a fresh painting and promised to keep his room neat daily.",
+          "moral": "Keeping your room clean saves time and protects your things.",
+          "word_count": 202
+        },
+        "ur": {
+          "lang_code": "CS-031-UR",
+          "dir": "rtl",
+          "title": "کھوئی ہوئی سنہری پنسلیں",
+          "story": "آٹھ سالہ زین کو رنگین راکٹ اور ہرے درخت بنانا بہت پسند تھا، مگر وہ اپنی چیزیں کبھی ٹھیک جگہ پر نہیں رکھتا تھا۔ ہر دوپہر گندے موزے کرسی پر، کتابیں قالین پر کھلی اور مومی رنگ بستر کے نیچے بکھرے رہتے۔ ایک جمعرات کو دادی جان نے خوشی سے فون کر کے کہا، \"زین، میں کل صبح تمہاری نئی تصویر دیکھنے آ رہی ہوں!\" زین نے جلدی سے اپنی تصویر کے ستارے مکمل کرنے کے لیے سنہری اور چاندی جیسی پنسلیں ڈھونڈنا شروع کیں۔ اس نے بستر سے تکیے پھینکے، کپڑوں کے ڈھیر ہٹائے اور میز کے نیچے جھانکا، مگر صرف ایک ٹوٹی ہوئی پنسل ملی! اور تو اور، پیچھے ہٹتے ہوئے اس کا پاؤں نیلے رنگ کی ڈبی پر پڑا اور سارا گیلا نیلا رنگ اس کے صاف کاغذ پر پھیل گیا! زین رونے والا ہو کر فرش پر بیٹھ گیا۔ امی نے پیار سے آ کر کہا، \"زین، صاف کمرے میں چیزیں جلدی مل جاتی ہیں۔\" دونوں نے مل کر کپڑے تہہ کیے، کتابیں سیدھی رکھیں اور بستر کے نیچے صفائی کی۔ ایک گرے ہوئے جوتے کے اندر سے سنہری اور چاندی کی دونوں پنسلیں مل گئیں! زین نے خوش ہو کر نئی تصویر بنائی اور روز کمرہ صاف رکھنے کا وعدہ کیا۔",
+          "moral": "کمرہ صاف اور چیزیں اپنی جگہ پر رکھنے سے وقت بچتا ہے اور نقصان نہیں ہوتا۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-031-RMU",
+          "dir": "ltr",
+          "title": "Khoyi Hui Sunehri Pencilein",
+          "story": "Aath saala Zain ko rangeen rocket aur hare darakht banana bohot pasand tha, magar woh apni cheezein kabhi theek jagah par nahi rakhta tha. Har dopehar gande moze kursi par, kitabein qaleen par khuli aur momi rang bistar ke neeche bikhre rehte. Ek Jumerat ko Dadi Jaan ne khushi se phone kar ke kaha, \"Zain, main kal subah tumhari nayi tasweer dekhne aa rahi hoon!\" Zain ne jaldi se apni tasweer ke sitare mukammal karne ke liye sunehri aur chandi jaisi pencilein dhoondna shuru kein. Usne bistar se takiye phenke, kapron ke dher hataye aur mez ke neeche jhanka, magar sirf ek tooti hui pencil mili! Aur toh aur, peeche hat'te hue uska paon neele rang ki dibbi par pada aur saara geela neela rang uske saaf kaghaz par phail gaya! Zain rone wala ho kar farsh par baith gaya. Ammi ne pyar se aa kar kaha, \"Zain, saaf kamre mein cheezein jaldi mil jaati hain.\" Dono ne mil kar kapray teh kiye, kitabein seedhi rakhin aur bistar ke neeche safai ki. Ek gire hue joote ke andar se sunehri aur chandi ki dono pencilein mil gayin! Zain ne khush ho kar nayi tasweer banayi aur roz kamra saaf rakhne ka wada kiya.",
+          "moral": "Kamra saaf aur cheezein apni jagah par rakhne se waqt bachta hai aur nuqsan nahi hota.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": ["clean room story for kids", "good habits moral stories", "kids reading app", "ages 6 to 10 stories"],
+        "ur_rmu": ["صاف ستھرا کمرہ کہانی", "بچوں کی اچھی عادتیں", "saaf suthra kamra kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-032",
+      "category_code": "C-005",
+      "story_number_in_category": 2,
+      "topic": "The Magic Words: Sorry & Thank You",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-032-EN",
+          "dir": "ltr",
+          "title": "The Broken Clay Birdhouse",
+          "story": "Nine-year-old Sadia loved visiting Uncle Rafiq's small garden shop every Saturday afternoon to watch colorful songbirds. Sadly, Sadia often forgot polite manners. Whenever Uncle Rafiq gave her a sweet apricot, Sadia ate it quickly without saying thank you. Whenever she bumped someone in a hurry, she just frowned and kept running. One breezy afternoon, Sadia rushed into the garden shop chasing a yellow butterfly. Suddenly, her elbow knocked a small painted clay birdhouse straight off the wooden shelf! Crash! The tiny painted roof broke into three pieces! Uncle Rafiq sighed quietly and began picking up the broken clay. Feeling awful, Sadia wanted to run home quietly, yet she stopped herself and thought about how sad Uncle Rafiq looked. Taking a deep breath, Sadia knelt beside him and spoke softly, \"Uncle Rafiq, I am truly sorry for running inside and breaking your birdhouse. Please let me help glue it back.\" Uncle Rafiq smiled warmly and handed her a fresh cup of cool mango juice after they fixed the roof neatly together. Holding the cup, Sadia smiled brightly and said, \"Thank you so much, Uncle!\" From that evening onward, those two gentle words brought smiles everywhere she went.",
+          "moral": "Saying \"Sorry\" and \"Thank You\" shows care and brings people closer.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-032-UR",
+          "dir": "rtl",
+          "title": "پرندوں کا ٹوٹا ہوا مٹی کا گھر",
+          "story": "نو سالہ سعدیہ کو ہر ہفتے کی دوپہر رفیق چچا کی باغ والی چھوٹی دکان پر رنگین پرندے دیکھنا بہت اچھا لگتا تھا۔ افسوس، سعدیہ اکثر اچھے الفاظ بولنا بھول جاتی تھی۔ جب بھی رفیق چچا اسے میٹھی خوبانی دیتے، تو وہ شکریہ کہے بغیر کھا جاتی۔ جب وہ جلدی میں کسی سے ٹکراتی تو منہ بنا کر بھاگ جاتی۔ ایک دوپہر سعدیہ پیلی تتلی کے پیچھے بھاگتی ہوئی دکان میں داخل ہوئی۔ اچانک اس کی کہنی لگنے سے لکڑی کی الماری پر رکھا مٹی کا چھوٹا رنگین پرندوں والا گھر نیچے گر کر تین ٹکڑوں میں ٹوٹ گیا! رفیق چچا نے خاموشی سے آہ بھری اور ٹوٹے ٹکڑے اٹھانے لگے۔ سعدیہ کو بہت برا لگا؛ پہلے اس نے چپکے سے گھر بھاگنے کا سوچا، مگر رفیق چچا کا اداس چہرہ دیکھ کر رک گئی۔ اس نے ہمت کر کے نرمی سے کہا، \"رفیق چچا، اندر بھاگنے اور پرندوں کا گھر توڑنے پر مجھے سچ میں معاف کر دیں۔ اب مجھے اسے جوڑنے میں مدد کرنے دیں۔\" رفیق چچا مسکرائے اور مل کر چھت ٹھیک کرنے کے بعد اسے آم کا ٹھنڈا شربت دیا۔ سعدیہ نے خوشی سے کہا، \"بہت شکریہ چچا جان!\" اس شام کے بعد سے یہ دو پیارے الفاظ ہر جگہ مسکراہٹیں بکھیرنے لگے۔",
+          "moral": "\"معاف کر دیں\" اور \"شکریہ\" کہنا دوسروں کا خیال رکھنے کی نشانی ہے اور دلوں کو جوڑتا ہے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-032-RMU",
+          "dir": "ltr",
+          "title": "Parindon Ka Toota Hua Mitti Ka Ghar",
+          "story": "Nau saala Sadia ko har hafte ki dopehar Rafiq Chacha ki bagh wali choti dukaan par rangeen parinde dekhna bohot acha lagta tha. Afsos, Sadia aksar ache alfaaz bolna bhool jaati thi. Jab bhi Rafiq Chacha use meethi khubani dete, toh woh shukriya kahe baghair kha jaati. Jab woh jaldi mein kisi se takrati toh munh bana kar bhaag jaati. Ek dopehar Sadia peeli titli ke peeche bhaagti hui dukaan mein dakhil hui. Achanak uski kohni lagne se lakri ki almari par rakha mitti ka chota rangeen parindon wala ghar neeche gir kar teen tukdon mein toot gaya! Rafiq Chacha ne khamoshi se aah bhari aur toote tukde uthane lage. Sadia ko bohot bura laga; pehle usne chupke se ghar bhaagne ka socha, magar Rafiq Chacha ka udaas chehra dekh kar ruk gayi. Usne himmat kar ke narmi se kaha, \"Rafiq Chacha, andar bhaagne aur parindon ka ghar todne par mujhe sach mein maaf kar dein. Ab mujhe ise jodne mein madad karne dein.\" Rafiq Chacha muskuraye aur mil kar chhat theek karne ke baad use aam ka thanda sharbat diya. Sadia ne khushi se kaha, \"Bohot shukriya Chacha Jaan!\" Us shaam ke baad se yeh do pyare alfaaz har jagah muskurahatein bikherne lage.",
+          "moral": "\"Maaf kar dein\" aur \"Shukriya\" kehna doosron ka khayal rakhne ki nishani hai aur dilon ko jodta hai.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": ["magic words sorry thank you story", "good manners for children", "kids story app", "polite habits story"],
+        "ur_rmu": ["جادوئی الفاظ شکریہ معافی", "اچھے اخلاق کی کہانی", "jadui alfaaz maafi shukriya kahani", "bachon ke adab ki kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-033",
+      "category_code": "C-005",
+      "story_number_in_category": 3,
+      "topic": "Mina Shares Her Toys",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-033-EN",
+          "dir": "ltr",
+          "title": "The Wooden Train Track",
+          "story": "Seven-year-old Mina loved her shiny wooden train track with five colorful cars, bright station signs, and a little brass bell. Every Sunday, her quiet neighbor Tuba came over to play while their mothers drank warm tea downstairs. However, Mina hated sharing! Whenever Tuba reached for the red engine, Mina pulled the box away tightly and shouted, \"Go draw on paper instead! My train track is only for me!\" Feeling hurt, Tuba sat quietly near the window drawing little flowers alone. One rainy Sunday, Mina built a huge circle track across the bedroom floor, yet she soon discovered one big problem: she could not ring the brass station bell, push the red train, and open the wooden gate at the exact same time! Her train kept crashing straight into the closed gate! Seeing Tuba smiling softly near the window, Mina felt ashamed of being selfish. Walking over gently, Mina held out the shiny red engine and asked softly, \"Tuba, would you be my station master and open the wooden gate?\" Tuba beamed happily! Together, they ran the train smoothly for hours, giggling joyfully and sharing every turn like best friends.",
+          "moral": "Sharing toys turns lonely play into joyful friendship.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-033-UR",
+          "dir": "rtl",
+          "title": "لکڑی کی پیاری ریل گاڑی",
+          "story": "سات سالہ مینا کو اپنی لکڑی کی پیاری ریل گاڑی بہت پسند تھی جس میں پانچ رنگین ڈبے، پٹڑی اور ایک چھوٹی پیتل کی گھنٹی تھی۔ ہر اتوار کو اس کی پڑوسی سہیلی طوبیٰ کھیلنے آتی جبکہ ان کی امیاں نیچے گرم چائے پیتی تھیں۔ مگر مینا کو چیزیں بانٹنا بالکل اچھا نہیں لگتا تھا! جب بھی طوبیٰ لال انجن کی طرف ہاتھ بڑھاتی، مینا ڈبہ کھینچ کر کہتی، \"تم کاغذ پر تصویر بناؤ! یہ ریل گاڑی صرف میری ہے!\" دل دکھنے پر طوبیٰ خاموشی سے کھڑکی کے پاس بیٹھ کر اکیلی پھول بناتی رہتی۔ ایک بارش والے اتوار کو مینا نے فرش پر بڑی گول پٹڑی بنائی، مگر اسے ایک بڑی مشکل پیش آئی: وہ ایک ہی وقت میں گھنٹی بجانے، ریل چلانے اور لکڑی کا دروازہ کھولنے کا کام اکیلے نہیں کر سکی! اس کی گاڑی بار بار بند دروازے سے ٹکرانے لگی! کھڑکی کے پاس بیٹھی طوبیٰ کو دیکھ کر مینا کو اپنی خود غرضی پر شرم آئی۔ وہ آگے بڑھی اور لال انجن دیتے ہوئے نرمی سے بولی، \"طوبیٰ، کیا تم میرے ساتھ مل کر دروازہ کھولو گی؟\" طوبیٰ خوشی سے چمک اٹھی! دونوں نے مل کر گھنٹوں ہنستی کھیلتی ریل گاڑی چلائی۔",
+          "moral": "کھلونے بانٹنے سے اکیلے کھیلنے کے بجائے دوستی اور خوشی دوگنی ہو جاتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-033-RMU",
+          "dir": "ltr",
+          "title": "Lakri Ki Pyari Rail-Gari",
+          "story": "Saat saala Mina ko apni lakri ki pyari rail-gari bohot pasand thi jismein paanch rangeen dabbe, patri aur ek choti peetal ki ghanti thi. Har Itwar ko uski padosi saheli Tuba khelne aati jabke unki ammiyan neeche garam chai peeti thin. Magar Mina ko cheezein baantna bilkul acha nahi lagta tha! Jab bhi Tuba laal engine ki taraf haath badhati, Mina dabba kheench kar kehti, \"Tum kaghaz par tasweer banao! Yeh rail-gari sirf meri hai!\" Dil dukhne par Tuba khamoshi se khidki ke paas baith kar akeli phool banati rehti. Ek barish wale Itwar ko Mina ne farsh par badi gol patri banayi, magar use ek badi mushkil pesh aayi: woh ek hi waqt mein ghanti bajane, rail chalane aur lakri ka darwaza kholne ka kaam akele nahi kar saki! Uski gari baar baar band darwaze se takrane lagi! Khidki ke paas baithi Tuba ko dekh kar Mina ko apni khud-gharzi par sharm aayi. Woh aage badhi aur laal engine dete hue narmi se boli, \"Tuba, kya tum mere sath mil kar darwaza kholo gi?\" Tuba khushi se chamak uthi! Dono ne mil kar ghanton hansti khelti rail-gari chalayi.",
+          "moral": "Khilone baantne se akele khelne ke bajaye dosti aur khushi dugni ho jaati hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": ["sharing toys story for kids", "friendship moral tale", "kids bedtime reading app", "good manners story"],
+        "ur_rmu": ["مینا کے کھلونے بانٹنے کی کہانی", "دوستی اور مل کر کھیلنا", "mina ke khilone kahani", "bachon ki dosti wali kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-034",
+      "category_code": "C-005",
+      "story_number_in_category": 4,
+      "topic": "The Junk Food Monster",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-034-EN",
+          "dir": "ltr",
+          "title": "The Sleepy Kite Festival",
+          "story": "Nine-year-old Kamran loved buying sugary red lollipops, salty fried snacks, and sweet fizzy bottles every afternoon from the street corner cart. Whenever his mother cooked warm spinach curry, boiled corn, or sliced crisp cucumbers, Kamran pushed his bowl away lazily. Soon, Kamran began feeling like a sleepy Junk Food Monster had stolen all his strength! Every morning, his eyes felt heavy, and during the annual rooftop kite-flying festival with his cousins, Kamran's arms grew too tired to hold the spool for even five minutes! Sitting sadly on the bench, Kamran watched his younger cousin Hira pull her kite high into the sky effortlessly. \"How are your arms so strong, Hira?\" Kamran asked in surprise. Hira grinned brightly and held out a sweet yellow banana and crisp green peas. \"Real food beats the sleepy Junk Food Monster, Kamran! Fresh fruits, milk, and green vegetables give real power to your muscles!\" Wanting to feel strong too, Kamran stopped buying sweet street snacks and started eating fresh vegetables, eggs, and fruit every day. Within three weeks, Kamran woke up smiling, lifted heavy schoolbooks easily, and flew his bright kite higher than everyone at the park!",
+          "moral": "Healthy home food gives real strength, while junk food makes you weak.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-034-UR",
+          "dir": "rtl",
+          "title": "پتنگ بازی اور سستی کا بھوت",
+          "story": "نو سالہ کامران کو ہر دوپہر گلی کے نکڑ والے ٹھیلے سے لال میٹھی ٹافیاں، نمکین تلی ہوئی چیزیں اور میٹھی رنگین بوتلیں پینا بہت پسند تھا۔ جب بھی امی پالک کا سالن، ابلی مکئی یا تازہ کٹے کھیرے دیتیں، تو کامران سستی سے پیالہ پیچھے ہٹا دیتا۔ جلد ہی کامران کو لگنے لگا کہ بازاری کھانے کے کسی بھوت نے اس کی ساری طاقت چرا لی ہے! ہر صبح اس کی آنکھیں بھاری رہتیں، اور چچازاد بھائیوں کے ساتھ پتنگ بازی کے دن کامران کے بازو پانچ منٹ میں ہی تھک گئے! اداس بیٹھ کر کامران نے اپنی چھوٹی چچازاد حرا کو آسانی سے اونچی پتنگ اڑاتے دیکھا۔ کامران نے حیرت سے پوچھا، \"حرا، تمہارے بازو اتنے مضبوط کیسے ہیں؟\" حرا مسکرائی اور اسے میٹھا کیلا اور ہری پھلیاں دیتے ہوئے بولی، \"کامران، اصلی غذا سستی کے بھوت کو ہرا دیتی ہے! تازہ پھل، دودھ اور سبزیاں جسم کو اصلی طاقت دیتی ہیں!\" کامران نے بھی بازاری چیزیں کھانا بند کر دیں اور روز انڈے، پھل اور سبزیاں کھانے لگا۔ تین ہفتوں میں ہی کامران مسکراتے ہوئے جاگنے لگا، بھاری بستہ آسانی سے اٹھاتا اور باغ میں سب سے اونچی پتنگ اڑانے لگا!",
+          "moral": "گھر کی تازہ اور صحت مند غذا جسم کو طاقت دیتی ہے، جبکہ بازاری چیزیں سست بناتی ہیں۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-034-RMU",
+          "dir": "ltr",
+          "title": "Patang Baazi Aur Susti Ka Bhoot",
+          "story": "Nau saala Kamran ko har dopehar gali ke nukkad wale thele se laal meethi toffeeyan, namkeen tali hui cheezein aur meethi rangeen botlein peena bohot pasand tha. Jab bhi Ammi palak ka salan, ubli makai ya taza kate kheere detin, toh Kamran susti se pyala peeche hata deta. Jald hi Kamran ko lagne laga ke bazaari khane ke kisi bhoot ne uski saari taqat chura li hai! Har subah uski aankhein bhaari rehtin, aur chachazad bhaiyon ke sath patang baazi ke din Kamran ke bazu paanch minute mein hi thak gaye! Udaas baith kar Kamran ne apni choti chachazad Hira ko aasani se oonchi patang udate dekha. Kamran ne hairat se poocha, \"Hira, tumhare bazu itne mazboot kaise hain?\" Hira muskurayi aur use meetha kela aur hari phaliyan dete hue boli, \"Kamran, asli ghiza susti ke bhoot ko hara deti hai! Taza phal, doodh aur sabziyan jism ko asli taqat deti hain!\" Kamran ne bhi bazaari cheezein khana band kar dein aur roz anday, phal aur sabziyan khane laga. Teen hafton mein hi Kamran muskurate hue jaagne laga, bhaari basta aasani se uthata aur bagh mein sab se oonchi patang udane laga!",
+          "moral": "Ghar ki taza aur sehatmand ghiza jism ko taqat deti hai, jabke bazaari cheezein sust banati hain.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": ["junk food vs healthy food story", "kids nutrition moral story", "healthy eating app for children", "bedtime stories"],
+        "ur_rmu": ["صحت مند کھانے کی کہانی", "سبزیوں کی طاقت", "sehatmand ghiza kahani", "bachon ke liye achi aadaat ki kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-035",
+      "category_code": "C-005",
+      "story_number_in_category": 5,
+      "topic": "Grandpa's Glasses",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-035-EN",
+          "dir": "ltr",
+          "title": "The Morning Walk Rescue",
+          "story": "Every morning, ten-year-old Hassan walked slowly beside his grandfather, Dada Jaan, to the corner tea stall to buy fresh bread and read the daily newspaper together. One sunny Friday, while Dada Jaan bent down to pet a sleepy white cat near the gate, his silver reading glasses slipped smoothly off his nose! Clack! They fell straight onto the stone steps and slid right under a heavy wooden flower stand. Dada Jaan squinted helplessly, because he could not see clearly without them! Immediately, caring Hassan knelt carefully beside the heavy wooden stand, reached underneath gently, and pulled out the glasses safely without scratching the glass. Thank goodness, nothing was broken, yet one small side screw had popped loose, making the arm wobble! Smiling calmly, Hassan held his grandfather's hand politely to guide him safely home, sat him gently in the cool porch shade, and ran straight to Uncle Karim's repair shop nearby. Within five minutes, Uncle Karim tightened a tiny silver screw free of charge, smiling at Hassan's caring respect. Returning home proudly, Hassan handed over the clean, shiny glasses. Overjoyed, Dada Jaan hugged Hassan warmly and praised his kindness.",
+          "moral": "Respecting and caring for elders brings warmth and blessings.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-035-UR",
+          "dir": "rtl",
+          "title": "صبح کی سیر اور دادا جان کا چشمہ",
+          "story": "ہر صبح دس سالہ حسن اپنے دادا جان کے ساتھ آہستہ آہستہ چلتے ہوئے گلی کے کونے والی دکان سے تازہ روٹی خریدنے اور اخبار پڑھنے جاتا تھا۔ ایک جمعہ کی صبح دروازے کے پاس سوئی ہوئی سفید بلی کو پیار کرتے ہوئے دادا جان کا چاندی رنگ کا چشمہ ناک سے پھسل گیا! ٹک! چشمہ پتھر کی سیڑھیوں پر گر کر لکڑی کے بھاری گملے والے تختے کے نیچے سرک گیا۔ دادا جان بے بسی سے دیکھنے لگے، کیونکہ چشمے کے بغیر انہیں صاف نظر نہیں آتا تھا! فوراً ہی حسن احتیاط سے جھکا، نیچے ہاتھ ڈالا اور شیشے پر خراش آئے بغیر چشمہ باہر نکال لیا۔ شکر ہے شیشہ ٹوٹا نہیں تھا، مگر ایک چھوٹا سا پیچ ڈھیلا ہو جانے سے چشمے کی ڈنڈی ہل رہی تھی! حسن نے پیار سے دادا جان کا ہاتھ تھام کر انہیں حفاظت سے گھر کے ٹھنڈے برآمدے میں بٹھایا، اور خود دوڑ کر کریم چچا کی دکان پر گیا۔ حسن کی خدمت اور ادب دیکھ کر کریم چچا نے مسکرا کر پانچ منٹ میں مفت نیا پیچ کس دیا۔ حسن خوشی سے چمکتا ہوا چشمہ لے کر آیا اور دادا جان کو دیا۔ دادا جان نے خوش ہو کر حسن کا ماتھا چوما اور بہت دعائیں دیں۔",
+          "moral": "بزرگوں کی عزت اور مدد کرنا گھر میں خوشیاں اور دعائیں لاتا ہے۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-035-RMU",
+          "dir": "ltr",
+          "title": "Subah Ki Sair Aur Dada Jaan Ka Chashma",
+          "story": "Har subah das saala Hassan apne Dada Jaan ke sath aahista aahista chalte hue gali ke kone wali dukaan se taza roti khareedne aur akhbar parhne jata tha. Ek Jummah ki subah darwaze ke paas soyi hui safed billi ko pyar karte hue Dada Jaan ka chandi rang ka chashma naak se phisal gaya! Tak! Chashma pathar ki seedhiyon par gir kar lakri ke bhaari gamle wale takhte ke neeche sarak gaya. Dada Jaan be-basi se dekhne lage, kyunki chashme ke baghair unhein saaf nazar nahi aata tha! Fauran hi Hassan ehtiyat se jhuka, neeche haath daala aur sheeshe par kharash aaye baghair chashma bahar nikaal liya. Shukar hai sheesha toota nahi tha, magar ek chota sa pech dheela ho jaane se chashme ki dandi hil rahi thi! Hassan ne pyar se Dada Jaan ka haath thaam kar unhein hifazat se ghar ke thande baramde mein bithaya, aur khud daud kar Kareem Chacha ki dukaan par gaya. Hassan ki khidmat aur adab dekh kar Kareem Chacha ne muskura kar paanch minute mein muft naya pech kas diya. Hassan khushi se chamakta hua chashma le kar aaya aur Dada Jaan ko diya. Dada Jaan ne khush ho kar Hassan ka matha chooma aur bohot duayein dein.",
+          "moral": "Buzurgon ki izzat aur madad karna ghar mein khushiyan aur duayein laata hai.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": ["grandpa glasses story", "respect elders moral story for kids", "family values kids app", "2 minute stories"],
+        "ur_rmu": ["دادا جان کا چشمہ کہانی", "بڑوں کی عزت کی کہانی", "dada jaan ka chashma kahani", "badon ka adab story in urdu"]
+      }
+    }
+  ]
+}

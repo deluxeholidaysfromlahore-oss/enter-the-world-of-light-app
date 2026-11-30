@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-13",
+  "category_code": "C-011",
+  "story_codes": ["CS-061", "CS-062", "CS-063", "CS-064", "CS-065"],
+  "stories": [
+    {
+      "story_code": "CS-061",
+      "category_code": "C-011",
+      "story_number_in_category": 1,
+      "topic": "The Little Scientist",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-061-EN",
+          "dir": "ltr",
+          "title": "Zain's Floating Egg Test",
+          "story": "Ten-year-old Zain loved testing kitchen ideas in a safe notebook with his elder sister Hira watching closely. One rainy Friday, Zain noticed a fresh white egg sink straight to the bottom of a clear glass bowl filled with plain tap water. \"Why did it drop like a stone, Hira?\" Zain asked curiously. Smiling warmly, Hira challenged him gently, \"Try making that heavy egg float safely without touching it!\" Zain scratched his head and thought carefully. First, he added two spoons of white sugar and stirred slowly, yet the egg stayed quietly at the bottom. Next, he poured cold water into a taller glass, yet nothing changed! Remembering how sea water tastes strongly salty and helps boats float easily, Zain grabbed the kitchen salt jar! Gently, he stirred five clean spoons of salt into the water until the cloudy mix turned clear again. Slowly dropping the white egg back inside, Zain cheered loudly! The egg bobbed right up and floated smoothly near the top! Writing every neat step inside his blue science notebook, Zain beamed proudly, realizing mistakes are just helpful steps toward discovery. Hira clapped happily for her clever little brother.",
+          "moral": "Curiosity and testing new ideas turn mistakes into exciting discoveries.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-061-UR",
+          "dir": "rtl",
+          "title": "زین کا تیرتا ہوا انڈا",
+          "story": "دس سالہ زین کو اپنی بڑی بہن حرا کی نگرانی میں باورچی خانے کی محفوظ چیزوں سے نئے تجربات کر کے کاپی میں لکھنا بہت پسند تھا۔ ایک جمعہ کو زین نے دیکھا کہ سادہ نل کے پانی سے بھرے شیشے کے پیالے میں سفید انڈا سیدھا نیچے بیٹھ گیا۔ زین نے شوق سے پوچھا، \"حرا، یہ پتھر کی طرح نیچے کیوں بیٹھ گیا؟\" حرا نے مسکرا کر کہا، \"اب ہاتھ لگائے بغیر اس بھاری انڈے کو پانی پر تیرا کر دکھاؤ!\" زین سوچنے لگا۔ پہلے اس نے پانی میں دو چمچ چینی گھولی، مگر انڈا نیچے ہی رہا۔ پھر اس نے لمبے گلاس میں ٹھنڈا پانی ڈالا، لیکن کوئی فرق نہ پڑا! اچانک زین کو یاد آیا کہ سمندر کا نمکین پانی کشتیوں کو آسانی سے تیرنے میں مدد دیتا ہے! اس نے جلدی سے نمک کا ڈبہ اٹھایا اور پانچ چمچ نمک صاف پانی میں اچھی طرح ملایا۔ جب اس نے سفید انڈا دوبارہ پانی میں ڈالا تو زین خوشی سے اچھل پڑا! انڈا اوپر آ کر آرام سے تیرنے لگا! زین نے ہر بات اپنی نیلی کاپی میں لکھی اور سمجھا کہ غلطیاں بھی نئی باتیں سیکھنے میں مدد دیتی ہیں۔ حرا نے اپنے ہوشیار بھائی کے لیے خوشی سے تالیاں بجائیں۔",
+          "moral": "تجسس اور نئے تجربات کرنے سے غلطیاں بھی نئی باتیں سیکھنے کا ذریعہ بن جاتی ہیں۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-061-RMU",
+          "dir": "ltr",
+          "title": "Zain Ka Tairta Hua Anda",
+          "story": "Das saala Zain ko apni badi behan Hira ki nigrani mein bawarchi khane ki mehfooz cheezon se naye tajurbaat kar ke copy mein likhna bohot pasand tha. Ek Jummah ko Zain ne dekha ke sada nal ke paani se bhare sheeshe ke pyale mein safed anda seedha neeche baith gaya. Zain ne shauq se poocha, \"Hira, yeh pathar ki tarah neeche kyun baith gaya?\" Hira ne muskura kar kaha, \"Ab haath lagaye baghair is bhaari anday ko paani par taira kar dikhao!\" Zain sochne laga. Pehle usne paani mein do chamach cheeni gholi, magar anda neeche hi raha. Phir usne lambe glass mein thanda paani daala, lekin koi farq na pada! Achanak Zain ko yaad aaya ke samandar ka namkeen paani kashtiyon ko aasani se tairne mein madad deta hai! Usne jaldi se namak ka dabba uthaya aur paanch chamach namak saaf paani mein achi tarah milaya. Jab usne safed anda dobara paani mein daala toh Zain khushi se uchhal pada! Anda upar aa kar aaram se tairne laga! Zain ne har baat apni neeli copy mein likhi aur samjha ke ghaltiyan bhi nayi baatein seekhne mein madad deti hain. Hira ne apne hoshyar bhai ke liye khushi se taliyan bajayin.",
+          "moral": "Tajassus aur naye tajurbaat karne se ghaltiyan bhi nayi baatein seekhne ka zariya ban jaati hain.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": ["little scientist story for kids", "science experiment kids tale", "kids learning app", "ages 6 to 10"],
+        "ur_rmu": ["ننھا سائنسدان کہانی", "بچوں کی سائنسی کہانیاں", "nanha scientist kahani", "bachon ke liye asaan science kahani"]
+      }
+    },
+    {
+      "story_code": "CS-062",
+      "category_code": "C-011",
+      "story_number_in_category": 2,
+      "topic": "The Robot Who Learned Kindness",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-062-EN",
+          "dir": "ltr",
+          "title": "Bipu's Gentle Helping Hand",
+          "story": "In a sunny workshop, inventor Uncle Tariq built a small blue helper robot named Bipu. Bipu had shiny round eyes, smooth metal wheels, and a quick counting brain, yet he only understood strict rules. Whenever Uncle Tariq dropped a screw, Bipu picked it up quickly. Whenever a bell rang, Bipu rolled straight toward the kitchen door. One morning, Uncle Tariq's eight-year-old niece, Maha, visited wearing a soft arm bandage after hurting her wrist on her bicycle. Sitting beside the garden table, Maha tried opening a tight jar of strawberry jam, yet her sore wrist hurt! Bipu rolled over, scanned the jar, and beeped stiffly, \"Opening jam jars is not on my morning list!\" Smiling gently, Uncle Tariq knelt beside Bipu and explained, \"Kindness means helping whenever someone struggles, even if nobody wrote it on a list.\" Watching Maha's sad face closely, Bipu rolled smoothly beside her table, held the jam jar firmly with his padded metal fingers, and twisted the lid right open! Then Bipu gently fetched a clean spoon for her! Maha smiled warmly and stuck a bright gold star sticker onto Bipu's blue chest, cheering his kind heart.",
+          "moral": "True kindness means noticing someone's need and helping gladly.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-062-UR",
+          "dir": "rtl",
+          "title": "بیپو کا مہربان ہاتھ",
+          "story": "طارق چچا نے اپنے روشن کارخانے میں بیپو نام کا ایک چھوٹا سا نیلا مددگار روبوٹ بنایا۔ بیپو کی گول چمکدار آنکھیں، تیز پہیے اور حساب کتاب والا دماغ تھا، مگر وہ صرف لکھی ہوئی باتوں پر عمل کرتا تھا۔ جب بھی طارق چچا سے کوئی پیچ گرتا، بیپو فوراً اٹھا دیتا۔ گھنٹی بجتی تو وہ سیدھا دروازے کی طرف جاتا۔ ایک صبح طارق چچا کی آٹھ سالہ بھتیجی ماہا ملنے آئی جس کی کلائی پر سائیکل سے گرنے کی وجہ سے نرم پٹی بندھی تھی۔ باغ کی میز پر بیٹھی ماہا نے اسٹرابیری جام کا سخت ڈھکن کھولنے کی کوشش کی، مگر اس کے ہاتھ میں درد ہونے لگا! بیپو پاس آیا اور مشینی آواز میں بولا، \"جام کی بوتل کھولنا میرے صبح کے کاموں میں شامل نہیں!\" طارق چچا مسکرائے اور بیپو کے پاس جھک کر بولے، \"مہربانی کا مطلب ہے کہ جب کوئی مشکل میں ہو تو بغیر کہے مدد کی جائے۔\" ماہا کا اداس چہرہ دیکھ کر بیپو فوراً آگے بڑھا، اپنے نرم ہاتھوں سے بوتل پکڑی اور ڈھکن آسانی سے کھول دیا! پھر وہ صاف چمچ بھی لے آیا! ماہا نے خوش ہو کر بیپو کے سینے پر سنہرا ستارہ لگا دیا۔",
+          "moral": "سچی مہربانی کا مطلب ہے کہ کسی کی تکلیف دیکھ کر خوشی سے اس کی مدد کی جائے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-062-RMU",
+          "dir": "ltr",
+          "title": "Bipu Ka Meherban Haath",
+          "story": "Tariq Chacha ne apne roshan karkhane mein Bipu naam ka ek chota sa neela madadgar robot banaya. Bipu ki gol chamakdar aankhein, tez pahiye aur hisaab kitab wala dimagh tha, magar woh sirf likhi hui baton par amal karta tha. Jab bhi Tariq Chacha se koi pech girta, Bipu fauran utha deta. Ghanti bajti toh woh seedha darwaze ki taraf jata. Ek subah Tariq Chacha ki aath saala bhatiji Maha milne aayi jiski kalai par cycle se girne ki wajah se narm patti bandhi thi. Bagh ki mez par baithi Maha ne strawberry jam ka sakht dhakkan kholne ki koshish ki, magar uske haath mein dard hone laga! Bipu paas aaya aur mashini aawaz mein bola, \"Jam ki botal kholna mere subah ke kaamon mein shamil nahi!\" Tariq Chacha muskuraye aur Bipu ke paas jhuk kar bole, \"Meherbani ka matlab hai ke jab koi mushkil mein ho toh baghair kahe madad ki jaye.\" Maha ka udaas chehra dekh kar Bipu fauran aage badha, apne narm haathon se botal pakdi aur dhakkan aasani se khol diya! Phir woh saaf chamach bhi le aaya! Maha ne khush ho kar Bipu ke seene par sunehra sitara laga diya.",
+          "moral": "Sachi meherbani ka matlab hai ke kisi ki takleef dekh kar khushi se uski madad ki jaye.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": ["robot kindness story for kids", "caring robot kids tale", "STEM moral stories app", "bedtime reading"],
+        "ur_rmu": ["مہربان روبوٹ کی کہانی", "بچوں کی سائنسی کہانی", "meherban robot kahani", "bachon ki dilchasp stories"]
+      }
+    },
+    {
+      "story_code": "CS-063",
+      "category_code": "C-011",
+      "story_number_in_category": 3,
+      "topic": "The Secret of the Rainbow",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-063-EN",
+          "dir": "ltr",
+          "title": "The Sunny Kitchen Rainbow",
+          "story": "After an afternoon rain shower cleared, nine-year-old Ayesha stood on her porch cheering at a huge seven-colored rainbow arching over the distant trees. Yet minutes later, the rainbow faded away! Feeling disappointed, Ayesha sighed, \"I wish I could catch those pretty colors inside our house!\" Overhearing her, her science teacher aunt, Khala Nadia, smiled warmly and stepped into the sunny kitchen. \"You do not have to chase clouds, Ayesha! White sunlight actually hides all seven colors inside it every day!\" Khala Nadia promised kindly. Together, they filled a tall clear glass bowl with fresh water and placed a small flat mirror slanted gently inside against the glass wall. Placing the bowl right on the bright sunny windowsill, Ayesha adjusted the mirror slightly until afternoon sunlight shone cleanly onto the water. Suddenly, Ayesha gasped in pure delight! Dancing right across the white kitchen ceiling shone seven bright colors: red, orange, yellow, green, blue, indigo, and violet! Khala Nadia explained simply how water and glass bend white sunlight apart into its seven hidden colors, just like raindrops do outside! Ayesha smiled brightly and sketched her very own rainbow right there.",
+          "moral": "Science helps us discover the hidden beauty inside everyday sunlight and water.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-063-UR",
+          "dir": "rtl",
+          "title": "کمرے میں قوسِ قزح",
+          "story": "دوپہر کی ہلکی بارش کے بعد نو سالہ عائشہ برآمدے میں کھڑی دور درختوں کے اوپر سات رنگوں والی بڑی قوسِ قزح دیکھ کر خوش ہو رہی تھی۔ مگر کچھ ہی دیر میں وہ غائب ہو گئی! عائشہ اداس ہو کر بولی، \"کاش میں یہ پیارے رنگ اپنے گھر میں پکڑ سکتی!\" اس کی سائنس پڑھانے والی خالہ نادیہ مسکرا کر باورچی خانے میں آئیں اور پیار سے بولیں، \"عائشہ، تمہیں بادلوں کے پیچھے جانے کی ضرورت نہیں! سورج کی سفید روشنی میں یہ ساتوں رنگ روز چھپے ہوتے ہیں!\" دونوں نے مل کر شیشے کا صاف پیالہ پانی سے بھرا اور اس کے اندر ایک چھوٹا آئینہ ترچھا کر کے رکھ دیا۔ پھر پیالے کو دھوپ والی کھڑکی پر رکھا۔ عائشہ نے آئینے کو ہلکا سا گھمایا تاکہ دھوپ سیدھی پانی پر پڑے۔ اچانک عائشہ خوشی سے چونک اٹھی! باورچی خانے کی سفید چھت پر سات روشن رنگ چمک رہے تھے: لال، نارنجی، پیلا، ہرا، نیلا، گہرا نیلا اور جامنی! خالہ نادیہ نے آسان لفظوں میں بتایا کہ پانی اور شیشہ سفید روشنی کو سات رنگوں میں بانٹ دیتے ہیں، بالکل بارش کی بوندوں کی طرح! عائشہ نے خوش ہو کر اپنی قوسِ قزح کی تصویر بنا لی۔",
+          "moral": "سائنس ہمیں روزمرہ کی چیزوں جیسے دھوپ اور پانی میں چھپی خوبصورتی سمجھنے میں مدد دیتی ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-063-RMU",
+          "dir": "ltr",
+          "title": "Kamre Mein Qaus-e-Qazah",
+          "story": "Dopehar ki halki barish ke baad nau saala Ayesha baramde mein khadi door darakhton ke upar saat rangon wali badi qaus-e-qazah dekh kar khush ho rahi thi. Magar kuch hi der mein woh ghayab ho gayi! Ayesha udaas ho kar boli, \"Kaash main yeh pyare rang apne ghar mein pakad sakti!\" Uski science parhane wali Khala Nadia muskura kar bawarchi khane mein aayin aur pyar se bolin, \"Ayesha, tumhein badalon ke peeche jaane ki zaroorat nahi! Sooraj ki safed roshni mein yeh saaton rang roz chhupe hote hain!\" Dono ne mil kar sheeshe ka saaf pyala paani se bhara aur uske andar ek chota aaina tirchha kar ke rakh diya. Phir pyale ko dhoop wali khidki par rakha. Ayesha ne aaine ko halka sa ghumaya taake dhoop seedhi paani par pade. Achanak Ayesha khushi se chaunk uthi! Bawarchi khane ki safed chhat par saat roshan rang chamak rahe the: laal, narangi, peela, hara, neela, gehra neela aur jamni! Khala Nadia ne aasan lafzon mein bataya ke paani aur sheesha safed roshni ko saat rangon mein baant dete hain, bilkul barish ki boondon ki tarah! Ayesha ne khush ho kar apni qaus-e-qazah ki tasweer bana li.",
+          "moral": "Science humein rozmarra ki cheezon jaise dhoop aur paani mein chhupi khoobsurti samajhne mein madad deti hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": ["secret of rainbow science story", "light and water kids experiment", "children story app", "ages 6 to 10"],
+        "ur_rmu": ["قوس قزح کا راز کہانی", "سائنس اور قدرت کی کہانی", "qaus e qazah ka raaz kahani", "bachon ki science stories"]
+      }
+    },
+    {
+      "story_code": "CS-064",
+      "category_code": "C-011",
+      "story_number_in_category": 4,
+      "topic": "The Journey Inside the Human Body",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-064-EN",
+          "dir": "ltr",
+          "title": "Raza's Tiny Drop Adventure",
+          "story": "During a school health visit, eight-year-old Raza put on shiny magic learning goggles inside Doctor Sana's cozy clinic tent. Instantly, Raza imagined shrinking tiny like a sesame seed and riding safely inside a glowing clear bubble straight down a clean glass of water! First, the bubble slid down the smooth throat tunnel into a busy warm stomach, where gentle juices turned crunchy apples and bread into healthy fuel for running and playing! Next, riding through winding warm rivers of blood, Raza passed two soft pink sponge balloons rising and falling steadily. \"Those are the lungs bringing fresh oxygen air with every breath!\" Doctor Sana's cheerful voice explained through his magic ear button. Soon, Raza heard a strong, steady rhythm: thump-thump, thump-thump! Floating gently past the hardworking red heart, Raza watched it pump clean blood safely to fingers, toes, and the thinking brain upstairs! Finally, the clear bubble drifted gently upward, and Raza blinked back inside the sunny tent smiling widely. Placing one hand happily over his own steady beating heart, Raza thanked Doctor Sana and promised to eat healthy food and drink plenty of water every single day.",
+          "moral": "Learning how our body works helps us care for our health every day.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-064-UR",
+          "dir": "rtl",
+          "title": "رضا کا انسانی جسم کا سفر",
+          "story": "اسکول میں صحت کے میلے کے دوران آٹھ سالہ رضا نے ڈاکٹر ثنا کے خیمے میں جادوئی سیکھنے والی عینک پہنی۔ فوراً ہی رضا نے خود کو تل کے دانے جتنا چھوٹا تصور کیا جو صاف پانی کے گلاس میں ایک چمکتے بلبلے کے اندر بیٹھ کر سفر کر رہا تھا! پہلے بلبلہ گلے کی نالی سے ہوتا ہوا مصروف معدے میں پہنچا، جہاں کھایا ہوا سیب اور روٹی دوڑنے اور کھیلنے کے لیے طاقت بن رہے تھے! پھر خون کی گرم ندیوں میں تیرتے ہوئے رضا دو نرم گلابی پھیپھڑوں کے پاس سے گزرا جو آہستہ آہستہ اوپر نیچے ہو رہے تھے۔ ڈاکٹر ثنا کی خوشگوار آواز آئی، \"یہ پھیپھڑے ہر سانس کے ساتھ جسم میں تازہ ہوا لاتے ہیں!\" جلد ہی رضا نے مضبوط دھڑکن سنی: دھک دھک، دھک دھک! محنتی لال دل کے پاس سے گزرتے ہوئے اس نے دیکھا کہ دل صاف خون کو انگلیوں، پاؤں اور اوپر سوچنے والے دماغ تک پہنچا رہا ہے! آخر میں بلبلہ اوپر آیا اور رضا مسکراتے ہوئے خیمے میں واپس آ گیا۔ اپنے دھڑکتے دل پر ہاتھ رکھ کر رضا نے روز صحت مند کھانا اور خوب پانی پینے کا وعدہ کیا۔",
+          "moral": "اپنے جسم کے کام کو سمجھنے سے ہمیں اپنی صحت کا خیال رکھنے کی اہمیت پتا چلتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-064-RMU",
+          "dir": "ltr",
+          "title": "Raza Ka Insani Jism Ka Safar",
+          "story": "School mein sehat ke mele ke dauran aath saala Raza ne Doctor Sana ke kheme mein jadui seekhne wali ainak pehni. Fauran hi Raza ne khud ko til ke daane jitna chota tasawwur kiya jo saaf paani ke glass mein ek chamakte bulbule ke andar baith kar safar kar raha tha! Pehle bulbula gale ki naali se hota hua masroof maide mein pohancha, jahan khaya hua seb aur roti daudne aur khelne ke liye taqat ban rahe the! Phir khoon ki garam nadiyon mein tairte hue Raza do narm gulabi phephron ke paas se guzra jo aahista aahista upar neeche ho rahe the. Doctor Sana ki khushgawar aawaz aayi, \"Yeh phephre har saans ke sath jism mein taza hawa laate hain!\" Jald hi Raza ne mazboot dhadkan suni: dhak dhak, dhak dhak! Mehnati laal dil ke paas se guzarte hue usne dekha ke dil saaf khoon ko ungliyon, paon aur upar sochne wale dimagh tak pohancha raha hai! Aakhir mein bulbula upar aaya aur Raza muskurate hue kheme mein wapas aa gaya. Apne dhadakte dil par haath rakh kar Raza ne roz sehatmand khana aur khoob paani peene ka wada kiya.",
+          "moral": "Apne jism ke kaam ko samajhne se humein apni sehat ka khayal rakhne ki ahmiyat pata chalti hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": ["human body story for kids", "learn about heart and lungs tale", "kids science reading app", "ages 6 to 10"],
+        "ur_rmu": ["انسانی جسم کا سفر کہانی", "صحت اور سائنس کی کہانی", "insani jism ka safar kahani", "bachon ki maloomati stories"]
+      }
+    },
+    {
+      "story_code": "CS-065",
+      "category_code": "C-011",
+      "story_number_in_category": 5,
+      "topic": "The Girl Who Loved Stars",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-065-EN",
+          "dir": "ltr",
+          "title": "Maryam's Cardboard Star Tube",
+          "story": "Every clear night, ten-year-old Maryam climbed onto her flat rooftop with her father to count sparkling stars above their quiet town. Maryam dreamed of becoming a space explorer one day, yet she felt sad because bright city streetlights made faint stars hard to see! One Saturday, Maryam noticed a round empty cardboard paper-towel tube sitting beside her study desk and thought of a smart science craft. Using black chart paper, glue, and a safe blunt wooden toothpick, Maryam covered one end of the cardboard tube with dark paper and poked tiny pinholes shaped like famous star patterns! Then she built a tall dark shade funnel from rolled black paper around the open end of a magnifying glass to block stray streetlamp glow! That evening, Maryam aimed her simple homemade sky tube toward the eastern sky. Peeking calmly through the shaded glass, Maryam gasped happily! Blocking the bright street glare let her eyes adjust to darkness, revealing dozens of tiny twinkling stars she had never spotted before! Proudly, Maryam sketched the shimmering stars inside her sky diary, knowing big dreams always start with curious small steps.",
+          "moral": "Big dreams begin with curious minds and creative small steps.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-065-UR",
+          "dir": "rtl",
+          "title": "مریم کی گتے والی دوربین",
+          "story": "ہر صاف رات کو دس سالہ مریم اپنے ابو کے ساتھ چھت پر جا کر آسمان کے چمکتے ستارے گنتی تھی۔ مریم کا خواب تھا کہ وہ بڑی ہو کر خلا کا سفر کرے، مگر گلی کی تیز بتیوں کی وجہ سے ہلکے ستارے نظر نہیں آتے تھے۔ ایک ہفتے کو مریم نے اپنی میز کے پاس گتے کی ایک خالی گول نالی دیکھی اور اسے ایک دلچسپ خیال آیا۔ مریم نے کالے کاغذ، گوند اور چھوٹی لکڑی کی تیلی سے گتے کے ایک سرے پر تاروں کی شکل کے باریک سوراخ بنا کر چمکتے ستاروں کا نمونہ بنایا! پھر اس نے گلی کی روشنی روکنے کے لیے بڑے شیشے کے گرد کالا کاغذ لپیٹ کر گھر میں ایک سادہ دوربین تیار کر لی! اس شام مریم نے اپنی بنائی ہوئی دوربین مشرقی آسمان کی طرف رکھی۔ کالے کاغذ کی آڑ سے دیکھنے پر مریم خوشی سے حیران رہ گئی! باہر کی تیز روشنی رکنے سے اس کی آنکھیں اندھیرے کی عادی ہو گئیں اور اسے درجنوں ننھے ستارے چمکتے نظر آئے جو پہلے کبھی نہیں دکھے تھے! مریم نے خوشی سے وہ ستارے اپنی ڈائری میں بنائے اور جان لیا کہ بڑے خواب چھوٹے قدموں سے شروع ہوتے ہیں۔",
+          "moral": "بڑے خواب ہمیشہ تجسس، محنت اور چھوٹے قدموں سے شروع ہوتے ہیں۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-065-RMU",
+          "dir": "ltr",
+          "title": "Maryam Ki Gatte Wali Doorbeen",
+          "story": "Har saaf raat ko das saala Maryam apne Abbu ke sath chhat par ja kar aasman ke chamakte sitare ginti thi. Maryam ka khwab tha ke woh badi ho kar khala ka safar kare, magar gali ki tez battiyon ki wajah se halke sitare nazar nahi aate the. Ek hafte ko Maryam ne apni mez ke paas gatte ki ek khali gol naali dekhi aur use ek dilchasp khayal aaya. Maryam ne kaale kaghaz, gond aur choti lakri ki teeli se gatte ke ek sire par taron ki shakal ke bareek surakh bana kar chamakte sitaron ka namoona banaya! Phir usne gali ki roshni rokne ke liye bade sheeshe ke gird kaala kaghaz lapet kar ghar mein ek sada doorbeen tayar kar li! Us shaam Maryam ne apni banayi hui doorbeen mashriqi aasman ki taraf rakhi. Kaale kaghaz ki aad se dekhne par Maryam khushi se hairan reh gayi! Bahar ki tez roshni rukne se uski aankhein andhere ki aadi ho gayin aur use darjanon nanhe sitare chamakte nazar aaye jo pehle kabhi nahi dikhe the! Maryam ne khushi se woh sitare apni diary mein banaye aur jaan liya ke bade khwab chote qadmon se shuru hote hain.",
+          "moral": "Bade khwab hamesha tajassus, mehnat aur chote qadmon se shuru hote hain.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": ["girl who loved stars story", "astronomy kids story", "DIY science craft story app", "ages 6 to 10"],
+        "ur_rmu": ["ستاروں سے محبت کرنے والی بچی کہانی", "خلا اور ستاروں کی کہانی", "sitaron se mohabbat karne wali bachi kahani", "bachon ki science kahaniyan"]
+      }
+    }
+  ]
+}

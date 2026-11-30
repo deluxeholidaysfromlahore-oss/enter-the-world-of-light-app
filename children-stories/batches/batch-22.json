@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-22",
+  "category_code": "C-020",
+  "story_codes": [
+    "CS-106",
+    "CS-107",
+    "CS-108",
+    "CS-109",
+    "CS-110"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-106",
+      "category_code": "C-020",
+      "story_number_in_category": 1,
+      "topic": "The Little Cricketer's Big Match",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-106-EN",
+          "dir": "ltr",
+          "title": "Adeel's Last-Ball Sweep",
+          "story": "Nine-year-old Adeel was the shortest player on his neighborhood cricket team, the Green Stars. Because of his small height, older teammates always sent Adeel far out near the boundary wall and teased him gently, calling him \"Tiny Batsman.\" Still, Adeel practiced hitting soft tape-balls cleanly against his courtyard wall every evening after homework. On Saturday arrived the big Inter-Street Tournament Final against the tall, fast-bowling Red Lions! With one last over left, Green Stars needed ten runs to win, and Adeel walked nervously onto the pitch beside senior captain Salman. Laughing softly, the tall Red Lions bowler tossed a fast bouncing ball. Instead of swinging wildly for a risky six like bigger batters, calm Adeel watched the ball closely, tapped it gently into an empty gap near the leg side, and sprinted fast for two smart runs! On the next four balls, Adeel kept his eyes steady, placed neat ground shots away from fielders, and ran brisk singles with Salman. With one ball left and four needed, Adeel stepped forward confidently and swept the ball cleanly past the garden rope! Everyone cheered loudly, lifting smiling Adeel onto their shoulders.",
+          "moral": "Daily practice and calm focus matter far more than size.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-106-UR",
+          "dir": "rtl",
+          "title": "عدیل کا آخری گیند والا چوکا",
+          "story": "نو سالہ عدیل اپنے محلے کی کرکٹ ٹیم \"گرین اسٹارز\" کا سب سے چھوٹا کھلاڑی تھا۔ چھوٹے قد کی وجہ سے بڑے ساتھی عدیل کو ہمیشہ باؤنڈری والی دیوار کے پاس کھڑا کرتے اور پیار سے اسے \"ننھا بلے باز\" کہہ کر چھیڑتے۔ پھر بھی عدیل روز پڑھائی کے بعد صحن کی دیوار کے سامنے نرم گیند سے کھیلنے کی مشق کرتا۔ ہفتے کو لمبے قد والے تیز گیند بازوں کی ٹیم \"ریڈ لائنز\" کے خلاف بڑا فائنل میچ آ گیا! آخری اوور میں جیتنے کے لیے دس رنز باقی تھے اور عدیل کپتان سلمان کے ساتھ پچ پر آیا۔ مخالف گیند باز نے مسکرا کر تیز اچھلتی گیند پھینکی۔ بڑے کھلاڑیوں کی طرح اندھا دھند چھکا مارنے کی کوشش کرنے کے بجائے عدیل نے گیند کو غور سے دیکھا، خالی جگہ کی طرف آرام سے کھیلا اور دوڑ کر دو رنز بنا لیے! اگلی چار گیندوں پر عدیل نے دھیان سے زمین کے ساتھ شاٹس کھیلے اور سلمان کے ساتھ تیزی سے رنز دوڑتے رہے۔ آخری گیند پر چار رنز چاہیے تھے، اور عدیل نے ہمت سے گیند کو باغ کی رسی سے پار چوکے کے لیے بھیج دیا! سب نے خوشی سے تالیاں بجا کر عدیل کو کندھوں پر اٹھا لیا۔",
+          "moral": "قد چھوٹا ہونے سے فرق نہیں پڑتا؛ روزانہ مشق اور حوصلے سے بڑی جیت ملتی ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-106-RMU",
+          "dir": "ltr",
+          "title": "Adeel Ka Aakhri Gend Wala Chauka",
+          "story": "Nau saala Adeel apne mohalle ki cricket team \"Green Stars\" ka sab se chota khiladi tha. Chote qad ki wajah se bade sathi Adeel ko hamesha boundary wali deewar ke paas khada karte aur pyar se use \"Nanha Balle-baaz\" keh kar chhedte. Phir bhi Adeel roz parhai ke baad sehan ki deewar ke saamne narm gend se khelne ki mashq karta. Hafte ko lambe qad wale tez gend-baazon ki team \"Red Lions\" ke khilaf bada final match aa gaya! Aakhri over mein jeetne ke liye das runs baqi the aur Adeel kaptan Salman ke sath pitch par aaya. Mukhalif gend-baaz ne muskura kar tez uchhalti gend phenki. Bade khiladiyon ki tarah andha-dhund chhakka maarne ki koshish karne ke bajaye Adeel ne gend ko ghaur se dekha, khali jagah ki taraf aaram se khela aur daud kar do runs bana liye! Agli chaar gendon par Adeel ne dhyan se zameen ke sath shots khele aur Salman ke sath tezi se runs daudte rahe. Aakhri gend par chaar runs chahiye the, aur Adeel ne himmat se gend ko bagh ki rassi se paar chauke ke liye bhej diya! Sab ne khushi se taliyan baja kar Adeel ko kandhon par utha liya.",
+          "moral": "Qad chota hone se farq nahi padta; rozana mashq aur hausle se badi jeet milti hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little cricketer big match story",
+          "cricket kids moral story",
+          "sports stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھے کرکٹر کا بڑا میچ کہانی",
+          "محنت اور حوصلے کی کہانی",
+          "nanhe cricketer ka bada match kahani",
+          "bachon ki cricket stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-107",
+      "category_code": "C-020",
+      "story_number_in_category": 2,
+      "topic": "The Football Team's First Victory",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-107-EN",
+          "dir": "ltr",
+          "title": "Five Circles on the Chalkboard",
+          "story": "For six straight weeks, the Blue Falcons school football team lost every single match! Each player, striker Yasir, midfielder Kamran, wing runner Hamza, defender Bilal, and goalkeeper Sami, tried hard, yet they played like five separate islands. Yasir loved dribbling alone until defenders took the ball, while Hamza kicked wild shots from far away without passing! Before Sunday's game against the strong River Tigers, Coach Farooq smiled calmly and drew five connected circles on a chalkboard. \"One player gets tired quickly,\" Coach Farooq explained gently, \"yet crisp passes let the whole team fly faster than anyone!\" Listening closely, the Blue Falcons promised to pass and cheer together. During the tense second half with the score tied one to one, two tall River Tigers defenders trapped Yasir near the corner line. Instead of forcing a hopeless kick, Yasir spotted open Kamran and tapped a clean pass backward! Immediately, Kamran passed smoothly across to Hamza, who sent a gentle ball straight to Bilal waiting near the goal! Kick! Whoosh! Goal! When the final whistle blew, the Blue Falcons cheered joyfully, celebrating their very first victory built on real teamwork.",
+          "moral": "Teamwork and passing to each other turn separate players into winners.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-107-UR",
+          "dir": "rtl",
+          "title": "فٹ بال ٹیم کی پہلی جیت",
+          "story": "مسلسل چھ ہفتوں تک اسکول کی فٹ بال ٹیم \"بلو فیلکنز\" ہر میچ ہار گئی! ہر کھلاڑی، یاسر، کامران، حمزہ، بلال اور گول کیپر سمیع، محنت تو کرتا تھا، مگر پانچوں الگ الگ کھیلتے تھے۔ یاسر اکیلے گیند لے کر دوڑتا رہتا یہاں تک کہ مخالف کھلاڑی گیند چھین لیتے، جبکہ حمزہ پاس دیے بغیر دور سے غلط کک مارتا! اتوار کو مضبوط ٹیم \"ریور ٹائیگرز\" کے خلاف میچ سے پہلے استاد فاروق نے مسکرا کر تختے پر پانچ جڑے ہوئے دائرے بنائے۔ انہوں نے پیار سے سمجھایا، \"ایک کھلاڑی جلدی تھک جاتا ہے، مگر صحیح پاس دینے سے پوری ٹیم تیز ہو جاتی ہے!\" سب نے مل کر پاس دینے کا وعدہ کیا۔ میچ کے دوسرے حصے میں اسکور ایک ایک سے برابر تھا جب دو مخالف کھلاڑیوں نے کونے کے پاس یاسر کو گھیر لیا۔ غلط کک مارنے کے بجائے یاسر نے خالی کھڑے کامران کو صاف پاس دیا! فوراً کامران نے حمزہ کو اور حمزہ نے گول کے سامنے کھڑے بلال کو گیند دی! کک! گول! آخری سیٹی بجنے پر پوری ٹیم نے مل کر جیتنے کی خوشی منائی۔ انہیں سمجھ آ گیا کہ مل جل کر کھیلنے سے ہی پہلی جیت ممکن ہوئی۔",
+          "moral": "مل جل کر کھیلنے اور ایک دوسرے کا ساتھ دینے سے پوری ٹیم کامیاب ہوتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-107-RMU",
+          "dir": "ltr",
+          "title": "Football Team Ki Pehli Jeet",
+          "story": "Musalsal chhe hafton tak school ki football team \"Blue Falcons\" har match haar gayi! Har khiladi, Yasir, Kamran, Hamza, Bilal aur goal-keeper Sami, mehnat toh karta tha, magar panchon alag alag khelte the. Yasir akele gend le kar daudta rehta yahan tak ke mukhalif khiladi gend chheen lete, jabke Hamza pass diye baghair door se ghalat kick maarta! Itwar ko mazboot team \"River Tigers\" ke khilaf match se pehle Ustad Farooq ne muskura kar takhte par paanch jude hue daire banaye. Unhon ne pyar se samjhaya, \"Ek khiladi jaldi thak jata hai, magar sahi pass dene se poori team tez ho jaati hai!\" Sab ne mil kar pass dene ka wada kiya. Match ke doosre hisse mein score ek ek se barabar tha jab do mukhalif khiladiyon ne kone ke paas Yasir ko gher liya. Ghalat kick maarne ke bajaye Yasir ne khali khade Kamran ko saaf pass diya! Fauran Kamran ne Hamza ko aur Hamza ne goal ke saamne khade Bilal ko gend di! Kick! Goal! Aakhri seeti bajne par poori team ne mil kar jeetne ki khushi manayi. Unhein samajh aa gaya ke mil jul kar khelne se hi pehli jeet mumkin hui.",
+          "moral": "Mil jul kar khelne aur ek doosre ka sath dene se poori team kamyab hoti hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "football team first victory story",
+          "teamwork sports story for kids",
+          "kids football app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "فٹ بال ٹیم کی پہلی جیت کہانی",
+          "ٹیم ورک اور اتحاد",
+          "football team ki pehli jeet kahani",
+          "bachon ki sports stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-108",
+      "category_code": "C-020",
+      "story_number_in_category": 3,
+      "topic": "The Girl Who Learned to Skate",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-108-EN",
+          "dir": "ltr",
+          "title": "Sana's Pink Four-Wheel Skates",
+          "story": "Eight-year-old Sana was overjoyed when her father gifted her shiny pink four-wheel roller skates! Expecting to glide gracefully like a swan right away, Sana strapped on her helmet, knee pads, and wrist guards, then stood on the smooth park path. The moment she pushed off, whoops! Her wheels rolled too fast, and she landed thump onto the soft green grass beside the path! Standing back up bravely, Sana wobbled forward twice more and tumbled right onto her padded knees again. Feeling embarrassed, Sana unbuckled her pink skates and sighed, \"I can never learn this! Skating is too hard!\" Sitting beside her gently, elder cousin Maham smiled warmly and said, \"Nobody rolls smoothly on day one, Sana! Keep your knees slightly bent, spread your arms out for balance, and practice slowly for ten minutes every day.\" Taking a deep breath, patient Sana stood up again. Every evening after school, she practiced balancing calmly on grass first, then took tiny steady glides between two painted chalk lines. Two weeks later, cheering loudly, Sana skated smoothly all around the sunny fountain circle without falling once! Her cousin Maham clapped proudly from the bench.",
+          "moral": "Patience and steady daily practice help you master new skills.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-108-UR",
+          "dir": "rtl",
+          "title": "ثنا کے گلابی اسکیٹ",
+          "story": "آٹھ سالہ ثنا بہت خوش ہوئی جب ابو نے اسے چمکتے گلابی چار پہیوں والے اسکیٹ تحفے میں دیے! پہلے ہی دن آرام سے پھسلنے کی امید لے کر ثنا نے ہیلمٹ، گھٹنوں اور ہاتھوں کے حفاظتی پیڈ پہنے اور باغ کے صاف راستے پر کھڑی ہو گئی۔ جیسے ہی اس نے پاؤں بڑھایا، پہیے تیز دوڑ گئے اور وہ دھم سے نرم ہری گھاس پر جا گری! ہمت کر کے وہ دو بار اور کھڑی ہوئی، مگر پھر گھٹنوں کے بل گر گئی۔ شرمندہ ہو کر ثنا نے گلابی اسکیٹ اتار دیے اور بولی، \"مجھ سے یہ نہیں ہوگا! اسکیٹنگ بہت مشکل ہے!\" اس کی بڑی چچازاد بہن ماہم پیار سے پاس بیٹھی اور مسکرا کر بولی، \"ثنا، پہلے دن کوئی ماہر نہیں بنتا! گھٹنے تھوڑے موڑ کر رکھو، توازن کے لیے بازو پھیلاؤ اور روز دس منٹ آہستہ مشق کرو۔\" ثنا نے گہرا سانس لے کر دوبارہ کوشش کی۔ ہر شام وہ پہلے گھاس پر کھڑے رہنے اور پھر چاک کی دو لکیروں کے بیچ آہستہ چلنے کی مشق کرتی رہی۔ دو ہفتوں بعد ثنا بغیر گرے پورے فوارے کے گرد خوشی سے اسکیٹنگ کر رہی تھی، اور ماہم نے فخر سے تالیاں بجائیں!",
+          "moral": "صبر اور روزانہ کی لگاتار مشق سے کوئی بھی مشکل ہنر سیکھا جا سکتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-108-RMU",
+          "dir": "ltr",
+          "title": "Sana Ke Gulabi Skate",
+          "story": "Aath saala Sana bohot khush hui jab Abbu ne use chamakte gulabi chaar pahiyon wale skate tohfe mein diye! Pehle hi din aaram se phisalne ki umeed le kar Sana ne helmet, ghutnon aur haathon ke hifazati pad pehne aur bagh ke saaf raste par khadi ho gayi. Jaise hi usne paon badhaya, pahiye tez daud gaye aur woh dham se narm hari ghaas par ja giri! Himmat kar ke woh do baar aur khadi hui, magar phir ghutnon ke bal gir gayi. Sharminda ho kar Sana ne gulabi skate utaar diye aur boli, \"Mujh se yeh nahi hoga! Skating bohot mushkil hai!\" Uski badi chachazad behan Maham pyar se paas baithi aur muskura kar boli, \"Sana, pehle din koi mahir nahi banta! Ghutne thode mod kar rakho, tawazun ke liye bazu phailao aur roz das minute aahista mashq karo.\" Sana ne gehra saans le kar dobara koshish ki. Har shaam woh pehle ghaas par khade rehne aur phir chalk ki do lakeeron ke beech aahista chalne ki mashq karti rahi. Do hafton baad Sana baghair gire poore faware ke gird khushi se skating kar rahi thi, aur Maham ne fakhar se taliyan bajayin!",
+          "moral": "Sabar aur rozana ki lagatar mashq se koi bhi mushkil hunar seekha ja sakta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "girl who learned to skate story",
+          "practice and patience kids tale",
+          "sports app for kids",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اسکیٹنگ سیکھنے والی بچی کہانی",
+          "صبر اور مشق کی کہانی",
+          "skating seekhne wali bachi kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-109",
+      "category_code": "C-020",
+      "story_number_in_category": 4,
+      "topic": "The Chessboard Mystery",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-109-EN",
+          "dir": "ltr",
+          "title": "Grandpa Rashid's Two-Move Riddle",
+          "story": "Ten-year-old Zain loved visiting Grandpa Rashid's Friday afternoon School Chess Club. Inside a carved walnut box sat Grandpa's prized wooden chess set, until one Friday Zain opened the box and gasped! One white wooden horse piece and one black castle tower were completely missing! Resting cleanly inside the empty space lay a folded yellow clue card: \"Think two moves ahead! First, look where the brown pony waits outside the garden gate. Next, check beside the tall brick tower guarding the cool clay water pitcher!\" Scratching his head excitedly, Zain invited his calm teammate Tariq to plan step by step like real chess players! First, they walked smoothly out to the front gate where Uncle Karim's gentle brown pony rested beside a shady wooden bench. Peeking carefully under the bench, Tariq cheered holding up the missing white wooden horse! Next, planning their second move calmly, they hurried toward the tall brick clocktower beside the school water stand, where cool clay pitchers sat neatly in shade. Right atop a clean green leaf sat the black wooden castle piece! Returning both pieces before the bell rang, Grandpa Rashid smiled proudly at their clever planning.",
+          "moral": "Thinking ahead and planning step by step solves tricky puzzles easily.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-109-UR",
+          "dir": "rtl",
+          "title": "شطرنج کے بورڈ کا راز",
+          "story": "دس سالہ زین کو جمعہ کی دوپہر اسکول میں دادا رشید کے شطرنج کلب جانا بہت اچھا لگتا تھا۔ اخروٹ کی لکڑی کے خوبصورت ڈبے میں دادا جان کی پیاری شطرنج رکھی رہتی تھی، مگر ایک جمعہ کو زین نے ڈبہ کھولا تو حیران رہ گیا! لکڑی کا ایک سفید گھوڑا اور ایک کالا قلعہ والا مہرہ غائب تھا! خالی جگہ میں ایک پیلے رنگ کا تہہ کیا ہوا پرچہ رکھا تھا: \"دو چالیں آگے سوچو! پہلے وہاں دیکھو جہاں باغ کے دروازے کے باہر بھورا ٹٹو انتظار کرتا ہے۔ پھر اینٹوں کے اس اونچے مینار کے پاس دیکھو جو ٹھنڈے مٹی کے گھڑے کی رکھوالی کرتا ہے!\" زین نے اپنے ساتھی طارق کو بلایا اور دونوں نے شطرنج کے کھلاڑیوں کی طرح سوچ کر منصوبہ بنایا! پہلے وہ سامنے والے دروازے پر گئے جہاں کریم چچا کا بھورا ٹٹو لکڑی کی بینچ کے پاس کھڑا تھا۔ بینچ کے نیچے دیکھنے پر طارق کو سفید لکڑی کا گھوڑا مل گیا! پھر وہ پانی پینے والی جگہ پر اونچے گھڑی والے مینار کے پاس دوڑے، جہاں ٹھنڈے مٹی کے گھڑوں کے پاس ہرے پتے پر کالا قلعہ والا مہرہ رکھا تھا! گھنٹی بجنے سے پہلے دونوں مہرے واپس لا کر انہوں نے دادا رشید کا دل جیت لیا۔",
+          "moral": "آگے کا سوچنے اور قدم بہ قدم منصوبہ بنانے سے ہر الجھی پہیلی حل ہو جاتی ہے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-109-RMU",
+          "dir": "ltr",
+          "title": "Shatranj Ke Board Ka Raaz",
+          "story": "Das saala Zain ko Jummah ki dopehar school mein Dada Rashid ke shatranj club jaana bohot acha lagta tha. Akhrot ki lakri ke khoobsurat dabbe mein Dada Jaan ki pyari shatranj rakhi rehti thi, magar ek Jummah ko Zain ne dabba khola toh hairan reh gaya! Lakri ka ek safed ghoda aur ek kaala qila wala mohra ghayab tha! Khali jagah mein ek peele rang ka teh kiya hua parcha rakha tha: \"Do chaalein aage socho! Pehle wahan dekho jahan bagh ke darwaze ke bahar bhoora tattu intezar karta hai. Phir eenton ke us oonche meenar ke paas dekho jo thande mitti ke ghade ki rakhwali karta hai!\" Zain ne apne sathi Tariq ko bulaya aur dono ne shatranj ke khiladiyon ki tarah soch kar mansooba banaya! Pehle woh saamne wale darwaze par gaye jahan Kareem Chacha ka bhoora tattu lakri ki bench ke paas khada tha. Bench ke neeche dekhne par Tariq ko safed lakri ka ghoda mil gaya! Phir woh paani peene wali jagah par oonche ghadi wale meenar ke paas daude, jahan thande mitti ke ghadon ke paas hare patte par kaala qila wala mohra rakha tha! Ghanti bajne se pehle dono mohre wapas la kar unhon ne Dada Rashid ka dil jeet liya.",
+          "moral": "Aage ka sochne aur qadam ba qadam mansooba banane se har uljhi paheli hal ho jaati hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "chessboard mystery story for kids",
+          "thinking and planning game tale",
+          "kids mystery app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شطرنج کے بورڈ کا راز کہانی",
+          "سوچنے اور منصوبہ بندی کی کہانی",
+          "shatranj ke board ka raaz kahani",
+          "bachon ki dimaghi kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-110",
+      "category_code": "C-020",
+      "story_number_in_category": 5,
+      "topic": "The Race Where Everyone Was a Winner",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-110-EN",
+          "dir": "ltr",
+          "title": "Five Friends Across the White Tape",
+          "story": "On sunny School Sports Day, speedy nine-year-old Imran lined up eagerly for the big grass running race beside his classmates Danish, Nadir, Raza, and little Bilal. For two whole months, Imran had practiced running every morning hoping to win the shiny blue winner's ribbon! When Sir Tariq blew the brass whistle loudly, Imran sprinted straight ahead like the wind, with Danish and Nadir racing close behind! Halfway down the sunny track, poor Bilal stepped on his loose shoelace and tumbled down onto the grass, scraping his knee! Watching out of the corner of his eye, Imran saw Bilal sitting up with tears in his eyes while the white finish ribbon waited just twenty steps ahead! Imran paused! Winning alone suddenly felt empty while his friend sat hurt behind him. Turning calmly around, Imran ran back and held out a warm helping hand. Seeing Imran stop, Danish, Nadir, and Raza turned right back too! Helping Bilal brush off the grass gently, all five friends linked arms and jogged slowly across the finish line together smiling widely! Cheering loudly, Sir Tariq happily pinned shiny Good Sportsmanship badges onto every boy's shirt.",
+          "moral": "True sportsmanship cares more about helping friends than winning alone.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-110-UR",
+          "dir": "rtl",
+          "title": "وہ دوڑ جہاں سب جیت گئے",
+          "story": "اسکول کے کھیلوں کے دھوپ بھرے دن نو سالہ تیز دوڑنے والا عمران اپنے ہم جماعتوں دانش، نادر، رضا اور ننھے بلال کے ساتھ دوڑ کی قطار میں کھڑا تھا۔ دو مہینے سے عمران روز صبح جیت کا نیلا ربن پانے کے لیے دوڑنے کی مشق کر رہا تھا! جب استاد طارق نے سیٹی بجائی تو عمران ہوا کی طرح آگے نکل گیا، اور دانش اور نادر بھی اس کے پیچھے دوڑے! آدھے راستے میں بیچارے بلال کا پاؤں کھلے تسمے پر پڑا اور وہ گھاس پر گر کر گھٹنے سے زخمی ہو گیا! پیچھے مڑ کر دیکھنے پر عمران نے بلال کو آنسو بھری آنکھوں کے ساتھ بیٹھے دیکھا، جبکہ جیت کا سفید فیتہ صرف بیس قدم آگے تھا! عمران رک گیا! دوست کو تکلیف میں چھوڑ کر اکیلے جیتنا اسے بالکل اچھا نہ لگا۔ عمران واپس دوڑا اور پیار سے مدد کا ہاتھ بڑھایا۔ عمران کو رکتا دیکھ کر دانش، نادر اور رضا بھی فوراً واپس آ گئے! پانچوں دوستوں نے بلال کو سہارا دیا، ایک دوسرے کا ہاتھ تھاما اور مسکراتے ہوئے ایک ساتھ جیت کی لکیر پار کی! استاد طارق نے خوش ہو کر پانچوں کو اچھے کھلاڑی ہونے کے چمکتے بیج دیے۔",
+          "moral": "کھیل کا اصل جذبہ اکیلے جیتنے سے زیادہ دوستوں کا ساتھ دینے اور مدد کرنے میں ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-110-RMU",
+          "dir": "ltr",
+          "title": "Woh Daud Jahan Sab Jeet Gaye",
+          "story": "School ke khelon ke dhoop bhare din nau saala tez daudne wala Imran apne hum-jamaaton Danish, Nadir, Raza aur nanhe Bilal ke sath daud ki qatar mein khada tha. Do mahine se Imran roz subah jeet ka neela ribbon paane ke liye daudne ki mashq kar raha tha! Jab Ustad Tariq ne seeti bajayi toh Imran hawa ki tarah aage nikal gaya, aur Danish aur Nadir bhi uske peeche daude! Aadhe raste mein bechaare Bilal ka paon khule tasme par pada aur woh ghaas par gir kar ghutne se zakhmi ho gaya! Peeche mud kar dekhne par Imran ne Bilal ko aansoo bhari aankhon ke sath baithe dekha, jabke jeet ka safed feeta sirf bees qadam aage tha! Imran ruk gaya! Dost ko takleef mein chhod kar akele jeetna use bilkul acha na laga. Imran wapas dauda aur pyar se madad ka haath badhaya. Imran ko rukta dekh kar Danish, Nadir aur Raza bhi fauran wapas aa gaye! Panchon doston ne Bilal ko sahara diya, ek doosre ka haath thaama aur muskurate hue ek sath jeet ki lakeer paar ki! Ustad Tariq ne khush ho kar panchon ko ache khiladi hone ke chamakte badge diye.",
+          "moral": "Khel ka asal jazba akele jeetne se zyada doston ka sath dene aur madad karne mein hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "race where everyone won story",
+          "good sportsmanship kids tale",
+          "school sports app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "وہ دوڑ جہاں سب جیت گئے کہانی",
+          "اسپورٹس مین شپ کی کہانی",
+          "woh daud jahan sab jeet gaye kahani",
+          "bachon ki dosti ki kahaniyan"
+        ]
+      }
+    }
+  ]
+}

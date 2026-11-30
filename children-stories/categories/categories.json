@@ -1,39 +1,573 @@
 {
-  "total_categories": 33,
-  "total_stories": 191,
+  "total_categories": 63,
+  "total_stories": 401,
   "categories": [
-    { "category_code": "C-001", "category_order": 1,  "category_name_en": "Moral Stories", "category_name_ur": "سبق آموز کہانیاں", "category_name_rmu": "Sabaq Aamoz Kahaniyan", "expected_story_count": 10, "story_code_range": "CS-001..CS-010" },
-    { "category_code": "C-002", "category_order": 2,  "category_name_en": "Animal Stories", "category_name_ur": "جنگل اور جانوروں کی کہانیاں", "category_name_rmu": "Jungle Aur Janwaron Ki Kahaniyan", "expected_story_count": 10, "story_code_range": "CS-011..CS-020" },
-    { "category_code": "C-003", "category_order": 3,  "category_name_en": "Bedtime Stories", "category_name_ur": "سونے کے وقت کی پیاری کہانیاں", "category_name_rmu": "Sone Ke Waqt Ki Pyari Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-021..CS-025" },
-    { "category_code": "C-004", "category_order": 4,  "category_name_en": "Clever & Funny Stories", "category_name_ur": "سمجھداری اور مزاحیہ کہانیاں", "category_name_rmu": "Samajhdari Aur Mazahiya Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-026..CS-030" },
-    { "category_code": "C-005", "category_order": 5,  "category_name_en": "Good Habits & Manners", "category_name_ur": "اچھی عادات اور ادب", "category_name_rmu": "Achi Aadaat Aur Adab", "expected_story_count": 5, "story_code_range": "CS-031..CS-035" },
-    { "category_code": "C-006", "category_order": 6,  "category_name_en": "Adventure & Nature Stories", "category_name_ur": "ایڈونچر اور قدرت", "category_name_rmu": "Adventure Aur Qudrat", "expected_story_count": 5, "story_code_range": "CS-036..CS-040" },
-    { "category_code": "C-007", "category_order": 7,  "category_name_en": "School Life Stories", "category_name_ur": "اسکول کی کہانیاں", "category_name_rmu": "School Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-041..CS-045" },
-    { "category_code": "C-008", "category_order": 8,  "category_name_en": "Islamic & Spiritual Stories", "category_name_ur": "اسلامی اور دینی کہانیاں", "category_name_rmu": "Islami Aur Deeni Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-046..CS-050" },
-    { "category_code": "C-009", "category_order": 9,  "category_name_en": "Family & Emotional Stories", "category_name_ur": "گھر اور جذبات کی کہانیاں", "category_name_rmu": "Ghar Aur Jazbaat Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-051..CS-055" },
-    { "category_code": "C-010", "category_order": 10, "category_name_en": "Mystery & Adventure Stories", "category_name_ur": "راز اور مزے دار ایڈونچر", "category_name_rmu": "Raaz Aur Mazedaar Adventures", "expected_story_count": 5, "story_code_range": "CS-056..CS-060" },
-    { "category_code": "C-011", "category_order": 11, "category_name_en": "Science & Discovery Stories", "category_name_ur": "سائنس اور دریافت کی کہانیاں", "category_name_rmu": "Science Aur Daryaft Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-061..CS-065" },
-    { "category_code": "C-012", "category_order": 12, "category_name_en": "Pakistan & Cultural Stories", "category_name_ur": "پاکستانی اور ثقافتی کہانیاں", "category_name_rmu": "Pakistani Aur Saqafati Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-066..CS-070" },
-    { "category_code": "C-013", "category_order": 13, "category_name_en": "Fairy Tales & Princess Stories", "category_name_ur": "پریوں اور شہزادیوں کی کہانیاں", "category_name_rmu": "Pariyon Aur Shehzadiyon Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-071..CS-075" },
-    { "category_code": "C-014", "category_order": 14, "category_name_en": "Magical Creatures & Fantasy", "category_name_ur": "جادوئی مخلوق کی کہانیاں", "category_name_rmu": "Jadui Makhlooq Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-076..CS-080" },
-    { "category_code": "C-015", "category_order": 15, "category_name_en": "Sea & Ocean Adventures", "category_name_ur": "سمندر کی دنیا", "category_name_rmu": "Samandar Ki Duniya", "expected_story_count": 5, "story_code_range": "CS-081..CS-085" },
-    { "category_code": "C-016", "category_order": 16, "category_name_en": "Pirates & Treasure Adventures", "category_name_ur": "سمندری مہمات اور خزانے کی کہانیاں", "category_name_rmu": "Samandari Muhimaat Aur Khazane Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-086..CS-090" },
-    { "category_code": "C-017", "category_order": 17, "category_name_en": "Dinosaur Stories", "category_name_ur": "ڈائنوسار کی دنیا", "category_name_rmu": "Dinosaur Ki Duniya", "expected_story_count": 5, "story_code_range": "CS-091..CS-095" },
-    { "category_code": "C-018", "category_order": 18, "category_name_en": "Toys & Talking Objects", "category_name_ur": "کھلونے اور بولنے والی چیزوں کی کہانیاں", "category_name_rmu": "Khilone Aur Bolne Wali Cheezon Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-096..CS-100" },
-    { "category_code": "C-019", "category_order": 19, "category_name_en": "Cars, Trains & Machines", "category_name_ur": "گاڑیوں اور مشینوں کی کہانیاں", "category_name_rmu": "Gariyon Aur Mashinon Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-101..CS-105" },
-    { "category_code": "C-020", "category_order": 20, "category_name_en": "Sports & Games Stories", "category_name_ur": "کھیل اور کھلاڑیوں کی کہانیاں", "category_name_rmu": "Khel Aur Khiladiyon Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-106..CS-110" },
-    { "category_code": "C-021", "category_order": 21, "category_name_en": "Feelings, Confidence & Emotions", "category_name_ur": "جذبات اور خود اعتمادی", "category_name_rmu": "Jazbaat Aur Khud Aitmadi", "expected_story_count": 5, "story_code_range": "CS-111..CS-115" },
-    { "category_code": "C-022", "category_order": 22, "category_name_en": "Festivals & Seasons", "category_name_ur": "تہوار اور موسموں کی کہانیاں", "category_name_rmu": "Tehwar Aur Mausamon Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-116..CS-120" },
-    { "category_code": "C-023", "category_order": 23, "category_name_en": "World Folktales & Legends", "category_name_ur": "دنیا بھر کے مشہور قصے", "category_name_rmu": "Duniya Bhar Ke Mashhoor Qisse", "expected_story_count": 5, "story_code_range": "CS-121..CS-125" },
-    { "category_code": "C-024", "category_order": 24, "category_name_en": "Jobs & Community Helpers", "category_name_ur": "مختلف پیشوں کی کہانیاں", "category_name_rmu": "Mukhtalif Peshon Ki Kahaniyan", "expected_story_count": 5, "story_code_range": "CS-126..CS-130" },
-    { "category_code": "C-025", "category_order": 25, "category_name_en": "Travel & Exploration", "category_name_ur": "دنیا کی سیر اور دریافت", "category_name_rmu": "Duniya Ki Sair Aur Daryaft", "expected_story_count": 5, "story_code_range": "CS-131..CS-135" },
-    { "category_code": "C-026", "category_order": 26, "category_name_en": "Superhero Stories", "category_name_ur": "سپر ہیروز کی کہانیاں", "category_name_rmu": "Superheroes Ki Kahaniyan", "expected_story_count": 7, "story_code_range": "CS-136..CS-142" },
-    { "category_code": "C-027", "category_order": 27, "category_name_en": "Magic School Stories", "category_name_ur": "جادوئی اسکول کی کہانیاں", "category_name_rmu": "Jadui School Ki Kahaniyan", "expected_story_count": 7, "story_code_range": "CS-143..CS-149" },
-    { "category_code": "C-028", "category_order": 28, "category_name_en": "Space & Alien Stories", "category_name_ur": "خلائی دنیا اور عجیب مخلوق", "category_name_rmu": "Khalai Duniya Aur Ajeeb Makhlooq", "expected_story_count": 7, "story_code_range": "CS-150..CS-156" },
-    { "category_code": "C-029", "category_order": 29, "category_name_en": "Cat & Pet Stories", "category_name_ur": "بلی اور گھریلو جانوروں کی کہانیاں", "category_name_rmu": "Billi Aur Gharelu Janwaron Ki Kahaniyan", "expected_story_count": 7, "story_code_range": "CS-157..CS-163" },
-    { "category_code": "C-030", "category_order": 30, "category_name_en": "Underwater Kingdom Stories", "category_name_ur": "سمندر کے نیچے جادوئی سلطنت", "category_name_rmu": "Samandar Ke Neeche Jadui Saltanat", "expected_story_count": 7, "story_code_range": "CS-164..CS-170" },
-    { "category_code": "C-031", "category_order": 31, "category_name_en": "Jungle Kingdom Stories", "category_name_ur": "جنگل کی جادوئی سلطنت", "category_name_rmu": "Jungle Ki Jadui Saltanat", "expected_story_count": 7, "story_code_range": "CS-171..CS-177" },
-    { "category_code": "C-032", "category_order": 32, "category_name_en": "Time Travel Stories", "category_name_ur": "وقت کا سفر", "category_name_rmu": "Waqt Ka Safar", "expected_story_count": 7, "story_code_range": "CS-178..CS-184" },
-    { "category_code": "C-033", "category_order": 33, "category_name_en": "Inventions & Future World Stories", "category_name_ur": "ایجادات اور مستقبل کی دنیا", "category_name_rmu": "Ijadaat Aur Mustaqbil Ki Duniya", "expected_story_count": 7, "story_code_range": "CS-185..CS-191" }
+    {
+      "category_code": "C-001",
+      "category_order": 1,
+      "category_name_en": "Moral Stories",
+      "category_name_ur": "سبق آموز کہانیاں",
+      "category_name_rmu": "Sabaq Aamoz Kahaniyan",
+      "expected_story_count": 10,
+      "story_code_range": "CS-001..CS-010"
+    },
+    {
+      "category_code": "C-002",
+      "category_order": 2,
+      "category_name_en": "Animal Stories",
+      "category_name_ur": "جنگل اور جانوروں کی کہانیاں",
+      "category_name_rmu": "Jungle Aur Janwaron Ki Kahaniyan",
+      "expected_story_count": 10,
+      "story_code_range": "CS-011..CS-020"
+    },
+    {
+      "category_code": "C-003",
+      "category_order": 3,
+      "category_name_en": "Bedtime Stories",
+      "category_name_ur": "سونے کے وقت کی پیاری کہانیاں",
+      "category_name_rmu": "Sone Ke Waqt Ki Pyari Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-021..CS-025"
+    },
+    {
+      "category_code": "C-004",
+      "category_order": 4,
+      "category_name_en": "Clever & Funny Stories",
+      "category_name_ur": "سمجھداری اور مزاحیہ کہانیاں",
+      "category_name_rmu": "Samajhdari Aur Mazahiya Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-026..CS-030"
+    },
+    {
+      "category_code": "C-005",
+      "category_order": 5,
+      "category_name_en": "Good Habits & Manners",
+      "category_name_ur": "اچھی عادات اور ادب",
+      "category_name_rmu": "Achi Aadaat Aur Adab",
+      "expected_story_count": 5,
+      "story_code_range": "CS-031..CS-035"
+    },
+    {
+      "category_code": "C-006",
+      "category_order": 6,
+      "category_name_en": "Adventure & Nature Stories",
+      "category_name_ur": "ایڈونچر اور قدرت",
+      "category_name_rmu": "Adventure Aur Qudrat",
+      "expected_story_count": 5,
+      "story_code_range": "CS-036..CS-040"
+    },
+    {
+      "category_code": "C-007",
+      "category_order": 7,
+      "category_name_en": "School Life Stories",
+      "category_name_ur": "اسکول کی کہانیاں",
+      "category_name_rmu": "School Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-041..CS-045"
+    },
+    {
+      "category_code": "C-008",
+      "category_order": 8,
+      "category_name_en": "Islamic & Spiritual Stories",
+      "category_name_ur": "اسلامی اور دینی کہانیاں",
+      "category_name_rmu": "Islami Aur Deeni Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-046..CS-050"
+    },
+    {
+      "category_code": "C-009",
+      "category_order": 9,
+      "category_name_en": "Family & Emotional Stories",
+      "category_name_ur": "گھر اور جذبات کی کہانیاں",
+      "category_name_rmu": "Ghar Aur Jazbaat Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-051..CS-055"
+    },
+    {
+      "category_code": "C-010",
+      "category_order": 10,
+      "category_name_en": "Mystery & Adventure Stories",
+      "category_name_ur": "راز اور مزے دار ایڈونچر",
+      "category_name_rmu": "Raaz Aur Mazedaar Adventures",
+      "expected_story_count": 5,
+      "story_code_range": "CS-056..CS-060"
+    },
+    {
+      "category_code": "C-011",
+      "category_order": 11,
+      "category_name_en": "Science & Discovery Stories",
+      "category_name_ur": "سائنس اور دریافت کی کہانیاں",
+      "category_name_rmu": "Science Aur Daryaft Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-061..CS-065"
+    },
+    {
+      "category_code": "C-012",
+      "category_order": 12,
+      "category_name_en": "Pakistan & Cultural Stories",
+      "category_name_ur": "پاکستانی اور ثقافتی کہانیاں",
+      "category_name_rmu": "Pakistani Aur Saqafati Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-066..CS-070"
+    },
+    {
+      "category_code": "C-013",
+      "category_order": 13,
+      "category_name_en": "Fairy Tales & Princess Stories",
+      "category_name_ur": "پریوں اور شہزادیوں کی کہانیاں",
+      "category_name_rmu": "Pariyon Aur Shehzadiyon Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-071..CS-075"
+    },
+    {
+      "category_code": "C-014",
+      "category_order": 14,
+      "category_name_en": "Magical Creatures & Fantasy",
+      "category_name_ur": "جادوئی مخلوق کی کہانیاں",
+      "category_name_rmu": "Jadui Makhlooq Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-076..CS-080"
+    },
+    {
+      "category_code": "C-015",
+      "category_order": 15,
+      "category_name_en": "Sea & Ocean Adventures",
+      "category_name_ur": "سمندر کی دنیا",
+      "category_name_rmu": "Samandar Ki Duniya",
+      "expected_story_count": 5,
+      "story_code_range": "CS-081..CS-085"
+    },
+    {
+      "category_code": "C-016",
+      "category_order": 16,
+      "category_name_en": "Pirates & Treasure Adventures",
+      "category_name_ur": "سمندری مہمات اور خزانے کی کہانیاں",
+      "category_name_rmu": "Samandari Muhimaat Aur Khazane Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-086..CS-090"
+    },
+    {
+      "category_code": "C-017",
+      "category_order": 17,
+      "category_name_en": "Dinosaur Stories",
+      "category_name_ur": "ڈائنوسار کی دنیا",
+      "category_name_rmu": "Dinosaur Ki Duniya",
+      "expected_story_count": 5,
+      "story_code_range": "CS-091..CS-095"
+    },
+    {
+      "category_code": "C-018",
+      "category_order": 18,
+      "category_name_en": "Toys & Talking Objects",
+      "category_name_ur": "کھلونے اور بولنے والی چیزوں کی کہانیاں",
+      "category_name_rmu": "Khilone Aur Bolne Wali Cheezon Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-096..CS-100"
+    },
+    {
+      "category_code": "C-019",
+      "category_order": 19,
+      "category_name_en": "Cars, Trains & Machines",
+      "category_name_ur": "گاڑیوں اور مشینوں کی کہانیاں",
+      "category_name_rmu": "Gariyon Aur Mashinon Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-101..CS-105"
+    },
+    {
+      "category_code": "C-020",
+      "category_order": 20,
+      "category_name_en": "Sports & Games Stories",
+      "category_name_ur": "کھیل اور کھلاڑیوں کی کہانیاں",
+      "category_name_rmu": "Khel Aur Khiladiyon Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-106..CS-110"
+    },
+    {
+      "category_code": "C-021",
+      "category_order": 21,
+      "category_name_en": "Feelings, Confidence & Emotions",
+      "category_name_ur": "جذبات اور خود اعتمادی",
+      "category_name_rmu": "Jazbaat Aur Khud Aitmadi",
+      "expected_story_count": 5,
+      "story_code_range": "CS-111..CS-115"
+    },
+    {
+      "category_code": "C-022",
+      "category_order": 22,
+      "category_name_en": "Festivals & Seasons",
+      "category_name_ur": "تہوار اور موسموں کی کہانیاں",
+      "category_name_rmu": "Tehwar Aur Mausamon Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-116..CS-120"
+    },
+    {
+      "category_code": "C-023",
+      "category_order": 23,
+      "category_name_en": "World Folktales & Legends",
+      "category_name_ur": "دنیا بھر کے مشہور قصے",
+      "category_name_rmu": "Duniya Bhar Ke Mashhoor Qisse",
+      "expected_story_count": 5,
+      "story_code_range": "CS-121..CS-125"
+    },
+    {
+      "category_code": "C-024",
+      "category_order": 24,
+      "category_name_en": "Jobs & Community Helpers",
+      "category_name_ur": "مختلف پیشوں کی کہانیاں",
+      "category_name_rmu": "Mukhtalif Peshon Ki Kahaniyan",
+      "expected_story_count": 5,
+      "story_code_range": "CS-126..CS-130"
+    },
+    {
+      "category_code": "C-025",
+      "category_order": 25,
+      "category_name_en": "Travel & Exploration",
+      "category_name_ur": "دنیا کی سیر اور دریافت",
+      "category_name_rmu": "Duniya Ki Sair Aur Daryaft",
+      "expected_story_count": 5,
+      "story_code_range": "CS-131..CS-135"
+    },
+    {
+      "category_code": "C-026",
+      "category_order": 26,
+      "category_name_en": "Superhero Stories",
+      "category_name_ur": "سپر ہیروز کی کہانیاں",
+      "category_name_rmu": "Superheroes Ki Kahaniyan",
+      "expected_story_count": 7,
+      "story_code_range": "CS-136..CS-142"
+    },
+    {
+      "category_code": "C-027",
+      "category_order": 27,
+      "category_name_en": "Magic School Stories",
+      "category_name_ur": "جادوئی اسکول کی کہانیاں",
+      "category_name_rmu": "Jadui School Ki Kahaniyan",
+      "expected_story_count": 7,
+      "story_code_range": "CS-143..CS-149"
+    },
+    {
+      "category_code": "C-028",
+      "category_order": 28,
+      "category_name_en": "Space & Alien Stories",
+      "category_name_ur": "خلائی دنیا اور عجیب مخلوق",
+      "category_name_rmu": "Khalai Duniya Aur Ajeeb Makhlooq",
+      "expected_story_count": 7,
+      "story_code_range": "CS-150..CS-156"
+    },
+    {
+      "category_code": "C-029",
+      "category_order": 29,
+      "category_name_en": "Cat & Pet Stories",
+      "category_name_ur": "بلی اور گھریلو جانوروں کی کہانیاں",
+      "category_name_rmu": "Billi Aur Gharelu Janwaron Ki Kahaniyan",
+      "expected_story_count": 7,
+      "story_code_range": "CS-157..CS-163"
+    },
+    {
+      "category_code": "C-030",
+      "category_order": 30,
+      "category_name_en": "Underwater Kingdom Stories",
+      "category_name_ur": "سمندر کے نیچے جادوئی سلطنت",
+      "category_name_rmu": "Samandar Ke Neeche Jadui Saltanat",
+      "expected_story_count": 7,
+      "story_code_range": "CS-164..CS-170"
+    },
+    {
+      "category_code": "C-031",
+      "category_order": 31,
+      "category_name_en": "Jungle Kingdom Stories",
+      "category_name_ur": "جنگل کی جادوئی سلطنت",
+      "category_name_rmu": "Jungle Ki Jadui Saltanat",
+      "expected_story_count": 7,
+      "story_code_range": "CS-171..CS-177"
+    },
+    {
+      "category_code": "C-032",
+      "category_order": 32,
+      "category_name_en": "Time Travel Stories",
+      "category_name_ur": "وقت کا سفر",
+      "category_name_rmu": "Waqt Ka Safar",
+      "expected_story_count": 7,
+      "story_code_range": "CS-178..CS-184"
+    },
+    {
+      "category_code": "C-033",
+      "category_order": 33,
+      "category_name_en": "Inventions & Future World Stories",
+      "category_name_ur": "ایجادات اور مستقبل کی دنیا",
+      "category_name_rmu": "Ijadaat Aur Mustaqbil Ki Duniya",
+      "expected_story_count": 7,
+      "story_code_range": "CS-185..CS-191"
+    },
+    {
+      "category_code": "C-034",
+      "category_order": 34,
+      "category_name_en": "Smart Money & Saving Stories",
+      "category_name_ur": "بچت اور پیسوں کی سمجھ",
+      "category_name_rmu": "Bachat Aur Paison Ki Samajh",
+      "expected_story_count": 6,
+      "story_code_range": "CS-192..CS-197"
+    },
+    {
+      "category_code": "C-035",
+      "category_order": 35,
+      "category_name_en": "Digital Safety & Screen-Smart Stories",
+      "category_name_ur": "محفوظ اسکرین اور ڈیجیٹل عادات",
+      "category_name_rmu": "Mehfooz Screen Aur Digital Aadaat",
+      "expected_story_count": 6,
+      "story_code_range": "CS-198..CS-203"
+    },
+    {
+      "category_code": "C-036",
+      "category_order": 36,
+      "category_name_en": "Eco-Warriors & Green Planet",
+      "category_name_ur": "ماحول دوست بچے اور سبز زمین",
+      "category_name_rmu": "Mahol Dost Bache Aur Sabz Zameen",
+      "expected_story_count": 6,
+      "story_code_range": "CS-204..CS-209"
+    },
+    {
+      "category_code": "C-037",
+      "category_order": 37,
+      "category_name_en": "Muslim Inventors & Golden Age Heroes",
+      "category_name_ur": "مسلم موجد اور سنہری دور کے ہیرو",
+      "category_name_rmu": "Muslim Mojid Aur Sunehri Daur Ke Hero",
+      "expected_story_count": 7,
+      "story_code_range": "CS-210..CS-216"
+    },
+    {
+      "category_code": "C-038",
+      "category_order": 38,
+      "category_name_en": "Empathy, Sacrifice & True Friendship",
+      "category_name_ur": "ہمدردی، ایثار اور سچی دوستی",
+      "category_name_rmu": "Hamdardi, Eisaar Aur Sachi Dosti",
+      "expected_story_count": 12,
+      "story_code_range": "CS-217..CS-228"
+    },
+    {
+      "category_code": "C-039",
+      "category_order": 39,
+      "category_name_en": "Young Detectives & Puzzle Mysteries",
+      "category_name_ur": "ننھے جاسوس اور پہیلیاں",
+      "category_name_rmu": "Nanhe Jasoos Aur Paheliyan",
+      "expected_story_count": 6,
+      "story_code_range": "CS-229..CS-234"
+    },
+    {
+      "category_code": "C-040",
+      "category_order": 40,
+      "category_name_en": "Little Chefs & Kitchen Adventures",
+      "category_name_ur": "ننھے باورچی اور کچن کے مزے",
+      "category_name_rmu": "Nanhe Bawarchi Aur Kitchen Ke Maze",
+      "expected_story_count": 6,
+      "story_code_range": "CS-235..CS-240"
+    },
+    {
+      "category_code": "C-041",
+      "category_order": 41,
+      "category_name_en": "Art, Rhythm & Creative Dreams",
+      "category_name_ur": "فن، ترتیب اور تخلیقی خواب",
+      "category_name_rmu": "Fun, Tarteeb Aur Takhleeqi Khwab",
+      "expected_story_count": 8,
+      "story_code_range": "CS-241..CS-248"
+    },
+    {
+      "category_code": "C-042",
+      "category_order": 42,
+      "category_name_en": "Coding, Logic & Presence of Mind",
+      "category_name_ur": "کوڈنگ، منطق اور حاضر دماغی",
+      "category_name_rmu": "Coding, Mantiq Aur Hazir Dimaghi",
+      "expected_story_count": 8,
+      "story_code_range": "CS-249..CS-256"
+    },
+    {
+      "category_code": "C-043",
+      "category_order": 43,
+      "category_name_en": "Farm, Village & Camping Adventures",
+      "category_name_ur": "گاؤں، کھیت اور کیمپنگ کی مہم",
+      "category_name_rmu": "Gaon, Khet Aur Camping Ki Muhim",
+      "expected_story_count": 6,
+      "story_code_range": "CS-257..CS-262"
+    },
+    {
+      "category_code": "C-044",
+      "category_order": 44,
+      "category_name_en": "Sibling Bond & Twin Adventures",
+      "category_name_ur": "بہن بھائیوں کی محبت اور شرارتیں",
+      "category_name_rmu": "Behan Bhaiyon Ki Mohabbat Aur Shararatein",
+      "expected_story_count": 8,
+      "story_code_range": "CS-263..CS-270"
+    },
+    {
+      "category_code": "C-045",
+      "category_order": 45,
+      "category_name_en": "Bugs, Birds & Backyard Wildlife",
+      "category_name_ur": "کیڑے مکوڑے، پرندے اور باغ کی دنیا",
+      "category_name_rmu": "Keere Makode, Parinde Aur Bagh Ki Duniya",
+      "expected_story_count": 8,
+      "story_code_range": "CS-271..CS-278"
+    },
+    {
+      "category_code": "C-046",
+      "category_order": 46,
+      "category_name_en": "Health, Hygiene & Strong Bodies",
+      "category_name_ur": "صحت، صفائی اور مضبوط جسم",
+      "category_name_rmu": "Sehat, Safai Aur Mazboot Jism",
+      "expected_story_count": 8,
+      "story_code_range": "CS-279..CS-286"
+    },
+    {
+      "category_code": "C-047",
+      "category_order": 47,
+      "category_name_en": "Caravan Travels & Silk Road Crafts",
+      "category_name_ur": "قافلوں کا سفر اور شاہراہِ ریشم",
+      "category_name_rmu": "Qafilon Ka Safar Aur Shahrah-e-Resham",
+      "expected_story_count": 7,
+      "story_code_range": "CS-287..CS-293"
+    },
+    {
+      "category_code": "C-048",
+      "category_order": 48,
+      "category_name_en": "Funny Mix-Ups & Wacky Days",
+      "category_name_ur": "مزاحیہ گڑبڑ اور عجیب و غریب دن",
+      "category_name_rmu": "Mazahiya Gadbad Aur Ajeeb Din",
+      "expected_story_count": 8,
+      "story_code_range": "CS-294..CS-301"
+    },
+    {
+      "category_code": "C-049",
+      "category_order": 49,
+      "category_name_en": "Gratitude, Patience & Contentment",
+      "category_name_ur": "شکرگزاری، صبر اور قناعت",
+      "category_name_rmu": "Shukar-Guzari, Sabar Aur Qanaat",
+      "expected_story_count": 6,
+      "story_code_range": "CS-302..CS-307"
+    },
+    {
+      "category_code": "C-050",
+      "category_order": 50,
+      "category_name_en": "Neighbours, Elders & Community Care",
+      "category_name_ur": "پڑوسی، بزرگ اور محلے کی خدمت",
+      "category_name_rmu": "Padosi, Buzurg Aur Mohalle Ki Khidmat",
+      "expected_story_count": 6,
+      "story_code_range": "CS-308..CS-313"
+    },
+    {
+      "category_code": "C-051",
+      "category_order": 51,
+      "category_name_en": "Time Management, Focus & Goals",
+      "category_name_ur": "وقت کی قدر، توجہ اور ہدف",
+      "category_name_rmu": "Waqt Ki Qadar, Tawajjo Aur Hadaf",
+      "expected_story_count": 6,
+      "story_code_range": "CS-314..CS-319"
+    },
+    {
+      "category_code": "C-052",
+      "category_order": 52,
+      "category_name_en": "Ramzan Mubarak Stories",
+      "category_name_ur": "رمضان مبارک کی کہانیاں",
+      "category_name_rmu": "Ramzan Mubarak Ki Kahaniyan",
+      "expected_story_count": 8,
+      "story_code_range": "CS-320..CS-327"
+    },
+    {
+      "category_code": "C-053",
+      "category_order": 53,
+      "category_name_en": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_name_ur": "عید الفطر اور چاند رات کی خوشیاں",
+      "category_name_rmu": "Eid-ul-Fitr Aur Chand Raat",
+      "expected_story_count": 7,
+      "story_code_range": "CS-328..CS-334"
+    },
+    {
+      "category_code": "C-054",
+      "category_order": 54,
+      "category_name_en": "Bakra Eid Celebrations & Kindness",
+      "category_name_ur": "بقرہ عید کی خوشیاں اور ہمدردی",
+      "category_name_rmu": "Bakra Eid Ki Khushiyan Aur Hamdardi",
+      "expected_story_count": 8,
+      "story_code_range": "CS-335..CS-342"
+    },
+    {
+      "category_code": "C-055",
+      "category_order": 55,
+      "category_name_en": "Jummah Mubarak & Mosque Manners",
+      "category_name_ur": "جمعہ مبارک اور مسجد کے آداب",
+      "category_name_rmu": "Jummah Mubarak Aur Masjid Ke Aadaab",
+      "expected_story_count": 7,
+      "story_code_range": "CS-343..CS-349"
+    },
+    {
+      "category_code": "C-056",
+      "category_order": 56,
+      "category_name_en": "Everyday Good Character & Akhlaq",
+      "category_name_ur": "اچھے اخلاق اور پیاری عادتیں",
+      "category_name_rmu": "Ache Akhlaq Aur Pyari Aadatein",
+      "expected_story_count": 8,
+      "story_code_range": "CS-350..CS-357"
+    },
+    {
+      "category_code": "C-057",
+      "category_order": 57,
+      "category_name_en": "Pakistani Mountains, Rivers & Wonders",
+      "category_name_ur": "پاکستان کے پہاڑ، دریا اور عجائبات",
+      "category_name_rmu": "Pakistan Ke Pahaar, Darya Aur Ajaibat",
+      "expected_story_count": 7,
+      "story_code_range": "CS-358..CS-364"
+    },
+    {
+      "category_code": "C-058",
+      "category_order": 58,
+      "category_name_en": "Numbers, Shapes & Math Puzzles",
+      "category_name_ur": "گنتی، اشکال اور حساب کے مزے",
+      "category_name_rmu": "Ginti, Ashkal Aur Hisab Ke Maze",
+      "expected_story_count": 6,
+      "story_code_range": "CS-365..CS-370"
+    },
+    {
+      "category_code": "C-059",
+      "category_order": 59,
+      "category_name_en": "Weather, Seasons & Sky Wonders",
+      "category_name_ur": "موسم، بادل اور آسمان کے رنگ",
+      "category_name_rmu": "Mausam, Badal Aur Aasman Ke Rang",
+      "expected_story_count": 6,
+      "story_code_range": "CS-371..CS-376"
+    },
+    {
+      "category_code": "C-060",
+      "category_order": 60,
+      "category_name_en": "Confidence, Leadership & Teamwork",
+      "category_name_ur": "خود اعتمادی، قیادت اور ٹیم ورک",
+      "category_name_rmu": "Khud-Aitmadi, Qayadat Aur Teamwork",
+      "expected_story_count": 7,
+      "story_code_range": "CS-377..CS-383"
+    },
+    {
+      "category_code": "C-061",
+      "category_order": 61,
+      "category_name_en": "Books, Libraries & Reading Adventures",
+      "category_name_ur": "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+      "category_name_rmu": "Kitabein, Libraries Aur Mutale Ki Duniya",
+      "expected_story_count": 6,
+      "story_code_range": "CS-384..CS-389"
+    },
+    {
+      "category_code": "C-062",
+      "category_order": 62,
+      "category_name_en": "Safe Habits & Everyday Smart Rules",
+      "category_name_ur": "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+      "category_name_rmu": "Hifazati Tadabeer Aur Rozmarra Hoshyari",
+      "expected_story_count": 6,
+      "story_code_range": "CS-390..CS-395"
+    },
+    {
+      "category_code": "C-063",
+      "category_order": 63,
+      "category_name_en": "Animal Rescue & Wildlife Protection",
+      "category_name_ur": "جانوروں کی حفاظت اور دیکھ بھال",
+      "category_name_rmu": "Janwaron Ki Hifazat Aur Dekh-Bhaal",
+      "expected_story_count": 6,
+      "story_code_range": "CS-396..CS-401"
+    }
   ]
 }

@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-21",
+  "category_code": "C-019",
+  "story_codes": [
+    "CS-101",
+    "CS-102",
+    "CS-103",
+    "CS-104",
+    "CS-105"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-101",
+      "category_code": "C-019",
+      "story_number_in_category": 1,
+      "topic": "The Little Train's First Journey",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-101-EN",
+          "dir": "ltr",
+          "title": "Chotu's Pine Village Trip",
+          "story": "In a sunny train yard stood a small bright-green mail engine named Chotu. All winter, Chotu practiced pulling short luggage vans smoothly around the flat station circle. One crisp Friday morning, kind driver Uncle Bashir polished Chotu's brass bell and smiled warmly, \"Today is your first real journey, Chotu! Pine Village children need these warm wool sweaters and new schoolbooks before sunset!\" Looking out at the tall winding hill road and the long iron bridge ahead, Chotu felt his wheels tremble nervously! \"What if my engine grows too tired on the steep climb?\" Chotu whispered softly. Smiling calmly, Uncle Bashir tapped Chotu's green bonnet gently and said, \"Take every curve steadily, check your smooth brakes, and blow your bright whistle clearly, because we go step by step!\" Taking a deep steady breath, brave Chotu rolled cleanly out of the yard. Chug-chug, toot-toot! Crossing the long iron bridge calmly and climbing smoothly around three leafy turns, Chotu felt stronger with every single mile! Right before sunset, Chotu glided neatly into Pine Village Station while cheering schoolchildren clapped happily and waved colorful flags. Chotu beamed proudly, full of fresh confidence.",
+          "moral": "Step-by-step courage turns big scary trips into proud adventures.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-101-UR",
+          "dir": "rtl",
+          "title": "چھوٹو کا پہاڑی گاؤں والا سفر",
+          "story": "دھوپ والے ریل کے اڈے میں چھوٹو نام کا ایک چھوٹا چمکدار ہرا ڈاک انجن کھڑا رہتا تھا۔ پوری سردی چھوٹو سیدھے گول راستے پر سامان کے چھوٹے ڈبے کھینچنے کی مشق کرتا رہا۔ ایک صاف جمعہ کی صبح مہربان ڈرائیور بشیر چچا نے چھوٹو کی پیتل کی گھنٹی چمکائی اور پیار سے کہا، \"چھوٹو، آج تمہارا پہلا اصلی سفر ہے! پہاڑی گاؤں کے بچوں کو سورج ڈوبنے سے پہلے یہ گرم اونی سویٹر اور نئی کتابیں چاہئیں!\" سامنے اونچی بل کھاتی پہاڑی پٹڑی اور لوہے کا لمبا پل دیکھ کر چھوٹو کے پہیے گھبراہٹ سے کانپنے لگے! چھوٹو نے آہستہ سے کہا، \"اگر چڑھائی پر میرا انجن تھک گیا تو؟\" بشیر چچا نے مسکرا کر چھوٹو کے ہرے حصے کو تھپتھپایا اور بولے، \"ہر موڑ آرام سے مڑو، بریک دھیان سے سنبھالو اور صاف سیٹی بجاؤ، کیونکہ ہم قدم بہ قدم آگے بڑھیں گے!\" گہرا سانس لے کر بہادر چھوٹو پٹڑی پر نکل پڑا۔ چھک چھک، پوں پوں! لوہے کا پل پار کر کے اور تین ہرے موڑ آرام سے چڑھ کر چھوٹو ہر میل کے ساتھ مضبوط ہوتا گیا! سورج ڈوبنے سے پہلے چھوٹو گاؤں کے اسٹیشن پہنچا جہاں بچوں نے جھنڈیاں ہلا کر تالیاں بجائیں۔ چھوٹو فخر اور خوشی سے مسکرا دیا۔",
+          "moral": "ہمت اور اعتماد سے قدم بہ قدم آگے بڑھنے سے ہر بڑا کام پورا ہو جاتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-101-RMU",
+          "dir": "ltr",
+          "title": "Chotu Ka Pahadi Gaon Wala Safar",
+          "story": "Dhoop wale rail ke adde mein Chotu naam ka ek chota chamakdar hara daak engine khada rehta tha. Poori sardi Chotu seedhe gol raste par saman ke chote dabbe kheenchne ki mashq karta raha. Ek saaf Jummah ki subah meherban driver Bashir Chacha ne Chotu ki peetal ki ghanti chamkayi aur pyar se kaha, \"Chotu, aaj tumhara pehla asli safar hai! Pahadi gaon ke bachon ko sooraj doobne se pehle yeh garam ooni sweater aur nayi kitabein chahiyein!\" Saamne oonchi bal khaati pahadi patri aur lohe ka lamba pul dekh kar Chotu ke pahiye ghabrahat se kaampne lage! Chotu ne aahista se kaha, \"Agar chadhai par mera engine thak gaya toh?\" Bashir Chacha ne muskura kar Chotu ke hare hisse ko thapthapaya aur bole, \"Har mod aaram se mudo, brake dhyan se sambhalo aur saaf seeti bajao, kyunki hum qadam ba qadam aage badhein ge!\" Gehra saans le kar bahadur Chotu patri par nikal pada. Chhuk chhuk, poon poon! Lohe ka pul paar kar ke aur teen hare mod aaram se chadh kar Chotu har meel ke sath mazboot hota gaya! Sooraj doobne se pehle Chotu gaon ke station pohancha jahan bachon ne jhandiyan hila kar taliyan bajayin. Chotu fakhar aur khushi se muskura diya.",
+          "moral": "Himmat aur aitmad se qadam ba qadam aage badhne se har bada kaam poora ho jata hai.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little train first journey story",
+          "confidence kids story",
+          "train stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھی ٹرین کا پہلا سفر کہانی",
+          "ہمت اور اعتماد کی کہانی",
+          "nanhi train ka pehla safar kahani",
+          "bachon ki gariyon wali kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-102",
+      "category_code": "C-019",
+      "story_number_in_category": 2,
+      "topic": "The Racing Car That Learned Patience",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-102-EN",
+          "dir": "ltr",
+          "title": "Tezi and the Yellow Turn",
+          "story": "On the smooth Sunny Park track lived a shiny orange go-kart racing car named Tezi. Tezi loved zooming fast everywhere and hated waiting even five seconds! Whenever mechanic Uncle Salim asked all little cars to pause for calm morning oil checks, impatient Tezi revved his noisy engine and zoomed straight onto the track early. \"Slow checks are for sleepy turtles!\" Tezi laughed proudly. On Saturday morning arrived the big Sunny Park Junior Rally! Lining up beside calm blue car Neel, Tezi rushed forward the instant the green flag waved, skipping the gentle first-turn yellow warning sign! Vroom! Tezi sped so blindly around the sharp corner that his dry, un-oiled wheel belt squeaked loudly and slipped right off! Spinning harmlessly onto soft green grass, Tezi stopped completely while slow, careful Neel cruised smoothly past every yellow flag! Seeing Tezi stranded sadly beside the track, kind Neel slowed down, nudged Tezi gently onto the safe repair lane, and waited until Uncle Salim tightened a fresh belt cleanly. Rejoining the rally calmly together, Tezi obeyed every yellow curve sign and finished happily alongside Neel, realizing patience keeps races safe and fun.",
+          "moral": "Patience and careful rules keep every race safe and successful.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-102-UR",
+          "dir": "rtl",
+          "title": "تیزی اور پیلے نشان والا موڑ",
+          "story": "سنی پارک کے ہموار میدان میں تیزی نام کی ایک چمکدار نارنجی دوڑنے والی کار رہتی تھی۔ تیزی کو ہر جگہ تیز دوڑنا پسند تھا اور وہ پانچ سیکنڈ کا انتظار بھی نہیں کر سکتی تھی! جب بھی کاریگر سلیم چچا سب چھوٹی گاڑیوں کو صبح تیل کی جانچ کے لیے رکنے کو کہتے، تو بے صبری تیزی شور مچاتی ہوئی جلدی میدان میں نکل جاتی۔ تیزی ہنس کر کہتی، \"سست جانچ کچھوؤں کے لیے ہے!\" ہفتے کی صبح پارک کی بڑی دوڑ کا وقت آ گیا! پرسکون نیلی کار نیل کے ساتھ کھڑی تیزی ہری جھنڈی ہلتے ہی آگے دوڑ پڑی اور پہلے موڑ کا پیلا احتیاطی نشان نظر انداز کر دیا! زوں! تیزی تیز موڑ پر اتنی اندھا دھند مڑی کہ اس کے سوکھے پہیے کی پٹی آواز کر کے اتر گئی! تیزی ہری گھاس پر جا کر رک گئی جبکہ محتاط نیل آرام سے ہر پیلے نشان سے گزر گیا! تیزی کو اداس کھڑا دیکھ کر مہربان نیل آہستہ ہوا، اسے محفوظ مرمت والی جگہ تک پہنچایا اور سلیم چچا کے نئی پٹی لگانے تک انتظار کیا۔ پھر دونوں نے آرام سے موڑوں کا خیال رکھتے ہوئے دوڑ پوری کی، اور تیزی نے صبر کی اہمیت جان لی۔",
+          "moral": "جلد بازی سے بچنے اور صبر و احتیاط سے چلنے میں ہی کامیابی اور حفاظت ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-102-RMU",
+          "dir": "ltr",
+          "title": "Tezi Aur Peele Nishan Wala Mod",
+          "story": "Sunny Park ke hamwar maidan mein Tezi naam ki ek chamakdar narangi daudne wali car rehti thi. Tezi ko har jagah tez daudna pasand tha aur woh paanch second ka intezar bhi nahi kar sakti thi! Jab bhi karigar Salim Chacha sab choti gariyon ko subah tail ki jaanch ke liye rukne ko kehte, toh be-sabri Tezi shor machati hui jaldi maidan mein nikal jaati. Tezi hans kar kehti, \"Sust jaanch kachhuon ke liye hai!\" Hafte ki subah park ki badi daud ka waqt aa gaya! Pur-sukoon neeli car Neel ke sath khadi Tezi hari jhandi hilte hi aage daud padi aur pehle mod ka peela ehtiyati nishan nazar-andaz kar diya! Zoon! Tezi tez mod par itni andha-dhund mudi ke uske sookhe pahiye ki patti aawaz kar ke utar gayi! Tezi hari ghaas par ja kar ruk gayi jabke muhtat Neel aaram se har peele nishan se guzar gaya! Tezi ko udaas khada dekh kar meherban Neel aahista hua, use mehfooz marammat wali jagah tak pohanchaya aur Salim Chacha ke nayi patti lagane tak intezar kiya. Phir dono ne aaram se modon ka khayal rakhte hue daud poori ki, aur Tezi ne sabar ki ahmiyat jaan li.",
+          "moral": "Jald-baazi se bachne aur sabar-o-ehtiyat se chalne mein hi kamyabi aur hifazat hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "racing car learned patience story",
+          "avoid rushing kids moral",
+          "car stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صبر سیکھنے والی کار کہانی",
+          "جلد بازی سے بچنے کی کہانی",
+          "sabar seekhne wali racing car kahani",
+          "bachon ki car stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-103",
+      "category_code": "C-019",
+      "story_number_in_category": 3,
+      "topic": "The Flying Bicycle",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-103-EN",
+          "dir": "ltr",
+          "title": "Zoya's Cardboard Wing Cycle",
+          "story": "Ten-year-old Zoya loved inventing fun things in her grandfather's workshop! One sunny weekend, she attached two light painted cardboard wings onto the sides of her bright yellow bicycle and clipped a shiny pinwheel onto the handlebars. \"Imagine if pedaling fast could lift my cycle into the sky!\" Zoya smiled happily. Stepping into the breezy back meadow while wearing her safe helmet, Zoya started pedaling down a gentle grassy slope. Suddenly, a warm sparkling breeze swirled beneath the cardboard wings! To Zoya's amazement, both rubber tires lifted gently off the soft grass! Up floated the yellow bicycle smoothly above the garden rosebushes, gliding steadily like a calm bird! Looking down, Zoya heard seven-year-old neighbor Ali crying near a tall mango tree because his favorite red paper kite was stuck on a high outer branch! Steering carefully through the cool air, Zoya pedaled gently past the high branch, reached out safely, and plucked the bright red kite right off the twig! Gliding smoothly back down onto the soft meadow, Zoya handed Ali his kite. Ali cheered in wonder, and Zoya beamed proudly at her amazing adventure. Creative dreams make ordinary days fly!",
+          "moral": "Creativity and helpful kindness turn everyday adventures into magic.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-103-UR",
+          "dir": "rtl",
+          "title": "زویا کی اڑتی ہوئی سائیکل",
+          "story": "دس سالہ زویا کو اپنے دادا جان کے کارخانے میں مزے دار نئی چیزیں بنانا بہت اچھا لگتا تھا! ایک چھٹی والے دن اس نے اپنی چمکتی پیلی سائیکل کے دونوں طرف گتے کے ہلکے رنگے ہوئے پر لگائے اور ہینڈل پر گھومنے والا کاغذی پنکھا لگایا۔ زویا مسکرا کر بولی، \"کاش تیز چلانے سے میری سائیکل آسمان میں اڑ سکے!\" محفوظ ہیلمٹ پہن کر زویا ہوا والے پچھلے میدان میں گئی اور ہلکی ڈھلوان پر سائیکل چلانے لگی۔ اچانک گتے کے پروں کے نیچے چمکتی ٹھنڈی ہوا بھر گئی! زویا کی حیرت کی انتہا نہ رہی جب دونوں ٹائر نرم گھاس سے آہستہ آہستہ اوپر اٹھ گئے! پیلی سائیکل باغ کی جھاڑیوں کے اوپر کسی پُرسکون پرندے کی طرح اڑنے لگی! نیچے دیکھ کر زویا نے سات سالہ پڑوسی علی کو آم کے اونچے درخت کے پاس روتے دیکھا، کیونکہ اس کی لال پتنگ اونچی شاخ پر پھنس گئی تھی! ہوا میں دھیان سے چلاتی ہوئی زویا اوپر والی شاخ کے پاس سے گزری اور محفوظ ہاتھ بڑھا کر لال پتنگ اتار لی! واپس گھاس پر اتر کر زویا نے علی کو پتنگ دی۔ علی خوشی سے چلایا، اور زویا نے جان لیا کہ نئے خیالات عام دن کو بھی یادگار بنا دیتے ہیں۔",
+          "moral": "نئے خیالات اور مدد کرنے کا جذبہ عام دن کو بھی جادوئی سفر بنا دیتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-103-RMU",
+          "dir": "ltr",
+          "title": "Zoya Ki Udti Hui Cycle",
+          "story": "Das saala Zoya ko apne Dada Jaan ke karkhane mein mazedaar nayi cheezein banana bohot acha lagta tha! Ek chhutti wale din usne apni chamakti peeli cycle ke dono taraf gatte ke halke range hue par lagaye aur handle par ghoomne wala kaghazi pankha lagaya. Zoya muskura kar boli, \"Kaash tez chalane se meri cycle aasman mein ud sake!\" Mehfooz helmet pehan kar Zoya hawa wale pichle maidan mein gayi aur halki dhalwan par cycle chalane lagi. Achanak gatte ke paron ke neeche chamakti thandi hawa bhar gayi! Zoya ki hairat ki inteha na rahi jab dono tyre narm ghaas se aahista aahista upar uth gaye! Peeli cycle bagh ki jhadiyon ke upar kisi pur-sukoon parinde ki tarah udne lagi! Neeche dekh kar Zoya ne saat saala padosi Ali ko aam ke oonche darakht ke paas rote dekha, kyunki uski laal patang oonchi shaakh par phans gayi thi! Hawa mein dhyan se chalati hui Zoya upar wali shaakh ke paas se guzri aur mehfooz haath badha kar laal patang utaar li! Wapas ghaas par utar kar Zoya ne Ali ko patang di. Ali khushi se chillaya, aur Zoya ne jaan liya ke naye khayalat aam din ko bhi yaadgar bana dete hain.",
+          "moral": "Naye khayalat aur madad karne ka jazba aam din ko bhi jadui safar bana deta hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "flying bicycle adventure story",
+          "imagination kids story",
+          "bicycle stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اڑتی ہوئی سائیکل کی کہانی",
+          "تخیل اور ایڈونچر",
+          "udti hui cycle kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-104",
+      "category_code": "C-019",
+      "story_number_in_category": 4,
+      "topic": "The Bus That Took the Wrong Road",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-104-EN",
+          "dir": "ltr",
+          "title": "Billo's Smart Orchard Turn",
+          "story": "Every morning, cheerful yellow school bus Billo picked up smiling students safely with careful driver Uncle Majeed. One rainy Monday, road workers placed bright orange cones across the main stone bridge for quick repairs, pointing cars toward a quiet side lane. Turning onto the unfamiliar road, Uncle Majeed drove carefully past tall willow trees until the wide paved street suddenly forked into two narrow country paths! Turning left smoothly, Uncle Majeed noticed the muddy orchard lane growing narrower every yard! Ahead lay a low wooden tree branch blocking tall buses completely! Instead of panicking or forcing forward blindly, wise Uncle Majeed pressed the brakes gently and stopped Billo right away. \"Smart drivers pause when a road feels wrong!\" he smiled calmly to the curious students inside. Stepping out politely, Uncle Majeed asked a friendly melon seller beside the corner stand for the safest wide route back toward town. Pointing cheerfully toward a wide paved farm lane just behind them, the melon seller helped watch safely while Uncle Majeed turned big Billo around neatly! Taking the right paved road smoothly, Billo arrived at the school gate two minutes early, cheering loudly as everyone clapped.",
+          "moral": "When you make a wrong turn, stop calmly and ask for the right direction.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-104-UR",
+          "dir": "rtl",
+          "title": "غلط راستے پر مڑنے والی بس",
+          "story": "ہر صبح پیاری پیلی اسکول بس بلو اپنے محتاط ڈرائیور مجید چچا کے ساتھ ہنستے مسکراتے بچوں کو حفاظت سے اسکول لے جاتی تھی۔ بارش والے ایک پیر کو مرمت کے باعث مزدوروں نے بڑے پل پر نارنجی نشان رکھ کر گاڑیوں کو ساتھ والی پُرسکون سڑک پر موڑ دیا۔ نئے راستے پر آ کر مجید چچا اونچے درختوں کے پاس سے گزرے، یہاں تک کہ چوڑی سڑک دو پتلے دیہاتی راستوں میں بٹ گئی! بائیں مڑنے پر مجید چچا نے دیکھا کہ کچا راستہ آگے اور تنگ ہوتا جا رہا ہے! سامنے درخت کی ایک نیچی شاخ نے اونچی بس کا راستہ روک رکھا تھا! گھبرانے یا زبردستی آگے بڑھانے کے بجائے عقلمند مجید چچا نے نرمی سے بریک دبا کر بس فوراً روک دی۔ انہوں نے مسکرا کر بچوں سے کہا، \"سمجھدار ڈرائیور غلط راستے پر رک کر صحیح فیصلہ کرتے ہیں!\" نیچے اتر کر انہوں نے خربوزے بیچنے والے بھائی سے شہر جانے والا محفوظ چوڑا راستہ پوچھا۔ اس بھائی نے پیچھے ایک چوڑی پکی سڑک دکھائی اور بس موڑنے میں مدد کی۔ صحیح راستے پر چل کر بلو دو منٹ پہلے اسکول پہنچ گئی، اور سب نے خوشی سے تالیاں بجائیں۔",
+          "moral": "غلط راستے پر جانے کے بعد گھبرانے کے بجائے رک کر صحیح راستہ پوچھ لینا ہی سمجھداری ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-104-RMU",
+          "dir": "ltr",
+          "title": "Ghalat Raste Par Mudne Wali Bus",
+          "story": "Har subah pyari peeli school bus Billo apne muhtat driver Majeed Chacha ke sath hanste muskurate bachon ko hifazat se school le jaati thi. Barish wale ek Peer ko marammat ke bais mazdooron ne bade pul par narangi nishan rakh kar gariyon ko sath wali pur-sukoon sarak par mod diya. Naye raste par aa kar Majeed Chacha oonche darakhton ke paas se guzre, yahan tak ke chaudi sarak do patle dehati raston mein bat gayi! Bayein mudne par Majeed Chacha ne dekha ke kacha rasta aage aur tang hota ja raha hai! Saamne darakht ki ek neechi shaakh ne oonchi bus ka rasta rok rakha tha! Ghabrane ya zabardasti aage badhane ke bajaye aqalmand Majeed Chacha ne narmi se brake daba kar bus fauran rok di. Unhon ne muskura kar bachon se kaha, \"Samajhdar driver ghalat raste par ruk kar sahi faisla karte hain!\" Neeche utar kar unhon ne kharbooze bechne wale bhai se shehar jaane wala mehfooz chauda rasta poocha. Us bhai ne peeche ek chaudi pakki sarak dikhayi aur bus modne mein madad ki. Sahi raste par chal kar Billo do minute pehle school pohanch gayi, aur sab ne khushi se taliyan bajayin.",
+          "moral": "Ghalat raste par jaane ke baad ghabrane ke bajaye ruk kar sahi rasta pooch lena hi samajhdari hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "school bus wrong road story",
+          "smart decisions kids tale",
+          "vehicle stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "غلط راستے پر جانے والی بس کہانی",
+          "سمجھداری اور صحیح فیصلہ",
+          "ghalat raste par jaane wali bus kahani",
+          "bachon ki bus stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-105",
+      "category_code": "C-019",
+      "story_number_in_category": 5,
+      "topic": "The Tractor That Saved the Farm",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-105-EN",
+          "dir": "ltr",
+          "title": "Rustam's Rainy Farm Rescue",
+          "story": "On Baba Rashid's sunny wheat farm stood two very different tractors: shiny new green tractor Tez and sturdy old red tractor Rustam. All summer, Tez worked fast along flat fields while Rustam helped quietly around the barn carrying hay bales. One stormy Thursday evening, heavy autumn rain flooded the farmyard! Water started rushing straight toward twenty big sacks of dry wheat stacked beside the lower gate! Hurrying to pull the wheat wagon toward higher ground, speedy Tez spun his smooth tires too fast and sank deep into soft wet mud! Everyone gasped in worry as rain kept falling! Smiling calmly, Baba Rashid climbed onto steady old Rustam, while ten-year-old grandson Tariq and neighbors ran out carrying thick wooden planks and spades. Working smoothly as one big team, Tariq and the neighbors laid strong planks under the muddy wheels while steady Rustam pulled slowly with deep, calm power! Creak, pull, roll! Out came the heavy wheat wagon, followed safely by shiny Tez right behind it! Tez honked gratefully! Next, Rustam helped scrape a neat side water channel away from the barn. Together, everyone saved every single sack of wheat, cheering warmly for Rustam's steady strength.",
+          "moral": "Steady teamwork and helping hands save the day when trouble hits.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-105-UR",
+          "dir": "rtl",
+          "title": "کھیت بچانے والا ٹریکٹر",
+          "story": "بابا رشید کے گندم کے کھیت میں دو بالکل الگ ٹریکٹر کھڑے رہتے تھے: چمکتا نیا ہرا ٹریکٹر تیز اور مضبوط پرانا لال ٹریکٹر رستم۔ پوری گرمی تیز کھیتوں میں دوڑتا رہا جبکہ رستم گودام کے پاس چارہ ڈھوتا رہا۔ جمعرات کی ایک طوفانی شام تیز بارش سے کھیت میں پانی بھر گیا! پانی نچلے دروازے کے پاس رکھی سوکھی گندم کی بیس بڑی بوریوں کی طرف بڑھنے لگا! گندم والی گاڑی اونچی جگہ لے جانے کی جلدی میں تیز کے پہیے نرم گیلی مٹی میں گہرے دھنس گئے! بارش جاری دیکھ کر سب پریشان ہو گئے۔ بابا رشید پرسکون ہو کر رستم پر بیٹھے، جبکہ دس سالہ پوتا طارق اور پڑوسی لکڑی کے موٹے تختے اور اوزار لے کر دوڑے۔ سب نے ایک ٹیم بن کر مٹی والے پہیوں کے نیچے مضبوط تختے رکھے اور رستم نے آہستہ مگر پوری طاقت سے کھینچا! بھاری گندم والی گاڑی اور اس کے پیچھے تیز دونوں محفوظ باہر آ گئے! تیز نے شکر گزاری سے اپنا ہارن بجایا۔ پھر رستم نے پانی نکالنے کی نالی بنانے میں مدد کی، اور سب نے مل کر ساری گندم کی بوریاں بچا کر رستم کی طاقت کے لیے تالیاں بجائیں۔",
+          "moral": "مشکل وقت میں مل جل کر کام کرنے اور ایک دوسرے کی مدد کرنے سے بڑا نقصان ٹل جاتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-105-RMU",
+          "dir": "ltr",
+          "title": "Khet Bachane Wala Tractor",
+          "story": "Baba Rashid ke gandum ke khet mein do bilkul alag tractor khade rehte the: chamakta naya hara tractor Tez aur mazboot purana laal tractor Rustam. Poori garmi Tez kheton mein daudta raha jabke Rustam godaam ke paas chara dhota raha. Jumerat ki ek toofani shaam tez barish se khet mein paani bhar gaya! Paani nichle darwaze ke paas rakhi sookhi gandum ki bees badi boriyon ki taraf badhne laga! Gandum wali gari oonchi jagah le jaane ki jaldi mein Tez ke pahiye narm geeli mitti mein gehre dhans gaye! Barish jaari dekh kar sab pareshan ho gaye. Baba Rashid pur-sukoon ho kar Rustam par baithe, jabke das saala pota Tariq aur padosi lakri ke mote takhte aur auzar le kar daude. Sab ne ek team ban kar mitti wale pahiyon ke neeche mazboot takhte rakhe aur Rustam ne aahista magar poori taqat se kheencha! Bhaari gandum wali gari aur uske peeche Tez dono mehfooz bahar aa gaye! Tez ne shukar-guzari se apna horn bajaya. Phir Rustam ne paani nikaalne ki naali banane mein madad ki, aur sab ne mil kar saari gandum ki boriyan bacha kar Rustam ki taqat ke liye taliyan bajayin.",
+          "moral": "Mushkil waqt mein mil jul kar kaam karne aur ek doosre ki madad karne se bada nuqsan tal jata hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "tractor saved the farm story",
+          "farm machines teamwork tale",
+          "kids vehicle app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کھیت بچانے والا ٹریکٹر کہانی",
+          "مل کر مدد کرنے کی کہانی",
+          "khet bachane wala tractor kahani",
+          "bachon ki tractor stories"
+        ]
+      }
+    }
+  ]
+}

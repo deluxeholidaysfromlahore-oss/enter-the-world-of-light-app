@@ -41,8 +41,18 @@ const firestoreDatabaseId =
   (firebaseConfig as any).firestoreDatabaseId ||
   'ai-studio-entertheworldofl-94a7d0a1-b800-40fb-bb96-0aedd26257d9';
 
-// Lightweight Firestore connection optimized for memory safety in browser
-export const db = getFirestore(app, firestoreDatabaseId);
+// Lightweight Firestore connection optimized for proxied/iframe browsers
+export const db = (() => {
+  try {
+    return initializeFirestore(
+      app,
+      { experimentalAutoDetectLongPolling: true },
+      firestoreDatabaseId
+    );
+  } catch {
+    return getFirestore(app, firestoreDatabaseId);
+  }
+})();
 export const auth = getAuth(app);
 
 // -----------------------------------------------------------------------------
@@ -106,15 +116,11 @@ export function handleFirestoreError(
 // -----------------------------------------------------------------------------
 export async function testConnection(): Promise<boolean> {
   try {
-    const fetchPromise = getDocFromServer(doc(db, 'test', 'connection'));
-    const timeoutPromise = new Promise((_, reject) =>
-      setTimeout(() => reject(new Error('the client is offline or initial connection check timed out')), 4000)
-    );
-    await Promise.race([fetchPromise, timeoutPromise]);
+    await getDocFromServer(doc(db, 'test', 'connection'));
     return true;
   } catch (error: any) {
     if (error instanceof Error && error.message.includes('the client is offline')) {
-      console.warn('Firestore offline / check configuration.');
+      console.warn('Please check your Firebase configuration.');
       return false;
     }
     // Permission denied or document not found still proves active connection to Firestore!
@@ -123,7 +129,7 @@ export async function testConnection(): Promise<boolean> {
 }
 
 // Auto-run connection test on module load
-testConnection().catch((err) => console.log('Init connection check finished:', err?.message));
+testConnection().catch(() => {});
 
 // -----------------------------------------------------------------------------
 // Authentication Services

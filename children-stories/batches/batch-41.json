@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-41",
+  "category_code": [
+    "C-034",
+    "C-035"
+  ],
+  "story_codes": [
+    "CS-197",
+    "CS-198",
+    "CS-199",
+    "CS-200",
+    "CS-201"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-197",
+      "category_code": "C-034",
+      "story_number_in_category": 6,
+      "topic": "Earning Pocket Money Through Small Chores",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-197-EN",
+          "dir": "ltr",
+          "title": "Farhan's Saturday Chore Chart",
+          "story": "Nine-year-old Farhan loved buying colorful science magazines every month, yet asking Father for extra pocket money every weekend felt unfair when his parents worked hard all week. On Friday evening, Farhan noticed Mother looking tired beside a tall basket of folded laundry, while Uncle Tariq's muddy garden hose lay tangled across the backyard bricks! Smiling brightly, Farhan grabbed a clean yellow notebook and drew a neat Saturday Chore Chart! Early next morning, without anyone reminding him, Farhan carefully swept dry mango leaves off the sunny porch, coiled the muddy garden hose cleanly against the wall, paired every mismatched family sock neatly in the laundry basket, and wiped dust off the dining chairs! Seeing the sparkling clean porch and tidy living room before noon, Mother and Father beamed with pride! Smiling warmly, Father praised Farhan's thoughtful hard work and handed him one hundred and fifty crisp rupees for his extra helpful effort! Holding his earned money proudly, Farhan realized earning pocket money through honest chores feels far sweeter than simply asking. He bought his shiny science magazine happily and still saved fifty rupees inside his green savings tin box at home!",
+          "moral": "Earning money through honest effort and helping at home brings real pride.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-197-UR",
+          "dir": "rtl",
+          "title": "فرحان کا ہفتہ وار کام کا چارٹ",
+          "story": "نو سالہ فرحان کو ہر مہینے رنگین سائنس رسالے خریدنا بہت پسند تھا، مگر جب امی ابو پورا ہفتہ محنت کرتے تو ہر بار ان سے اضافی جیب خرچ مانگنا اسے اچھا نہیں لگتا تھا۔ جمعہ کی شام فرحان نے دیکھا کہ دھلے کپڑوں کی بڑی ٹوکری کے پاس امی تھکی ہوئی بیٹھی ہیں اور صحن کی اینٹوں پر طارق چچا کا مٹی لگا پانی والا پائپ الجھا پڑا ہے! فرحان نے مسکرا کر پیلی کاپی نکالی اور ہفتے کے کاموں کی ایک پیاری فہرست بنا لی! اگلی صبح کسی کے یاد دلائے بغیر فرحان نے برآمدے سے آم کے سوکھے پتے صاف کیے، پائپ کو دھو کر دیوار کے ساتھ لپیٹا، کپڑوں کی ٹوکری میں ساری جرابوں کے جوڑے بنائے اور کھانے کی کرسیوں سے گرد صاف کی! دوپہر سے پہلے صاف ستھرا برآمدہ اور کمرہ دیکھ کر امی ابو خوشی سے مسکرا دیے! ابو نے فرحان کی محنت کی تعریف کی اور اس کی اضافی مدد کے بدلے ڈیڑھ سو روپے دیے! اپنی محنت کی کمائی ہاتھ میں لے کر فرحان نے جانا کہ کام کر کے پیسے کمانے میں مانگنے سے زیادہ خوشی ملتی ہے۔ اس نے اپنا پیارا سائنس رسالہ خریدا اور پچاس روپے گھر کے ہرے بچت والے ڈبے میں رکھ دیے!",
+          "moral": "گھر کے کاموں میں ہاتھ بٹا کر اور محنت سے پیسے کمانے میں اصلی خوشی اور عزت ملتی ہے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-197-RMU",
+          "dir": "ltr",
+          "title": "Farhan Ka Haftawar Kaam Ka Chart",
+          "story": "Nau saala Farhan ko har mahine rangeen science risale khareedna bohot pasand tha, magar jab Ammi Abbu poora hafta mehnat karte toh har baar unse izafi jeb-kharch maangna use acha nahi lagta tha. Jummah ki shaam Farhan ne dekha ke dhule kapron ki badi tokri ke paas Ammi thaki hui baithi hain aur sehan ki eenton par Tariq Chacha ka mitti laga paani wala pipe uljha pada hai! Farhan ne muskura kar peeli copy nikaali aur hafte ke kaamon ki ek pyari fehrist bana li! Agli subah kisi ke yaad dilaye baghair Farhan ne baramde se aam ke sookhe patte saaf kiye, pipe ko dho kar deewar ke sath lapeta, kapron ki tokri mein saari jurabon ke jode banaye aur khane ki kursiyon se gard saaf ki! Dopehar se pehle saaf suthra baramda aur kamra dekh kar Ammi Abbu khushi se muskura diye! Abbu ne Farhan ki mehnat ki tareef ki aur uski izafi madad ke badle derh sau rupay diye! Apni mehnat ki kamai haath mein le kar Farhan ne jaana ke kaam kar ke paise kamane mein maangne se zyada khushi milti hai. Usne apna pyara science risala khareeda aur pachas rupay ghar ke hare bachat wale dabbe mein rakh diye!",
+          "moral": "Ghar ke kaamon mein haath bata kar aur mehnat se paise kamane mein asli khushi aur izzat milti hai.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "earning pocket money chores story",
+          "hard work kids tale",
+          "smart money app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کام کر کے جیب خرچ کمانا کہانی",
+          "محنت اور ذمہ داری",
+          "mehnat se paise kamana kahani",
+          "bachon ki money stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-198",
+      "category_code": "C-035",
+      "story_number_in_category": 1,
+      "topic": "The Boy Who Forgot to Look Up",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-198-EN",
+          "dir": "ltr",
+          "title": "Bilal's Rainbow Kite Surprise",
+          "story": "Ten-year-old Bilal loved playing puzzle games on his family tablet every afternoon. Lately, however, Bilal stared down at the glowing screen for so long that he forgot to look up around the real world! When his little puppy Bobo brought a blue rubber ball wagging his tail eagerly, Bilal barely blinked away from his game. Even during Tuesday's cozy dinner, Bilal kept peeking downward at cartoon levels until his eyes felt dry, itchy, and tired! On sunny Wednesday afternoon, his cousin Hamza knocked joyfully at the door holding a bright red paper kite and a spool of white cotton string. \"Come outside, Bilal! Cool wind is blowing!\" Hamza called cheerfully. Grumbling softly, Bilal walked outside holding his tablet—and almost bumped straight into a hanging clay flower pot because he never looked up! Catching Bilal's arm gently before the pot swung, Hamza pointed up toward the wide blue sky filled with soaring white birds and colorful kites! Putting the tablet safely inside on the wooden shelf, Bilal ran barefoot across cool green grass, laughing loudly as their red kite danced high among fluffy clouds. Looking up felt far brighter than any tiny screen.",
+          "moral": "Stepping away from screens helps us enjoy real friends, nature, and healthy eyes.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-198-UR",
+          "dir": "rtl",
+          "title": "اوپر دیکھنا بھول جانے والا بچہ",
+          "story": "دس سالہ بلال کو ہر دوپہر گھر والے ٹیبلیٹ پر پہیلیوں والے کھیل کھیلنا بہت پسند تھا۔ مگر کچھ دنوں سے بلال اتنی دیر تک روشن اسکرین کو نیچے جھک کر دیکھتا رہتا کہ اپنے آس پاس کی اصلی دنیا کی طرف اوپر دیکھنا ہی بھول گیا! جب اس کا ننھا پلا بوبو دم ہلاتا ہوا نیلی گیند لے کر آتا تو بلال کھیل سے آنکھیں تک نہ ہٹاتا۔ منگل کو رات کے کھانے پر بھی بلال کارٹون دیکھتا رہا یہاں تک کہ اس کی آنکھیں خشک ہو کر تھک گئیں! بدھ کی روشن دوپہر کو اس کے کزن حمزہ نے دروازے پر دستک دی، اس کے ہاتھ میں لال پتنگ اور سفید ڈور کی چرخی تھی۔ حمزہ نے خوشی سے پکارا، \"بلال باہر آؤ! ٹھنڈی ہوا چل رہی ہے!\" بلال ٹیبلیٹ لیے باہر آیا اور اوپر نہ دیکھنے کی وجہ سے لٹکتے ہوئے مٹی کے گملے سے ٹکرانے ہی والا تھا! حمزہ نے فوراً اس کا بازو تھام کر اسے کھلے نیلے آسمان کی طرف اوپر دکھایا جہاں سفید پرندے اور رنگین پتنگیں اڑ رہی تھیں! بلال نے ٹیبلیٹ اندر میز پر رکھا اور ہری گھاس پر بھاگتے ہوئے ناچتی لال پتنگ دیکھ کر خوشی سے ہنس پڑا۔ اوپر دیکھنا ہر چھوٹی اسکرین سے کہیں زیادہ روشن تھا۔",
+          "moral": "اسکرین سے وقفہ لے کر باہر کی دنیا دیکھنے سے آنکھیں صحت مند رہتی ہیں اور اصلی خوشی ملتی ہے۔",
+          "word_count": 209
+        },
+        "rmu": {
+          "lang_code": "CS-198-RMU",
+          "dir": "ltr",
+          "title": "Upar Dekhna Bhool Jaane Wala Bacha",
+          "story": "Das saala Bilal ko har dopehar ghar wale tablet par paheliyon wale khel khelna bohot pasand tha. Magar kuch dinon se Bilal itni der tak roshan screen ko neeche jhuk kar dekhta rehta ke apne aas paas ki asli duniya ki taraf upar dekhna hi bhool gaya! Jab uska nanha pilla Bobo dum hilata hua neeli gend le kar aata toh Bilal khel se aankhein tak na hatata. Mangal ko raat ke khane par bhi Bilal cartoon dekhta raha yahan tak ke uski aankhein khushk ho kar thak gayin! Budh ki roshan dopehar ko uske cousin Hamza ne darwaze par dastak di, uske haath mein laal patang aur safed dor ki charkhi thi. Hamza ne khushi se pukara, \"Bilal bahar aao! Thandi hawa chal rahi hai!\" Bilal tablet liye bahar aaya aur upar na dekhne ki wajah se latakte hue mitti ke gamle se takrane hi wala tha! Hamza ne fauran uska bazu thaam kar use khule neele aasman ki taraf upar dikhaya jahan safed parinde aur rangeen patangein ud rahi thin! Bilal ne tablet andar mez par rakha aur hari ghaas par bhaagte hue naachti laal patang dekh kar khushi se hans pada. Upar dekhna har choti screen se kahin zyada roshan tha.",
+          "moral": "Screen se waqfa le kar bahar ki duniya dekhne se aankhein sehat-mand rehti hain aur asli khushi milti hai.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "boy forgot to look up story",
+          "screen balance kids tale",
+          "digital habits app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اوپر دیکھنا بھول جانے والا بچہ کہانی",
+          "اسکرین کا متوازن استعمال",
+          "upar dekhna bhool jaane wala bacha kahani",
+          "bachon ki digital stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-199",
+      "category_code": "C-035",
+      "story_number_in_category": 2,
+      "topic": "The Secret Password Treasure Lock",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-199-EN",
+          "dir": "ltr",
+          "title": "Amina's Clever Secret Key",
+          "story": "In school Computer Lab on Thursday, Miss Nadia gave nine-year-old Amina and her partner Sara their very own practice reading folder on the class tablet! Before signing in, Miss Nadia smiled warmly and explained, \"Choose a strong secret password just like locking a precious treasure box! Never pick easy guesses like '1234' or your own first name!\" Laughing playfully, careless Sara suggested typing 'sara123' because it felt easy to remember. Wait, clever Amina thought carefully! Anyone sitting nearby could guess 'sara123' in two short seconds and accidentally erase their saved drawing files! Instead, Amina remembered her favorite sunny snack and invented a clever, easy-to-remember phrase mixing letters, numbers, and a symbol: 'Mango!47Blue'! Next, Miss Nadia showed both girls one more golden rule: never write passwords on sticky desk notes or share them with classmates, only keep them safely with parents! When playful classmate Yasir teased them trying to guess their password from across the desk, neither '1234' nor 'sara' worked at all! Smiling proudly, Amina and Sara kept their story drawings safe inside their locked digital treasure box. Amina thanked Miss Nadia warmly for teaching them how strong locks keep digital work completely safe.",
+          "moral": "Strong, private passwords protect our digital work just like a sturdy lock.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-199-UR",
+          "dir": "rtl",
+          "title": "خفیہ پاس ورڈ والا محفوظ تالا",
+          "story": "جمعرات کو اسکول کے کمپیوٹر کمرے میں استانی نادیہ نے نو سالہ آمنہ اور اس کی ساتھی سارہ کو کلاس کے ٹیبلیٹ پر تصویروں اور کہانیوں کا الگ فولڈر دیا! کھولنے سے پہلے استانی نادیہ نے مسکرا کر سمجھایا، \"اپنے خزانے کے ڈبے کی طرح اس پر بھی مضبوط خفیہ پاس ورڈ لگاؤ! کبھی '۱۲۳۴' یا اپنا نام مت رکھنا!\" ہنستے ہوئے سارہ نے کہا کہ 'سارہ ۱۲۳' رکھ لیتے ہیں کیونکہ وہ یاد رکھنا آسان ہے۔ مگر ہوشیار آمنہ نے سوچا کہ پاس بیٹھا کوئی بھی بچہ 'سارہ ۱۲۳' فوراً سوچ کر ان کی محفوظ تصویریں مٹا سکتا ہے! اس لیے آمنہ نے اپنے پسندیدہ پھل، گنتی اور رنگ ملا کر ایک ہوشیار اور انوکھا پاس ورڈ بنایا: 'آم!۴۷نیلا'۔ استانی نادیہ نے ایک اور سنہرا اصول بتایا: اپنا پاس ورڈ میز پر کاغذ پر مت لکھو اور نہ کسی دوست کو بتاؤ، صرف امی ابو کو بتا کر رکھو! جب شرارتی یاسر نے دور سے اندازے لگائے تو نہ '۱۲۳۴' کھلا اور نہ 'سارہ' چلا! آمنہ اور سارہ نے استانی نادیہ کا شکریہ ادا کیا کہ مضبوط تالے سے ان کی محنت محفوظ رہی، اور دونوں خوشی سے مسکرا دیں۔",
+          "moral": "مضبوط اور خفیہ پاس ورڈ مضبوط تالے کی طرح ہماری ڈیجیٹل چیزوں کی حفاظت کرتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-199-RMU",
+          "dir": "ltr",
+          "title": "Khufiya Password Wala Mehfooz Taala",
+          "story": "Jumerat ko school ke computer kamre mein Ustani Nadia ne nau saala Amina aur uski sathi Sara ko class ke tablet par tasweeron aur kahaniyon ka alag folder diya! Kholne se pehle Ustani Nadia ne muskura kar samjhaya, \"Apne khazane ke dabbe ki tarah is par bhi mazboot khufiya password lagao! Kabhi '1234' ya sirf apna naam mat rakhna!\" Hanste hue Sara ne kaha ke 'sara123' rakh lete hain kyunki woh yaad rakhna aasan hai. Magar hoshyar Amina ne socha ke paas baitha koi bhi bacha 'sara123' fauran soch kar unki mehfooz tasweerein mita sakta hai! Isliye Amina ne apne pasandeeda phal, ginti aur rang mila kar huroof, hindson aur nishan ka ek hoshyar password banaya: 'Mango!47Blue'. Ustani Nadia ne ek aur sunehra usool bataya: apna password mez par kaghaz par mat likho aur na kisi dost ko batao, sirf Ammi Abbu ko bata kar rakho! Jab shararti Yasir ne door se andaze lagaye toh na '1234' khula aur na 'sara' chala! Amina aur Sara ne Ustani Nadia ka shukriya ada kiya ke mazboot taale se unki mehnat mehfooz rahi, aur dono khushi se muskura dein.",
+          "moral": "Mazboot aur khufiya password mazboot taale ki tarah hamari digital cheezon ki hifazat karta hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret password treasure lock story",
+          "online privacy kids tale",
+          "digital safety app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خفیہ پاس ورڈ کی کہانی",
+          "ڈیجیٹل حفاظت کا اصول",
+          "khufiya password wala mehfooz taala kahani",
+          "bachon ki digital stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-200",
+      "category_code": "C-035",
+      "story_number_in_category": 3,
+      "topic": "Think Before You Tap the Link",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-200-EN",
+          "dir": "ltr",
+          "title": "Zoya's Pause-and-Ask Rule",
+          "story": "On Sunday afternoon, eight-year-old Zoya sat on the living-room sofa reading an illustrated bird encyclopedia on her mother's computer. Suddenly, a bright flashing rainbow box popped up right in the middle of her bird page! Written in huge shiny yellow letters across the box were the words: \"Congratulations! Tap Here Right Now to Win Ten Free Toy Trains!\" Excitedly, Zoya moved her finger straight toward the bright green button! Just as her finger hovered one inch above the screen, Zoya remembered the golden \"Pause and Ask\" safety rule her older brother Tariq taught her last week! Freezing her hand calmly, Zoya noticed two suspicious clues right away: first, her bird encyclopedia never ran toy contests, and second, the colorful pop-up box looked messy with strange spelling errors! Instead of tapping curiously, smart Zoya called Mother over to the desk right away. Smiling proudly, Mother praised Zoya's calm thinking and closed the sneaky trick window cleanly with one safe click, reminding Zoya that real prizes never pop up out of nowhere asking for taps! Feeling proud and smart, Zoya returned happily to reading about cheerful mountain sparrows and colorful robins in peace.",
+          "moral": "Always pause and ask a trusted adult before tapping strange pop-ups or links.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-200-UR",
+          "dir": "rtl",
+          "title": "لنک دبانے سے پہلے سوچو",
+          "story": "اتوار کی دوپہر آٹھ سالہ زویا صوفے پر بیٹھی امی کے کمپیوٹر پر پرندوں کی تصویروں والی کتاب پڑھ رہی تھی۔ اچانک صفحے کے بیچ میں ایک چمکتا ہوا رنگین ڈبہ کھل آیا! اس ڈبے پر بڑے پیلے حروف میں لکھا تھا: \"مبارک ہو! دس مفت کھلونا ریل گاڑیاں جیتنے کے لیے ابھی یہاں دبائیں!\" خوش ہو کر زویا نے انگلی ہرے بٹن کی طرف بڑھائی! بٹن دبانے سے ذرا پہلے زویا کو وہ سنہرا حفاظتی اصول یاد آ گیا جو پچھلے ہفتے اس کے بڑے بھائی طارق نے سکھایا تھا: \"رکو اور بڑوں سے پوچھو!\" اپنا ہاتھ روک کر زویا نے دو مشکوک باتیں دیکھیں: پہلی یہ کہ پرندوں کی کتاب کھلونوں کا کوئی مقابلہ نہیں کراتی، اور دوسری یہ کہ ڈبے میں الفاظ بھی غلط لکھے تھے! تجسس میں بٹن دبانے کے بجائے ہوشیار زویا نے فوراً امی کو میز کے پاس بلا لیا۔ امی نے خوش ہو کر زویا کی سمجھداری کی تعریف کی اور ایک کلک سے وہ دھوکے والا ڈبہ بند کر دیا۔ امی نے بتایا کہ اصلی انعام کبھی اسکرین پر اچانک آ کر بٹن دبانے کا نہیں کہتے! زویا خوشی سے دوبارہ پہاڑی چڑیوں اور رنگین پرندوں کے بارے میں پڑھنے لگی۔",
+          "moral": "اسکرین پر آنے والے کسی بھی انجان لنک یا ڈبے کو دبانے سے پہلے ہمیشہ رکیں اور بڑوں سے پوچھیں۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-200-RMU",
+          "dir": "ltr",
+          "title": "Link Dabane Se Pehle Socho",
+          "story": "Itwar ki dopehar aath saala Zoya sofe par baithi Ammi ke computer par parindon ki tasweeron wali kitab parh rahi thi. Achanak safhe ke beech mein ek chamakta hua rangeen dabba khul aaya! Is dabbe par bade peele huroof mein likha tha: \"Mubarak ho! Das muft khilona rail-gariyan jeetne ke liye abhi yahan dabayein!\" Khush ho kar Zoya ne ungli hare button ki taraf badhayi! Button dabane se zara pehle Zoya ko woh sunehra hifazati usool yaad aa gaya jo pichle hafte uske bade bhai Tariq ne sikhaya tha: \"Ruko aur badon se poocho!\" Apna haath rok kar Zoya ne do mashkook baatein dekhin: pehli yeh ke parindon ki kitab khilonon ka koi muqabla nahi karati, aur doosri yeh ke dabbe mein alfaaz bhi ghalat likhe the! Tajassus mein button dabane ke bajaye hoshyar Zoya ne fauran Ammi ko mez ke paas bula liya. Ammi ne khush ho kar Zoya ki samajhdari ki tareef ki aur ek click se woh dhoke wala dabba band kar diya. Ammi ne bataya ke asli inaam kabhi screen par achanak aa kar button dabane ka nahi kehte! Zoya khushi se dobara pahadi chidiyon aur rangeen parindon ke baare mein parhne lagi.",
+          "moral": "Screen par aane wale kisi bhi anjaan link ya dabbe ko dabane se pehle hamesha rukein aur badon se poochein.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "think before you tap link story",
+          "pop-up safety kids tale",
+          "internet smarts app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "لنک دبانے سے پہلے سوچو کہانی",
+          "انٹرنیٹ سے بچاؤ کی تدبیر",
+          "link dabane se pehle socho kahani",
+          "bachon ki digital stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-201",
+      "category_code": "C-035",
+      "story_number_in_category": 4,
+      "topic": "Kind Words Behind the Screen",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-201-EN",
+          "dir": "ltr",
+          "title": "Sami's Cheerful Class Message",
+          "story": "On Friday afternoon, ten-year-old Sami and his classmates shared their colorful cardboard bird-feeder photos inside their supervised School Art Chat Group! Most students typed kind, encouraging notes like \"Lovely colors!\" and \"Great job!\" However, noisy classmate Yasir felt grumpy after his own glue bottle spilled earlier, so he typed a mean message under shy classmate Daniyal's crooked wooden feeder photo: \"That looks crooked and messy!\" Sitting at his bedroom desk, Daniyal read the rude comment and immediately felt his chest sink sadly, wanting to delete his hard work right away! Watching from the next chair on the family computer, kind Sami frowned thoughtfully. Sami knew words typed on a screen hurt real feelings just as much as words spoken face-to-face! Immediately, Sami typed a warm, honest reply right below Daniyal's photo: \"I love how sturdy your roof looks, Daniyal—birds will stay super dry inside!\" Soon, three more classmates added happy stars and friendly compliments, cheering Daniyal right up! Noticing everyone cheering kindly, quiet Yasir felt ashamed and politely typed \"Sorry, Daniyal, nice job!\" Choosing kindness behind the screen brightened everyone's afternoon and made the whole class feel welcome.",
+          "moral": "Kind, respectful words matter online just as much as face-to-face.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-201-UR",
+          "dir": "rtl",
+          "title": "اسکرین کے پیچھے پیارے الفاظ",
+          "story": "جمعہ کی دوپہر دس سالہ سمیع اور اس کے ہم جماعتوں نے اسکول کے محفوظ آرٹ گروپ میں پرندوں کے گھونسلوں کی رنگین تصویریں بھیجیں! زیادہ تر بچوں نے پیارے اور حوصلہ بڑھانے والے پیغام لکھے جیسے \"بہت خوبصورت رنگ!\" اور \"شاباش!\" مگر شرارتی یاسر کا اپنا گوند گرنے کی وجہ سے موڈ خراب تھا، اس لیے اس نے شرمیلے دانیال کی تھوڑی ٹیڑھی لکڑی والی تصویر کے نیچے برا پیغام لکھ دیا: \"یہ تو ٹیڑھا اور گندا لگتا ہے!\" اپنے کمرے میں بیٹھ کر دانیال نے وہ سخت بات پڑھی تو اس کا دل بہت اداس ہو گیا اور وہ اپنی محنت کی تصویر ہٹانے لگا! گھر کے کمپیوٹر پر دیکھتے ہوئے مہربان سمیع کو بہت برا لگا۔ سمیع جانتا تھا کہ اسکرین پر لکھے گئے الفاظ بھی سامنے کہی گئی بات کی طرح دل دکھاتے ہیں! سمیع نے فوراً دانیال کی تصویر کے نیچے پیارا اور سچا جواب لکھا: \"دانیال، اس کی مضبوط چھت بہت اچھی ہے، بارش میں پرندے اندر بالکل خشک رہیں گے!\" جلد ہی تین اور بچوں نے ستارے اور اچھے پیغام بھیجے جس سے دانیال خوش ہو گیا! یاسر نے شرمندہ ہو کر معافی مانگی، اور اسکرین پر اچھے الفاظ نے پوری کلاس کی دوپہر خوشگوار بنا دی۔",
+          "moral": "اسکرین پر لکھتے وقت بھی سامنے بولنے کی طرح پیارے اور باادب الفاظ استعمال کرنے چاہئیں۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-201-RMU",
+          "dir": "ltr",
+          "title": "Screen Ke Peeche Pyare Alfaaz",
+          "story": "Jummah ki dopehar das saala Sami aur uske hum-jamaaton ne school ke mehfooz art group mein parindon ke ghonslon ki rangeen tasweerein bhejin! Zyada-tar bachon ne pyare aur hausla badhane wale paigham likhe jaise \"Bohot khoobsurat rang!\" aur \"Shabash!\" Magar shararti Yasir ka apna gond girne ki wajah se mood kharab tha, isliye usne sharmeele Daniyal ki thodi terhi lakri wali tasweer ke neeche bura paigham likh diya: \"Yeh toh terha aur ganda lagta hai!\" Apne kamre mein baith kar Daniyal ne woh sakht baat parhi toh uska dil bohot udaas ho gaya aur woh apni mehnat ki tasweer hatane laga! Ghar ke computer par dekhte hue meherban Sami ko bohot bura laga. Sami jaanta tha ke screen par likhe gaye alfaaz bhi saamne kahi gayi baat ki tarah dil dukhate hain! Sami ne fauran Daniyal ki tasweer ke neeche pyara aur sacha jawab likha: \"Daniyal, iski mazboot chhat bohot achi hai, barish mein parinde andar bilkul khushk rahein ge!\" Jald hi teen aur bachon ne sitare aur ache paigham bheje jisse Daniyal khush ho gaya! Yasir ne sharminda ho kar maafi maangi, aur screen par ache alfaaz ne poori class ki dopehar khushgawar bana di.",
+          "moral": "Screen par likhte waqt bhi saamne bolne ki tarah pyare aur ba-adab alfaaz istemal karne chahiyein.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "kind words behind screen story",
+          "digital kindness kids tale",
+          "online manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اسکرین کے پیچھے پیارے الفاظ کہانی",
+          "آن لائن اخلاق اور ہمدردی",
+          "screen ke peeche pyare alfaaz kahani",
+          "bachon ki digital stories"
+        ]
+      }
+    }
+  ]
+}

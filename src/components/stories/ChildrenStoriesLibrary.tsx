@@ -55,7 +55,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   isAdmin = false,
   ownerEmail,
 }) => {
-  // Navigation state: Category Grid (C-001..C-033) -> Category Headings -> Story Detail (CS-001..CS-191)
+  // Navigation state: Category Grid (C-001..C-063) -> Category Headings -> Story Detail (CS-001..CS-401)
   const [selectedCategoryCode, setSelectedCategoryCode] = useState<string | null>(null);
   const [selectedStoryCode, setSelectedStoryCode] = useState<string | null>(null);
 
@@ -950,7 +950,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
               className="px-3.5 py-2 min-h-[42px] rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold flex items-center gap-1.5 whitespace-nowrap cursor-pointer transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>All 33 Categories</span>
+              <span>All {CHILDREN_STORY_CATEGORIES.length} Categories</span>
             </button>
             <span className="text-xs font-mono font-bold text-slate-500">
               {selectedCategory.category_code} · {categoryStories.length} Stories
@@ -1127,7 +1127,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   }
 
   // ============================================================================
-  // LEVEL 1: ALL 33 CATEGORIES DIRECTORY VIEW (C-001 .. C-033)
+  // LEVEL 1: ALL 63 CATEGORIES DIRECTORY VIEW (C-001 .. C-063)
   // ============================================================================
   const isUrdu = selectedLanguage === 'ur';
 
@@ -1163,7 +1163,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             ) : (
               <ShieldCheck className="w-4 h-4" />
             )}
-            <span>Scan All 33 Categories</span>
+            <span>Scan All {CHILDREN_STORY_CATEGORIES.length} Categories</span>
           </button>
         </div>
       )}
@@ -1177,7 +1177,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search C-001..C-033, CS-001..CS-191, headings, or keywords..."
+              placeholder="Search C-001..C-063, CS-001..CS-401, headings, or keywords..."
               className="w-full pl-10 pr-4 py-2.5 min-h-[42px] bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-sky-500"
             />
           </div>
@@ -1206,8 +1206,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
 
         <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 text-xs font-semibold text-slate-500 tabular-nums">
           <span>
-            {filteredCategories.length} Categories (C-001–C-033) ·{' '}
-            {CHILDREN_STORIES_MASTER.length} Stories (CS-001–CS-191)
+            {filteredCategories.length} Categories (C-001–C-063) ·{' '}
+            {CHILDREN_STORIES_MASTER.length} Stories (CS-001–CS-401)
           </span>
           <span>
             Reading Progress: {totalReadStories} / {CHILDREN_STORIES_MASTER.length}{' '}
@@ -1256,15 +1256,15 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
         </div>
       )}
 
-      {/* 33 Categories Grid */}
+      {/* 63 Categories Grid */}
       {filteredCategories.length === 0 ? (
         <div className="bg-white rounded-2xl border border-slate-200/90 p-10 text-center space-y-2">
           <p className="text-base font-bold text-slate-800">
             No matching categories found
           </p>
           <p className="text-sm text-slate-500">
-            Try clearing your search query or age filter to browse all 33 story
-            categories.
+            Try clearing your search query or age filter to browse all{' '}
+            {CHILDREN_STORY_CATEGORIES.length} story categories.
           </p>
         </div>
       ) : (

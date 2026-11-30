@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-36",
+  "category_code": [
+    "C-031",
+    "C-032"
+  ],
+  "story_codes": [
+    "CS-176",
+    "CS-177",
+    "CS-178",
+    "CS-179",
+    "CS-180"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-176",
+      "category_code": "C-031",
+      "story_number_in_category": 6,
+      "topic": "The Jungle Olympics",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-176-EN",
+          "dir": "ltr",
+          "title": "Team Cedar's Egg Relay",
+          "story": "Every spring, animals in Green Pine Jungle held the cheerful Jungle Olympics beside the sunny river meadow. This year's main event was the Three-Step Egg Relay! Every team of three friends had to carry a painted wooden egg safely across a tall grassy hill, a slippery mud log, and a rushing shallow stream without dropping it. Speedy cheetah cub Zuri picked two fast runners right away, leaving quiet tortoise Toto and tiny bluebird Chini sitting alone near the bench! Smiling warmly, playful monkey Minto walked over and asked, \"Will you both team up with me?\" Cheerfully, they joined Team Cedar! When the brass horn blew, speedy teams sprinted wildly uphill, yet bumped into bushes and dropped their wooden eggs twice! Meanwhile, Team Cedar used smart teamwork! Swift Minto dashed cleanly up the grassy hill first and passed the smooth wooden egg gently to Toto. Walking slowly with wide flat feet, sturdy Toto crossed the slippery mud log steadily without wobbling! Next, flapping over the rushing stream smoothly, Chini carried the lightweight egg carefully in her padded straw basket right past the finish line while cheering crowds clapped! Every team clapped happily together.",
+          "moral": "True teamwork uses everyone's unique strengths instead of speed alone.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-176-UR",
+          "dir": "rtl",
+          "title": "جنگل کے اولمپکس",
+          "story": "ہر بہار میں ہرے جنگل کے جانور دریا کنارے میدان میں خوشگوار جنگل اولمپکس کھیلتے تھے۔ اس سال کا خاص مقابلہ تین مرحلوں والی انڈے کی دوڑ تھی! تین دوستوں کی ہر ٹولی کو لکڑی کا رنگا ہوا انڈا گرائے بغیر اونچی گھاس والی پہاڑی، پھسلن والے لکڑی کے تنے اور تیز ندی کے پار لے جانا تھا۔ تیز چیتے زوری نے فوراً دو تیز دوڑنے والے چن لیے، اور خاموش کچھوے ٹوٹو اور ننھی چڑیا چنی کو بینچ کے پاس اکیلا چھوڑ دیا! شرارتی بندر منٹو مسکرا کر آیا اور پوچھا، \"کیا تم دونوں میری ٹولی میں شامل ہو گے؟\" دونوں خوشی سے مان گئے! باجا بجتے ہی تیز ٹولیاں اندھا دھند بھاگیں، مگر جھاڑیوں سے ٹکرا کر دو بار انڈا گرا دیا! ادھر منٹو کی ٹولی نے سمجھداری سے کام لیا! تیز منٹو پہاڑی پر چڑھا اور انڈا ٹوٹو کو دیا۔ چوڑے پاؤں والے مضبوط ٹوٹو نے پھسلن والا تنا آرام سے بغیر ڈگمگائے پار کیا! پھر چنی نے ہلکا انڈا گھاس کی نرم ٹوکری میں رکھ کر ندی کے پار جیت کی لکیر پار کی، اور سب نے تالیاں بجائیں! سب ٹولیوں نے ایک دوسرے کو مبارکباد دی۔",
+          "moral": "اصل ٹیم ورک صرف تیزی سے نہیں بلکہ ہر ساتھی کی الگ خوبی ملانے سے جیتتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-176-RMU",
+          "dir": "ltr",
+          "title": "Jungle Ke Olympics",
+          "story": "Har bahar mein hare jungle ke janwar darya kinare maidan mein khushgawar Jungle Olympics khelte the. Is saal ka khaas muqabla teen marhalon wali anday ki daud thi! Teen doston ki har toli ko lakri ka ranga hua anda giraye baghair oonchi ghaas wali pahadi, phislan wale lakri ke tane aur tez nadi ke paar le jana tha. Tez cheete Zuri ne fauran do tez daudne wale chun liye, aur khamosh kachhue Toto aur nanhi chidiya Chini ko bench ke paas akela chhod diya! Shararti bandar Minto muskura kar aaya aur poocha, \"Kya tum dono meri toli mein shamil ho ge?\" Dono khushi se maan gaye! Baaja bajte hi tez toliyan andha-dhund bhaagin, magar jhadiyon se takra kar do baar anda gira diya! Idhar Minto ki toli ne samajhdari se kaam liya! Tez Minto pahadi par chadha aur anda Toto ko diya. Chaude paon wale mazboot Toto ne phislan wala tana aaram se baghair dagmagaye paar kiya! Phir Chini ne halka anda ghaas ki narm tokri mein rakh kar nadi ke paar jeet ki lakeer paar ki, aur sab ne taliyan bajayin! Sab toliyon ne ek doosre ko mubarakbad di.",
+          "moral": "Asal teamwork sirf tezi se nahi balke har sathi ki alag khoobi milane se jeet'ta hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "jungle olympics story",
+          "teamwork sportsmanship kids tale",
+          "jungle stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جنگل کے اولمپکس کہانی",
+          "ٹیم ورک اور کھیل کا جذبہ",
+          "jungle ke olympics kahani",
+          "bachon ki jungle stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-177",
+      "category_code": "C-031",
+      "story_number_in_category": 7,
+      "topic": "The Day the Animals Changed Their Roles",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-177-EN",
+          "dir": "ltr",
+          "title": "Role-Swap Friday in Banyan Woods",
+          "story": "In Sunny Banyan Jungle, three good friends often teased one another about their daily jobs! Night-guard owl Huma watched over sleepy nests until dawn, river-builder beaver Koko cleared heavy driftwood away from streams, and tall giraffe Lamby picked high ripe mangoes for tiny babies. One morning, tired Koko grumbled, \"Sitting awake in a dark tree like Huma looks super easy!\" Huma hooted back, \"Pushing sticks in cool water looks easier than guarding shadows!\" Laughing softly, Lamby claimed both jobs sounded simpler than bending his long neck! Each thought their own work was the hardest of all. Hearing them argue, wise elephant Dada Moti smiled and announced, \"Tomorrow is Role-Swap Friday!\" Next day, sleepy Koko climbed a branch to guard at sunset, yet his eyes drooped within twenty minutes! Meanwhile, tall Lamby knelt clumsily inside mud trying to stack slippery twigs, hurting his knees, while tiny Huma puffed hard failing to reach heavy high mangoes with small wings! By noon, all three tired friends met back in the clearing laughing softly, apologizing warmly, and appreciating how hard every single job truly is. Happily, they returned to their own roles with deep respect.",
+          "moral": "Stepping into someone else's shoes helps us respect everyone's hard work.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-177-UR",
+          "dir": "rtl",
+          "title": "جس دن جانوروں نے اپنے کام بدلے",
+          "story": "برگد والے جنگل میں تین اچھے دوست اکثر اپنے روزانہ کے کاموں پر ایک دوسرے کو چھیڑتے رہتے تھے! الو ہما رات بھر سوتے گھونسلوں کی رکھوالی کرتی، محنتی کوکو ندی سے بھاری لکڑیاں ہٹاتا اور لمبا زرافہ لمبی اونچے درختوں سے چھوٹے بچوں کے لیے میٹھے آم توڑتا۔ ایک صبح تھکے کوکو نے شکایت کی، \"ہما کی طرح اندھیرے درخت میں جاگ کر بیٹھنا تو بہت آسان لگتا ہے!\" ہما بولی، \"ٹھنڈے پانی میں لکڑیاں ہٹانا پہرہ دینے سے زیادہ آسان ہے!\" لمبی نے بھی ہنس کر دونوں کے کام کو آسان بتایا۔ ہر کوئی اپنا کام سب سے مشکل سمجھتا تھا۔ ان کی بحث سن کر عقلمند ہاتھی دادا موتی نے مسکرا کر کہا، \"کل سب اپنے کام بدلیں گے!\" اگلے دن کوکو رات کا پہرہ دینے شاخ پر بیٹھا، مگر بیس منٹ میں ہی نیند آنے لگی! ادھر اونچا لمبی کیچڑ میں جھک کر پھسلتی لکڑیاں ہٹاتے ہوئے گھٹنوں سے تھک گیا، جبکہ ننھی ہما چھوٹے پروں سے بھاری آم نہ توڑ سکی! دوپہر کو تینوں نے ہنستے ہوئے معافی مانگی اور خوشی سے اپنے پرانے کاموں پر لوٹ گئے۔ سب نے سمجھا کہ ہر کسی کی محنت اہم ہے۔",
+          "moral": "دوسروں کی مشکلات اور محنت کو سمجھنے سے سب کے کام کی عزت بڑھتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-177-RMU",
+          "dir": "ltr",
+          "title": "Jis Din Janwaron Ne Apne Kaam Badle",
+          "story": "Bargad wale jungle mein teen ache dost aksar apne rozana ke kaamon par ek doosre ko chhedte rehte the! Ullu Huma raat bhar sote ghonslon ki rakhwali karti, mehnati Koko nadi se bhaari lakriyan hatata aur lamba zarafa Lamby oonche darakhton se chote bachon ke liye meethe aam todta. Ek subah thake Koko ne shikayat ki, \"Huma ki tarah andhere darakht mein jaag kar baithna toh bohot aasan lagta hai!\" Huma boli, \"Thande paani mein lakriyan hatana pehra dene se zyada aasan hai!\" Lamby ne bhi hans kar dono ke kaam ko aasan bataya. Har koi apna kaam sab se mushkil samajhta tha. Unki behas sun kar aqalmand haathi Dada Moti ne muskura kar kaha, \"Kal sab apne kaam badlein ge!\" Agle din Koko raat ka pehra dene shaakh par baitha, magar bees minute mein hi neend aane lagi! Idhar ooncha Lamby keechad mein jhuk kar phisalti lakriyan hatate hue ghutnon se thak gaya, jabke nanhi Huma chote paron se bhaari aam na tod saki! Dopehar ko teeno ne hanste hue maafi maangi aur khushi se apne purane kaamon par laut gaye. Sab ne samjha ke har kisi ki mehnat ahem hai.",
+          "moral": "Doosron ki mushkilaat aur mehnat ko samajhne se sab ke kaam ki izzat badhti hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "animals changed roles story",
+          "empathy and respect kids tale",
+          "jungle app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جانوروں کے کام بدلنے کی کہانی",
+          "دوسروں کی محنت کی عزت",
+          "janwaron ne apne kirdar badle kahani",
+          "bachon ki jungle stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-178",
+      "category_code": "C-032",
+      "story_number_in_category": 1,
+      "topic": "The Magic Clock That Could Stop Time",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-178-EN",
+          "dir": "ltr",
+          "title": "Faris's Quiet Frozen Afternoon",
+          "story": "Nine-year-old Faris hated checking the wall clock! Every afternoon, he wasted precious minutes hunting missing shoes or staring out windows, then complained loudly, \"There is never enough time to finish homework and play!\" One rainy Saturday, Grandpa gave Faris a shiny brass pocket watch with a tiny silver star button. \"Be careful, Faris,\" Grandpa smiled wisely. \"Press this button, and all time pauses safely for you!\" Excitedly, Faris tested the silver button right before his evening homework! Click! Immediately, raindrops stopped hanging in mid-air like shiny glass beads, the spinning fan froze silently, and his playful puppy Moti stood frozen with one paw lifted! At first, Faris cheered happily, thinking he now had endless time to play alone! Yet soon, everything felt strangely lonely! His warm soup wouldn't pour, his puppy couldn't chase the ball, and his sister Sara stood silent like a painted statue without laughing! Feeling sad and lonely in the silent room, Faris pressed the silver button again right away! Click! Laughing birds sang outside, Moti barked cheerfully, and Faris smiled warmly, deciding to manage his real minutes wisely every day.",
+          "moral": "Time is meant to be shared and used wisely, not wasted alone.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-178-UR",
+          "dir": "rtl",
+          "title": "وقت روکنے والی جادوئی گھڑی",
+          "story": "نو سالہ فارس کو دیوار والی گھڑی دیکھنا بالکل اچھا نہیں لگتا تھا! ہر دوپہر وہ کھوئے ہوئے جوتے ڈھونڈنے یا کھڑکی سے باہر دیکھنے میں قیمتی منٹ ضائع کرتا اور پھر شکایت کرتا، \"کام اور کھیل کے لیے وقت ہی نہیں بچتا!\" ایک بارش والے ہفتے کو دادا جان نے فارس کو پیتل کی چمکتی جیبی گھڑی دی جس پر چاندی کے ستارے والا چھوٹا بٹن تھا۔ دادا جان مسکرا کر بولے، \"خیال رکھنا فارس، یہ بٹن دبانے سے سارا وقت رک جاتا ہے!\" فارس نے شام کو پڑھائی سے پہلے خوشی سے بٹن دبایا! کلک! فوراً بارش کی بوندیں شیشے کے موتیوں کی طرح ہوا میں رک گئیں، گھومتا پنکھا تھم گیا اور اس کا پلا موتی ایک پاؤں اٹھائے رک گیا! شروع میں فارس خوش ہوا کہ اب کھیلنے کا بہت وقت ہے! مگر جلد ہی ہر چیز اداس اور سنسان لگنے لگی! اس کا گرم سوپ برتن سے نہ نکلا، موتی گیند کے پیچھے نہ دوڑ سکا اور بہن سارہ تصویر کی طرح خاموش کھڑی رہی! تنہائی سے گھبرا کر فارس نے فوراً بٹن دوبارہ دبایا! چڑیاں چہچہا اٹھیں، اور فارس نے روز اپنا اصل وقت سمجھداری سے استعمال کرنے کا فیصلہ کیا۔",
+          "moral": "وقت کی قدر کرنی چاہیے اور اپنے ہر لمحے کو سمجھداری اور خوشی سے استعمال کرنا چاہیے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-178-RMU",
+          "dir": "ltr",
+          "title": "Waqt Rokne Wali Jadui Ghadi",
+          "story": "Nau saala Faris ko deewar wali ghadi dekhna bilkul acha nahi lagta tha! Har dopehar woh khoye hue joote dhoondne ya khidki se bahar dekhne mein qeemti minute zaya karta aur phir shikayat karta, \"Kaam aur khel ke liye waqt hi nahi bachta!\" Ek barish wale hafte ko Dada Jaan ne Faris ko peetal ki chamakti jebi ghadi di jis par chandi ke sitare wala chota button tha. Dada Jaan muskura kar bole, \"Khayal rakhna Faris, yeh button dabane se saara waqt ruk jata hai!\" Faris ne shaam ko parhai se pehle khushi se button dabaya! Click! Fauran barish ki boondein sheeshe ke motiyon ki tarah hawa mein ruk gayin, ghoomta pankha tham gaya aur uska pilla Moti ek paon uthaye ruk gaya! Shuru mein Faris khush hua ke ab khelne ka bohot waqt hai! Magar jald hi har cheez udaas aur sunsaan lagne lagi! Uska garam soup bartan se na nikla, Moti gend ke peeche na daud saka aur behan Sara tasweer ki tarah khamosh khadi rahi! Tanhai se ghabra kar Faris ne fauran button dobara dabaya! Chidiyan chehchaha uthin, aur Faris ne roz apna asal waqt samajhdari se istemal karne ka faisla kiya.",
+          "moral": "Waqt ki qadar karni chahiye aur apne har lamhe ko samajhdari aur khushi se istemal karna chahiye.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "magic clock stop time story",
+          "value of time kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "وقت روکنے والی جادوئی گھڑی کہانی",
+          "وقت کی قدر کی کہانی",
+          "waqt rokne wali jadui ghadi kahani",
+          "bachon ki time travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-179",
+      "category_code": "C-032",
+      "story_number_in_category": 2,
+      "topic": "A Journey to the Age of Dinosaurs",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-179-EN",
+          "dir": "ltr",
+          "title": "The Glass Time Bubble Ride",
+          "story": "Ten-year-old twins Amina and Zain loved studying dinosaur fossils inside their school science library. One sunny Saturday, Uncle Karim invited them inside his university museum's newest wonder: the glowing Glass Time Bubble, a safe travel dome that lets young students visit past ages quietly without disturbing history! Stepping onto soft velvet seats inside the clear round dome with notebooks ready, Uncle Karim turned the golden year dial far back millions of years! Whoosh! Gently, the museum walls faded into a warm, misty fern valley filled with giant green pine trees! Safely hidden inside their quiet glass bubble, Amina and Zain gasped softly! Right beside a calm lake, two tall plant-eating dinosaurs stretched long graceful necks to munch high treetop needles peacefully! \"Look, Zain! There is no green grass or rose bushes anywhere, only tall ferns and pine cones!\" Amina whispered excitedly, sketching every detail neatly. Next, they spotted huge three-toed footprints along muddy shores and measured them cleanly with their window ruler! Returning gently back to Saturday afternoon, both twins smiled proudly, ready to share real history and science facts with their classmates on Monday.",
+          "moral": "Curiosity and careful observation make learning science and history exciting.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-179-UR",
+          "dir": "rtl",
+          "title": "ڈائنوسار کے زمانے کا سفر",
+          "story": "دس سالہ جڑواں بہن بھائی آمنہ اور زین کو اسکول کی لائبریری میں ڈائنوسار کے پرانے نشانوں والی کتابیں پڑھنا بہت پسند تھا۔ ہفتے کی روشن صبح کریم چچا نے انہیں عجائب گھر کی نئی ایجاد دکھائی: چمکتا ہوا شیشے کا وقت والا بلبلہ، جو بچوں کو تاریخ بدلے بغیر محفوظ طریقے سے پرانے زمانے کی سیر کراتا تھا! کاپیاں سنبھال کر گول شیشے کے کمرے میں بیٹھتے ہی کریم چچا نے سنہری گھڑی لاکھوں سال پیچھے گھما دی! زوں! عجائب گھر کی دیواریں دھندلی ہری وادی میں بدل گئیں جہاں اونچے درخت اگے تھے! محفوظ شیشے میں بیٹھے آمنہ اور زین حیرت سے دیکھنے لگے! جھیل کے کنارے پودے کھانے والے دو لمبی گردن والے ڈائنوسار آرام سے اونچی شاخوں کے پتے کھا رہے تھے! آمنہ نے کاپی میں تصویر بناتے ہوئے کہا، \"زین دیکھو! یہاں زمین پر گھاس یا پھول نہیں ہیں، صرف اونچے پودے ہیں!\" پھر انہوں نے گیلی مٹی میں تین انگلیوں والے بڑے قدموں کے نشان دیکھے اور کھڑکی کے پیمانے سے ناپے! ہفتے کی دوپہر میں واپس آ کر دونوں بچے خوش تھے کہ وہ پیر کو اسکول میں یہ سب بتائیں گے۔",
+          "moral": "تجسس اور شوق سے دیکھنے پر سائنس اور تاریخ سیکھنا بہت دلچسپ بن جاتا ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-179-RMU",
+          "dir": "ltr",
+          "title": "Dinosaur Ke Zamane Ka Safar",
+          "story": "Das saala judwan behan bhai Amina aur Zain ko school ki library mein dinosaur ke purane nishanon wali kitabein parhna bohot pasand tha. Hafte ki roshan subah Kareem Chacha ne unhein ajaib-ghar ki nayi ijad dikhayi: chamakta hua sheeshe ka waqt wala bulbula, jo bachon ko tareekh badle baghair mehfooz tareeqe se purane zamane ki sair karata tha! Copiyan sambhal kar gol sheeshe ke kamre mein baithte hi Kareem Chacha ne sunehri ghadi lakhon saal peeche ghuma di! Zoon! Ajaib-ghar ki deewarein dhundli hari wadi mein badal gayin jahan oonche darakht uge the! Mehfooz sheeshe mein baithe Amina aur Zain hairat se dekhne lage! Jheel ke kinare paude khane wale do lambi gardan wale dinosaur aaram se oonchi shaakhon ke patte kha rahe the! Amina ne copy mein tasweer banate hue kaha, \"Zain dekho! Yahan zameen par ghaas ya phool nahi hain, sirf oonche paude hain!\" Phir unhon ne geeli mitti mein teen ungliyon wale bade qadmon ke nishan dekhe aur khidki ke paimane se naape! Hafte ki dopehar mein wapas aa kar dono bache khush the ke woh Peer ko school mein yeh sab batayein ge.",
+          "moral": "Tajassus aur shauq se dekhne par science aur tareekh seekhna bohot dilchasp ban jata hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "journey to age of dinosaurs story",
+          "science history kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ڈائنوسار کے زمانے کا سفر کہانی",
+          "سائنس اور تاریخ کی کہانی",
+          "dinosaur ke zamane ka safar kahani",
+          "bachon ki time travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-180",
+      "category_code": "C-032",
+      "story_number_in_category": 3,
+      "topic": "The Boy Who Visited Ancient Egypt",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-180-EN",
+          "dir": "ltr",
+          "title": "Bilal's Nile Papyrus Note",
+          "story": "Ten-year-old Bilal sighed loudly over his history book because memorizing ancient dates felt dry and dull. Seeing him frown, his historian aunt Khala Nadia smiled warmly and took him to her museum's Sandglass Time Room! Turning a glowing golden sandglass slowly, soft desert breeze swirled smoothly around them until bright sunshine opened beside the sparkling blue Nile River thousands of years ago! Blinking in amazement, Bilal spotted friendly builders shaping tall green river reeds into neat curved fishing boats and mixing dark river mud with dry straw to bake strong sun-dried bricks! Walking past shady date palms, Bilal met a cheerful nine-year-old scribe student named Taha sitting quietly beside a stone wall, painting neat bird, eye, and sun symbols onto smooth tan papyrus sheets using a dipped reed pen! Smiling politely, Taha showed Bilal how each little picture stood for real words and sounds, letting Bilal carefully paint a cheerful sun greeting on a spare scrap! Returning calmly to the museum when the sandglass finished trickling, excited Bilal hugged Khala Nadia, realizing history is full of real, creative everyday people waiting to be discovered. Ancient people were just as smart and creative as today!",
+          "moral": "History teaches us how creative and hardworking people shaped our world.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-180-UR",
+          "dir": "rtl",
+          "title": "قدیم مصر گھومنے والا بچہ",
+          "story": "دس سالہ بلال تاریخ کی کتاب دیکھ کر بور ہو رہا تھا کیونکہ پرانی تاریخیں یاد کرنا اسے خشک کام لگتا۔ اسے اداس دیکھ کر تاریخ جاننے والی خالہ نادیہ مسکرائیں اور اسے عجائب گھر کے ریت گھڑی والے کمرے میں لے گئیں! سنہری ریت والی گھڑی گھماتے ہی ٹھنڈی ہوا چلی اور دونوں ہزاروں سال پرانے قدیم مصر کے نیل دریا کے کنارے پہنچ گئے! حیرت سے دیکھتے ہوئے بلال نے دیکھا کہ کاریگر دریا کے ہرے پودوں سے مڑی ہوئی کشتیاں بنا رہے تھے اور دریا کی مٹی میں بھوسا ملا کر دھوپ میں پکی اینٹیں تیار کر رہے تھے! کھجور کے درختوں کے پاس بلال طہ نام کے نو سالہ طالب علم سے ملا جو پتھر کی دیوار کے پاس سرکنڈے کے قلم سے پودوں والے کاغذ پر پرندے، آنکھ اور سورج کی پیاری علامتیں لکھ رہا تھا! طہ نے مسکرا کر دکھایا کہ ہر تصویر ایک لفظ بتاتی ہے اور بلال کو سورج کی تصویر بنوائی! ریت ختم ہونے پر واپس آ کر بلال نے خالہ کا شکریہ ادا کیا اور شوق سے تاریخ پڑھنے لگا۔ اسے پتا چلا کہ قدیم لوگ بھی بہت ہوشیار اور محنتی تھے۔",
+          "moral": "تاریخ پڑھنے سے ہمیں پتا چلتا ہے کہ پرانے زمانے کے لوگ کتنے محنتی اور ذہین تھے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-180-RMU",
+          "dir": "ltr",
+          "title": "Qadeem Misr Ghoomne Wala Bacha",
+          "story": "Das saala Bilal tareekh ki kitab dekh kar bore ho raha tha kyunki purani tareekhein yaad karna use khushk kaam lagta. Use udaas dekh kar tareekh jaanne wali Khala Nadia muskurayin aur use ajaib-ghar ke rait-ghadi wale kamre mein le gayin! Sunehri rait wali ghadi ghumate hi thandi hawa chali aur dono hazaron saal purane qadeem Misr ke Neel darya ke kinare pohanch gaye! Hairat se dekhte hue Bilal ne dekha ke karigar darya ke hare paudon se mudi hui kashtiyan bana rahe the aur darya ki mitti mein bhoosa mila kar dhoop mein pakki eentein tayar kar rahe the! Khajoor ke darakhton ke paas Bilal Taha naam ke nau saala talib-e-ilm se mila jo pathar ki deewar ke paas sarkande ke qalam se paudon wale kaghaz par parinde, aankh aur sooraj ki pyari alamatein likh raha tha! Taha ne muskura kar dikhaya ke har tasweer ek lafz batati hai aur Bilal ko sooraj ki tasweer banwayi! Rait khatam hone par wapas aa kar Bilal ne Khala ka shukriya ada kiya aur shauq se tareekh parhne laga. Use pata chala ke qadeem log bhi bohot hoshyar aur mehnati the.",
+          "moral": "Tareekh parhne se humein pata chalta hai ke purane zamane ke log kitne mehnati aur zaheen the.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "boy visited ancient Egypt story",
+          "Nile papyrus history kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "قدیم مصر گھومنے والا بچہ کہانی",
+          "تاریخ اور دریافت کی کہانی",
+          "qadeem misr ghoomne wala bacha kahani",
+          "bachon ki time travel stories"
+        ]
+      }
+    }
+  ]
+}

@@ -19,9 +19,9 @@ export interface StoryImageAsset {
 }
 
 export interface StoryRecord {
-  category_code: string; // C-001 .. C-033
+  category_code: string; // C-001 .. C-063
   category_name: string;
-  story_code: string; // CS-001 .. CS-191
+  story_code: string; // CS-001 .. CS-401
   story_number_in_category: number;
   topic: string;
   age_group: string;
@@ -45,7 +45,7 @@ export interface StoryRecord {
 }
 
 export interface StoryCategoryRecord {
-  category_code: string; // C-001 .. C-033
+  category_code: string; // C-001 .. C-063
   category_number: number;
   category_name: string;
   category_name_ur: string;

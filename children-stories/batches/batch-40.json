@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-40",
+  "category_code": "C-034",
+  "story_codes": [
+    "CS-192",
+    "CS-193",
+    "CS-194",
+    "CS-195",
+    "CS-196"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-192",
+      "category_code": "C-034",
+      "story_number_in_category": 1,
+      "topic": "The Three Clay Jars (Save, Spend & Share)",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-192-EN",
+          "dir": "ltr",
+          "title": "Zain's Three Painted Clay Jars",
+          "story": "Every Friday evening, eight-year-old Zain received one hundred bright rupees from his grandfather for helping water the backyard rose bushes cleanly. Usually, Zain ran straight toward the corner toy shop on Saturday morning and spent every single rupee on shiny stickers and sugar candies before lunch! By Sunday afternoon, his pockets felt completely empty, and when his school announced a new colored pencil collection for needy classmates, Zain had zero rupees left to share. Seeing Zain frown beside his empty desk, wise Grandma brought out three plain brown clay jars and painted three cheerful labels with bright paint: Save, Spend, and Share! Gently smiling, Grandma showed Zain how splitting every hundred rupees into three small jars turns money into smart happiness: forty rupees in the Save jar for his dream blue bicycle, forty rupees in the Spend jar for small treats, and twenty rupees in the Share jar to help others kindly! Following Grandma's clever plan for four peaceful weeks, Zain felt super proud. He still enjoyed sweet treats on weekends, watched his bicycle savings grow steadily, and happily bought a whole pack of colored pencils to brighten a friend's schoolbag.",
+          "moral": "Splitting money into saving, spending, and sharing brings lasting joy and kindness.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-192-UR",
+          "dir": "rtl",
+          "title": "تین مٹی کے مرتبان: بچت، خرچ اور مدد",
+          "story": "ہر جمعہ کی شام آٹھ سالہ زین کو باغ کے پودوں کو پانی دینے پر دادا جان سے سو روپے ملتے تھے۔ عام طور پر زین ہفتے کی صبح سیدھا کھلونوں کی دکان پر جاتا اور سارے پیسے چمکتے اسٹیکر اور میٹھی ٹافیوں پر خرچ کر ڈالتا! اتوار کی دوپہر تک اس کی جیب بالکل خالی ہو جاتی، اور جب اسکول میں ضرورت مند ساتھیوں کے لیے رنگین پنسلوں کا ڈبہ جمع کرنے کی بات ہوئی تو زین کے پاس دینے کے لیے ایک روپیہ بھی نہ بچا۔ زین کو اداس دیکھ کر عقلمند دادی جان مٹی کے تین سادہ مرتبان لے کر آئیں اور ان پر پیارے رنگوں سے تین نام لکھ دیے: بچت، خرچ، اور مدد! دادی جان نے مسکرا کر زین کو سکھایا کہ سو روپے کو تین حصوں میں بانٹنے سے پیسوں سے اصل خوشی ملتی ہے: چالیس روپے نیلی سائیکل کے لیے بچت والے مرتبان میں، چالیس روپے چھوٹی چیزوں کے لیے خرچ والے مرتبان میں، اور بیس روپے دوسروں کی مدد والے مرتبان میں! چار ہفتوں تک اس پیارے طریقے پر چل کر زین بہت خوش ہوا۔ اسے چھوٹی خوشیاں بھی ملیں، سائیکل کی بچت بھی بڑھی، اور اس نے دوست کے لیے رنگین پنسلوں کا پیکٹ بھی خریدا۔",
+          "moral": "پیسوں کو بچت، خرچ اور دوسروں کی مدد میں بانٹنے سے دل کو اصلی خوشی ملتی ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-192-RMU",
+          "dir": "ltr",
+          "title": "Mitti Ke Teen Martaban: Bachat, Kharch Aur Madad",
+          "story": "Har Jummah ki shaam aath saala Zain ko bagh ke paudon ko paani dene par Dada Jaan se sau rupay milte the. Aam taur par Zain hafte ki subah seedha khilonon ki dukaan par jata aur saare paise chamakte sticker aur meethi toffeeyon par kharch kar daalta! Itwar ki dopehar tak uski jeb bilkul khali ho jaati, aur jab school mein zarooratmand sathiyon ke liye rangeen pencilon ka dabba jama karne ki baat hui toh Zain ke paas dene ke liye ek rupaya bhi na bacha. Zain ko udaas dekh kar aqalmand Dadi Jaan mitti ke teen sada martaban le kar aayin aur un par pyare rangon se teen naam likh diye: Bachat, Kharch, aur Madad! Dadi Jaan ne muskura kar Zain ko sikhaya ke sau rupay ko teen hisson mein baantne se paison se asal khushi milti hai: chalis rupay neeli cycle ke liye bachat wale martaban mein, chalis rupay choti cheezon ke liye kharch wale martaban mein, aur bees rupay doosron ki madad wale martaban mein! Chaar hafton tak is pyare tareeqe par chal kar Zain bohot khush hua. Use choti khushiyan bhi milin, cycle ki bachat bhi badhi, aur usne dost ke liye rangeen pencilon ka packet bhi khareeda.",
+          "moral": "Paison ko bachat, kharch aur doosron ki madad mein baantne se dil ko asli khushi milti hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "three clay jars saving story",
+          "save spend share kids tale",
+          "money lessons app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بچت خرچ اور مدد کہانی",
+          "بچوں کے لیے پیسوں کی سمجھ",
+          "bachat kharch aur madad kahani",
+          "bachon ki money stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-193",
+      "category_code": "C-034",
+      "story_number_in_category": 2,
+      "topic": "Wants vs Needs at the Village Fair",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-193-EN",
+          "dir": "ltr",
+          "title": "Sana's Smart Fair List",
+          "story": "On a sunny Sunday morning, nine-year-old Sana walked joyfully into the Spring Village Fair holding five hundred rupees saved over two whole months! Before leaving home, her father gave her one gentle tip: \"First buy what you truly need for school, then choose one fun treat you want!\" Walking past bright stalls, Sana spotted giant rainbow balloons, whistling paper birds, and sweet sugar cotton cones calling her name! Suddenly, she noticed a neat blue canvas stall selling sturdy school backpacks and warm cotton school socks. Remember, Sana's old canvas school shoe bag had torn at the zipper yesterday, and she truly needed a strong new bag for Monday morning! Pausing calmly beside the colorful balloon cart, Sana counted her coins carefully inside her cloth pouch. If she bought two fancy blinking toys first, she wouldn't have enough left for the sturdy school bag! Smiling proudly, clever Sana bought the strong blue school bag first for three hundred and fifty rupees. With her remaining hundred and fifty rupees, she happily bought one sweet mango juice glass and a painted wooden top, walking home smiling with both her real need and a cheerful treat.",
+          "moral": "Taking care of real needs before wants makes spending smart and joyful.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-193-UR",
+          "dir": "rtl",
+          "title": "گاؤں کے میلے میں ضرورت اور شوق کا فرق",
+          "story": "اتوار کی روشن صبح نو سالہ ثنا دو مہینوں میں جمع کیے ہوئے پانچ سو روپے لے کر خوشی سے بہار کے گاؤں والے میلے میں پہنچی! گھر سے نکلتے وقت ابو نے اسے ایک پیاری نصیحت کی تھی: \"پہلے اسکول کی اصل ضرورت کی چیز لینا، پھر اپنے شوق کی ایک پیاری چیز چننا!\" چمکتے اسٹالوں کے پاس سے گزرتے ہوئے ثنا نے بڑے رنگین غبارے، سیٹی والے کاغذی پرندے اور میٹھی روئی والی مٹھائی دیکھی! اچانک اس کی نظر نیلے کپڑے والے اسٹال پر پڑی جہاں مضبوط اسکول بیگ اور سوتی جرابیں بک رہی تھیں۔ ثنا کو یاد آیا کہ کل ہی اس کے پرانے بستے کی زپ ٹوٹ گئی تھی، اور پیر کی صبح کے لیے اسے واقعی ایک نئے مضبوط بستے کی ضرورت تھی! غباروں والی گاڑی کے پاس رک کر ثنا نے کپڑے کے بٹوے میں اپنے سکے گنے۔ اگر وہ پہلے دو چمکتے کھلونے خرید لیتی تو بستے کے لیے پیسے کم پڑ جاتے! ہوشیار ثنا نے مسکرا کر پہلے ساڑھے تین سو روپے میں مضبوط نیلا بستہ خریدا۔ بچے ہوئے ڈیڑھ سو روپے سے اس نے مزے سے ایک آم کا شربت پیا اور لکڑی کا رنگین لٹو خرید کر خوشی خوشی گھر لوٹ آئی۔",
+          "moral": "شوق سے پہلے اپنی اصلی ضرورت پوری کرنا عقلمندی اور خوشی کا بہترین طریقہ ہے۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-193-RMU",
+          "dir": "ltr",
+          "title": "Gaon Ke Mele Mein Zaroorat Aur Shauq Ka Farq",
+          "story": "Itwar ki roshan subah nau saala Sana do mahinon mein jama kiye hue paanch sau rupay le kar khushi se bahar ke gaon wale mele mein pohanchi! Ghar se nikalte waqt Abbu ne use ek pyari naseehat ki thi: \"Pehle school ki asal zaroorat ki cheez lena, phir apne shauq ki ek pyari cheez chunna!\" Chamakte stalon ke paas se guzarte hue Sana ne bade rangeen ghubbare, seeti wale kaghazi parinde aur meethi rui wali mithai dekhi! Achanak uski nazar neele kapre wale stall par padi jahan mazboot school bag aur sooti jurabein bik rahi thin. Sana ko yaad aaya ke kal hi uske purane baste ki zip toot gayi thi, aur Peer ki subah ke liye use waqai ek naye mazboot baste ki zaroorat thi! Ghubbaron wali gari ke paas ruk kar Sana ne kapre ke batwe mein apne sikke gine. Agar woh pehle do chamakte khilone khareed leti toh baste ke liye paise kam pad jaate! Hoshyar Sana ne muskura kar pehle saarhe teen sau rupay mein mazboot neela basta khareeda. Bache hue derh sau rupay se usne maze se ek aam ka sharbat piya aur lakri ka rangeen lattu khareed kar khushi khushi ghar laut aayi.",
+          "moral": "Shauq se pehle apni asli zaroorat poori karna aqalmandi aur khushi ka behtareen tareeqa hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "wants vs needs kids story",
+          "smart shopping village fair tale",
+          "money literacy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ضرورت اور شوق کا فرق کہانی",
+          "عقلمندی سے خرچ کرنا",
+          "zaroorat aur shauq ka farq kahani",
+          "bachon ki money stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-194",
+      "category_code": "C-034",
+      "story_number_in_category": 3,
+      "topic": "The Mango & Lemonade Stall Plan",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-194-EN",
+          "dir": "ltr",
+          "title": "Bilal and Hira's Sunny Drink Stall",
+          "story": "Ten-year-old cousins Bilal and Hira wanted to buy a new wooden cricket bat and a sturdy skipping rope for summer vacation. Instead of asking their parents for money right away, they decided to set up a clean, cool Mango and Lemonade Stall outside Aunt Nadia's front gate on Saturday afternoon! First, smart Hira wrote down a simple notebook plan: how much money they needed from Mother to buy fresh yellow lemons, sweet ripe mangoes, ice cubes, and clean paper cups. Next, Bilal painted a bright cardboard sign reading, \"Fresh Homemade Cool Drinks — Twenty Rupees!\" When thirsty neighbors walked back from the afternoon park, cheerful customers lined up happily! By five o'clock, their big pitcher stood completely empty and their metal cash tin held six hundred bright rupees! Before splitting the money into treats, careful Hira reminded Bilal warmly, \"First, let us return the two hundred rupees we borrowed from Mother for lemons and cups!\" Returning Mother's share proudly first, both cousins still had four hundred earned rupees left to split equally, buy their sports toys, and celebrate their honest, smart summer business plan together with Mother. Mother smiled proudly at their math.",
+          "moral": "Careful planning, hard work, and returning borrowed money teach smart earning.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-194-UR",
+          "dir": "rtl",
+          "title": "آم اور لیموں کے شربت کا اسٹال",
+          "story": "دس سالہ کزن بلال اور حرا گرمیوں کی چھٹیوں میں نیا لکڑی کا بلا اور مضبوط رسی خریدنا چاہتے تھے۔ امی ابو سے فوراً پیسے مانگنے کے بجائے دونوں نے ہفتے کی دوپہر نادیہ خالہ کے دروازے کے باہر آم اور لیموں کے ٹھنڈے شربت کا صاف ستھرا اسٹال لگانے کا فیصلہ کیا! سب سے پہلے ہوشیار حرا نے کاپی پر حساب لکھا کہ تازہ پیلے لیموں، میٹھے آم، برف اور صاف کاغذی کپ خریدنے کے لیے امی سے کتنے پیسے لینے ہوں گے۔ پھر بلال نے گتے پر خوبصورت تختی بنائی جس پر لکھا تھا: \"گھر کا بنا تازہ ٹھنڈا شربت — صرف بیس روپے!\" جب پیاسے پڑوسی دوپہر کو باغ سے لوٹے، تو خوشی خوشی قطار لگ گئی! پانچ بجے تک پورا جگ خالی ہو گیا اور ڈبے میں چھ سو روپے جمع ہو گئے! پیسے آپس میں بانٹنے سے پہلے سمجھدار حرا نے یاد دلایا، \"پہلے امی کے وہ دو سو روپے واپس کریں جو ہم نے سامان کے لیے لیے تھے!\" امی کے پیسے فخر سے واپس کرنے کے بعد دونوں کے پاس چار سو روپے بچے جن سے انہوں نے کھیل کا سامان خریدا اور امی بھی ان کی حساب دانی دیکھ کر مسکرا دیں۔",
+          "moral": "منصوبہ بندی، محنت اور ادھار لی گئی رقم وقت پر واپس کرنا اچھے کاروبار کا پہلا اصول ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-194-RMU",
+          "dir": "ltr",
+          "title": "Aam Aur Leemu Ke Sharbat Ka Stall",
+          "story": "Das saala cousin Bilal aur Hira garmiyon ki chhuttiyon mein naya lakri ka balla aur mazboot rassi khareedna chahte the. Ammi Abbu se fauran paise maangne ke bajaye dono ne hafte ki dopehar Nadia Khala ke darwaze ke bahar aam aur leemu ke thande sharbat ka saaf suthra stall lagane ka faisla kiya! Sab se pehle hoshyar Hira ne copy par hisab likha ke taza peele leemu, meethe aam, baraf aur saaf kaghazi cup khareedne ke liye Ammi se kitne paise lene hon ge. Phir Bilal ne gatte par khoobsurat takhti banayi jis par likha tha: \"Ghar ka bana taza thanda sharbat — sirf bees rupay!\" Jab pyase padosi dopehar ko bagh se laute, toh khushi khushi qatar lag gayi! Paanch baje tak poora jug khali ho gaya aur dabbe mein chhe sau rupay jama ho gaye! Paise aapas mein baantne se pehle samajhdar Hira ne yaad dilaya, \"Pehle Ammi ke woh do sau rupay wapas karein jo hum ne saman ke liye liye the!\" Ammi ke paise fakhar se wapas karne ke baad dono ke paas chaar sau rupay bache jinse unhon ne khel ka saman khareeda aur Ammi bhi unki hisab-dani dekh kar muskura dein.",
+          "moral": "Mansooba-bandi, mehnat aur udhar li gayi raqam waqt par wapas karna ache karobar ka pehla usool hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mango lemonade stall story",
+          "kids earning and math tale",
+          "smart money app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شربت کا اسٹال کہانی",
+          "محنت اور حساب کی کہانی",
+          "aam aur leemu ke sharbat ka stall kahani",
+          "bachon ki money stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-195",
+      "category_code": "C-034",
+      "story_number_in_category": 4,
+      "topic": "The Patience Money Box",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-195-EN",
+          "dir": "ltr",
+          "title": "Tariq's Tin Train Savings Box",
+          "story": "Seven-year-old Tariq wanted a shiny wooden model train set that cost nine hundred rupees inside the neighborhood bookshop window. Looking at his tiny green tin money box, Tariq sighed loudly, \"Saving fifty rupees every week takes too long!\" Every time Tariq passed the sweet shop, shiny bubble-gum packs tempted him to open his tin box early! Seeing him shake the tin impatiently on Tuesday, his older sister Amina drew a neat ten-step paper ladder on his bedroom wall! Smiling warmly, she placed a tiny paper train sticker at the bottom step and said gently, \"Every week you drop fifty rupees inside without peeking, move your train sticker one step higher!\" Suddenly, saving turned into an exciting game! Whenever Tariq spotted cheap plastic whistles or sticky candy bars, he thought proudly about climbing the next ladder step instead! Weeks flew past happily while Tariq sorted coins, helped dust bookshelves, and watched his paper train climb step by step up the sunny wall! On the final Friday, Tariq walked joyfully with Amina into the bookshop, counted out nine hundred saved rupees proudly, and carried his gleaming wooden train straight home.",
+          "moral": "Patience and step-by-step saving turn big wishes into real rewards.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-195-UR",
+          "dir": "rtl",
+          "title": "صبر کا پیارا بچت والا ڈبہ",
+          "story": "سات سالہ طارق محلے کی کتابوں والی دکان کی کھڑکی میں رکھی نو سو روپے کی چمکتی لکڑی والی ریل گاڑی خریدنا چاہتا تھا۔ اپنے چھوٹے ہرے ٹین کے بچت والے ڈبے کو دیکھ کر طارق آہ بھر کر بولا، \"ہر ہفتے پچاس روپے بچانے میں تو بہت وقت لگے گا!\" جب بھی طارق مٹھائی کی دکان کے پاس سے گزرتا، رنگین ببل گم دیکھ کر اس کا دل چاہتا کہ ڈبہ ابھی کھول لے! منگل کو اسے بے صبری سے ڈبہ ہلاتے دیکھ کر اس کی بڑی بہن آمنہ نے کمرے کی دیوار پر کاغذ کی دس سیڑھیوں والی تصویر لگائی! آمنہ نے مسکرا کر سب سے نیچے والے قدم پر ریل گاڑی کا چھوٹا اسٹیکر لگایا اور بولی، \"ہر ہفتے جب تم ڈبے میں پچاس روپے ڈالو تو اپنی ریل گاڑی ایک قدم اوپر بڑھا دینا!\" اچانک پیسے بچانا ایک مزے دار کھیل بن گیا! جب بھی طارق سستی سیٹیاں یا ٹافیاں دیکھتا، تو اسے اگلی سیڑھی پر چڑھنے کا خیال آ جاتا! خوشی خوشی ہفتے گزر گئے اور کاغذی ریل گاڑی اوپر پہنچ گئی۔ آخری جمعہ کو طارق نے آمنہ کے ساتھ دکان پر جا کر پورے نو سو روپے گن کر دیے اور اپنی پیاری لکڑی کی ریل گاڑی گھر لے آیا۔",
+          "moral": "صبر اور آہستہ آہستہ کی گئی بچت بڑے خوابوں کو بھی پورا کر دیتی ہے۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-195-RMU",
+          "dir": "ltr",
+          "title": "Sabar Ka Pyara Bachat Wala Dabba",
+          "story": "Saat saala Tariq mohalle ki kitabon wali dukaan ki khidki mein rakhi nau sau rupay ki chamakti lakri wali rail-gari khareedna chahta tha. Apne chote hare tin ke bachat wale dabbe ko dekh kar Tariq aah bhar kar bola, \"Har hafte pachas rupay bachane mein toh bohot waqt lage ga!\" Jab bhi Tariq mithai ki dukaan ke paas se guzarta, rangeen bubble-gum dekh kar uska dil chahta ke dabba abhi khol le! Mangal ko use be-sabri se dabba hilate dekh kar uski badi behan Amina ne kamre ki deewar par kaghaz ki das seedhiyon wali tasweer lagayi! Amina ne muskura kar sab se neeche wale qadam par rail-gari ka chota sticker lagaya aur boli, \"Har hafte jab tum dabbe mein pachas rupay daalo toh apni rail-gari ek qadam upar badha dena!\" Achanak paise bachana ek mazedaar khel ban gaya! Jab bhi Tariq sasti seetiyan ya toffeeyan dekhta, toh use agli seedhi par chadhne ka khayal aa jata! Khushi khushi hafte guzar gaye aur kaghazi rail-gari upar pohanch gayi. Aakhri Jummah ko Tariq ne Amina ke sath dukaan par ja kar poore nau sau rupay gin kar diye aur apni pyari lakri ki rail-gari ghar le aaya.",
+          "moral": "Sabar aur aahista aahista ki gayi bachat bade khwabon ko bhi poora kar deti hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "patience money box story",
+          "kids savings goal tale",
+          "financial habits app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صبر کا بچت ڈبہ کہانی",
+          "آہستہ آہستہ بچت کرنا",
+          "sabar ka bachat wala dabba kahani",
+          "bachon ki money stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-196",
+      "category_code": "C-034",
+      "story_number_in_category": 5,
+      "topic": "The Saved Coin That Helped a Friend",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-196-EN",
+          "dir": "ltr",
+          "title": "Maham's Shiny Saved Coins",
+          "story": "Nine-year-old Maham kept one special emergency pocket inside her school backpack holding three shiny coins totaling fifty rupees, just as her mother taught her: \"Save something small for unexpected needs, not just shiny sweets!\" Every afternoon after art class, her classmates hurried across the courtyard to buy crunchy corn snacks from Uncle Karim's wooden cart. Often, Maham smiled calmly, sipping cool water from her bottle instead of spending her emergency coins! One rainy Thursday afternoon, right when school bells rang for home, Maham spotted her quiet desk partner Rida sitting nervously on the front bench searching her empty pencil pouch. Rida had dropped her bus fare coin through a tiny hole in her jacket pocket! Worse yet, heavy clouds rumbled outside while Rida lived two kilometers away across the canal bridge! Remembering her small saved pocket right away, cheerful Maham pulled out her three shiny saved coins and placed them gently into Rida's palm. Relieved and smiling warmly, Rida hopped safely aboard the yellow afternoon bus before rain poured down, proving small quiet savings can bring huge relief! Next morning, grateful Rida smiled warmly, returning the coins with two sweet homemade cookies.",
+          "moral": "Small emergency savings give us the power to help someone in sudden need.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-196-UR",
+          "dir": "rtl",
+          "title": "دوست کے کام آنے والا بچت کا سکہ",
+          "story": "نو سالہ ماہم اپنے اسکول کے بستے کی ایک خاص جیب میں ہمیشہ پچاس روپے کے تین چمکتے سکے سنبھال کر رکھتی تھی، جیسا کہ اس کی امی نے سکھایا تھا: \"کچھ پیسے صرف مٹھائی کے بجائے اچانک ضرورت کے لیے بچا کر رکھو!\" ہر دوپہر تصویر بنانے والی کلاس کے بعد اس کے ساتھی صحن میں کریم چچا کی لکڑی والی گاڑی سے بھنے ہوئے دانے خریدنے دوڑتے۔ ماہم مسکرا کر اپنی بوتل سے ٹھنڈا پانی پی لیتی اور بچت کے سکے نہ چھیڑتی! جمعرات کی بارش والی دوپہر چھٹی کی گھنٹی بجتے ہی ماہم نے دیکھا کہ اس کی خاموش ساتھی ردا گھبرائی ہوئی سامنے والی بینچ پر بیٹھی اپنا خالی پنسل والا بٹوہ ٹٹول رہی ہے۔ جیکٹ کی پھٹی جیب سے ردا کے بس کے کرائے کے سکے کہیں گر گئے تھے! باہر گہرے بادل گرج رہے تھے اور ردا کا گھر نہر کے پل پار دو کلومیٹر دور تھا! ماہم نے فوراً اپنی بچت والی جیب سے صاف چمکتے پچاس روپے کے تین سکے نکال کر پیار سے ردا کے ہاتھ پر رکھ دیے۔ خوش ہو کر ردا بارش سے پہلے پیلی بس میں حفاظت سے بیٹھ گئی، اور اگلی صبح شکریے کے ساتھ پیسے اور دو گھر کے بنے بسکٹ بھی لائی۔",
+          "moral": "مشکل وقت کے لیے کی گئی چھوٹی سی بچت کسی دوست کی بڑی مدد کر سکتی ہے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-196-RMU",
+          "dir": "ltr",
+          "title": "Dost Ke Kaam Aane Wala Bachat Ka Sikka",
+          "story": "Nau saala Maham apne school ke baste ki ek khaas jeb mein hamesha pachas rupay ke teen chamakte sikke sambhal kar rakhti thi, jaisa ke uski Ammi ne sikhaya tha: \"Kuch paise sirf mithai ke bajaye achanak zaroorat ke liye bacha kar rakho!\" Har dopehar tasweer banane wali class ke baad uske sathi sehan mein Kareem Chacha ki lakri wali gari se bhune hue daane khareedne daudte. Maham muskura kar apni botal se thanda paani pi leti aur bachat ke sikke na chhedti! Jumerat ki barish wali dopehar chhutti ki ghanti bajte hi Maham ne dekha ke uski khamosh sathi Rida ghabrayi hui saamne wali bench par baithi apna khali pencil wala batwa tatol rahi hai. Jacket ki phati jeb se Rida ke bus ke kiraye ke sikke kahin gir gaye the! Bahar gehre badal garaj rahe the aur Rida ka ghar nehar ke pul paar do kilometer door tha! Maham ne fauran apni bachat wali jeb se saaf chamakte pachas rupay ke teen sikke nikaal kar pyar se Rida ke haath par rakh diye. Khush ho kar Rida barish se pehle peeli bus mein hifazat se baith gayi, aur agli subah shukriye ke sath paise aur do ghar ke bane biscuit bhi laayi.",
+          "moral": "Mushkil waqt ke liye ki gayi choti si bachat kisi dost ki badi madad kar sakti hai.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "saved coin helped a friend story",
+          "emergency saving kids tale",
+          "money values app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دوست کے کام آنے والا سکہ کہانی",
+          "ہنگامی بچت اور مدد",
+          "dost ke kaam aane wala bachat ka sikka kahani",
+          "bachon ki money stories"
+        ]
+      }
+    }
+  ]
+}

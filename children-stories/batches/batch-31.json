@@ -1,0 +1,268 @@
+{
+  "batch_id": "batch-31",
+  "category_code": "C-028",
+  "story_codes": [
+    "CS-151",
+    "CS-152",
+    "CS-153",
+    "CS-154",
+    "CS-155"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-151",
+      "category_code": "C-028",
+      "story_number_in_category": 2,
+      "topic": "The Alien Who Loved Earth Food",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-151-EN",
+          "dir": "ltr",
+          "title": "Bloop and Grandma's Warm Kitchen",
+          "story": "One sunny Saturday afternoon, tiny purple alien Bloop landed his quiet round space-pod behind Uncle Rashid's orchard cottage to repair a loose silver mirror. On Planet Blip, everyone only drank plain grey fizz-paste out of tubes! Feeling hungry after fixing his ship, Bloop followed a warm, sweet smell floating straight out of Grandma Bano's kitchen window! Peeking gently through the porch door, Bloop spotted nine-year-old Sara helping Grandma Bano bake soft golden parathas, warm lentil soup, and sweet mango pudding! Seeing curious Bloop sniffing happily near the flowerpots, kind Sara smiled warmly and invited him to sit at the porch table! At first, Bloop blinked nervously at crunchy cucumbers and spicy-sweet mango chutney, never having tasted real fresh Earth dishes before. Taking one polite tiny bite of warm buttered paratha, Bloop's two antennas spun happily like pinwheels! \"Mmm! Delicious!\" Bloop cheered joyfully, tasting sweet yellow mangoes and warm lentil soup with a big grin. Before zooming homeward, Grandma Bano packed Bloop a clean jar of mango jam and two small peach seeds, while Bloop gifted Sara shimmering silver star stickers as thankful friendship keepsakes.",
+          "moral": "Trying different foods and sharing meals warmly brings new friends closer.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-151-UR",
+          "dir": "rtl",
+          "title": "بلوپ اور دادی جان کا باورچی خانہ",
+          "story": "ہفتے کی روشن دوپہر کو جامنی رنگ کا ننھا خلائی مہمان بلوپ اپنا چاندی کا شیشہ ٹھیک کرنے رشید چچا کے باغیچے کے پیچھے اترا۔ بلوپ کے سیارے پر سب لوگ صرف نلکیوں سے پھیکا سرمئی پیسٹ پیتے تھے! اپنا جہاز ٹھیک کر کے بلوپ کو بھوک لگی تو وہ دادی بانو کے باورچی خانے کی کھڑکی سے آتی مزے دار خوشبو کے پیچھے گیا! برآمدے سے جھانکنے پر بلوپ نے نو سالہ سارہ کو دادی بانو کے ساتھ سنہرے پراٹھے، گرم دال اور میٹھے آم کا میٹھا بناتے دیکھا! گملوں کے پاس بلوپ کو دیکھ کر پیاری سارہ نے مسکرا کر اسے برآمدے کی میز پر بیٹھنے کی دعوت دی! شروع میں بلوپ کھیرے اور چٹنی دیکھ کر تھوڑا جھجھکا، کیونکہ اس نے زمین کا تازہ کھانا کبھی نہیں چکھا تھا۔ مگر مکھن والے گرم پراٹھے کا ایک نوالہ کھاتے ہی بلوپ کے دونوں انٹینا خوشی سے گھومنے لگے! بلوپ نے خوشی سے میٹھے آم، سیب، آڑو اور گرم دال کا مزہ لیا۔ واپسی پر دادی جان نے اسے آم کے مربے کی شیشی اور دو بیج دیے، اور بلوپ نے سارہ کو چمکتے ستارے دیے۔",
+          "moral": "مختلف ثقافتوں کے کھانے چکھنے اور محبت سے کھلانے سے نئی دوستیاں مضبوط ہوتی ہیں۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-151-RMU",
+          "dir": "ltr",
+          "title": "Bloop Aur Dadi Jaan Ka Bawarchi Khana",
+          "story": "Hafte ki roshan dopehar ko jamni rang ka nanha khalai mehman Bloop apna chandi ka sheesha theek karne Rashid Chacha ke bagheeche ke peeche utra. Bloop ke sayyare par sab log sirf nalkiyon se pheeka surmai paste peete the! Apna jahaaz theek kar ke Bloop ko bhook lagi toh woh Dadi Bano ke bawarchi khane ki khidki se aati mazedaar khushboo ke peeche gaya! Baramde se jhaankne par Bloop ne nau saala Sara ko Dadi Bano ke sath sunehre parathay, garam daal aur meethe aam ka meetha banate dekha! Gamlon ke paas Bloop ko dekh kar pyari Sara ne muskura kar use baramde ki mez par baithne ki dawat di! Shuru mein Bloop kheere aur chatni dekh kar thoda jhijhka, kyunki usne zameen ka taza khana kabhi nahi chakha tha. Magar makkhan wale garam parathe ka ek niwala khate hi Bloop ke dono antenna khushi se ghoomne lage! Bloop ne khushi se meethe aam, seb, aadoo aur garam daal ka maza liya. Wapsi par Dadi Jaan ne use aam ke murabbe ki sheeshi aur do beej diye, aur Bloop ne Sara ko chamakte sitare diye.",
+          "moral": "Mukhtalif saqafaton ke khane chakhne aur mohabbat se khilane se nayi dostiyan mazboot hoti hain.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "alien loved earth food story",
+          "trying new foods kids tale",
+          "space stories app",
+          "ages 6 to 10  - Urdu / Roman: زمین کا کھانا پسند کرنے والا ایلین کہانی",
+          "مختلف کھانوں کی کہانی",
+          "zameen ka khana pasand karne wala alien kahani",
+          "bachon ki space stories"
+        ],
+        "ur_rmu": [
+          "زمین کا کھانا پسند کرنے والا ایلین کہانی",
+          "مختلف کھانوں کی کہانی",
+          "zameen ka khana pasand karne wala alien kahani",
+          "bachon ki space stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-152",
+      "category_code": "C-028",
+      "story_number_in_category": 3,
+      "topic": "The Secret Planet of Rainbow Stars",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-152-EN",
+          "dir": "ltr",
+          "title": "Amina's Glowing Telescope Map",
+          "story": "Ten-year-old explorer Amina loved sitting inside her grandfather's roof observatory with her small brass telescope and space sketchbook. Every clear night, she mapped ordinary white stars above her town, yet she always dreamed of discovering something colorful and brand new! One breezy Tuesday night around nine o'clock, after gentle rain washed every speck of dust out of the air, Amina aimed her brass lens carefully toward a quiet dark patch beyond Jupiter. Adjusting the smooth silver wheel slowly, Amina gasped loudly! Dancing softly in the deep dark distance glowed a tiny spinning planet ringed with seven shimmering rainbow stars—pink, gold, mint-green, and sky-blue! Immediately, Amina grabbed her colored pencils and sketched every bright colored star neatly onto dark paper, noting the exact time and sky direction carefully! Next morning at school Science Club, excited Amina shared her tidy drawing with Sir Tariq and curious classmates. Helping her check the school rooftop telescope together the following evening, Sir Tariq beamed proudly seeing the shimmering rainbow star cluster too! Learning patiently and noticing small details turned Amina's quiet hobby into an unforgettable sky discovery.",
+          "moral": "Careful curiosity and patience lead to exciting new discoveries.",
+          "word_count": 182
+        },
+        "ur": {
+          "lang_code": "CS-152-UR",
+          "dir": "rtl",
+          "title": "رنگ برنگے ستاروں کا خفیہ سیارہ",
+          "story": "دس سالہ آمنہ کو ہر صاف رات کو دادا جان کی چھت پر بیٹھ کر اپنی پیتل کی دوربین سے ستارے دیکھنا اور کاپی میں ان کے نقشے بنانا بہت پسند تھا۔ وہ ہمیشہ کوئی نئی اور رنگین چیز دریافت کرنے کا خواب دیکھتی! منگل کی ایک رات بارش سے آسمان دھل کر صاف ہوا، تو آمنہ نے اپنی دوربین مشتری سیارے کے پار ایک خاموش اندھیرے حصے کی طرف کی۔ چاندی کا پہیہ آہستہ گھمانے پر آمنہ حیرت سے اچھل پڑی! دور اندھیرے میں ایک ننھا چمکتا سیارہ گھوم رہا تھا جس کے گرد سات رنگ برنگے ستارے، گلابی، سنہری، ہلکے ہرے اور آسمانی نیلے، جھلملا رہے تھے! آمنہ نے فوراً رنگین پنسلوں سے ان کی تصویر بنائی اور وقت اور سمت بھی کاپی میں لکھ لی! اگلی صبح اسکول کے سائنس کلب میں آمنہ نے استاد طارق اور ساتھیوں کو اپنی تصویر دکھائی۔ اگلی شام اسکول کی بڑی دوربین سے دیکھنے پر استاد طارق نے بھی وہ رنگین جھرمٹ دیکھ کر آمنہ کی خوب تعریف کی! اسکول کے سب بچے وہ خوبصورت منظر دیکھ کر خوشی سے تالیاں بجانے لگے۔ صبر اور غور سے دیکھنے کے شوق نے آمنہ کی محنت کو یادگار بنا دیا۔",
+          "moral": "تجسس، محنت اور غور سے دیکھنے کی عادت حیرت انگیز نئی دریافتیں کراتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-152-RMU",
+          "dir": "ltr",
+          "title": "Rang Birange Sitaron Ka Khufiya Sayyara",
+          "story": "Das saala Amina ko har saaf raat ko Dada Jaan ki chhat par baith kar apni peetal ki doorbeen se sitare dekhna aur copy mein unke naqshe banana bohot pasand tha. Woh hamesha koi nayi aur rangeen cheez daryaft karne ka khwab dekhti! Mangal ki ek raat barish se aasman dhul kar saaf hua, toh Amina ne apni doorbeen Mushtari sayyare ke paar ek khamosh andhere hisse ki taraf ki. Chandi ka pahiya aahista ghumane par Amina hairat se uchhal padi! Door andhere mein ek nanha chamakta sayyara ghoom raha tha jiske gird saat rang birange sitare, gulabi, sunehri, halke hare aur aasmani neele, jhilmila rahe the! Amina ne fauran rangeen pencilon se unki tasweer banayi aur waqt aur simt bhi copy mein likh li! Agli subah school ke science club mein Amina ne Ustad Tariq aur sathiyon ko apni tasweer dikhayi. Agli shaam school ki badi doorbeen se dekhne par Ustad Tariq ne bhi woh rangeen jhurmut dekh kar Amina ki khoob tareef ki! School ke sab bache woh khoobsurat manzar dekh kar khushi se taliyan bajane lage. Sabar aur ghaur se dekhne ke shauq ne Amina ki mehnat ko yaadgar bana diya.",
+          "moral": "Tajassus, mehnat aur ghaur se dekhne ki aadat hairat-angez nayi daryaftein karati hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret planet rainbow stars story",
+          "telescope space discovery kids tale",
+          "science app",
+          "ages 6 to 10  - Urdu / Roman: رنگ برنگے ستاروں کا خفیہ سیارہ کہانی",
+          "خلا اور دریافت کی کہانی",
+          "rang birange sitaron ka khufiya sayyara kahani",
+          "bachon ki space stories"
+        ],
+        "ur_rmu": [
+          "رنگ برنگے ستاروں کا خفیہ سیارہ کہانی",
+          "خلا اور دریافت کی کہانی",
+          "rang birange sitaron ka khufiya sayyara kahani",
+          "bachon ki space stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-153",
+      "category_code": "C-028",
+      "story_number_in_category": 4,
+      "topic": "The Lost Astronaut's Message",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-153-EN",
+          "dir": "ltr",
+          "title": "Captain Nadia's Blinking Signal",
+          "story": "In his attic bedroom, nine-year-old Daniyal built a neat desk radio set with his engineer father so they could listen to safe weather stations and passing satellite beeps! One rainy Thursday night, static crackled softly through Daniyal's headphones: beep-beep-pause, beep-beep-beep! Calling his father quickly, they listened closely as a faint voice broke through: \"Hello Earth! This is Explorer Captain Nadia! Solar clouds bumped my tiny shuttle behind the Moon's rim, and my main dish fell asleep!\" Both Daniyal and his father gasped in worry! Captain Nadia's rescue station stood far away across a stormy ocean, so her weak blinking signal couldn't reach their tall main tower alone! Thinking smartly together, Father connected Daniyal's crisp attic antenna smoothly to their neighborhood Weather Club's rooftop dish while Daniyal wrote down every single number Captain Nadia read slowly! Working swiftly as one calm team with three radio friends across town, they relayed her exact Moon coordinates safely to Space Control within ten minutes! Smiling broadly when Captain Nadia's cheerful voice echoed back safely, Daniyal cheered proudly, realizing teamwork stretches even into deep space.",
+          "moral": "Calm teamwork and quick thinking help rescue people even far away.",
+          "word_count": 180
+        },
+        "ur": {
+          "lang_code": "CS-153-UR",
+          "dir": "rtl",
+          "title": "گمشدہ خلا باز کا پیغام",
+          "story": "نو سالہ دانیال نے اپنے انجینئر ابو کے ساتھ اوپر والے کمرے میں ایک صاف ستھرا ریڈیو سیٹ بنایا تھا تاکہ موسم اور خلائی سیٹلائٹ کی آوازیں سن سکے! جمعرات کی بارش والی رات دانیال کے ہیڈفون میں ہلکی آواز آئی: بیپ، بیپ، بیپ! اس نے فوراً ابو کو بلایا اور دونوں نے دھیان سے سنا: \"ہیلو زمین! میں خلا باز کپتان نادیہ بول رہی ہوں! میرا چھوٹا جہاز چاند کے کنارے پیچھے چلا گیا ہے اور بڑا رابطہ بند ہو گیا ہے!\" دونوں فکرمند ہو گئے! کپتان نادیہ کا مرکزی اسٹیشن طوفانی سمندر کے اس پار دور تھا، اس لیے ان کا کمزور پیغام وہاں نہیں پہنچ پا رہا تھا! ابو اور دانیال نے مل کر فوری ترکیب سوچی: ابو نے گھر کا انٹینا محلے کے موسم والے مرکز کی بڑی ڈش سے جوڑا جبکہ دانیال نے نادیہ کے بتائے سارے نمبر صاف کاغذ پر لکھ لیے! دس منٹ میں انہوں نے یہ پتا خلائی مرکز تک پہنچا دیا! جب کپتان نادیہ کی محفوظ واپسی کی خوشخبری آئی، تو دانیال نے جانا کہ مل جل کر کام کرنا خلا میں بھی مدد کرتا ہے۔",
+          "moral": "مشکل وقت میں پُرسکون ہو کر مل جل کر کام کرنے سے دور پھنسے ساتھی کی بھی مدد ہو جاتی ہے۔",
+          "word_count": 185
+        },
+        "rmu": {
+          "lang_code": "CS-153-RMU",
+          "dir": "ltr",
+          "title": "Gumshuda Khala-Baaz Ka Paigham",
+          "story": "Nau saala Daniyal ne apne engineer Abbu ke sath upar wale kamre mein ek saaf suthra radio set banaya tha taake mausam aur khalai satellite ki aawazein sun sake! Jumerat ki barish wali raat Daniyal ke headphone mein halki aawaz aayi: beep, beep, beep! Usne fauran Abbu ko bulaya aur dono ne dhyan se suna: \"Hello Zameen! Main khala-baaz Kaptan Nadia bol rahi hoon! Mera chota jahaaz chand ke kinare peeche chala gaya hai aur bada rabta band ho gaya hai!\" Dono fikarmand ho gaye! Kaptan Nadia ka markazi station toofani samandar ke us paar door tha, isliye unka kamzor paigham wahan nahi pohanch pa raha tha! Abbu aur Daniyal ne mil kar fauri tarkeeb sochi: Abbu ne ghar ka antenna mohalle ke mausam wale markaz ki badi dish se joda jabke Daniyal ne Nadia ke bataye saare number saaf kaghaz par likh liye! Das minute mein unhon ne yeh pata khalai markaz tak pohancha diya! Jab Kaptan Nadia ki mehfooz wapsi ki khushkhabri aayi, toh Daniyal ne jaana ke mil jul kar kaam karna khala mein bhi madad karta hai.",
+          "moral": "Mushkil waqt mein pur-sukoon ho kar mil jul kar kaam karne se door phanse sathi ki bhi madad ho jaati hai.",
+          "word_count": 181
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "lost astronaut message story",
+          "teamwork space rescue kids tale",
+          "space app",
+          "ages 6 to 10  - Urdu / Roman: گمشدہ خلا باز کا پیغام کہانی",
+          "ٹیم ورک اور مدد کی کہانی",
+          "gumshuda astronaut ka paigham kahani",
+          "bachon ki space stories"
+        ],
+        "ur_rmu": [
+          "گمشدہ خلا باز کا پیغام کہانی",
+          "ٹیم ورک اور مدد کی کہانی",
+          "gumshuda astronaut ka paigham kahani",
+          "bachon ki space stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-154",
+      "category_code": "C-028",
+      "story_number_in_category": 5,
+      "topic": "The Galaxy of Talking Planets",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-154-EN",
+          "dir": "ltr",
+          "title": "Mars and Venus Learn to Listen",
+          "story": "High inside a friendly galaxy far away, all eight bright planets loved spinning around warm smiling Sun—except noisy Red Mars and chatty Bright Venus always talked at the exact same time! Whenever gentle Blue Earth tried sharing news about blooming spring flowers, or ringed Saturn wanted to show off his icy silver rings, Mars and Venus interrupted loudly! Soon, tired Saturn drifted quietly away, and Blue Earth wrapped herself in silent gray clouds feeling ignored. Seeing his quiet friends look unhappy, wise smiling Sun called a calm Sky Meeting! \"Every planet has a special story to tell,\" Sun spoke gently, \"yet nobody hears anything when everyone shouts at once!\" Giving every planet a bright golden Talking Star, Sun smiled kindly: \"Only the planet holding the Golden Star speaks, while everyone else listens warmly!\" First, Venus held the star and happily described her shiny golden clouds. Next, Earth passed the star around, sharing joyful ocean whale songs, while quiet Mercury told funny comet jokes! Learning to listen politely made every planet laugh together, turning their galaxy into the happiest sky neighborhood ever.",
+          "moral": "Listening patiently when others speak builds harmony and joyful friendships.",
+          "word_count": 181
+        },
+        "ur": {
+          "lang_code": "CS-154-UR",
+          "dir": "rtl",
+          "title": "باتیں کرنے والے سیاروں کی کہکشاں",
+          "story": "دور ایک خوبصورت کہکشاں میں آٹھ روشن سیارے مسکراتے سورج کے گرد گھومنا پسند کرتے تھے، مگر لال مریخ اور چمکدار زہرہ ہمیشہ ایک ساتھ بول کر شور مچاتے رہتے! جب بھی پیاری نیلی زمین اپنے کھلتے پھولوں کی بات بتانا چاہتی، یا چھلوں والا زحل اپنے چاندی جیسے چمکتے حلقے دکھانا چاہتا، تو مریخ اور زہرہ فوراً ان کی بات کاٹ دیتے! جلد ہی زحل اداس ہو کر الگ ہو گیا اور نیلی زمین خاموش بادلوں میں چھپ گئی۔ اپنے دوستوں کو اداس دیکھ کر عقلمند سورج نے سب کو بلایا اور نرمی سے کہا، \"ہر سیارے کے پاس سنانے کو پیاری بات ہے، مگر جب سب ایک ساتھ بولیں تو کسی کی بات سنائی نہیں دیتی!\" سورج نے ایک سنہرا بولنے والا ستارہ دیا اور کہا، \"صرف ستارہ پکڑنے والا سیارہ بولے گا، جبکہ باقی سب پیار سے سنیں گے!\" پہلے زہرہ نے سنہری بادلوں کی بات سنائی، پھر زمین نے سمندری مچھلیوں کے گیت اور عطارد نے مزے دار لطیفے سنائے۔ مریخ نے بھی اپنی باری آنے پر اپنے لال پہاڑوں کا دلچسپ قصہ سنایا اور زحل نے اپنے چمکتے حلقے دکھائے۔ دوسروں کی بات سننے کی عادت نے پورے آسمان کو خوش کر دیا۔",
+          "moral": "دوسروں کی بات توجہ سے سننا اور باری کا انتظار کرنا دوستی اور امن بڑھاتا ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-154-RMU",
+          "dir": "ltr",
+          "title": "Baatein Karne Wale Sayyaron Ki Kehkashan",
+          "story": "Door ek khoobsurat kehkashan mein aath roshan sayyare muskurate Sooraj ke gird ghoomna pasand karte the, magar laal Mirrikh aur chamakdar Zohra hamesha ek sath bol kar shor machate rehte! Jab bhi pyari neeli Zameen apne khilte phoolon ki baat batana chahti, ya chhallon wala Zohal apne chandi jaise chamakte halqe dikhana chahta, toh Mirrikh aur Zohra fauran unki baat kaat dete! Jald hi Zohal udaas ho kar alag ho gaya aur neeli Zameen khamosh badalon mein chhup gayi. Apne doston ko udaas dekh kar aqalmand Sooraj ne sab ko bulaya aur narmi se kaha, \"Har sayyare ke paas sunane ko pyari baat hai, magar jab sab ek sath bolein toh kisi ki baat sunai nahi deti!\" Sooraj ne ek sunehra bolne wala sitara diya aur kaha, \"Sirf sitara pakadne wala sayyara bole ga, jabke baqi sab pyar se sunein ge!\" Pehle Zohra ne sunehri badalon ki baat sunayi, phir Zameen ne samandari machliyon ke geet aur Utarid ne mazedaar lateefe sunaye. Mirrikh ne bhi apni baari aane par apne laal pahadon ka dilchasp qissa sunaya, aur Zohal ne apne chamakte halqe dikhaye. Doosron ki baat sunne ki aadat ne poore aasman ko khush kar diya.",
+          "moral": "Doosron ki baat tawajjo se sunna aur baari ka intezar karna dosti aur aman badhata hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "galaxy of talking planets story",
+          "good listening skills kids tale",
+          "space app",
+          "ages 6 to 10  - Urdu / Roman: باتیں کرنے والے سیاروں کی کہانی",
+          "دوسروں کی بات سننے کا ادب",
+          "baatein karne wale sayyaron ki duniya kahani",
+          "bachon ki space stories"
+        ],
+        "ur_rmu": [
+          "باتیں کرنے والے سیاروں کی کہانی",
+          "دوسروں کی بات سننے کا ادب",
+          "baatein karne wale sayyaron ki duniya kahani",
+          "bachon ki space stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-155",
+      "category_code": "C-028",
+      "story_number_in_category": 6,
+      "topic": "The Little Alien's First Day on Earth",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-155-EN",
+          "dir": "ltr",
+          "title": "Piko's School Garden Visit",
+          "story": "One sunny Tuesday morning, tiny round sky-blue alien Piko arrived politely as a special guest at Green Valley Primary School! Everything on Earth seemed completely new and surprising to little Piko! When Miss Nadia opened a green classroom door, Piko blinked wildly at wooden pencils, green grass, and bouncing rubber balls because on his icy metal moon, nobody ever grew soft plants or played tag! Sitting nervously near the garden bench during break time, Piko accidentally dropped his glowing water bubble and sighed softly, worried he might never fit in on Earth. Noticing the lonely little visitor, eight-year-old Maham walked over smiling brightly beside her friend Bilal. \"Welcome to Earth, Piko! Let us show you our favorite things!\" Maham cheered gently. First, Bilal taught Piko how to roll a smooth red marble across flat dirt, making Piko giggle like silver bells! Next, Maham helped Piko plant one tiny yellow marigold seed inside a warm clay pot, teaching him how water and sunlight grow real Earth flowers! Smiling happily, Piko shared cool glowing star-water drops with his kind new friends before soaring cheerfully home.",
+          "moral": "Kindness and helpfulness help newcomers feel right at home anywhere.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-155-UR",
+          "dir": "rtl",
+          "title": "ننھے ایلین کا زمین پر پہلا دن",
+          "story": "منگل کی روشن صبح کو آسمانی نیلے رنگ کا گول مٹول ننھا خلائی مہمان پیکو خاص مہمان بن کر گرین ویلی اسکول آیا! زمین پر ہر چیز پیکو کے لیے بالکل نئی اور حیران کن تھی! جب استانی نادیہ نے کمرے کا دروازہ کھولا، تو پیکو لکڑی کی پنسلوں، ہری گھاس اور اچھلتی گیندوں کو حیرت سے دیکھنے لگا کیونکہ اس کے برفیلے دھاتی چاند پر کبھی سبز پودے نہیں اگتے تھے! تفریح کے وقت باغ کی بینچ پر گھبرائے بیٹھے پیکو کے ہاتھ سے اس کا چمکتا پانی والا بلبلہ گر گیا اور وہ اداس ہو گیا کہ شاید وہ زمین پر گھل مل نہیں سکے گا۔ ننھے مہمان کو تنہا دیکھ کر آٹھ سالہ ماہم اپنے دوست بلال کے ساتھ مسکراتی ہوئی آئی اور بولی، \"زمین پر خوش آمدید، پیکو! آؤ ہم تمہیں اپنی پسندیدہ چیزیں دکھاتے ہیں!\" بلال نے اسے زمین پر رنگین بنٹے چلانا سکھایا، اور ماہم نے مٹی کے گملے میں گیندے کا بیج بونا سکھایا! ماہم نے اسے بتایا کہ سورج کی دھوپ اور تازہ پانی سے ننھا پودا کیسے بڑا ہوتا ہے۔ پیکو نے خوشی سے سب دوستوں کو چمکتے ستاروں والے قطرے دیے اور مسکراتا ہوا گھر لوٹ گیا۔",
+          "moral": "نئے آنے والوں کو پیار اور مدد سے سکھانے سے ہر کوئی اپنائیت محسوس کرتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-155-RMU",
+          "dir": "ltr",
+          "title": "Nanhe Alien Ka Zameen Par Pehla Din",
+          "story": "Mangal ki roshan subah ko aasmani neele rang ka gol matol nanha khalai mehman Piko khaas mehman ban kar Green Valley School aaya! Zameen par har cheez Piko ke liye bilkul nayi aur hairan-kun thi! Jab Ustani Nadia ne kamre ka darwaza khola, toh Piko lakri ki pencilon, hari ghaas aur uchhalti gendon ko hairat se dekhne laga kyunki uske barfeele dhaati chand par kabhi sabz paude nahi ugte the! Tafreeh ke waqt bagh ki bench par ghabraye baithe Piko ke haath se uska chamakta paani wala bulbula gir gaya aur woh udaas ho gaya ke shayad woh zameen par ghul mil nahi sake ga. Nanhe mehman ko tanha dekh kar aath saala Maham apne dost Bilal ke sath muskurati hui aayi aur boli, \"Zameen par khush aamdeed, Piko! Aao hum tumhein apni pasandeeda cheezein dikhate hain!\" Bilal ne use zameen par rangeen bante chalana sikhaya, aur Maham ne mitti ke gamle mein gainde ka beej bona sikhaya! Maham ne use bataya ke sooraj ki dhoop aur taza paani se nanha pauda kaise bada hota hai. Piko ne khushi se sab doston ko chamakte sitaron wale qatre diye aur muskurata hua ghar laut gaya.",
+          "moral": "Naye aane walon ko pyar aur madad se sikhane se har koi apnayat mehsoos karta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little alien first day on earth story",
+          "kindness to newcomers kids tale",
+          "space app",
+          "ages 6 to 10  - Urdu / Roman: ننھے ایلین کا زمین پر پہلا دن کہانی",
+          "دوستی اور مدد کی کہانی",
+          "nanhe alien ka zameen par pehla din kahani",
+          "bachon ki space stories"
+        ],
+        "ur_rmu": [
+          "ننھے ایلین کا زمین پر پہلا دن کہانی",
+          "دوستی اور مدد کی کہانی",
+          "nanhe alien ka zameen par pehla din kahani",
+          "bachon ki space stories"
+        ]
+      }
+    }
+  ]
+}

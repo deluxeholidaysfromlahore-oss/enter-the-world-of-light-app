@@ -93,7 +93,7 @@ service cloud.firestore {
       allow list: if isAdmin();
       allow create: if isValidId(userId) && isOwner(userId) &&
         isValidUser(incoming()) && incoming().uid == request.auth.uid &&
-        incoming().role == 'user'; // cannot self-elevate to admin
+        (incoming().role == 'user' || isAdmin()); // non-admins cannot self-elevate to admin
       allow update: if isValidId(userId) && (
         isAdmin() ||
         (isOwner(userId) && isValidUser(incoming()) && incoming().uid == existing().uid &&
@@ -103,9 +103,9 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
-    // 2. Profiles collection (Public info)
+    // 2. Profiles collection (Single-doc read for profile lookups; no blanket list)
     match /profiles/{userId} {
-      allow read: if isValidId(userId);
+      allow get: if isValidId(userId);
       allow create: if isValidId(userId) && isOwner(userId) &&
         isValidProfile(incoming()) && incoming().uid == request.auth.uid;
       allow update: if isValidId(userId) && (
@@ -118,55 +118,68 @@ service cloud.firestore {
     // 3. Public Content Collections
     // (content, lessons, quizzes, games, practice, poetry, stories, videos, shorts, daily, collections, featuredContent, dailyContent)
     match /content/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /lessons/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /quizzes/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /games/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /practice/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /poetry/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /stories/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /videos/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /shorts/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /daily/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /collections/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /featuredContent/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
     match /dailyContent/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidContentItem(incoming());
     }
 
@@ -251,35 +264,42 @@ service cloud.firestore {
 
     // 7. Google Blogger Syndication Collections (Posts & Pages)
     match /bloggerPosts/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidBloggerItem(incoming());
     }
     match /bloggerPages/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow create, update, delete: if isValidId(id) && isAdmin() && isValidBloggerItem(incoming());
     }
 
     // 8. Marketing & Content Master System (Features, Calendar, Shorts, History)
     match /marketingFeatures/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow write: if isValidId(id) && (isAdmin() || request.auth != null);
     }
     match /marketingCalendar/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow write: if isValidId(id) && (isAdmin() || request.auth != null);
     }
     match /marketingShorts/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow write: if isValidId(id) && (isAdmin() || request.auth != null);
     }
     match /marketingHistory/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow write: if isValidId(id) && (isAdmin() || request.auth != null);
     }
 
     // 9. Kids Video Generation Pipeline (Auto-generated MP4s, MP3s, Scripts & Status)
     match /kids_video_pipeline/{id} {
-      allow read: if isValidId(id);
+      allow get: if isValidId(id);
+      allow list: if true;
       allow write: if isValidId(id);
     }
   }

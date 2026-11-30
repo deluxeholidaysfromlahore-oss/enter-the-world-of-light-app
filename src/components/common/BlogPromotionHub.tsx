@@ -133,272 +133,283 @@ export const BlogPromotionHub: React.FC = () => {
   return (
     <section
       aria-label="Official Blogger Publications & SEO Hub"
-      className="w-full max-w-7xl mx-auto px-4 sm:px-6 mt-16 mb-4"
+      className="w-full max-w-5xl mx-auto px-4 sm:px-6 mt-8 mb-2"
     >
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 text-white shadow-2xl border border-slate-800 p-6 sm:p-10">
+      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 text-white shadow-xl border border-slate-800 p-4 sm:p-6">
         {/* Subtle decorative background glows */}
-        <div className="absolute -top-24 -left-24 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -top-20 -left-20 w-72 h-72 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
         {/* Section Header */}
-        <div className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-slate-800">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-500/15 border border-sky-400/30 text-sky-300 text-xs font-bold tracking-wide uppercase mb-3">
-              <Globe className="w-3.5 h-3.5" />
-              <span>Official Blogger Network • بلاگ نیٹ ورک</span>
+        <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-800/90">
+          <div className="text-left min-w-0">
+            <div className="flex flex-wrap items-center gap-2 text-sky-300 text-[11px] font-semibold tracking-wide mb-1.5">
+              <Globe className="w-3.5 h-3.5 shrink-0" />
+              <span>Official Blogger Network</span>
+              <span aria-hidden="true" className="text-slate-500">·</span>
+              <span dir="rtl" lang="ur" className="text-sky-200/90">
+                بلاگ نیٹ ورک
+              </span>
             </div>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
-              Official Publications & Deep-Dive Archives
+            <h2 className="text-lg sm:text-xl font-bold tracking-tight text-white [text-wrap:balance]">
+              Official Publications &amp; Deep-Dive Archives
             </h2>
-            <p className="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl leading-relaxed">
-              Explore our twin Blogger publications for printable tracing worksheets, in-depth literary commentary on classical Urdu poetry, moral character-building guides, and speed math drills.
+            <p className="text-xs sm:text-[13px] text-slate-300 mt-1 max-w-xl leading-relaxed">
+              Explore our twin Blogger publications for printable tracing worksheets, classical Urdu poetry commentary, moral guides, and speed math drills.
             </p>
           </div>
 
-          <div className="flex items-center gap-3 shrink-0">
+          <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0">
             <a
               href={PRIMARY_BLOG.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs sm:text-sm shadow-lg shadow-amber-500/20 transition-all hover:scale-105 active:scale-95"
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs shadow-sm transition-colors whitespace-nowrap shrink-0"
             >
               <span>Visit Primary Blog</span>
-              <ArrowUpRight className="w-4 h-4" />
+              <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
             <a
               href={SECONDARY_BLOG.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs sm:text-sm transition-all hover:scale-105 active:scale-95"
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs transition-colors whitespace-nowrap shrink-0"
             >
               <span>Read Insights</span>
-              <ExternalLink className="w-4 h-4" />
+              <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
         </div>
 
         {/* Two Featured Blog Showcase Cards */}
-        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 my-8">
+        <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
           {/* Primary Blog Card */}
-          <div className="rounded-2xl bg-gradient-to-br from-slate-800/90 to-slate-900/90 border border-amber-500/30 p-6 flex flex-col justify-between hover:border-amber-400/60 transition-all shadow-xl group">
-            <div>
-              <div className="flex items-center justify-between gap-3 mb-4">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-amber-400/10 text-amber-300 border border-amber-400/30">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-                  {PRIMARY_BLOG.badge}
+          <div className="rounded-xl bg-slate-800/60 border border-amber-500/25 p-4 flex flex-col justify-between hover:border-amber-400/50 transition-colors group">
+            <div className="text-left">
+              <div className="flex items-center justify-between gap-2 mb-2.5">
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                  <Sparkles className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                  <span>{PRIMARY_BLOG.badge}</span>
                 </span>
                 <button
+                  type="button"
                   onClick={() => handleCopy(PRIMARY_BLOG.url, 'Primary')}
-                  className="text-xs text-slate-400 hover:text-white flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 border border-slate-700 transition-colors"
+                  className="text-[11px] text-slate-300 hover:text-white inline-flex items-center gap-1 px-2 py-1 rounded-md bg-slate-900/70 hover:bg-slate-700 border border-slate-700/80 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   title="Copy link"
                 >
                   {copiedLink === 'Primary' ? (
                     <>
-                      <Check className="w-3.5 h-3.5 text-emerald-400" />
-                      <span className="text-emerald-400">Copied</span>
+                      <Check className="w-3 h-3 text-emerald-400" />
+                      <span className="text-emerald-400 font-semibold">Copied</span>
                     </>
                   ) : (
                     <>
-                      <Share2 className="w-3.5 h-3.5" />
+                      <Share2 className="w-3 h-3" />
                       <span>Share</span>
                     </>
                   )}
                 </button>
               </div>
 
-              <h3 className="text-xl sm:text-2xl font-bold text-white group-hover:text-amber-300 transition-colors">
+              <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-amber-300 transition-colors leading-snug">
                 {PRIMARY_BLOG.name}
               </h3>
-              <p className="text-xs text-amber-200/80 font-medium mt-1 font-arabic">
-                {PRIMARY_BLOG.nameUrdu}
+              <p className="text-left mt-0.5">
+                <span dir="rtl" lang="ur" className="inline-block text-xs text-amber-200/85 font-medium leading-normal">
+                  {PRIMARY_BLOG.nameUrdu}
+                </span>
               </p>
-              <p className="text-sm text-slate-300 mt-3 leading-relaxed">
+              <p className="text-xs text-slate-300 mt-2 leading-relaxed">
                 {PRIMARY_BLOG.summary}
               </p>
 
-              <div className="mt-4 pt-4 border-t border-slate-800 flex flex-wrap items-center gap-2 text-xs text-slate-400">
-                <span className="font-mono bg-slate-950/70 px-2.5 py-1 rounded-md text-amber-300/90 border border-slate-800 truncate max-w-full">
+              <div className="mt-3 pt-2.5 border-t border-slate-700/60 space-y-0.5 text-[11px]">
+                <p className="font-mono text-amber-300/90 truncate">
                   entertheworldoflightandlaughter.blogspot.com
-                </span>
-                <span className="text-slate-500">&bull;</span>
-                <span className="text-slate-300">{PRIMARY_BLOG.stats}</span>
+                </p>
+                <p className="text-slate-400">
+                  150+ Curated Articles · 24/7 Educational Resources
+                </p>
               </div>
             </div>
 
-            <div className="mt-6 flex items-center gap-3">
+            <div className="mt-3.5">
               <a
                 href={PRIMARY_BLOG.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm transition-all shadow-md"
+                className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-colors whitespace-nowrap"
               >
                 <span>Open Primary Blog</span>
-                <ArrowUpRight className="w-4 h-4" />
+                <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>
 
           {/* Secondary Blog Card */}
-          <div className="rounded-2xl bg-gradient-to-br from-slate-800/90 to-slate-900/90 border border-indigo-500/30 p-6 flex flex-col justify-between hover:border-indigo-400/60 transition-all shadow-xl group">
-            <div>
-              <div className="flex items-center justify-between gap-3 mb-4">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-400/10 text-indigo-300 border border-indigo-400/30">
-                  <Layers className="w-3.5 h-3.5 text-indigo-400" />
-                  {SECONDARY_BLOG.badge}
+          <div className="rounded-xl bg-slate-800/60 border border-indigo-500/25 p-4 flex flex-col justify-between hover:border-indigo-400/50 transition-colors group">
+            <div className="text-left">
+              <div className="flex items-center justify-between gap-2 mb-2.5">
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-indigo-300">
+                  <Layers className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
+                  <span>{SECONDARY_BLOG.badge}</span>
                 </span>
                 <button
+                  type="button"
                   onClick={() => handleCopy(SECONDARY_BLOG.url, 'Secondary')}
-                  className="text-xs text-slate-400 hover:text-white flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 border border-slate-700 transition-colors"
+                  className="text-[11px] text-slate-300 hover:text-white inline-flex items-center gap-1 px-2 py-1 rounded-md bg-slate-900/70 hover:bg-slate-700 border border-slate-700/80 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                   title="Copy link"
                 >
                   {copiedLink === 'Secondary' ? (
                     <>
-                      <Check className="w-3.5 h-3.5 text-emerald-400" />
-                      <span className="text-emerald-400">Copied</span>
+                      <Check className="w-3 h-3 text-emerald-400" />
+                      <span className="text-emerald-400 font-semibold">Copied</span>
                     </>
                   ) : (
                     <>
-                      <Share2 className="w-3.5 h-3.5" />
+                      <Share2 className="w-3 h-3" />
                       <span>Share</span>
                     </>
                   )}
                 </button>
               </div>
 
-              <h3 className="text-xl sm:text-2xl font-bold text-white group-hover:text-indigo-300 transition-colors">
+              <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-indigo-300 transition-colors leading-snug">
                 {SECONDARY_BLOG.name}
               </h3>
-              <p className="text-xs text-indigo-200/80 font-medium mt-1 font-arabic">
-                {SECONDARY_BLOG.nameUrdu}
+              <p className="text-left mt-0.5">
+                <span dir="rtl" lang="ur" className="inline-block text-xs text-indigo-200/85 font-medium leading-normal">
+                  {SECONDARY_BLOG.nameUrdu}
+                </span>
               </p>
-              <p className="text-sm text-slate-300 mt-3 leading-relaxed">
+              <p className="text-xs text-slate-300 mt-2 leading-relaxed">
                 {SECONDARY_BLOG.summary}
               </p>
 
-              <div className="mt-4 pt-4 border-t border-slate-800 flex flex-wrap items-center gap-2 text-xs text-slate-400">
-                <span className="font-mono bg-slate-950/70 px-2.5 py-1 rounded-md text-indigo-300/90 border border-slate-800 truncate max-w-full">
+              <div className="mt-3 pt-2.5 border-t border-slate-700/60 space-y-0.5 text-[11px]">
+                <p className="font-mono text-indigo-300/90 truncate">
                   entertheworldoflightinsights.blogspot.com
-                </span>
-                <span className="text-slate-500">&bull;</span>
-                <span className="text-slate-300">{SECONDARY_BLOG.stats}</span>
+                </p>
+                <p className="text-slate-400">
+                  In-Depth Analytical Essays · Cognitive Research
+                </p>
               </div>
             </div>
 
-            <div className="mt-6 flex items-center gap-3">
+            <div className="mt-3.5">
               <a
                 href={SECONDARY_BLOG.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-sm transition-all shadow-md"
+                className="w-full inline-flex items-center justify-center gap-1.5 py-2 px-3.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs transition-colors whitespace-nowrap"
               >
                 <span>Open Insights Blog</span>
-                <ArrowUpRight className="w-4 h-4" />
+                <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>
         </div>
 
         {/* SEO Topic Chips Section */}
-        <div className="relative z-10 pt-6 border-t border-slate-800/80">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div className="relative z-10 pt-4 border-t border-slate-800/80">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3 text-left">
             <div>
-              <div className="flex items-center gap-2">
-                <TrendingUp className="w-4 h-4 text-sky-400" />
-                <h4 className="text-base sm:text-lg font-bold text-white">
+              <div className="flex items-center gap-1.5">
+                <TrendingUp className="w-4 h-4 text-sky-400 shrink-0" />
+                <h4 className="text-sm sm:text-base font-bold text-white">
                   Trending SEO Topic Hubs
                 </h4>
               </div>
-              <p className="text-xs sm:text-sm text-slate-400 mt-0.5">
-                Select a specialty topic to view articles and jump directly to curated archives on both publications:
+              <p className="text-xs text-slate-400 mt-0.5">
+                Select a topic to view details and jump directly to curated archives on both publications.
               </p>
             </div>
-            <span className="text-xs text-slate-400 bg-slate-800/90 px-3 py-1 rounded-full border border-slate-700/80 shrink-0">
+            <span className="text-xs font-medium text-slate-400 shrink-0">
               4 Pillar Topics
             </span>
           </div>
 
-          {/* Interactive Chips */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+          {/* Interactive Topic Tabs */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
             {SEO_TOPICS.map((topic) => {
               const Icon = topic.icon;
               const isSelected = topic.id === selectedTopicId;
               return (
                 <button
+                  type="button"
                   key={topic.id}
                   onClick={() => setSelectedTopicId(topic.id)}
-                  className={`flex flex-col text-left p-3.5 rounded-2xl border transition-all cursor-pointer ${
+                  className={`flex items-center gap-2.5 text-left p-2.5 rounded-xl border transition-colors cursor-pointer min-w-0 ${
                     isSelected
-                      ? 'bg-slate-800/95 border-sky-400 shadow-lg shadow-sky-500/10 scale-[1.02]'
-                      : 'bg-slate-900/60 border-slate-800 hover:border-slate-700 hover:bg-slate-850'
+                      ? 'bg-slate-800/95 border-sky-400 shadow-sm'
+                      : 'bg-slate-900/60 border-slate-800 hover:border-slate-700 hover:bg-slate-800/50'
                   }`}
                 >
-                  <div className="flex items-center justify-between w-full mb-2">
-                    <div
-                      className={`p-2 rounded-xl bg-gradient-to-br ${topic.color} text-white shadow-sm`}
-                    >
-                      <Icon className="w-4 h-4" />
-                    </div>
-                    {isSelected && (
-                      <BookmarkCheck className="w-4 h-4 text-sky-400 shrink-0" />
-                    )}
+                  <div
+                    className={`p-1.5 rounded-lg bg-gradient-to-br ${topic.color} text-white shrink-0`}
+                  >
+                    <Icon className="w-3.5 h-3.5" />
                   </div>
-                  <span className="font-extrabold text-sm text-white tracking-tight">
-                    {topic.name}
-                  </span>
-                  <span className="text-[11px] text-slate-400 mt-0.5 font-arabic">
-                    {topic.nameUrdu}
-                  </span>
+                  <div className="min-w-0 flex-1 text-left">
+                    <span className="block font-bold text-xs text-white truncate leading-tight">
+                      {topic.name}
+                    </span>
+                    <span dir="rtl" lang="ur" className="block text-[11px] text-slate-400 truncate text-left mt-0.5 leading-normal">
+                      {topic.nameUrdu}
+                    </span>
+                  </div>
+                  {isSelected && (
+                    <BookmarkCheck className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                  )}
                 </button>
               );
             })}
           </div>
 
           {/* Selected Topic Detailed Actions Box */}
-          <div className="mt-5 rounded-2xl bg-slate-950/70 border border-slate-800/90 p-5 flex flex-col md:flex-row md:items-center justify-between gap-5">
-            <div className="max-w-2xl">
-              <div className="flex items-center gap-2 mb-1.5">
-                <span className="text-xs font-bold uppercase tracking-wider text-sky-400">
-                  Topic In Focus:
+          <div className="mt-3 rounded-xl bg-slate-950/75 border border-slate-800/90 p-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3.5">
+            <div className="min-w-0 flex-1 text-left">
+              <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 mb-1">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-sky-400 shrink-0">
+                  Topic in Focus:
                 </span>
-                <span className="font-bold text-white text-sm sm:text-base">
-                  {selectedTopic.name} &bull; {selectedTopic.nameUrdu}
+                <span className="font-bold text-white text-xs sm:text-sm">
+                  {selectedTopic.name}
+                </span>
+                <span aria-hidden="true" className="text-slate-500 text-xs">·</span>
+                <span dir="rtl" lang="ur" className="text-xs text-slate-300 font-medium">
+                  {selectedTopic.nameUrdu}
                 </span>
               </div>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <p className="text-xs text-slate-300 leading-relaxed">
                 {selectedTopic.description}
               </p>
-              {/* Hashtag pills */}
-              <div className="flex flex-wrap gap-1.5 mt-3">
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 mt-1.5 text-[11px] font-mono text-sky-300/80">
                 {selectedTopic.seoKeywords.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-slate-800 text-sky-300/90 border border-slate-700/60"
-                  >
-                    {tag}
-                  </span>
+                  <span key={tag}>{tag}</span>
                 ))}
               </div>
             </div>
 
             {/* Direct Jump Buttons to Both Blogs for this Topic */}
-            <div className="flex flex-col sm:flex-row md:flex-col gap-2 shrink-0">
+            <div className="flex flex-row md:flex-col gap-2 shrink-0">
               <a
                 href={`${PRIMARY_BLOG.url}/search?q=${selectedTopic.primarySearchQuery}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-colors shadow-sm"
+                className="flex-1 md:flex-none md:w-44 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-colors whitespace-nowrap"
               >
                 <span>Read on Primary Blog</span>
-                <ExternalLink className="w-3.5 h-3.5" />
+                <ExternalLink className="w-3 h-3 shrink-0" />
               </a>
               <a
                 href={`${SECONDARY_BLOG.url}/search?q=${selectedTopic.secondarySearchQuery}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs transition-colors"
+                className="flex-1 md:flex-none md:w-44 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-xs transition-colors whitespace-nowrap"
               >
                 <span>Read on Insights Blog</span>
-                <ExternalLink className="w-3.5 h-3.5" />
+                <ExternalLink className="w-3 h-3 shrink-0" />
               </a>
             </div>
           </div>

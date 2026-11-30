@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-03",
+  "category_code": "C-002",
+  "story_codes": ["CS-011", "CS-012", "CS-013", "CS-014", "CS-015"],
+  "stories": [
+    {
+      "story_code": "CS-011",
+      "category_code": "C-002",
+      "story_number_in_category": 1,
+      "topic": "The Thirsty Crow",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-011-EN",
+          "dir": "ltr",
+          "title": "Kiku's Smart Leaf Cup",
+          "story": "During a very hot summer week, every garden pond dried up under the bright sun. A young black crow named Kiku flew across the dry yard searching everywhere for cool water. His throat felt dry, and his wings grew tired. Suddenly, Kiku noticed an old iron garden pipe near a broken wall. Every few seconds, one shiny drop of clean water dripped slowly from the pipe and vanished right away into the thirsty hot sand! Kiku tried catching a drop in his beak, yet the tiny drops fell too slowly and scattered on the ground. Feeling sad, Kiku sat quietly on the wall and started thinking carefully. Nearby, he spotted a broad, smooth, dry mango leaf shaped just like a deep spoon, resting under a hedge. A bright idea popped into Kiku's head! Quickly, Kiku picked up the sturdy curved leaf in his beak and placed it neatly right beneath the dripping pipe. Drop by drop, the cool water gathered safely inside the leaf cup instead of sinking into the sand. Within minutes, the cup was full! Kiku drank happily until his thirst disappeared, then cheerfully called a tired little sparrow named Chini to share the remaining cool water.",
+          "moral": "Smart thinking and patience can solve hard problems.",
+          "word_count": 199
+        },
+        "ur": {
+          "lang_code": "CS-011-UR",
+          "dir": "rtl",
+          "title": "کیکو کا چمچ والا پتا",
+          "story": "گرمی کے ایک سخت ہفتے میں تیز دھوپ سے باغ کے سارے تالاب سوکھ گئے۔ کیکو نام کا ایک نوجوان کالا کوا ٹھنڈے پانی کی تلاش میں ہر طرف اڑتا رہا۔ اس کا گلا خشک ہو رہا تھا اور پر تھک چکے تھے۔ اچانک کیکو کو ایک ٹوٹی ہوئی دیوار کے پاس لوہے کا پرانا نل نظر آیا۔ ہر چند سیکنڈ بعد اس میں سے صاف پانی کا ایک چمکتا قطرہ ٹپکتا اور گرم ریت میں فوراً غائب ہو جاتا! کیکو نے چونچ میں قطرہ پکڑنے کی کوشش کی، مگر بوندیں بہت آہستہ گرتیں اور زمین پر بکھر جاتیں۔ اداس ہو کر کیکو دیوار پر بیٹھ کر غور سے سوچنے لگا۔ پاس ہی جھاڑی کے نیچے اسے آم کا ایک چوڑا اور سوکھا پتا دکھائی دیا جو گہرے چمچ کی طرح مڑا ہوا تھا۔ کیکو کے ذہن میں فوراً ایک شاندار خیال آیا! اس نے جلدی سے وہ مضبوط پتا چونچ میں اٹھایا اور ٹپکتے ہوئے نل کے نیچے سیدھا رکھ دیا۔ قطرہ قطرہ کر کے ٹھنڈا پانی ریت میں ضائع ہونے کے بجائے پتے کے پیالے میں جمع ہونے لگا۔ چند منٹوں میں پیالہ بھر گیا! کیکو نے خوب پانی پیا اور پھر چنی نام کی ایک تھکی ہوئی چڑیا کو بھی بلا کر باقی بچا ٹھنڈا پانی پلایا۔",
+          "moral": "مشکل وقت میں عقل اور صبر سے کام لینا بڑی مشکل بھی حل کر دیتا ہے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-011-RMU",
+          "dir": "ltr",
+          "title": "Kiku Ka Chamach Wala Patta",
+          "story": "Garmiyon ke ek sakht hafte mein tez dhoop se bagh ke saare talaab sookh gaye. Kiku naam ka ek naujawan kaala kauwa thande paani ki talash mein har taraf udta raha. Uska gala khushk ho raha tha aur par thak chuke the. Achanak Kiku ko ek tooti hui deewar ke paas lohe ka purana nal nazar aaya. Har chand second baad usmein se saaf paani ka ek chamakta qatra tapakta aur garam rait mein fauran ghayab ho jata! Kiku ne chonch mein qatra pakadne ki koshish ki, magar boondein bohot aahista girtin aur zameen par bikhar jaatin. Udaas ho kar Kiku deewar par baith kar ghaur se sochne laga. Paas hi jhadi ke neeche use aam ka ek chauda aur sookha patta dikhai diya jo gehre chamach ki tarah muda hua tha. Kiku ke zehan mein fauran ek shandar khayal aaya! Usne jaldi se woh mazboot patta chonch mein uthaya aur tapakte hue nal ke neeche seedha rakh diya. Qatra qatra kar ke thanda paani rait mein zaya hone ke bajaye patte ke pyale mein jama hone laga. Chand minaton mein pyala bhar gaya! Kiku ne khoob paani piya aur phir Chini naam ki ek thaki hui chidiya ko bhi bula kar baqi bacha thanda paani pilaya.",
+          "moral": "Mushkil waqt mein aqal aur sabar se kaam lena badi mushkil bhi hal kar deta hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": ["thirsty crow new story for kids", "clever crow animal story", "kids bedtime story app", "short moral stories"],
+        "ur_rmu": ["پیاسا کوا نئی کہانی", "جانوروں کی آسان کہانیاں", "pyasa kauwa new story in urdu", "bachon ki dilchasp kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-012",
+      "category_code": "C-002",
+      "story_number_in_category": 2,
+      "topic": "The Hare and the Tortoise",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-012-EN",
+          "dir": "ltr",
+          "title": "The Berry Hill Climb",
+          "story": "Every summer, forest animals held a cheerful picnic on top of sunny Berry Hill. One afternoon, speedy rabbit Bunty and calm tortoise Toto set off from the bottom with empty woven baskets to gather fresh red berries before sunset. Laughing at Toto's short legs, Bunty boasted, \"Wait for me at the bottom, Toto! I will fill ten baskets before you reach the first tree!\" Without checking the wooden trail signs, Bunty sprinted straight up a steep rocky shortcut. Halfway up, thick thorny bushes blocked the narrow path completely! Annoyed, Bunty slid back down and tried a second shortcut, only to get stuck in slippery mud! Meanwhile, patient Toto followed the main winding path marked with small yellow stones. Step by steady step, Toto climbed carefully around the hill without rushing or losing his way. By late afternoon, tired, dusty Bunty finally climbed up the right trail, panting loudly with an empty basket. To his surprise, Toto was already sitting happily beside a tall berry bush with a basket full of sweet red berries! Kind Toto smiled and shared half his berries with Bunty, who learned that steady patience beats careless speed.",
+          "moral": "Steady effort and patience always beat careless rushing.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-012-UR",
+          "dir": "rtl",
+          "title": "پہاڑی کی چڑھائی",
+          "story": "ہر گرمی میں جنگل کے جانور دھوپ والی پہاڑی کے اوپر خوشی سے پکنک مناتے تھے۔ ایک دوپہر تیز خرگوش بنٹی اور پرسکون کچھوا ٹوٹو سورج ڈوبنے سے پہلے لال بیر جمع کرنے کے لیے خالی ٹوکریاں لے کر نیچے سے روانہ ہوئے۔ ٹوٹو کی چھوٹی ٹانگوں پر ہنس کر بنٹی بولا، \"ٹوٹو، تم آرام سے آنا! تمہارے پہلے درخت تک پہنچنے سے پہلے میں دس ٹوکریاں بھر لوں گا!\" راستے کے لکڑی کے نشان دیکھے بغیر بنٹی سیدھا ایک پتھریلے چھوٹے راستے پر دوڑ پڑا۔ آدھے راستے میں گھنی کانٹے دار جھاڑیوں نے راستہ بند کر رکھا تھا! پریشان ہو کر بنٹی نیچے اترا اور دوسرے چھوٹے راستے پر بھاگا، مگر وہاں پھسلن والے کیچڑ میں پھنس گیا! ادھر صبر والے ٹوٹو نے پیلے پتھروں والے سیدھے اور محفوظ راستے کا انتخاب کیا۔ جلد بازی کے بغیر، ٹوٹو قدم بہ قدم اوپر چڑھتا رہا۔ شام کے وقت تھکا ہارا اور دھول میں اٹا بنٹی خالی ٹوکری لیے صحیح راستے سے اوپر پہنچا۔ وہ حیران رہ گیا کہ ٹوٹو پہلے ہی میٹھے بیروں سے بھری ٹوکری لیے مسکرا رہا تھا! رحم دل ٹوٹو نے آدھے بیر بنٹی کو دیے، اور بنٹی سمجھ گیا کہ صبر اور مسلسل محنت جلد بازی سے بہتر ہے۔",
+          "moral": "صبر اور لگاتار محنت ہمیشہ جلد بازی سے زیادہ کامیابی دلاتی ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-012-RMU",
+          "dir": "ltr",
+          "title": "Pahadi Ki Chadhai",
+          "story": "Har garmi mein jungle ke janwar dhoop wali pahadi ke upar khushi se picnic manate the. Ek dopehar tez khargosh Bunty aur pur-sukoon kachhua Toto sooraj doobne se pehle laal ber jama karne ke liye khali tokriyan le kar neeche se rawana hue. Toto ki choti tangon par hans kar Bunty bola, \"Toto, tum aaram se aana! Tumhare pehle darakht tak pohanchne se pehle main das tokriyan bhar loon ga!\" Raste ke lakri ke nishan dekhe baghair Bunty seedha ek pathreele chote raste par daud pada. Aadhe raste mein ghani kaante-dar jhadiyon ne rasta band kar rakha tha! Pareshan ho kar Bunty neeche utra aur doosre chote raste par bhaaga, magar wahan phislan wale keechad mein phans gaya! Idhar sabar wale Toto ne peele patharon wale seedhe aur mehfooz raste ka intekhab kiya. Jald-baazi ke baghair, Toto qadam ba qadam upar chadhta raha. Shaam ke waqt thaka haara aur dhool mein ata Bunty khali tokri liye sahi raste se upar pohancha. Woh hairan reh gaya ke Toto pehle hi meethe beron se bhari tokri liye muskura raha tha! Rehamdil Toto ne aadhe ber Bunty ko diye, aur Bunty samajh gaya ke sabar aur musalsal mehnat jald-baazi se behtar hai.",
+          "moral": "Sabar aur lagatar mehnat hamesha jald-baazi se zyada kamyabi dilati hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": ["hare and tortoise new story", "patience animal tale for kids", "kids story library app", "English Urdu stories"],
+        "ur_rmu": ["خرگوش اور کچھوا نئی کہانی", "صبر اور محنت کی کہانی", "khargosh aur kachhua story", "bachon ki sabak aamoz kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-013",
+      "category_code": "C-002",
+      "story_number_in_category": 3,
+      "topic": "The Clever Rabbit and the Lion",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-013-EN",
+          "dir": "ltr",
+          "title": "Piku's Shadow-Fruit Box",
+          "story": "A bossy old lion named Raja guarded the only wooden bridge across the river and refused to let small animals pass unless they gave him tasty snacks. One bright morning, smart little rabbit Piku needed to cross the bridge to take warm carrot soup to his sick grandmother. Knowing he could never outfight big Raja, Piku thought of a clever plan. Carrying a tightly closed coconut shell painted bright gold, Piku hopped politely up to the roaring lion. \"Excuse me, Great Raja!\" Piku bowed calmly. \"Today I brought you the rarest royal shadow-fruit! It smells just like fresh mint, yet there is one magic rule: it melts away if opened under sunlight! You must hold it tightly inside your dark cave for ten whole minutes before peeking!\" Smelling the fresh mint leaves stuffed inside the shell, greedy Raja snatched it excitedly! \"Out of my way!\" Raja growled, marching straight into his dark cave to wait ten minutes. Instantly, clever Piku waved to the waiting squirrels, deer, and ducks, and everyone hurried safely across the bridge with their food baskets! When Raja finally opened the shell and found only mint leaves, Piku was miles away smiling warmly.",
+          "moral": "Quick, clever thinking can beat big strength safely.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-013-UR",
+          "dir": "rtl",
+          "title": "پیکو کا سائے والا پھل",
+          "story": "راجہ نام کا ایک رعب جمانے والا بوڑھا شیر دریا کے لکڑی والے پل پر پہرہ دیتا تھا اور چھوٹے جانوروں کو مزے دار تحفے دیے بغیر گزرنے نہیں دیتا تھا۔ ایک روشن صبح ہوشیار خرگوش پیکو کو اپنی بیمار دادی کے لیے گرم گاجر کا سوپ لے کر پل پار جانا تھا۔ پیکو جانتا تھا کہ وہ طاقتور راجہ سے لڑ نہیں سکتا، اس لیے اس نے ایک عقلمندی کا منصوبہ بنایا۔ سنہری رنگ میں رنگا ناریل کا بند خول لے کر پیکو ادب سے شیر کے پاس گیا اور بولا، \"بادشاہ سلامت! آج میں آپ کے لیے خاص شاہی سائے والا پھل لایا ہوں! اس کی خوشبو پودینے جیسی ہے، مگر ایک شرط ہے: دھوپ میں کھولنے پر یہ پگھل جاتا ہے! آپ کو اسے اندھیرے غار میں دس منٹ پکڑ کر رکھنا ہوگا۔\" پودینے کی تازہ خوشبو سونگھ کر لالچی راجہ نے فوراً خول جھپٹ لیا اور اندھیرے غار میں جا بیٹھا! فوراً ہی چالاک پیکو نے انتظار کرتی گلہریوں، ہرنوں اور بطخوں کو اشارہ کیا، اور سب اپنے کھانے سمیت محفوظ پل پار کر گئے! جب راجہ نے خول کھولا تو اندر صرف پودینے کے پتے تھے، اور پیکو دور جا کر مسکرا رہا تھا۔",
+          "moral": "طاقت کے بجائے عقل اور سمجھداری سے مشکل حالات پر آسانی سے قابو پایا جا سکتا ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-013-RMU",
+          "dir": "ltr",
+          "title": "Piku Ka Saye Wala Phal",
+          "story": "Raja naam ka ek roab jamane wala boorha sher darya ke lakri wale pul par pehra deta tha aur chote janwaron ko mazedaar tohfe diye baghair guzarne nahi deta tha. Ek roshan subah hoshyar khargosh Piku ko apni bimar dadi ke liye garam gajar ka soup le kar pul paar jana tha. Piku jaanta tha ke woh taqatwar Raja se lad nahi sakta, isliye usne ek aqalmandi ka mansooba banaya. Sunehri rang mein ranga nariyal ka band khol le kar Piku adab se sher ke paas gaya aur bola, \"Badshah salamat! Aaj main aapke liye khaas shahi saye wala phal laya hoon! Iski khushboo podeene jaisi hai, magar ek shart hai: dhoop mein kholne par yeh pighal jata hai! Aapko ise andhere ghaar mein das minute pakad kar rakhna hoga.\" Podeene ki taza khushboo soongh kar laalchi Raja ne fauran khol jhapat liya aur andhere ghaar mein ja baitha! Fauran hi chalak Piku ne intezar karti gilahriyon, hiranon aur batakhon ko ishara kiya, aur sab apne khane samet mehfooz pul paar kar gaye! Jab Raja ne khol khola toh andar sirf podeene ke patte the, aur Piku door ja kar muskura raha tha.",
+          "moral": "Taqat ke bajaye aqal aur samajhdari se mushkil halaat par aasani se qabu paya ja sakta hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": ["clever rabbit and lion story", "smart animal stories for kids", "6 to 10 years reading app", "bedtime animal tales"],
+        "ur_rmu": ["چالاک خرگوش اور شیر کہانی", "عقل سے کام لینے کی کہانی", "chalak khargosh aur sher story", "roman urdu animal stories"]
+      }
+    },
+    {
+      "story_code": "CS-014",
+      "category_code": "C-002",
+      "story_number_in_category": 4,
+      "topic": "The Ant and the Elephant",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-014-EN",
+          "dir": "ltr",
+          "title": "Golu's Shiny Brass Bell",
+          "story": "Cheerful baby elephant Golu loved splashing near the river while tiny red ant Zini carried sweet crumbs across the sandy path with her family. One windy morning, a wide mud puddle flooded the ants' trail, washing away their thin twig bridge! Poor Zini and her friends stood stuck on the wet edge. Seeing them worried, kind Golu gently picked up a broad flat bark strip with his trunk and laid it neatly over the puddle like a sturdy bridge. Smiling warmly, Zini thanked Golu and marched safely across. Later that afternoon, Golu accidentally dropped his favorite shiny brass bell, a birthday gift from his mother, straight into a tiny narrow crack between two giant rocks! Golu's thick trunk was far too big to fit inside the gap. Feeling hopeless, Golu sat down sadly. Hearing him sniffle, brave Zini quickly gathered twenty ant friends and found a long, strong vine thread nearby. Marching straight into the narrow rock crack, the clever ants tied one end of the thread tightly around the bell's handle! Together they shouted, \"Pull gently, Golu!\" Using his trunk, Golu tugged the outer thread slowly until out popped his shiny bell!",
+          "moral": "No friend is too small to offer help when needed.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-014-UR",
+          "dir": "rtl",
+          "title": "گولو کی چمکدار گھنٹی",
+          "story": "خوش مزاج ننھا ہاتھی گولو دریا کے پاس کھیلنا پسند کرتا تھا جبکہ ننھی لال چیونٹی زنی اپنے خاندان کے ساتھ ریتیلے راستے پر میٹھے ٹکڑے لے جاتی تھی۔ ایک صبح بارش کے پانی نے چیونٹیوں کا راستہ بند کر دیا اور ان کا چھوٹا سا لکڑی کا پل بہہ گیا! بیچاری زنی اور اس کی دوستیں کنارے پر پھنس گئیں۔ رحم دل گولو نے فوراً اپنی سونڈ سے درخت کی ایک چوڑی چھال اٹھا کر گڑھے پر مضبوط پل کی طرح بچھا دی۔ زنی نے شکریہ ادا کیا اور سب آرام سے پار ہو گئیں۔ دوپہر کو گولو کی پیاری چمکدار پیتل کی گھنٹی، جو امی کا تحفہ تھی، دو بڑی چٹانوں کے درمیان ایک تنگ دراڑ میں جا گری! گولو کی موٹی سونڈ اس چھوٹے سوراخ میں بالکل نہیں جا سکتی تھی۔ اداس ہو کر گولو بیٹھ گیا۔ اس کی سسکیاں سن کر بہادر زنی اپنی بیس ساتھی چیونٹیوں اور ایک مضبوط بیل کی ڈوری لے کر دوڑی آئی۔ تمام چیونٹیاں تنگ دراڑ میں اندر گئیں اور ڈوری کو گھنٹی کے چھلے سے مضبوطی سے باندھ دیا! سب نے مل کر آواز دی، \"گولو، آہستہ کھینچو!\" گولو نے سونڈ سے ڈوری کھینچی اور چمکدار گھنٹی باہر آ گئی!",
+          "moral": "مدد کرنے کے لیے کوئی بھی دوست چھوٹا نہیں ہوتا۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-014-RMU",
+          "dir": "ltr",
+          "title": "Golu Ki Chamakdar Ghanti",
+          "story": "Khush-mizaj nanha haathi Golu darya ke paas khelna pasand karta tha jabke nanhi laal cheenti Zini apne khandan ke sath raiteele raste par meethe tukde le jaati thi. Ek subah barish ke paani ne cheentiyon ka rasta band kar diya aur unka chota sa lakri ka pul beh gaya! Bechaari Zini aur uski dostein kinare par phans gayin. Rehamdil Golu ne fauran apni soond se darakht ki ek chaudi chhaal utha kar garhe par mazboot pul ki tarah bichha di. Zini ne shukriya ada kiya aur sab aaram se paar ho gayin. Dopehar ko Golu ki pyari chamakdar peetal ki ghanti, jo Ammi ka tohfa thi, do badi chattanon ke darmiyan ek tang daraar mein ja giri! Golu ki moti soond us chote surakh mein bilkul nahi ja sakti thi. Udaas ho kar Golu baith gaya. Uski siskiyan sun kar bahadur Zini apni bees sathi cheentiyon aur ek mazboot bel ki dori le kar daudi aayi. Tamaam cheentiyan tang daraar mein andar gayin aur dori ko ghanti ke chhalle se mazbooti se baandh diya! Sab ne mil kar aawaz di, \"Golu, aahista kheencho!\" Golu ne soond se dori kheenchi aur chamakdar ghanti bahar aa gayi!",
+          "moral": "Madad karne ke liye koi bhi dost chota nahi hota.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": ["ant and elephant story for kids", "helping friends animal tale", "kids moral stories app", "teamwork for children"],
+        "ur_rmu": ["چیونٹی اور ہاتھی کی کہانی", "دوستی اور مدد کی کہانی", "cheenti aur haathi kahani", "bachon ki pyari kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-015",
+      "category_code": "C-002",
+      "story_number_in_category": 5,
+      "topic": "The Monkey and the Crocodile",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-015-EN",
+          "dir": "ltr",
+          "title": "Chiku's Wooden Flute Rescue",
+          "story": "Playful monkey Chiku loved playing cheerful songs on his small wooden flute high up in a shady mango tree beside a wide river. Below in the cool water slept a sneaky crocodile named Kaku who always looked for an easy catch. One breezy morning, Chiku's wooden flute slipped from his fingers and landed softly on a small grassy sand island right in the middle of the river! Leaning down from a low branch, Chiku tried grabbing it with a stick, yet he slipped and landed straight on the sand island! Immediately, grinning Kaku swam over and circled the tiny island closely. \"Aha! Now you are trapped in the middle of the river, little monkey!\" Kaku laughed loudly. Chiku's heart beat fast, yet he stayed calm and smiled brightly. \"Why look so proud, Kaku?\" Chiku asked cheerfully, pointing toward the far riverbank. \"Look behind you! Bear Uncle just dropped a whole basket of sweet honey cakes on the sand, and the greedy ducks are eating them all!\" Hungry Kaku immediately spun his big head and swam halfway toward the far bank to check! That exact second, smart Chiku grabbed his wooden flute, leaped onto a floating log, and jumped safely home onto the mango tree.",
+          "moral": "Staying calm during trouble helps you find a safe way out.",
+          "word_count": 204
+        },
+        "ur": {
+          "lang_code": "CS-015-UR",
+          "dir": "rtl",
+          "title": "چیکو کی لکڑی کی بانسری",
+          "story": "شرارتی بندر چیکو کو چوڑے دریا کے کنارے آم کے اونچے درخت پر بیٹھ کر لکڑی کی بانسری بجانا بہت پسند تھا۔ نیچے ٹھنڈے پانی میں کاکو نام کا ایک چالاک مگرمچھ رہتا تھا جو آسان شکار کی تاک میں رہتا۔ ایک صبح چیکو کی بانسری ہاتھ سے پھسل کر دریا کے بیچ ریت کے ایک چھوٹے سے جزیرے پر جا گری! نیچی شاخ پر جھک کر لکڑی سے اسے اٹھاتے ہوئے چیکو خود بھی پھسل کر جزیرے پر جا گرا! فوراً ہی کاکو تیرتا ہوا آیا اور جزیرے کے گرد چکر لگانے لگا۔ وہ ہنس کر بولا، \"ہاہا! اب تم دریا کے بیچ پھنس گئے ہو، ننھے بندر!\" چیکو کا دل تیزی سے دھڑک رہا تھا، مگر اس نے ہوش نہ کھویا اور مسکرا کر دور کنارے کی طرف اشارہ کیا۔ وہ بولا، \"کاکو، پیچھے دیکھو! بھالو چچا کی شہد والی مٹھائی کی پوری ٹوکری ریت پر گر گئی ہے، اور بطخیں سب کھا رہی ہیں!\" لالچی کاکو فوراً مڑا اور دیکھنے کے لیے دور کنارے کی طرف آدھے راستے تک تیرا! اسی لمحے ہوشیار چیکو نے اپنی بانسری اٹھائی، تیرتے ہوئے تنے پر چھلانگ لگائی اور اچھل کر محفوظ آم کے درخت پر چڑھ گیا۔",
+          "moral": "مصیبت میں ہوش نہ کھونے اور پُرسکون رہنے سے نکلنے کا راستہ مل جاتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-015-RMU",
+          "dir": "ltr",
+          "title": "Chiku Ki Lakri Ki Bansuri",
+          "story": "Shararti bandar Chiku ko chaude darya ke kinare aam ke oonche darakht par baith kar lakri ki bansuri bajana bohot pasand tha. Neeche thande paani mein Kaku naam ka ek chalak magarmach rehta tha jo aasan shikar ki taak mein rehta. Ek subah Chiku ki bansuri haath se phisal kar darya ke beech rait ke ek chote se jazeere par ja giri! Neechi shaakh par jhuk kar lakri se use uthate hue Chiku khud bhi phisal kar jazeere par ja gira! Fauran hi Kaku tairta hua aaya aur jazeere ke gird chakkar lagane laga. Woh hans kar bola, \"Haha! Ab tum darya ke beech phans gaye ho, nanhe bandar!\" Chiku ka dil tezi se dhadak raha tha, magar usne hosh na khoya aur muskura kar door kinare ki taraf ishara kiya. Woh bola, \"Kaku, peeche dekho! Bhalu Chacha ki shehad wali mithai ki poori tokri rait par gir gayi hai, aur batakhein sab kha rahi hain!\" Laalchi Kaku fauran muda aur dekhne ke liye door kinare ki taraf aadhe raste tak taira! Isi lamhe hoshyar Chiku ne apni bansuri uthayi, tairte hue tane par chhalang lagayi aur uchhal kar mehfooz aam ke darakht par chadh gaya.",
+          "moral": "Musibat mein hosh na khone aur pur-sukoon rehne se nikalne ka rasta mil jata hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": ["monkey and crocodile new story", "calm thinking kids story", "jungle animal adventures app", "stories for kids"],
+        "ur_rmu": ["بندر اور مگرمچھ نئی کہانی", "مصیبت میں سمجھداری", "bandar aur magarmach kahani", "bachon ki jungle stories"]
+      }
+    }
+  ]
+}

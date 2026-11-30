@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-26",
+  "category_code": "C-024",
+  "story_codes": [
+    "CS-126",
+    "CS-127",
+    "CS-128",
+    "CS-129",
+    "CS-130"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-126",
+      "category_code": "C-024",
+      "story_number_in_category": 1,
+      "topic": "The Little Firefighter",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-126-EN",
+          "dir": "ltr",
+          "title": "Daniyal Clears the Hydrant Alley",
+          "story": "Nine-year-old Daniyal loved watching Uncle Tariq polish the shiny red fire truck at their town fire station every weekend. Daniyal wore a bright yellow plastic helmet and practiced rolling garden hoses neatly, dreaming of helping people safely! One breezy Saturday afternoon, while Daniyal visited the station, the loud brass alarm bell suddenly rang! Smoke had been spotted rising behind Mrs. Bano's small neighborhood bookstore! Uncle Tariq and three trained firefighters climbed quickly onto the big red truck and drove carefully down the street. Watching safely from the sidewalk beside his father, Daniyal noticed a big problem right away: a parked bicycle rack and two fallen fruit crates blocked the narrow back alley leading straight to the fire hose hydrant! Knowing big fire trucks could not squeeze past crates, brave Daniyal acted fast without entering danger! Calling two friendly shopkeepers nearby, Daniyal helped lift the wooden crates neatly aside and pushed the light bicycle stand onto the grass safely! Seconds later, Uncle Tariq hooked up the wide water pipe cleanly and put out the small leaf fire before it reached any books! Smiling proudly, Uncle Tariq thanked smart Daniyal for clearing the safe path.",
+          "moral": "Quick, safe thinking helps community heroes do their job well.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-126-UR",
+          "dir": "rtl",
+          "title": "ننھا فائر فائٹر دانیال",
+          "story": "نو سالہ دانیال کو ہر ہفتے قصبے کے فائر اسٹیشن پر طارق چچا کو چمکدار لال آگ بجھانے والی گاڑی صاف کرتے دیکھنا بہت پسند تھا۔ دانیال پیلا پلاسٹک کا ہیلمٹ پہن کر باغ کا پائپ لپیٹنے کی مشق کرتا اور حفاظت سے لوگوں کی مدد کرنے کا خواب دیکھتا! ایک ہفتے کی دوپہر جب دانیال اسٹیشن آیا ہوا تھا، تو اچانک خطرے کی تیز گھنٹی بجی! محلے میں بانو خالہ کی کتابوں کی چھوٹی دکان کے پیچھے سے دھواں اٹھتا نظر آیا تھا! طارق چچا اور تین تربیت یافتہ ساتھی فوراً بڑی لال گاڑی پر بیٹھ کر گلی کی طرف روانہ ہوئے۔ سڑک کے کنارے اپنے ابو کے ساتھ کھڑے دانیال نے فوراً ایک بڑی رکاوٹ دیکھ لی: ایک سائیکل اسٹینڈ اور پھلوں کے دو گرے ہوئے لکڑی کے ڈبے تنگ گلی کو بند کر رہے تھے جہاں پانی کا نل لگا تھا! دانیال سمجھ گیا کہ بڑی گاڑی ان ڈبوں سے آگے نہیں جا سکے گی، اس لیے بغیر خطرے میں گئے اس نے فوراً دو دکانداروں کو بلایا۔ سب نے مل کر لکڑی کے ڈبے ہٹائے اور ہلکا سائیکل اسٹینڈ محفوظ گھاس پر رکھا! چند سیکنڈ بعد طارق چچا نے پائپ جوڑ کر کتابوں تک پہنچنے سے پہلے ہی چھوٹی آگ بجھا دی اور دانیال کا شکریہ ادا کیا۔",
+          "moral": "خطرے میں جائے بغیر ہوشیاری اور تیزی سے مدد کرنے سے سب کی حفاظت ہوتی ہے۔",
+          "word_count": 212
+        },
+        "rmu": {
+          "lang_code": "CS-126-RMU",
+          "dir": "ltr",
+          "title": "Nanha Firefighter Daniyal",
+          "story": "Nau saala Daniyal ko har hafte qasbe ke fire station par Tariq Chacha ko chamakdar laal aag bujhane wali gari saaf karte dekhna bohot pasand tha. Daniyal peela plastic ka helmet pehan kar bagh ka pipe lapetne ki mashq karta aur hifazat se logon ki madad karne ka khwab dekhta! Ek hafte ki dopehar jab Daniyal station aaya hua tha, toh achanak khatre ki tez ghanti baji! Mohalle mein Bano Khala ki kitabon ki choti dukaan ke peeche se dhuan uthta nazar aaya tha! Tariq Chacha aur teen tarbiyat-yafta sathi fauran badi laal gari par baith kar gali ki taraf rawana hue. Sarak ke kinare apne Abbu ke sath khade Daniyal ne fauran ek badi rukawat dekh li: ek cycle stand aur phalon ke do gire hue lakri ke dabbay tang gali ko band kar rahe the jahan paani ka nal laga tha! Daniyal samajh gaya ke badi gari un dabbon se aage nahi ja sake gi, isliye baghair khatre mein gaye usne fauran do dukandaron ko bulaya. Sab ne mil kar lakri ke dabbay hataye aur halka cycle stand mehfooz ghaas par rakha! Chand second baad Tariq Chacha ne pipe jod kar kitabon tak pohanchne se pehle hi choti aag bujha di aur Daniyal ka shukriya ada kiya.",
+          "moral": "Khatre mein jaye baghair hoshyari aur tezi se madad karne se sab ki hifazat hoti hai.",
+          "word_count": 209
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little firefighter story for kids",
+          "community helpers kids tale",
+          "bravery app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھا فائر فائٹر کہانی",
+          "مددگار پیشوں کی کہانیاں",
+          "nanha firefighter kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-127",
+      "category_code": "C-024",
+      "story_number_in_category": 2,
+      "topic": "The Postman and the Mystery Parcel",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-127-EN",
+          "dir": "ltr",
+          "title": "The Blue Butterfly Address",
+          "story": "Every morning, cheerful postman Uncle Majeed pedaled his green bicycle down Rose Street delivering letters and parcels rain or shine. On a windy Wednesday, Uncle Majeed held a small brown paper parcel inside his leather bag, yet a splash of rainwater had washed away half the ink address! Only two neat clues stayed readable: \"To: Amina, House near the Big Mulberry Tree\" and a tiny blue butterfly stamp on the corner. Feeling puzzled because three lanes had mulberry trees, Uncle Majeed noticed ten-year-old neighborhood helper Hamza sweeping his porch steps. \"Can you help me deliver this safely, Hamza?\" Uncle Majeed smiled warmly. Examining the clean blue butterfly sticker gently, clever Hamza remembered his friend Amina always collected blue butterfly stickers on her yellow schoolbag! Leading Uncle Majeed two doors past the corner bakery straight to a sunny brick cottage beneath a tall mulberry tree, Hamza knocked politely. Smiling joyfully, eight-year-old Amina opened the door and cheered loudly! Inside the dry box sat warm wool gloves knitted by her grandmother! Both Uncle Majeed and Amina thanked smart Hamza warmly for his kind help. Every honest delivery keeps the whole street smiling happily.",
+          "moral": "Careful attention and honesty help community helpers finish every job faithfully.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-127-UR",
+          "dir": "rtl",
+          "title": "ڈاکیہ اور پراسرار پارسل",
+          "story": "ہر صبح خوش مزاج ڈاکیہ مجید چچا اپنی ہری سائیکل پر گلاب گلی میں خط اور پارسل پہنچاتے تھے، چاہے دھوپ ہو یا بارش۔ بدھ کے روز مجید چچا کے چمڑے کے تھیلے میں بھورے کاغذ والا ایک چھوٹا پارسل تھا، مگر بارش کے پانی سے اس پر لکھا آدھا پتا دھل گیا تھا! صرف دو نشانیاں پڑھی جا سکتی تھیں: \"بنام: آمنہ، بڑے شہتوت کے درخت والا گھر\" اور کونے پر نیلی تتلی کا ایک ننھا نشان۔ مجید چچا حیران تھے کیونکہ تین گلیوں میں شہتوت کے درخت تھے! انہوں نے برآمدے کی سیڑھیاں صاف کرتے دس سالہ حمزہ سے پوچھا، \"حمزہ، کیا یہ پارسل پہنچانے میں میری مدد کرو گے؟\" نیلی تتلی کی مہر غور سے دیکھ کر ہوشیار حمزہ کو یاد آیا کہ اس کی دوست آمنہ اپنے پیلے بستے پر ہمیشہ نیلی تتلیاں چپکاتی ہے! حمزہ مجید چچا کو بیکری سے دو گھر آگے شہتوت کے درخت تلے اینٹوں والے گھر تک لے گیا۔ دروازہ کھولتے ہی آٹھ سالہ آمنہ خوشی سے چلائی! اندر دادی جان کے بنے ہوئے گرم اونی دستانے تھے! دونوں نے حمزہ کا شکریہ ادا کیا، اور یوں ایماندار ڈاکیے کا کام خوشی سے پورا ہو گیا۔",
+          "moral": "ذمہ داری اور سچائی کے ساتھ دھیان دینے سے ہر مشکل کام بخوبی پورا ہو جاتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-127-RMU",
+          "dir": "ltr",
+          "title": "Dakiya Aur Pur-Asrar Parcel",
+          "story": "Har subah khush-mizaj dakiya Majeed Chacha apni hari cycle par Gulab Gali mein khat aur parcel pohanchate the, chahe dhoop ho ya barish. Budh ke roz Majeed Chacha ke chamde ke thaile mein bhoore kaghaz wala ek chota parcel tha, magar barish ke paani se us par likha aadha pata dhul gaya tha! Sirf do nishaniyan parhi ja sakti thin: \"Banaam: Amina, bade shehtoot ke darakht wala ghar\" aur kone par neeli titli ka ek nanha nishan. Majeed Chacha hairan the kyunki teen galiyon mein shehtoot ke darakht the! Unhon ne baramde ki seedhiyan saaf karte das saala Hamza se poocha, \"Hamza, kya yeh parcel pohanchane mein meri madad karo ge?\" Neeli titli ki mohar ghaur se dekh kar hoshyar Hamza ko yaad aaya ke uski dost Amina apne peele baste par hamesha neeli titliyan chipkati hai! Hamza Majeed Chacha ko bakery se do ghar aage shehtoot ke darakht tale eenton wale ghar tak le gaya. Darwaza kholte hi aath saala Amina khushi se chillayi! Andar Dadi Jaan ke bane hue garam ooni dastane the! Dono ne Hamza ka shukriya ada kiya, aur yun imaandar dakiye ka kaam khushi se poora ho gaya.",
+          "moral": "Zimmedari aur sachai ke sath dhyan dene se har mushkil kaam bakhubi poora ho jata hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "postman mystery parcel story",
+          "community helpers kids story",
+          "delivery adventure app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ڈاکیہ اور پر اسرار پارسل کہانی",
+          "ذمہ داری اور سچائی کی کہانی",
+          "dakiya aur mystery parcel kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-128",
+      "category_code": "C-024",
+      "story_number_in_category": 3,
+      "topic": "The Young Baker's First Big Order",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-128-EN",
+          "dir": "ltr",
+          "title": "Sana's Fifty Honey Muffins",
+          "story": "Ten-year-old Sana loved helping her mother bake soft almond biscuits inside their warm sunny kitchen bakery. Every Saturday morning, Sana folded neat cardboard boxes and measured white sugar cups cleanly. One Friday afternoon, the principal of Sunny Hill School called with a huge order: fifty golden honey-oat muffins packed neatly by nine o'clock Saturday morning for the school's welcoming picnic! \"Can we bake fifty muffins cleanly on time, Ammi?\" Sana asked nervously. Smiling calmly, Mother nodded, \"With smart planning and hard work, yes!\" Instead of rushing around wildly, Sana wrote a neat step-by-step plan on paper first. At six o'clock next morning, Sana measured flour, oats, and honey calmly into three bowls while Mother whisked fresh eggs and heated the wide oven. Working smoothly side by side, they poured tidy batter cups, timed every golden tray carefully, and placed fifty cooling muffins onto clean wire racks by eight-fifteen! Next, Sana packed ten warm muffins inside each painted paper box and tied cheerful green ribbons around the lids. Arriving right at nine o'clock, the smiling principal praised Sana's neat hard work happily! Good planning turned a scary big job into sweet success.",
+          "moral": "Careful planning and steady teamwork help finish big jobs on time.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-128-UR",
+          "dir": "rtl",
+          "title": "ننھی نانبائی کا پہلا بڑا آرڈر",
+          "story": "دس سالہ ثنا کو اپنی امی کے ساتھ روشن باورچی خانے میں بادام والے نرم بسکٹ پکانے میں مدد کرنا بہت پسند تھا۔ ہر ہفتے کی صبح ثنا گتے کے ڈبے تہہ کرتی اور سفید چینی پیالوں میں ناپتی تھی۔ جمعہ کی دوپہر اسکول کی پرنسپل نے ایک بڑا آرڈر دیا: ہفتے کی صبح نو بجے اسکول کی پکنک کے لیے پچاس سنہری شہد والے کیک پیک کر کے پہنچانے تھے! ثنا نے گھبرا کر پوچھا، \"امی، کیا ہم وقت پر پچاس کیک تیار کر سکیں گی؟\" امی نے مسکرا کر کہا، \"اچھی منصوبہ بندی اور محنت سے، ہاں!\" جلد بازی میں بھاگنے کے بجائے ثنا نے پہلے کاغذ پر کام کی ترتیب لکھی۔ اگلی صبح چھ بجے ثنا نے تین پیالوں میں آٹا، جو اور شہد ناپا جبکہ امی نے انڈے پھینٹے اور چولہا گرم کیا۔ دونوں نے مل کر سانچوں میں کیک کا گھول ڈالا، وقت کا خیال رکھا اور سوا آٹھ بجے تک پچاس کیک ٹھنڈے ہونے رکھ دیے! پھر ثنا نے ہر ڈبے میں دس کیک رکھ کر سبز ربن باندھا۔ ٹھیک نو بجے پرنسپل نے محنت کی خوب تعریف کی، اور اچھی منصوبہ بندی نے بڑا کام آسان بنا دیا۔",
+          "moral": "اچھی منصوبہ بندی اور مل کر محنت کرنے سے بڑا کام بھی وقت پر پورا ہو جاتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-128-RMU",
+          "dir": "ltr",
+          "title": "Nanhi Nanbai Ka Pehla Bada Order",
+          "story": "Das saala Sana ko apni Ammi ke sath roshan bawarchi khane mein badam wale narm biscuit pakane mein madad karna bohot pasand tha. Har hafte ki subah Sana gatte ke dabbay teh karti aur safed cheeni pyalon mein naapti thi. Jummah ki dopehar school ki principal ne ek bada order diya: hafte ki subah nau baje school ki picnic ke liye pachas sunehri shehad wale cake pack kar ke pohanchane the! Sana ne ghabra kar poocha, \"Ammi, kya hum waqt par pachas cake tayar kar sakein gi?\" Ammi ne muskura kar kaha, \"Achi mansooba-bandi aur mehnat se, haan!\" Jald-baazi mein bhaagne ke bajaye Sana ne pehle kaghaz par kaam ki tarteeb likhi. Agli subah chhe baje Sana ne teen pyalon mein aata, jao aur shehad naapa jabke Ammi ne anday phente aur chulha garam kiya. Dono ne mil kar saanchon mein cake ka ghol daala, waqt ka khayal rakha aur sawa aath baje tak pachas cake thande hone rakh diye! Phir Sana ne har dabbe mein das cake rakh kar sabz ribbon baandha. Theek nau baje principal ne mehnat ki khoob tareef ki, aur achi mansooba-bandi ne bada kaam aasan bana diya.",
+          "moral": "Achi mansooba-bandi aur mil kar mehnat karne se bada kaam bhi waqt par poora ho jata hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "young baker first big order story",
+          "planning and hard work kids tale",
+          "jobs stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھے نانبائی کا پہلا بڑا آرڈر کہانی",
+          "محنت اور منصوبہ بندی",
+          "nanhe nanbai ka pehla bada order kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-129",
+      "category_code": "C-024",
+      "story_number_in_category": 4,
+      "topic": "The Little Doctor's Big Promise",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-129-EN",
+          "dir": "ltr",
+          "title": "Hira's Blue Star Band-Aid",
+          "story": "Eight-year-old Hira loved keeping a neat white cloth doctor bag filled with toy band-aids, clean cotton wool, and a wooden thermometer. Every afternoon, Hira checked her stuffed bear's heartbeat gently and reminded her family to wash their hands cleanly before dinner! One windy Tuesday, Hira's little five-year-old cousin, Bilal, tripped over a stone while playing outside and scraped his knee lightly. Frightened by the red scratch, little Bilal cried loudly and refused to let anyone clean the dust off! Gently kneeling beside him, calm Hira opened her white doctor bag and smiled warmly. \"Do not worry, Bilal! I promise I will be extra gentle and never hurt you,\" Hira said softly. Calling her smiling mother to bring clean warm soap water, Hira held Bilal's hand safely, whispered funny teddy bear stories to calm him down, and watched Mother pat the scratch dry before Hira placed a bright blue star band-aid gently over it! Stopping his tears immediately, Bilal smiled at the shiny blue star! Watching Hira's calm care, Aunt Nadia smiled warmly and praised her caring kindness. Hira beamed proudly, dreaming of becoming a kind children's doctor someday.",
+          "moral": "Gentle care and keeping kind promises bring comfort to people in pain.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-129-UR",
+          "dir": "rtl",
+          "title": "ننھی ڈاکٹر حرا کا وعدہ",
+          "story": "آٹھ سالہ حرا کو اپنے سفید کپڑے والے ڈاکٹر کے تھیلے میں کھلونا پٹیاں، صاف روئی اور لکڑی کا آلہ رکھنا بہت پسند تھا۔ ہر دوپہر حرا پیار سے اپنے روئی والے بھالو کی دھڑکن سنتی اور گھر والوں کو کھانے سے پہلے ہاتھ دھونے کی یاد دلاتی! منگل کی ایک دوپہر حرا کا پانچ سالہ چچازاد بھائی بلال باہر کھیلتے ہوئے پتھر سے ٹکرا کر گر گیا اور اس کے گھٹنے پر ہلکی خراش آ گئی۔ لال زخم دیکھ کر بلال ڈر سے رونے لگا اور کسی کو مٹی صاف نہیں کرنے دی! حرا پیار سے اس کے پاس بیٹھی، اپنا سفید تھیلا کھولا اور نرمی سے مسکرا کر بولی، \"بلال، فکر مت کرو! میرا وعدہ ہے کہ میں بالکل آہستہ کروں گی اور تمہیں درد نہیں ہوگا۔\" حرا نے امی کو گرم صابن والا پانی لانے کو کہا، بلال کا ہاتھ پکڑا اور اسے تسلی دینے کے لیے بھالو کی مزے دار کہانیاں سنائیں، پھر امی کے صاف کرنے پر اس نے زخم پر نیلے ستارے والی پٹی لگا دی! بلال فوراً مسکرا دیا۔ خالہ نادیہ نے حرا کی مہربانی کی تعریف کی، اور حرا نے بڑا ہو کر اچھا ڈاکٹر بننے کا سوچا۔",
+          "moral": "نرمی، پیار اور اپنے وعدے پر پورا اترنے سے دوسروں کو تکلیف میں بہت آرام ملتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-129-RMU",
+          "dir": "ltr",
+          "title": "Nanhi Doctor Hira Ka Wada",
+          "story": "Aath saala Hira ko apne safed kapray wale doctor ke thaile mein khilona pattiyan, saaf rui aur lakri ka aala rakhna bohot pasand tha. Har dopehar Hira pyar se apne rui wale bhalu ki dhadkan sunti aur ghar walon ko khane se pehle haath dhone ki yaad dilati! Mangal ki ek dopehar Hira ka paanch saala chachazad bhai Bilal bahar khelte hue pathar se takra kar gir gaya aur uske ghutne par halki kharash aa gayi. Laal zakham dekh kar Bilal dar se rone laga aur kisi ko mitti saaf nahi karne di! Hira pyar se uske paas baithi, apna safed thaila khola aur narmi se muskura kar boli, \"Bilal, fikr mat karo! Mera wada hai ke main bilkul aahista karoon gi aur tumhein dard nahi hoga.\" Hira ne Ammi ko garam saban wala paani laane ko kaha, Bilal ka haath pakda aur use tasalli dene ke liye bhalu ki mazedaar kahaniyan sunayin, phir Ammi ke saaf karne par usne zakham par neele sitare wali patti laga di! Bilal fauran muskura diya. Khala Nadia ne Hira ki meherbani ki tareef ki, aur Hira ne bada ho kar acha doctor banne ka socha.",
+          "moral": "Narmi, pyar aur apne wade par poora utarne se doosron ko takleef mein bohot aaram milta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little doctor promise story",
+          "caring kids story",
+          "community helpers app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھے ڈاکٹر کا بڑا وعدہ کہانی",
+          "دوسروں کی فکر اور مدد",
+          "nanhe doctor ka wada kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-130",
+      "category_code": "C-024",
+      "story_number_in_category": 5,
+      "topic": "A Day with an Astronaut",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-130-EN",
+          "dir": "ltr",
+          "title": "Zain's Space Center Tour",
+          "story": "Ten-year-old Zain won first prize in his school's space drawing contest: a special sunny Saturday tour inside the Science Space Center with real Astronaut Captain Farida! Wearing a crisp blue jacket, Captain Farida greeted Zain and his classmates warmly at the museum door. First, she showed them how real space suits protect travelers from freezing space cold, letting Zain try on a light white practice glove! Next, Captain Farida opened a round silver mock-up cabin where astronauts eat and sleep while floating above Earth! \"How do astronauts drink juice when everything floats?\" Zain asked curiously. Laughing warmly, Captain Farida held up a neat sealed silver pouch with a clever straw lid so zero drops spill in zero gravity! Even cooler, she showed them soft sleeping bags strapped lightly onto the cabin wall so nobody bumps their head while dreaming! Before goodbye, Captain Farida handed Zain a shiny Earth photograph taken from space and said kindly, \"Astronauts protect our blue Earth just like you do when you plant trees and study science!\" Walking home smiling, Zain felt inspired to study hard every day and explore the bright sky above.",
+          "moral": "Studying science and caring for Earth prepares us for big dreams ahead.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-130-UR",
+          "dir": "rtl",
+          "title": "خلا باز کے ساتھ ایک دن",
+          "story": "دس سالہ زین نے اسکول کے خلائی تصویر والے مقابلے میں پہلا انعام جیتا: ہفتے کے روز سائنس سینٹر میں اصلی خلا باز کپتان فریدہ کے ساتھ ایک خاص دن گزارنے کا موقع! نیلی جیکٹ پہنے کپتان فریدہ نے زین اور اس کے دوستوں کا خوشی سے استقبال کیا۔ پہلے انہوں نے دکھایا کہ خلائی لباس کس طرح شدید ٹھنڈ سے بچاتا ہے، اور زین کو سفید دستانہ پہننے دیا! پھر فریدہ نے گول چاندی جیسا نمونہ کمرہ دکھایا جہاں خلا باز زمین کے اوپر تیرتے ہوئے کھاتے اور سوتے ہیں! زین نے شوق سے پوچھا، \"جب ہر چیز ہوا میں تیرتی ہے تو وہ شربت کیسے پیتے ہیں؟\" کپتان فریدہ نے ہنس کر بند تھیلی اور ڈھکن والی نلکی دکھائی تاکہ کوئی قطرہ باہر نہ گرے! انہوں نے دیوار سے بندھے نرم سونے والے بستر بھی دکھائے تاکہ سوتے وقت سر نہ ٹکرائے! آخر میں کپتان فریدہ نے زین کو خلا سے لی گئی نیلی زمین کی تصویر دی اور پیار سے کہا، \"تم بھی پودے لگا کر اور سائنس پڑھ کر اپنی زمین کی حفاظت کر سکتے ہو!\" زین نے خوش ہو کر خوب پڑھنے کا وعدہ کیا۔",
+          "moral": "سائنس کی پڑھائی اور اپنی زمین کا خیال رکھنا ہمیں بڑے خواب پورے کرنے کے قابل بناتا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-130-RMU",
+          "dir": "ltr",
+          "title": "Khala-Baaz Ke Sath Ek Din",
+          "story": "Das saala Zain ne school ke khalai tasweer wale muqable mein pehla inaam jeeta: hafte ke roz Science Center mein asli khala-baaz Kaptan Farida ke sath ek khaas din guzarne ka mauqa! Neeli jacket pehne Kaptan Farida ne Zain aur uske doston ka khushi se istaqbal kiya. Pehle unhon ne dikhaya ke khalai libas kis tarah shadeed thand se bachata hai, aur Zain ko safed dastana pehanne diya! Phir Farida ne gol chandi jaisa namoona kamra dikhaya jahan khala-baaz zameen ke upar tairte hue khate aur sote hain! Zain ne shauq se poocha, \"Jab har cheez hawa mein tairti hai toh woh sharbat kaise peete hain?\" Kaptan Farida ne hans kar band thaili aur dhakkan wali nalki dikhayi taake koi qatra bahar na gire! Unhon ne deewar se bandhe narm sone wale bistar bhi dikhaye taake sote waqt sar na takraye! Aakhir mein Kaptan Farida ne Zain ko khala se li gayi neeli zameen ki tasweer di aur pyar se kaha, \"Tum bhi paude laga kar aur science parh kar apni zameen ki hifazat kar sakte ho!\" Zain ne khush ho kar khoob parhne ka wada kiya.",
+          "moral": "Science ki parhai aur apni zameen ka khayal rakhna humein bade khwab poore karne ke qabil banata hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "day with an astronaut story",
+          "space center kids tale",
+          "STEM careers app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خلا باز کے ساتھ ایک دن کہانی",
+          "سائنس اور خلا کی کہانی",
+          "astronaut ke sath ek din kahani",
+          "bachon ki science stories"
+        ]
+      }
+    }
+  ]
+}

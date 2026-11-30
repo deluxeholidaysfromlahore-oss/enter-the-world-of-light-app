@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-23",
+  "category_code": "C-021",
+  "story_codes": [
+    "CS-111",
+    "CS-112",
+    "CS-113",
+    "CS-114",
+    "CS-115"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-111",
+      "category_code": "C-021",
+      "story_number_in_category": 1,
+      "topic": "The Boy Who Was Afraid of the Dark",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-111-EN",
+          "dir": "ltr",
+          "title": "Bilal's Shadow Name Game",
+          "story": "Eight-year-old Bilal always kept his bedroom hallway bulb glowing at night because dark corners made tall furniture look scary. One windy Thursday evening, his three-year-old sister Zara began crying softly because her favorite knitted wool rabbit had dropped behind the dark garden porch bench! Bilal wanted to help Zara right away, yet stepping toward the unlit garden porch made his knees shake nervously. Seeing Bilal hesitate at the kitchen door, his father smiled calmly and handed him a small yellow flashlight. \"Dark shapes look scary only until you look closely, Bilal,\" Father explained gently. \"Let us play the Shadow Name Game!\" Walking slowly beside Father, Bilal clicked on his bright yellow beam. First, a tall spiky shadow against the wall turned out to be just Mother's friendly rosebush! Next, a curved shadow near the door was only Father's folded black umbrella! Feeling braver with every step, Bilal shined his beam behind the wooden bench and spotted Zara's soft rabbit sitting cleanly on a dry mat. Smiling proudly, Bilal carried the rabbit indoors, realizing dark shadows hide ordinary friendly things. Zara hugged him warmly, and Bilal never feared bedtime darkness again.",
+          "moral": "Facing the dark calmly with light turns scary shadows into ordinary things.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-111-UR",
+          "dir": "rtl",
+          "title": "بلال اور سایوں کا کھیل",
+          "story": "آٹھ سالہ بلال رات کو اپنے کمرے کے باہر والا بلب ہمیشہ جلا کر سوتا تھا کیونکہ اندھیرے کونوں میں رکھا اونچا سامان ڈراؤنا لگتا تھا۔ ایک تیز ہوا والی جمعرات کی شام اس کی تین سالہ بہن زارا رونے لگی کیونکہ اس کا پیارا اونی خرگوش اندھیرے برآمدے کی بینچ کے پیچھے گر گیا تھا! بلال زارا کی مدد کرنا چاہتا تھا، مگر اندھیرے برآمدے کی طرف بڑھتے ہوئے اس کے گھٹنے ڈر سے کانپنے لگے۔ بلال کو دروازے پر ہچکچاتا دیکھ کر ابو مسکرائے اور اسے ایک چھوٹی پیلی بتی دی۔ ابو نے پیار سے کہا، \"بلال، اندھیرے سائے صرف تب تک ڈراؤنے لگتے ہیں جب تک ہم انہیں قریب سے نہ دیکھیں۔ آؤ سایوں کا نام بتانے والا کھیل کھیلتے ہیں!\" ابو کے ساتھ چلتے ہوئے بلال نے روشنی جلائی۔ پہلے دیوار پر کانٹے دار سایہ نظر آیا، جو صرف امی کا گلاب کا پودا تھا! پھر دروازے کے پاس مڑا ہوا سایہ ابو کی بند کالی چھتری نکلا! ہر قدم پر بلال کی ہمت بڑھتی گئی، اور لکڑی کی بینچ کے پیچھے اسے زارا کا نرم خرگوش مل گیا۔ بلال خوشی سے خرگوش اندر لے آیا، زارا نے اسے پیار سے گلے لگایا، اور بلال پھر کبھی اندھیرے سے نہ ڈرا۔",
+          "moral": "اندھیرے میں روشنی کے ساتھ ہمت کر کے دیکھنے سے ڈراؤنے سائے بھی عام چیزیں لگنے لگتے ہیں۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-111-RMU",
+          "dir": "ltr",
+          "title": "Bilal Aur Sayon Ka Khel",
+          "story": "Aath saala Bilal raat ko apne kamre ke bahar wala bulb hamesha jala kar sota tha kyunki andhere konon mein rakha ooncha saman daraona lagta tha. Ek tez hawa wali Jumerat ki shaam uski teen saala behan Zara rone lagi kyunki uska pyara ooni khargosh andhere baramde ki bench ke peeche gir gaya tha! Bilal Zara ki madad karna chahta tha, magar andhere baramde ki taraf badhte hue uske ghutne dar se kaampne lage. Bilal ko darwaze par hichkichata dekh kar Abbu muskuraye aur use ek choti peeli batti di. Abbu ne pyar se kaha, \"Bilal, andhere saye sirf tab tak daraone lagte hain jab tak hum unhein qareeb se na dekhein. Aao sayon ka naam batane wala khel khelte hain!\" Abbu ke sath chalte hue Bilal ne roshni jalayi. Pehle deewar par kaante-dar saya nazar aaya, jo sirf Ammi ka gulab ka pauda tha! Phir darwaze ke paas muda hua saya Abbu ki band kaali chhatri nikla! Har qadam par Bilal ki himmat badhti gayi, aur lakri ki bench ke peeche use Zara ka narm khargosh mil gaya. Bilal khushi se khargosh andar le aaya, Zara ne use pyar se gale lagaya, aur Bilal phir kabhi andhere se na dara.",
+          "moral": "Andhere mein roshni ke sath himmat kar ke dekhne se daraone saye bhi aam cheezein lagne lagte hain.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "afraid of the dark story for kids",
+          "overcoming fear bedtime tale",
+          "kids feelings app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اندھیرے سے ڈرنے والا بچہ کہانی",
+          "خوف پر قابو پانے کی کہانی",
+          "andhere se darne wala bacha kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-112",
+      "category_code": "C-021",
+      "story_number_in_category": 2,
+      "topic": "The Little Worry Monster",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-112-EN",
+          "dir": "ltr",
+          "title": "Hira's Glass Worry Jar",
+          "story": "Nine-year-old Hira loved reading poems, yet whenever a big school stage day arrived, an imaginary little purple Worry Monster seemed to buzz inside her head! \"What if you forget a line? What if everyone laughs?\" the buzzing worry whispered, making Hira's stomach twist tightly! Sitting quietly at her desk on Sunday evening, Hira stared nervously at her poem page. Noticing her frowned eyebrows, Mother brought a clean glass jar and five small yellow paper strips. \"Worries grow big when they bounce around inside your head, Hira,\" Mother smiled gently. \"Let us shrink your Worry Monster together!\" Following Mother's calm plan, Hira wrote her worries on yellow paper: first, \"Forgetting a word,\" and second, \"Rain ruining the morning.\" Next, Mother asked, \"Which one can you prepare for?\" Hira smiled! She could practice her poem slowly twice before bedtime, yet she could not control tomorrow's weather! Folding the weather paper neatly inside the glass jar and shutting the lid, Hira felt her shoulders relax immediately. After two calm practices, the buzzing Worry Monster shrank smaller than a tiny pea! Next morning, Hira spoke her poem clearly and proudly.",
+          "moral": "Writing down worries and focusing on what you can do keeps fear small.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-112-UR",
+          "dir": "rtl",
+          "title": "حرا اور فکر کا شیشے والا ڈبہ",
+          "story": "نو سالہ حرا کو نظمیں پڑھنا بہت اچھا لگتا تھا، مگر جب بھی اسکول کے اسٹیج پر بولنے کا دن آتا، اس کے ذہن میں فکر کا ایک ننھا جامنی بھوت سرگوشیاں کرنے لگتا! وہ بھوت کہتا، \"اگر تم کوئی سطر بھول گئیں تو؟ اگر سب ہنس پڑے تو؟\" ان باتوں سے حرا کا دل گھبرانے لگتا! اتوار کی شام حرا پریشان ہو کر اپنی نظم والا صفحہ دیکھ رہی تھی۔ اس کی اداسی دیکھ کر امی شیشے کا صاف ڈبہ اور پیلے کاغذ کی پانچ پٹیاں لے آئیں۔ امی نے پیار سے کہا، \"حرا، جب فکریں دماغ میں گھومتی رہیں تو بڑی ہو جاتی ہیں۔ آؤ مل کر فکر کے بھوت کو چھوٹا کریں!\" امی کے کہنے پر حرا نے کاغذ پر اپنی فکریں لکھیں: پہلی \"کوئی لفظ بھول جانا\" اور دوسری \"کل بارش آ جانا\"۔ امی نے پوچھا، \"ان میں سے تم کس کی تیاری کر سکتی ہو؟\" حرا مسکرا دی! وہ سونے سے پہلے دو بار نظم کی مشق کر سکتی تھی، مگر کل کے موسم کو نہیں بدل سکتی تھی! اس نے موسم والا کاغذ شیشے کے ڈبے میں بند کر دیا اور آرام سے دو بار نظم دہرائی۔ فکر کا بھوت مٹر کے دانے جتنا چھوٹا ہو گیا، اور اگلی صبح حرا نے فخر سے نظم سنائی۔",
+          "moral": "اپنی فکر لکھ کر سمجھنے اور تیاری کرنے سے ڈر اور گھبراہٹ کم ہو جاتی ہے۔",
+          "word_count": 212
+        },
+        "rmu": {
+          "lang_code": "CS-112-RMU",
+          "dir": "ltr",
+          "title": "Hira Aur Fikr Ka Sheeshe Wala Dabba",
+          "story": "Nau saala Hira ko nazmein parhna bohot acha lagta tha, magar jab bhi school ke stage par bolne ka din aata, uske zehan mein fikr ka ek nanha jamni bhoot sargoshiyan karne lagta! Woh bhoot kehta, \"Agar tum koi satar bhool gayin toh? Agar sab hans pade toh?\" In baton se Hira ka dil ghabrane lagta! Itwar ki shaam Hira pareshan ho kar apni nazam wala safha dekh rahi thi. Uski udaasi dekh kar Ammi sheeshe ka saaf dabba aur peele kaghaz ki paanch pattiyan le aayin. Ammi ne pyar se kaha, \"Hira, jab fikrein dimagh mein ghoomti rahein toh badi ho jaati hain. Aao mil kar fikr ke bhoot ko chota karein!\" Ammi ke kehne par Hira ne kaghaz par apni fikrein likhin: pehli \"koi lafz bhool jana\" aur doosri \"kal barish aa jana\". Ammi ne poocha, \"In mein se tum kis ki tayari kar sakti ho?\" Hira muskura di! Woh sone se pehle do baar nazam ki mashq kar sakti thi, magar kal ke mausam ko nahi badal sakti thi! Usne mausam wala kaghaz sheeshe ke dabbe mein band kar diya aur aaram se do baar nazam dohrayi. Fikr ka bhoot matar ke daane jitna chota ho gaya, aur agli subah Hira ne fakhar se nazam sunayi.",
+          "moral": "Apni fikr likh kar samajhne aur tayari karne se dar aur ghabrahat kam ho jaati hai.",
+          "word_count": 209
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little worry monster story",
+          "managing anxiety kids story",
+          "emotions app for kids",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "فکر کرنے والا ننھا بھوت کہانی",
+          "گھبراہٹ دور کرنے کی کہانی",
+          "fikr karne wala nanha bhoot kahani",
+          "bachon ke jazbaat ki kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-113",
+      "category_code": "C-021",
+      "story_number_in_category": 3,
+      "topic": "The Day I Learned to Say No",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-113-EN",
+          "dir": "ltr",
+          "title": "Hamza's Polite Firm No",
+          "story": "Ten-year-old Hamza hated seeing anyone upset, so he always said \"yes\" to every request, even when something felt uncomfortable or unsafe! Whenever older neighbor Farhan asked to borrow Hamza's new bicycle without wearing a helmet, Hamza nodded nervously. Whenever classmate Kamran asked for Hamza's neat science homework to copy, Hamza handed it over quietly. One sunny afternoon after school, Kamran kicked a green football high over a tall broken brick wall beside an empty construction yard. Pointing at the narrow crumbling bricks, Kamran smiled slyly, \"You climb smoothly, Hamza! Hop over that wall right now and grab my ball!\" Looking at the sharp broken stones and steep drop on the far side, Hamza felt a strong warning inside his chest. Usually he stayed quiet, yet today he remembered his mother's wise rule: \"Kind friends respect your safe limits!\" Taking a calm deep breath, Hamza looked steadily at Kamran and said clearly, \"No, Kamran. That tall broken wall is unsafe, so I will not climb it.\" Surprised, Kamran frowned briefly, yet walked over politely to ask the watchman for the gate key instead. Smiling calmly, Hamza felt proud protecting his safety.",
+          "moral": "Saying a polite, firm \"No\" keeps you safe and teaches others respect.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-113-UR",
+          "dir": "rtl",
+          "title": "جس دن میں نے \"نہیں\" کہنا سیکھا",
+          "story": "دس سالہ حمزہ کو کسی کا ناراض ہونا اچھا نہیں لگتا تھا، اس لیے وہ ہر بات پر \"ہاں\" کہہ دیتا تھا، چاہے کوئی کام غلط یا غیر محفوظ ہی کیوں نہ ہو! جب بھی پڑوسی فرحان ہیلمٹ پہنے بغیر حمزہ کی نئی سائیکل مانگتا، حمزہ ڈرتے ڈرتے ہاں کر دیتا۔ جب ہم جماعت کامران نقل کے لیے اس کی سائنس کی کاپی مانگتا تو حمزہ چپ چاپ دے دیتا۔ ایک دوپہر اسکول کے بعد کامران نے ہری فٹ بال اینٹوں کی ایک اونچی ٹوٹی دیوار کے پار خالی جگہ میں پھینک دی۔ ٹوٹی اینٹوں کی طرف اشارہ کر کے کامران بولا، \"حمزہ، تم اچھا چڑھتے ہو! ابھی دیوار پھلانگ کر میری گیند اٹھا لاؤ!\" دوسری طرف نوکیلے پتھر اور گہرائی دیکھ کر حمزہ کے دل نے اسے خبردار کیا۔ عام طور پر وہ چپ رہتا تھا، مگر آج اسے امی کی بات یاد آئی، \"اچھے دوست تمہاری حفاظت اور حدود کا خیال کرتے ہیں!\" گہرا سانس لے کر حمزہ نے صاف آواز میں کہا، \"نہیں کامران، یہ اونچی ٹوٹی دیوار محفوظ نہیں ہے، اس لیے میں اس پر نہیں چڑھوں گا۔\" حیران کامران تھوڑی دیر رکا، پھر جا کر چوکیدار سے دروازے کی چابی مانگ لایا۔ حمزہ کو اپنی حفاظت کرنے پر بہت فخر محسوس ہوا۔",
+          "moral": "پیار مگر مضبوطی سے \"نہیں\" کہنا آپ کو محفوظ رکھتا ہے اور دوسروں کو حدود کا احترام سکھاتا ہے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-113-RMU",
+          "dir": "ltr",
+          "title": "Jis Din Maine \"Nahi\" Kehna Seekha",
+          "story": "Das saala Hamza ko kisi ka naraz hona acha nahi lagta tha, isliye woh har baat par \"haan\" keh deta tha, chahe koi kaam ghalat ya ghair-mehfooz hi kyun na ho! Jab bhi padosi Farhan helmet pehne baghair Hamza ki nayi cycle maangta, Hamza darte darte haan kar deta. Jab hum-jamaat Kamran naqal ke liye uski science ki copy maangta toh Hamza chup chaap de deta. Ek dopehar school ke baad Kamran ne hari football eenton ki ek oonchi tooti deewar ke paar khali jagah mein phenk di. Tooti eenton ki taraf ishara kar ke Kamran bola, \"Hamza, tum acha chadhte ho! Abhi deewar phalang kar meri gend utha laao!\" Doosri taraf nukeelay pathar aur gehrai dekh kar Hamza ke dil ne use khabardar kiya. Aam taur par woh chup rehta tha, magar aaj use Ammi ki baat yaad aayi, \"Ache dost tumhari hifazat aur hadood ka khayal karte hain!\" Gehra saans le kar Hamza ne saaf aawaz mein kaha, \"Nahi Kamran, yeh oonchi tooti deewar mehfooz nahi hai, isliye main is par nahi chadhoon ga.\" Hairan Kamran thodi der ruka, phir ja kar chaukidar se darwaze ki chabi maang laaya. Hamza ko apni hifazat karne par bohot fakhar mehsoos hua.",
+          "moral": "Pyar magar mazbooti se \"Nahi\" kehna aapko mehfooz rakhta hai aur doosron ko hadood ka ehtram sikhata hai.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "learned to say no story",
+          "personal boundaries kids story",
+          "confidence app for children",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "نا کہنا سیکھنے کی کہانی",
+          "اپنی حدود اور حفاظت",
+          "jis din maine na kehna seekha kahani",
+          "bachon ki confidence stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-114",
+      "category_code": "C-021",
+      "story_number_in_category": 4,
+      "topic": "The Girl Who Turned Her Mistakes into Magic",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-114-EN",
+          "dir": "ltr",
+          "title": "Maham's Blue Paint Splash",
+          "story": "Nine-year-old Maham spent all afternoon painting a neat green hill and a white wooden cottage on thick chart paper for the Friday Art Wall. Just as she reached smoothly for a dry cloth, her elbow bumped the glass jar of bright blue paint! Splash! A huge blue puddle spilled across the bottom corner, and three dark blue drops landed straight onto her sunny yellow sky! Tears stung Maham's eyes as she lifted her ruined painting toward the wastebasket. Seeing her stop sadly, Miss Nadia walked over gently and smiled warmly, \"Wait, Maham! Look closely at that splash before throwing it away! Mistakes often hide magic waiting for creative eyes.\" Blinking away her tears, Maham stared closely at the wide blue puddle and the three round sky spots. Suddenly, a joyful idea sparkled inside her mind! Picking up her thin brush, Maham painted smooth white foam curls atop the blue corner spill, turning it into a sparkling sea wave! Next, she drew little woven baskets underneath the three sky drops, transforming them into colorful floating hot-air balloons! On Friday morning, everyone cheered admiring Maham's magical seaside balloon painting!",
+          "moral": "Mistakes can turn into wonderful creations when you learn from them calmly.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-114-UR",
+          "dir": "rtl",
+          "title": "غلطیوں کو جادو میں بدلنے والی بچی",
+          "story": "نو سالہ ماہم نے جمعہ کی نمائش کے لیے موٹے کاغذ پر ہری پہاڑی اور سفید لکڑی کے گھر کی خوبصورت تصویر بنائی۔ جیسے ہی وہ خشک کپڑا اٹھانے لگی، اس کی کہنی نیلے رنگ کی شیشی سے ٹکرا گئی! چھپاک! نیلا رنگ نچلے کونے میں پھیل گیا، اور تین گہرے نیلے دھبے پیلے آسمان پر جا گرے! ماہم کی آنکھوں میں آنسو آ گئے اور اس نے خراب تصویر کوڑے دان میں پھینکنے کے لیے اٹھائی۔ استانی نادیہ نے پیار سے روک کر مسکراتے ہوئے کہا، \"رکو ماہم! پھینکنے سے پہلے اس داغ کو غور سے دیکھو! غلطیوں میں بھی نئی خوبصورتی چھپی ہوتی ہے۔\" ماہم نے آنسو صاف کر کے نیلے دھبے اور آسمان کے تین نشان غور سے دیکھے۔ اچانک اس کے ذہن میں ایک پیارا خیال آیا! اس نے باریک برش اٹھا کر نیچے پھیلے نیلے رنگ پر سفید جھاگ بنا کر اسے چمکتی سمندری لہر بنا دیا! پھر آسمان والے تین دھبوں کے نیچے چھوٹی ٹوکریاں بنا کر انہیں اڑتے رنگین غباروں میں بدل دیا! جمعہ کی صبح سب نے ماہم کی جادوئی تصویر کی خوب تعریف کی! ماہم جان گئی کہ غلطیاں بھی خوبصورت بن سکتی ہیں۔",
+          "moral": "غلطی ہونے پر ہمت نہیں ہارنی چاہیے؛ آرام سے سوچ کر غلطیوں سے نئی خوبصورتی بنائی جا سکتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-114-RMU",
+          "dir": "ltr",
+          "title": "Ghaltiyon Ko Jadoo Mein Badalne Wali Bachi",
+          "story": "Nau saala Maham ne Jummah ki numaish ke liye mote kaghaz par hari pahadi aur safed lakri ke ghar ki khoobsurat tasweer banayi. Jaise hi woh khushk kapra uthane lagi, uski kohni neele rang ki sheeshi se takra gayi! Chhapaak! Neela rang nichle kone mein phail gaya, aur teen gehre neele dhabbe peele aasman par ja gire! Maham ki aankhon mein aansoo aa gaye aur usne kharab tasweer kooday-daan mein phenkne ke liye uthayi. Ustani Nadia ne pyar se rok kar muskurate hue kaha, \"Ruko Maham! Phenkne se pehle is daagh ko ghaur se dekho! Ghaltiyon mein bhi nayi khoobsurti chhupi hoti hai.\" Maham ne aansoo saaf kar ke neele dhabbe aur aasman ke teen nishan ghaur se dekhe. Achanak uske zehan mein ek pyara khayal aaya! Usne bareek brush utha kar neeche phailay neele rang par safed jhaag bana kar use chamakti samandari lehar bana diya! Phir aasman wale teen dhabbon ke neeche choti tokriyan bana kar unhein udte rangeen ghubbaron mein badal diya! Jummah ki subah sab ne Maham ki jadui tasweer ki khoob tareef ki! Maham jaan gayi ke ghaltiyan bhi khoobsurat ban sakti hain.",
+          "moral": "Ghalti hone par himmat nahi haarni chahiye; aaram se soch kar ghaltiyon se nayi khoobsurti banayi ja sakti hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "turn mistakes into magic story",
+          "growth mindset kids tale",
+          "art confidence app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "غلطیوں کو کامیابی میں بدلنا کہانی",
+          "غلطیوں سے سیکھنے کی کہانی",
+          "ghaltiyon ko kamyabi mein badalna kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-115",
+      "category_code": "C-021",
+      "story_number_in_category": 5,
+      "topic": "The Boy Who Found His Brave Voice",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-115-EN",
+          "dir": "ltr",
+          "title": "Sami Speaks Up Kindly",
+          "story": "Eight-year-old Sami spoke so softly in school that classmates rarely heard him when games started. Whenever louder boys pushed ahead in the canteen line or borrowed his colored pencils without asking, Sami simply looked down at his shoes, feeling too shy to speak up for himself or others. On Friday morning during Library Hour, quiet six-year-old Yasir stood patiently near the front of the desk waiting twenty whole minutes to borrow the big green Dinosaur Book. Just as Yasir reached forward smiling, tall loud boy Rashid squeezed straight in front of him, grabbed the Dinosaur Book, and laughed, \"I am taller, so I get it first!\" Seeing little Yasir's eyes fill with sad tears, Sami felt his quiet heart beat loud and fast! Although his voice felt shaky, brave Sami stepped right beside Yasir, stood tall, and spoke cleanly and politely: \"Excuse me, Rashid. Yasir waited patiently in line first, so please hand him his turn.\" Everyone turned quietly in surprise. Hearing Sami's calm, fair words, Miss Salma nodded warmly, and blushing Rashid politely returned the book to smiling Yasir! That afternoon, Sami smiled proudly, having found his brave, kind voice.",
+          "moral": "Speaking up politely and firmly protects fairness for yourself and others.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-115-UR",
+          "dir": "rtl",
+          "title": "سمیع کی بہادر آواز",
+          "story": "آٹھ سالہ سمیع اسکول میں اتنی آہستہ بولتا تھا کہ کھیل شروع ہونے پر کوئی اس کی آواز نہیں سنتا تھا۔ جب بھی شور مچانے والے لڑکے قطار میں آگے آ جاتے یا پوچھے بغیر اس کے رنگ لے لیتے، سمیع شرم کی وجہ سے چپ چاپ نیچے دیکھنے لگتا۔ جمعہ کی صبح لائبریری کے وقت چھ سالہ یاسر ڈائنوسار والی بڑی ہری کتاب لینے کے لیے میز کے پاس بیس منٹ سے صبر سے قطار میں کھڑا تھا۔ جیسے ہی یاسر مسکراتے ہوئے آگے بڑھا، لمبے قد والا راشد دھکا دے کر اس کے آگے آ گیا اور کتاب اٹھا کر ہنسا، \"میں لمبا ہوں، اس لیے پہلے مجھے ملے گی!\" ننھے یاسر کی آنکھوں میں آنسو دیکھ کر سمیع کا دل تیزی سے دھڑکنے لگا! اگرچہ اس کی آواز کانپ رہی تھی، مگر بہادر سمیع یاسر کے پاس آیا اور صاف مگر نرمی سے بولا، \"معاف کیجیے راشد، یاسر قطار میں پہلے سے انتظار کر رہا ہے، اس لیے پہلی باری اس کی ہے۔\" سب حیرت سے مڑ کر دیکھنے لگے۔ استانی سلمیٰ نے خوش ہو کر سر ہلایا، اور شرمندہ راشد نے کتاب یاسر کو واپس دے دی۔ سمیع کو اپنی بہادر آواز ملنے پر بہت خوشی ہوئی۔",
+          "moral": "اپنے اور دوسروں کے حق میں پیار اور مضبوطی سے بولنا انصاف اور خود اعتمادی سکھاتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-115-RMU",
+          "dir": "ltr",
+          "title": "Sami Ki Bahadur Aawaz",
+          "story": "Aath saala Sami school mein itni aahista bolta tha ke khel shuru hone par koi uski aawaz nahi sunta tha. Jab bhi shor machane wale larke qatar mein aage aa jaate ya pooche baghair uske rang le lete, Sami sharm ki wajah se chup chaap neeche dekhne lagta. Jummah ki subah library ke waqt chhe saala Yasir dinosaur wali badi hari kitab lene ke liye mez ke paas bees minute se sabar se qatar mein khada tha. Jaise hi Yasir muskurate hue aage badha, lambe qad wala Rashid dhakka de kar uske aage aa gaya aur kitab utha kar hansa, \"Main lamba hoon, isliye pehle mujhe mile gi!\" Nanhe Yasir ki aankhon mein aansoo dekh kar Sami ka dil tezi se dhadakne laga! Agarche uski aawaz kaamp rahi thi, magar bahadur Sami Yasir ke paas aaya aur saaf magar narmi se bola, \"Maaf kijiye Rashid, Yasir qatar mein pehle se intezar kar raha hai, isliye pehli baari uski hai.\" Sab hairat se mud kar dekhne lage. Ustani Salma ne khush ho kar sar hilaya, aur sharminda Rashid ne kitab Yasir ko wapas de di. Sami ko apni bahadur aawaz milne par bohot khushi hui.",
+          "moral": "Apne aur doosron ke haq mein pyar aur mazbooti se bolna insaaf aur khud-aitmadi sikhata hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "boy found his brave voice story",
+          "speak up for fairness kids tale",
+          "confidence stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اپنی بہادر آواز ڈھونڈنے والا بچہ کہانی",
+          "اپنے حق میں بولنے کی ہمت",
+          "apni bahadur aawaz dhoondne wala bacha kahani",
+          "bachon ki confidence stories"
+        ]
+      }
+    }
+  ]
+}

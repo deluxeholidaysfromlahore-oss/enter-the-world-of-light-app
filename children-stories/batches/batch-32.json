@@ -1,0 +1,271 @@
+{
+  "batch_id": "batch-32",
+  "category_code": [
+    "C-028",
+    "C-029"
+  ],
+  "story_codes": [
+    "CS-156",
+    "CS-157",
+    "CS-158",
+    "CS-159",
+    "CS-160"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-156",
+      "category_code": "C-028",
+      "story_number_in_category": 7,
+      "topic": "The Mystery of the Missing Moon",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-156-EN",
+          "dir": "ltr",
+          "title": "Zain's Silver Moon Cloud Clue",
+          "story": "Every Friday night, nine-year-old Zain loved sitting on his flat rooftop watching the bright silver Moon shine peacefully above the mango trees. One clear week, however, the Moon grew thinner each night until Friday evening arrived, and the big night sky turned completely dark! Not even a tiny silver slice appeared above the trees! \"Where did the Moon disappear?\" wondered little Zara worriedly. Determined to solve the puzzle calmly, smart Zain grabbed his science sketchbook and walked outside with his grandfather, Dada Jan, holding a small orange and a bright flashlight. Sitting on a garden bench, Dada Jan shone the flashlight steady like the Sun while Zain held the round orange as the Moon turning slowly in a circle! Watching the dark shadow side of the orange face them cleanly during one spot of the circle, Zain gasped happily! \"Aha! The Moon never vanished at all!\" Zain cheered brightly. \"Tonight is a New Moon! Its sunny bright side is facing away toward the Sun while its dark shadow side faces Earth!\" Smiling proudly, Zain drew the neat sky circle for Zara, who cheered happily knowing the silver crescent would shine right back in two evenings.",
+          "moral": "Careful observation and smart learning solve mysterious puzzles cleanly.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-156-UR",
+          "dir": "rtl",
+          "title": "گمشدہ چاند کا راز",
+          "story": "ہر جمعہ کی رات نو سالہ زین کو چھت پر بیٹھ کر آم کے درختوں کے اوپر چمکتا چاند دیکھنا بہت اچھا لگتا تھا۔ مگر ایک ہفتے چاند ہر رات پتلا ہوتا گیا یہاں تک کہ جمعہ کی شام پورا آسمان اندھیرا ہو گیا! درختوں کے اوپر چاند کی ایک باریک لکیر بھی نظر نہیں آئی! ننھی زارا نے فکر سے پوچھا، \"چاند کہاں غائب ہو گیا؟\" یہ راز حل کرنے کے لیے ہوشیار زین اپنی سائنس کی کاپی لے کر دادا جان کے ساتھ باہر آیا، جن کے ہاتھ میں ایک گول مالٹا اور روشن ٹارچ تھی۔ باغ کی بینچ پر بیٹھ کر دادا جان نے ٹارچ کو سورج کی طرح سیدھا جلایا جبکہ زین نے گول مالٹے کو چاند بنا کر دائرے میں آہستہ گھمایا! ایک جگہ پہنچنے پر جب مالٹے کا اندھیرا حصہ ان کی طرف آیا تو زین خوشی سے چلایا، \"واہ! چاند کہیں غائب نہیں ہوا! آج نیا چاند ہے، اس کا روشن حصہ سورج کی طرف ہے اور اندھیرا حصہ ہماری طرف!\" زین نے خوشی سے کاپی میں تصویر بنا کر زارا کو سمجھایا کہ دو شاموں بعد باریک چمکتا چاند واپس نکل آئے گا۔",
+          "moral": "غور سے دیکھنے اور سمجھنے سے مشکل سے مشکل راز بھی آسانی سے حل ہو جاتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-156-RMU",
+          "dir": "ltr",
+          "title": "Gumshuda Chand Ka Raaz",
+          "story": "Har Jummah ki raat nau saala Zain ko chhat par baith kar aam ke darakhton ke upar chamakta chand dekhna bohot acha lagta tha. Magar ek hafte chand har raat patla hota gaya yahan tak ke Jummah ki shaam poora aasman andhera ho gaya! Darakhton ke upar chand ki ek bareek lakeer bhi nazar nahi aayi! Nanhi Zara ne fikr se poocha, \"Chand kahan ghayab ho gaya?\" Yeh raaz hal karne ke liye hoshyar Zain apni science ki copy le kar Dada Jaan ke sath bahar aaya, jinke haath mein ek gol malta aur roshan torch thi. Bagh ki bench par baith kar Dada Jaan ne torch ko sooraj ki tarah seedha jalaya jabke Zain ne gol malte ko chand bana kar daire mein aahista ghumaya! Ek jagah pohanchne par jab malte ka andhera hissa unki taraf aaya toh Zain khushi se chillaya, \"Wah! Chand kahin ghayab nahi hua! Aaj naya chand hai, iska roshan hissa sooraj ki taraf hai aur andhera hissa hamari taraf!\" Zain ne khushi se copy mein tasweer bana kar Zara ko samjhaya ke do shaamon baad bareek chamakta chand wapas nikal aaye ga.",
+          "moral": "Ghaur se dekhne aur samajhne se mushkil se mushkil raaz bhi aasani se hal ho jata hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mystery of missing moon story",
+          "phases of moon kids science story",
+          "space app",
+          "ages 6 to 10  - Urdu / Roman: گمشدہ چاند کا راز کہانی",
+          "چاند اور سائنس کی کہانی",
+          "gumshuda chand ka raaz kahani",
+          "bachon ki space stories"
+        ],
+        "ur_rmu": [
+          "گمشدہ چاند کا راز کہانی",
+          "چاند اور سائنس کی کہانی",
+          "gumshuda chand ka raaz kahani",
+          "bachon ki space stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-157",
+      "category_code": "C-029",
+      "story_number_in_category": 1,
+      "topic": "The Cat Who Became a Detective",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-157-EN",
+          "dir": "ltr",
+          "title": "Mishi's Missing Collar Clue",
+          "story": "Fluffy gray tabby cat Mishi loved napping on Grandma's sunny porch chair and watching every quiet movement across the courtyard! One bright Friday morning, Grandma Bano gasped worriedly inside the kitchen: her shiny silver house key chain with the little red heart had vanished right off the dining table! Searching under plates and behind sofa pillows, nobody found the key anywhere. Watching calmly with bright green eyes, clever Mishi jumped softly onto the floor and began sniffing carefully like a tiny furry detective! First, Mishi smelled a faint trail of butter crumbs leading straight from the dining table toward the open porch door. Stepping outside silently, Mishi spotted two shiny round dust marks beside a small dry mint pot and heard soft scratching up in the guava tree! Looking up closely, smart Mishi saw a playful black crow hopping away from a tiny twig nest resting inside a low branch! Meowing loudly to call ten-year-old Hamza over, Mishi pointed her paw straight upward toward the shiny red heart peeking out from soft green leaves! Climbing safely up a short garden ladder with Father, Hamza rescued Grandma's silver key, praising Detective Mishi with warm milk.",
+          "moral": "Careful eyes and calm focus turn anyone into a smart problem solver.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-157-UR",
+          "dir": "rtl",
+          "title": "جاسوس بننے والی بلی",
+          "story": "نرم بھورے دھاری دار بالوں والی بلی مشی دادی جان کے برآمدے کی دھوپ والی کرسی پر سونا اور صحن کی ہر حرکت دیکھنا پسند کرتی تھی! جمعہ کی روشن صبح دادی بانو باورچی خانے میں پریشان ہو گئیں: لال دل والے نشان والی ان کی چمکتی چاندی کی چابی کھانے کی میز سے غائب ہو گئی تھی! پلیٹوں اور صوفے کے تکیوں کے نیچے ڈھونڈنے پر بھی چابی کہیں نہ ملی۔ ہری آنکھوں سے سب کچھ غور سے دیکھتی ہوشیار مشی فرش پر اتری اور چھوٹی جاسوس کی طرح سونگھنے لگی! پہلے مشی کو میز سے برآمدے کے کھلے دروازے تک مکھن کے ذرات کی خوشبو ملی۔ باہر نکل کر مشی نے پودینے کے گملے کے پاس مٹی کے دو نشان دیکھے اور امرود کے درخت پر ہلکی سرسراہٹ سنی! اوپر دیکھنے پر مشی کو ایک شرارتی کوا نیچی شاخ پر بنے گھونسلے سے اڑتا نظر آیا! مشی نے زور سے میاؤں کر کے دس سالہ حمزہ کو بلایا اور پنجہ اوپر اٹھا کر لال دل والی چمکتی چابی دکھائی! حمزہ نے ابو کے ساتھ سیڑھی لگا کر چابی اتاری اور جاسوس مشی کو گرم دودھ پلایا۔",
+          "moral": "غور سے دیکھنے اور توجہ دینے سے کوئی بھی مشکل پہیلی آسانی سے حل ہو جاتی ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-157-RMU",
+          "dir": "ltr",
+          "title": "Jasoos Banne Wali Billi",
+          "story": "Narm bhoore dhari-dar baalon wali billi Mishi Dadi Jaan ke baramde ki dhoop wali kursi par sona aur sehan ki har harkat dekhna pasand karti thi! Jummah ki roshan subah Dadi Bano bawarchi khane mein pareshan ho gayin: laal dil wale nishan wali unki chamakti chandi ki chabi khane ki mez se ghayab ho gayi thi! Platon aur sofe ke takiyon ke neeche dhoondne par bhi chabi kahin na mili. Hari aankhon se sab kuch ghaur se dekhti hoshyar Mishi farsh par utri aur choti jasoos ki tarah soonghne lagi! Pehle Mishi ko mez se baramde ke khule darwaze tak makkhan ke zarraat ki khushboo mili. Bahar nikal kar Mishi ne podeene ke gamle ke paas mitti ke do nishan dekhe aur amrood ke darakht par halki sarsarahat suni! Upar dekhne par Mishi ko ek shararti kauwa neechi shaakh par bane ghonsle se udta nazar aaya! Mishi ne zor se meow kar ke das saala Hamza ko bulaya aur panja upar utha kar laal dil wali chamakti chabi dikhayi! Hamza ne Abbu ke sath seedhi laga kar chabi utari aur jasoos Mishi ko garam doodh pilaya.",
+          "moral": "Ghaur se dekhne aur tawajjo dene se koi bhi mushkil paheli aasani se hal ho jaati hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cat became detective story",
+          "pet mystery story for kids",
+          "cat stories app",
+          "ages 6 to 10  - Urdu / Roman: جاسوس بننے والی بلی کہانی",
+          "غور اور عقلمندی کی کہانی",
+          "jasoos banne wali billi kahani",
+          "bachon ki pet stories"
+        ],
+        "ur_rmu": [
+          "جاسوس بننے والی بلی کہانی",
+          "غور اور عقلمندی کی کہانی",
+          "jasoos banne wali billi kahani",
+          "bachon ki pet stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-158",
+      "category_code": "C-029",
+      "story_number_in_category": 2,
+      "topic": "The Kitten and the Magic Bell",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-158-EN",
+          "dir": "ltr",
+          "title": "Chini's Singing Garden Bell",
+          "story": "Tiny white kitten Chini loved chasing rolling yarn balls inside eight-year-old Amina's peaceful courtyard. Around Chini's soft neck hung a small brass collar bell that rang a cheerful chime whenever she hopped! One breezy afternoon, while chasing a yellow butterfly past the back fence, playful Chini pushed through a gap in the hedge and wandered into a huge, unfamiliar clover field! Soon, tall grass hid the house completely, leaving frightened Chini meowing softly alone! As twilight shadows stretched long across the field, Amina and her brother searched worriedly along the dark garden fence calling Chini's name. Hearing Amina's gentle voice far away, little Chini hopped as high as she could over the clover! Yet the thick tall grass swallowed her tiny kitten meows! Suddenly, Chini remembered her shiny brass collar bell! Shaking her furry neck cheerfully—jingle-jingle-jingle—Chini rang a bright musical bell song that drifted cleanly above the tall clover grass! Stopping quietly to listen, Amina heard the clear silver chime immediately! Following the joyful jingle straight to the hedge gap, Amina scooped safe little Chini into her warm arms happily.",
+          "moral": "Stay calm during trouble and use what you have to call for help.",
+          "word_count": 180
+        },
+        "ur": {
+          "lang_code": "CS-158-UR",
+          "dir": "rtl",
+          "title": "بلی کا بچہ اور جادوئی گھنٹی",
+          "story": "آٹھ سالہ آمنہ کے پُرسکون صحن میں سفید بلی کا ننھا بچہ چنی اون کے گولے کے پیچھے بھاگنا بہت پسند کرتا تھا۔ چنی کے نرم گلے میں پیتل کی ایک چھوٹی سی گھنٹی بندھی تھی جو اس کے کودنے پر میٹھی آواز دیتی! ایک دوپہر پیلی تتلی کا پیچھا کرتے ہوئے شرارتی چنی جھاڑی کی خالی جگہ سے نکل کر ایک بڑے کھیت میں چلی گئی! جلد ہی لمبی گھاس میں گھر نظر آنا بند ہو گیا اور ڈری ہوئی چنی تنہا میاؤں کرنے لگی! شام کے سائے گہرے ہونے پر آمنہ اور اس کا بھائی پریشانی سے باغ کے کنارے چنی کو آوازیں دینے لگے۔ دور سے آمنہ کی آواز سن کر چنی گھاس میں اونچا اچھلی، مگر گھنی گھاس میں اس کی ہلکی آواز دب گئی! اچانک چنی کو اپنے گلے کی چمکتی گھنٹی یاد آئی! اس نے پوری طاقت سے گردن ہلائی—ٹن، ٹن، ٹن—اور میٹھی گھنٹی کی آواز دور گھاس کے پار پہنچ گئی! آمنہ نے صاف آواز سن لی اور دوڑ کر محفوظ چنی کو پیار سے گود میں اٹھا لیا۔ گھر واپس آ کر آمنہ نے پیاری چنی کو گرم دودھ پلایا اور اس کے گلے کی گھنٹی کا شکریہ ادا کیا۔",
+          "moral": "مشکل وقت میں گھبرانے کے بجائے اپنی موجودہ چیزوں سے ہوشیاری سے مدد طلب کرنی چاہیے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-158-RMU",
+          "dir": "ltr",
+          "title": "Billi Ka Bacha Aur Jadui Ghanti",
+          "story": "Aath saala Amina ke pur-sukoon sehan mein safed billi ka nanha bacha Chini oon ke gole ke peeche bhaagna bohot pasand karta tha. Chini ke narm gale mein peetal ki ek choti si ghanti bandhi thi jo uske koodne par meethi aawaz deti! Ek dopehar peeli titli ka peecha karte hue shararti Chini jhadi ki khali jagah se nikal kar ek bade khet mein chali gayi! Jald hi lambi ghaas mein ghar nazar aana band ho gaya aur dari hui Chini tanha meow karne lagi! Shaam ke saye gehre hone par Amina aur uska bhai pareshani se bagh ke kinare Chini ko aawazein dene lage. Door se Amina ki aawaz sun kar Chini ghaas mein ooncha uchhli, magar ghani ghaas mein uski halki aawaz dab gayi! Achanak Chini ko apne gale ki chamakti ghanti yaad aayi! Usne poori taqat se gardan hilayi—tan, tan, tan—aur meethi ghanti ki aawaz door ghaas ke paar pohanch gayi! Amina ne saaf aawaz sun li aur daud kar mehfooz Chini ko pyar se god mein utha liya. Ghar wapas aa kar Amina ne pyari Chini ko garam doodh pilaya aur uske gale ki ghanti ka shukriya ada kiya.",
+          "moral": "Mushkil waqt mein ghabrane ke bajaye apni maujooda cheezon se hoshyari se madad talab karni chahiye.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "kitten magic bell story",
+          "lost kitten rescue kids tale",
+          "cat stories app",
+          "ages 6 to 10  - Urdu / Roman: بلی کا بچہ اور گھنٹی کہانی",
+          "کھوئی ہوئی بلی کی کہانی",
+          "billi ka bacha aur jadui ghanti kahani",
+          "bachon ki pet stories"
+        ],
+        "ur_rmu": [
+          "بلی کا بچہ اور گھنٹی کہانی",
+          "کھوئی ہوئی بلی کی کہانی",
+          "billi ka bacha aur jadui ghanti kahani",
+          "bachon ki pet stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-159",
+      "category_code": "C-029",
+      "story_number_in_category": 3,
+      "topic": "The Puppy Who Wanted a Birthday Party",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-159-EN",
+          "dir": "ltr",
+          "title": "Moti's Backyard Friendship Feast",
+          "story": "Playful golden puppy Moti loved watching eight-year-old Bilal blow out candles, open colorful paper gifts, and share sweet cake on his birthday every year! Sitting beside his red water dish on a sunny Friday morning, Moti wagged his fluffy tail excitedly wishing he could host a big birthday party too! Knowing Moti had lived with their family for exactly one happy year today, kind Bilal smiled warmly and planned a real Pet Birthday Party in the garden! Inviting neighbor friends with their gentle pets—Sara's white rabbit Fluffy, Tariq's talkative green parrot Mithu, and Hira's calm gray cat Mishi—Bilal tied bright paper flags across the mango tree! On the clean garden mat sat safe pet treats: crisp carrot cubes for Fluffy, sweet sunflower seeds for Mithu, warm milk bowls for Mishi, and oat-biscuit dog treats for happy Moti! When noisy little puppy Toby arrived shyly without bringing any toy gift, generous Moti pushed half of his own favorite oat biscuits right over to Toby smiling happily! Barking cheerfully, everyone played ball together, realizing sharing kindness makes any birthday unforgettable. By sunset, every happy pet walked home tired, full, and grateful for Moti's warm birthday feast.",
+          "moral": "Sharing kindness with friends makes every birthday celebration truly special.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-159-UR",
+          "dir": "rtl",
+          "title": "موتی پلے کی سالگرہ والی دعوت",
+          "story": "شرارتی سنہرا پلا موتی ہر سال آٹھ سالہ بلال کو سالگرہ پر رنگین تحفے کھولتے اور میٹھا کیک بانٹتے دیکھ کر بہت خوش ہوتا تھا! جمعہ کی روشن صبح اپنے لال پیالے کے پاس بیٹھے موتی نے دم ہلاتے ہوئے سوچا کہ کاش وہ بھی اپنی سالگرہ کی دعوت کرے! آج موتی کو بلال کے گھر آئے پورا ایک سال ہو گیا تھا، اس لیے پیارے بلال نے باغ میں ایک اصلی پالتو جانوروں کی سالگرہ کا انتظام کیا! اس نے محلے کے دوستوں اور ان کے پیارے جانوروں کو بلایا: سارہ کا سفید خرگوش فلفی، طارق کا طوطا مٹھو اور حرا کی بلی مشی! آم کے درخت پر رنگین جھنڈیاں لگیں اور چٹائی پر سب کے پسندیدہ کھانے رکھے گئے: فلفی کے لیے گاجر، مٹھو کے لیے بیج، مشی کے لیے گرم دودھ اور موتی کے لیے جو کے بسکٹ! جب شرمیلا ننھا پلا ٹوبی بغیر کسی تحفے کے آیا، تو مہربان موتی نے خوشی سے اپنے آدھے بسکٹ ٹوبی کے سامنے رکھ دیے! سب نے مل کر گیند کھیلی اور سالگرہ کا خوب مزہ لیا۔ سورج ڈوبنے تک سارے خوش پالتو جانور تھکے ہوئے، پیٹ بھرے اور موتی کی پیاری دعوت پر شکر گزار گھر لوٹ گئے۔",
+          "moral": "دوستوں میں خوشیاں اور چیزیں بانٹ کر منائی گئی سالگرہ سب سے یادگار ہوتی ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-159-RMU",
+          "dir": "ltr",
+          "title": "Moti Pille Ki Saalgirah Wali Dawat",
+          "story": "Shararti sunehra pilla Moti har saal aath saala Bilal ko saalgirah par rangeen tohfe kholte aur meetha cake baant'te dekh kar bohot khush hota tha! Jummah ki roshan subah apne laal pyale ke paas baithe Moti ne dum hilate hue socha ke kaash woh bhi apni saalgirah ki dawat kare! Aaj Moti ko Bilal ke ghar aaye poora ek saal ho gaya tha, isliye pyare Bilal ne bagh mein ek asli paaltu janwaron ki saalgirah ka intezam kiya! Usne mohalle ke doston aur unke pyare janwaron ko bulaya: Sara ka safed khargosh Fluffy, Tariq ka tota Mithu aur Hira ki billi Mishi! Aam ke darakht par rangeen jhandiyan lagin aur chatai par sab ke pasandeeda khane rakhe gaye: Fluffy ke liye gajar, Mithu ke liye beej, Mishi ke liye garam doodh aur Moti ke liye jao ke biscuit! Jab sharmeela nanha pilla Toby baghair kisi tohfe ke aaya, toh meherban Moti ne khushi se apne aadhe biscuit Toby ke saamne rakh diye! Sab ne mil kar gend kheli aur saalgirah ka khoob maza liya. Sooraj doobne tak saare khush paaltu janwar thake hue, pait bhare aur Moti ki pyari dawat par shukar-guzar ghar laut gaye.",
+          "moral": "Doston mein khushiyan aur cheezein baant kar manayi gayi saalgirah sab se yaadgar hoti hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "puppy birthday party story",
+          "sharing pet party kids tale",
+          "puppy stories app",
+          "ages 6 to 10  - Urdu / Roman: جنم دن منانے کا خواہشمند پلا کہانی",
+          "دوستی اور خوشی بانٹنا",
+          "puppy birthday party kahani",
+          "bachon ki pet stories"
+        ],
+        "ur_rmu": [
+          "جنم دن منانے کا خواہشمند پلا کہانی",
+          "دوستی اور خوشی بانٹنا",
+          "puppy birthday party kahani",
+          "bachon ki pet stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-160",
+      "category_code": "C-029",
+      "story_number_in_category": 4,
+      "topic": "The Parrot's Secret Message",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-160-EN",
+          "dir": "ltr",
+          "title": "Mithu's Porch Clue",
+          "story": "Nine-year-old Yasir kept a smart green ringneck parrot named Mithu who loved repeating funny morning rhymes beside the garden porch. One windy Wednesday afternoon, Yasir's grandfather forgot where he had tucked the metal key to their backyard bicycle shed before walking down to the market! Searching inside pockets and desk drawers, Yasir couldn't find the shed key anywhere, and his bicycle stayed locked inside just before evening cricket practice! Sitting quietly on his wooden stand, clever Mithu tilted his green head and squawked three strange words clearly: \"Blue pot! Sunflower! Click-click!\" At first, Yasir laughed thinking Mithu was just chatting silly words! Then pausing calmly, smart Yasir listened again carefully! Mithu only repeated sounds he actually heard! Walking slowly toward the sunny corner holding blue clay sunflower pots, Yasir peered behind the tallest blooming pot! Tucked neatly on a cool saucer beneath yellow petals sat the shiny silver shed key! Grabbing the key happily, Yasir unlocked his bicycle right on time, thanking observant Mithu with two crisp green peas! Listening closely to Mithu's quiet morning clues had saved the entire afternoon cricket match for excited Yasir and all his friends.",
+          "moral": "Paying close attention to small clues helps solve confusing mysteries.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-160-UR",
+          "dir": "rtl",
+          "title": "طوطے کا خفیہ پیغام",
+          "story": "نو سالہ یاسر کے پاس مٹھو نام کا ایک ہوشیار سبز طوطا تھا جو برآمدے میں بیٹھ کر صبح کی پیاری نظمیں دہراتا رہتا۔ بدھ کی دوپہر بازار جانے سے پہلے یاسر کے دادا جان بھول گئے کہ انہوں نے باغ کے سائیکل والے کمرے کی چابی کہاں رکھی تھی! جیبیں اور درازیں دیکھنے کے بعد بھی یاسر کو چابی نہ ملی، اور شام کے کرکٹ میچ سے پہلے اس کی سائیکل اندر بند رہ گئی! لکڑی کے اسٹینڈ پر بیٹھے ہوشیار مٹھو نے اپنی سبز گردن جھکائی اور صاف تین لفظ دہرائے: \"نیلا گملا! سورج مکھی! کلک کلک!\" پہلے تو یاسر نے ہنس کر اسے طوطے کی عام بات سمجھا! مگر رک کر غور سے سوچنے پر یاسر کو یاد آیا کہ مٹھو وہی آوازیں دہراتا ہے جو اس نے خود سنی ہوں! یاسر دھوپ والے کونے میں نیلے رنگ کے سورج مکھی والے گملوں کے پاس گیا اور سب سے بڑے گملے کے پیچھے دیکھا! پیلے پھولوں کے نیچے صاف پلیٹ پر چاندی کی چابی رکھی تھی! یاسر نے خوشی سے سائیکل نکالی اور ہوشیار مٹھو کو تازہ مٹر کے دانے کھلائے۔",
+          "moral": "غور سے سننے اور چھوٹے اشاروں پر دھیان دینے سے الجھے ہوئے کام آسانی سے حل ہو جاتے ہیں۔",
+          "word_count": 184
+        },
+        "rmu": {
+          "lang_code": "CS-160-RMU",
+          "dir": "ltr",
+          "title": "Tote Ka Khufiya Paigham",
+          "story": "Nau saala Yasir ke paas Mithu naam ka ek hoshyar sabz tota tha jo baramde mein baith kar subah ki pyari nazmein dohrata rehta. Budh ki dopehar bazaar jaane se pehle Yasir ke Dada Jaan bhool gaye ke unhon ne bagh ke cycle wale kamre ki chabi kahan rakhi thi! Jebein aur darazein dekhne ke baad bhi Yasir ko chabi na mili, aur shaam ke cricket match se pehle uski cycle andar band reh gayi! Lakri ke stand par baithe hoshyar Mithu ne apni sabz gardan jhukayi aur saaf teen lafz dohraye: \"Neela gamla! Sooraj-mukhi! Click-click!\" Pehle toh Yasir ne hans kar ise tote ki aam baat samjha! Magar ruk kar ghaur se sochne par Yasir ko yaad aaya ke Mithu wahi aawazein dohrata hai jo usne khud suni hon! Yasir dhoop wale kone mein neele rang ke sooraj-mukhi wale gamlon ke paas gaya aur sab se bade gamle ke peeche dekha! Peele phoolon ke neeche saaf plate par chandi ki chabi rakhi thi! Yasir ne khushi se cycle nikaali aur hoshyar Mithu ko taza matar ke daane khilaye. Dhyan se Mithu ke chote isharon ko sunne se Yasir aur uske doston ka shaam ka cricket match bach gaya.",
+          "moral": "Ghaur se sunne aur chote isharon par dhyan dene se uljhe hue kaam aasani se hal ho jaate hain.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "parrot secret message story",
+          "smart pet mystery kids tale",
+          "pet stories app",
+          "ages 6 to 10  - Urdu / Roman: طوطے کا خفیہ پیغام کہانی",
+          "دھیان اور سمجھداری کی کہانی",
+          "tote ka khufiya paigham kahani",
+          "bachon ki pet stories"
+        ],
+        "ur_rmu": [
+          "طوطے کا خفیہ پیغام کہانی",
+          "دھیان اور سمجھداری کی کہانی",
+          "tote ka khufiya paigham kahani",
+          "bachon ki pet stories"
+        ]
+      }
+    }
+  ]
+}

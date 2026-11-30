@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-46",
+  "category_code": "C-038",
+  "story_codes": [
+    "CS-222",
+    "CS-223",
+    "CS-224",
+    "CS-225",
+    "CS-226"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-222",
+      "category_code": "C-038",
+      "story_number_in_category": 6,
+      "topic": "Notes and Warm Soup for a Sick Friend",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-222-EN",
+          "dir": "ltr",
+          "title": "Noor's Thermos and Science Notes",
+          "story": "Ten-year-old Noor had waited an entire month for her school's lively Friday Butterfly Craft Fair! All week long, she planned to visit the bright paper-folding booth first with her best friend Mina. On Friday morning, however, Miss Nadia announced quietly that poor Mina had caught a high winter fever and stayed home resting in bed since Wednesday, missing three full days of important Science and Math lessons before Monday's big test! Immediately, Noor felt worried for her sick friend. When the afternoon fair bell rang loudly, everyone hurried happily toward colorful stalls outside. Pausing calmly by the gate, loyal Noor remembered Mina sitting alone under heavy blankets worrying about Monday's lessons! Instead of rushing into the craft fair, Noor walked straight home first, asked Mother warmly to pack a clean thermos of hot chicken and corn soup, and neatly copied all three days of Science diagrams onto crisp notebook sheets. Carrying the warm soup and tidy notes softly to Mina's doorstep, Noor read every page aloud gently while Mina sipped warm spoonfuls! Afterward, both girls folded two bright paper butterflies together on the bed. Relieved and smiling brightly, Mina hugged Noor warmly, turning that quiet afternoon into the sweetest memory ever.",
+          "moral": "True loyalty means caring for a sick friend even more than chasing fun events.",
+          "word_count": 201
+        },
+        "ur": {
+          "lang_code": "CS-222-UR",
+          "dir": "rtl",
+          "title": "بیمار دوست کے لیے نوٹس اور گرم سوپ",
+          "story": "دس سالہ نور نے اپنے اسکول کے جمعہ والے تتلیوں کے آرٹ میلے کا پورا مہینہ انتظار کیا تھا! پورا ہفتہ اس نے اپنی بہترین دوست مینا کے ساتھ کاغذ موڑنے والے اسٹال پر پہلے جانے کا منصوبہ بنایا تھا۔ مگر جمعہ کی صبح استانی نادیہ نے آہستہ سے بتایا کہ پیاری مینا کو بدھ سے تیز سردی کا بخار ہے اور وہ گھر پر بستر میں آرام کر رہی ہے، جس سے پیر کے امتحان سے پہلے تین دن کے سائنس اور حساب کے سبق چھوٹ گئے ہیں! فوراً نور کو اپنی بیمار دوست کی فکر ہوئی۔ جب دوپہر کو میلے کی گھنٹی بجی تو سب بچے خوشی سے باہر رنگین اسٹالوں کی طرف دوڑے۔ دروازے کے پاس رک کر وفادار نور نے سوچا کہ مینا کمبل میں اکیلی بیٹھی پیر کے امتحان کی فکر کر رہی ہوگی! میلے میں جانے کے بجائے نور سیدھی گھر گئی، امی سے کہہ کر گرم چکن کارن سوپ تھرماس میں بھروایا اور صاف صفحوں پر تین دن کے سائنس کے نقشے نقل کیے۔ گرم سوپ اور صاف نوٹس مینا کے گھر لے جا کر نور نے پیار سے ہر صفحہ پڑھا جبکہ مینا گرم سوپ پیتی رہی! پھر دونوں نے بستر پر کاغذ کی دو رنگین تتلیاں بنائیں، اور مینا نے خوشی سے نور کو گلے لگا لیا۔",
+          "moral": "سچی وفاداری یہ ہے کہ ہم اپنی خوشی سے بڑھ کر بیمار دوست کی تیمارداری اور مدد کریں۔",
+          "word_count": 216
+        },
+        "rmu": {
+          "lang_code": "CS-222-RMU",
+          "dir": "ltr",
+          "title": "Bimaar Dost Ke Liye Notes Aur Garam Soup",
+          "story": "Das saala Noor ne apne school ke Jummah wale titli art mele ka poora mahina intezar kiya tha! Poora hafta usne apni behtareen dost Mina ke sath kaghaz modne wale stall par pehle jaane ka mansooba banaya tha. Magar Jummah ki subah Ustani Nadia ne aahista se bataya ke pyari Mina ko Budh se tez sardi ka bukhar hai aur woh ghar par bistar mein aaram kar rahi hai, jisse Peer ke imtihan se pehle teen din ke science aur hisab ke sabaq chhoot gaye hain! Fauran Noor ko apni bimaar dost ki fikr hui. Jab dopehar ko mele ki ghanti baji toh sab bache khushi se bahar rangeen stalon ki taraf daude. Darwaze ke paas ruk kar wafadar Noor ne socha ke Mina kambal mein akeli baithi Peer ke imtihan ki fikr kar rahi hogi! Mele mein jaane ke bajaye Noor seedhi ghar gayi, Ammi se keh kar garam chicken corn soup thermos mein bharwaya aur saaf safhon par teen din ke science ke naqshe naqal kiye. Garam soup aur saaf notes Mina ke ghar le ja kar Noor ne pyar se har safha parha jabke Mina garam soup peeti rahi! Phir dono ne bistar par kaghaz ki do rangeen titliyan banayin, aur Mina ne khushi se Noor ko gale laga liya.",
+          "moral": "Sachi wafadari yeh hai ke hum apni khushi se badh kar bimaar dost ki teemardari aur madad karein.",
+          "word_count": 213
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "caring for sick friend story",
+          "loyal classmate soup notes tale",
+          "friendship app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بیمار دوست کی تیمارداری کہانی",
+          "وفاداری اور مدد",
+          "bimaar dost ke liye notes aur soup kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-223",
+      "category_code": "C-038",
+      "story_number_in_category": 7,
+      "topic": "Listening to a Worried Classmate",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-223-EN",
+          "dir": "ltr",
+          "title": "Salman's Calm Listening Bench",
+          "story": "On Wednesday afternoon, one day before Bright Valley School's Annual Poem Recitation Day, nine-year-old Kamran sat alone on a quiet wooden bench behind the library. Pressing both hands tightly around his blue notebook, Kamran looked pale and barely touched his tasty apple slices. Most classmates dashed past noisily practicing fast lines or bragging about winning shiny gold medals! Walking by with his water bottle, observant Salman noticed Kamran's slumped shoulders right away. Instead of rushing off to play cricket, caring Salman sat down gently beside his friend and asked softly, \"Want to talk about what is bothering you, Kamran?\" At first, shy Kamran stared at his shoes, then quietly whispered how terrified he felt forgetting poem lines in front of two hundred cheering students! Salman didn't laugh or say, \"Oh, stop worrying, that is easy!\" Instead, he simply listened patiently, nodding warmly while Kamran shared every worry. Just having a real friend listen calmly lifted a heavy weight off Kamran's chest! Afterward, Salman smiled kindly and offered to sit under the shady neem tree as a friendly audience of one while Kamran practiced slowly. On Thursday morning, Kamran recited every verse proudly, smiling straight at supportive Salman!",
+          "moral": "Listening patiently without judging brings real comfort to a worried friend.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-223-UR",
+          "dir": "rtl",
+          "title": "پریشان ہم جماعت کی بات سننا",
+          "story": "بدھ کی دوپہر برائٹ ویلی اسکول کے سالانہ نظم سنانے والے دن سے ایک روز پہلے، نو سالہ کامران لائبریری کے پیچھے لکڑی کی خاموش بینچ پر اکیلا بیٹھا تھا۔ اپنی نیلی کاپی مضبوطی سے تھامے کامران پریشان لگ رہا تھا اور اس نے سیب کے ٹکڑے بھی نہیں کھائے تھے۔ زیادہ تر ساتھی شور مچاتے ہوئے تیزی سے گزر رہے تھے اور چمکتے تمغے جیتنے کی باتیں کر رہے تھے! پانی کی بوتل لیے گزرتے ہوئے سمجھدار سلمان نے فوراً اپنے دوست کے جھکے ہوئے کندھے دیکھ لیے۔ کرکٹ کھیلنے بھاگنے کے بجائے مہربان سلمان آرام سے کامران کے پاس بیٹھا اور نرمی سے پوچھا، \"کامران، کیا بات تمہیں پریشان کر رہی ہے؟\" پہلے تو کامران جوتوں کو دیکھتا رہا، پھر آہستہ سے بولا کہ دو سو بچوں کے سامنے نظم بھول جانے سے اسے بہت ڈر لگ رہا ہے! سلمان نہ ہنسا اور نہ یہ کہا کہ \"ارے، یہ تو بہت آسان ہے!\" بلکہ اس نے صبر سے کامران کی ساری بات غور سے سنی۔ کسی سچے دوست کے خاموشی سے سن لینے سے ہی کامران کا دل ہلکا ہو گیا! پھر سلمان نے سایہ دار نیم کے درخت کے نیچے بیٹھ کر پیار سے اس کی مشق سنی، اور جمعرات کو کامران نے فخر سے پوری نظم سنا دی۔",
+          "moral": "مذاق اڑائے بغیر صبر سے دوست کی پریشانی سن لینے سے اسے نیا حوصلہ اور سکون ملتا ہے۔",
+          "word_count": 212
+        },
+        "rmu": {
+          "lang_code": "CS-223-RMU",
+          "dir": "ltr",
+          "title": "Pareshan Hum-Jamaat Ki Baat Sunna",
+          "story": "Budh ki dopehar Bright Valley School ke salana nazam sunane wale din se ek roz pehle, nau saala Kamran library ke peeche lakri ki khamosh bench par akela baitha tha. Apni neeli copy mazbooti se thame Kamran pareshan lag raha tha aur usne seb ke tukde bhi nahi khaye the. Zyada-tar sathi shor machate hue tezi se guzar rahe the aur chamakte tamghe jeetne ki baatein kar rahe the! Paani ki botal liye guzarte hue samajhdar Salman ne fauran apne dost ke jhuke hue kandhe dekh liye. Cricket khelne bhaagne ke bajaye meherban Salman aaram se Kamran ke paas baitha aur narmi se poocha, \"Kamran, kya baat tumhein pareshan kar rahi hai?\" Pehle toh Kamran jooton ko dekhta raha, phir aahista se bola ke do sau bachon ke saamne nazam bhool jaane se use bohot dar lag raha hai! Salman na hansa aur na yeh kaha ke \"Are, yeh toh bohot aasan hai!\" Balke usne sabar se Kamran ki saari baat ghaur se suni. Kisi sache dost ke khamoshi se sun lene se hi Kamran ka dil halka ho gaya! Phir Salman ne sayadar neem ke darakht ke neeche baith kar pyar se uski mashq suni, aur Jumerat ko Kamran ne fakhar se poori nazam suna di.",
+          "moral": "Mazaaq uraye baghair sabar se dost ki pareshani sun lene se use naya hausla aur sukoon milta hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "listening to worried classmate story",
+          "supporting friend stress kids tale",
+          "empathy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پریشان دوست کا سہارا کہانی",
+          "بات سن کر حوصلہ دینا",
+          "pareshan dost ki baat sunna kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-224",
+      "category_code": "C-038",
+      "story_number_in_category": 8,
+      "topic": "Being a Pillar of Strength for Tariq",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-224-EN",
+          "dir": "ltr",
+          "title": "Hamza and Tariq's Sunny Patio Lab",
+          "story": "Ten-year-old Tariq loved Science experiments more than almost anyone in Grade Four, even though he rolled smoothly in a lightweight blue wheelchair everywhere he went. On sunny Tuesday morning, Miss Nadia announced an exciting Outdoor Leaf Hunt across the wide school lawn! Immediately, noisy boys rushed outside racing toward the raised wooden flowerbed at the far end of the yard. Reaching the bottom of two steep stone steps leading up to the herb patch, Tariq braked gently and watched his classmates climb ahead without looking back! Smiling quietly so nobody noticed his disappointment, Tariq stayed alone near the wide brick path. Walking back from the fountain right away, loyal friend Hamza noticed Tariq sitting solo and hurried straight over! Instead of leaving Tariq out or feeling sorry silently, smart Hamza walked straight to Miss Nadia with a bright inclusion plan! Together, they carried a smooth wooden ramp and brought down four colorful potted herb trays onto the sunny paved patio right beside Tariq! Using Hamza's magnifying glass, sharp-eyed Tariq spotted tiny silver veins on every mint and jasmine leaf faster than anyone! Cheering happily together, Hamza and Tariq won top marks as proud science partners.",
+          "moral": "True friendship makes sure everyone can join in and shine side by side.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-224-UR",
+          "dir": "rtl",
+          "title": "معذور دوست طارق کا مضبوط سہارا",
+          "story": "دس سالہ طارق کو چوتھی جماعت میں سائنس کے تجربات بہت پسند تھے، حالانکہ وہ ہر جگہ اپنی ہلکی نیلی ویل چیئر پر چلتا تھا۔ منگل کی روشن صبح استانی نادیہ نے اسکول کے کشادہ باغ میں پتوں کی کھوج والے دلچسپ مقابلے کا اعلان کیا! فوراً ہی لڑکے دوڑتے ہوئے باغ کے آخری کونے میں بنی اونچی کیاری کی طرف بھاگے۔ پتھر کی دو اونچی سیڑھیوں کے نیچے پہنچ کر طارق نے ویل چیئر آہستہ روکی اور اپنے ساتھیوں کو پیچھے دیکھے بغیر اوپر چڑھتے دیکھتا رہا! اپنی اداسی چھپاتے ہوئے طارق پکے راستے کے پاس خاموشی سے اکیلا کھڑا رہ گیا۔ پانی والے فوارے سے لوٹتے ہوئے وفادار دوست حمزہ نے طارق کو اکیلا دیکھا تو فوراً اس کے پاس دوڑا آیا! طارق کو اکیلا چھوڑنے کے بجائے ہوشیار حمزہ سیدھا استانی نادیہ کے پاس گیا اور ایک پیاری تجویز دی! دونوں نے مل کر لکڑی کا ہموار تختہ لگایا اور پودوں کے چار خوبصورت گملے نیچے پکے صحن میں طارق کے پاس رکھ دیے! حمزہ کے بڑے شیشے سے تیز نظر طارق نے پودینے اور چنبیلی کے پتوں پر باریک لکیریں سب سے پہلے پہچان لیں، اور دونوں نے مل کر سائنس کے ساتھیوں کے طور پر اول انعام جیتا۔",
+          "moral": "سچی دوستی ہر ساتھی کو ساتھ شامل کرتی ہے تاکہ کوئی خود کو الگ تھلگ محسوس نہ کرے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-224-RMU",
+          "dir": "ltr",
+          "title": "Mazoor Dost Tariq Ka Mazboot Sahara",
+          "story": "Das saala Tariq ko chauthi jamaat mein science ke tajurbaat bohot pasand the, halanke woh har jagah apni halki neeli wheelchair par chalta tha. Mangal ki roshan subah Ustani Nadia ne school ke kushada bagh mein patton ki khoj wale dilchasp muqable ka ailan kiya! Fauran hi larke daudte hue bagh ke aakhri kone mein bani oonchi kyari ki taraf bhaage. Pathar ki do oonchi seedhiyon ke neeche pohanch kar Tariq ne wheelchair aahista roki aur apne sathiyon ko peeche dekhe baghair upar chadhte dekhta raha! Apni udasi chhupate hue Tariq pakke raste ke paas khamoshi se akela khada reh gaya. Paani wale faware se laut'te hue wafadar dost Hamza ne Tariq ko akela dekha toh fauran uske paas dauda aaya! Tariq ko akela chhodne ke bajaye hoshyar Hamza seedha Ustani Nadia ke paas gaya aur ek pyari tajweez di! Dono ne mil kar lakri ka hamwar takhta lagaya aur paudon ke chaar khoobsurat gamle neeche pakke sehan mein Tariq ke paas rakh diye! Hamza ke bade sheeshe se tez nazar Tariq ne podeene aur chambeli ke patton par bareek lakeerein sab se pehle pehchan lein, aur dono ne mil kar science ke sathiyon ke taur par awwal inaam jeeta.",
+          "moral": "Sachi dosti har sathi ko sath shamil karti hai taake koi khud ko alag-thalag mehsoos na kare.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "pillar of strength friend story",
+          "disability inclusion kids tale",
+          "friendship app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "معذور دوست کا سہارا کہانی",
+          "سب کی شمولیت اور دوستی",
+          "mazoor dost Tariq ka mazboot sahara kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-225",
+      "category_code": "C-038",
+      "story_number_in_category": 9,
+      "topic": "Real Helpful Actions vs Show-Off Words",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-225-EN",
+          "dir": "ltr",
+          "title": "Zoya's Muddy Hands Over Selfies",
+          "story": "On Thursday afternoon, Grade Four students prepared bright painted flowerpots to gift to elderly grandparents at the neighborhood community hall. All morning, loud classmate Rima talked excitedly about how caring and helpful she was, posing happily for three bright class camera photos beside empty plastic aprons! Right at four o'clock, clumsy water-jug splashes tipped near the outdoor garden tap, spilling dark wet mud across twenty unwashed clay flowerpots and soaking shy classmate Maham's sleeve! Immediately, Rima stepped far back onto dry bricks to keep her shiny white sneakers spotless, waving cheerily, \"Oh dear, Maham, good luck finishing—I must go write a sweet card inside!\" Watching quietly from the porch steps, kind Zoya didn't announce a single big speech or rush for photos! Instead, Zoya quietly pulled on rubber garden gloves, grabbed two clean sponges, and knelt right beside Maham near the muddy tap. Working cheerfully together without complaining once, Zoya and Maham scrubbed every clay pot spotless and arranged twenty sunny marigolds cleanly along the bench! Even Rima blushed quietly noticing the sparkling clean pots stacked neatly in rows. Stepping outside smiling warmly, Miss Nadia praised Zoya's real helpful hands, proving real kindness always shines through quiet actions rather than loud show-off words.",
+          "moral": "True kindness is shown through real helpful deeds, never empty bragging or show-off words.",
+          "word_count": 203
+        },
+        "ur": {
+          "lang_code": "CS-225-UR",
+          "dir": "rtl",
+          "title": "دکھاوے کی باتوں بمقابلہ سچی مدد",
+          "story": "جمعرات کی دوپہر چوتھی جماعت کے بچے محلے کے بزرگوں کو تحفے میں دینے کے لیے مٹی کے رنگین گملے تیار کر رہے تھے۔ پوری صبح تیز بولنے والی ہم جماعت ریما اونچی آواز میں اپنی ہمدردی کی تعریفیں کرتی رہی اور تصویر کھنچوانے کے لیے خالی ایپرن پہن کر کھڑی رہی! ٹھیک چار بجے باغ کے نل کے پاس پانی کا بڑا جگ الٹ گیا، جس سے بیس گملوں پر گیلی مٹی لگ گئی اور شرمیلی ماہم کی آستین بھی گیلی ہو گئی! فوراً ریما اپنے چمکدار سفید جوتے بچانے کے لیے پیچھے خشک اینٹوں پر ہٹ گئی اور بولی، \"اوہ ماہم، تم جلدی صاف کر لو، میں اندر پیارا کارڈ لکھنے جا رہی ہوں!\" برآمدے کی سیڑھیوں سے دیکھتے ہوئے مہربان زویا نے نہ کوئی بڑی تقریر کی اور نہ تصویر کے لیے دوڑی! بلکہ زویا چپ چاپ ربڑ کے دستانے پہن کر دو صاف اسفنج لے آئی اور کیچڑ والے نل کے پاس ماہم کے ساتھ بیٹھ گئی۔ دونوں نے مل کر شکایت کیے بغیر سارے گملے چمکا دیے اور گیندے کے بیس پودے بینچ پر سجا دیے! ریما بھی صاف قطار دیکھ کر شرمندہ ہو گئی، اور استانی نادیہ نے کہا کہ اصل ہمدردی دکھاوے کی باتوں میں نہیں بلکہ سچے کام میں ہوتی ہے۔",
+          "moral": "اصل ہمدردی اور نیکی دکھاوے کی بڑی باتوں میں نہیں بلکہ خاموشی سے عملی مدد کرنے میں ہوتی ہے۔",
+          "word_count": 209
+        },
+        "rmu": {
+          "lang_code": "CS-225-RMU",
+          "dir": "ltr",
+          "title": "Dikhawe Ki Baton Bamukabla Sachi Madad",
+          "story": "Jumerat ki dopehar chauthi jamaat ke bache mohalle ke buzurgon ko tohfe mein dene ke liye mitti ke rangeen gamle tayar kar rahe the. Poori subah tez bolne wali hum-jamaat Rima oonchi aawaz mein apni hamdardi ki tareefein karti rahi aur tasweer khinchwane ke liye khali apron pehan kar khadi rahi! Theek chaar baje bagh ke nal ke paas paani ka bada jug ulat gaya, jisse bees gamlon par geeli mitti lag gayi aur sharmeeli Maham ki aasteen bhi geeli ho gayi! Fauran Rima apne chamakdar safed joote bachane ke liye peeche khushk eenton par hat gayi aur boli, \"Oh Maham, tum jaldi saaf kar lo, main andar pyara card likhne ja rahi hoon!\" Baramde ki seedhiyon se dekhte hue meherban Zoya ne na koi badi taqreer ki aur na tasweer ke liye daudi! Balke Zoya chup-chaap rabar ke dastane pehan kar do saaf isfanj le aayi aur keechad wale nal ke paas Maham ke sath baith gayi. Dono ne mil kar shikayat kiye baghair saare gamle chamka diye aur gainde ke bees paude bench par saja diye! Rima bhi saaf qatar dekh kar sharminda ho gayi, aur Ustani Nadia ne kaha ke asal hamdardi dikhawe ki baton mein nahi balke sache kaam mein hoti hai.",
+          "moral": "Asal hamdardi aur neki dikhawe ki badi baton mein nahi balke khamoshi se amli madad karne mein hoti hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "real helpful actions vs show off story",
+          "genuine empathy kids tale",
+          "character app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دکھاوے بمقابلہ سچی مدد کہانی",
+          "عملی ہمدردی کی اہمیت",
+          "dikhawe ki baton bamukabla sachi madad kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-226",
+      "category_code": "C-038",
+      "story_number_in_category": 10,
+      "topic": "Helping the Lost Newcomer Next Door",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-226-EN",
+          "dir": "ltr",
+          "title": "Adil's Green Ball on Cedar Lane",
+          "story": "On Friday afternoon, a white moving truck unloaded tall wooden boxes beside the quiet yellow-gate house next door to nine-year-old Faris. While busy grown-ups unpacked carpets inside, eight-year-old newcomer Adil stepped outside onto the unfamiliar street bouncing his shiny green ball—and accidentally chased it around two strange corners! Ten minutes later, walking home from the neighborhood bakery with Mother, attentive Faris noticed a small boy standing nervously beneath the tall banyan crossroads clutching his green ball tightly! Adil blinked fast, trying bravely not to cry because every brick wall around him looked completely strange! Stepping politely over beside Mother, kind Faris smiled warmly, \"Assalam-o-Alaikum! I am Faris—did you walk a little too far from home?\" Relieved immediately, Adil nodded shyly and described his new house with two tall mango trees and a bright yellow iron mailbox! Smiling cheerfully right away, Faris recognized his very own next-door neighbor! Walking calmly together back down Cedar Lane, Mother greeted Adil's worried parents warmly at the gate, while Faris happily offered Adil two cold glasses of lemonade and invited him over for evening garden cricket with all their street friends. That small act of kindness to a lost stranger sparked their very best lifelong friendship!",
+          "moral": "Kindness toward a stranger or newcomer can grow into a wonderful lifelong friendship.",
+          "word_count": 201
+        },
+        "ur": {
+          "lang_code": "CS-226-UR",
+          "dir": "rtl",
+          "title": "نئے اجنبی پڑوسی کی مدد اور دوستی",
+          "story": "جمعہ کی دوپہر نو سالہ فارس کے برابر والے پیلے دروازے کے گھر کے باہر سامان والے سفید ٹرک سے لکڑی کے بڑے ڈبے اتر رہے تھے۔ جب بڑے لوگ اندر قالین بچھانے میں مصروف تھے، نیا آنے والا آٹھ سالہ لڑکا عادل اپنی چمکدار ہری گیند اچھالتا ہوا انجان گلی میں باہر نکل آیا اور دو موڑ آگے بھاگ گیا! دس منٹ بعد امی کے ساتھ بیکری سے گھر لوٹتے ہوئے ہوشیار فارس نے دیکھا کہ برگد کے درخت والے چوراہے پر ایک چھوٹا لڑکا ہری گیند سینے سے لگائے گھبرایا کھڑا ہے! عادل بڑی ہمت سے آنسو روک رہا تھا کیونکہ ہر گلی اجنبی تھی! امی کے ساتھ آگے بڑھ کر مہربان فارس پیار سے مسکرایا، \"السلام علیکم! میرا نام فارس ہے، کیا آپ گھر کا راستہ بھول گئے ہیں؟\" عادل نے سکھ کا سانس لیا اور بتایا کہ اس کے نئے گھر کے باہر آم کے دو درخت اور پیلا ڈاک کا ڈبہ لگا ہے۔ فارس فوراً پہچان گیا کہ یہ اس کا نیا پڑوسی ہے! دونوں کو گھر پہنچا کر امی نے عادل کے پریشان امی ابو سے ملاقات کی، اور فارس نے اسے ٹھنڈا شربت پلا کر شام کی کرکٹ میں بلایا۔ یوں ایک اجنبی کی مدد سے ہمیشہ کی گہری دوستی شروع ہو گئی!",
+          "moral": "کسی اجنبی یا نئے آنے والے کی ہمدردی سے مدد کرنا ایک خوبصورت اور مضبوط دوستی کی بنیاد بن جاتا ہے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-226-RMU",
+          "dir": "ltr",
+          "title": "Naye Ajnabi Padosi Ki Madad Aur Dosti",
+          "story": "Jummah ki dopehar nau saala Faris ke barabar wale peele darwaze ke ghar ke bahar saman wale safed truck se lakri ke bade dabbay utar rahe the. Jab bade log andar qaleen bichhane mein masroof the, naya aane wala aath saala larka Adil apni chamakdar hari gend uchhalta hua anjaan gali mein bahar nikal aaya aur do mod aage bhaag gaya! Das minute baad Ammi ke sath bakery se ghar laut'te hue hoshyar Faris ne dekha ke bargad ke darakht wale chaurahe par ek chota larka hari gend seene se lagaye ghabraya khada hai! Adil badi himmat se aansoo rok raha tha kyunki har gali ajnabi thi! Ammi ke sath aage badh kar meherban Faris pyar se muskuraya, \"Assalam-o-Alaikum! Mera naam Faris hai, kya aap ghar ka rasta bhool gaye hain?\" Adil ne sukh ka saans liya aur bataya ke uske naye ghar ke bahar aam ke do darakht aur peela daak ka dabba laga hai. Faris fauran pehchan gaya ke yeh uska naya padosi hai! Dono ko ghar pohancha kar Ammi ne Adil ke pareshan Ammi Abbu se mulaqat ki, aur Faris ne use thanda sharbat pila kar shaam ki cricket mein bulaya. Yun ek ajnabi ki madad se hamesha ki gehri dosti shuru ho gayi!",
+          "moral": "Kisi ajnabi ya naye aane wale ki hamdardi se madad karna ek khoobsurat aur mazboot dosti ki buniyad ban jata hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "helping lost newcomer neighbor story",
+          "stranger kindness friendship kids tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اجنبی کی مدد اور دوستی کہانی",
+          "نئے پڑوسی کا خیال",
+          "ajnabi padosi ki madad aur dosti kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    }
+  ]
+}

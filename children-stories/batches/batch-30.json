@@ -1,0 +1,271 @@
+{
+  "batch_id": "batch-30",
+  "category_code": [
+    "C-027",
+    "C-028"
+  ],
+  "story_codes": [
+    "CS-146",
+    "CS-147",
+    "CS-148",
+    "CS-149",
+    "CS-150"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-146",
+      "category_code": "C-027",
+      "story_number_in_category": 4,
+      "topic": "The Magical Homework Book",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-146-EN",
+          "dir": "ltr",
+          "title": "Zoya's Purple Ink Notebook",
+          "story": "On Monday morning at Cedar Magic Academy, Master Tariq handed nine-year-old Zoya a special purple-covered homework notebook! \"Careful, Zoya,\" Master Tariq smiled kindly. \"This magical book only keeps neat work written by your own honest effort!\" Hoping to finish early so she could chase glowing garden fireflies, impatient Zoya rushed back to her study desk. Instead of reading her herb-chart lesson slowly, Zoya tried taking a lazy shortcut! Tapping a small wooden magic stamp against the empty page, she whispered quickly, \"Fill the page for me!\" Immediately, neat lines of sparkling purple words appeared like magic! Cheering happily, Zoya ran straight outside to play until sunset. Next morning inside class, Zoya opened her purple homework book proudly before Master Tariq! Pop! Every single copied purple word lifted gently off the paper and floated right out the open window like tiny butterflies, leaving two completely blank white pages behind! Blushing deeply, Zoya apologized honestly for rushing. That evening, patient Zoya read every chapter carefully, wrote clean answers in her own handwriting, and smiled happily seeing every word glow softly on the page.",
+          "moral": "Honest effort and hard work always stay with you; shortcuts disappear fast.",
+          "word_count": 181
+        },
+        "ur": {
+          "lang_code": "CS-146-UR",
+          "dir": "rtl",
+          "title": "جادوئی ہوم ورک والی کاپی",
+          "story": "پیر کی صبح جادوئی اکیڈمی میں استاد طارق نے نو سالہ زویا کو جامنی جلد والی ایک خاص جادوئی ہوم ورک کاپی دی! استاد طارق نے مسکرا کر کہا، \"دھیان رکھنا زویا، اس جادوئی کاپی میں صرف وہی کام ٹھہرتا ہے جو تم اپنی ایمانداری اور محنت سے کرو گی!\" شام کو جلدی جگنو پکڑنے کی خاطر بے صبری زویا نے پودوں والا سبق پڑھنے کے بجائے سستی والا آسان راستہ سوچا! اس نے لکڑی کی ایک چھوٹی جادوئی مہر خالی صفحے پر لگائی اور جلدی سے بولی، \"میرا کام پورا لکھ دو!\" فوراً ہی چمکتی جامنی سیاہی میں صاف ستھرے الفاظ خود بخود لکھے گئے! خوش ہو کر زویا شام تک کھیلنے بھاگ گئی۔ اگلی صبح کلاس میں زویا نے استاد طارق کے سامنے کاپی کھولی۔ پھٹ! سارے نقلی جامنی الفاظ تتلیوں کی طرح اڑ کر کھڑکی سے باہر چلے گئے اور کاپی بالکل خالی رہ گئی! شرمندہ زویا نے اپنی غلطی مان کر استاد طارق سے سچے دل سے معافی مانگی۔ اس شام زویا نے پہلے سارا سبق غور سے پڑھا، پھر اپنی محنت اور اپنے ہاتھ کی صاف لکھائی سے کاپی مکمل کی، جس کے بعد ہر لفظ کاپی پر خوبصورتی سے چمکنے لگا۔",
+          "moral": "اپنی سچی محنت اور ذمہ داری سے کیا گیا کام ہمیشہ ساتھ رہتا ہے؛ چالاکی کے مختصر راستے ناکام ہو جاتے ہیں۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-146-RMU",
+          "dir": "ltr",
+          "title": "Jadui Homework Wali Copy",
+          "story": "Peer ki subah jadui academy mein Ustad Tariq ne nau saala Zoya ko jamni jild wali ek khaas jadui homework copy di! Ustad Tariq ne muskura kar kaha, \"Dhyan rakhna Zoya, is jadui copy mein sirf wahi kaam theharta hai jo tum apni imaandari aur mehnat se karo gi!\" Shaam ko jaldi jugnu pakadne ki khatir be-sabri Zoya ne paudon wala sabaq parhne ke bajaye susti wala aasan rasta socha! Usne lakri ki ek choti jadui mohar khali safhe par lagayi aur jaldi se boli, \"Mera kaam poora likh do!\" Fauran hi chamakti jamni syahi mein saaf suthre alfaaz khud ba khud likhe gaye! Khush ho kar Zoya shaam tak khelne bhaag gayi. Agli subah class mein Zoya ne Ustad Tariq ke saamne copy kholi. Phat! Saare naqli jamni alfaaz titliyon ki tarah ud kar khidki se bahar chale gaye aur copy bilkul khali reh gayi! Sharminda Zoya ne apni ghalti maan kar Ustad Tariq se sache dil se maafi maangi. Us shaam Zoya ne pehle saara sabaq ghaur se parha, phir apni mehnat aur apne haath ki saaf likhai se copy mukammal ki, jiske baad har lafz copy par khoobsurati se chamakne laga.",
+          "moral": "Apni sachi mehnat aur zimmedari se kiya gaya kaam hamesha sath rehta hai; chalaki ke mukhtasar raste nakaam ho jaate hain.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "magical homework book story",
+          "honesty and effort kids tale",
+          "magic school app",
+          "ages 6 to 10  - Urdu / Roman: جادوئی ہوم ورک کی کتاب کہانی",
+          "ذمہ داری اور محنت",
+          "jadui homework ki kitab kahani",
+          "bachon ki magic school stories"
+        ],
+        "ur_rmu": [
+          "جادوئی ہوم ورک کی کتاب کہانی",
+          "ذمہ داری اور محنت",
+          "jadui homework ki kitab kahani",
+          "bachon ki magic school stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-147",
+      "category_code": "C-027",
+      "story_number_in_category": 5,
+      "topic": "The Potion That Went Wrong",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-147-EN",
+          "dir": "ltr",
+          "title": "Bilal's Giant Pink Foam",
+          "story": "During Friday Craft Class, eight-year-old Bilal stirred crushed lemon leaves and cool spring water inside a copper bowl to brew safe Sparkle-Shine Juice for cleaning rusty doorbells! Checking the green recipe board carefully, Miss Nadia reminded everyone gently, \"Measure only two small drops of pink rose soap, not a drop more!\" Chatting excitedly with his bench partner about afternoon games, careless Bilal poured without counting! Glug, glug, glug! Half the bottle of pink rose soap splashed straight into the warm copper bowl! Suddenly, giant bubbly pink foam swelled up like fluffy cotton clouds, overflowing over the table, across the wooden floor, and straight toward the open hallway! Everyone gasped in surprise! Two bubbles floated right past Miss Nadia's desk while Bilal froze holding the empty soap bottle tightly. Instead of hiding nervously, brave Bilal owned up right away and apologized cleanly to Miss Nadia. Checking his recipe book carefully together, Bilal realized cold salt water flattens rose-soap bubbles safely! Grabbing two clean watering cans with his classmates, they poured cool salt mist gently over the pink foam, shrinking every giant bubble into plain clean soapy water to mop the floor sparkling bright!",
+          "moral": "Admitting mistakes quickly and learning the fix turns messes into lessons.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-147-UR",
+          "dir": "rtl",
+          "title": "غلط بن جانے والا جادوئی شربت",
+          "story": "جمعہ کی مشق کے دوران آٹھ سالہ بلال زنگ لگی گھنٹیاں صاف کرنے کے لیے تانبے کے پیالے میں لیموں کے پتے اور چشمے کا پانی ملا کر چمکدار محلول بنا رہا تھا! استانی نادیہ نے ہری تختی پر لکھا طریقہ دکھا کر نرمی سے سمجھایا، \"اس میں گلاب والا صابن صرف دو قطرے ڈالنا، اس سے زیادہ بالکل نہیں!\" دوپہر کے کھیل کی باتوں میں مگن بلال نے گنے بغیر ہی شیشی الٹ دی! آدھی شیشی گرم پیالے میں جا گری! اچانک گلابی جھاگ روئی کے بادلوں کی طرح پھول کر میز اور لکڑی کے فرش پر پھیلنے لگا! سب بچے حیران رہ گئے! دو بڑے بلبلے استانی نادیہ کی میز کے پاس اڑتے گئے اور بلال خالی شیشی تھامے کھڑا رہ گیا۔ چھپنے کے بجائے بہادر بلال نے فوراً استانی نادیہ سے معافی مانگی۔ دونوں نے مل کر ترکیب کی کتاب دیکھی تو پتا چلا کہ ٹھنڈا نمکین پانی گلابی جھاگ کو فوراً ختم کر دیتا ہے! پھر بلال اور اس کے ہم جماعتوں نے پانی والے دو صاف ڈبوں میں ٹھنڈا نمکین پانی بھر کر جھاگ پر آہستہ ڈالا، جس سے سارا جھاگ بیٹھ کر صاف پانی بن گیا اور سب نے فرش چمکا دیا۔",
+          "moral": "اپنی غلطی فوراً مان لینے اور اس سے سیکھنے سے ہر بگڑا ہوا کام سنبھل جاتا ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-147-RMU",
+          "dir": "ltr",
+          "title": "Ghalat Ban Jane Wala Jadui Sharbat",
+          "story": "Jummah ki mashq ke dauran aath saala Bilal zang lagi ghantiyan saaf karne ke liye taambe ke pyale mein leemu ke patte aur chashme ka paani mila kar chamakdar mehlool bana raha tha! Ustani Nadia ne hari takhti par likha tareeqa dikha kar narmi se samjhaya, \"Is mein gulab wala saban sirf do qatre daalna, isse zyada bilkul nahi!\" Dopehar ke khel ki baton mein magan Bilal ne gine baghair hi sheeshi ulat di! Aadhi sheeshi garam pyale mein ja giri! Achanak gulabi jhaag rui ke badalon ki tarah phool kar mez aur lakri ke farsh par phailne laga! Sab bache hairan reh gaye! Do bade bulbule Ustani Nadia ki mez ke paas udte gaye aur Bilal khali sheeshi thame khada reh gaya. Chhupne ke bajaye bahadur Bilal ne fauran Ustani Nadia se maafi maangi. Dono ne mil kar tarkeeb ki kitab dekhi toh pata chala ke thanda namkeen paani gulabi jhaag ko fauran khatam kar deta hai! Phir Bilal aur uske hum-jamaaton ne paani wale do saaf dabbon mein thanda namkeen paani bhar kar jhaag par aahista daala, jisse saara jhaag baith kar saaf paani ban gaya aur sab ne farsh chamka diya.",
+          "moral": "Apni ghalti fauran maan lene aur usse seekhne se har bigda hua kaam sambhal jata hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "potion that went wrong story",
+          "learn from mistakes kids tale",
+          "magic school app",
+          "ages 6 to 10  - Urdu / Roman: غلط بن جانے والا جادوئی شربت کہانی",
+          "غلطیوں سے سیکھنے کی کہانی",
+          "ghalat ban jane wala jadui sharbat kahani",
+          "bachon ki funny magic stories"
+        ],
+        "ur_rmu": [
+          "غلط بن جانے والا جادوئی شربت کہانی",
+          "غلطیوں سے سیکھنے کی کہانی",
+          "ghalat ban jane wala jadui sharbat kahani",
+          "bachon ki funny magic stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-148",
+      "category_code": "C-027",
+      "story_number_in_category": 6,
+      "topic": "The Secret Room of Spells",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-148-EN",
+          "dir": "ltr",
+          "title": "The Whispering Book Door",
+          "story": "Behind the tall library shelves at Sunlight Magic Academy stood a small carved oak door marked cleanly in brass letters: \"Quiet Study Room — Enter Only With a Teacher.\" Ten-year-old Tariq walked past that mysterious door every afternoon wondering what amazing rhymes rested inside! On Thursday during rainy break time, the oak door stood slightly open because the library carpenter was fetching new hinges. Curious Tariq forgot his careful rules, tiptoed inside alone, and pulled a glowing green rhyme book off the center stand! Turning one shiny page, Tariq read a funny rhyme aloud quickly: \"Raindrops hop and rainboots dance!\" Immediately, twenty empty blue rainboots lined neatly along the corner shelf leaped into the air, tapping and hopping wildly all around Tariq! Trying to catch them, Tariq tripped over a soft rug and dropped the book! Remembering his calm teachers right away, smart Tariq paused, read the quiet line printed cleanly at the bottom of the open page: \"Clap twice softly and say 'Rest nicely'!\" Clapping calmly, every dancing boot settled neatly back onto the shelf! Walking out thoughtfully, Tariq apologized honestly and promised to follow safe rules always.",
+          "moral": "Wisdom and careful safety rules protect us when exploring new things.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-148-UR",
+          "dir": "rtl",
+          "title": "جادو کے الفاظ کا خفیہ کمرہ",
+          "story": "سن لائٹ جادو اکیڈمی کی لائبریری میں اونچی الماریوں کے پیچھے لکڑی کا ایک چھوٹا دروازہ تھا جس پر لکھا تھا: \"خاموش مطالعے کا کمرہ — صرف استاد کے ساتھ داخل ہوں۔\" دس سالہ طارق روز سوچتا کہ اندر کون سی انوکھی نظمیں رکھی ہوں گی! جمعرات کی بارش والی تفریح میں دروازہ تھوڑا کھلا رہ گیا کیونکہ بڑھئی نئے قبضے لینے گیا تھا۔ شوق میں طارق اصول بھول کر اکیلا اندر چلا گیا اور میز سے چمکتی ہری کتاب کھول کر ایک سطر اونچی پڑھ دی: \"بارش کے جوتے ناچیں!\" فوراً ہی کونے میں رکھے بیس خالی نیلے جوتے ہوا میں اچھل کر طارق کے گرد ناچنے لگے! انہیں پکڑتے ہوئے طارق قالین پر پھسل کر گر گیا اور کتاب نیچے گر گئی۔ فوراً اس نے صفحے کے نیچے لکھی سطر غور سے پڑھی: \"دو بار آہستہ تالی بجا کر کہو 'آرام سے بیٹھو'!\" تالی بجاتے ہی سارے جوتے الماری میں آرام سے لگ گئے! کمرہ دوبارہ بالکل خاموش اور صاف ہو گیا اور کتاب میز پر واپس رکھ دی گئی۔ طارق نے باہر آ کر لائبریری کے استاد سے سچ بتا کر معافی مانگی اور ہمیشہ احتیاط اور اصولوں پر چلنے کا وعدہ کیا۔",
+          "moral": "نئی چیزیں دیکھتے وقت عقلمندی، احتیاط اور حفاظتی اصولوں کا خیال رکھنا بہت ضروری ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-148-RMU",
+          "dir": "ltr",
+          "title": "Jadoo Ke Alfaaz Ka Khufiya Kamra",
+          "story": "Sunlight Jadoo Academy ki library mein oonchi almariyon ke peeche lakri ka ek chota darwaza tha jis par likha tha: \"Khamosh mutale ka kamra — sirf ustad ke sath dakhil hon.\" Das saala Tariq roz sochta ke andar kaun si anokhi nazmein rakhi hon gi! Jumerat ki barish wali tafreeh mein darwaza thoda khula reh gaya kyunki barhai naye qabze lene gaya tha. Shauq mein Tariq usool bhool kar akela andar chala gaya aur mez se chamakti hari kitab khol kar ek satar oonchi parh di: \"Barish ke joote naachein!\" Fauran hi kone mein rakhe bees khali neele joote hawa mein uchhal kar Tariq ke gird naachne lage! Unhein pakadte hue Tariq qaleen par phisal kar gir gaya aur kitab neeche gir gayi. Fauran usne safhe ke neeche likhi satar ghaur se parhi: \"Do baar aahista taali baja kar kaho 'Aaram se baitho'!\" Taali bajate hi saare joote almari mein aaram se lag gaye! Kamra dobara bilkul khamosh aur saaf ho gaya aur kitab mez par wapas rakh di gayi. Tariq ne bahar aa kar library ke ustad se sach bata kar maafi maangi aur hamesha ehtiyat aur usoolon par chalne ka wada kiya.",
+          "moral": "Nayi cheezein dekhte waqt aqalmandi, ehtiyat aur hifazati usoolon ka khayal rakhna bohot zaroori hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret room of spells story",
+          "safety rules and wisdom kids tale",
+          "magic school app",
+          "ages 6 to 10  - Urdu / Roman: جادو کے الفاظ کا خفیہ کمرہ کہانی",
+          "عقلمندی اور احتیاط",
+          "jadoo ke alfaaz ka khufiya kamra kahani",
+          "bachon ki asaan kahaniyan"
+        ],
+        "ur_rmu": [
+          "جادو کے الفاظ کا خفیہ کمرہ کہانی",
+          "عقلمندی اور احتیاط",
+          "jadoo ke alfaaz ka khufiya kamra kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-149",
+      "category_code": "C-027",
+      "story_number_in_category": 7,
+      "topic": "The Little Witch's Big Examination",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-149-EN",
+          "dir": "ltr",
+          "title": "Mina's Three Star Lanterns",
+          "story": "Nine-year-old Mina loved wearing her pointy purple hat at Starflower Magic School, yet she dreaded Friday's big lantern-lighting examination! Every third-grader had to glow three floating paper lanterns cleanly across the sunny courtyard using calm focus and clear words. Whenever Mina rushed nervously, her lanterns blinked and puffed out! All week long, instead of playing extra games after homework, patient Mina practiced softly in her garden every afternoon. Whenever a gentle breeze rattled the paper, Mina took one slow breath, smiled calmly, and repeated her clear rhymes ten steady times until her little lanterns floated warmly without wobbling! On Friday morning, the entire school sat watching quietly on grassy benches while nervous Mina stepped onto the sunny testing circle. Watching her friend Sara whisper loudly behind her, Mina almost stumbled, yet she remembered her calm garden practice! Closing her eyes for two peaceful seconds, Mina took a calm, steady breath, raised her wooden wand cleanly, and spoke softly. Up floated three warm golden star lanterns, drifting smoothly in a bright gentle ring! Master Karim and every classmate clapped proudly for patient Mina.",
+          "moral": "Steady daily practice and calm patience lead to proud success on test day.",
+          "word_count": 182
+        },
+        "ur": {
+          "lang_code": "CS-149-UR",
+          "dir": "rtl",
+          "title": "ننھی جادوگرنی کا بڑا امتحان",
+          "story": "نو سالہ مینا کو اسٹار فلاور جادو اسکول میں اپنی نوک دار جامنی ٹوپی پہننا بہت پسند تھا، مگر جمعہ کو ہونے والے لالٹین جلانے کے بڑے امتحان سے اسے بہت ڈر لگتا تھا! تیسری جماعت کے ہر بچے کو صحن میں تین کاغذی لالٹینیں پُرسکون توجہ سے روشن کر کے تیرانی تھیں۔ جب بھی مینا گھبرا کر جلدی کرتی، اس کی لالٹینیں بجھ جاتیں! پورا ہفتہ کھیلنے کے بجائے صابر مینا نے ہر دوپہر باغ میں آہستہ آہستہ مشق کی۔ جب بھی ہوا کاغذ ہلاتی، مینا ایک گہرا سانس لیتی اور پُرسکون آواز میں اپنے جملے دس بار دہراتی یہاں تک کہ لالٹینیں بغیر ہلے تیرنے لگیں! جمعہ کی صبح پورا اسکول میدان میں دیکھنے بیٹھا تھا جب مینا امتحان کے دائرے میں آئی۔ پیچھے بیٹھی سارہ کی ہلکی سرگوشی سن کر مینا تھوڑی گھبرائی، مگر اسے اپنی باغ والی مشق یاد آ گئی! دو سیکنڈ آنکھیں بند کر کے مینا نے سکون سے سانس لیا، چھڑی اٹھائی اور نرمی سے بولی۔ تینوں سنہری ستاروں والی لالٹینیں خوبصورتی سے ہوا میں تیرنے لگیں، اور سب نے خوشی سے تالیاں بجائیں۔",
+          "moral": "لگاتار مشق اور صبر سے کام لینا امتحان کے دن شاندار کامیابی دلاتا ہے۔",
+          "word_count": 181
+        },
+        "rmu": {
+          "lang_code": "CS-149-RMU",
+          "dir": "ltr",
+          "title": "Nanhi Jadugarni Ka Bada Imtihan",
+          "story": "Nau saala Mina ko Starflower Jadoo School mein apni nok-dar jamni topi pehanna bohot pasand tha, magar Jummah ko hone wale lalten jalane ke bade imtihan se use bohot dar lagta tha! Teesri jamaat ke har bache ko sehan mein teen kaghazi laltenein pur-sukoon tawajjo se roshan kar ke tairani thin. Jab bhi Mina ghabra kar jaldi karti, uski laltenein bujh jaatin! Poora hafta khelne ke bajaye sabir Mina ne har dopehar bagh mein aahista aahista mashq ki. Jab bhi hawa kaghaz hilati, Mina ek gehra saans leti aur pur-sukoon aawaz mein apne jumle das baar dohrati yahan tak ke laltenein baghair hile tairne lagin! Jummah ki subah poora school maidan mein dekhne baitha tha jab Mina imtihan ke daire mein aayi. Peeche baithi Sara ki halki sargoshi sun kar Mina thodi ghabrayi, magar use apni bagh wali mashq yaad aa gayi! Do second aankhein band kar ke Mina ne sukoon se saans liya, chhadi uthayi aur narmi se boli. Teeno sunehri sitaron wali laltenein khoobsurati se ek roshan daire mein hawa mein ghoom kar tairne lagin, aur Ustad Kareem aur sab doston ne khushi se taliyan bajayin.",
+          "moral": "Lagatar mashq aur sabar se kaam lena imtihan ke din shandar kamyabi dilata hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little witch big examination story",
+          "practice and patience kids tale",
+          "magic school app",
+          "ages 6 to 10  - Urdu / Roman: ننھی جادوگرنی کا بڑا امتحان کہانی",
+          "مشق اور صبر کی کہانی",
+          "nanhi jadugarni ka bada imtihan kahani",
+          "bachon ki magic stories"
+        ],
+        "ur_rmu": [
+          "ننھی جادوگرنی کا بڑا امتحان کہانی",
+          "مشق اور صبر کی کہانی",
+          "nanhi jadugarni ka bada imtihan kahani",
+          "bachon ki magic stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-150",
+      "category_code": "C-028",
+      "story_number_in_category": 1,
+      "topic": "My Best Friend from Planet Zog",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-150-EN",
+          "dir": "ltr",
+          "title": "Zogi's Three-Eyed Smile",
+          "story": "One starry Saturday night, ten-year-old Hamza spotted a tiny silver flying saucer shaped like an upside-down teacup landing gently inside his quiet backyard! Opening a round door softly, out stepped Zogi—a friendly green alien kid from Planet Zog with three blinking blue eyes, springy antennae, and bright yellow boots! At first, Hamza blinked in surprise, yet Zogi waved shyly holding a glowing round star-ball. Immediately, Hamza smiled warmly and offered Zogi a crisp red apple! Over the next hour, both boys became instant friends! Even though Zogi bounced high like a rubber ball and spoke in bubbly musical whistles, they played joyful catch under the moonlight without needing identical faces or words! Next afternoon, Hamza brought Zogi quietly to the park beside his cousins, who stared nervously at Zogi's three blinking eyes at first. Smiling kindly, Hamza showed everyone how Zogi spun the glowing star-ball smoothly on one finger and helped rescue a lost kitten from high rosebushes! Soon, all the kids laughed together, welcoming Zogi warmly as their newest friend before his little saucer zoomed home. Zogi waved both green hands happily from his glowing saucer window, promising to visit Hamza's sunny garden again soon.",
+          "moral": "Real friendship welcomes differences with warmth and an open heart.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-150-UR",
+          "dir": "rtl",
+          "title": "سیارہ زوگ سے میرا بہترین دوست",
+          "story": "ستاروں بھری ہفتے کی رات کو دس سالہ حمزہ نے دیکھا کہ چاندی جیسی ایک چھوٹی سی اڑن طشتری الٹے پیالے کی طرح اس کے پُرسکون باغ میں اتری! گول دروازہ کھلنے پر اس میں سے زوگی باہر نکلا — سیارہ زوگ کا ایک دوستانہ ہرا خلائی بچہ جس کی تین نیلی آنکھیں، دو چھوٹے انٹینا اور پیلے جوتے تھے! پہلے تو حمزہ حیرت سے دیکھتا رہ گیا، مگر زوگی نے شرما کر چمکتی گیند دکھاتے ہوئے ہاتھ ہلایا۔ حمزہ نے فوراً مسکرا کر زوگی کو تازہ لال سیب پیش کیا! ایک ہی گھنٹے میں دونوں گہرے دوست بن گئے! اگرچہ زوگی گیند کی طرح اونچا اچھلتا اور سریلی سیٹیوں میں باتیں کرتا تھا، دونوں چاندنی میں خوشی سے کھیلتے رہے! اگلی دوپہر حمزہ زوگی کو باغ میں اپنے دوستوں کے پاس لایا، جو پہلے اس کی تین آنکھیں دیکھ کر تھوڑے جھجھکے۔ مگر جب سب دوستوں کے سامنے زوگی نے ایک انگلی پر چمکتا ستارہ گھمایا اور جھاڑیوں سے بلی کا بچہ نکالنے میں مدد کی، تو سب ہنس کر زوگی کے دوست بن گئے! واپسی سے پہلے زوگی نے اڑن طشتری کی روشن کھڑکی سے دونوں ہاتھ ہلا کر جلد دوبارہ ملنے کا وعدہ کیا۔",
+          "moral": "سچی دوستی رنگ، شکل اور فرق دیکھے بغیر ہر کسی کو پیار سے اپنا لیتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-150-RMU",
+          "dir": "ltr",
+          "title": "Sayyara Zog Se Mera Behtareen Dost",
+          "story": "Sitaron bhari hafte ki raat ko das saala Hamza ne dekha ke chandi jaisi ek choti si udan-tashtari ulte pyale ki tarah uske pur-sukoon bagh mein utri! Gol darwaza khulne par usmein se Zogi bahar nikla — Sayyara Zog ka ek dostana hara khalai bacha jiski teen neeli aankhein, do chote antenna aur peele joote the! Pehle toh Hamza hairat se dekhta reh gaya, magar Zogi ne sharma kar chamakti gend dikhate hue haath hilaya. Hamza ne fauran muskura kar Zogi ko taza laal seb pesh kiya! Ek hi ghante mein dono gehre dost ban gaye! Agarche Zogi gend ki tarah ooncha uchhalta aur sureeli seetiyon mein baatein karta tha, dono chandni mein khushi se khelte rahe! Agli dopehar Hamza Zogi ko bagh mein apne doston ke paas laaya, jo pehle uski teen aankhein dekh kar thode jhijhke. Magar jab sab doston ke saamne Zogi ne ek ungli par chamakta sitara ghumaya aur jhadiyon se billi ka bacha nikaalne mein madad ki, toh sab hans kar Zogi ke dost ban gaye! Wapsi se pehle Zogi ne udan-tashtari ki roshan khidki se dono haath hila kar jald dobara milne ka wada kiya.",
+          "moral": "Sachi dosti rang, shakal aur farq dekhe baghair har kisi ko pyar se apna leti hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "best friend from Planet Zog story",
+          "alien friendship kids tale",
+          "space stories app",
+          "ages 6 to 10  - Urdu / Roman: سیارہ زوگ سے میرا دوست کہانی",
+          "دوستی اور قبولیت کی کہانی",
+          "planet zog best friend kahani",
+          "bachon ki space alien stories"
+        ],
+        "ur_rmu": [
+          "سیارہ زوگ سے میرا دوست کہانی",
+          "دوستی اور قبولیت کی کہانی",
+          "planet zog best friend kahani",
+          "bachon ki space alien stories"
+        ]
+      }
+    }
+  ]
+}

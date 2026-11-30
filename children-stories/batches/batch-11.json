@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-11",
+  "category_code": "C-009",
+  "story_codes": ["CS-051", "CS-052", "CS-053", "CS-054", "CS-055"],
+  "stories": [
+    {
+      "story_code": "CS-051",
+      "category_code": "C-009",
+      "story_number_in_category": 1,
+      "topic": "Grandmother's Old Diary",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-051-EN",
+          "dir": "ltr",
+          "title": "Dadi's Blue Recipe Notebook",
+          "story": "On a rainy Sunday afternoon, nine-year-old Sara helped her grandmother, Dadi Amma, clean the top wooden shelf of the living room cupboard. Inside a dusty brass box, Sara found a thick blue diary with faded flower corners and soft yellowed pages. \"What is this old book, Dadi?\" Sara asked curiously. Smiling gently, Dadi Amma opened the pages carefully. Written in neat blue ink were family memories, old garden planting dates, and Dadi's famous winter almond soup recipe! Turning one page slowly, Sara saw a dry pressed rosebud and a sweet note from forty years ago about sharing kindness during hard winters. Suddenly, a strong breeze blew rain drops through the window right near the open diary! Quickly, Sara pulled the wooden shutters closed and wiped the wet windowsill dry so not a single old page got ruined. Touching the smooth cover warmly, Sara asked, \"Dadi, can you teach me your almond soup recipe today?\" Dadi Amma's eyes shone with joy! Together in the warm kitchen, they cooked creamy almond soup, and Sara wrote a fresh new memory on the diary's back page. Listening to Dadi's stories became Sara's favorite rainy afternoon hobby.",
+          "moral": "Grandparents carry treasured wisdom and warm memories worth learning and protecting.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-051-UR",
+          "dir": "rtl",
+          "title": "دادی اماں کی نیلی ڈائری",
+          "story": "اتوار کی بارش والی دوپہر کو نو سالہ سارہ کمرے کی الماری کا اوپری لکڑی کا خانہ صاف کرنے میں دادی اماں کی مدد کر رہی تھی۔ پیتل کے پرانے ڈبے میں سے سارہ کو ایک موٹی نیلی ڈائری ملی جس کے پیلے صفحات پر پھول بنے تھے۔ سارہ نے شوق سے پوچھا، \"دادی اماں، یہ پرانی کتاب کیا ہے؟\" دادی اماں نے مسکرا کر صفحات کھولے۔ صاف نیلی سیاہی میں گھر والوں کی پیاری یادیں، باغ میں پودے لگانے کی تاریخیں اور دادی کا مشہور بادام کا سوپ بنانے کا طریقہ لکھا تھا! ایک صفحے پر چالیس سال پرانی سوکھی گلاب کی کلی اور مشکل وقت میں دوسروں کی مدد کرنے کی پیاری نصیحت رکھی تھی۔ اچانک کھڑکی سے بارش کی بوندیں کھلی ڈائری کے پاس آئیں! سارہ نے فوراً لکڑی کے دروازے بند کیے اور کھڑکی کا کنارہ صاف کیا تاکہ کوئی صفحہ گیلا نہ ہو۔ پھر سارہ نے پیار سے پوچھا، \"دادی، کیا آج آپ مجھے بادام کا سوپ بنانا سکھائیں گی؟\" دادی اماں کی آنکھیں خوشی سے چمک اٹھیں! دونوں نے باورچی خانے میں مزیدار سوپ پکایا، اور سارہ نے ڈائری کے آخری صفحے پر نئی یاد لکھ دی۔ بارش والی دوپہر میں دادی کی کہانیاں سننا سارہ کا پسندیدہ شوق بن گیا۔",
+          "moral": "بزرگوں کی پرانی یادیں اور تجربات بہت قیمتی ہوتے ہیں، ان کی قدر کرنی چاہیے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-051-RMU",
+          "dir": "ltr",
+          "title": "Dadi Amma Ki Neeli Diary",
+          "story": "Itwar ki barish wali dopehar ko nau saala Sara kamre ki almari ka oopri lakri ka khana saaf karne mein Dadi Amma ki madad kar rahi thi. Peetal ke purane dabbe mein se Sara ko ek moti neeli diary mili jiske peele safhon par phool bane the. Sara ne shauq se poocha, \"Dadi Amma, yeh purani kitab kya hai?\" Dadi Amma ne muskura kar safhe khole. Saaf neeli syahi mein ghar walon ki pyari yaadein, bagh mein paude lagane ki tareekhein aur Dadi ka mashhoor badam ka soup banane ka tareeqa likha tha! Ek safhe par chalis saal purani sookhi gulab ki kali aur mushkil waqt mein doosron ki madad karne ki pyari naseehat rakhi thi. Achanak khidki se barish ki boondein khuli diary ke paas aayin! Sara ne fauran lakri ke darwaze band kiye aur khidki ka kinara saaf kiya taake koi safha geela na ho. Phir Sara ne pyar se poocha, \"Dadi, kya aaj aap mujhe badam ka soup banana sikhayein gi?\" Dadi Amma ki aankhein khushi se chamak uthin! Dono ne bawarchi khane mein mazedaar soup pakaya, aur Sara ne diary ke aakhri safhe par nayi yaad likh di. Barish wali dopehar mein Dadi ki kahaniyan sunna Sara ka pasandeeda shauq ban gaya.",
+          "moral": "Buzurgon ki purani yaadein aur tajurbaat bohot qeemti hote hain, unki qadar karni chahiye.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": ["grandmother old diary story", "family moral stories for kids", "grandparents love story app", "ages 6 to 10"],
+        "ur_rmu": ["دادی اماں کی پرانی ڈائری کہانی", "بزرگوں کے تجربات کی قدر", "dadi amma ki purani diary kahani", "bachon ki family stories"]
+      }
+    },
+    {
+      "story_code": "CS-052",
+      "category_code": "C-009",
+      "story_number_in_category": 2,
+      "topic": "A Gift for Mother",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-052-EN",
+          "dir": "ltr",
+          "title": "The Mint Tea Surprise",
+          "story": "Eight-year-old Adeel wanted to buy a shiny silver pin for his mother, Ammi, on Mother's Day, yet his small cloth purse held only twenty rupees! Passing the corner shop, Adeel saw pretty scarves and glass cups costing far too much money. Feeling sad, he walked slowly back home watching Ammi sweep the sunny porch, wash dishes, and fold clean laundry while humming softly. Looking at her tired hands, Adeel thought of a wonderful, heartfelt gift that cost almost nothing! With his elder sister's help, Adeel spent his twenty rupees on a small clay flowerpot and two fresh green mint stems from the nursery down the lane. Planting the mint carefully in soft garden dirt, Adeel watered it gently and painted tiny red flowers all around the clay pot. On Sunday morning, while Ammi rested on the porch sofa, Adeel walked out carrying a warm cup of fresh mint tea beside the pretty painted pot! Smiling softly, Adeel handed her a neat card reading, \"Thank you for loving us every day, Ammi!\" Ammi hugged Adeel warmly with happy tears, saying homemade love meant more than silver or gold.",
+          "moral": "Thoughtful love means far more than expensive gifts.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-052-UR",
+          "dir": "rtl",
+          "title": "امی کے لیے پودینے کی چائے",
+          "story": "آٹھ سالہ عدیل ماں کے دن پر اپنی امی کے لیے چاندی کا چمکدار پن خریدنا چاہتا تھا، مگر اس کے چھوٹے کپڑے کے بٹوے میں صرف بیس روپے تھے! کونے والی دکان پر خوبصورت دوپٹے اور شیشے کے کپ بہت مہنگے تھے۔ اداس ہو کر وہ گھر آیا اور امی کو صحن جھاڑتے، برتن دھوتے اور صاف کپڑے تہہ کرتے دیکھنے لگا۔ امی کے تھکے ہاتھ دیکھ کر عدیل کے ذہن میں ایک پیارے تحفے کا خیال آیا جس پر زیادہ خرچ بھی نہیں آتا تھا! اپنی بڑی بہن کی مدد سے عدیل نے بیس روپے میں مٹی کا چھوٹا گملا اور گلی کے آخر سے تازہ پودینے کی دو ہری ٹہنیاں خریدیں۔ اس نے باغ کی نرم مٹی میں پودینہ لگایا، پانی دیا اور گملے پر چھوٹے لال پھول بنا دیے۔ اتوار کی صبح جب امی برآمدے میں آرام کر رہی تھیں، تو عدیل تازہ پودینے کی گرم چائے کا کپ اور سجا ہوا گملا لے کر آیا! عدیل نے مسکرا کر پیارا کارڈ دیا جس پر لکھا تھا، \"امی، ہر روز ہم سے اتنا پیار کرنے کا شکریہ!\" امی نے خوشی کے آنسوؤں سے عدیل کو گلے لگایا اور کہا کہ محبت سے بنا تحفہ سونے چاندی سے زیادہ قیمتی ہے۔",
+          "moral": "مہنگے تحفوں سے زیادہ محبت اور خلوص کی اہمیت ہوتی ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-052-RMU",
+          "dir": "ltr",
+          "title": "Ammi Ke Liye Podeene Ki Chai",
+          "story": "Aath saala Adeel maan ke din par apni Ammi ke liye chandi ka chamakdar pin khareedna chahta tha, magar uske chote kapray ke batwe mein sirf bees rupay the! Kone wali dukaan par khoobsurat dupatte aur sheeshe ke cup bohot mehnge the. Udaas ho kar woh ghar aaya aur Ammi ko sehan jhaadte, bartan dhote aur saaf kapray teh karte dekhne laga. Ammi ke thake haath dekh kar Adeel ke zehan mein ek pyare tohfe ka khayal aaya jis par zyada kharch bhi nahi aata tha! Apni badi behan ki madad se Adeel ne bees rupay mein mitti ka chota gamla aur gali ke aakhir se taza podeene ki do hari tehniyan khareedein. Usne bagh ki narm mitti mein podeena lagaya, paani diya aur gamle par chote laal phool bana diye. Itwar ki subah jab Ammi baramde mein aaram kar rahi thin, toh Adeel taza podeene ki garam chai ka cup aur saja hua gamla le kar aaya! Adeel ne muskura kar pyara card diya jis par likha tha, \"Ammi, har roz hum se itna pyar karne ka shukriya!\" Ammi ne khushi ke aansuon se Adeel ko gale lagaya aur kaha ke mohabbat se bana tohfa sone chandi se zyada qeemti hai.",
+          "moral": "Mehnge tohfon se zyada mohabbat aur khuloos ki ahmiyat hoti hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": ["gift for mother story for kids", "mother's love moral tale", "emotional children story app", "bedtime reading"],
+        "ur_rmu": ["امی کے لیے تحفہ کہانی", "ماں کی محبت کی کہانی", "ammi ke liye tohfa kahani", "maa ki mohabbat story in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-053",
+      "category_code": "C-009",
+      "story_number_in_category": 3,
+      "topic": "The Lonely Grandfather",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-053-EN",
+          "dir": "ltr",
+          "title": "Dada's Evening Carrom Board",
+          "story": "Every evening after dinner, old Dada Jan sat quietly on the side porch watching neighborhood streetlights turn on one by one. Inside the bright living room, ten-year-old Daniyal played noisy computer games while his younger sister Hina watched cartoons on television. Nobody noticed how quiet Dada Jan's corner felt without someone to chat with! One Tuesday evening, the neighborhood power went out, turning every screen black! Bored and restless, Daniyal and Hina walked onto the dark porch holding a battery lantern. Sitting beside Dada Jan, Daniyal asked softly, \"What did you play when you were ten, Dada Jan?\" Dada Jan's eyes lit up happily! Fetching an old dusty wooden carrom board from the hall closet, he set the smooth round coins under the lantern light and taught them clever flicking shots! Soon, all three were laughing loudly over funny missed shots and tricky rebounds. When the lights finally flickered back on an hour later, nobody rushed back to the screens. From that evening onward, Daniyal and Hina made a happy family rule: thirty minutes of carrom and stories with Dada Jan every single night! Dada Jan never felt lonely again.",
+          "moral": "Spending warm time with grandparents fills the whole home with joy.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-053-UR",
+          "dir": "rtl",
+          "title": "دادا جان کا کیرم بورڈ",
+          "story": "ہر شام کھانے کے بعد بوڑھے دادا جان برآمدے میں خاموش بیٹھے گلی کی بتیاں جلتے دیکھتے رہتے۔ اندر روشن کمرے میں دس سالہ دانیال کمپیوٹر پر کھیل کھیلتا رہتا جبکہ اس کی چھوٹی بہن حنا ٹی وی پر کارٹون دیکھتی۔ کسی کو خیال ہی نہ آیا کہ بات کرنے والے کسی ساتھی کے بغیر دادا جان کا کونا کتنا خالی لگتا ہے! ایک منگل کی شام پورے محلے کی بجلی چلی گئی اور سارے ٹی وی بند ہو گئے! اکتا کر دانیال اور حنا ہاتھ میں بتی لیے اندھیرے برآمدے میں آ گئے۔ دادا جان کے پاس بیٹھ کر دانیال نے پوچھا، \"دادا جان، جب آپ دس سال کے تھے تو کیا کھیلتے تھے؟\" دادا جان کی آنکھیں خوشی سے چمک اٹھیں! وہ الماری سے پرانا لکڑی کا کیرم بورڈ نکال لائے، بتی کی روشنی میں گوٹیاں سجائیں اور بچوں کو نشانہ لگانا سکھایا! جلد ہی تینوں مزے سے ہنس ہنس کر کھیلنے لگے۔ ایک گھنٹے بعد بجلی آ بھی گئی، تو کوئی ٹی وی کے پاس نہیں گیا۔ اس شام کے بعد دونوں بچوں نے روز تیس منٹ دادا جان کے ساتھ کھیلنے اور کہانیاں سننے کا پکا اصول بنا لیا، اور دادا جان پھر کبھی تنہا محسوس نہ ہوئے۔",
+          "moral": "بزرگوں کے ساتھ وقت گزارنا ان کا دل خوش کرتا ہے اور گھر میں رونق لاتا ہے۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-053-RMU",
+          "dir": "ltr",
+          "title": "Dada Jaan Ka Carrom Board",
+          "story": "Har shaam khane ke baad boorhe Dada Jaan baramde mein khamosh baithe gali ki battiyan jalte dekhte rehte. Andar roshan kamre mein das saala Daniyal computer par khel khelta rehta jabke uski choti behan Hina TV par cartoon dekhti. Kisi ko khayal hi na aaya ke baat karne wale kisi sathi ke baghair Dada Jaan ka kona kitna khali lagta hai! Ek Mangal ki shaam poore mohalle ki bijli chali gayi aur saare TV band ho gaye! Ukta kar Daniyal aur Hina haath mein batti liye andhere baramde mein aa gaye. Dada Jaan ke paas baith kar Daniyal ne poocha, \"Dada Jaan, jab aap das saal ke the toh kya khelte the?\" Dada Jaan ki aankhein khushi se chamak uthin! Woh almari se purana lakri ka carrom board nikaal laaye, batti ki roshni mein gotiyan sajayin aur bachon ko nishana lagana sikhaya! Jald hi teeno maze se hans hans kar khelne lage. Ek ghante baad bijli aa bhi gayi, toh koi TV ke paas nahi gaya. Us shaam ke baad dono bachon ne roz tees minute Dada Jaan ke sath khelne aur kahaniyan sunne ka pakka usool bana liya, aur Dada Jaan phir kabhi tanha mehsoos na hue.",
+          "moral": "Buzurgon ke sath waqt guzarna unka dil khush karta hai aur ghar mein ronaq laata hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": ["lonely grandfather story for kids", "caring for elders tale", "family bonding app", "short stories 6 to 10"],
+        "ur_rmu": ["اکیلے دادا جان کی کہانی", "بزرگوں کا خیال رکھنا", "akele dada jaan kahani", "bachon ki gharelu aur khandani kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-054",
+      "category_code": "C-009",
+      "story_number_in_category": 4,
+      "topic": "The Broken Toy",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-054-EN",
+          "dir": "ltr",
+          "title": "The Wooden Aeroplane Wing",
+          "story": "Seven-year-old Tariq and his younger brother Faris loved playing together in their grassy backyard. Faris owned a bright blue wooden aeroplane that their uncle had gifted him for working hard at school. One sunny afternoon, while Faris ran inside for a drink of water, Tariq picked up the blue plane without asking and zoomed it high across the garden! Suddenly, the plane slipped from Tariq's fingers, hit the hard stone steps, and snapped one smooth wooden wing clean off! Seeing the broken wing, Tariq froze with a pounding heart. Faris walked out smiling, saw his favorite toy lying in two pieces, and burst into tears! Feeling terrible, Tariq quietly went to his room, fetched his own bottle of strong wood glue, and brought out his favorite sticker book. Sitting gently beside crying Faris, Tariq spoke softly, \"I am truly sorry, Faris. I should have asked before playing with your plane. Let me fix it properly.\" Carefully, Tariq glued the wooden wing tight, waited patiently until it dried firm, and let Faris decorate the wing with shiny silver star stickers! Smiling brightly, Faris hugged his brother warmly, forgiving him right away.",
+          "moral": "Saying sorry honestly and fixing mistakes keeps brothers and friends close.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-054-UR",
+          "dir": "rtl",
+          "title": "لکڑی کا ٹوٹا ہوا جہاز",
+          "story": "سات سالہ طارق اور اس کا چھوٹا بھائی فارس اپنے گھر کے ہرے بھرے باغ میں مل کر کھیلنا پسند کرتے تھے۔ فارس کے پاس لکڑی کا ایک چمکدار نیلا جہاز تھا جو چچا جان نے اسے اسکول میں محنت کرنے پر تحفے میں دیا تھا۔ ایک دوپہر جب فارس پانی پینے اندر گیا، تو طارق نے پوچھے بغیر نیلا جہاز اٹھا لیا اور باغ میں اونچا اڑانے لگا! اچانک جہاز طارق کے ہاتھ سے پھسلا، پتھر کی سخت سیڑھیوں سے ٹکرایا اور اس کا ایک پر ٹوٹ کر الگ ہو گیا! ٹوٹا ہوا پر دیکھ کر طارق کا دل تیزی سے دھڑکنے لگا۔ فارس باہر آیا تو اپنا پیارا کھلونا دو ٹکڑوں میں دیکھ کر رونے لگا! طارق کو بہت افسوس ہوا؛ وہ کمرے سے لکڑی جوڑنے والی گوند اور چمکتے ستاروں والی کاپی لے آیا۔ روتے ہوئے فارس کے پاس بیٹھ کر طارق نے نرمی سے کہا، \"فارس، مجھے معاف کر دو۔ مجھے تم سے پوچھ کر کھیلنا چاہیے تھا۔ آؤ میں اسے جوڑ دیتا ہوں۔\" طارق نے احتیاط سے پر جوڑا، سوکھنے کا انتظار کیا اور فارس کو چاندی جیسے ستارے چپکانے دیے! فارس نے مسکرا کر بھائی کو معاف کر کے گلے لگا لیا۔",
+          "moral": "سچے دل سے معافی مانگنے اور اپنی غلطی ٹھیک کرنے سے پیار اور دوستی قائم رہتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-054-RMU",
+          "dir": "ltr",
+          "title": "Lakri Ka Toota Hua Jahaaz",
+          "story": "Saat saala Tariq aur uska chota bhai Faris apne ghar ke hare bhare bagh mein mil kar khelna pasand karte the. Faris ke paas lakri ka ek chamakdar neela jahaaz tha jo Chacha Jaan ne use school mein mehnat karne par tohfe mein diya tha. Ek dopehar jab Faris paani peene andar gaya, toh Tariq ne pooche baghair neela jahaaz utha liya aur bagh mein ooncha udane laga! Achanak jahaaz Tariq ke haath se phisla, pathar ki sakht seedhiyon se takraya aur uska ek par toot kar alag ho gaya! Toota hua par dekh kar Tariq ka dil tezi se dhadakne laga. Faris bahar aaya toh apna pyara khilona do tukdon mein dekh kar rone laga! Tariq ko bohot afsos hua; woh kamre se lakri jodne wali gond aur chamakte sitaron wali copy le aaya. Rote hue Faris ke paas baith kar Tariq ne narmi se kaha, \"Faris, mujhe maaf kar do. Mujhe tum se pooch kar khelna chahiye tha. Aao main ise jod deta hoon.\" Tariq ne ehtiyat se par joda, sookhne ka intezar kiya aur Faris ko chandi jaise sitare chipkane diye! Faris ne muskura kar bhai ko maaf kar ke gale laga liya.",
+          "moral": "Sache dil se maafi maangne aur apni ghalti theek karne se pyar aur dosti qayam rehti hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": ["broken toy apology story", "brothers forgiveness kids tale", "kids emotional stories app", "bedtime reading"],
+        "ur_rmu": ["ٹوٹا ہوا کھلونا کہانی", "معافی اور دوستی کی کہانی", "toota hua khilona kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-055",
+      "category_code": "C-009",
+      "story_number_in_category": 5,
+      "topic": "The Birthday Surprise",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-055-EN",
+          "dir": "ltr",
+          "title": "Sana's Secret Rooftop Surprise",
+          "story": "All week long, nine-year-old Sana noticed her family whispering quietly whenever she walked past the kitchen door, yet her father's birthday was still three weeks away! Even stranger, nobody mentioned anything about Sana's own tenth birthday tomorrow! On Friday morning, Sana woke up half expecting balloons, yet the dining room looked completely ordinary. Her parents smiled normally, packed their bags for work, and reminded Sana gently to water the porch plants after school. Feeling slightly disappointed, Sana helped her little brother Bilal finish his reading before sitting quietly on the porch swing. Suddenly, around five o'clock, her mother called from upstairs, \"Sana, please bring up two clean plates from the kitchen!\" Carrying the plates slowly up the rooftop stairs, Sana pushed open the heavy wooden door and gasped loudly! Hanging across the sunny terrace were colorful paper garlands, bright balloons, and a homemade chocolate mango cake baked by her parents! Standing around the table cheering happily were her cousins, Bilal, and smiling grandparents! Laughing warmly, Sana hugged everyone tightly, realizing her loving family had been secretly planning the warmest birthday surprise all along. They shared cake and joyful laughter.",
+          "moral": "Family love makes every celebration shine with real happiness.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-055-UR",
+          "dir": "rtl",
+          "title": "ثنا کی چھت والی سالگرہ",
+          "story": "پورا ہفتہ نو سالہ ثنا دیکھتی رہی کہ جب بھی وہ باورچی خانے کے پاس سے گزرتی تو گھر والے آہستہ آواز میں باتیں کرنے لگتے، حالانکہ ابو کی سالگرہ میں ابھی تین ہفتے باقی تھے! حیرت کی بات یہ تھی کہ کل ثنا کی اپنی دسویں سالگرہ تھی اور کسی نے ذکر تک نہیں کیا! جمعہ کی صبح ثنا غباروں کی امید لے کر اٹھی، مگر کمرہ بالکل عام دنوں جیسا تھا۔ امی ابو روز کی طرح مسکرا کر دفتر چلے گئے اور پودوں کو پانی دینے کا کہہ گئے۔ ثنا تھوڑی اداس ہو گئی، مگر اپنے چھوٹے بھائی بلال کو پڑھا کر برآمدے کے جھولے پر بیٹھ گئی۔ شام پانچ بجے امی نے اوپر سے آواز دی، \"ثنا، باورچی خانے سے دو صاف پلیٹیں اوپر لے آؤ!\" پلیٹیں لیے چھت کی سیڑھیاں چڑھ کر ثنا نے لکڑی کا دروازہ کھولا اور خوشی سے حیران رہ گئی! پوری چھت پر رنگین کاغذ کی لڑیاں، غبارے اور امی ابو کا بنایا ہوا چاکلیٹ اور آم والا کیک سجا تھا! میز کے گرد اس کے چچازاد بہن بھائی، بلال اور دادا دادی خوشی سے تالیاں بجا رہے تھے! ثنا نے سب کو گلے لگایا اور سب نے مل کر مزے سے کیک کھایا۔",
+          "moral": "گھر والوں کی محبت ہر خوشی کو یادگار اور خوبصورت بنا دیتی ہے۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-055-RMU",
+          "dir": "ltr",
+          "title": "Sana Ki Chhat Wali Saalgirah",
+          "story": "Poora hafta nau saala Sana dekhti rahi ke jab bhi woh bawarchi khane ke paas se guzarti toh ghar wale aahista aawaz mein baatein karne lagte, halanke Abbu ki saalgirah mein abhi teen hafte baqi the! Hairat ki baat yeh thi ke kal Sana ki apni daswein saalgirah thi aur kisi ne zikr tak nahi kiya! Jummah ki subah Sana ghubbaron ki umeed le kar uthi, magar kamra bilkul aam dinon jaisa tha. Ammi Abbu roz ki tarah muskura kar daftar chale gaye aur paudon ko paani dene ka keh gaye. Sana thodi udaas ho gayi, magar apne chote bhai Bilal ko parha kar baramde ke jhoole par baith gayi. Shaam paanch baje Ammi ne upar se aawaz di, \"Sana, bawarchi khane se do saaf platein upar le aao!\" Platein liye chhat ki seedhiyan chadh kar Sana ne lakri ka darwaza khola aur khushi se hairan reh gayi! Poori chhat par rangeen kaghaz ki ladiyan, ghubbare aur Ammi Abbu ka banaya hua chocolate aur aam wala cake saja tha! Mez ke gird uske chachazad behan bhai, Bilal aur Dada Dadi khushi se taliyan baja rahe the! Sana ne sab ko gale lagaya aur sab ne mil kar maze se cake khaya.",
+          "moral": "Ghar walon ki mohabbat har khushi ko yaadgar aur khoobsurat bana deti hai.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": ["birthday surprise family story", "heartwarming kids stories", "family love kids app", "ages 6 to 10 reading"],
+        "ur_rmu": ["سالگرہ کا سرپرائز کہانی", "گھر اور محبت کی کہانیاں", "birthday surprise kahani", "bachon ki family stories in urdu"]
+      }
+    }
+  ]
+}

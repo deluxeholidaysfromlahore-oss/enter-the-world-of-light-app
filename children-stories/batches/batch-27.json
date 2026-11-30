@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-27",
+  "category_code": "C-025",
+  "story_codes": [
+    "CS-131",
+    "CS-132",
+    "CS-133",
+    "CS-134",
+    "CS-135"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-131",
+      "category_code": "C-025",
+      "story_number_in_category": 1,
+      "topic": "The Postcard That Traveled the World",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-131-EN",
+          "dir": "ltr",
+          "title": "Sara's Four-Country Postcard",
+          "story": "Nine-year-old Sara painted a cheerful postcard showing green hills and a bright yellow sun in her school art class. Her teacher, Miss Nadia, tied a friendly tag onto the class travel project: \"Send a warm hello around the world and bring back stories!\" Sara mailed her card to her uncle in Oman, asking him kindly to pass it onward to another friendly family after writing a short note! Six exciting months later, a thick envelope arrived back at Sara's door! Smiling widely, Sara pulled out her worn yellow postcard now covered with bright stamps and four neat handwritten notes! First, Aunt Mona in Oman wrote about sweet date palms and warm desert tea. Next, little Kenji in Japan drew a tiny red paper crane and told Sara about cherry blossom picnics! After that, Emma in Canada shared how she built snowy forts in winter, and finally Uncle Bilal in Turkey wrote about colorful hot-air balloons floating at sunrise! Hanging the well-traveled card proudly on her classroom wall, Sara smiled warmly, realizing people everywhere share kindness, family love, and cheerful hopes despite speaking different languages.",
+          "moral": "Learning about other cultures helps us see how kindness connects the whole world.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-131-UR",
+          "dir": "rtl",
+          "title": "دنیا گھومنے والا پوسٹ کارڈ",
+          "story": "نو سالہ سارہ نے اسکول کی ڈرائنگ کلاس میں ہری پہاڑیوں اور پیلے سورج والا ایک پیارا پوسٹ کارڈ بنایا۔ ان کی استانی نادیہ نے کلاس کے اس سفر والے کام کے لیے کہا، \"دنیا بھر میں پیار بھرا سلام بھیجو اور کہانیاں واپس لاؤ!\" سارہ نے اپنا کارڈ عمان میں اپنے چچا کو بھیجا اور درخواست کی کہ وہ مختصر بات لکھ کر اسے کسی اور پیارے خاندان کو آگے بھیج دیں! چھ مہینے بعد سارہ کے گھر ایک موٹا لفافہ واپس آیا! مسکراتے ہوئے سارہ نے اپنا پرانا پیلا کارڈ نکالا جس پر اب رنگین مہریں اور چار خوبصورت تحریریں لکھی تھیں! سب سے پہلے عمان سے مونا خالہ نے میٹھی کھجوروں اور گرم قہوے کے بارے میں لکھا۔ پھر جاپان سے ننھے کینجی نے لال کاغذی پرندہ بنایا اور بہار کے پھولوں والی پکنک کا بتایا! اس کے بعد کینیڈا سے ایما نے سردیوں میں برف کے قلعے بنانے کی کہانی لکھی، اور آخر میں ترکیہ سے بلال چچا نے طلوعِ آفتاب کے وقت اڑتے رنگین غباروں کا بتایا! سارہ نے کارڈ فخر سے دیوار پر لگایا اور جان لیا کہ زبانیں الگ ہونے کے باوجود ہر جگہ لوگ محبت اور نیکی بانٹتے ہیں۔",
+          "moral": "مختلف ثقافتوں کو سمجھنے سے پتا چلتا ہے کہ پوری دنیا محبت اور نیکی سے جڑی ہوئی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-131-RMU",
+          "dir": "ltr",
+          "title": "Duniya Ghoomne Wala Postcard",
+          "story": "Nau saala Sara ne school ki drawing class mein hari pahadiyon aur peele sooraj wala ek pyara post card banaya. Unki ustani Nadia ne class ke is safar wale kaam ke liye kaha, \"Duniya bhar mein pyar bhara salaam bhejo aur kahaniyan wapas laao!\" Sara ne apna card Oman mein apne chacha ko bheja aur darkhwast ki ke woh mukhtasar baat likh kar use kisi aur pyare khandan ko aage bhej dein! Chhe mahine baad Sara ke ghar ek mota lifafa wapas aaya! Muskurate hue Sara ne apna purana peela card nikaala jis par ab rangeen mohrein aur chaar khoobsurat tehreerein likhi thin! Sab se pehle Oman se Mona Khala ne meethi khajooron aur garam qahwe ke baare mein likha. Phir Japan se nanhe Kenji ne laal kaghazi parinda banaya aur bahar ke phoolon wali picnic ka bataya! Uske baad Canada se Emma ne sardiyon mein baraf ke qilay banane ki kahani likhi, aur aakhir mein Turkiye se Bilal Chacha ne subah ke waqt udte rangeen ghubbaron ka bataya! Sara ne card fakhar se deewar par lagaya aur jaan liya ke zabanein alag hone ke bawajood har jagah log mohabbat aur neki baant'te hain.",
+          "moral": "Mukhtalif saqafaton ko samajhne se pata chalta hai ke poori duniya mohabbat aur neki se judi hui hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "postcard traveled the world story",
+          "world cultures story for kids",
+          "travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دنیا گھومنے والا پوسٹ کارڈ کہانی",
+          "مختلف ثقافتوں کی کہانی",
+          "duniya ghoomne wala postcard kahani",
+          "bachon ki travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-132",
+      "category_code": "C-025",
+      "story_number_in_category": 2,
+      "topic": "The Little Explorer in the Snowy Mountains",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-132-EN",
+          "dir": "ltr",
+          "title": "Fahad on White Pine Trail",
+          "story": "Ten-year-old Fahad bundled up in his warm red wool coat and leather snow boots as he hiked up White Pine Trail beside his mountain-guide uncle, Uncle Karim. Carrying a small notepad and binoculars, Fahad dreamed of spotting a rare snow partridge high above the silent valley! Halfway up the snowy slope, crisp morning wind blew softly, and crunchy white snow sparkled like sugar everywhere. Suddenly, Uncle Karim pointed gently toward fresh tiny claw tracks crossing the trail into quiet cedar bushes. \"Look closely, Fahad! Track carefully, never disturb wild birds, and keep safe distance!\" Uncle Karim whispered kindly. Stepping quietly onto soft snow without snapping dry twigs, brave Fahad followed the faint footprints patiently around a sunny white rock. Stopping silently behind a mossy stone, Fahad lifted his binoculars and gasped happily! Sitting calmly on a sunny pine branch were three fluffy white snow partridges warming their feathers in golden morning light! Quickly sketching their neat rounded feathers inside his notepad without making a sound, Fahad felt proud. Climbing carefully back down to their camp, Fahad drank hot ginger tea, smiling at his snowy mountain discovery.",
+          "moral": "Patience, courage, and quiet respect let you discover nature safely.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-132-UR",
+          "dir": "rtl",
+          "title": "برفیلے پہاڑوں میں ننھا مسافر",
+          "story": "دس سالہ فہد نے گرم لال اونی کوٹ اور برف والے مضبوط جوتے پہنے جب وہ اپنے پہاڑی رہنما کریم چچا کے ساتھ سفید پہاڑ کی چڑھائی چڑھ رہا تھا۔ ہاتھ میں چھوٹی ڈائری اور دوربین لیے فہد وادی کے اوپر نایاب برفانی چکور دیکھنے کا خواب دیکھ رہا تھا! برفیلے راستے کے آدھے حصے پر ٹھنڈی صبح کی ہوا چل رہی تھی اور چمکتی سفید برف چینی کی طرح چمک رہی تھی۔ اچانک کریم چچا نے خاموش جھاڑیوں کی طرف جاتے تازہ پنجوں کے ننھے نشان دکھائے۔ انہوں نے آہستہ سے کہا، \"فہد، غور سے دیکھو! نشان دھیان سے ڈھونڈو، جنگلی پرندوں کو تنگ نہ کرو اور محفوظ فاصلہ رکھو!\" سوکھی ٹہنی توڑے بغیر نرم برف پر خاموشی سے قدم رکھتے ہوئے بہادر فہد سفید چٹان کے گرد نشانوں پر چلتا رہا۔ کائی والی چٹان کے پیچھے رک کر فہد نے دوربین لگائی اور خوشی سے چونک اٹھا! دھوپ والی شاخ پر تین نرم سفید برفانی چکور صبح کی سنہری دھوپ میں اپنے پر گرم کر رہے تھے! بغیر شور کیے فہد نے فوراً ان کی تصویر کاپی میں بنا لی اور کیمپ آ کر گرم چائے پیتے ہوئے مسکرا دیا۔",
+          "moral": "ہمت، صبر اور قدرت کے احترام سے نئے اور خوبصورت نظارے دیکھنے کو ملتے ہیں۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-132-RMU",
+          "dir": "ltr",
+          "title": "Barfeele Pahadon Mein Nanha Musafir",
+          "story": "Das saala Fahad ne garam laal ooni coat aur baraf wale mazboot joote pehne jab woh apne pahadi rehnuma Kareem Chacha ke sath safed pahad ki chadhai chadh raha tha. Haath mein choti diary aur doorbeen liye Fahad wadi ke upar nayab barfani chakor dekhne ka khwab dekh raha tha! Barfeele raste ke aadhe hisse par thandi subah ki hawa chal rahi thi aur chamakti safed baraf cheeni ki tarah chamak rahi thi. Achanak Kareem Chacha ne khamosh jhadiyon ki taraf jaate taza panjon ke nanhe nishan dikhaye. Unhon ne aahista se kaha, \"Fahad, ghaur se dekho! Nishan dhyan se dhoondo, jangli parindon ko tang na karo aur mehfooz faasla rakho!\" Sookhi tehni tode baghair narm baraf par khamoshi se qadam rakhte hue bahadur Fahad safed chattan ke gird nishanon par chalta raha. Kai wali chattan ke peeche ruk kar Fahad ne doorbeen lagayi aur khushi se chaunk utha! Dhoop wali shaakh par teen narm safed barfani chakor subah ki sunehri dhoop mein apne par garam kar rahe the! Baghair shor kiye Fahad ne fauran unki tasweer copy mein bana li aur camp aa kar garam chai peete hue muskura diya.",
+          "moral": "Himmat, sabar aur qudrat ke ehtram se naye aur khoobsurat nazare dekhne ko milte hain.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little explorer snowy mountains story",
+          "wildlife discovery kids tale",
+          "exploration app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "برفیلے پہاڑوں میں ننھا مسافر کہانی",
+          "ہمت اور تجسس کی کہانی",
+          "barfeele pahadon mein nanha musafir kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-133",
+      "category_code": "C-025",
+      "story_number_in_category": 3,
+      "topic": "The Passport Full of Stamps",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-133-EN",
+          "dir": "ltr",
+          "title": "Zain's Neighborhood Explorer Book",
+          "story": "Eight-year-old Zain felt sad on Friday morning because his family stayed home for summer holidays while his cousin traveled overseas by airplane! Seeing Zain staring at a world atlas, his friendly grandfather Dada Jan pulled a neat little blue notebook out of his coat pocket. Across the front cover, Dada Jan had written in gold ink: \"Zain's Explorer Passport!\" Smiling warmly, Dada Jan explained, \"Real explorers collect colorful memories wherever they visit, even inside our own neighborhood!\" Together, they set off on a sunny Saturday explorer walk! First, at the old stone clocktower downtown, they sketched the giant brass clock hands and earned Stamp One: a small blue clock sticker! Next, riding a bright green bus across the river bridge, they visited Uncle Rashid's clay pottery shop, tried spinning cool wet clay, and earned Stamp Two: a smiling clay pot! Later, exploring the Botanical Rose Park and City Science Dome added bright flower and rocket stamps across two full pages! Returning home by evening, Zain held his stamp-filled Explorer Passport proudly, realizing exciting new places wait right around every corner when you look curiously.",
+          "moral": "You do not need far trips to explore; adventure waits right near home.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-133-UR",
+          "dir": "rtl",
+          "title": "مہروں سے بھرا پاسپورٹ",
+          "story": "آٹھ سالہ زین جمعہ کی صبح اداس تھا کیونکہ گرمیوں کی چھٹیوں میں اس کے گھر والے گھر پر ہی تھے جبکہ اس کا چچازاد بھائی ہوائی جہاز سے دوسرے ملک گیا تھا! زین کو دنیا کا نقشہ دیکھتا پا کر اس کے مہربان دادا جان نے کوٹ کی جیب سے ایک چھوٹی سی نیلی کاپی نکالی۔ اس کے اوپر سنہری سیاہی سے لکھا تھا: \"زین کا سیر و سیاحت والا پاسپورٹ!\" دادا جان مسکرا کر بولے، \"اصلی مسافر جہاں بھی جائیں پیاری یادیں جمع کرتے ہیں، چاہے اپنے ہی شہر میں!\" ہفتے کی صبح دونوں سیر پر نکل پڑے! پہلے شہر کے پرانے پتھر والے گھنٹہ گھر جا کر انہوں نے بڑی سوئیاں بنائیں اور پہلی مہر حاصل کی: نیلی گھڑی کا اسٹیکر! پھر ہری بس پر دریا کا پل پار کر کے وہ رشید چچا کے مٹی کے برتن بنانے والے کارخانے گئے، ٹھنڈی مٹی سے برتن بنانا سیکھا اور مسکراتے مٹکے کی دوسری مہر پائی! بعد میں پھولوں کے باغ اور سائنس گھر جا کر دو صفحات مہروں سے بھر گئے! شام کو زین نے خوشی سے جانا کہ نئی جگہیں ہمارے آس پاس ہی موجود ہیں۔",
+          "moral": "نئی جگہیں دیکھنے کے لیے دور جانا ضروری نہیں؛ شوق ہو تو آس پاس بھی حیرت انگیز دنیا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-133-RMU",
+          "dir": "ltr",
+          "title": "Mohron Se Bhara Passport",
+          "story": "Aath saala Zain Jummah ki subah udaas tha kyunki garmiyon ki chhutiyon mein uske ghar wale ghar par hi the jabke uska chachazad bhai hawai jahaaz se doosre mulk gaya tha! Zain ko duniya ka naqsha dekhta pa kar uske meherban Dada Jaan ne coat ki jeb se ek choti si neeli copy nikaali. Uske upar sunehri syahi se likha tha: \"Zain ka Sair-o-Siyahat wala Passport!\" Dada Jaan muskura kar bole, \"Asli musafir jahan bhi jayein pyari yaadein jama karte hain, chahe apne hi shehar mein!\" Hafte ki subah dono sair par nikal pade! Pehle shehar ke purane pathar wale ghanta ghar ja kar unhon ne badi suiyan banayin aur pehli mohar haasil ki: neeli ghadi ka sticker! Phir hari bus par darya ka pul paar kar ke woh Rashid Chacha ke mitti ke bartan banane wale karkhane gaye, thandi mitti se bartan banana seekha aur muskurate matke ki doosri mohar payi! Baad mein phoolon ke bagh aur science ghar ja kar do safhe mohron se bhar gaye! Shaam ko Zain ne khushi se jaana ke nayi jaghein hamare aas paas hi maujood hain.",
+          "moral": "Nayi jaghein dekhne ke liye door jana zaroori nahi; shauq ho toh aas paas bhi hairat-angez duniya hai.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "passport full of stamps story",
+          "local exploration kids tale",
+          "travel stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ٹکٹوں اور مہروں والا پاسپورٹ کہانی",
+          "نئی جگہوں کی سیر",
+          "passport full of stamps kahani",
+          "bachon ki travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-134",
+      "category_code": "C-025",
+      "story_number_in_category": 4,
+      "topic": "The Train Across the Desert",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-134-EN",
+          "dir": "ltr",
+          "title": "Amina and the Thar Sandstorm",
+          "story": "On a warm bright Friday, ten-year-old Amina and her grandfather rode aboard the shiny Desert Express train crossing the wide golden Thar dunes toward her aunt's town. Through the clean glass window, Amina cheered watching graceful camels walk beside tall sandy hills! Suddenly, a swirling afternoon windstorm blew thick yellow sand across the iron rails ahead! Screech, hiss! Driver Uncle Salman stopped the train calmly right beside a quiet sand dune while soft sand piled over the tracks! Inside the coach, passengers worried about reaching town before dark. Instead of frowning, brave Amina noticed four sturdy wooden dustpans stored inside the train's tool closet! Asking Uncle Salman politely if passengers could help clear the light dry sand off the front track once the wind calmed, everyone smiled and teamed up happily! Wearing bright cotton scarves safely over their noses against dust, Uncle Salman, Grandpa, Amina, and friendly travelers scooped smooth yellow sand off the iron rails in twenty joyful minutes! Pulling back aboard laughing, the Desert Express blew a cheerful whistle and rolled smoothly into Aunt Nadia's sunlit station right on time. Aunt Nadia hugged smiling Amina warmly on the platform.",
+          "moral": "Calm teamwork helps travelers overcome sudden bumps on the road.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-134-UR",
+          "dir": "rtl",
+          "title": "صحرا سے گزرنے والی ریل گاڑی",
+          "story": "ایک روشن جمعہ کو دس سالہ آمنہ اپنے دادا جان کے ساتھ تھر کے سنہری صحرا کے پار اپنی خالہ کے قصبے جانے والی تیز ریل گاڑی میں سوار ہوئی۔ صاف شیشے والی کھڑکی سے آمنہ ریت کے اونچے ٹیلوں کے پاس اونٹوں کو چلتے دیکھ کر خوش ہو رہی تھی! اچانک دوپہر کو تیز آندھی چلی اور آگے لوہے کی پٹڑی پر موٹی پیلی ریت جمع ہو گئی! ڈرائیور سلمان چچا نے ریت کے ٹیلے کے پاس گاڑی آرام سے روک دی۔ ڈبے میں بیٹھے مسافر اندھیرے سے پہلے پہنچنے کے لیے پریشان ہو گئے۔ اداس ہونے کے بجائے بہادر آمنہ نے ریل کے اوزار والے خانے میں لکڑی کے چار مضبوط بیلچے رکھے دیکھے! اس نے سلمان چچا سے پوچھا کہ ہوا رکنے پر کیا سب مسافر مل کر پٹڑی سے ریت صاف کر دیں؟ سب مسکرا کر راضی ہو گئے! گرد سے بچنے کے لیے ناک پر صاف کپڑے باندھ کر سلمان چچا، دادا جان، آمنہ اور مسافروں نے بیس منٹ میں پٹڑی سے ریت ہٹا دی! ریل خوشی سے سیٹی بجا کر وقت پر اسٹیشن پہنچ گئی، اور نادیہ خالہ نے آمنہ کو پیار سے گلے لگایا۔",
+          "moral": "سفر میں مشکل پیش آنے پر گھبرانے کے بجائے مل جل کر حل نکالنے سے منزل آسان ہو جاتی ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-134-RMU",
+          "dir": "ltr",
+          "title": "Sehra Se Guzarne Wali Rail-Gari",
+          "story": "Ek roshan Jummah ko das saala Amina apne Dada Jaan ke sath Thar ke sunehri sehra ke paar apni khala ke qasbe jaane wali tez rail-gari mein sawar hui. Saaf sheeshe wali khidki se Amina rait ke oonche teelon ke paas oonton ko chalte dekh kar khush ho rahi thi! Achanak dopehar ko tez aandhi chali aur aage lohe ki patri par moti peeli rait jama ho gayi! Driver Salman Chacha ne rait ke teele ke paas gari aaram se rok di. Dabbe mein baithe musafir andhere se pehle pohanchne ke liye pareshan ho gaye. Udaas hone ke bajaye bahadur Amina ne rail ke auzar wale khane mein lakri ke chaar mazboot belche rakhe dekhe! Usne Salman Chacha se poocha ke hawa rukne par kya sab musafir mil kar patri se rait saaf kar dein? Sab muskura kar raazi ho gaye! Gard se bachne ke liye naak par saaf kapray baandh kar Salman Chacha, Dada Jaan, Amina aur musafiron ne bees minute mein patri se rait hata di! Rail khushi se seeti baja kar waqt par station pohanch gayi, aur Nadia Khala ne Amina ko pyar se gale lagaya.",
+          "moral": "Safar mein mushkil pesh aane par ghabrane ke bajaye mil jul kar hal nikaalne se manzil aasan ho jaati hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "train across the desert story",
+          "Thar desert train adventure",
+          "kids travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صحرا سے گزرنے والی ٹرین کہانی",
+          "سفر اور مشکلات کا حل",
+          "sehra se guzarne wali train kahani",
+          "bachon ki adventure stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-135",
+      "category_code": "C-025",
+      "story_number_in_category": 5,
+      "topic": "The Journey to the Floating City",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-135-EN",
+          "dir": "ltr",
+          "title": "Bilal's Visit to Cloud City Nimbo",
+          "story": "Nine-year-old Bilal loved building floating cities out of painted wooden blocks and empty yogurt cups inside his bathtub, dreaming of traveling through the clouds! One peaceful Saturday afternoon, while reading under an old banyan tree, Bilal drifted into a wonderful daydream adventure! Climbing inside a cheerful striped sky-boat pulled by gentle silver birds, Bilal floated smoothly upward above puffy white clouds until he reached Nimbo, the Floating Cloud City! Everything in Nimbo sat lightly atop soft cloud pillows: shiny rainbow gardens, cool mist fountains, and cozy round houses shaped like teapots! Welcoming him warmly, little cloud guide Zuzu showed Bilal how rainwater collected inside glowing flower cups kept every sky tree blooming green. Suddenly, Bilal spotted tiny plastic bottle caps floating near Nimbo's clean fountain! Remembering Earth's lessons immediately, Bilal helped Zuzu gather the stray caps neatly into a recycling basket so the cloud city stayed spotless! When the gentle afternoon breeze woke Bilal up beneath the banyan tree, he smiled widely, grabbed his colored pencils, and sketched Nimbo proudly inside his adventure journal. With creative imagination, every quiet afternoon could spark an exciting journey to new worlds.",
+          "moral": "Creative imagination lets your mind explore endless worlds and inspire good habits.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-135-UR",
+          "dir": "rtl",
+          "title": "ہوا میں تیرتے شہر کا سفر",
+          "story": "نو سالہ بلال کو رنگے ہوئے لکڑی کے ٹکڑوں اور دہی کے خالی پیالوں سے تیرتے شہر بنانا بہت اچھا لگتا تھا، اور وہ بادلوں میں سفر کرنے کا خواب دیکھتا تھا! ایک پُرسکون ہفتے کی دوپہر کو پرانے برگد کے درخت تلے کتاب پڑھتے ہوئے بلال ایک خوبصورت خواب والے سفر میں کھو گیا! سفید پرندوں کے ذریعے کھینچی جانے والی دھاری دار آسمانی کشتی میں بیٹھ کر بلال سفید بادلوں سے اوپر تیرتے ہوئے نمبو نامی تیرتے شہر پہنچ گیا! نمبو میں ہر چیز نرم بادلوں کے تکیوں پر سجی تھی: چمکتے باغ، ٹھنڈے فوارے اور چائے دانی جیسے پیارے گول گھر! ننھے بادل ساتھی زوزو نے مسکرا کر دکھایا کہ پھولوں کے پیالوں میں جمع بارش کا پانی درختوں کو ہرا رکھتا ہے۔ اچانک بلال کو صاف فوارے کے پاس پلاسٹک کے چھوٹے ڈھکن تیرتے نظر آئے! زمین کی اچھی عادتیں یاد کر کے بلال نے زوزو کے ساتھ سارا کچرا ٹوکری میں جمع کر کے شہر کو صاف کر دیا! جب ہلکی ہوا سے بلال کی آنکھ کھلی تو اس نے مسکرا کر اپنی ڈائری میں نمبو کی تصویر بنائی، اور جانا کہ اچھی سوچ ہمیں نئی دنیاؤں کی سیر کراتی ہے۔",
+          "moral": "اچھی سوچ اور تخیل ہمیں نئی دنیاؤں کی سیر کراتے ہیں اور اچھی عادتیں سکھاتے ہیں۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-135-RMU",
+          "dir": "ltr",
+          "title": "Hawa Mein Tairte Shehar Ka Safar",
+          "story": "Nau saala Bilal ko range hue lakri ke tukdon aur dahi ke khali pyalon se tairte shehar banana bohot acha lagta tha, aur woh badalon mein safar karne ka khwab dekhta tha! Ek pur-sukoon hafte ki dopehar ko purane bargad ke darakht tale kitab parhte hue Bilal ek khoobsurat khwab wale safar mein kho gaya! Safed parindon ke zariye kheenchi jaane wali dhari-dar aasmani kashti mein baith kar Bilal safed badalon se upar tairte hue Nimbo naami tairte shehar pohanch gaya! Nimbo mein har cheez narm badalon ke takiyon par saji thi: chamakte bagh, thande faware aur chai-dani jaise pyare gol ghar! Nanhe badal sathi Zuzu ne muskura kar dikhaya ke phoolon ke pyalon mein jama barish ka paani darakhton ko hara rakhta hai. Achanak Bilal ko saaf faware ke paas plastic ke chote dhakkan tairte nazar aaye! Zameen ki achi aadaat yaad kar ke Bilal ne Zuzu ke sath saara kachra tokri mein jama kar ke shehar ko saaf kar diya! Jab halki hawa se Bilal ki aankh khuli toh usne muskura kar apni diary mein Nimbo ki tasweer banayi, aur jaana ke achi soch humein nayi duniyaon ki sair karati hai.",
+          "moral": "Achi soch aur khwab humein nayi duniyaon ki sair karate hain aur achi aadaat sikhate hain.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "journey to floating city story",
+          "cloud city imagination tale",
+          "kids travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہوا میں تیرتے شہر کا سفر کہانی",
+          "تخیل اور دریافت کی کہانی",
+          "hawa mein tairte shehar ka safar kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    }
+  ]
+}

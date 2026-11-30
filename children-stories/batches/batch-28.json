@@ -1,0 +1,268 @@
+{
+  "batch_id": "batch-28",
+  "category_code": "C-026",
+  "story_codes": [
+    "CS-136",
+    "CS-137",
+    "CS-138",
+    "CS-139",
+    "CS-140"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-136",
+      "category_code": "C-026",
+      "story_number_in_category": 1,
+      "topic": "The Boy with the Power of Light",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-136-EN",
+          "dir": "ltr",
+          "title": "Saad's Bright Lantern Hands",
+          "story": "In sunny Green Town lived a cheerful ten-year-old boy named Saad who discovered an amazing gift after touching a fallen shooting star pebble in his garden: whenever Saad clapped softly, his palms glowed warmly like bright silver lanterns! At first, Saad only used his warm glowing hands to read comic books under his blanket past bedtime. One stormy Friday night, strong monsoon wind snapped an old branch near the village bridge, turning every neighborhood street dark during a sudden blackout! Looking outside through the rain, Saad heard elderly Uncle Karim calling worriedly down the dark lane because his medicine bag had dropped near slippery wet steps! Immediately, Saad zipped up his yellow raincoat, stepped outside bravely, and clapped his hands brightly! Soft golden light shone warmly across the wet path, letting Uncle Karim spot his dry medicine bag right away! Next, Saad stayed calmly beside the fallen branch lighting the safe side path until neighbors cleared the street cleanly. Returning home soaking wet yet smiling proudly, Saad realized superpowers shine brightest when used to help others safely. His parents hugged him warmly.",
+          "moral": "True superpowers shine brightest when used kindly to help others.",
+          "word_count": 182
+        },
+        "ur": {
+          "lang_code": "CS-136-UR",
+          "dir": "rtl",
+          "title": "روشنی کی طاقت رکھنے والا بچہ",
+          "story": "ہری بھری بستی میں دس سالہ سعد رہتا تھا جسے باغ میں چمکتا ہوا ننھا ستارہ پتھر چھونے کے بعد ایک انوکھی طاقت مل گئی: جب بھی سعد آہستہ سے تالی بجاتا، اس کی ہتھیلیاں چاندی کی روشن بتیوں کی طرح چمک اٹھتیں! شروع میں سعد یہ روشنی صرف رات کو کمبل کے اندر کہانیاں پڑھنے کے لیے استعمال کرتا تھا۔ ایک طوفانی جمعہ کی رات تیز ہوا سے پل کے پاس پرانی شاخ ٹوٹنے پر پوری بستی کی بجلی چلی گئی اور ہر طرف اندھیرا چھا گیا! بارش میں باہر دیکھتے ہوئے سعد نے بوڑھے کریم چچا کی پریشان آواز سنی، جن کا دوائیوں والا تھیلا اندھیرے میں پھسلن والی سیڑھیوں کے پاس گر گیا تھا! سعد نے فوراً پیلی برساتی پہنی، باہر آیا اور زور سے تالی بجائی! گیلی گلی پر سنہری روشنی پھیل گئی اور کریم چچا کو فوراً اپنا تھیلا مل گیا! پھر سعد اس وقت تک روشنی دکھاتا رہا جب تک پڑوسیوں نے گری ہوئی شاخ ہٹا کر راستہ صاف نہ کر دیا۔ گھر آ کر سعد نے جان لیا کہ اپنی طاقت دوسروں کی مدد میں لگانا ہی اصل کمال ہے، اور امی ابو نے اسے پیار سے گلے لگایا۔",
+          "moral": "اپنی طاقت اور خوبیوں کو دوسروں کی مدد کے لیے استعمال کرنا ہی سچی بہادری ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-136-RMU",
+          "dir": "ltr",
+          "title": "Roshni Ki Taqat Rakhne Wala Bacha",
+          "story": "Hari bhari basti mein das saala Saad rehta tha jise bagh mein chamakta hua nanha sitara pathar chhoone ke baad ek anokhi taqat mil gayi: jab bhi Saad aahista se taali bajata, uski hatheliyan chandi ki roshan battiyon ki tarah chamak uthtin! Shuru mein Saad yeh roshni sirf raat ko kambal ke andar kahaniyan parhne ke liye istemal karta tha. Ek toofani Jummah ki raat tez hawa se pul ke paas purani shaakh tootne par poori basti ki bijli chali gayi aur har taraf andhera chha gaya! Barish mein bahar dekhte hue Saad ne boorhe Kareem Chacha ki pareshan aawaz suni, jinka dawaiyon wala thaila andhere mein phislan wali seedhiyon ke paas gir gaya tha! Saad ne fauran peeli barsati pehni, bahar aaya aur zor se taali bajayi! Geeli gali par sunehri roshni phail gayi aur Kareem Chacha ko fauran apna thaila mil gaya! Phir Saad us waqt tak roshni dikhata raha jab tak padosiyon ne giri hui shaakh hata kar rasta saaf na kar diya. Ghar aa kar Saad ne jaan liya ke apni taqat doosron ki madad mein lagana hi asal kamaal hai, aur Ammi Abbu ne use pyar se gale lagaya.",
+          "moral": "Apni taqat aur khoobiyon ko doosron ki madad ke liye istemal karna hi sachi bahaduri hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "boy with power of light story",
+          "kids superhero moral story",
+          "superhero stories app",
+          "ages 6 to 10  - Urdu / Roman: روشنی کی طاقت رکھنے والا بچہ کہانی",
+          "بچوں کی سپر ہیرو کہانیاں",
+          "roshni ki taqat rakhne wala bacha kahani",
+          "bachon ki superhero stories"
+        ],
+        "ur_rmu": [
+          "روشنی کی طاقت رکھنے والا بچہ کہانی",
+          "بچوں کی سپر ہیرو کہانیاں",
+          "roshni ki taqat rakhne wala bacha kahani",
+          "bachon ki superhero stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-137",
+      "category_code": "C-026",
+      "story_number_in_category": 2,
+      "topic": "The Girl Who Could Talk to Animals",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-137-EN",
+          "dir": "ltr",
+          "title": "Zoya and the Orchard Birds",
+          "story": "Nine-year-old Zoya possessed a wonderful secret gift: whenever birds chirped or stray cats meowed softly, Zoya understood every single word! Every morning, Zoya listened kindly to neighborhood sparrows, placing fresh water bowls outside and rescuing tired hedgehogs from garden nets. One warm Tuesday afternoon, loud shouting echoed from Grandpa's orchard near the river! A flock of twenty hungry green parrots had landed on Grandpa's young guava branches, nibbling half-ripe fruit noisily while Grandpa waved sticks trying to chase them away! Stepping gently beneath the trees, brave Zoya listened closely to the noisy green parrots chattering excitedly. Immediately, Zoya understood why they were upset: construction builders down the road had chopped down two old wild fig trees, leaving the birds with nowhere to eat or rest! Smiling kindly, Zoya spoke softly to the parrot leader in gentle whistles, asking them to wait calmly. Next, Zoya helped Grandpa hang three wide wooden fruit trays near the sunny back fence filled with ripe fallen guavas and wild berries! Happily, the parrots cheered, ate only from the trays, and guarded Grandpa's healthy trees from harmful bugs forever.",
+          "moral": "Listening with love protects animals and builds peace between people and nature.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-137-UR",
+          "dir": "rtl",
+          "title": "جانوروں سے بات کرنے والی بچی",
+          "story": "نو سالہ زویا کے پاس ایک پیارا راز تھا: جب بھی چڑیاں چہچہاتیں یا بلیاں میاؤں کرتیں، تو زویا ان کی ہر بات سمجھ لیتی تھی! ہر صبح زویا محلے کی چڑیوں کی باتیں سنتی، باہر تازہ پانی کے پیالے رکھتی اور جال میں پھنسے چھوٹے جانوروں کو بچاتی۔ منگل کی ایک دوپہر دادا جان کے امرودوں والے باغ سے اونچی آوازیں آنے لگیں! بیس بھوکے ہرے طوطوں کا جھنڈ دادا جان کے چھوٹے امرود کھا رہا تھا جبکہ دادا جان چھڑی ہلا کر انہیں بھگا رہے تھے! زویا نے درختوں کے نیچے جا کر پریشان طوطوں کی باتیں غور سے سنیں۔ زویا فوراً سمجھ گئی کہ سڑک کے کنارے انجیر کے دو پرانے درخت کٹ جانے سے طوطوں کے پاس کھانے اور آرام کی جگہ نہیں رہی تھی! زویا نے مسکرا کر ہلکی سیٹیوں میں طوطوں سے پیار سے بات کی اور تھوڑا انتظار کرنے کو کہا۔ پھر زویا نے دادا جان کے ساتھ مل کر پچھلی دیوار کے پاس لکڑی کے تین بڑے تختے لٹکائے اور گرے ہوئے پکے امرود اور بیر ان پر رکھ دیے! طوطے خوشی سے صرف انہی تختوں سے کھاتے رہے اور باغ کی حفاظت کرنے لگے۔",
+          "moral": "پیار سے جانوروں کی بات سمجھنے اور ان کی حفاظت کرنے سے قدرت اور انسانوں میں امن قائم رہتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-137-RMU",
+          "dir": "ltr",
+          "title": "Janwaron Se Baat Karne Wali Bachi",
+          "story": "Nau saala Zoya ke paas ek pyara raaz tha: jab bhi chidiyan chehchahatin ya billiyan meow kartin, toh Zoya unki har baat samajh leti thi! Har subah Zoya mohalle ki chidiyon ki baatein sunti, bahar taza paani ke pyale rakhti aur jaal mein phanse chote janwaron ko bachati. Mangal ki ek dopehar Dada Jaan ke amroodon wale bagh se oonchi aawazein aane lagin! Bees bhooke hare toton ka jhund Dada Jaan ke chote amrood kha raha tha jabke Dada Jaan chhadi hila kar unhein bhaga rahe the! Zoya ne darakhton ke neeche ja kar pareshan toton ki baatein ghaur se sunin. Zoya fauran samajh gayi ke sarak ke kinare anjeer ke do purane darakht kat jaane se toton ke paas khane aur aaram ki jagah nahi rahi thi! Zoya ne muskura kar halki seetiyon mein toton se pyar se baat ki aur thoda intezar karne ko kaha. Phir Zoya ne Dada Jaan ke sath mil kar pichli deewar ke paas lakri ke teen bade takhte latkaye aur gire hue pake amrood aur ber un par rakh diye! Tote khushi se sirf unhi takhton se khate rahe aur bagh ki hifazat karne lage.",
+          "moral": "Pyar se janwaron ki baat samajhne aur unki hifazat karne se qudrat aur insaanon mein aman qayam rehta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "girl talk to animals story",
+          "animal protection superhero tale",
+          "kids nature app",
+          "ages 6 to 10  - Urdu / Roman: جانوروں سے بات کرنے والی بچی کہانی",
+          "جانوروں سے محبت کی کہانی",
+          "janwaron se baat karne wali bachi kahani",
+          "bachon ki superhero stories"
+        ],
+        "ur_rmu": [
+          "جانوروں سے بات کرنے والی بچی کہانی",
+          "جانوروں سے محبت کی کہانی",
+          "janwaron se baat karne wali bachi kahani",
+          "bachon ki superhero stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-138",
+      "category_code": "C-026",
+      "story_number_in_category": 3,
+      "topic": "Captain Courage and the City of Fear",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-138-EN",
+          "dir": "ltr",
+          "title": "Tariq's Sunny Smile Badge",
+          "story": "In quiet Moon Valley Town, a gloomy rumor spread everywhere: people started whispering that a giant cloud monster lived near the old stone bridge, making kids too scared to walk to school or play in the park! Every afternoon, streets stayed silent behind locked wooden doors. Watching his town turn gloomy, ten-year-old Tariq tied a bright yellow towel gently like a superhero cape and smiled warmly, calling himself \"Captain Courage!\" Knowing fear grows bigger when people hide from facts, brave Tariq walked calmly toward the old stone bridge beside his uncle, carrying binoculars and a brass whistle. Stepping close to the cool bridge arches, Tariq listened closely and smiled broadly! Rising from behind the bridge stones wasn't any scary monster at all—only harmless white steam puffing rhythmically from a cracked natural hot-water spring pipe! Hurrying cheerfully back to town, Tariq invited five worried classmates to walk safely beside him and inspect the harmless white steam together! Seeing the friendly bubbling warm spring safely with their own eyes, every child burst out laughing! Soon, colorful kites and joyful laughter filled Moon Valley Park once again.",
+          "moral": "Courage and checking facts calmly chase away scary rumors and fear.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-138-UR",
+          "dir": "rtl",
+          "title": "کپتان ہمت اور خوف کا شہر",
+          "story": "پُرسکون چاند وادی قصبے میں ہر طرف ایک اداس افواہ پھیل گئی کہ پتھر کے پرانے پل کے پاس بادلوں والا ایک بڑا دیو رہتا ہے! اس ڈر سے بچوں نے اسکول جانا اور باغ میں کھیلنا چھوڑ دیا اور گلیاں سنسان ہو گئیں۔ اپنے شہر کو خوفزدہ دیکھ کر دس سالہ طارق نے کندھوں پر چمکتا پیلا کپڑا باندھا اور مسکرا کر خود کو \"کپتان ہمت\" کہا! طارق جانتا تھا کہ سچ نہ دیکھنے سے ڈر بڑھتا ہے، اس لیے وہ چچا جان کے ساتھ دوربین لے کر پُرسکون انداز میں پرانے پل کی طرف گیا۔ پل کے قریب پہنچ کر طارق نے غور سے دیکھا اور خوشی سے مسکرا دیا! چٹانوں کے پیچھے سے کوئی ڈراؤنا دیو نہیں تھا، بلکہ زمین کے گرم چشمے کی پائپ میں سے سفید بھاپ نکل رہی تھی! طارق خوشی سے قصبے لوٹا اور اپنے پانچ ڈرے ہوئے دوستوں کو ساتھ لے جا کر وہ محفوظ بھاپ دکھائی! بچوں نے دیکھا کہ گرم پانی کے چشمے کی بھاپ بالکل بے ضرر تھی۔ اپنی آنکھوں سے سچ دیکھ کر سب بچے ہنس پڑے، اور قصبے کے باغ میں دوبارہ کھیل کود اور رونق لوٹ آئی۔",
+          "moral": "ہمت اور تحقیق سے سچائی دیکھنے پر جھوٹے خوف اور افواہیں فوراً ختم ہو جاتی ہیں۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-138-RMU",
+          "dir": "ltr",
+          "title": "Kaptan Himmat Aur Khauf Ka Shehar",
+          "story": "Pur-sukoon Chand Wadi qasbe mein har taraf ek udaas afwah phail gayi ke pathar ke purane pul ke paas badalon wala ek bada deo rehta hai! Is dar se bachon ne school jana aur bagh mein khelna chhod diya aur galiyan sunsaan ho gayin. Apne shehar ko khauf-zada dekh kar das saala Tariq ne kandhon par chamakta peela kapra baandha aur muskura kar khud ko \"Kaptan Himmat\" kaha! Tariq jaanta tha ke sach na dekhne se dar badhta hai, isliye woh Chacha Jaan ke sath doorbeen le kar pur-sukoon andaz mein purane pul ki taraf gaya. Pul ke qareeb pohanch kar Tariq ne ghaur se dekha aur khushi se muskura diya! Chattanon ke peeche se koi daraona deo nahi tha, balke zameen ke garam chashme ki pipe mein se safed bhaap nikal rahi thi! Tariq khushi se qasbe lauta aur apne paanch dare hue doston ko sath le ja kar woh mehfooz bhaap dikhayi! Bachon ne dekha ke garam paani ke chashme ki bhaap bilkul be-zarar thi. Apni aankhon se sach dekh kar sab bache hans pade, aur qasbe ke bagh mein dobara khel-kood aur ronaq laut aayi.",
+          "moral": "Himmat aur tehqeeq se sachai dekhne par jhoote khauf aur afwahein fauran khatam ho jaati hain.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "Captain Courage story",
+          "overcoming fear kids superhero",
+          "courage app for kids",
+          "ages 6 to 10  - Urdu / Roman: کپتان ہمت اور خوف کا شہر کہانی",
+          "بہادری اور خود اعتمادی",
+          "captain courage aur dar ka shehar kahani",
+          "bachon ki superhero stories"
+        ],
+        "ur_rmu": [
+          "کپتان ہمت اور خوف کا شہر کہانی",
+          "بہادری اور خود اعتمادی",
+          "captain courage aur dar ka shehar kahani",
+          "bachon ki superhero stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-139",
+      "category_code": "C-026",
+      "story_number_in_category": 4,
+      "topic": "The Invisible Superhero",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-139-EN",
+          "dir": "ltr",
+          "title": "Hira's Quiet Morning Deeds",
+          "story": "Eight-year-old Hira never wore shiny masks or flew across tall rooftops, yet everyone on Rose Lane wondered who their secret \"Invisible Superhero\" was! Every morning before seven o'clock, wonderful little surprises appeared quietly along the street! Whenever old Grandma Bano dropped heavy milk bottles near her porch, someone carried them neatly up to her door before she even bent down! Whenever stray kittens shivered near the bakery gate, someone placed warm clean milk bowls safely in a dry corner! One sunny Thursday, curious neighbor boy Zain woke up extra early and peeked quietly behind his front window curtain to discover who this invisible helper could be! Minutes later, eight-year-old Hira walked softly down the quiet street wearing simple blue sneakers and carrying a small straw broom. Without telling a single soul or waiting for praise, Hira gently swept dry leaves off elderly Aunt Nadia's steps, picked up plastic wrappers around the park bench, and set clean water bowls out for morning sparrows! Smiling brightly, Zain stepped outside clapping warmly, realizing a real superhero needs no magic powers, only quiet daily kindness and a caring heart for every neighbor.",
+          "moral": "Doing good quietly without seeking praise makes anyone a real superhero.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-139-UR",
+          "dir": "rtl",
+          "title": "غائب رہنے والا سپر ہیرو",
+          "story": "آٹھ سالہ حرا نے کبھی چمکتا نقاب نہیں پہنا اور نہ وہ اونچی چھتوں پر اڑتی تھی، مگر گلاب گلی کے سب لوگ حیران رہتے تھے کہ ان کی گلی کا خفیہ \"غائب سپر ہیرو\" کون ہے! ہر صبح سات بجے سے پہلے گلی میں پیارے سرپرائز ملتے! جب بوڑھی بانو اماں کی بھاری دودھ کی بوتلیں برآمدے کے پاس ہوتیں، تو کوئی انہیں دروازے تک رکھ دیتا! جب بلی کے بچے سردی میں کانپتے، تو کوئی محفوظ کونے میں گرم دودھ رکھ جاتا! ایک جمعرات کو پڑوسی بچہ زین صبح سویرے جاگا اور کھڑکی کے پردے سے چپکے سے دیکھنے لگا کہ یہ خفیہ مددگار کون ہے! کچھ ہی دیر میں آٹھ سالہ حرا نیلے جوتے پہنے اور چھوٹا جھاڑو لیے خاموشی سے گلی میں آئی۔ کسی کو بتائے یا تعریف کا انتظار کیے بغیر حرا نے نادیہ خالہ کی سیڑھیوں سے سوکھے پتے صاف کیے، پلاسٹک کا کچرا اٹھایا اور چڑیوں کے لیے تازہ پانی رکھا! زین نے مسکرا کر باہر آ کر تالیاں بجائیں اور جان لیا کہ اصلی سپر ہیرو بننے کے لیے جادو نہیں بلکہ روزانہ کی چھوٹی چھوٹی نیکیاں اور اچھا دل کافی ہوتا ہے۔",
+          "moral": "تعریف کی لالچ کے بغیر خاموشی سے نیکی کرنے والا انسان ہی اصلی سپر ہیرو ہوتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-139-RMU",
+          "dir": "ltr",
+          "title": "Ghayab Rehne Wala Superhero",
+          "story": "Aath saala Hira ne kabhi chamakta naqab nahi pehna aur na woh oonchi chhaton par udti thi, magar Gulab Gali ke sab log hairan rehte the ke unki gali ka khufiya \"Ghayab Superhero\" kaun hai! Har subah saat baje se pehle gali mein pyare surprise milte! Jab boorhi Bano Amma ki bhaari doodh ki botlein baramde ke paas hotin, toh koi unhein darwaze tak rakh deta! Jab billi ke bache sardi mein kaampte, toh koi mehfooz kone mein garam doodh rakh jata! Ek Jumerat ko padosi bacha Zain subah sawere jaaga aur khidki ke parde se chupke se dekhne laga ke yeh khufiya madadgar kaun hai! Kuch hi der mein aath saala Hira neele joote pehne aur chota jhaadoo liye khamoshi se gali mein aayi. Kisi ko bataye ya tareef ka intezar kiye baghair Hira ne Nadia Khala ki seedhiyon se sookhe patte saaf kiye, plastic ka kachra uthaya aur chidiyon ke liye taza paani rakha! Zain ne muskura kar bahar aa kar taliyan bajayin aur jaan liya ke asli superhero banne ke liye jadoo nahi balke rozana ki choti choti nekiyan aur acha dil kaafi hota hai.",
+          "moral": "Tareef ki laalach ke baghair khamoshi se neki karne wala insaan hi asli superhero hota hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "invisible superhero kindness story",
+          "silent good deeds kids tale",
+          "moral stories app",
+          "ages 6 to 10  - Urdu / Roman: غائب ہونے والا سپر ہیرو کہانی",
+          "خاموشی سے نیکی کی کہانی",
+          "ghayab hone wala superhero kahani",
+          "bachon ki asaan kahaniyan"
+        ],
+        "ur_rmu": [
+          "غائب ہونے والا سپر ہیرو کہانی",
+          "خاموشی سے نیکی کی کہانی",
+          "ghayab hone wala superhero kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-140",
+      "category_code": "C-026",
+      "story_number_in_category": 5,
+      "topic": "The Superhero Who Lost His Powers",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-140-EN",
+          "dir": "ltr",
+          "title": "Star Boy's Real Strength",
+          "story": "Ten-year-old Bilal wore a shiny silver star bracelet that let him leap high over garden fences like a kangaroo, earning him the nickname \"Star Boy\" among his friends! Whenever a ball rolled onto a roof or a kite caught on a low pole, Bilal leaped effortlessly and saved the day. One rainy Wednesday morning, however, his silver bracelet clicked softly and ran completely out of star glow! Suddenly, Bilal could jump no higher than any ordinary ten-year-old boy! Feeling worried and small, Bilal walked slowly to school hiding his dull bracelet inside his pocket. During afternoon recess, little six-year-old Yasir accidentally dropped his library book straight down inside a narrow, deep rain grate beside the courtyard gate! Without super-jumps, Bilal paused thinking he couldn't help anymore! Yet looking calmly at the narrow iron bars, Bilal realized super-jumping wouldn't fit through tiny bars anyway! Instead, smart Bilal grabbed a wooden ruler, wrapped double-sided sticky tape neatly onto the tip, and patiently fished the dry book right up! Cheering loudly, Yasir thanked Bilal warmly. Smiling brightly, Bilal realized real courage and clever kindness never come from magic bracelets alone.",
+          "moral": "True courage comes from your clever mind and kind heart, not superpowers.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-140-UR",
+          "dir": "rtl",
+          "title": "اپنی طاقتیں کھونے والا سپر ہیرو",
+          "story": "دس سالہ بلال کے پاس چمکتے چاندی کے ستارے والا کڑا تھا جس کی مدد سے وہ باغ کی دیواروں کے اوپر سے اونچی چھلانگ لگا سکتا تھا، اس لیے دوست اسے \"اسٹار بوائے\" کہتے تھے! جب بھی کسی کی گیند چھت پر جاتی، بلال فوراً چھلانگ لگا کر لے آتا۔ مگر بدھ کی صبح اس کے کڑے کی روشنی ختم ہو گئی! اچانک بلال عام بچوں سے زیادہ اونچا نہیں کود سکتا تھا! بلال اداس ہو کر اپنا کڑا جیب میں چھپائے اسکول گیا۔ تفریح کے وقت چھ سالہ یاسر کی کتاب غلطی سے دروازے کے پاس گہری لوہے کی جالی والی نالی کے اندر گر گئی! طاقت کے بغیر بلال نے سوچا کہ اب وہ مدد نہیں کر سکے گا! مگر جالی کی تنگ سلاخوں کو دیکھ کر اسے احساس ہوا کہ اونچی چھلانگ ویسے بھی تنگ جگہ میں کام نہ آتی! ہوشیار بلال نے لکڑی کا لمبا پیمانہ لیا، اس کے سرے پر چپکنے والی ٹیپ لگائی اور صبر سے کتاب اوپر کھینچ لی! یاسر نے خوشی سے شکریہ ادا کیا، اور بلال جان گیا کہ اصل ہمت جادوئی کڑے میں نہیں بلکہ ذہن اور اچھے دل میں ہوتی ہے۔",
+          "moral": "اصل ہمت اور بہادری کسی جادوئی طاقت سے نہیں بلکہ اچھے دل اور سمجھداری سے آتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-140-RMU",
+          "dir": "ltr",
+          "title": "Apni Taqatein Khone Wala Superhero",
+          "story": "Das saala Bilal ke paas chamakte chandi ke sitare wala kada tha jiski madad se woh bagh ki deewaron ke upar se oonchi chhalang laga sakta tha, isliye dost use \"Star Boy\" kehte the! Jab bhi kisi ki gend chhat par jaati, Bilal fauran chhalang laga kar le aata. Magar Budh ki subah uske kade ki roshni khatam ho gayi! Achanak Bilal aam bachon se zyada ooncha nahi kood sakta tha! Bilal udaas ho kar apna kada jeb mein chhupaye school gaya. Tafreeh ke waqt chhe saala Yasir ki kitab ghalti se darwaze ke paas gehri lohe ki jaali wali naali ke andar gir gayi! Taqat ke baghair Bilal ne socha ke ab woh madad nahi kar sake ga! Magar jaali ki tang salakhon ko dekh kar use ehsaas hua ke oonchi chhalang waise bhi tang jagah mein kaam na aati! Hoshyar Bilal ne lakri ka lamba paimana liya, uske sire par chipakne wali tape lagayi aur sabar se kitab upar kheench li! Yasir ne khushi se shukriya ada kiya, aur Bilal jaan gaya ke asal himmat jadui kade mein nahi balke zehan aur ache dil mein hoti hai.",
+          "moral": "Asal himmat aur bahaduri kisi jadui taqat se nahi balke ache dil aur samajhdari se aati hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "superhero lost powers story",
+          "true courage kids tale",
+          "superhero app for kids",
+          "ages 6 to 10  - Urdu / Roman: طاقتیں کھونے والا سپر ہیرو کہانی",
+          "ہمت اور سمجھداری",
+          "apni taqatein khone wala superhero kahani",
+          "bachon ki superhero stories"
+        ],
+        "ur_rmu": [
+          "طاقتیں کھونے والا سپر ہیرو کہانی",
+          "ہمت اور سمجھداری",
+          "apni taqatein khone wala superhero kahani",
+          "bachon ki superhero stories"
+        ]
+      }
+    }
+  ]
+}

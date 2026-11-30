@@ -1,0 +1,271 @@
+{
+  "batch_id": "batch-33",
+  "category_code": [
+    "C-029",
+    "C-030"
+  ],
+  "story_codes": [
+    "CS-161",
+    "CS-162",
+    "CS-163",
+    "CS-164",
+    "CS-165"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-161",
+      "category_code": "C-029",
+      "story_number_in_category": 5,
+      "topic": "The Hamster's Great Escape",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-161-EN",
+          "dir": "ltr",
+          "title": "Biscuit's Sunflower Seed Trail",
+          "story": "Chubby golden hamster Biscuit lived inside a cozy wire house in nine-year-old Daniyal's quiet study room. Every morning, Daniyal filled Biscuit's bowl with crisp oats and fresh cucumber slices. One windy Tuesday afternoon, Daniyal accidentally left the tiny side latch unhooked after cleaning Biscuit's wheel! Pushing the little metal door open gently, curious Biscuit climbed down a folded blanket onto the wooden floor to explore the big room! Within minutes, Biscuit squeezed behind the heavy bookshelf and got completely lost in a dusty corner behind old puzzle boxes! Returning from school, Daniyal gasped seeing the empty wire door standing wide open! Calling his calm elder sister, Hira, they searched quietly without stomping loudly or scaring tiny Biscuit deeper under the furniture. Suddenly, smart Hira spotted a clever clue: two chewed sunflower seed shells sitting near the bookshelf edge! Gently placing a small cardboard shoe-box ramp lined with fresh apple slices right beside the dark bookshelf gap, both kids sat silently reading books nearby. Twenty quiet minutes later, sniffing the sweet crisp apples, tiny Biscuit walked calmly right up the ramp into safety! Smiling warmly, Daniyal secured the latch tightly.",
+          "moral": "Stay calm during problems and think patiently to find safe solutions.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-161-UR",
+          "dir": "rtl",
+          "title": "بسکٹ کا بڑا فرار",
+          "story": "گول مٹول سنہرا ہیمسٹر بسکٹ نو سالہ دانیال کے پُرسکون پڑھائی والے کمرے میں ایک آرام دہ جالی دار گھر میں رہتا تھا۔ ہر صبح دانیال بسکٹ کے پیالے میں تازہ کھیرے اور جو کے دانے ڈالتا۔ منگل کی ایک دوپہر صفائی کرنے کے بعد دانیال غلطی سے چھوٹی کنڈی بند کرنا بھول گیا! متجسس بسکٹ نے ہلکا سا دروازہ کھولا اور تہہ کیے ہوئے کمبل سے اتر کر بڑا کمرہ دیکھنے نکل پڑا! چند ہی منٹوں میں وہ بھاری کتابوں والی الماری کے پیچھے پرانے ڈبوں میں جا کر راستہ بھول گیا! اسکول سے آ کر کھلا دروازہ دیکھتے ہی دانیال گھبرا گیا! اس نے اپنی سمجھدار بڑی بہن حرا کو بلایا، اور دونوں نے شور مچائے بغیر خاموشی سے تلاش شروع کی تاکہ بسکٹ مزید نہ ڈر جائے۔ اچانک حرا نے الماری کے کونے پر سورج مکھی کے دو چبائے ہوئے بیج دیکھ لیے! دونوں نے الماری کے کنارے پر سیب کے تازہ ٹکڑوں والا گتے کا چھوٹا ڈبہ رکھا اور چپ چاپ بیٹھ گئے۔ بیس منٹ بعد سیب کی خوشبو سونگھ کر بسکٹ آرام سے باہر آ گیا اور دانیال نے کنڈی مضبوطی سے بند کر دی۔",
+          "moral": "مشکل وقت میں شور مچانے کے بجائے صبر اور عقلمندی سے سوچنے پر مسئلہ آسانی سے حل ہو جاتا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-161-RMU",
+          "dir": "ltr",
+          "title": "Biscuit Ka Bada Faraar",
+          "story": "Gol matol sunehra hamster Biscuit nau saala Daniyal ke pur-sukoon parhai wale kamre mein ek aaram-deh jaali-dar ghar mein rehta tha. Har subah Daniyal Biscuit ke pyale mein taza kheere aur jao ke daane daalta. Mangal ki ek dopehar safai karne ke baad Daniyal ghalti se choti kundi band karna bhool gaya! Mutajassis Biscuit ne halka sa darwaza khola aur teh kiye hue kambal se utar kar bada kamra dekhne nikal pada! Chand hi minaton mein woh bhaari kitabon wali almari ke peeche purane dabbon mein ja kar rasta bhool gaya! School se aa kar khula darwaza dekhte hi Daniyal ghabra gaya! Usne apni samajhdar badi behan Hira ko bulaya, aur dono ne shor machaye baghair khamoshi se talash shuru ki taake Biscuit mazeed na dar jaye. Achanak Hira ne almari ke kone par sooraj-mukhi ke do chabaye hue beej dekh liye! Dono ne almari ke kinare par seb ke taza tukdon wala gatte ka chota dabba rakha aur chup chaap baith gaye. Bees minute baad seb ki khushboo soongh kar Biscuit aaram se bahar aa gaya aur Daniyal ne kundi mazbooti se band kar di.",
+          "moral": "Mushkil waqt mein shor machane ke bajaye sabar aur aqalmandi se sochne par masla aasani se hal ho jata hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "hamster great escape story",
+          "calm problem solving kids tale",
+          "pet stories app",
+          "ages 6 to 10  - Urdu / Roman: ہیمسٹر کا بڑا فرار کہانی",
+          "ہمت اور حل کی کہانی",
+          "hamster ka bada faraar kahani",
+          "bachon ki pet stories"
+        ],
+        "ur_rmu": [
+          "ہیمسٹر کا بڑا فرار کہانی",
+          "ہمت اور حل کی کہانی",
+          "hamster ka bada faraar kahani",
+          "bachon ki pet stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-162",
+      "category_code": "C-029",
+      "story_number_in_category": 6,
+      "topic": "The Cat Who Hated Rain",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-162-EN",
+          "dir": "ltr",
+          "title": "Lulu's Sunny Porch Discovery",
+          "story": "Fluffy white Persian cat Lulu loved dry sunlit carpets, warm wool pillows, and chasing dust sparkles inside seven-year-old Sara's house. More than anything, picky Lulu hated monsoon rain! Whenever dark clouds rolled across the sky and raindrops tapped against the garden glass, grumpy Lulu pulled her ears flat, hid under the sofa, and refused to peek outside! On a cool July afternoon, steady gentle rain began falling outside, washing the green mango tree leaves sparkling clean. Sitting quietly beside the glass porch door, Sara tied a cheerful little paper boat, while Lulu peeked suspiciously from behind the curtain. Suddenly, one tiny green tree frog hopped safely under the dry porch roof, shaking shiny drops off its nose! Curious, Lulu stepped slowly onto the dry porch rug just to watch. Looking closely at the sparkling rainwater puddles, Lulu noticed happy birds splashing playfully, fresh cool wind smelling like sweet wet earth, and shiny rainbow reflections dancing on wet stones! Even better, Sara placed a cozy towel beside the glass door so Lulu could watch raindrops safely without getting soaked! Purring softly, Lulu finally enjoyed peaceful rainy afternoons.",
+          "moral": "Accepting gentle changes helps us discover hidden joy in unexpected things.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-162-UR",
+          "dir": "rtl",
+          "title": "بارش سے ڈرنے والی بلی",
+          "story": "نرم سفید بالوں والی بلی لولو کو سات سالہ سارہ کے گھر کے خشک دھوپ والے قالین اور گرم تکیے بہت پسند تھے۔ سب سے زیادہ لولو کو برسات کی بارش سے چڑ تھی! جب بھی آسمان پر کالے بادل آتے اور کھڑکی کے شیشے پر بوندیں گرتیں، تو ناراض لولو صوفے کے نیچے چھپ جاتی اور باہر دیکھنے سے بھی انکار کر دیتی! جولائی کی ایک ٹھنڈی دوپہر کو ہلکی بارش شروع ہوئی جس سے آم کے درخت کے پتے دھل کر چمکنے لگے۔ شیشے والے دروازے کے پاس بیٹھی سارہ کاغذ کی کشتی بنا رہی تھی، جبکہ لولو پردے کے پیچھے سے جھانک رہی تھی۔ اچانک ایک ننھا ہرا مینڈک خشک برآمدے کی چھت کے نیچے آ بیٹھا! تجسس سے لولو آہستہ آہستہ خشک قالین پر آ کر باہر دیکھنے لگی۔ اس نے دیکھا کہ بارش کے بعد پرندے خوشی سے چہچہا رہے ہیں، گیلی مٹی کی میٹھی خوشبو آ رہی ہے اور گیلے پتھروں پر رنگین روشنی چمک رہی ہے! سارہ نے دروازے کے پاس نرم تولیہ بچھا دیا، اور لولو آرام سے بیٹھ کر بارش کا مزہ لینے لگی۔",
+          "moral": "تبدیلی کو خوش دلی سے قبول کرنے پر ہمیں نئی چیزوں میں بھی خوبصورتی نظر آنے لگتی ہے۔",
+          "word_count": 183
+        },
+        "rmu": {
+          "lang_code": "CS-162-RMU",
+          "dir": "ltr",
+          "title": "Barish Se Darne Wali Billi",
+          "story": "Narm safed baalon wali billi Lulu ko saat saala Sara ke ghar ke khushk dhoop wale qaleen aur garam takiye bohot pasand the. Sab se zyada Lulu ko barsat ki barish se chid thi! Jab bhi aasman par kaale badal aate aur khidki ke sheeshe par boondein girtin, toh naraz Lulu sofe ke neeche chhup jaati aur bahar dekhne se bhi inkaar kar deti! July ki ek thandi dopehar ko halki barish shuru hui jisse aam ke darakht ke patte dhul kar chamakne lage. Sheeshe wale darwaze ke paas baithi Sara kaghaz ki kashti bana rahi thi, jabke Lulu parde ke peeche se jhaank rahi thi. Achanak ek nanha hara mendak khushk baramde ki chhat ke neeche aa baitha! Tajassus se Lulu aahista aahista khushk qaleen par aa kar bahar dekhne lagi. Usne dekha ke barish ke baad parinde khushi se chehchaha rahe hain, geeli mitti ki meethi khushboo aa rahi hai aur geele patharon par rangeen roshni chamak rahi hai! Sara ne darwaze ke paas narm tauliya bichha diya, aur Lulu aaram se baith kar barish ka maza lene lagi.",
+          "moral": "Tabdeeli ko khush-dili se qabool karne par humein nayi cheezon mein bhi khoobsurti nazar aane lagti hai.",
+          "word_count": 181
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cat who hated rain story",
+          "accepting change kids tale",
+          "cat stories app",
+          "ages 6 to 10  - Urdu / Roman: بارش سے نفرت کرنے والی بلی کہانی",
+          "تبدیلی کو قبول کرنے کی کہانی",
+          "barish se nafrat karne wali billi kahani",
+          "bachon ki cat stories"
+        ],
+        "ur_rmu": [
+          "بارش سے نفرت کرنے والی بلی کہانی",
+          "تبدیلی کو قبول کرنے کی کہانی",
+          "barish se nafrat karne wali billi kahani",
+          "bachon ki cat stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-163",
+      "category_code": "C-029",
+      "story_number_in_category": 7,
+      "topic": "The Pet Parade Surprise",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-163-EN",
+          "dir": "ltr",
+          "title": "The Five-Friend Garden March",
+          "story": "Every spring, Green Meadow School hosted a joyful Neighborhood Pet Parade along the sunny park path! Ten-year-old Bilal hoped his lively brown rabbit Pip would win the Bright Ribbon Prize, yet clumsy Pip kept hopping sideways off the practice line! Meanwhile, classmate Zain's sleepy turtle Toto walked far too slowly to keep pace, and Hira's shy kitten Lulu hid inside her basket whenever big dogs barked nearby! Watching their pets struggle separately two days before the parade, smart Bilal smiled warmly and thought of a cheerful team plan! Instead of competing alone, Bilal, Zain, Hira, and Sara teamed up with Grandpa's wooden toy wagon! Painting the low wagon bright green and decorating its sides with yellow paper flowers, they lined soft cushions neatly inside! On parade Saturday morning, strong brown puppy Shera pulled the gentle wagon smoothly down the path while happy Pip waved from the front, calm Toto wore a tiny paper hat on top, and cozy Lulu purred safely beside them! Laughing loudly, the entire cheering park crowd awarded their friendly team the happiest prize: Best Friendship Parade!",
+          "moral": "Teamwork turns individual weaknesses into shared celebration and success.",
+          "word_count": 180
+        },
+        "ur": {
+          "lang_code": "CS-163-UR",
+          "dir": "rtl",
+          "title": "جانوروں کی پریڈ کا سرپرائز",
+          "story": "ہر بہار میں گرین میڈو اسکول کے دھوپ والے باغ میں محلے کے پالتو جانوروں کی خوشگوار پریڈ ہوتی تھی! دس سالہ بلال کو امید تھی کہ اس کا تیز بھورا خرگوش پپ چمکدار ربن والا انعام جیتے گا، مگر شرارتی پپ بار بار قطار سے باہر کود جاتا! ادھر زین کا سست کچھوا ٹوٹو بہت آہستہ چلتا تھا، اور حرا کی شرمیلی بلی لولو کتوں کی آواز سن کر ٹوکری میں چھپ جاتی! مقابلے سے دو دن پہلے سب جانوروں کو الگ الگ پریشان دیکھ کر ہوشیار بلال کو ایک شاندار خیال آیا! اکیلے جیتنے کی کوشش کے بجائے بلال، زین، حرا اور سارہ نے دادا جان کی لکڑی کی چھوٹی گاڑی لے کر مل کر کام کیا! انہوں نے گاڑی پر ہرا رنگ کر کے پیلے پھول لگائے اور اندر نرم تکیے بچھائے! ہفتے کی صبح مضبوط کتا شیرا آرام سے گاڑی کھینچتا چلا جبکہ آگے بیٹھا پپ ہاتھ ہلاتا، ٹوٹو کاغذ کی ٹوپی پہن کر مسکراتا اور لولو آرام سے بیٹھی رہی! پورے باغ میں موجود سب لوگوں نے ہنس کر تالیاں بجائیں اور ان کی پیاری ٹیم کو سب سے بہترین دوستی کی پریڈ کا خاص انعام دیا۔",
+          "moral": "مل جل کر کام کرنے سے ہر ایک کی کمزوری طاقت میں بدل جاتی ہے اور سب جیت جاتے ہیں۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-163-RMU",
+          "dir": "ltr",
+          "title": "Janwaron Ki Parade Ka Surprise",
+          "story": "Har bahar mein Green Meadow School ke dhoop wale bagh mein mohalle ke paaltu janwaron ki khushgawar parade hoti thi! Das saala Bilal ko umeed thi ke uska tez bhoora khargosh Pip chamakdar ribbon wala inaam jeete ga, magar shararti Pip baar baar qatar se bahar kood jata! Idhar Zain ka sust kachhua Toto bohot aahista chalta tha, aur Hira ki sharmeeli billi Lulu kutton ki aawaz sun kar tokri mein chhup jaati! Muqable se do din pehle sab janwaron ko alag alag pareshan dekh kar hoshyar Bilal ko ek shandar khayal aaya! Akele jeetne ki koshish ke bajaye Bilal, Zain, Hira aur Sara ne Dada Jaan ki lakri ki choti gari le kar mil kar kaam kiya! Unhon ne gari par hara rang kar ke peele phool lagaye aur andar narm takiye bichhaye! Hafte ki subah mazboot kutta Shera aaram se gari kheenchta chala jabke aage baitha Pip haath hilata, Toto kaghaz ki topi pehan kar muskurata aur Lulu aaram se baithi rahi! Poore bagh mein maujood sab logon ne hans kar taliyan bajayin aur unki pyari team ko sab se behtareen dosti ki parade ka khaas inaam diya.",
+          "moral": "Mil jul kar kaam karne se har ek ki kamzori taqat mein badal jaati hai aur sab jeet jaate hain.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "pet parade surprise story",
+          "teamwork pets kids tale",
+          "pet stories app",
+          "ages 6 to 10  - Urdu / Roman: جانوروں کی پریڈ کا سرپرائز کہانی",
+          "دوستی اور مل کر کام کرنا",
+          "janwaron ki parade ka surprise kahani",
+          "bachon ki pet stories"
+        ],
+        "ur_rmu": [
+          "جانوروں کی پریڈ کا سرپرائز کہانی",
+          "دوستی اور مل کر کام کرنا",
+          "janwaron ki parade ka surprise kahani",
+          "bachon ki pet stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-164",
+      "category_code": "C-030",
+      "story_number_in_category": 1,
+      "topic": "The Kingdom Beneath the Blue Sea",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-164-EN",
+          "dir": "ltr",
+          "title": "Peace in Pearl Valley",
+          "story": "Deep beneath the calm blue waves lay Pearl Valley, a glowing underwater kingdom built from smooth white coral arches and swaying emerald sea-grass gardens. Wise old seahorse King Marjan ruled kindly, reminding everyone that fish, crabs, and sea turtles stay safest when they work together. One stormy week, swirling dark currents pushed a huge sunken log straight across the main tunnel connecting the bright Fish Market to the Baby Turtle School! Immediately, grumpy red crabs blamed noisy yellow fish for bumping the log, while fast blue dolphins argued back loudly! Watching the noisy quarrel grow worse, brave young sea-otter Nila and little octopus Piku stepped gently onto a flat white stone and rang a shiny shell bell! \"Arguing won't move one heavy log!\" Nila smiled calmly. \"Wait—what if we combine every special ocean skill?\" Listening quietly, everyone nodded! Clever Piku wrapped eight strong arms tightly around the front, twenty steady crabs pushed neatly from underneath, and playful dolphins swam cleanly alongside to guide the log clear of coral gardens! Within minutes, the tunnel opened wide, restoring peace and cheerful teamwork across the blue sea.",
+          "moral": "Peace and unity solve heavy problems that arguments never fix.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-164-UR",
+          "dir": "rtl",
+          "title": "نیلے سمندر کے نیچے کی سلطنت",
+          "story": "پُرسکون نیلی لہروں کے نیچے موتیوں والی وادی کی خوبصورت سمندری سلطنت آباد تھی، جو سفید مونگوں اور جھومتے ہرے سمندری باغات سے بنی تھی۔ عقلمند بادشاہ مرجان سب کو یاد دلاتا کہ مچھلیاں، کیکڑے اور کچھوے مل جل کر رہنے میں ہی محفوظ رہتے ہیں۔ ایک طوفانی ہفتے تیز لہروں نے ایک بھاری ڈوبا ہوا تنا مچھلی بازار اور ننھے کچھوؤں کے اسکول کو ملانے والی مرکزی سرنگ کے آگے دھکیل دیا! فوراً لال کیکڑے پیلی مچھلیوں پر الزام لگانے لگے اور ڈولفن مچھلیاں بحث کرنے لگیں! جھگڑا بڑھتا دیکھ کر بہادر سمندری بلی نیلا اور ننھے آکٹوپس پیکو نے چپٹی چٹان پر کھڑے ہو کر سیپی کی گھنٹی بجائی! نیلا نے نرمی سے کہا، \"بحث کرنے سے بھاری تنا نہیں ہٹے گا! اگر ہم سب اپنی الگ طاقت ملا لیں تو؟\" سب مان گئے! پیکو نے اپنے آٹھ مضبوط بازوؤں سے سامنے سے پکڑا، بیس کیکڑوں نے نیچے سے دھکا لگایا اور تیز ڈولفن مچھلیوں نے مونگوں کے باغات سے بچا کر راستہ دکھایا! چند ہی منٹوں میں بند سرنگ بالکل صاف کھل گئی، اور پورے نیلے سمندر میں دوبارہ امن، خوشی اور دوستی لوٹ آئی۔ سب مچھلیاں اور کچھوے خوشی سے اسکول لوٹ گئے۔",
+          "moral": "لڑائی جھگڑے کے بجائے امن اور اتحاد سے ہر بھاری مشکل آسان ہو جاتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-164-RMU",
+          "dir": "ltr",
+          "title": "Neele Samandar Ke Neeche Ki Saltanat",
+          "story": "Pur-sukoon neeli lehron ke neeche motiyon wali wadi ki khoobsurat samandari saltanat aabad thi, jo safed moongon aur jhoomte hare samandari baghaat se bani thi. Aqalmand Badshah Marjan sab ko yaad dilata ke machliyan, kekre aur kachhue mil jul kar rehne mein hi mehfooz rehte hain. Ek toofani hafte tez lehron ne ek bhaari dooba hua tana machli bazaar aur nanhe kachhuon ke school ko milane wali markazi surang ke aage dhakel diya! Fauran laal kekre peeli machliyon par ilzam lagane lage aur dolphin machliyan behas karne lagin! Jhagda badhta dekh kar bahadur samandari billi Nila aur nanhe octopus Piku ne chapti chattan par khade ho kar seepi ki ghanti bajayi! Nila ne narmi se kaha, \"Behas karne se bhaari tana nahi hate ga! Agar hum sab apni alag taqat mila lein toh?\" Sab maan gaye! Piku ne apne aath mazboot bazuon se saamne se pakda, bees kekron ne neeche se dhakka lagaya aur tez dolphin machliyon ne moongon ke baghaat se bacha kar rasta dikhaya! Chand hi minaton mein band surang bilkul saaf khul gayi, aur poore neele samandar mein dobara aman, khushi aur dosti laut aayi. Sab machliyan aur kachhue khushi se school laut gaye.",
+          "moral": "Ladaai jhagde ke bajaye aman aur ittehad se har bhaari mushkil aasan ho jaati hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "kingdom beneath blue sea story",
+          "underwater peace and unity tale",
+          "ocean kingdom app",
+          "ages 6 to 10  - Urdu / Roman: نیلے سمندر کے نیچے کی سلطنت کہانی",
+          "امن اور اتحاد کی کہانی",
+          "neele samandar ke neeche ki saltanat kahani",
+          "bachon ki sea stories"
+        ],
+        "ur_rmu": [
+          "نیلے سمندر کے نیچے کی سلطنت کہانی",
+          "امن اور اتحاد کی کہانی",
+          "neele samandar ke neeche ki saltanat kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-165",
+      "category_code": "C-030",
+      "story_number_in_category": 2,
+      "topic": "The Princess of the Coral Palace",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-165-EN",
+          "dir": "ltr",
+          "title": "Tara and the Glowing Lantern Kelp",
+          "story": "In the sparkling Coral Palace, ten-year-old Princess Tara loved swimming smoothly past colorful sea fans and playing gentle races with friendly sea-ponies. Usually, Tara preferred carefree games while her elder advisors watched over the palace gates and glowing kelp garden lamps. One misty evening, however, all the palace advisors sailed away peacefully to attend the Deep Sea Council, leaving brave Princess Tara in charge of keeping the glowing kelp harbor lamps lit safely overnight! Around twilight, an unexpected cold ocean current swept past the outer reef and blew out the four tall glowing lanterns guarding the dark sea gate! Inside the harbor, lost baby sea-turtles swimming home from school could not spot the safe entrance through murky water! Feeling nervous at first, responsible Tara remembered her duty right away. Grabbing a small bright pearl-torch and calling two brave young dolphins, Faris and Zoya, Tara swam swiftly out to the dark gate! Together, they relit all four tall lanterns one by one and held the bright light steady above the gate. Guided bravely by Tara's bright light and calm signals, every tiny sea-turtle swam safely inside before bedtime, and King Marjan praised Tara's brave responsibility warmly.",
+          "moral": "True leadership means bravely stepping up when others depend on you.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-165-UR",
+          "dir": "rtl",
+          "title": "مونگوں کے محل کی شہزادی",
+          "story": "چمکتے مونگوں کے محل میں دس سالہ شہزادی تارا کو رنگین سمندری پودوں کے پاس تیرنا اور ننھی سمندری مچھلیوں کے ساتھ دوڑ لگانا بہت اچھا لگتا تھا۔ عام طور پر تارا بے فکر ہو کر کھیلتی جبکہ بڑے مشیر محل کے دروازوں اور روشن سمندری بتیوں کا خیال رکھتے۔ ایک دھندلی شام تمام مشیر گہرے سمندر کی مجلس میں گئے اور محل کی حفاظتی روشنیاں جلائے رکھنے کی ذمہ داری شہزادی تارا کو سونپ گئے! شام کے وقت سمندر کی ایک ٹھنڈی تیز لہر آئی اور اندھیرے دروازے کے باہر لگی چاروں روشن لالٹینیں بجھ گئیں! گدلے پانی میں اسکول سے گھر آنے والے ننھے سمندری کچھوؤں کو محفوظ راستہ نظر آنا بند ہو گیا! پہلے تو تارا گھبرائی، مگر ذمہ دار تارا نے فوراً اپنا فرض یاد کیا۔ موتی والی روشن مشعل لے کر تارا دو بہادر ڈولفن دوستوں فارس اور زویا کے ساتھ اندھیرے دروازے تک گئی، جہاں سب نے مل کر چاروں بجھی ہوئی لالٹینیں دوبارہ روشن کر دیں اور روشنی دکھا کر تمام ننھے کچھوؤں کو حفاظت سے گھر پہنچایا! واپس آنے پر بادشاہ مرجان نے شہزادی تارا کی سمجھداری، ذمہ داری اور بہادری پر پیار سے شاباش دی۔",
+          "moral": "سچی ذمہ داری کا مطلب ہے کہ جب دوسرے آپ پر بھروسہ کریں تو بہادری سے اپنا فرض نبھائیں۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-165-RMU",
+          "dir": "ltr",
+          "title": "Moongon Ke Mahal Ki Shehzadi",
+          "story": "Chamakte moongon ke mahal mein das saala Shehzadi Tara ko rangeen samandari paudon ke paas tairna aur nanhi samandari machliyon ke sath daud lagana bohot acha lagta tha. Aam taur par Tara be-fikr ho kar khelti jabke bade musheer mahal ke darwazon aur roshan samandari battiyon ka khayal rakhte. Ek dhundli shaam tamaam musheer gehre samandar ki majlis mein gaye aur mahal ki hifazati roshniyan jalaye rakhne ki zimmedari Shehzadi Tara ko saunp gaye! Shaam ke waqt samandar ki ek thandi tez lehar aayi aur andhere darwaze ke bahar lagi chaaron roshan laltenein bujh gayin! Gadle paani mein school se ghar aane wale nanhe samandari kachhuon ko mehfooz rasta nazar aana band ho gaya! Pehle toh Tara ghabrayi, magar zimmedar Tara ne fauran apna farz yaad kiya. Moti wali roshan mashal le kar Tara do bahadur dolphin doston Faris aur Zoya ke sath andhere darwaze tak gayi, jahan sab ne mil kar chaaron bujhi hui laltenein dobara roshan kar dein aur roshni dikha kar tamaam nanhe kachhuon ko hifazat se ghar pohanchaya! Wapas aane par Badshah Marjan ne Shehzadi Tara ki samajhdari, zimmedari aur bahaduri par pyar se shabash di.",
+          "moral": "Sachi zimmedari ka matlab hai ke jab doosre aap par bharosa karein toh bahaduri se apna farz nibhayein.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "princess of coral palace story",
+          "brave leadership kids tale",
+          "underwater kingdom app",
+          "ages 6 to 10  - Urdu / Roman: مونگوں کے محل کی شہزادی کہانی",
+          "ذمہ داری اور بہادری کی کہانی",
+          "moongon ke mahal ki shehzadi kahani",
+          "bachon ki sea stories"
+        ],
+        "ur_rmu": [
+          "مونگوں کے محل کی شہزادی کہانی",
+          "ذمہ داری اور بہادری کی کہانی",
+          "moongon ke mahal ki shehzadi kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    }
+  ]
+}

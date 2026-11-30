@@ -1,0 +1,57 @@
+{
+  "batch_id": "batch-39",
+  "category_code": "C-033",
+  "story_codes": [
+    "CS-191"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-191",
+      "category_code": "C-033",
+      "story_number_in_category": 7,
+      "topic": "The Inventor's Secret Laboratory",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-191-EN",
+          "dir": "ltr",
+          "title": "Uncle Rashid's Thirteen Sketches",
+          "story": "Ten-year-old Daniyal loved visiting his quiet tinkerer Uncle Rashid's stone cottage every winter weekend. Everyone in town thought Uncle Rashid only fixed old fans and bicycles on his small front porch. One rainy Friday morning, while helping carry paint cans past Uncle Rashid's bookshelf, Daniyal noticed a tiny brass latch shaped like a spinning wheel! Smiling warmly, Uncle Rashid clicked the latch gently, sliding the tall wooden shelf smoothly aside to reveal his bright underground Inventor's Laboratory! Stepping safely down clean stone stairs, Daniyal gasped in delight! Lining the neat worktable stood solar battery toys, rainwater filters made from jars, and three thick notebooks full of drawings. Opening the biggest notebook, Daniyal looked puzzled seeing twelve crossed-out drawings of a small solar garden cooler! \"Uncle Rashid, why keep all these failed plans?\" Daniyal asked. Smiling kindly, Uncle Rashid explained how every crossed-out mistake taught one helpful lesson until Drawing Thirteen finally worked cleanly! Helping Uncle Rashid connect a small copper wire and test the quiet solar fan together, Daniyal cheered when cool mist blew smoothly! Inspired deeply, Daniyal opened his own fresh idea notebook right away.",
+          "moral": "Great inventions grow from curiosity, hard work, and learning patiently from every mistake.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-191-UR",
+          "dir": "rtl",
+          "title": "ایجاد کرنے والے کی خفیہ تجربہ گاہ",
+          "story": "دس سالہ دانیال کو ہر سردی کی چھٹی میں اپنے مہربان کاریگر رشید چچا کے پتھر والے گھر جانا بہت پسند تھا۔ قصبے کے سب لوگ سمجھتے تھے کہ رشید چچا برآمدے میں صرف پرانے پنکھے اور سائیکلیں ٹھیک کرتے ہیں۔ ایک بارش والے جمعہ کی صبح رنگ کے ڈبے الماری کے پاس سے لے جاتے ہوئے دانیال نے الماری پر گھومتے پہیے جیسا پیتل کا چھوٹا کنڈا دیکھا! رشید چچا نے مسکرا کر کنڈا دبایا، اونچی لکڑی کی الماری آہستہ سے ایک طرف سرک گئی اور نیچے زمین میں بنی روشن تجربہ گاہ کھل گئی! صاف پتھر کی سیڑھیوں سے نیچے اتر کر دانیال خوشی سے حیران رہ گیا! میز پر دھوپ سے چلنے والے کھلونے، برتنوں سے بنے بارش کا پانی صاف کرنے والے فلٹر اور تصویروں والی تین موٹی کاپیاں تھیں۔ سب سے بڑی کاپی کھول کر دانیال نے چھوٹے شمسی باغ والے کولر کے بارہ کٹے ہوئے نقشے دیکھے! دانیال نے پوچھا، \"چچا جان، آپ نے یہ ناکام نقشے کیوں سنبھال رکھے ہیں؟\" رشید چچا نے مسکرا کر بتایا کہ ہر غلطی نے ایک نیا سبق سکھایا، یہاں تک کہ تیرہواں نقشہ کامیاب ہو گیا! تانبے کا تار جوڑ کر ٹھنڈی ہوا چلتے دیکھ کر دانیال نے خوشی سے نئے خیالات والی کاپی شروع کر دی۔",
+          "moral": "بڑی ایجادات شوق، محنت اور اپنی ہر غلطی سے صبر کے ساتھ سیکھنے سے بنتی ہیں۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-191-RMU",
+          "dir": "ltr",
+          "title": "Ijad Karne Wale Ki Khufiya Laboratory",
+          "story": "Das saala Daniyal ko har sardi ki chhutti mein apne meherban karigar Rashid Chacha ke pathar wale ghar jana bohot pasand tha. Qasbe ke sab log samajhte the ke Rashid Chacha baramde mein sirf purane pankhe aur cyclein theek karte hain. Ek barish wale Jummah ki subah rang ke dabbay almari ke paas se le jaate hue Daniyal ne almari par ghoomte pahiye jaisa peetal ka chota kunda dekha! Rashid Chacha ne muskura kar kunda dabaya, oonchi lakri ki almari aahista se ek taraf sarak gayi aur neeche zameen mein bani roshan tajurba-gaah khul gayi! Saaf pathar ki seedhiyon se neeche utar kar Daniyal khushi se hairan reh gaya! Mez par dhoop se chalne wale khilone, bartanon se bane barish ka paani saaf karne wale filter aur tasweeron wali teen moti copiyan thin. Sab se badi copy khol kar Daniyal ne chote shamsi bagh wale cooler ke barah kate hue naqshe dekhe! Daniyal ne poocha, \"Chacha Jaan, aap ne yeh nakaam naqshe kyun sambhal rakhe hain?\" Rashid Chacha ne muskura kar bataya ke har ghalti ne ek naya sabaq sikhaya, yahan tak ke terahwan naqsha kamyab ho gaya! Taambe ka taar jod kar thandi hawa chalte dekh kar Daniyal ne khushi se naye khayalat wali copy shuru kar di.",
+          "moral": "Badi ijadaat shauq, mehnat aur apni har ghalti se sabar ke sath seekhne se banti hain.",
+          "word_count": 209
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "inventor secret laboratory story",
+          "learning from failure kids tale",
+          "STEM invention app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ایجاد کرنے والے کی خفیہ لیبارٹری کہانی",
+          "محنت اور نئے خیالات",
+          "ijad karne wale ki khufiya laboratory kahani",
+          "bachon ki science stories"
+        ]
+      }
+    }
+  ]
+}

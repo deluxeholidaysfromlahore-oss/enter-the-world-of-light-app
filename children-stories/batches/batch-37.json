@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-37",
+  "category_code": [
+    "C-032",
+    "C-033"
+  ],
+  "story_codes": [
+    "CS-181",
+    "CS-182",
+    "CS-183",
+    "CS-184",
+    "CS-185"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-181",
+      "category_code": "C-032",
+      "story_number_in_category": 4,
+      "topic": "The Time Machine in Grandpa's Garage",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-181-EN",
+          "dir": "ltr",
+          "title": "Hamza's Blue Armchair Machine",
+          "story": "Every Saturday afternoon, ten-year-old Hamza loved sweeping dust off old wooden tools inside Grandpa Bashir's quiet brick garage. Hidden behind tall boxes sat a funny invention Grandpa built years ago: a shiny blue wooden armchair wired to three blinking kitchen timers and a bright brass bicycle bell! He called it his cozy Memory Clock. \"Wait, Dada Jan, does this chair really travel through time?\" Hamza asked excitedly. Smiling warmly, Grandpa Bashir pressed a small green button carefully! Ring-ding! Gentle silver light hummed softly around the blue chair, carrying both of them smoothly back thirty years to Grandpa's own small dusty childhood shop! Peeking safely from behind the porch curtain without changing anything, amazed Hamza watched a young boy wearing patched shoes patiently sweeping sawdust, helping tired elders fix broken wooden stools, and sharing half his plain cheese bread with a stray kitten! Back inside the warm garage moments later, Grandpa Bashir smiled gently, \"Every big invention starts with patient daily kindness, Hamza.\" Thanking Grandpa warmly, curious Hamza dusted off the brass gears neatly and wrote down five kind projects inside his notebook. Learning from Grandpa's youth filled Hamza with bright hope and energy.",
+          "moral": "Patience and everyday kindness build the path to great discoveries.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-181-UR",
+          "dir": "rtl",
+          "title": "دادا جان کے گیراج کی ٹائم مشین",
+          "story": "ہر ہفتے کی دوپہر دس سالہ حمزہ کو دادا بشیر کے اینٹوں والے گیراج میں لکڑی کے پرانے اوزار صاف کرنا بہت پسند تھا۔ اونچے ڈبوں کے پیچھے دادا جان کی پرانی انوکھی ایجاد رکھی تھی: لکڑی کی چمکتی نیلی کرسی جس کے ساتھ تین گھڑیاں اور پیتل کی سائیکل والی گھنٹی جڑی تھی! دادا جان اسے پیار سے یادوں کی گھڑی کہتے تھے۔ حمزہ نے شوق سے پوچھا، \"دادا جان، کیا یہ کرسی واقعی وقت کا سفر کرتی ہے؟\" دادا بشیر نے مسکرا کر ہرا بٹن دبایا! ٹن ٹن! کرسی کے گرد ہلکی چاندی جیسی روشنی پھیلی اور دونوں تیس سال پرانے دادا جان کے بچپن کی چھوٹی دکان پر پہنچ گئے! پردے کے پیچھے سے خاموشی سے دیکھتے ہوئے حیران حمزہ نے دیکھا کہ پھٹے جوتوں والا ایک لڑکا صبر سے لکڑی کا برادہ صاف کر رہا تھا، تھکے بزرگوں کی ٹوٹی کرسیاں جوڑ رہا تھا اور اپنی آدھی روٹی بلی کے بچے کو کھلا رہا تھا! واپس گیراج میں آ کر دادا جان بولے، \"ہر بڑی ایجاد روزانہ کی محنت اور نیکی سے شروع ہوتی ہے۔\" حمزہ نے دادا جان کا شکریہ ادا کیا اور خوشی سے اپنی کاپی میں پانچ اچھے کام لکھے۔",
+          "moral": "صبر، روزانہ کی محنت اور نیکی سے ہی بڑی کامیابی اور ایجادات کا راستہ کھلتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-181-RMU",
+          "dir": "ltr",
+          "title": "Dada Jaan Ke Garage Ki Time Machine",
+          "story": "Har hafte ki dopehar das saala Hamza ko Dada Bashir ke eenton wale garage mein lakri ke purane auzar saaf karna bohot pasand tha. Oonche dabbon ke peeche Dada Jaan ki purani anokhi ijad rakhi thi: lakri ki chamakti neeli kursi jiske sath teen ghadiyan aur peetal ki cycle wali ghanti judi thi! Dada Jaan use pyar se yaadon ki ghadi kehte the. Hamza ne shauq se poocha, \"Dada Jaan, kya yeh kursi waqai waqt ka safar karti hai?\" Dada Bashir ne muskura kar hara button dabaya! Tan tan! Kursi ke gird halki chandi jaisi roshni phaili aur dono tees saal purane Dada Jaan ke bachpan ki choti dukaan par pohanch gaye! Parde ke peeche se khamoshi se dekhte hue hairan Hamza ne dekha ke phate jooton wala ek larka sabar se lakri ka burada saaf kar raha tha, thake buzurgon ki tooti kursiyan jod raha tha aur apni aadhi roti billi ke bache ko khila raha tha! Wapas garage mein aa kar Dada Jaan bole, \"Har badi ijad rozana ki mehnat aur neki se shuru hoti hai.\" Hamza ne Dada Jaan ka shukriya ada kiya aur khushi se apni copy mein paanch ache kaam likhe.",
+          "moral": "Sabar, rozana ki mehnat aur neki se hi badi kamyabi aur ijadaat ka rasta khulta hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "time machine grandpa garage story",
+          "curiosity and kindness kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادا جان کے گیراج کی ٹائم مشین کہانی",
+          "تجسس اور ٹیکنالوجی کی کہانی",
+          "dada jaan ke garage ki time machine kahani",
+          "bachon ki time travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-182",
+      "category_code": "C-032",
+      "story_number_in_category": 5,
+      "topic": "The Girl Who Met Her Future Self",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-182-EN",
+          "dir": "ltr",
+          "title": "Zoya's Future Garden Visit",
+          "story": "Nine-year-old Zoya hated watering small garden seedlings or reading ten pages every evening! Whenever Mother reminded her kindly, Zoya grumbled, \"One small day won't change tomorrow!\" One peaceful evening, while sketching inside her treehouse, a friendly silver butterfly perched on her pencil tip, shimmering softly like stardust! Blinking gently, Zoya suddenly stood inside a bright sunlit garden filled with huge blooming almond trees and clean library benches! Stepping out of a cozy brick clinic beside the garden walked a smiling young doctor wearing Zoya's exact crooked little mole on her left cheek! Gasping in delight, Zoya realized she had stepped fifteen years forward to meet her grown-up self! Laughing warmly, Grown-Up Zoya pointed happily at a flourishing lemon tree and a tidy shelf of science books inside her clinic. \"Every tall tree started when nine-year-old you watered one tiny seed daily,\" Grown-Up Zoya explained softly. \"Every big dream grew from reading ten small pages every night!\" Stepping back into her treehouse moments later, inspired Zoya smiled brightly, picked up her blue watering can right away, and read fifteen pages happily before sleeping. Small daily habits truly build a shining tomorrow.",
+          "moral": "Today's small good habits shape a bright and successful tomorrow.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-182-UR",
+          "dir": "rtl",
+          "title": "اپنے مستقبل سے ملنے والی بچی",
+          "story": "نو سالہ زویا کو ہر شام باغ کے ننھے پودوں کو پانی دینا اور کتاب کے دس صفحات پڑھنا اچھا نہیں لگتا تھا! جب بھی امی پیار سے یاد دلاتیں، زویا کہتی، \"ایک چھوٹے دن سے کل کیا بدل جائے گا!\" ایک پُرسکون شام درخت والے گھر میں تصویر بناتے وقت چمکتی چاندی جیسی تتلی اس کی پنسل پر آ بیٹھی! پلک جھپکتے ہی زویا دھوپ سے بھرے باغ میں پہنچ گئی جہاں بادام کے بڑے درخت اور صاف لائبریری کی بینچیں تھیں! باغ کے پاس بنے پیارے کلینک سے ایک مسکراتی نوجوان ڈاکٹر باہر آئیں جن کے بائیں گال پر زویا جیسا ہی ننھا تل تھا! زویا حیرت سے سمجھ گئی کہ وہ پندرہ سال آگے اپنے مستقبل سے مل رہی ہے! بڑی زویا نے ہنس کر لیموں کے ہرے درخت اور سائنس کی کتابوں والی الماری دکھائی اور پیار سے کہا، \"ہر بڑا درخت تب بنا جب نو سالہ زویا نے روز ننھے بیج کو پانی دیا، اور ہر بڑا خواب روز رات دس صفحات پڑھنے سے پورا ہوا!\" واپس درخت والے گھر میں آ کر زویا نے فوراً پودوں کو پانی دیا اور خوشی سے پندرہ صفحات پڑھے۔ آج کی چھوٹی عادتیں ہی روشن کل بناتی ہیں۔",
+          "moral": "آج کے چھوٹے اچھے کام اور عادتیں ہی ہمارا روشن مستقبل بناتی ہیں۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-182-RMU",
+          "dir": "ltr",
+          "title": "Apne Mustaqbil Se Milne Wali Bachi",
+          "story": "Nau saala Zoya ko har shaam bagh ke nanhe paudon ko paani dena aur kitab ke das safhe parhna acha nahi lagta tha! Jab bhi Ammi pyar se yaad dilatin, Zoya kehti, \"Ek chote din se kal kya badal jaye ga!\" Ek pur-sukoon shaam darakht wale ghar mein tasweer banate waqt chamakti chandi jaisi titli uski pencil par aa baithi! Palak jhapakte hi Zoya dhoop se bhare bagh mein pohanch gayi jahan badam ke bade darakht aur saaf library ki benchein thin! Bagh ke paas bane pyare clinic se ek muskurati naujawan doctor bahar aayin jinke bayein gaal par Zoya jaisa hi nanha til tha! Zoya hairat se samajh gayi ke woh pandrah saal aage apne mustaqbil se mil rahi hai! Badi Zoya ne hans kar leemu ke hare darakht aur science ki kitabon wali almari dikhayi aur pyar se kaha, \"Har bada darakht tab bana jab nau saala Zoya ne roz nanhe beej ko paani diya, aur har bada khwab roz raat das safhe parhne se poora hua!\" Wapas darakht wale ghar mein aa kar Zoya ne fauran paudon ko paani diya aur khushi se pandrah safhe parhe. Aaj ki choti aadatein hi roshan kal banati hain.",
+          "moral": "Aaj ke chote ache kaam aur aadatein hi hamara roshan mustaqbil banati hain.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "girl who met future self story",
+          "good daily habits kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "اپنے مستقبل سے ملنے والی بچی کہانی",
+          "آج کے فیصلوں کی اہمیت",
+          "apne mustaqbil se milne wali bachi kahani",
+          "bachon ki time travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-183",
+      "category_code": "C-032",
+      "story_number_in_category": 6,
+      "topic": "A Day in the Time of Kings and Queens",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-183-EN",
+          "dir": "ltr",
+          "title": "Daniyal's Royal Kitchen Visit",
+          "story": "During a rainy school museum trip, ten-year-old Daniyal admired an old carved wooden spice spoon inside a bright stone hall. Inside the quiet hall, Daniyal felt eager to learn how real royal courts lived. Touching the wooden sign softly, gentle golden sparks swirled around him until the museum vanished into a sunny palace garden hundreds of years ago! Walking politely past neat rose fountains, curious Daniyal did not find lazy rulers sitting idly on velvet chairs! Instead, inside a busy courtyard hall, kind King Shahbaz and thoughtful Queen Sadia listened calmly while farmers, weavers, and potters shared ideas about digging clean village wells and planting shady roadside trees! Next, Queen Sadia walked warmly beside little Daniyal into the Royal Bread Courtyard, showing him how palace helpers baked hundreds of warm loaves daily so travelers and poor families never slept hungry! Before afternoon chimes rang, Daniyal smiled watching court writers paint neat history scrolls by sunlight without electric lights or computers. Stepping gently back beside the museum spoon moments later, proud Daniyal smiled broadly to Sir Tariq, realizing good kings and queens cared deeply about serving ordinary citizens kindly. History teaches kindness and civic care.",
+          "moral": "Great rulers and leaders care kindly for ordinary people's everyday needs.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-183-UR",
+          "dir": "rtl",
+          "title": "بادشاہوں اور ملکاؤں کے زمانے میں ایک دن",
+          "story": "بارش والے دن اسکول کے عجائب گھر کی سیر کے دوران دس سالہ دانیال نے پتھر کے کمرے میں لکڑی کا نقش و نگار والا پرانا چمچ دیکھا۔ دانیال کے دل میں شوق تھا کہ پرانے شاہی دربار کی زندگی دیکھے۔ لکڑی کے نشان کو چھوتے ہی سنہری روشنی پھیلی اور دانیال سینکڑوں سال پرانے دھوپ سے روشن شاہی باغ میں پہنچ گیا! گلاب کے فواروں کے پاس سے گزرتے ہوئے دانیال نے دیکھا کہ وہاں بادشاہ اور ملکہ سست ہو کر صرف تخت پر نہیں بیٹھے تھے! بلکہ دربار میں مہربان بادشاہ شہباز اور ملکہ سعدیہ کسانوں، کپڑا بننے والوں اور برتن بنانے والوں کی باتیں توجہ سے سن رہے تھے کہ گاؤں میں صاف کنویں کیسے کھودے جائیں اور سڑکوں پر درخت کیسے لگائے جائیں! پھر ملکہ سعدیہ دانیال کو شاہی تندور خانے میں لے گئیں جہاں غریبوں اور مسافروں کے لیے روز سینکڑوں گرم روٹیاں پکتی تھیں! دانیال نے دربار کے لکھاریوں کو بجلی کے بغیر دھوپ میں صاف کتابیں لکھتے دیکھا۔ واپس عجائب گھر آ کر دانیال نے استاد طارق کو خوشی سے بتایا کہ اچھے بادشاہ لوگوں کی خدمت کرتے تھے۔ تاریخ ہمیں تہذیب اور خدمت سکھاتی ہے۔",
+          "moral": "تاریخ سے پتا چلتا ہے کہ اچھے حکمران عوام کی بھلائی اور خدمت کا پورا خیال رکھتے تھے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-183-RMU",
+          "dir": "ltr",
+          "title": "Badshahon Aur Malikaon Ke Zamane Mein Ek Din",
+          "story": "Barish wale din school ke ajaib-ghar ki sair ke dauran das saala Daniyal ne pathar ke kamre mein lakri ka naqsh-o-nigar wala purana chamach dekha. Daniyal ke dil mein shauq tha ke purane shahi darbar ki zindagi dekhe. Lakri ke nishan ko chhoote hi sunehri roshni phaili aur Daniyal sainkdon saal purane dhoop se roshan shahi bagh mein pohanch gaya! Gulab ke fawaron ke paas se guzarte hue Daniyal ne dekha ke wahan Badshah aur Malka sust ho kar sirf takht par nahi baithe the! Balke darbar mein meherban Badshah Shahbaz aur Malka Sadia kisanon, kapra bun'ne walon aur bartan banane walon ki baatein tawajjo se sun rahe the ke gaon mein saaf kunwein kaise khode jayein aur sarakon par darakht kaise lagaye jayein! Phir Malka Sadia Daniyal ko shahi tandoor khane mein le gayin jahan ghareebon aur musafiron ke liye roz sainkdon garam rotiyan pakti thin! Daniyal ne darbar ke likhariyon ko bijli ke baghair dhoop mein saaf kitabein likhte dekha. Wapas ajaib-ghar aa kar Daniyal ne Ustad Tariq ko khushi se bataya ke ache badshah logon ki khidmat karte the. Tareekh humein tehzeeb aur khidmat sikhati hai.",
+          "moral": "Tareekh se pata chalta hai ke ache hukmaran awam ki bhalai aur khidmat ka poora khayal rakhte the.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "day in time of kings and queens story",
+          "history civic care kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بادشاہوں اور ملکاؤں کے زمانے کی کہانی",
+          "تاریخ اور تہذیب کی کہانی",
+          "badshahon aur malikaon ke zamane mein ek din kahani",
+          "bachon ki history stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-184",
+      "category_code": "C-032",
+      "story_number_in_category": 7,
+      "topic": "The Mysterious Door to the Future",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-184-EN",
+          "dir": "ltr",
+          "title": "Hira and the Green Roof Door",
+          "story": "At the far corner of her school's sunny terrace stood a quiet painted silver door marked with a tiny green leaf symbol. Usually locked for repair, the silver door swung slightly open on windy Wednesday afternoon! Curious nine-year-old Hira and her classmate Sami stepped carefully inside expecting dusty brooms. Instead, a gentle breeze swirled around them, and both friends gasped stepping straight onto their exact same school rooftop fifty years into the future! Smiling brightly, they watched solar-powered sky bikes gliding silently overhead while every school rooftop across town bloomed into lush green vegetable gardens watered cleanly by collected rainwater! However, one small rooftop tomato patch looked dry because someone forgot to turn off a cracked garden hose nearby. Immediately, caring Hira and Sami hurried over, switched off the leaking hose, and used a clean metal pitcher to water the thirsty roots carefully. Returning smoothly back through the silver door moments later, Hira smiled firmly at Sami: \"Even small actions today build that bright green future!\" Together, they asked Sir Kamran to start their very own School Rooftop Garden Club that same week. Sir Kamran smiled proudly and agreed immediately.",
+          "moral": "Small responsible steps today help build a greener, brighter future.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-184-UR",
+          "dir": "rtl",
+          "title": "مستقبل کا پراسرار دروازہ",
+          "story": "اسکول کی دھوپ والی چھت کے آخری کونے میں چاندی رنگ کا ایک دروازہ تھا جس پر ہرے پتے کا ننھا نشان بنا تھا۔ مرمت کے باعث وہ عموماً بند رہتا، مگر بدھ کی تیز ہوا میں تھوڑا سا کھل گیا! متجسس نو سالہ حرا اور اس کے ہم جماعت سمیع جھاڑو دیکھنے کی امید سے اندر گئے۔ مگر ٹھنڈی ہوا چلی اور دونوں پچاس سال آگے مستقبل میں اپنے ہی اسکول کی چھت پر جا نکلے! انہوں نے خوشی سے دیکھا کہ اوپر دھوپ سے چلنے والی خاموش فضائی سائیکلیں اڑ رہی تھیں اور پورے شہر کی چھتیں بارش کے پانی سے سیراب ہرے بھرے سبزیوں کے باغات بنی ہوئی تھیں! مگر ٹماٹر کی ایک کیاری سوکھی تھی کیونکہ پاس کا پھٹا ہوا پانی کا پائپ کوئی بند کرنا بھول گیا تھا۔ فوراً ہی حرا اور سمیع نے ٹپکتا پائپ بند کیا اور لوٹے سے پودوں کو پانی دیا۔ دروازے سے واپس آ کر حرا نے کہا، \"آج کی چھوٹی ذمہ داری ہی کل کا خوبصورت مستقبل بناتی ہے!\" دونوں نے استاد کامران سے مل کر اسکول میں چھت والا باغ شروع کرنے کا کہا، اور استاد نے خوشی سے ہاں کر دی۔",
+          "moral": "آج ذمہ داری سے کیے گئے چھوٹے کام کل کے سرسبز اور روشن مستقبل کی بنیاد رکھتے ہیں۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-184-RMU",
+          "dir": "ltr",
+          "title": "Mustaqbil Ka Pur-Asrar Darwaza",
+          "story": "School ki dhoop wali chhat ke aakhri kone mein chandi rang ka ek darwaza tha jis par hare patte ka nanha nishan bana tha. Marammat ke bais woh amooman band rehta, magar Budh ki tez hawa mein thoda sa khul gaya! Mutajassis nau saala Hira aur uske hum-jamaat Sami jhaadoo dekhne ki umeed se andar gaye. Magar thandi hawa chali aur dono pachas saal aage mustaqbil mein apne hi school ki chhat par ja nikle! Unhon ne khushi se dekha ke upar dhoop se chalne wali khamosh fazai cyclein ud rahi thin aur poore shehar ki chhatein barish ke paani se sairab hare bhare sabziyon ke baghaat bani hui thin! Magar tamatar ki ek kyari sookhi thi kyunki paas ka phata hua paani ka pipe koi band karna bhool gaya tha. Fauran hi Hira aur Sami ne tapakta pipe band kiya aur lote se paudon ko paani diya. Darwaze se wapas aa kar Hira ne kaha, \"Aaj ki choti zimmedari hi kal ka khoobsurat mustaqbil banati hai!\" Dono ne Ustad Kamran se mil kar school mein chhat wala bagh shuru karne ka kaha, aur ustad ne khushi se haan kar di.",
+          "moral": "Aaj zimmedari se kiye gaye chote kaam kal ke sarsabz aur roshan mustaqbil ki buniyad rakhte hain.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mysterious door to future story",
+          "green future kids tale",
+          "time travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مستقبل کا پراسرار دروازہ کہانی",
+          "ذمہ داری اور بہتر مستقبل",
+          "mustaqbil ka pur asrar darwaza kahani",
+          "bachon ki time travel stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-185",
+      "category_code": "C-033",
+      "story_number_in_category": 1,
+      "topic": "The Machine That Could Read Minds",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-185-EN",
+          "dir": "ltr",
+          "title": "Raza's Thought-Screen Helmet",
+          "story": "Clever ten-year-old inventor Raza built an amazing silver headband wired to a tiny screen inside his Science Club stall. Whenever someone pressed the round blue button politely, the Thought-Screen displayed what they were silently thinking! At first, Raza felt super excited testing his machine on sweet pastries: when little Bilal stared silently at chocolate cake, the screen flashed, \"Yummy chocolate!\" Soon, however, noisy classmate Yasir tried turning the headband into a spying game without asking permission! Slipping behind quiet classmate Sana, Yasir pointed the headband toward her just as she wrote a private birthday poem for her mother, flashing her personal lines onto the big screen! Immediately, Sana blushed deeply and hid her paper, feeling embarrassed and upset. Seeing Sana's sad face, Raza gasped and unplugged the battery wire right away! \"I made a big mistake,\" Raza apologized sincerely to Sana. \"Private thoughts belong only to each person, and nobody should ever peek without permission!\" Together, Raza and Sana rebuilt the headband cleanly into a helpful \"Mood Helper\" that only glows soft yellow when someone presses it themselves to ask gently for a friend's help.",
+          "moral": "Respecting people's privacy and feelings matters more than clever inventions.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-185-UR",
+          "dir": "rtl",
+          "title": "دماغ پڑھنے والی مشین",
+          "story": "ذہین دس سالہ موجد رضا نے سائنس کلب میں ایک چاندی رنگ کی انوکھی پٹی بنائی جو چھوٹے اسکرین سے جڑی تھی۔ جب کوئی نیلا بٹن دباتا تو مشین اس کے ذہن کی بات اسکرین پر دکھا دیتی! شروع میں رضا نے مٹھائیوں پر تجربہ کر کے مزہ لیا: جب بلال چاکلیٹ کیک کو دیکھتا تو اسکرین پر \"مزیدار چاکلیٹ!\" لکھا آتا۔ مگر جلد ہی شرارتی یاسر نے اجازت کے بغیر اسے دوسروں کی باتیں جاننے کا کھیل بنا لیا! خاموش بیٹھی ثنا جب امی کی سالگرہ کے لیے پیاری نظم لکھ رہی تھی، تو یاسر نے اس پر مشین رکھ دی اور اس کی ذاتی باتیں بڑے اسکرین پر آ گئیں! ثنا شرمندہ اور اداس ہو کر کاغذ چھپانے لگی۔ ثنا کا اداس چہرہ دیکھ کر رضا نے فوراً تار نکال کر مشین بند کر دی اور معافی مانگی، \"مجھ سے غلطی ہوئی، ہر کسی کے ذاتی خیالات کا احترام کرنا ضروری ہے اور اجازت کے بغیر کسی کی بات نہیں پڑھنی چاہیے!\" دونوں نے مل کر اسے مددگار بٹن میں بدل دیا جو صرف خود دبانے پر پیلی روشنی دکھاتا ہے، تاکہ دوست پیار سے ایک دوسرے کی مدد کر سکیں۔",
+          "moral": "نئی ایجادات سے بھی زیادہ ضروری دوسروں کے ذاتی احساسات اور رازوں کا احترام کرنا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-185-RMU",
+          "dir": "ltr",
+          "title": "Dimagh Parhne Wali Machine",
+          "story": "Zaheen das saala mojid Raza ne science club mein ek chandi rang ki anokhi patti banayi jo choti screen se judi thi. Jab koi neela button dabata toh machine uske zehan ki baat screen par dikha deti! Shuru mein Raza ne mithaiyon par tajurba kar ke maza liya: jab Bilal chocolate cake ko dekhta toh screen par \"Mazedaar chocolate!\" likha aata. Magar jald hi shararti Yasir ne ijazat ke baghair use doosron ki baatein jaanne ka khel bana liya! Khamosh baithi Sana jab Ammi ki saalgirah ke liye pyari nazam likh rahi thi, toh Yasir ne us par machine rakh di aur uski zaati baatein badi screen par aa gayin! Sana sharminda aur udaas ho kar kaghaz chhupane lagi. Sana ka udaas chehra dekh kar Raza ne fauran taar nikaal kar machine band kar di aur maafi maangi, \"Mujh se ghalti hui, har kisi ke zaati khayalat ka ehtram karna zaroori hai aur ijazat ke baghair kisi ki baat nahi parhni chahiye!\" Dono ne mil kar use madadgar button mein badal diya jo sirf khud dabane par peeli roshni dikhata hai, taake dost pyar se ek doosre ki madad kar sakein.",
+          "moral": "Nayi ijadaat se bhi zyada zaroori doosron ke zaati ehsaasat aur raazon ka ehtram karna hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "machine read minds story",
+          "respect privacy kids tale",
+          "future inventions app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دماغ پڑھنے والی مشین کہانی",
+          "احساسات کے احترام کی کہانی",
+          "dimagh parhne wali machine kahani",
+          "bachon ki future stories"
+        ]
+      }
+    }
+  ]
+}

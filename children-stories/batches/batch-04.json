@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-04",
+  "category_code": "C-002",
+  "story_codes": [
+    "CS-016",
+    "CS-017",
+    "CS-018",
+    "CS-019",
+    "CS-020"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-016",
+      "category_code": "C-002",
+      "story_number_in_category": 6,
+      "topic": "The Ant and the Dove",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-016-EN",
+          "dir": "ltr",
+          "title": "Tini and the Kind White Dove",
+          "story": "In a sunny fruit garden, a tiny brown ant named Tini climbed up a wooden table to taste a drop of sweet honey left near an open glass jar. Suddenly, a strong gust of wind tipped the jar sideways, trapping little Tini inside on the slippery glass bottom! No matter how hard she climbed, her tiny feet slid right back down. Sitting on a low guava branch above, a gentle white dove named Safa spotted Tini waving her feelers for help. Flying down softly onto the table, Safa picked up a long, thin dry grass straw in her beak and lowered one end straight inside the glass jar. Gratefully, Tini climbed up the grass bridge and stepped out safely! Two mornings later, while Safa sat quietly warming two tiny eggs in her leafy nest, a sneaky stray cat crept silently up the tree trunk toward her! Seeing the danger immediately, brave Tini called twenty sister ants. Marching fast up the bark, they reached the cat's paws and bit its toes sharply! Surprised, the cat sneezed loudly, lost its grip, and jumped straight back into the grass. Safa cooed happily, thanking brave little Tini for saving her nest.",
+          "moral": "Kindness always comes back when you need a friend.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-016-UR",
+          "dir": "rtl",
+          "title": "تنی اور مہربان سفید کبوتری",
+          "story": "پھلوں کے ایک باغ میں تنی نام کی ایک ننھی بھوری چیونٹی لکڑی کی میز پر شہد کا قطرہ چکھنے چڑھی جو ایک کھلے شیشے کے برتن کے پاس گرا تھا۔ اچانک تیز ہوا سے برتن لڑھک گیا اور تنی اس کے چکنے شیشے کے اندر بند ہو گئی! وہ جتنی بھی اوپر چڑھنے کی کوشش کرتی، اس کے ننھے پاؤں پھسل کر نیچے آ جاتے۔ اوپر امرود کی شاخ پر بیٹھی صفا نام کی ایک سفید کبوتری نے تنی کو مدد کے لیے ہاتھ ہلاتے دیکھ لیا۔ صفا آہستہ سے میز پر اتری، چونچ میں ایک لمبا اور پتلا سوکھا تنکا اٹھایا اور اس کا ایک سرا سیدھا برتن کے اندر لٹکا دیا۔ تنی شکر گزاری سے اس تنکے پر چڑھ کر باہر نکل آئی! دو دن بعد جب صفا اپنے گھونسلے میں دو چھوٹے انڈوں پر بیٹھی تھی، تو ایک چالاک بلی چپکے سے درخت پر چڑھنے لگی! خطرہ دیکھتے ہی بہادر تنی نے اپنی بیس ساتھی چیونٹیوں کو بلایا۔ وہ تیزی سے تنے پر چڑھیں اور بلی کے پنجوں پر زور سے کاٹا! گھبرا کر بلی نے زور سے چھینک ماری، اس کی گرفت ڈھیلی ہوئی اور وہ نیچے گھاس میں کود گئی۔ صفا نے خوشی سے گھونسلہ بچانے پر تنی کا شکریہ ادا کیا۔",
+          "moral": "نیکی ہمیشہ لوٹ کر آتی ہے اور مشکل وقت میں دوست کام آتے ہیں۔",
+          "word_count": 208
+        },
+        "rmu": {
+          "lang_code": "CS-016-RMU",
+          "dir": "ltr",
+          "title": "Tini Aur Meherban Safed Kabootari",
+          "story": "Phalon ke ek bagh mein Tini naam ki ek nanhi bhoori cheenti lakri ki mez par shehad ka qatra chakhne chadhi jo ek khule sheeshe ke bartan ke paas gira tha. Achanak tez hawa se bartan ludhak gaya aur Tini uske chikne sheeshe ke andar band ho gayi! Woh jitni bhi upar chadhne ki koshish karti, uske nanhe paon phisal kar neeche aa jaate. Upar amrood ki shaakh par baithi Safa naam ki ek safed kabootari ne Tini ko madad ke liye haath hilate dekh liya. Safa aahista se mez par utri, chonch mein ek lamba aur patla sookha tinka uthaya aur uska ek sira seedha bartan ke andar latka diya. Tini shukar-guzari se us tinke par chadh kar bahar nikal aayi! Do din baad jab Safa apne ghonsle mein do chote andon par baithi thi, toh ek chalak billi chupke se darakht par chadhne lagi! Khatra dekhte hi bahadur Tini ne apni bees sathi cheentiyon ko bulaya. Woh tezi se tane par chadhin aur billi ke panjon par zor se kaata! Ghabra kar billi ne zor se chheenk maari, uski giraft dheeli hui aur woh neeche ghaas mein kood gayi. Safa ne khushi se ghonsla bachane par Tini ka shukriya ada kiya.",
+          "moral": "Neki hamesha laut kar aati hai aur mushkil waqt mein dost kaam aate hain.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "ant and dove original story",
+          "kindness moral tale for kids",
+          "animal stories app",
+          "bedtime reading 6 to 10"
+        ],
+        "ur_rmu": [
+          "چیونٹی اور کبوتر نئی کہانی",
+          "نیکی کا بدلہ نیکی",
+          "cheenti aur kabootar kahani",
+          "bachon ki achi kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-017",
+      "category_code": "C-002",
+      "story_number_in_category": 7,
+      "topic": "The Fox and the Stork",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-017-EN",
+          "dir": "ltr",
+          "title": "Feroz and the Tall Picnic Rock",
+          "story": "Sly fox Feroz loved playing unfair jokes on his neighbors in the green woods. One sunny weekend, he invited polite white stork Bano to share sweet berry pancakes at his home. Yet mischievous Feroz set the snack mat deep inside a very low, thorny bush tunnel! Short Feroz crawled easily underneath and gobbled up all the pancakes joyfully, while tall, long-legged Bano could not bend inside without bumping her head! Hungry and embarrassed, Bano smiled quietly and walked back home. The following Friday, gentle Bano invited Feroz for an afternoon fruit feast near the quiet shallow pond. Excited for free snacks, Feroz trotted over right on time. To his surprise, Bano had placed colorful baskets of sweet figs and fresh melon slices atop a tall, smooth flat rock standing right in the cool shallow water! Using her long graceful legs, Bano stepped easily through the water and ate delicious fruit happily. Meanwhile, short Feroz splashed around clumsily, getting his paws soaking wet without ever reaching the high rock! Seeing Feroz shivering sadly, kind Bano brought down a clean wooden bowl full of fruit and smiled warmly, \"True friends always make room for everyone.\" Ashamed, Feroz promised never to be unfair again.",
+          "moral": "Treat every guest with kindness and fairness.",
+          "word_count": 201
+        },
+        "ur": {
+          "lang_code": "CS-017-UR",
+          "dir": "rtl",
+          "title": "فیروز اور اونچی چٹان کی دعوت",
+          "story": "چالاک لومڑ فیروز کو جنگل میں دوسروں کے ساتھ برے مذاق کرنے میں مزہ آتا تھا۔ ایک دوپہر اس نے ایک شریف سفید سارس بانو کو میٹھی روٹیوں کی دعوت دی۔ مگر شرارتی فیروز نے دسترخوان ایک بہت نیچی کانٹے دار جھاڑی کے اندر بچھایا! چھوٹے قد والا فیروز آرام سے اندر گھس کر ساری روٹیاں کھا گیا، جبکہ لمبی ٹانگوں والی بانو سر ٹکرائے بغیر اندر جا ہی نہیں سکی! بھوکی بانو خاموشی سے مسکرا کر گھر لوٹ گئی۔ اگلے جمعہ کو مہربان بانو نے فیروز کو پُرسکون تالاب کے پاس پھلوں کی دعوت پر بلایا۔ مفت کھانے کے شوق میں فیروز وقت پر پہنچ گیا۔ وہاں اس نے دیکھا کہ بانو نے تازہ انجیر اور خربوزے کی ٹوکریاں پانی کے درمیان ایک اونچی چٹان پر رکھی تھیں! بانو نے اپنی لمبی ٹانگوں سے پانی پار کیا اور مزے سے پھل کھائے۔ ادھر چھوٹا فیروز بار بار پانی میں چھپ چھپ کرتا رہا، اس کے پنجے بھیگ گئے مگر وہ اوپر نہ چڑھ سکا! فیروز کو ٹھنڈ سے کانپتا دیکھ کر رحم دل بانو لکڑی کا پیالہ بھر کر نیچے لے آئی اور بولی، \"اچھے دوست ہمیشہ سب کا خیال رکھتے ہیں۔\" شرمندہ ہو کر فیروز نے وعدہ کیا کہ وہ دوبارہ کبھی کسی سے برا سلوک نہیں کرے گا۔",
+          "moral": "دوسروں کے ساتھ ہمیشہ اچھا اور برابر کا سلوک کرنا چاہیے۔",
+          "word_count": 211
+        },
+        "rmu": {
+          "lang_code": "CS-017-RMU",
+          "dir": "ltr",
+          "title": "Feroz Aur Oonchi Chattan Ki Dawat",
+          "story": "Chalak lomad Feroz ko jungle mein doosron ke sath bure mazaaq karne mein maza aata tha. Ek dopehar usne ek shareef safed saras Bano ko meethi rotion ki dawat di. Magar shararti Feroz ne dastarkhwan ek bohot neechi kaante-dar jhadi ke andar bichhaya! Chote qad wala Feroz aaram se andar ghus kar saari rotiyan kha gaya, jabke lambi tangon wali Bano sar takraye baghair andar ja hi nahi saki! Bhooki Bano khamoshi se muskura kar ghar laut gayi. Agle Jummah ko meherban Bano ne Feroz ko pur-sukoon talaab ke paas phalon ki dawat par bulaya. Muft khane ke shauq mein Feroz waqt par pohanch gaya. Wahan usne dekha ke Bano ne taza anjeer aur kharbooze ki tokriyan paani ke darmiyan ek oonchi chattan par rakhi thin! Bano ne apni lambi tangon se paani paar kiya aur maze se phal khaye. Idhar chota Feroz baar baar paani mein chhap chhap karta raha, uske panje bheeg gaye magar woh upar na chadh saka! Feroz ko thand se kaampta dekh kar rehamdil Bano lakri ka pyala bhar kar neeche le aayi aur boli, \"Ache dost hamesha sab ka khayal rakhte hain.\" Sharminda ho kar Feroz ne wada kiya ke woh dobara kabhi kisi se bura sulook nahi kare ga.",
+          "moral": "Doosron ke sath hamesha acha aur barabar ka sulook karna chahiye.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "fox and stork new story",
+          "treat others fairly kids tale",
+          "animal moral stories app",
+          "short English stories"
+        ],
+        "ur_rmu": [
+          "لومڑی اور سارس نئی کہانی",
+          "دوسروں کے ساتھ اچھا سلوک",
+          "lomri aur saras kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-018",
+      "category_code": "C-002",
+      "story_number_in_category": 8,
+      "topic": "The Dog and the Bone",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-018-EN",
+          "dir": "ltr",
+          "title": "Shera and the Big Red Box",
+          "story": "Friendly brown dog Shera helped guard Uncle Salim's busy meat shop every afternoon. As a kind reward, Uncle Salim handed Shera a big, delicious bone wrapped in clean brown paper! Happy and proud, Shera carried his prize gently in his mouth and trotted off quickly down the sunlit lane toward home. Halfway past the village park, a noisy wooden cart rolled by carrying a huge, shiny red box tied with bright ribbon. Immediately, greedy thoughts popped into Shera's mind. \"Look how huge that box is!\" Shera thought excitedly. \"It must hold ten giant bones inside!\" Forgetting to be thankful for his own tasty dinner, Shera quickly dropped his bone beside a park bench and raced wildly down the dusty street chasing the wooden cart! Barking cheerfully, Shera followed it all the way until the driver stopped outside a soap shop and untied the shiny red box. Out rolled twenty bright pink bars of laundry soap! Coughing at the strong soapy smell, disappointed Shera ran straight back to the park bench, only to find an empty wrapper! A playful stray kitten had already carried his bone far away. Shera walked home hungry, realizing greed steals real happiness.",
+          "moral": "Greed makes you lose the good things you already have.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-018-UR",
+          "dir": "rtl",
+          "title": "شیرا اور بڑا لال ڈبہ",
+          "story": "دوستانہ مزاج بھورا کتا شیرا ہر دوپہر سلیم چچا کی گوشت کی دکان کی رکھوالی کرتا تھا۔ اس کے انعام میں سلیم چچا نے شیرا کو بھورے کاغذ میں لپٹی ایک بڑی اور مزیدار ہڈی دی! خوش ہو کر شیرا اپنا تحفہ منہ میں دبا کر دھوپ والی گلی سے گھر کی طرف چل پڑا۔ گاؤں کے پارک کے پاس ایک لکڑی کا ٹھیلا گزرا جس پر رنگین ربن سے بندھا ایک بہت بڑا چمکتا لال ڈبہ رکھا تھا۔ فوراً شیرا کے دل میں لالچ آ گیا۔ اس نے سوچا، \"کتنا بڑا ڈبہ ہے! اس میں تو ضرور دس بڑی ہڈیاں ہوں گی!\" اپنی مزیدار ہڈی پر شکر ادا کرنا بھول کر شیرا نے وہ ہڈی پارک کی بینچ کے پاس گرائی اور ٹھیلے کے پیچھے دوڑ پڑا! خوشی سے بھونکتا ہوا شیرا پیچھے بھاگتا رہا یہاں تک کہ ٹھیلا صابن کی دکان کے باہر رکا اور لال ڈبہ کھولا گیا۔ اندر سے کپڑے دھونے والے بیس گلابی صابن نکلے! صابن کی تیز خوشبو سے کھانستے ہوئے اداس شیرا فوراً پارک کی بینچ پر واپس دوڑا، مگر وہاں صرف خالی کاغذ پڑا تھا! ایک ننھی بلی اس کی ہڈی دور لے جا چکی تھی۔ شیرا بھوکا گھر لوٹا اور سمجھ گیا کہ لالچ اصلی خوشی چھین لیتا ہے۔",
+          "moral": "لالچ میں آ کر انسان اپنی موجودہ اچھی چیز بھی کھو دیتا ہے۔",
+          "word_count": 208
+        },
+        "rmu": {
+          "lang_code": "CS-018-RMU",
+          "dir": "ltr",
+          "title": "Shera Aur Bada Laal Dabba",
+          "story": "Dostana mizaj bhoora kutta Shera har dopehar Salim Chacha ki gosht ki dukaan ki rakhwali karta tha. Uske inaam mein Salim Chacha ne Shera ko bhoore kaghaz mein lipti ek badi aur mazedaar haddi di! Khush ho kar Shera apna tohfa munh mein daba kar dhoop wali gali se ghar ki taraf chal pada. Gaon ke park ke paas ek lakri ka thela guzra jis par rangeen ribbon se bandha ek bohot bada chamakta laal dabba rakha tha. Fauran Shera ke dil mein laalach aa gaya. Usne socha, \"Kitna bada dabba hai! Is mein toh zaroor das badi haddiyan hon gi!\" Apni mazedaar haddi par shukar ada karna bhool kar Shera ne woh haddi park ki bench ke paas girayi aur thele ke peeche daud pada! Khushi se bhonkta hua Shera peeche bhaagta raha yahan tak ke thela saban ki dukaan ke bahar ruka aur laal dabba khola gaya. Andar se kapray dhone wale bees gulabi saban nikle! Saban ki tez khushboo se khaanste hue udaas Shera fauran park ki bench par wapas dauda, magar wahan sirf khali kaghaz pada tha! Ek nanhi billi uski haddi door le ja chuki thi. Shera bhooka ghar lauta aur samajh gaya ke laalach asli khushi chheen leta hai.",
+          "moral": "Laalach mein aa kar insaan apni maujooda achi cheez bhi kho deta hai.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "dog and bone new story",
+          "greed moral story for kids",
+          "bedtime animal stories",
+          "kids story app"
+        ],
+        "ur_rmu": [
+          "کتا اور ہڈی نئی کہانی",
+          "لالچ کا نقصان",
+          "kutta aur haddi kahani",
+          "roman urdu kids animal stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-019",
+      "category_code": "C-002",
+      "story_number_in_category": 9,
+      "topic": "The Town Mouse and the Country Mouse",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-019-EN",
+          "dir": "ltr",
+          "title": "Muni's Noisy Bakery Night",
+          "story": "Sweet little field mouse Muni lived inside a quiet hollow beneath a sunny sunflower field. Every morning, she enjoyed toasted corn kernels, cool dewdrops, and peaceful bird songs. One weekend, her stylish city cousin Romi visited wearing a bright red scarf. \"Oh Muni, how boring this quiet field is!\" Romi laughed proudly. \"Come with me to the busy city! I live under a sweet bakery filled with butter cookies and warm sugar tarts!\" Curious, Muni hopped inside a vegetable basket on a morning cart and traveled into town with Romi. The bakery smelled heavenly, filled with crumbs of lemon cake and crisp almond biscuits! Yet just as Muni nibbled one cookie, loud honking trucks rattled the stone floor like thunder! Bright flashing lights blinked harshly through the glass window, and busy workers kept clanging heavy metal trays every single hour! Poor Muni jumped at every noisy crash, too dizzy and scared to swallow her sweet treat or close her eyes for sleep. When sunrise finally arrived, tired Muni hugged Romi kindly and whispered, \"Your sweet cakes are yummy, cousin, yet I miss my quiet stars!\" Hopping onto the morning milk cart, Muni returned happily to her peaceful field.",
+          "moral": "A peaceful simple life brings more joy than noisy luxury.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-019-UR",
+          "dir": "rtl",
+          "title": "منی کی شور والی رات",
+          "story": "پیاری دیہاتی چوہیا منی سورج مکھی کے پُرسکون کھیت میں ایک نرم گھر میں رہتی تھی۔ وہ روز صبح مکئی کے بھنے دانے کھاتی، ٹھنڈے قطرے پیتی اور پرندوں کے گیت سنتی۔ ایک دن شہر میں رہنے والی اس کی کزن رومی لال مفلر پہنے ملنے آئی اور ہنس کر بولی، \"منی، یہ سنسان کھیت کتنا خاموش ہے! میرے ساتھ شہر چلو! میں ایک بڑی بیکری کے نیچے رہتی ہوں جہاں مکھن والے بسکٹ اور میٹھے کیک بھرے پڑے ہیں!\" شوق سے منی سبزیوں کی ٹوکری میں بیٹھ کر رومی کے ساتھ شہر چلی گئی۔ بیکری سے بادام والے بسکٹ اور لیموں کے کیک کی مزیدار خوشبو آ رہی تھی! مگر جیسے ہی منی نے بسکٹ کا ایک ٹکڑا کھایا، باہر ہارن بجاتے ٹرکوں سے فرش بادلوں کی گرج کی طرح ہلنے لگا! کھڑکی سے تیز رنگین بتیاں چمکتیں، اور کاریگر ہر گھنٹے دھات کی بڑی ٹرے زور سے پٹختے رہے! بیچاری منی ہر شور پر ڈر کر اچھل پڑتی اور نہ آرام سے کھا سکی، نہ سو سکی۔ صبح ہوتے ہی منی نے رومی کو گلے لگایا اور بولی، \"تمہارے کیک بہت مزے کے ہیں، مگر مجھے اپنا پُرسکون کھیت اور تارے یاد آ رہے ہیں!\" دودھ کی گاڑی پر بیٹھ کر منی خوشی سے گھر لوٹ آئی۔",
+          "moral": "شور اور خوف کی آسائشوں سے سادہ اور پُرسکون زندگی زیادہ بہتر ہے۔",
+          "word_count": 209
+        },
+        "rmu": {
+          "lang_code": "CS-019-RMU",
+          "dir": "ltr",
+          "title": "Muni Ki Shor Wali Raat",
+          "story": "Pyari dehati chuhiya Muni sooraj-mukhi ke pur-sukoon khet mein ek narm ghar mein rehti thi. Woh roz subah makai ke bhune daane khaati, thande qatre peeti aur parindon ke geet sunti. Ek din shehar mein rehne wali uski rishtedar Romi laal muffler pehne milne aayi aur hans kar boli, \"Muni, yeh sunsaan khet kitna khamosh hai! Mere sath shehar chalo! Main ek badi bakery ke neeche rehti hoon jahan makkhan wale biscuit aur meethe cake bhare pade hain!\" Shauq se Muni sabziyon ki tokri mein baith kar Romi ke sath shehar chali gayi. Bakery se badam wale biscuit aur leemu ke cake ki mazedaar khushboo aa rahi thi! Magar jaise hi Muni ne biscuit ka ek tukda khaya, bahar horn bajate truckon se farsh badalon ki garaj ki tarah hilne laga! Khidki se tez rangeen battiyan chamaktin, aur karigar har ghante dhaat ki badi tray zor se patakhte rahe! Bechaari Muni har shor par dar kar uchhal padti aur na aaram se kha saki, na so saki. Subah hote hi Muni ne Romi ko gale lagaya aur boli, \"Tumhare cake bohot maze ke hain, magar mujhe apna pur-sukoon khet aur taare yaad aa rahe hain!\" Doodh ki gari par baith kar Muni khushi se ghar laut aayi.",
+          "moral": "Shor aur khauf ki aasayishon se sada aur pur-sukoon zindagi zyada behtar hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "town mouse country mouse new story",
+          "peaceful simple life kids tale",
+          "bedtime reading app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شہری اور دیہاتی چوہا نئی کہانی",
+          "سادگی اور سکون",
+          "shehri aur dehati chuha kahani",
+          "bachon ki moral kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-020",
+      "category_code": "C-002",
+      "story_number_in_category": 10,
+      "topic": "The Frog and the Ox",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-020-EN",
+          "dir": "ltr",
+          "title": "Tidda and the Melon Cart",
+          "story": "Near a sunny farm pond lived a cheerful little green frog named Tidda. Every morning, Tidda watched strong, gentle ox Motu pull heavy wooden carts full of sweet sugarcane down the farm road. Watching Motu move big loads easily, boastful Tidda croaked loudly to the watching ducks, \"Moving heavy things is easy! I am just as strong as Motu, and I can pull big loads too!\" His wise mother smiled softly and warned, \"Every animal has special gifts, Tidda. Frogs are made for leaping lightly, not pulling heavy loads.\" Refusing to listen, proud Tidda spotted a big, heavy round melon resting on the muddy path. Quickly, he tied one end of a long grass stem around the melon and looped the other end around his waist. \"Watch closely, everyone!\" Tidda shouted proudly, digging his tiny webbed feet into the mud and pulling backward with all his strength! Stretch, pull, snap! The tight grass stem snapped right in half! Little Tidda tumbled backward and landed splash in a soft pile of wet cabbage leaves while the ducks chuckled kindly. Walking over, friendly Motu nudged the heavy melon gently aside and smiled, \"You jump higher than anyone, Tidda, and that is your special gift!\"",
+          "moral": "Know your own strengths instead of foolishly copying others.",
+          "word_count": 202
+        },
+        "ur": {
+          "lang_code": "CS-020-UR",
+          "dir": "rtl",
+          "title": "ٹڈا اور بھاری خربوزہ",
+          "story": "کھیت کے تالاب کے پاس ٹڈا نام کا ایک خوش مزاج ننھا ہرا مینڈک رہتا تھا۔ ہر صبح ٹڈا طاقتور اور نرم دل بیل موتو کو میٹھے گنے سے بھری لکڑی کی بھاری گاڑی کھینچتے دیکھتا۔ موتو کو آسانی سے وزن اٹھاتے دیکھ کر ٹڈا بطخوں کے سامنے شیخی مار کر بولا، \"بھاری چیزیں کھینچنا تو بہت آسان ہے! میں بھی موتو جتنا طاقتور ہوں!\" اس کی امی نے پیار سے سمجھایا، \"ہر جانور میں الگ خوبی ہوتی ہے، ٹڈا۔ مینڈک ہلکی اونچی چھلانگیں لگانے کے لیے بنے ہیں، وزن کھینچنے کے لیے نہیں۔\" مگر ضدی ٹڈا نہ مانا۔ اس نے راستے میں پڑے ایک بڑے، گول خربوزے کو دیکھا۔ فوراً اس نے گھاس کی ایک لمبی ڈوری کا ایک سرا خربوزے سے اور دوسرا اپنی کمر سے باندھا۔ وہ زور سے بولا، \"سب غور سے دیکھو!\" پھر اس نے اپنے ننھے پاؤں مٹی میں جمائے اور پوری طاقت سے پیچھے کھینچا! کھینچتے ہی گھاس کی ڈوری درمیان سے ٹوٹ گئی! ننھا ٹڈا الٹا لڑھک کر گوبھی کے گیلے پتوں کے نرم ڈھیر پر جا گرا اور بطخیں مسکرا دیں۔ دوست موتو نے پاس آ کر خربوزہ ایک طرف ہٹایا اور مسکرا کر کہا، \"ٹڈا، تم سب سے اونچا کود سکتے ہو، یہی تمہاری خاص خوبی ہے!\"",
+          "moral": "دوسروں کی بے جا نقل کرنے کے بجائے اپنی اصلی صلاحیت کو پہچانو۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-020-RMU",
+          "dir": "ltr",
+          "title": "Tidda Aur Bhaari Kharbooza",
+          "story": "Khet ke talaab ke paas Tidda naam ka ek khush-mizaj nanha hara mendak rehta tha. Har subah Tidda taqatwar aur narm dil bail Motu ko meethe ganne se bhari lakri ki bhaari gari kheench'te dekhta. Motu ko aasani se wazan uthate dekh kar Tidda batakhon ke saamne sheikhi maar kar bola, \"Bhaari cheezein kheenchna toh bohot aasan hai! Main bhi Motu jitna taqatwar hoon!\" Uski Ammi ne pyar se samjhaya, \"Har janwar mein alag khoobi hoti hai, Tidda. Mendak halki oonchi chhalangein lagane ke liye bane hain, wazan kheenchne ke liye nahi.\" Magar ziddi Tidda na maana. Usne raste mein pade ek bade, gol kharbooze ko dekha. Fauran usne ghaas ki ek lambi dori ka ek sira kharbooze se aur doosra apni kamar se baandha. Woh zor se bola, \"Sab ghaur se dekho!\" Phir usne apne nanhe paon mitti mein jamaye aur poori taqat se peeche kheencha! Kheench'te hi ghaas ki dori darmiyan se toot gayi! Nanha Tidda ulta ludhak kar gobhi ke geele patton ke narm dher par ja gira aur batakhein muskura dein. Dost Motu ne paas aa kar kharbooza ek taraf hataya aur muskura kar kaha, \"Tidda, tum sab se ooncha kood sakte ho, yahi tumhari khaas khoobi hai!\"",
+          "moral": "Doosron ki be-ja naqal karne ke bajaye apni asli salahiyat ko pehchano.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "frog and ox original story",
+          "know your strengths kids tale",
+          "funny animal stories app",
+          "bedtime reading"
+        ],
+        "ur_rmu": [
+          "مینڈک اور بیل نئی کہانی",
+          "اپنی صلاحیت پہچانو",
+          "mendak aur bail kahani",
+          "bachon ki dilchasp kahaniyan"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-12",
+  "category_code": "C-010",
+  "story_codes": ["CS-056", "CS-057", "CS-058", "CS-059", "CS-060"],
+  "stories": [
+    {
+      "story_code": "CS-056",
+      "category_code": "C-010",
+      "story_number_in_category": 1,
+      "topic": "The Mystery of the Museum",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-056-EN",
+          "dir": "ltr",
+          "title": "The Missing Silver Watch",
+          "story": "On Saturday morning, Grade Four visited the quiet City History Museum with Miss Sadia. Ten-year-old Zoya loved looking at shiny brass lamps, painted clay bowls, and an old silver watch sitting inside a neat glass box. While the class walked into the next hall, Zoya stopped to tie her shoelace beside her friend Bilal. Suddenly, Zoya gasped softly! The glass box lid stood slightly open, and the old silver watch was completely gone! Bilal worried someone might have taken it, yet Zoya smiled calmly and looked closely at the floor like a smart detective. Right beside the wooden stand lay soft white fur tufts and a faint trail of dusty paw prints! Following the small tracks quietly past two tall stone statues, the two friends peeked behind a big red velvet curtain in the corner. Sitting softly on an old cushion was Mishi, the museum guard's playful white kitten, batting happily at the silver watch's blue ribbon! Calling the smiling guard Uncle Karim gently, Zoya helped return the safe silver watch inside the locked glass box. Uncle Karim thanked both observant children warmly and showed them extra ancient coins as a special reward.",
+          "moral": "Calm observation and smart thinking help solve tricky mysteries.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-056-UR",
+          "dir": "rtl",
+          "title": "گمشدہ چاندی کی گھڑی",
+          "story": "ہفتے کی صبح چوتھی جماعت استانی سعدیہ کے ساتھ شہر کے پُرسکون عجائب گھر کی سیر کو گئی۔ دس سالہ زویا کو پیتل کے چراغ، مٹی کے رنگین پیالے اور شیشے کے ڈبے میں رکھی پرانی چاندی کی گھڑی دیکھنا بہت اچھا لگا۔ جب کلاس اگلے کمرے میں گئی تو زویا اپنے دوست بلال کے ساتھ جوتے کا تسمہ باندھنے رکی۔ اچانک زویا حیرت سے چونک اٹھی! شیشے کے ڈبے کا ڈھکن تھوڑا کھلا تھا اور پرانی چاندی کی گھڑی غائب تھی! بلال گھبرا گیا کہ شاید کوئی لے گیا، مگر زویا نے پرسکون ہو کر غور سے فرش کو دیکھا۔ لکڑی کی میز کے پاس سفید بالوں کے نرم گچھے اور مٹی کے ننھے پنجوں کے نشان بنے تھے! نشانوں کے پیچھے پیچھے دو اونچے پتھر کے مجسموں کے پاس سے گزر کر دونوں نے کونے میں لگے بڑے لال پردے کے پیچھے جھانکا۔ وہاں پرانی گدی پر عجائب گھر کے چوکیدار کی سفید بلی کا بچہ مشی بیٹھا گھڑی کے نیلے ربن سے کھیل رہا تھا! زویا نے فوراً مسکراتے چوکیدار کریم چچا کو بلایا اور گھڑی واپس محفوظ شیشے میں رکھوائی۔ کریم چچا نے دونوں ہوشیار بچوں کا شکریہ ادا کیا اور خوش ہو کر انہیں پرانے سکے دکھائے۔",
+          "moral": "پُرسکون رہ کر غور سے دیکھنے سے مشکل پہیلیاں بھی آسانی سے حل ہو جاتی ہیں۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-056-RMU",
+          "dir": "ltr",
+          "title": "Gumshuda Chandi Ki Ghadi",
+          "story": "Hafte ki subah chauthi jamaat ustani Sadia ke sath shehar ke pur-sukoon ajaib-ghar ki sair ko gayi. Das saala Zoya ko peetal ke charagh, mitti ke rangeen pyale aur sheeshe ke dabbe mein rakhi purani chandi ki ghadi dekhna bohot acha laga. Jab class agle kamre mein gayi toh Zoya apne dost Bilal ke sath joote ka tasma baandhne ruki. Achanak Zoya hairat se chaunk uthi! Sheeshe ke dabbe ka dhakkan thoda khula tha aur purani chandi ki ghadi ghayab thi! Bilal ghabra gaya ke shayad koi le gaya, magar Zoya ne pur-sukoon ho kar ghaur se farsh ko dekha. Lakri ki mez ke paas safed baalon ke narm guchhe aur mitti ke nanhe panjon ke nishan bane the! Nishanon ke peeche peeche do oonche pathar ke mujassamon ke paas se guzar kar dono ne kone mein lage bade laal parde ke peeche jhanka. Wahan purani gaddi par ajaib-ghar ke chaukidar ki safed billi ka bacha Mishi baitha ghadi ke neele ribbon se khel raha tha! Zoya ne fauran muskurate chaukidar Kareem Chacha ko bulaya aur ghadi wapas mehfooz sheeshe mein rakhwayi. Kareem Chacha ne dono hoshyar bachon ka shukriya ada kiya aur khush ho kar unhein purane sikke dikhaye.",
+          "moral": "Pur-sukoon reh kar ghaur se dekhne se mushkil paheliyan bhi aasani se hal ho jaati hain.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": ["museum mystery story for kids", "detective stories for children", "kids adventure app", "ages 6 to 10"],
+        "ur_rmu": ["عجائب گھر کا راز کہانی", "بچوں کی جاسوسی کہانیاں", "museum mystery kahani", "bachon ki dilchasp kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-057",
+      "category_code": "C-010",
+      "story_number_in_category": 2,
+      "topic": "The Old Map",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-057-EN",
+          "dir": "ltr",
+          "title": "The Orchard Tin Map",
+          "story": "While cleaning Grandpa's dusty wooden garden shed one cool Saturday afternoon, nine-year-old Fahad and his sister Hira opened a small red tin tea box. Tucked inside lay a folded yellow paper map drawn in neat brown ink! Excitedly, they read the first clue aloud: \"Stand beside the old mulberry tree, count twenty steps east toward the sun, and look beneath the heart-shaped stone.\" Smiling brightly, the two siblings grabbed a small garden spade and hurried into the sunny orchard. First, they found the crooked mulberry tree near the brick wall. Counting carefully together, they reached a mossy stone shaped just like a heart! Heart beating fast, Fahad lifted the smooth stone gently while Hira dug carefully into the soft earth below. Clink! Out came a neat little iron box wrapped tightly in oilcloth! Turning the tiny rusty latch together, they opened the lid expecting gold coins. Instead, inside sat twelve colorful glass marbles, a shiny silver whistle, and a faded smiling photo of Grandpa as a young boy! Reading Grandpa's sweet note, saying shared memories are life's finest treasure, both children ran happily inside to play marbles with Grandpa.",
+          "moral": "Curiosity and teamwork lead to wonderful discoveries and shared joy.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-057-UR",
+          "dir": "rtl",
+          "title": "باغ کا پرانا نقشہ",
+          "story": "ہفتے کی ٹھنڈی دوپہر کو دادا جان کے باغ کا لکڑی والا کمرہ صاف کرتے ہوئے نو سالہ فہد اور اس کی بہن حرا کو چائے کا ایک چھوٹا لال ٹین کا ڈبہ ملا۔ اندر تہہ کیا ہوا پیلا کاغذ کا پرانا نقشہ رکھا تھا جس پر بھوری سیاہی سے کچھ لکھا تھا! دونوں نے خوشی سے پہلا اشارہ پڑھا: \"بوڑھے شہتوت کے درخت کے پاس کھڑے ہو کر سورج کی طرف بیس قدم گنو، اور دل کی شکل والے پتھر کے نیچے دیکھو۔\" دونوں بہن بھائی چھوٹی کھرپی لے کر دھوپ والے باغ میں دوڑے۔ انہیں اینٹوں کی دیوار کے پاس ٹیڑھا شہتوت کا درخت مل گیا۔ مل کر بیس قدم گننے کے بعد وہ دل کی شکل کے پتھر تک پہنچے! فہد نے پتھر ہٹایا اور حرا نے نیچے کی نرم مٹی کھودی۔ ٹن! مضبوط کپڑے میں لپٹا لوہے کا ایک چھوٹا ڈبہ باہر نکلا! دونوں نے سونے کے سکوں کی امید سے ڈبہ کھولا، مگر اندر شیشے کے بارہ رنگین بنٹے، چمکتی چاندی کی سیٹی اور دادا جان کے بچپن کی مسکراتی تصویر رکھی تھی! دادا جان کا پیارا خط پڑھ کر کہ اچھی یادیں ہی سب سے بڑا خزانہ ہیں، دونوں خوشی سے دادا جان کے ساتھ بنٹے کھیلنے اندر دوڑ گئے۔",
+          "moral": "تجسس اور مل کر تلاش کرنے سے زندگی کے پیارے خزانے اور خوشیاں ملتی ہیں۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-057-RMU",
+          "dir": "ltr",
+          "title": "Baagh Ka Purana Naqsha",
+          "story": "Hafte ki thandi dopehar ko Dada Jaan ke bagh ka lakri wala kamra saaf karte hue nau saala Fahad aur uski behan Hira ko chai ka ek chota laal tin ka dabba mila. Andar teh kiya hua peela kaghaz ka purana naqsha rakha tha jis par bhoori syahi se kuch likha tha! Dono ne khushi se pehla ishara parha: \"Boorhe shehtoot ke darakht ke paas khade ho kar sooraj ki taraf bees qadam gino, aur dil ki shakal wale pathar ke neeche dekho.\" Dono behan bhai choti khurpi le kar dhoop wale bagh mein daude. Unhein eenton ki deewar ke paas tedha shehtoot ka darakht mil gaya. Mil kar bees qadam ginne ke baad woh dil ki shakal ke pathar tak pohanche! Fahad ne pathar hataya aur Hira ne neeche ki narm mitti khodi. Tan! Mazboot kapray mein lipta lohe ka ek chota dabba bahar nikla! Dono ne sone ke sikkon ki umeed se dabba khola, magar andar sheeshe ke barah rangeen bante, chamakti chandi ki seeti aur Dada Jaan ke bachpan ki muskurati tasweer rakhi thi! Dada Jaan ka pyara khat parh kar ke achi yaadein hi sab se bada khazana hain, dono khushi se Dada Jaan ke sath bante khelne andar daud gaye.",
+          "moral": "Tajassus aur mil kar talash karne se zindagi ke pyare khazane aur khushiyan milti hain.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": ["old treasure map kids story", "backyard adventure story", "kids mystery app", "bedtime stories"],
+        "ur_rmu": ["پرانا نقشہ اور خزانہ کہانی", "بچوں کی مہم جوئی کی کہانیاں", "purana naqsha kahani", "bachon ki adventure stories"]
+      }
+    },
+    {
+      "story_code": "CS-058",
+      "category_code": "C-010",
+      "story_number_in_category": 3,
+      "topic": "The Secret Tunnel",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-058-EN",
+          "dir": "ltr",
+          "title": "The Library Book Passage",
+          "story": "After afternoon classes at their old stone village school, ten-year-old Usman and his cousin Amina chased a bouncing red tennis ball behind the library wall. Suddenly, the red ball rolled straight through thick green bushes and vanished inside a low stone arch! Pushing the leaves apart carefully, Usman gasped! Hidden behind the vines sat a cool, narrow brick tunnel leading right under the garden! Instead of entering the dark passage blindly, smart Amina ran inside to call Sir Tariq, who brought two bright battery torches and joined them happily. Shining the warm yellow beams ahead, the three explorers walked slowly across the clean dry brick floor. Halfway through, Amina picked up their red tennis ball beside a small wooden door at the far end! Gently pushing the unlocked door open, they stepped straight into a dusty forgotten storage room beneath the school library! Lining the walls stood three wooden shelves packed with colorful old animal storybooks and painted globe maps waiting cleanly under dust sheets! Sir Tariq smiled with delight, saying the forgotten tunnel was an old cool hallway built fifty years ago. Together, they carried the rescued picture books upstairs to share with the whole school.",
+          "moral": "Smart safety and curiosity turn explorations into safe, exciting discoveries.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-058-UR",
+          "dir": "rtl",
+          "title": "کتابوں والی خفیہ سرنگ",
+          "story": "گاؤں کے پرانے اسکول میں چھٹی کے بعد دس سالہ عثمان اور اس کی چچازاد آمنہ لائبریری کی دیوار کے پیچھے لال گیند کے پیچھے بھاگے۔ اچانک گیند گھنی ہری جھاڑیوں سے گزر کر پتھر کے گول راستے کے اندر غائب ہو گئی! پتے ہٹانے پر عثمان حیرت سے دنگ رہ گیا! بیلوں کے پیچھے اینٹوں کی ایک ٹھنڈی اور تنگ سرنگ بنی تھی جو باغ کے نیچے جاتی تھی! اندھیرے میں اکیلے گھسنے کے بجائے عقلمند آمنہ دوڑ کر استاد طارق کو بلا لائی، جو دو تیز ٹارچیں لے کر ساتھ آ گئے۔ روشنی آگے ڈالتے ہوئے تینوں آہستہ آہستہ خشک اینٹوں والے فرش پر چلے۔ آدھے راستے میں آمنہ کو لال گیند لکڑی کے ایک چھوٹے دروازے کے پاس مل گئی! ہلکا سا دھکا دے کر دروازہ کھولا تو وہ اسکول کی لائبریری کے نیچے بنے ایک پرانے بھولے ہوئے کمرے میں جا پہنچے! دیواروں کے ساتھ لکڑی کی تین الماریاں تھیں جن میں رنگین پرانی کہانیوں کی کتابیں اور دنیا کے نقشے محفوظ رکھے تھے! استاد طارق نے خوشی سے بتایا کہ یہ پچاس سال پرانا ٹھنڈا راستہ تھا۔ سب نے مل کر کتابیں اوپر پہنچائیں تاکہ پورا اسکول پڑھ سکے۔",
+          "moral": "ہوشیاری اور حفاظت کا خیال رکھتے ہوئے تلاش کرنے سے شاندار اور محفوظ دریافتیں ہوتی ہیں۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-058-RMU",
+          "dir": "ltr",
+          "title": "Kitabon Wali Khufiya Surang",
+          "story": "Gaon ke purane school mein chhutti ke baad das saala Usman aur uski chachazad Amina library ki deewar ke peeche laal gend ke peeche bhaage. Achanak gend ghani hari jhadiyon se guzar kar pathar ke gol raste ke andar ghayab ho gayi! Patte hatane par Usman hairat se dang reh gaya! Belon ke peeche eenton ki ek thandi aur tang surang bani thi jo bagh ke neeche jaati thi! Andhere mein akele ghusne ke bajaye aqalmand Amina daud kar Ustad Tariq ko bula laayi, jo do tez torchein le kar sath aa gaye. Roshni aage daalte hue teeno aahista aahista khushk eenton wale farsh par chale. Aadhe raste mein Amina ko laal gend lakri ke ek chote darwaze ke paas mil gayi! Halka sa dhakka de kar darwaza khola toh woh school ki library ke neeche bane ek purane bhoole hue kamre mein ja pohanche! Deewaron ke sath lakri ki teen almariyan thin jin mein rangeen purani kahaniyon ki kitabein aur duniya ke naqshe mehfooz rakhe the! Ustad Tariq ne khushi se bataya ke yeh pachas saal purana thanda rasta tha. Sab ne mil kar kitabein upar pohanchayin taake poora school parh sake.",
+          "moral": "Hoshyari aur hifazat ka khayal rakhte hue talash karne se shandar aur mehfooz daryaftein hoti hain.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": ["secret tunnel kids adventure", "safe school mystery story", "children story app", "ages 6 to 10 reading"],
+        "ur_rmu": ["خفیہ سرنگ کا راز کہانی", "بہادری اور ہوشیاری", "khufiya surang kahani", "bachon ki pur-asrar kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-059",
+      "category_code": "C-010",
+      "story_number_in_category": 4,
+      "topic": "The Midnight Adventure",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-059-EN",
+          "dir": "ltr",
+          "title": "The Tap-Tap Visitor",
+          "story": "Around midnight, the quiet house lay dark under bright silver stars. Suddenly, nine-year-old Sami woke up hearing a strange sound from the back porch: tap, tap, tap! His heart beat fast as he listened closely from his warm bed. Instead of hiding nervously beneath his pillow, brave Sami slipped on his slippers and gently woke his elder brother Imran in the next bed. Holding a bright flashlight together, the two boys tiptoed quietly into the kitchen and peeked carefully through the safe glass window before opening any door. Shining the light across the moonlight-washed porch, both boys burst into quiet giggles! There stood no scary ghost, only a round, prickly baby hedgehog nudging an empty plastic cup across the tiles! Nearby, their puppy's water bowl had flipped upside down in the evening breeze, leaving the thirsty little visitor searching for a drink! Smiling warmly, Imran unlocked the porch door while Sami poured cool fresh water into a shallow clay dish. Setting it gently near the bushes, they stepped back quietly. Happily, the tiny hedgehog sipped cool water under glowing fireflies before waddling safely back into the garden.",
+          "moral": "Checking strange noises calmly with courage replaces fear with kindness.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-059-UR",
+          "dir": "rtl",
+          "title": "آدھی رات کی کھٹ کھٹ",
+          "story": "آدھی رات کو پورا گھر روشن ستاروں کے نیچے خاموشی میں ڈوبا ہوا تھا۔ اچانک نو سالہ سمیع پچھلے برآمدے سے آنے والی ایک عجیب آواز سن کر جاگ گیا: ٹک، ٹک، ٹک! بستر میں لیٹے لیٹے اس کا دل تیزی سے دھڑکنے لگا۔ تکیے کے نیچے ڈر کر چھپنے کے بجائے بہادر سمیع نے چپلیں پہنیں اور ساتھ والے بستر پر سوئے اپنے بڑے بھائی عمران کو جگایا۔ ہاتھ میں روشن ٹارچ لیے دونوں بھائی چپکے سے باورچی خانے میں گئے اور دروازہ کھولنے سے پہلے محفوظ شیشے والی کھڑکی سے باہر جھانکا۔ چاندنی میں نہائے برآمدے پر روشنی پڑتے ہی دونوں بھائی چپکے سے ہنس پڑے! وہاں کوئی ڈراؤنا بھوت نہیں تھا، بلکہ ایک گول مٹول کانٹوں والا ننھا جانور پلاسٹک کے خالی کپ کو فرش پر دھکیل رہا تھا! پاس ہی شام کی ہوا سے ان کے پلے کے پانی کا پیالہ الٹ گیا تھا، اس لیے پیاسا مہمان پانی ڈھونڈ رہا تھا! عمران نے مسکرا کر دروازہ کھولا اور سمیع نے مٹی کے پیالے میں تازہ ٹھنڈا پانی ڈال کر جھاڑیوں کے پاس رکھ دیا۔ پیاسا ننھا جانور جگنوؤں کی روشنی میں پانی پی کر آرام سے باغ میں لوٹ گیا۔",
+          "moral": "ہمت اور سمجھداری سے دیکھنے پر ہر انجان ڈر ختم ہو جاتا ہے اور نیکی کرنے کا موقع ملتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-059-RMU",
+          "dir": "ltr",
+          "title": "Aadhi Raat Ki Khat Khat",
+          "story": "Aadhi raat ko poora ghar roshan sitaron ke neeche khamoshi mein dooba hua tha. Achanak nau saala Sami pichle baramde se aane wali ek ajeeb aawaz sun kar jaag gaya: tak, tak, tak! Bistar mein laite laite uska dil tezi se dhadakne laga. Takiye ke neeche dar kar chhupne ke bajaye bahadur Sami ne chappalein pehnin aur sath wale bistar par soye apne bade bhai Imran ko jagaya. Haath mein roshan torch liye dono bhai chupke se bawarchi khane mein gaye aur darwaza kholne se pehle mehfooz sheeshe wali khidki se bahar jhanka. Chandni mein nahaye baramde par roshni padte hi dono bhai chupke se hans pade! Wahan koi daraona bhoot nahi tha, balke ek gol matol kaanton wala nanha janwar plastic ke khali cup ko farsh par dhakel raha tha! Paas hi shaam ki hawa se unke pille ke paani ka pyala ulat gaya tha, isliye pyasa mehman paani dhoond raha tha! Imran ne muskura kar darwaza khola aur Sami ne mitti ke pyale mein taza thanda paani daal kar jhadiyon ke paas rakh diya. Pyasa nanha janwar jugnuon ki roshni mein paani pi kar aaram se bagh mein laut gaya.",
+          "moral": "Himmat aur samajhdari se dekhne par har anjaan dar khatam ho jata hai aur neki karne ka mauqa milta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": ["midnight adventure story for kids", "overcoming fear at night", "kids mystery app", "bedtime reading"],
+        "ur_rmu": ["آدھی رات کا ایڈونچر کہانی", "رات کے ڈر پر قابو پانا", "aadhi raat ka adventure kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-060",
+      "category_code": "C-010",
+      "story_number_in_category": 5,
+      "topic": "The Missing Library Book",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-060-EN",
+          "dir": "ltr",
+          "title": "The Missing Space Book",
+          "story": "On Thursday morning, Miss Salma looked sadly at the empty space on Shelf Three of the school library. \"Class, our shiny blue Planet Book has disappeared!\" she said gently. \"Did anyone forget to sign it back in?\" Eight-year-old Sara felt her stomach flip! She remembered reading that exact blue Planet Book on Monday afternoon, yet when she searched inside her own schoolbag, it wasn't there! Instead of staying quiet out of fear, brave Sara raised her hand honestly and stood up. \"Miss Salma, I read it on Monday during library hour, yet I cannot find it in my bag!\" she explained clearly. Miss Salma smiled warmly at Sara's honesty and asked her to retrace her steps slowly from Monday afternoon. Thinking calmly like a detective, Sara remembered coughing softly after library class and walking straight to Nurse Nadia's room for a glass of warm water! Hurrying down the corridor with Miss Salma, Sara peeked inside the neat wooden Lost-and-Found basket outside the nurse's door. Right under a blue scarf sat the shiny blue Planet Book! Relieved and smiling, Sara placed the book safely back onto Shelf Three and promised to always check her things carefully.",
+          "moral": "Speaking the truth calmly helps solve problems and keeps trust strong.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-060-UR",
+          "dir": "rtl",
+          "title": "لائبریری کی گمشدہ کتاب",
+          "story": "جمعرات کی صبح استانی سلمیٰ نے اسکول کی لائبریری کے تیسرے خانے میں خالی جگہ دیکھ کر اداسی سے کہا، \"بچو، ہماری چمکتی نیلی سیاروں والی کتاب غائب ہو گئی ہے! کیا کوئی اسے واپس رکھنا بھول گیا؟\" آٹھ سالہ سارہ کا دل گھبرا گیا! اسے یاد آیا کہ اس نے پیر کی دوپہر کو وہی کتاب پڑھی تھی، مگر بستہ دیکھنے پر کتاب اندر نہیں تھی! ڈر کے مارے چپ رہنے کے بجائے سارہ نے ہمت سے ہاتھ اٹھایا اور سچ بولا، \"استانی سلمیٰ، میں نے پیر کو کتاب پڑھی تھی، مگر وہ میرے بستے میں نہیں مل رہی!\" استانی سلمیٰ نے سارہ کی سچائی پر مسکرا کر کہا کہ وہ پیر کی دوپہر والے سارے راستے یاد کرے۔ سارہ نے دھیان سے سوچا تو یاد آیا کہ لائبریری کے بعد اسے کھانسی آئی تھی اور وہ پانی پینے نرس نادیہ کے کمرے میں گئی تھی! دونوں جلدی سے برآمدے سے گزر کر نرس کے کمرے کے باہر رکھی کھوئی ہوئی چیزوں کی ٹوکری کے پاس پہنچیں۔ نیلے دوپٹے کے نیچے نیلی سیاروں والی کتاب محفوظ رکھی تھی! سارہ نے خوشی سے کتاب واپس رکھی اور ہمیشہ دھیان رکھنے کا وعدہ کیا۔",
+          "moral": "سچ بولنے اور غور سے یاد کرنے سے مشکل آسانی سے حل ہو جاتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-060-RMU",
+          "dir": "ltr",
+          "title": "Library Ki Gumshuda Kitab",
+          "story": "Jumerat ki subah Ustani Salma ne school ki library ke teesre khane mein khali jagah dekh kar udaasi se kaha, \"Bacho, hamari chamakti neeli sayyaron wali kitab ghayab ho gayi hai! Kya koi use wapas rakhna bhool gaya?\" Aath saala Sara ka dil ghabra gaya! Use yaad aaya ke usne Peer ki dopehar ko wahi kitab parhi thi, magar basta dekhne par kitab andar nahi thi! Dar ke maare chup rehne ke bajaye Sara ne himmat se haath uthaya aur sach bola, \"Ustani Salma, maine Peer ko kitab parhi thi, magar woh mere baste mein nahi mil rahi!\" Ustani Salma ne Sara ki sachai par muskura kar kaha ke woh Peer ki dopehar wale saare raste yaad kare. Sara ne dhyan se socha toh yaad aaya ke library ke baad use khaansi aayi thi aur woh paani peene Nurse Nadia ke kamre mein gayi thi! Dono jaldi se baramde se guzar kar nurse ke kamre ke bahar rakhi khoyi hui cheezon ki tokri ke paas pohanchin. Neele dupatte ke neeche neeli sayyaron wali kitab mehfooz rakhi thi! Sara ne khushi se kitab wapas rakhi aur hamesha dhyan rakhne ka wada kiya.",
+          "moral": "Sach bolne aur ghaur se yaad karne se mushkil aasani se hal ho jaati hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": ["missing library book story", "honesty and responsibility kids tale", "school mystery stories app", "ages 6 to 10"],
+        "ur_rmu": ["لائبریری کی گمشدہ کتاب کہانی", "سچائی اور ذمہ داری", "library ki gumshuda kitab kahani", "bachon ki school stories"]
+      }
+    }
+  ]
+}

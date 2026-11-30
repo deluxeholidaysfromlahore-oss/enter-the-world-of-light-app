@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-14",
+  "category_code": "C-012",
+  "story_codes": ["CS-066", "CS-067", "CS-068", "CS-069", "CS-070"],
+  "stories": [
+    {
+      "story_code": "CS-066",
+      "category_code": "C-012",
+      "story_number_in_category": 1,
+      "topic": "The Little Hero of Pakistan",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-066-EN",
+          "dir": "ltr",
+          "title": "Hamza's 14th August Duty",
+          "story": "On a sunny August morning in Lahore, nine-year-old Hamza helped his friends hang shiny green and white paper flags across their quiet street. Everyone cheered happily for Pakistan's Independence Day! While carrying extra string toward the corner primary school, Hamza stopped suddenly and frowned. Right near the busy school gate, the heavy cement cover over a deep rainwater drain had cracked and slipped sideways, leaving a wide open hole! In ten minutes, small children and elderly neighbors would walk past that gate for the morning flag song! \"Wait!\" Hamza thought quickly. \"Loving my country means keeping its people safe too!\" Immediately, Hamza ran home and called his elder brother Salman. Together, they stacked four neat red bricks safely around the open edge and tied a bright orange cloth onto a tall stick so nobody could step inside by mistake. Next, Salman helped phone the neighborhood office while Hamza stood nearby politely guiding passing bicycles and walking elders safely around the hole. Within an hour, a cheerful city worker arrived and fitted a strong new cover cleanly. Everyone clapped for helpful Hamza, calling him their neighborhood's little hero of Pakistan!",
+          "moral": "Loving your country means keeping its streets clean and its people safe.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-066-UR",
+          "dir": "rtl",
+          "title": "پاکستان کا ننھا ہیرو",
+          "story": "چودہ اگست کی روشن صبح کو لاہور کی ایک پُرسکون گلی میں نو سالہ حمزہ اپنے دوستوں کے ساتھ ہرے اور سفید کاغذ کی جھنڈیاں لگا رہا تھا۔ سب بچے پاکستان کی آزادی کے دن پر بہت خوش تھے! کونے والے اسکول کی طرف رسی لے جاتے ہوئے حمزہ اچانک رک گیا۔ اسکول کے دروازے کے بالکل پاس بارش کے پانی والی گہری نالی کا سیمنٹ والا ڈھکن ٹوٹ کر ایک طرف کھسک گیا تھا اور گہرا گڑھا کھلا پڑا تھا! دس منٹ بعد چھوٹے بچے اور بزرگ وہاں صبح جھنڈے کے گیت کے لیے آنے والے تھے! حمزہ نے سوچا، \"اپنے وطن سے پیار کرنے کا مطلب لوگوں کو محفوظ رکھنا بھی ہے!\" حمزہ فوراً گھر دوڑا اور اپنے بڑے بھائی سلمان کو بلا لایا۔ دونوں نے مل کر گڑھے کے گرد چار لال اینٹیں رکھیں اور لکڑی پر چمکتا نارنجی کپڑا باندھ دیا تاکہ کوئی غلطی سے اندر نہ گرے۔ پھر سلمان نے محلے کے دفتر فون کیا اور حمزہ وہاں کھڑا سائیکل والوں اور بزرگوں کو آہستہ سے راستہ بتاتا رہا۔ ایک گھنٹے میں صفائی والے بھائی نے آ کر مضبوط نیا ڈھکن لگا دیا۔ سب نے حمزہ کو پاکستان کا ننھا ہیرو کہہ کر تالیاں بجائیں!",
+          "moral": "اپنے ملک سے سچی محبت کا مطلب اس کی گلیوں اور لوگوں کا خیال رکھنا ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-066-RMU",
+          "dir": "ltr",
+          "title": "Pakistan Ka Nanha Hero",
+          "story": "Chaudah August ki roshan subah ko Lahore ki ek pur-sukoon gali mein nau saala Hamza apne doston ke sath hare aur safed kaghaz ki jhandiyan laga raha tha. Sab bache Pakistan ki aazadi ke din par bohot khush the! Kone wale school ki taraf rassi le jaate hue Hamza achanak ruk gaya. School ke darwaze ke bilkul paas barish ke paani wali gehri naali ka cement wala dhakkan toot kar ek taraf khisak gaya tha aur gehra garha khula pada tha! Das minute baad chote bache aur buzurg wahan subah jhande ke geet ke liye aane wale the! Hamza ne socha, \"Apne watan se pyar karne ka matlab logon ko mehfooz rakhna bhi hai!\" Hamza fauran ghar dauda aur apne bade bhai Salman ko bula laaya. Dono ne mil kar garhe ke gird chaar laal eentein rakhin aur lakri par chamakta narangi kapra baandh diya taake koi ghalti se andar na gire. Phir Salman ne mohalle ke daftar phone kiya aur Hamza wahan khada cycle walon aur buzurgon ko aahista se rasta batata raha. Ek ghante mein safai wale bhai ne aa kar mazboot naya dhakkan laga diya. Sab ne Hamza ko Pakistan ka nanha hero keh kar taliyan bajayin!",
+          "moral": "Apne mulk se sachi mohabbat ka matlab iski galiyon aur logon ka khayal rakhna hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": ["little hero of Pakistan story", "14 August kids story", "patriotic children app", "ages 6 to 10"],
+        "ur_rmu": ["پاکستان کا ننھا ہیرو کہانی", "14 اگست بچوں کی کہانی", "pakistan ka nanha hero kahani", "bachon ki watan wali kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-067",
+      "category_code": "C-012",
+      "story_number_in_category": 2,
+      "topic": "The First Day in a Village",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-067-EN",
+          "dir": "ltr",
+          "title": "Bilal's Mustard Field Morning",
+          "story": "Eight-year-old Bilal lived in busy Karachi, where tall buildings and noisy traffic filled every street. One winter holiday, his parents drove him to visit his grandparents' peaceful green village in Punjab for the very first time! Walking into the mud-brick courtyard, Bilal frowned slightly. There were no tall shopping malls, no busy ice-cream trucks, and his tablet game had no signal! Sitting bored on a woven wooden charpai under an old banyan tree, Bilal sighed softly. Just then, his cheerful village cousin Sara walked out holding two small clay bowls and smiled brightly. \"Come help me pick fresh morning breakfast from the farm, Bilal!\" she invited warmly. Curious, Bilal followed Sara past yellow mustard fields to Grandma's friendly brown cow, where he watched warm frothy milk fill a brass pail! Next, Sara showed him how to pull crisp orange carrots straight from cool dark soil and wash them clean under a sparkling hand-pump! At lunchtime, eating soft tandoor roti with fresh homemade butter under sunny blue skies tasted better than any city restaurant! By sunset, watching bright stars shine clearly without city smoke, Bilal smiled happily, loving peaceful village simplicity.",
+          "moral": "Simple village life brings fresh peace, pure food, and warm joy.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-067-UR",
+          "dir": "rtl",
+          "title": "گاؤں میں پہلا دن",
+          "story": "آٹھ سالہ بلال کراچی جیسے بڑے مصروف شہر میں رہتا تھا جہاں اونچی عمارتیں اور گاڑیوں کا شور رہتا تھا۔ سردیوں کی چھٹیوں میں اس کے امی ابو اسے پہلی بار پنجاب میں دادا دادی کے ہرے بھرے گاؤں لے گئے! کچی مٹی کے صحن میں آ کر بلال تھوڑا اداس ہو گیا۔ وہاں نہ بڑی دکانیں تھیں اور نہ ہی اس کے کھیل والے ڈبے میں سگنل آ رہے تھے! پرانے درخت تلے چارپائی پر بیٹھے بلال نے گہرا سانس لیا۔ تبھی اس کی چچازاد بہن سارہ دو مٹی کے پیالے لیے مسکراتی ہوئی آئی اور بولی، \"بلال، آؤ کھیت سے صبح کا تازہ ناشتہ لانے میں میری مدد کرو!\" شوق سے بلال سارہ کے ساتھ پیلے سرسوں کے کھیتوں کے پاس دادی کی بھوری گائے کے پاس گیا، جہاں اس نے پیتل کی بالٹی تازہ گرم دودھ سے بھرتے دیکھی! پھر سارہ نے اسے ٹھنڈی مٹی سے تازہ گاجریں نکالنا اور نلکے کے صاف پانی سے دھونا سکھایا! دوپہر کو کھلے آسمان تلے تازہ مکھن کے ساتھ گرم تندوری روٹی کھانے میں شہر کے ہوٹلوں سے زیادہ مزہ آیا! شام کو گرد اور دھوئیں سے پاک آسمان پر چمکتے ستارے دیکھ کر بلال کو گاؤں کی سادگی سے پیار ہو گیا۔",
+          "moral": "گاؤں کی سادہ زندگی دل کو سکون، تازہ غذا اور خالص خوشیاں دیتی ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-067-RMU",
+          "dir": "ltr",
+          "title": "Gaon Mein Pehla Din",
+          "story": "Aath saala Bilal Karachi jaise bade masroof shehar mein rehta tha jahan oonchi imaratein aur gariyon ka shor rehta tha. Sardiyon ki chhutiyon mein uske Ammi Abbu use pehli baar Punjab mein Dada Dadi ke hare bhare gaon le gaye! Kachi mitti ke sehan mein aa kar Bilal thoda udaas ho gaya. Wahan na badi dukanein thin aur na hi uske khel wale dabbe mein signal aa rahe the! Purane darakht tale charpai par baithe Bilal ne gehra saans liya. Tabhi uski chachazad behan Sara do mitti ke pyale liye muskurati hui aayi aur boli, \"Bilal, aao khet se subah ka taza nashta laane mein meri madad karo!\" Shauq se Bilal Sara ke sath peele sarson ke kheton ke paas Dadi ki bhoori gaye ke paas gaya, jahan usne peetal ki baalti taza garam doodh se bharte dekhi! Phir Sara ne use thandi mitti se taza gajrein nikaalna aur nalke ke saaf paani se dhona sikhaya! Dopehar ko khule aasman tale taza makkhan ke sath garam tandoori roti khane mein shehar ke hotlon se zyada maza aaya! Shaam ko gard aur dhuen se paak aasman par chamakte sitare dekh kar Bilal ko gaon ki saadgi se pyar ho gaya.",
+          "moral": "Gaon ki sada zindagi dil ko sukoon, taza ghiza aur khalis khushiyan deti hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": ["first day in village story", "Pakistan village life for kids", "cultural stories app", "bedtime reading"],
+        "ur_rmu": ["گاؤں میں پہلا دن کہانی", "دیہاتی زندگی اور سادگی", "gaon mein pehla din kahani", "bachon ki pakistani kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-068",
+      "category_code": "C-012",
+      "story_number_in_category": 3,
+      "topic": "The Story of Three Kites",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-068-EN",
+          "dir": "ltr",
+          "title": "The Multan School Kite Contest",
+          "story": "Every spring, the open playground outside Multan Primary School hosted a safe paper kite-making contest with plain cotton thread. Three classmates, Usman, Yasir, and Zoya, each built one bright kite, red, yellow, and green, hoping to win the shiny silver cup alone! First, Usman ran fast across the grass holding his red kite, yet without a helper, his kite wobbled sideways and dropped right onto the dirt! Next, Yasir tried launching his yellow kite while holding his cotton spool in the other hand, only to tangle the white thread around his knees! Last, Zoya tossed her green kite into the breeze, yet it spun in tight circles and nose-dived softly into the grass. Watching from the bench, Coach Tariq smiled gently, \"Kites fly highest with steady teamwork!\" Putting aside their wish to beat each other, the three friends joined hands! Zoya tied light paper tails onto all three kites for smooth balance. Next, Yasir held each cotton spool calmly while Usman stepped back ten paces to catch the open wind cleanly. Working together happily, all three colorful kites rose high into the clear blue sky! Impressed by their friendly cooperation, Coach Tariq awarded the Team Spirit Cup to all three friends.",
+          "moral": "Friendship and teamwork help everyone fly higher together.",
+          "word_count": 201
+        },
+        "ur": {
+          "lang_code": "CS-068-UR",
+          "dir": "rtl",
+          "title": "تین پتنگوں کی کہانی",
+          "story": "ہر بہار میں ملتان کے پرائمری اسکول کے کھلے میدان میں سوتی دھاگے سے محفوظ کاغذی پتنگ اڑانے کا مقابلہ ہوتا تھا۔ تین ہم جماعت عثمان، یاسر اور زویا نے الگ الگ چاندی کا کپ جیتنے کی امید سے لال، پیلی اور ہری پتنگیں بنائیں! پہلے عثمان اکیلا لال پتنگ لے کر گھاس پر دوڑا، مگر مددگار نہ ہونے سے پتنگ ڈگمگا کر نیچے گر گئی! پھر یاسر نے ایک ہاتھ سے چرخی پکڑ کر پیلی پتنگ اڑانے کی کوشش کی، مگر سفید دھاگہ اس کے گھٹنوں میں الجھ گیا! آخر میں زویا نے ہری پتنگ ہوا میں اچھالی، لیکن وہ گول گھوم کر زمین پر آ گری۔ بینچ پر بیٹھے استاد طارق نے مسکرا کر کہا، \"پتنگیں مل جل کر کام کرنے سے سب سے اونچی اڑتی ہیں!\" ایک دوسرے کو ہرانے کی سوچ چھوڑ کر تینوں دوستوں نے ہاتھ ملا لیا! زویا نے توازن کے لیے تینوں پتنگوں کے نیچے ہلکے کاغذ کی دم باندھی۔ پھر یاسر نے چرخی آرام سے سنبھالی جبکہ عثمان دس قدم پیچھے ہٹ کر ہوا کا رخ دیکھ کر پتنگ چھوڑتا گیا۔ مل کر کام کرنے سے تینوں رنگین پتنگیں نیلے آسمان میں اونچی اڑ گئیں، اور استاد نے تینوں کو مل کر جیتنے کا انعام دیا۔",
+          "moral": "دوستی اور مل جل کر کام کرنے سے سب ایک ساتھ کامیابی کی بلندی پر پہنچتے ہیں۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-068-RMU",
+          "dir": "ltr",
+          "title": "Teen Patangon Ki Kahani",
+          "story": "Har bahar mein Multan ke primary school ke khule maidan mein sooti dhage se mehfooz kaghazi patang urane ka muqabla hota tha. Teen hum-jamaat Usman, Yasir aur Zoya ne alag alag chandi ka cup jeetne ki umeed se laal, peeli aur hari patangein banayin! Pehle Usman akela laal patang le kar ghaas par dauda, magar madadgar na hone se patang dagmaga kar neeche gir gayi! Phir Yasir ne ek haath se charkhi pakad kar peeli patang urane ki koshish ki, magar safed dhaga uske ghutnon mein ulajh gaya! Aakhir mein Zoya ne hari patang hawa mein uchhali, lekin woh gol ghoom kar zameen par aa giri. Bench par baithe Ustad Tariq ne muskura kar kaha, \"Patangein mil jul kar kaam karne se sab se oonchi udti hain!\" Ek doosre ko harane ki soch chhod kar teeno doston ne haath mila liya! Zoya ne tawazun ke liye teeno patangon ke neeche halke kaghaz ki dum baandhi. Phir Yasir ne charkhi aaram se sambhali jabke Usman das qadam peeche hat kar hawa ka rukh dekh kar patang chhodta gaya. Mil kar kaam karne se teeno rangeen patangein neele aasman mein oonchi ud gayin, aur ustad ne teeno ko mil kar jeetne ka inaam diya.",
+          "moral": "Dosti aur mil jul kar kaam karne se sab ek sath kamyabi ki bulandi par pohanchte hain.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": ["three kites teamwork story", "Pakistan spring kids tale", "friendship story app", "ages 6 to 10"],
+        "ur_rmu": ["تین پتنگوں کی کہانی", "دوستی اور مل کر کام کرنا", "teen patangon ki kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-069",
+      "category_code": "C-012",
+      "story_number_in_category": 4,
+      "topic": "The Treasure of Taxila",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-069-EN",
+          "dir": "ltr",
+          "title": "Amina's Ancient Clay Carts",
+          "story": "On a sunny Saturday morning, ten-year-old Amina traveled with her parents to visit the ancient ruins of Taxila. Expecting shiny gold crowns and sparkling jewel boxes, Amina felt slightly disappointed walking past quiet grey stone walls and old brick rooms. \"Where is the real treasure, Abbu?\" Amina asked curiously. Smiling warmly, her father introduced her to Uncle Khalid, the cheerful museum guide. Carrying a small notebook, Uncle Khalid led Amina past neat stone streets straight inside the cool Taxila Museum hall. Stopping beside a bright glass case, Uncle Khalid pointed kindly and asked, \"Look closely, Amina! What do you see?\" Leaning near the glass, Amina gasped in delight! Sitting inside were tiny painted clay toy carts, little spinning stone tops, and neat ancient ink pots carved thousands of years ago! \"Children your exact age played with those little carts and learned to write right here in Pakistan long ago!\" Uncle Khalid smiled warmly. Suddenly, every quiet stone wall outside felt alive with real stories! Seeing a tourist drop an empty juice box near an old stone step, Amina picked it up neatly into a bin, promising to protect Pakistan's precious heritage.",
+          "moral": "Historical heritage is our priceless national treasure worth respecting and protecting.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-069-UR",
+          "dir": "rtl",
+          "title": "ٹیکسلا کا قیمتی خزانہ",
+          "story": "ہفتے کی روشن صبح دس سالہ آمنہ اپنے امی ابو کے ساتھ ٹیکسلا کے پرانے کھنڈرات دیکھنے گئی۔ چمکتے سونے کے تاج اور ہیروں کے ڈبوں کی امید رکھنے والی آمنہ پرانی سرمئی پتھر کی دیواریں اور اینٹوں کے کمرے دیکھ کر تھوڑی مایوس ہو گئی۔ اس نے شوق سے پوچھا، \"ابو، اصلی خزانہ کہاں ہے؟\" ابو نے مسکرا کر اسے وہاں کے مہربان رہنما خالد چچا سے ملوایا۔ خالد چچا آمنہ کو صاف ستھری پتھر کی گلیوں سے گزار کر ٹیکسلا کے عجائب گھر کے اندر لے گئے۔ شیشے کے ایک روشن ڈبے کے پاس رک کر انہوں نے پوچھا، \"آمنہ، قریب سے دیکھو تمہیں کیا نظر آتا ہے؟\" آمنہ حیرت اور خوشی سے چونک اٹھی! اندر مٹی کی بنی ننھی کھلونا گاڑیاں، پتھر کے چھوٹے لٹو اور ہزاروں سال پرانی سیاہی کی دواتیں رکھی تھیں! خالد چچا مسکرا کر بولے، \"آمنہ، ہزاروں سال پہلے یہاں پاکستان میں تمہاری عمر کے بچے انہی کھلونوں سے کھیلتے اور لکھنا سیکھتے تھے!\" اچانک باہر کی ہر خاموش دیوار میں کہانیاں زندہ محسوس ہونے لگیں! پاس ہی ایک مسافر کا گرایا خالی ڈبہ اٹھا کر آمنہ نے کوڑے دان میں ڈالا اور پاکستان کے قیمتی پرانے ورثے کی حفاظت کا وعدہ کیا۔",
+          "moral": "تاریخی ورثہ ہمارا انمول قومی خزانہ ہے؛ ہمیں اس کی عزت اور حفاظت کرنی چاہیے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-069-RMU",
+          "dir": "ltr",
+          "title": "Taxila Ka Qeemti Khazana",
+          "story": "Hafte ki roshan subah das saala Amina apne Ammi Abbu ke sath Taxila ke purane khandaraat dekhne gayi. Chamakte sone ke taaj aur heeron ke dabbon ki umeed rakhne wali Amina purani surmai pathar ki deewarein aur eenton ke kamre dekh kar thodi mayoos ho gayi. Usne shauq se poocha, \"Abbu, asli khazana kahan hai?\" Abbu ne muskura kar use wahan ke meherban rehnuma Khalid Chacha se milwaya. Khalid Chacha Amina ko saaf suthri pathar ki galiyon se guzar kar Taxila ke ajaib-ghar ke andar le gaye. Sheeshe ke ek roshan dabbe ke paas ruk kar unhon ne poocha, \"Amina, qareeb se dekho tumhein kya nazar aata hai?\" Amina hairat aur khushi se chaunk uthi! Andar mitti ki bani nanhi khilona gariyan, pathar ke chote lattu aur hazaron saal purani syahi ki dawatein rakhi thin! Khalid Chacha muskura kar bole, \"Amina, hazaron saal pehle yahan Pakistan mein tumhari umar ke bache inhi khilonon se khelte aur likhna seekhte the!\" Achanak bahar ki har khamosh deewar mein kahaniyan zinda mehsoos hone lagin! Paas hi ek musafir ka giraya khali dabba utha kar Amina ne kooday-daan mein daala aur Pakistan ke qeemti purane wirsay ki hifazat ka wada kiya.",
+          "moral": "Tareekhi wirsa hamara anmol qaumi khazana hai; humein iski izzat aur hifazat karni chahiye.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": ["treasure of Taxila kids story", "Pakistan history story for children", "educational kids app", "heritage tale"],
+        "ur_rmu": ["ٹیکسلا کا خزانہ کہانی", "پاکستان کی تاریخی کہانی", "taxila ka khazana kahani", "bachon ki tareekhi kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-070",
+      "category_code": "C-012",
+      "story_number_in_category": 5,
+      "topic": "The Little Gardener of Pakistan",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-070-EN",
+          "dir": "ltr",
+          "title": "Islamabad's Green Street Team",
+          "story": "In a sunny neighborhood in Islamabad, nine-year-old Faris noticed an empty dusty strip of ground beside his street park. Careless passersby had tossed empty wrappers there, leaving zero shade under the hot summer sun. Wishing his street looked green and welcoming, Faris counted his saved pocket money and walked to Baba Rashid's plant nursery down the lane. Smiling warmly at Faris's plan, kind Baba Rashid gave him four healthy young neem saplings and two sweet white jasmine plants for a friendly price! Carrying the small green pots carefully home, Faris invited his four street friends, Hira, Saad, Zain, and Maha, to join his Green Street Team. First, wearing clean cloth gloves, all five children picked up every stray plastic wrapper and dropped them neatly into the street trash bin. Next, they dug soft round holes along the sunny path, planted each sapling gently, and placed neat wooden sticks beside the roots for safe support. Every evening after homework, the friends took turns carrying water buckets! By next spring, white jasmine flowers smelled sweet across the street, cool neem shade welcomed tired elders, and cheerful birds sang proudly in the new leaves.",
+          "moral": "Cleaning our streets and planting trees makes Pakistan green and bright.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-070-UR",
+          "dir": "rtl",
+          "title": "پاکستان کا ننھا مالی",
+          "story": "اسلام آباد کے ایک روشن محلے میں نو سالہ فارس نے گلی کے باغ کے پاس زمین کا ایک خالی اور دھول بھرا حصہ دیکھا۔ لاپرواہ لوگوں نے وہاں خالی کاغذ پھینکے تھے اور تیز دھوپ میں کوئی سایہ بھی نہیں تھا۔ اپنی گلی کو ہرا بھرا بنانے کے شوق میں فارس نے اپنے جمع کیے ہوئے پیسے گنے اور گلی کے آخر میں بابا رشید کے پودوں والے باغیچے گیا۔ فارس کا ارادہ سن کر بابا رشید خوش ہوئے اور کم پیسوں میں اسے نیم کے چار ننھے پودے اور سفید چنبیلی کے دو پودے دیے! فارس نے اپنے چار دوستوں حرا، سعد، زین اور ماہا کو بھی ساتھ ملا لیا۔ سب سے پہلے پانچوں بچوں نے کپڑے کے دستانے پہن کر سارا پلاسٹک کا کچرا اٹھا کر کوڑے دان میں ڈالا۔ پھر انہوں نے نرم مٹی کھودی، پودے لگائے اور سہارے کے لیے چھوٹی لکڑیاں لگائیں۔ ہر شام پڑھائی کے بعد بچے باری باری پانی کی بالٹی لا کر پودوں کو دیتے! اگلی بہار تک پوری گلی سفید چنبیلی کی خوشبو سے مہک اٹھی، نیم کا ٹھنڈا سایہ بن گیا اور نئے پتوں پر پیاری چڑیاں گیت گانے لگیں۔",
+          "moral": "صفائی رکھنے اور نئے پودے لگانے سے ہمارا پاکستان ہرا بھرا اور خوبصورت بنتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-070-RMU",
+          "dir": "ltr",
+          "title": "Pakistan Ka Nanha Maali",
+          "story": "Islamabad ke ek roshan mohalle mein nau saala Faris ne gali ke bagh ke paas zameen ka ek khali aur dhool bhara hissa dekha. Laparwah logon ne wahan khali kaghaz phenke the aur tez dhoop mein koi saya bhi nahi tha. Apni gali ko hara bhara banane ke shauq mein Faris ne apne jama kiye hue paise gine aur gali ke aakhir mein Baba Rashid ke paudon wale bagheeche gaya. Faris ka irada sun kar Baba Rashid khush hue aur kam paison mein use neem ke chaar nanhe paude aur safed chambeli ke do paude diye! Faris ne apne chaar doston Hira, Saad, Zain aur Maha ko bhi sath mila liya. Sab se pehle panchon bachon ne kapray ke dastane pehan kar saara plastic ka kachra utha kar kooday-daan mein daala. Phir unhon ne narm mitti khodi, paude lagaye aur sahare ke liye choti lakriyan lagayin. Har shaam parhai ke baad bache baari baari paani ki baalti la kar paudon ko dete! Agli bahar tak poori gali safed chambeli ki khushboo se mehak uthi, neem ka thanda saya ban gaya aur naye patton par pyari chidiyan geet gaane lagin.",
+          "moral": "Safai rakhne aur naye paude lagane se hamara Pakistan hara bhara aur khoobsurat banta hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": ["plant trees story for kids", "clean and green Pakistan story", "children nature app", "ages 6 to 10"],
+        "ur_rmu": ["پاکستان کا ننھا مالی کہانی", "صفائی اور شجرکاری", "pakistan ka nanha maali kahani", "bachon ki urdu stories"]
+      }
+    }
+  ]
+}

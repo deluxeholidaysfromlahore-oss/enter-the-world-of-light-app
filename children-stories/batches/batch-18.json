@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-18",
+  "category_code": "C-016",
+  "story_codes": [
+    "CS-086",
+    "CS-087",
+    "CS-088",
+    "CS-089",
+    "CS-090"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-086",
+      "category_code": "C-016",
+      "story_number_in_category": 1,
+      "topic": "The Pirate Who Shared His Treasure",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-086-EN",
+          "dir": "ltr",
+          "title": "Captain Sami's Sweet Coconut Chest",
+          "story": "Friendly young Captain Sami sailed his bright blue wooden ship across sunny islands searching for forgotten sunken treasure chests, never taking anything from other ships. One breezy morning, Sami and his small crew lifted a heavy brass-locked wooden chest out of shallow cave sand! Opening the rusty lock together, everyone cheered loudly! Inside sat shiny silver spoons, colorful glass beads, and three round bags of sweet golden dates preserved neatly in honey jars! Sailing back to Harbor Town that evening, Captain Sami noticed the little seaside village looked very quiet. Because strong storms had damaged five fishing boats that week, the village families lacked warm soup and fresh fruit for dinner! Seeing hungry children sitting on the wooden pier, Captain Sami smiled warmly and whispered, \"What good is shiny treasure sitting locked inside one dark cabin?\" Gathering his cheerful crew, Sami carried the big wooden chest straight into the village square! Sharing out sweet honey dates, shiny spoons, and helpful coins so fishermen could mend their torn nets, Sami laughed happily beside grateful neighbors. Everyone danced under warm lanterns, cheering for the kind pirate who shared his treasure gladly.",
+          "moral": "Sharing good fortune brings far more joy than keeping treasure alone.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-086-UR",
+          "dir": "rtl",
+          "title": "کپتان سمیع کا خزانے والا صندوق",
+          "story": "دوستانہ مزاج نوجوان کپتان سمیع اپنے چمکتے نیلے لکڑی کے جہاز پر دھوپ والے جزیروں کے پاس بھولے ہوئے خزانے ڈھونڈتا تھا، مگر کبھی کسی دوسرے جہاز کا سامان نہیں لیتا تھا۔ ایک صبح سمیع اور اس کے ساتھیوں نے غار کی ریت سے پیتل کے تالے والا بھاری صندوق نکالا! تالا کھولتے ہی سب خوشی سے چلائے! اندر چمکتے چاندی کے چمچ، رنگین شیشے کے موتی اور شہد کے مرتبانوں میں محفوظ میٹھی کھجوریں اور سکے رکھے تھے! شام کو ساحل والے قصبے واپس پہنچ کر سمیع نے دیکھا کہ پورا گاؤں بہت خاموش اور اداس تھا۔ اس ہفتے طوفان سے مچھیروں کی پانچ کشتیاں ٹوٹ گئی تھیں، اس لیے گھروں میں تازہ کھانا کم تھا! لکڑی کے کنارے پر بھوکے بچوں کو دیکھ کر سمیع مسکرایا اور بولا، \"بند کمرے میں رکھے خزانے کا کیا فائدہ؟\" سمیع اپنے ساتھیوں سمیت صندوق لے کر گاؤں کے بیچ میں آ گیا! اس کے ساتھیوں نے بھی خوشی سے ہاں میں سر ہلایا۔ اس نے میٹھی کھجوریں، چمچ اور کشتیاں ٹھیک کرانے کے لیے سکے سب میں بانٹ دیے۔ سب نے خوشی سے گرم لالٹینوں کی روشنی میں خوشیاں منائیں اور خزانہ بانٹنے والے مہربان کپتان کے لیے خوب تالیاں بجائیں۔",
+          "moral": "خزانہ اکیلے چھپانے سے زیادہ خوشیاں بانٹ کر خرچ کرنے میں اصل مزہ اور برکت ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-086-RMU",
+          "dir": "ltr",
+          "title": "Kaptan Sami Ka Khazane Wala Sandooq",
+          "story": "Dostana mizaj naujawan Kaptan Sami apne chamakte neele lakri ke jahaaz par dhoop wale jazeeron ke paas bhoole hue khazane dhoondta tha, magar kabhi kisi doosre jahaaz ka saman nahi leta tha. Ek subah Sami aur uske sathiyon ne ghaar ki rait se peetal ke taale wala bhaari sandooq nikaala! Taala kholte hi sab khushi se chillaye! Andar chamakte chandi ke chamach, rangeen sheeshe ke moti aur shehad ke dabbon mein mehfooz meethi khajoorein aur sikke rakhe the! Shaam ko sahil wale qasbe wapas pohanch kar Sami ne dekha ke poora gaon bohot khamosh aur udaas tha. Is hafte toofan se machheron ki paanch kashtiyan toot gayi thin, isliye gharon mein taza khana kam tha! Lakri ke kinare par bhooke bachon ko dekh kar Sami muskuraya aur bola, \"Band kamre mein rakhe khazane ka kya faida?\" Sami apne sathiyon samet sandooq le kar gaon ke beech mein aa gaya! Uske sathiyon ne bhi khushi se haan mein sar hilaya. Usne meethi khajoorein, chamach aur kashtiyan theek karane ke liye sikke sab mein baant diye. Sab ne khushi se garam laltenon ki roshni mein khushiyan manayin aur khazana baantne wale meherban kaptan ke liye khoob taliyan bajayin.",
+          "moral": "Khazana akele chhupane se zyada khushiyan baant kar kharch karne mein asal maza aur barkat hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "pirate shared treasure story",
+          "sharing kids adventure tale",
+          "pirate stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خزانہ بانٹنے والا بحری قزاق کہانی",
+          "بانٹنے اور دوستی کی کہانی",
+          "khazana baantne wala pirate kahani",
+          "bachon ki adventure stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-087",
+      "category_code": "C-016",
+      "story_number_in_category": 2,
+      "topic": "The Map Hidden in a Seashell",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-087-EN",
+          "dir": "ltr",
+          "title": "Zoya's Spiral Shell Clue",
+          "story": "Ten-year-old Zoya loved walking along sunny Sandy Cove every morning collecting smooth pebbles and pink seashells in her woven basket. One Friday after high tide rolled back, Zoya picked up a large spiral white seashell tucked tightly inside green seaweed. Hearing a soft rattle inside, Zoya shook the shell gently! Out rolled a tiny waterproof wax tube holding a neat rolled map! Unrolling the clean parchment carefully, Zoya smiled excitedly at three simple drawings: two crooked palm trees, a giant crab-shaped rock, and a smiling red bird! Calling her neighbor friend Bilal, Zoya grabbed a small wooden spade and began following the clues along the quiet beach. Passing two crooked coconut palms first, they soon spotted a tall stone shaped just like a smiling crab sitting near the sand dunes! Digging neatly beside the sunny rock shadow, clink! Their spade hit a smooth painted clay jar! Lifting the lid together, Zoya and Bilal cheered joyfully! Inside lay colorful sea glass jewels, bright silver buttons, and a funny old note from Zoya's own grandfather from thirty years ago! Running home together, they showed Grandpa his childhood treasure happily.",
+          "moral": "Careful curiosity turns simple seaside walks into exciting discoveries.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-087-UR",
+          "dir": "rtl",
+          "title": "سیپی میں چھپا پرانا نقشہ",
+          "story": "دس سالہ زویا کو ہر صبح دھوپ والے ساحل پر ٹہلتے ہوئے چکنے پتھر اور گلابی سیپیاں اپنی ٹوکری میں جمع کرنا بہت اچھا لگتا تھا۔ ایک جمعہ کو لہریں پیچھے ہٹیں تو زویا کو ہری سمندری گھاس میں پھنسی ایک بڑی سفید گھومی ہوئی سیپی ملی۔ اندر سے ہلکی کھڑکھڑاہٹ سن کر زویا نے سیپی کو نرمی سے ہلایا! اندر سے موم میں بند چھوٹی سی نلکی نکلی جس میں ایک گول لپٹا ہوا نقشہ تھا! زویا نے احتیاط سے کاغذ کھولا تو اس پر تین پیاری تصویریں بنی تھیں: کھجور کے دو ٹیڑھے درخت، کیکڑے جیسی بڑی چٹان اور مسکراتا لال پرندہ! اپنے دوست بلال کو بلا کر زویا چھوٹی کھرپی لے کر ساحل پر چل پڑی۔ پہلے دو کھجور کے درختوں سے گزر کر انہیں ریت کے ٹیلے کے پاس کیکڑے جیسی چٹان مل گئی! چٹان کے سائے میں کھدائی کرنے پر ٹن کی آواز آئی اور مٹی کا رنگین مرتبان نکلا! اندر رنگین شیشے کے پتھر، چمکتے بٹن اور زویا کے دادا جان کا تیس سال پرانا خط رکھا تھا! دونوں خوشی سے دوڑ کر دادا جان کے پاس گئے۔",
+          "moral": "تجسس اور دھیان سے دیکھنے پر عام سی سیر بھی دلچسپ دریافت بن جاتی ہے۔",
+          "word_count": 184
+        },
+        "rmu": {
+          "lang_code": "CS-087-RMU",
+          "dir": "ltr",
+          "title": "Seepi Mein Chhupa Purana Naqsha",
+          "story": "Das saala Zoya ko har subah dhoop wale sahil par tehalte hue chikne pathar aur gulabi seepiyan apni tokri mein jama karna bohot acha lagta tha. Ek Jummah ko lehrein peeche hatin toh Zoya ko hari samandari ghaas mein phansi ek badi safed ghoomi hui seepi mili. Andar se halki khadkhadahat sun kar Zoya ne seepi ko narmi se hilaya! Andar se mom mein band choti si nalki nikli jismein ek gol lipta hua naqsha tha! Zoya ne ehtiyat se kaghaz khola toh us par teen pyari tasweerein bani thin: khajoor ke do tedhe darakht, kekre jaisi badi chattan aur muskurata laal parinda! Apne dost Bilal ko bula kar Zoya choti khurpi le kar sahil par chal padi. Pehle do khajoor ke darakhton se guzar kar unhein rait ke teele ke paas kekre jaisi chattan mil gayi! Chattan ke saye mein khudai karne par tan ki aawaz aayi aur mitti ka rangeen bartan nikla! Andar rangeen sheeshe ke pathar, chamakte button aur Zoya ke Dada Jaan ka tees saal purana khat rakha tha! Dono khushi se daud kar Dada Jaan ke paas gaye.",
+          "moral": "Tajassus aur dhyan se dekhne par aam si sair bhi dilchasp daryaft ban jaati hai.",
+          "word_count": 183
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "map hidden in seashell story",
+          "beach treasure hunt for kids",
+          "kids adventure app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سیپ میں چھپا نقشہ کہانی",
+          "ساحل پر خزانے کی تلاش",
+          "seep mein chhupa naqsha kahani",
+          "bachon ki adventure stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-088",
+      "category_code": "C-016",
+      "story_number_in_category": 3,
+      "topic": "Captain Star and the Lost Compass",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-088-EN",
+          "dir": "ltr",
+          "title": "Finding North Without the Needle",
+          "story": "Brave young explorer Captain Star sailed his neat green boat, Sea Feather, carrying fruit baskets to a distant lighthouse island. Suddenly, thick grey morning mist covered the ocean, hiding every distant shore! Reaching into his wooden desk drawer for his shiny brass compass, Captain Star gasped! The round glass top had cracked, and the spinning metal needle had fallen straight out into a dark floor crack! \"Oh no! How will we know which way is east toward the island?\" worried his young sailor, Tariq. Staying calm, Captain Star remembered clever nature signs his grandfather taught him long ago! Walking out onto the wooden deck, Star noticed a small flock of white seabirds flying steadily in one straight line carrying twigs in their beaks! \"Birds fly straight toward land when mist rolls in!\" Star smiled wisely. Next, dipping a clean sewing needle onto a small wooden magnet inside his pocket and floating it gently inside a calm cup of water on a cork slice, Captain Star made a working compass! Guided safely by his calm brain and floating needle, Sea Feather reached the sunny lighthouse dock right on time.",
+          "moral": "Calm knowledge and smart thinking guide you safely even when tools fail.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-088-UR",
+          "dir": "rtl",
+          "title": "کپتان ستارہ اور کھویا ہوا قطب نما",
+          "story": "بہادر نوجوان مسافر کپتان ستارہ اپنی صاف ستھری ہری کشتی پر پھلوں کی ٹوکریاں لے کر دور روشنی والے مینار کے جزیرے جا رہا تھا۔ اچانک سمندر پر گہری سرمئی دھند چھا گئی اور ساحل نظر آنا بند ہو گیا! لکڑی کی دراز سے اپنا چمکتا پیتل کا قطب نما نکالتے ہی کپتان ستارہ چونک اٹھا! اس کا گول شیشہ ٹوٹا ہوا تھا اور سمت بتانے والی سوئی فرش کی دراڑ میں گر چکی تھی! اس کے ساتھی طارق نے گھبرا کر کہا، \"اب ہمیں کیسے پتا چلے گا کہ مشرق کس طرف ہے؟\" کپتان ستارہ نے گھبرانے کے بجائے دادا جان کی بتائی قدرتی نشانیاں یاد کیں! باہر تختے پر آ کر ستارہ نے دیکھا کہ سفید سمندری پرندے چونچ میں تنکے لیے سیدھے ایک طرف اڑ رہے تھے! ستارہ مسکرا کر بولا، \"دھند میں پرندے سیدھے خشکی کی طرف جاتے ہیں!\" پھر اس نے جیب سے چھوٹا مقناطیس اور سلائی کی سوئی نکال کر کارک کے ٹکڑے پر پانی کے پیالے میں تیرا کر لکڑی کا اچھا قطب نما بنا لیا! یوں وہ وقت پر محفوظ ساحل پہنچ گئے۔",
+          "moral": "مشکل وقت میں علم، صبر اور سمجھداری سے کام لینا ہمیں صحیح راستہ دکھاتا ہے۔",
+          "word_count": 181
+        },
+        "rmu": {
+          "lang_code": "CS-088-RMU",
+          "dir": "ltr",
+          "title": "Kaptan Sitara Aur Khoya Hua Qutub Numa",
+          "story": "Bahadur naujawan musafir Kaptan Sitara apni saaf suthri hari kashti par phalon ki tokriyan le kar door roshni wale meenar ke jazeere ja raha tha. Achanak samandar par gehri surmai dhund chha gayi aur sahil nazar aana band ho gaya! Lakri ki daraaz se apna chamakta peetal ka qutub numa nikaalte hi Kaptan Sitara chaunk utha! Uska gol sheesha toota hua tha aur simt batane wali sui farsh ki daraar mein gir chuki thi! Uske sathi Tariq ne ghabra kar kaha, \"Ab humein kaise pata chale ga ke mashriq kis taraf hai?\" Kaptan Sitara ne ghabrane ke bajaye Dada Jaan ki batayi qudrati nishaniyan yaad kein! Bahar takhte par aa kar Sitara ne dekha ke safed samandari parinde chonch mein tinke liye seedhe ek taraf ud rahe the! Sitara muskura kar bola, \"Dhund mein parinde seedhe khushki ki taraf jaate hain!\" Phir usne jeb se chota maqnatees aur silai ki sui nikaal kar kork ke tukde par paani ke pyale mein taira kar acha qutub numa bana liya! Apni samajhdari aur tairti sui ki madad se woh theek waqt par dhoop wale roshan meenar ke mehfooz sahil par pohanch gaye.",
+          "moral": "Mushkil waqt mein ilm, sabar aur samajhdari se kaam lena humein sahi rasta dikhata hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "Captain Star lost compass story",
+          "clever navigation kids story",
+          "pirate adventure app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کپتان ستارہ اور قطب نما کہانی",
+          "سمجھداری اور رہنمائی",
+          "captain star qutub numa kahani",
+          "bachon ki adventure kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-089",
+      "category_code": "C-016",
+      "story_number_in_category": 4,
+      "topic": "The Island of Singing Parrots",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-089-EN",
+          "dir": "ltr",
+          "title": "The Four-Note Bell Mystery",
+          "story": "During a peaceful sea voyage, kind explorer Captain Hira and her young sailor brother Salman moored their wooden boat beside a sunny green island famous for hundreds of colorful singing parrots! Exploring the palm trail together, they discovered a large painted wooden gate guarding an ancient fresh-water spring, locked by four brass bird chimes hanging overhead. Carved neatly on the wooden arch was a cheerful riddle: \"Ring our four morning notes together in harmony, and sweet water flows free!\" First, Salman ran forward alone and shook all four bells rapidly at once, making a loud messy clang! Nothing happened, and startled parrots fluttered noisily! Smiling gently, Hira listened closely to the bright green parrots singing high in the mango trees above them. Chirp, whistle, trill, tweet! Every morning, four different parrot flocks sang four distinct musical notes one after another! Calling friendly cabin helper Zain to join them, the three friends each stood under one brass chime and waited quietly. Following the cheerful parrots' rhythm, Hira rang chime one, Salman rang two and three smoothly, and Zain rang chime four! Click! Smoothly, the carved wooden gate swung open, revealing crystal spring water for everyone.",
+          "moral": "Listening carefully and working in harmony unlocks tough challenges.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-089-UR",
+          "dir": "rtl",
+          "title": "گاتے ہوئے طوطوں کا جزیرہ",
+          "story": "سمندری سفر کے دوران مہربان ملاح حرا اور اس کا چھوٹا بھائی سلمان اپنی لکڑی کی کشتی ایک ہرے بھرے جزیرے کے کنارے لائے جو گیت گانے والے رنگین طوطوں کے لیے مشہور تھا! پگڈنڈی پر چلتے ہوئے انہیں میٹھے پانی کے پرانے چشمے کا لکڑی کا دروازہ ملا، جس کے اوپر پیتل کی چار گھنٹیاں لٹکی تھیں اور دروازہ بند تھا۔ دروازے پر لکھا تھا، \"صبح کی چار سریلی آوازیں ایک ساتھ ترتیب سے بجاؤ، اور میٹھا پانی پاؤ!\" پہلے سلمان نے اکیلے ہی چاروں گھنٹیاں تیزی سے ہلا دیں، جس سے بے سرا شور مچا اور دروازہ نہ کھلا! حرا نے مسکرا کر اوپر آم کے درختوں پر بیٹھے رنگین طوطوں کا گانا غور سے سنا۔ ہر صبح چار مختلف طوطوں کے جھنڈ ایک کے بعد ایک چار میٹھی آوازیں نکالتے تھے! حرا نے اپنے ساتھی زین کو بھی ساتھ بلایا، اور تینوں ایک ایک گھنٹی کے نیچے کھڑے ہو گئے۔ طوطوں کی دھن سن کر حرا نے پہلی، سلمان نے دوسری تیسری اور زین نے چوتھی گھنٹی ترتیب سے بجائی! کلک! دروازہ فوراً کھل گیا اور سب کو میٹھا صاف پانی مل گیا۔",
+          "moral": "غور سے سننے اور مل جل کر کام کرنے سے مشکل تالے بھی کھل جاتے ہیں۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-089-RMU",
+          "dir": "ltr",
+          "title": "Gaate Hue Toton Ka Jazeera",
+          "story": "Samandari safar ke dauran meherban mallah Hira aur uska chota bhai Salman apni lakri ki kashti ek hare bhare jazeere ke kinare laaye jo geet gaane wale rangeen toton ke liye mashhoor tha! Pagdandi par chalte hue unhein meethe paani ke purane chashme ka lakri ka darwaza mila, jiske upar peetal ki chaar ghantiyan latki thin aur darwaza band tha. Darwaze par likha tha, \"Subah ki chaar sureeli aawazein ek sath tarteeb se bajao, aur meetha paani pao!\" Pehle Salman ne akele hi chaaron ghantiyan tezi se hila dein, jisse be-sura shor macha aur darwaza na khula! Hira ne muskura kar upar aam ke darakhton par baithe rangeen toton ka gaana ghaur se suna. Har subah chaar mukhtalif toton ke jhund ek ke baad ek chaar meethi aawazein nikaalte the! Hira ne apne sathi Zain ko bhi sath bulaya, aur teeno ek ek ghanti ke neeche khade ho gaye. Toton ki dhun sun kar Hira ne pehli, Salman ne doosri teesri aur Zain ne chauthi ghanti tarteeb se bajayi! Click! Darwaza fauran khul gaya aur sab ko meetha saaf paani mil gaya.",
+          "moral": "Ghaur se sunne aur mil jul kar kaam karne se mushkil taale bhi khul jaate hain.",
+          "word_count": 182
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "island of singing parrots story",
+          "teamwork riddle adventure",
+          "kids pirate app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "گاتے ہوئے طوطوں کا جزیرہ کہانی",
+          "دوستی اور مل کر کام",
+          "gaate hue toton ka jazeera kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-090",
+      "category_code": "C-016",
+      "story_number_in_category": 5,
+      "topic": "The Ship That Followed the Stars",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-090-EN",
+          "dir": "ltr",
+          "title": "The Silver Star Voyage",
+          "story": "Every evening, young sailor Farhan helped his father steer their wooden cargo ship, Starlight, delivering warm wool blankets across calm blue waters. One starry Friday night, Farhan's father caught a sudden cold fever and had to rest inside his warm cabin. Before resting, his father handed nine-year-old Farhan the wooden steering wheel and smiled gently, \"Keep our bow pointed straight toward that bright Northern Star, Farhan. It never moves, even when dark waves roll!\" Feeling nervous at first in the wide quiet ocean, brave Farhan held the smooth wooden wheel firmly with both hands. Whenever gentle sea winds pushed Starlight slightly left or right, Farhan looked calmly upward at the steady twinkling Northern Star and corrected their path smoothly! Halfway through the quiet night, friendly glowing dolphins leaped cleanly beside the boat as if cheering him on! Watching the stars calmly kept Farhan awake, confident, and steady through the whole dark voyage. Just as golden morning sunlight painted the horizon pink, Starlight glided safely into the harbor dock! Stepping out onto deck, Farhan's smiling father hugged him proudly for steering safely under the stars.",
+          "moral": "Stay calm, follow steady guidance, and courage will bring you safely home.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-090-UR",
+          "dir": "rtl",
+          "title": "ستاروں کے پیچھے چلنے والا جہاز",
+          "story": "ہر شام نوجوان ملاح فرحان اپنے ابو کے ساتھ لکڑی کے تجارتی جہاز کو چلانے میں مدد کرتا تھا جو دور جزیروں پر گرم اونی کمبل پہنچاتا تھا۔ ستاروں بھری ایک جمعہ کی رات کو فرحان کے ابو کو اچانک سردی لگنے سے بخار آ گیا اور انہیں کمرے میں آرام کرنا پڑا۔ آرام کرنے سے پہلے ابو نے نو سالہ فرحان کو لکڑی کا پہیہ تھمایا اور مسکرا کر بولے، \"فرحان، جہاز کا رخ ہمیشہ اس چمکتے شمالی ستارے کی طرف رکھنا۔ لہریں جتنی بھی چلیں، یہ ستارہ اپنی جگہ سے نہیں ہلتا!\" کھلے خاموش سمندر میں پہلے تو فرحان تھوڑا گھبرایا، مگر ہمت کر کے دونوں ہاتھوں سے پہیہ مضبوطی سے پکڑ لیا۔ جب بھی ہوا جہاز کو دائیں بائیں موڑتی، فرحان اوپر چمکتے شمالی ستارے کو دیکھ کر آرام سے جہاز سیدھا کر لیتا! آدھی رات کو خوش مزاج ڈولفن مچھلیاں جہاز کے ساتھ چھلانگیں لگا کر اس کا حوصلہ بڑھاتی رہیں۔ ستاروں کو دیکھتے رہنے سے فرحان پوری اندھیری رات جاگتا اور پُراعتماد رہا۔ صبح کی پہلی سنہری روشنی میں جہاز حفاظت سے بندرگاہ پر پہنچ گیا، اور ابو نے فخر سے فرحان کو گلے لگا لیا۔",
+          "moral": "ہمت اور صحیح رہنمائی پر چلنے سے انسان مشکل سفر بھی حفاظت سے پورا کر لیتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-090-RMU",
+          "dir": "ltr",
+          "title": "Sitaron Ke Peeche Chalne Wala Jahaaz",
+          "story": "Har shaam naujawan mallah Farhan apne Abbu ke sath lakri ke tijarati jahaaz ko chalane mein madad karta tha jo door jazeeron par garam ooni kambal pohanchata tha. Sitaron bhari ek Jummah ki raat ko Farhan ke Abbu ko achanak sardi lagne se bukhar aa gaya aur unhein kamre mein aaram karna pada. Aaram karne se pehle Abbu ne nau saala Farhan ko lakri ka pahiya thamaya aur muskura kar bole, \"Farhan, jahaaz ka rukh hamesha is chamakte shumali sitare ki taraf rakhna. Lehrein jitni bhi chalein, yeh sitara apni jagah se nahi hilta!\" Khule khamosh samandar mein pehle toh Farhan thoda ghabraya, magar himmat kar ke dono haathon se pahiya mazbooti se pakad liya. Jab bhi hawa jahaaz ko dayein bayein modti, Farhan upar chamakte shumali sitare ko dekh kar aaram se jahaaz seedha kar leta! Aadhi raat ko khush-mizaj dolphin machliyan jahaaz ke sath chhalangein laga kar uska hausla badhati rahin. Sitaron ko dekhte rehne se Farhan poori andheri raat jaagta aur pur-aitmad raha. Subah ki pehli sunehri roshni mein jahaaz hifazat se bandargah par pohanch gaya, aur Abbu ne fakhar se Farhan ko gale laga liya.",
+          "moral": "Himmat aur sahi rehnumai par chalne se insaan mushkil safar bhi hifazat se poora kar leta hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "ship followed the stars story",
+          "brave young sailor kids tale",
+          "sea adventure app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ستاروں کے پیچھے چلنے والا جہاز کہانی",
+          "بہادری اور سمندری سفر",
+          "sitaron ke peeche chalne wala jahaaz kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-24",
+  "category_code": "C-022",
+  "story_codes": [
+    "CS-116",
+    "CS-117",
+    "CS-118",
+    "CS-119",
+    "CS-120"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-116",
+      "category_code": "C-022",
+      "story_number_in_category": 1,
+      "topic": "The Eid Moon's Little Secret",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-116-EN",
+          "dir": "ltr",
+          "title": "Zoya's Rooftop Moon Watch",
+          "story": "On the quiet evening before Eid, nine-year-old Zoya climbed onto the breezy flat rooftop with her father and little brother Hamza to look for the thin silver Eid moon. Everyone scanned the pale western sky eagerly, yet soft gray evening clouds floated right above the distant mango trees! Little Hamza sighed nervously, worried that clouds might hide the moon and delay Eid morning! While waiting patiently, Zoya looked over the low brick wall onto the next rooftop. Sitting quietly alone on a woven wooden chair was elderly neighbor Dadi Razia, holding a small brass tea cup and looking sad because her family lived far away in another city. Feeling kind, Zoya asked her father if she could invite Dadi Razia over to join their moon watch. Smiling warmly, Zoya carried over a hot cup of cardamom milk and offered Dadi Razia the first peek through their shiny brass spyglass! As Dadi Razia smiled brightly, thanking sweet Zoya, a gentle evening breeze pushed the gray cloud cleanly aside! Right there shimmered the thin silver Eid crescent! Everyone cheered happily, realizing the Eid moon shines brightest when shared with kindness and gratitude.",
+          "moral": "Sharing kindness and gratitude makes every Eid shine even brighter.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-116-UR",
+          "dir": "rtl",
+          "title": "زویا کی چھت پر عید کا چاند",
+          "story": "عید سے ایک شام پہلے نو سالہ زویا اپنے ابو اور چھوٹے بھائی حمزہ کے ساتھ عید کا چمکتا پتلا چاند دیکھنے کے لیے ہوا دار چھت پر گئی۔ سب مغرب کے ہلکے آسمان کی طرف شوق سے دیکھ رہے تھے، مگر دور آم کے درختوں کے اوپر ہلکے سرمئی بادل تیر رہے تھے! ننھے حمزہ نے فکر سے آہ بھری کہ کہیں بادل چاند کو چھپا نہ لیں اور عید کی صبح دیر سے نہ ہو! صبر سے انتظار کرتے ہوئے زویا نے چھوٹی اینٹوں والی دیوار کے اس پار پڑوس کی چھت پر دیکھا۔ وہاں لکڑی کی کرسی پر بوڑھی پڑوسن دادی رضیہ اکیلی بیٹھی چائے کا کپ پکڑے اداس لگ رہی تھیں کیونکہ ان کے بچے دوسرے شہر میں رہتے تھے۔ زویا نے ابو سے اجازت لے کر دادی رضیہ کو اپنے ساتھ چاند دیکھنے کی دعوت دی۔ زویا نے مسکرا کر الائچی والا گرم دودھ پیش کیا اور انہیں اپنی چمکتی چھوٹی دوربین سے پہلا نظارہ کرنے کو کہا! جیسے ہی دادی رضیہ زویا کا شکریہ ادا کرتے ہوئے مسکرائیں، شام کی ٹھنڈی ہوا نے سرمئی بادل ہٹا دیے اور چاندی جیسا باریک عید کا چاند چمک اٹھا! سب خوشی سے جھوم اٹھے اور جان لیا کہ عید کی خوشی نیکی اور شکر سے اور بڑھ جاتی ہے۔",
+          "moral": "نیکی اور شکر ادا کرنے سے عید کی خوشی اور بھی چمک اٹھتی ہے۔",
+          "word_count": 212
+        },
+        "rmu": {
+          "lang_code": "CS-116-RMU",
+          "dir": "ltr",
+          "title": "Zoya Ki Chhat Par Eid Ka Chand",
+          "story": "Eid se ek shaam pehle nau saala Zoya apne Abbu aur chote bhai Hamza ke sath Eid ka chamakta patla chand dekhne ke liye hawa-dar chhat par gayi. Sab maghrib ke halke aasman ki taraf shauq se dekh rahe the, magar door aam ke darakhton ke upar halke surmai badal tair rahe the! Nanhe Hamza ne fikr se aah bhari ke kahin badal chand ko chhupa na lein aur Eid ki subah der se na ho! Sabar se intezar karte hue Zoya ne choti eenton wali deewar ke us paar pados ki chhat par dekha. Wahan lakri ki kursi par boorhi padosan Dadi Razia akeli baithi chai ka cup pakde udaas lag rahi thin kyunki unke bache doosre shehar mein rehte the. Zoya ne Abbu se ijazat le kar Dadi Razia ko apne sath chand dekhne ki dawat di. Zoya ne muskura kar ilaichi wala garam doodh pesh kiya aur unhein apni chamakti choti doorbeen se pehla nazara karne ko kaha! Jaise hi Dadi Razia Zoya ka shukriya ada karte hue muskurayin, shaam ki thandi hawa ne surmai badal hata diye aur chandi jaisa bareek Eid ka chand chamak utha! Sab khushi se jhoom uthe aur jaan liya ke Eid ki khushi neki aur shukar se aur badh jaati hai.",
+          "moral": "Neki aur shukar ada karne se Eid ki khushi aur bhi chamak uthti hai.",
+          "word_count": 210
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "Eid moon story for kids",
+          "crescent moon Eid tale",
+          "Muslim festival kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "عید کے چاند کا راز کہانی",
+          "عید اور شکر گزاری کی کہانی",
+          "eid ke chand ka raaz kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-117",
+      "category_code": "C-022",
+      "story_number_in_category": 2,
+      "topic": "The Lantern Festival Surprise",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-117-EN",
+          "dir": "ltr",
+          "title": "Mei's Glowing Bridge Surprise",
+          "story": "In a riverside town, ten-year-old Tariq and his eight-year-old sister Sara helped neighbors prepare colorful paper lanterns for the bright Autumn Lantern Festival. All week, Tariq carefully glued red and gold paper onto a huge star lantern, hoping to hang it proudly above the town stone bridge! Meanwhile, Sara folded a tiny yellow paper-cup lantern with neat flower cutouts. Just one hour before evening festival lights turned on, a playful breeze swept across the porch table and knocked a glass of mango juice straight across Tariq's giant gold star! Soggy yellow spots soaked half the thin paper! Disappointed, Tariq sat holding his head, wanting to skip the festival completely. Seeing her brother sad, kind Sara pulled out leftover pink and green tissue sheets from her craft bag and smiled brightly. \"Do not quit, Tariq! We can patch the wet spots into glowing paper leaves and blooming flowers!\" Working quickly together with safe battery tea-lights inside, they transformed the ruined star into a lovely colorful garden lantern! Walking down to the dark corner beside old Uncle Karim's fruit stall, where a bulb had fused, they hung both glowing lanterns high, lighting up smiles across the whole crowd.",
+          "moral": "Sharing teamwork turns spoiled plans into brighter surprises.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-117-UR",
+          "dir": "rtl",
+          "title": "روشنیوں کے تہوار کا سرپرائز",
+          "story": "دریا کنارے ایک قصبے میں دس سالہ طارق اور اس کی آٹھ سالہ بہن سارہ روشنیوں کے خوبصورت تہوار کے لیے رنگین کاغذی لالٹینیں بنانے میں سب کی مدد کر رہے تھے۔ پورا ہفتہ طارق نے بڑے شوق سے لال اور سنہری کاغذ جوڑ کر ایک بڑا ستارہ بنایا، تاکہ اسے پتھر کے پل کے اوپر لٹکا سکے! ادھر سارہ نے پیلے کاغذ سے پھولوں کے نقش والی چھوٹی لالٹین بنائی۔ شام کو بتیاں جلنے سے ایک گھنٹہ پہلے تیز ہوا سے میز پر رکھا آم کے شربت کا گلاس طارق کے بڑے ستارے پر گر گیا! آدھا پتلا کاغذ شربت سے گیلا اور خراب ہو گیا! طارق اداس ہو کر بیٹھ گیا اور تہوار میں نہ جانے کا سوچنے لگا۔ بھائی کو مایوس دیکھ کر سارہ نے اپنے بستے سے بچے ہوئے گلابی اور ہرے کاغذ نکالے اور مسکرا کر بولی، \"ہمت مت ہارو طارق! ہم گیلے حصوں پر خوبصورت کاغذی پتے اور پھول چپکا دیتے ہیں!\" دونوں نے مل کر اندر چھوٹی محفوظ بتیاں لگائیں اور خراب ستارے کو باغ والی رنگین لالٹین بنا دیا! پھر کریم چچا کے پھلوں والے ٹھیلے کے اندھیرے کونے میں دونوں لالٹینیں لٹکا کر سب کے چہروں پر مسکراہٹیں بکھیر دیں۔",
+          "moral": "مل جل کر مدد کرنے سے خراب ہونے والی چیزیں بھی خوبصورت سرپرائز بن جاتی ہیں۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-117-RMU",
+          "dir": "ltr",
+          "title": "Roshniyon Ke Tehwar Ka Surprise",
+          "story": "Darya kinare ek qasbe mein das saala Tariq aur uski aath saala behan Sara roshniyon ke khoobsurat tehwar ke liye rangeen kaghazi laltenein banane mein sab ki madad kar rahe the. Poora hafta Tariq ne bade shauq se laal aur sunehri kaghaz jod kar ek bada sitara banaya, taake use pathar ke pul ke upar latka sake! Idhar Sara ne peele kaghaz se phoolon ke naqsh wali choti lalten banayi. Shaam ko battiyan jalne se ek ghanta pehle tez hawa se mez par rakha aam ke sharbat ka glass Tariq ke bade sitare par gir gaya! Aadha patla kaghaz sharbat se geela aur kharab ho gaya! Tariq udaas ho kar baith gaya aur tehwar mein na jaane ka sochne laga. Bhai ko mayoos dekh kar Sara ne apne baste se bache hue gulabi aur hare kaghaz nikaale aur muskura kar boli, \"Himmat mat haaro Tariq! Hum geele hisson par khoobsurat kaghazi patte aur phool chipka dete hain!\" Dono ne mil kar andar choti mehfooz battiyan lagayin aur kharab sitare ko bagh wali rangeen lalten bana diya! Phir Kareem Chacha ke phalon wale thele ke andhere kone mein dono laltenein latka kar sab ke chehron par muskurahatein bikher dein.",
+          "moral": "Mil jul kar madad karne se kharab hone wali cheezein bhi khoobsurat surprise ban jaati hain.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "lantern festival surprise story",
+          "sharing festival joy kids tale",
+          "holiday stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "روشنیوں کے تہوار کا سرپرائز کہانی",
+          "خوشیاں بانٹنے کی کہانی",
+          "roshniyon ke tehwar ka surprise kahani",
+          "bachon ki festival stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-118",
+      "category_code": "C-022",
+      "story_number_in_category": 3,
+      "topic": "The Snowman's Warm Heart",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-118-EN",
+          "dir": "ltr",
+          "title": "Barfi's Warm Red Scarf",
+          "story": "After fresh white snowfall covered the northern pine valley, eight-year-old twins Bilal and Hina rolled three smooth snowballs in their garden to build a smiling snowman named Barfi! They gave Barfi two shiny black pebble eyes, a neat carrot nose, and Bilal's soft warm red wool scarf wrapped around his snowy neck. At bedtime, freezing frost turned the dark garden bitter cold! Outside under the stars, a tiny shivering mountain squirrel named Kiki hopped nervously around the snowy pine tree because heavy snow had blocked her small wooden tree hole! Seeing little Kiki shake in the freezing breeze, kind Barfi felt his snowy chest glow with warmth! Gently tilting his icy shoulder in the moonlight, Barfi let the cozy red wool scarf slip smoothly down onto the dry bench right beside Kiki! Immediately, grateful Kiki curled snugly inside the soft wool folds and slept peacefully until sunrise. Next morning, Bilal gasped finding his red scarf keeping a happy squirrel warm! Smiling kindly, Bilal and Hina built Kiki a safe dry wooden birdhouse, gave Barfi a bright blue paper ribbon, and cheered for Barfi's warm heart.",
+          "moral": "True warmth comes from a loving, generous heart during cold days.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-118-UR",
+          "dir": "rtl",
+          "title": "برفی کا گرم لال مفلر",
+          "story": "شمالی پہاڑی وادی میں تازہ سفید برف باری کے بعد آٹھ سالہ جڑواں بہن بھائی بلال اور حنا نے باغ میں برف کے تین گولے ملا کر برفی نام کا مسکراتا پتلا بنایا! انہوں نے برفی کو چمکتے کالے پتھروں کی آنکھیں، گاجر کی ناک اور گلے میں بلال کا گرم لال اونی مفلر لپیٹا۔ سونے کے وقت سخت ٹھنڈ سے باغ برفانی ہو گیا! باہر ستاروں تلے کیکی نام کی ایک ننھی پہاڑی گلہری سردی سے کانپتی پھر رہی تھی کیونکہ برف نے درخت میں اس کا چھوٹا گھر بند کر دیا تھا! ننھی کیکی کو ٹھنڈی ہوا میں لرزتا دیکھ کر مہربان برفی کا برف والا سینہ محبت سے پگھلنے لگا! چاندنی میں آہستہ سے اپنا کندھا جھکا کر برفی نے نرم لال اونی مفلر کیکی کے پاس خشک بینچ پر گرا دیا! شکر گزار کیکی فوراً گرم اون میں لپٹ کر صبح تک آرام سے سو گئی۔ اگلی صبح بلال اپنا لال مفلر گلہری کو گرم رکھتے دیکھ کر حیران رہ گیا! بلال اور حنا نے کیکی کے لیے لکڑی کا محفوظ گھر بنایا، برفی کو نیلا کاغذی ربن باندھا اور اس کے نرم دل کی خوب تعریف کی۔",
+          "moral": "اصل گرمائش موسم میں نہیں بلکہ محبت اور مدد کرنے والے نرم دل میں ہوتی ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-118-RMU",
+          "dir": "ltr",
+          "title": "Barfi Ka Garam Laal Muffler",
+          "story": "Shumali pahadi wadi mein taza safed baraf-bari ke baad aath saala judwan behan bhai Bilal aur Hina ne bagh mein baraf ke teen gole mila kar Barfi naam ka muskurata putla banaya! Unhon ne Barfi ko chamakte kaale patharon ki aankhein, gajar ki naak aur gale mein Bilal ka garam laal ooni muffler lapeta. Sone ke waqt sakht thand se bagh barfani ho gaya! Bahar sitaron tale Kiki naam ki ek nanhi pahadi gilahri sardi se kaampti phir rahi thi kyunki baraf ne darakht mein uska chota ghar band kar diya tha! Nanhi Kiki ko thandi hawa mein larazta dekh kar meherban Barfi ka baraf wala seena mohabbat se pighalne laga! Chandni mein aahista se apna kandha jhuka kar Barfi ne narm laal ooni muffler Kiki ke paas khushk bench par gira diya! Shukar-guzar Kiki fauran garam oon mein lipat kar subah tak aaram se so gayi. Agli subah Bilal apna laal muffler gilahri ko garam rakhte dekh kar hairan reh gaya! Bilal aur Hina ne Kiki ke liye lakri ka mehfooz ghar banaya, Barfi ko neela kaghazi ribbon baandha aur uske narm dil ki khoob tareef ki.",
+          "moral": "Asal garmaish mausam mein nahi balke mohabbat aur madad karne wale narm dil mein hoti hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "snowman warm heart story",
+          "winter kindness kids tale",
+          "seasonal stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "برف کے پتلے کا گرم دل کہانی",
+          "سردیوں کی کہانیاں",
+          "baraf ke putlay ka garam dil kahani",
+          "bachon ki winter stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-119",
+      "category_code": "C-022",
+      "story_number_in_category": 4,
+      "topic": "The Spring Flower Festival",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-119-EN",
+          "dir": "ltr",
+          "title": "Yasir's Late-Blooming Jasmine",
+          "story": "Every March, Green Hill Town hosted a bright Spring Flower Festival on the sunny park steps. Ten-year-old Amina proudly cared for five clay pots overflowing with bright orange marigolds. Beside her yard, quiet neighbor Yasir watered a plain green jasmine vine every morning, yet not a single white bud opened before Saturday! On festival morning, Amina placed her orange flowers neatly along the park steps while Yasir arrived carrying his plain green leafy pot. A few noisy boys chuckled softly, calling Yasir's pot \"Just Plain Salad!\" Feeling shy, Yasir set his green pot quietly in a sunny corner without arguing. Minutes later, tired honeybees buzzed around the festival looking for sweet nectar, yet several big florist roses had strong soap-like garden spray on them, keeping the bees away! Warm noon sunshine poured straight onto Yasir's patient pot. Pop, pop, pop! Three starry white jasmine blossoms burst open at once, filling the whole park with sweet natural perfume! Immediately, cheerful honeybees hummed happily over Yasir's blossoms. Smiling warmly, kind Amina moved her orange marigolds right beside Yasir's jasmine so the bees could feast together, winning everyone's loudest applause!",
+          "moral": "Patient care blooms brightly in its own perfect time.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-119-UR",
+          "dir": "rtl",
+          "title": "بہار کے پھولوں کا تہوار",
+          "story": "ہر سال مارچ میں گرین ہل قصبے کے باغ کی سیڑھیوں پر بہار کے پھولوں کا خوبصورت تہوار منایا جاتا تھا۔ دس سالہ آمنہ نے مٹی کے پانچ گملوں میں نارنجی گیندے کے خوبصورت پھول اگائے تھے۔ پاس ہی پڑوسی یاسر ہر صبح اپنی سادہ ہری چنبیلی کی بیل کو پانی دیتا، مگر ہفتے تک ایک بھی سفید کلی نہ کھلی! تہوار کی صبح آمنہ نے اپنے نارنجی پھول سیڑھیوں پر سجائے جبکہ یاسر صرف ہرے پتوں والا گملا لے کر آیا۔ چند شرارتی لڑکے ہنس کر اس کے گملے کو \"ہرا سلاد\" کہنے لگے! یاسر بحث کیے بغیر شرما کر اپنا گملا دھوپ والے کونے میں رکھ کر بیٹھ گیا۔ کچھ ہی دیر میں شہد کی تھکی ہوئی مکھیاں رس کی تلاش میں آئیں، مگر دکان کے کئی بڑے گلابوں پر تیز دوا کی بو ہونے سے مکھیاں ان کے قریب نہ گئیں! دوپہر کی گرم دھوپ یاسر کے گملے پر پڑی اور یکدم چنبیلی کے تین چمکتے سفید پھول کھل کر پورا باغ خوشبو سے مہکا گئے! فوراً ہی مکھیاں خوشی سے یاسر کے پھولوں پر آ بیٹھیں۔ آمنہ نے مسکرا کر اپنے گیندے کے گملے یاسر کے پاس رکھ دیے، اور سب نے مل کر تالیاں بجائیں۔",
+          "moral": "صبر اور محبت سے کی گئی محنت اپنے صحیح وقت پر ضرور رنگ لاتی ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-119-RMU",
+          "dir": "ltr",
+          "title": "Bahar Ke Phoolon Ka Tehwar",
+          "story": "Har saal March mein Green Hill qasbe ke bagh ki seedhiyon par bahar ke phoolon ka khoobsurat tehwar manaya jata tha. Das saala Amina ne mitti ke paanch gamlon mein narangi gainde ke khoobsurat phool ugaye the. Paas hi padosi Yasir har subah apni sada hari chambeli ki bel ko paani deta, magar hafte tak ek bhi safed kali na khili! Tehwar ki subah Amina ne apne narangi phool seedhiyon par sajaye jabke Yasir sirf hare patton wala gamla le kar aaya. Chand shararti larke hans kar uske gamle ko \"Hara Salad\" kehne lage! Yasir behas kiye baghair sharma kar apna gamla dhoop wale kone mein rakh kar baith gaya. Kuch hi der mein shehad ki thaki hui makhiyan ras ki talash mein aayin, magar dukaan ke kai bade gulabon par tez dawa ki bu hone se makhiyan unke qareeb na gayin! Dopehar ki garam dhoop Yasir ke gamle par padi aur yakdam chambeli ke teen chamakte safed phool khil kar poora bagh khushboo se mehka gaye! Fauran hi makhiyan khushi se Yasir ke phoolon par aa baithin. Amina ne muskura kar apne gainde ke gamle Yasir ke paas rakh diye, aur sab ne mil kar taliyan bajayin.",
+          "moral": "Sabar aur mohabbat se ki gayi mehnat apne sahi waqt par zaroor rang laati hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "spring flower festival story",
+          "nature beauty kids tale",
+          "seasonal kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بہار کے پھولوں کا تہوار کہانی",
+          "قدرت اور صبر کی کہانی",
+          "bahar ke phoolon ka tehwar kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-120",
+      "category_code": "C-022",
+      "story_number_in_category": 5,
+      "topic": "The Diwali Lights in the Little Village",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-120-EN",
+          "dir": "ltr",
+          "title": "Kiran and Fatima's Clay Lamps",
+          "story": "In a quiet desert village in Sindh, nine-year-old Kiran loved preparing small handmade clay lamps with her best neighbor friend, Fatima, for Diwali evening. All afternoon, the two friends painted twenty tiny clay dishes bright yellow and orange, then drew cheerful flower patterns beside Kiran's courtyard doorstep. As twilight painted the sky deep blue, glowing clay lamps twinkled warmly across the village lanes like fallen golden stars! Suddenly, a brisk desert breeze swept down the street and blew out every single lamp outside old potter Uncle Mohan's dark shed, because he had gone to help his sick cousin! Without lights along that rocky turn, elderly villagers walking toward the evening community feast might trip in the dark! Seeing the dark corner, kind Kiran and Fatima carried ten glowing clay lamps over right away. Remembering how wind blows open flames out, clever Fatima placed clean clear glass cups gently around the lamps beside the stone wall to block the gusty breeze! Immediately, the whole dark corner shone safely and warmly! Everyone cheered for the friendly girls while sharing sweet homemade laddoos and warm milk together in peace.",
+          "moral": "Neighborly love and sharing light bring peace and joy to everyone.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-120-UR",
+          "dir": "rtl",
+          "title": "ننھے گاؤں کی دیوالی کی روشنیاں",
+          "story": "سندھ کے ایک پُرسکون ریگستانی گاؤں میں نو سالہ کرن کو دیوالی کی شام کے لیے اپنی بہترین پڑوسی سہیلی فاطمہ کے ساتھ مٹی کے چھوٹے دیے سجانا بہت پسند تھا۔ پوری دوپہر دونوں نے مٹی کے بیس چھوٹے دیوں پر پیلا اور نارنجی رنگ کیا اور صحن کے دروازے پر پھولوں کے نقش بنائے۔ شام کو جب نیلا آسمان گہرا ہوا تو پورے گاؤں کی گلیاں چمکتے ستاروں کی طرح روشن ہو گئیں! اچانک تیز ہوا چلی اور برتن بنانے والے بوڑھے موہن چچا کے کمرے کے باہر کے تمام دیے بجھ گئے، کیونکہ وہ اپنے بیمار رشتے دار کی مدد کرنے گئے تھے! پتھریلے موڑ پر اندھیرا ہونے سے بزرگوں کے ٹھوکر لگنے کا ڈر تھا! اندھیرا دیکھ کر کرن اور فاطمہ فوراً اپنے دس روشن دیے وہاں لے گئیں۔ ہوشیار فاطمہ نے ہوا روکنے کے لیے دیوار کے پاس دیوں کے گرد صاف شیشے کے گلاس احتیاط سے رکھ دیے! فوراً پورا اندھیرا کونا محفوظ روشنی سے جگمگا اٹھا، محلے کے لوگوں نے دونوں پیاری سہیلیوں کے لیے خوب تالیاں بجائیں، اور سب نے امن و دوستی کے ساتھ میٹھے لڈو اور گرم دودھ بانٹ کر کھایا۔",
+          "moral": "پڑوسیوں سے پیار اور روشنی بانٹنے سے ہر جگہ امن اور خوشیاں پھیلتی ہیں۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-120-RMU",
+          "dir": "ltr",
+          "title": "Nanhe Gaon Ki Diwali Ki Roshniyan",
+          "story": "Sindh ke ek pur-sukoon raigistani gaon mein nau saala Kiran ko Diwali ki shaam ke liye apni behtareen padosi saheli Fatima ke sath mitti ke chote diye sajana bohot pasand tha. Poori dopehar dono ne mitti ke bees chote diyon par peela aur narangi rang kiya aur sehan ke darwaze par phoolon ke naqsh banaye. Shaam ko jab neela aasman gehra hua toh poore gaon ki galiyan chamakte sitaron ki tarah roshan ho gayin! Achanak tez hawa chali aur bartan banane wale boorhe Mohan Chacha ke kamre ke bahar ke tamaam diye bujh gaye, kyunki woh apne bimar rishtedar ki madad karne gaye the! Pathreele mod par andhera hone se buzurgon ke thokar lagne ka dar tha! Andhera dekh kar Kiran aur Fatima fauran apne das roshan diye wahan le gayin. Hoshyar Fatima ne hawa rokne ke liye deewar ke paas diyon ke gird saaf sheeshe ke glass ehtiyat se rakh diye! Fauran poora andhera kona mehfooz roshni se jagmaga utha. Mohalle ke logon ne dono pyari saheliyon ke liye khoob taliyan bajayin, aur sab ne aman aur dosti ke sath meethe laddoo aur garam doodh baant kar khaya.",
+          "moral": "Padosiyon se pyar aur roshni baantne se har jagah aman aur khushiyan phailti hain.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "Diwali lights village story",
+          "neighborly harmony kids tale",
+          "festivals app for kids",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھے گاؤں کی دیوالی کی روشنیاں کہانی",
+          "امن اور دوستی کی کہانی",
+          "diwali lights village kahani",
+          "bachon ki festival stories"
+        ]
+      }
+    }
+  ]
+}

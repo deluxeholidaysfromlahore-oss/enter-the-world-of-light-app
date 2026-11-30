@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-38",
+  "category_code": "C-033",
+  "story_codes": [
+    "CS-186",
+    "CS-187",
+    "CS-188",
+    "CS-189",
+    "CS-190"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-186",
+      "category_code": "C-033",
+      "story_number_in_category": 2,
+      "topic": "The 3D Printer of Amazing Things",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-186-EN",
+          "dir": "ltr",
+          "title": "Sana's Starry Paint-Box Latch",
+          "story": "In her school's bright Maker Room, nine-year-old Sana stared happily at a sleek blue machine called a 3D Printer. By shaping thin rolls of safe plant plastic layer by layer, this clever machine could build real solid objects right from computer drawings! At first, excited Sana wanted to print twenty shiny plastic crowns and tiny toy dinosaurs just for her desk! Yet teacher Miss Nadia smiled kindly and asked, \"How can your creative design help someone else today?\" Thinking carefully, Sana remembered her six-year-old neighbor Bilal, who broke the small wooden latch on his wooden paint box, making crayons spill everywhere! Drawing carefully on the neat tablet screen, Sana measured the broken hinge size cleanly using a small ruler, added a smiling star shape on top, and clicked \"Print!\" Layer by soft layer, the blue printer hummed smoothly for twenty minutes until out came a strong, custom-fitted plant-plastic clasp! Clicking it neatly onto Bilal's wooden paint box that afternoon, Sana cheered as every crayon stayed locked inside safely! Smiling brightly, Bilal hugged Sana warmly, realizing creative inventions shine brightest when solving real everyday problems kindly.",
+          "moral": "Creativity and technology shine brightest when used to help others.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-186-UR",
+          "dir": "rtl",
+          "title": "حیرت انگیز چیزیں بنانے والا تھری ڈی پرنٹر",
+          "story": "اسکول کے روشن کمرے میں نو سالہ ثنا خوشی سے نیلی رنگ کی تھری ڈی پرنٹر مشین کو دیکھ رہی تھی۔ پودوں سے بنے محفوظ پلاسٹک کی باریک تہوں کو جوڑ کر یہ ہوشیار مشین کمپیوٹر پر بنائی گئی تصویر سے اصلی چیزیں تیار کر سکتی تھی! پہلے تو ثنا اپنی میز سجانے کے لیے بیس چمکدار تاج اور ننھے کھلونے بنانا چاہتی تھی! مگر استانی نادیہ نے مسکرا کر پوچھا، \"ثنا، تمہارا نیا خیال آج کسی دوسرے کی مدد کیسے کر سکتا ہے؟\" ثنا نے غور سے سوچا تو اسے اپنے چھ سالہ پڑوسی بلال کا خیال آیا، جس کے رنگوں والے لکڑی کے ڈبے کا چھوٹا کنڈا ٹوٹ گیا تھا اور سارے رنگ بکھر جاتے تھے! ثنا نے پیمانے سے ٹوٹے کنڈے کا صحیح ناپ لیا، اسکرین پر اس کے اوپر مسکراتا ستارہ بنایا اور پرنٹ کا بٹن دبا دیا! بیس منٹ میں مشین نے مضبوط اور بالکل صحیح ناپ کا نیا کنڈا تیار کر دیا! دوپہر کو جب ثنا نے وہ کنڈا بلال کے ڈبے پر لگایا، تو سارے رنگ محفوظ بند ہو گئے! بلال نے خوشی سے ثنا کو گلے لگایا، اور ثنا نے جان لیا کہ ایجادات تب بہترین لگتی ہیں جب وہ کسی کی مشکل آسان کریں۔",
+          "moral": "نئی سوچ اور ایجادات تب سب سے زیادہ چمکتی ہیں جب ان سے دوسروں کی مدد کی جائے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-186-RMU",
+          "dir": "ltr",
+          "title": "Hairat-Angez Cheezein Banane Wala 3D Printer",
+          "story": "School ke roshan kamre mein nau saala Sana khushi se neele rang ki 3D printer machine ko dekh rahi thi. Paudon se bane mehfooz plastic ki bareek tehon ko jod kar yeh hoshyar machine computer par banayi gayi tasweer se asli cheezein tayar kar sakti thi! Pehle toh Sana apni mez sajane ke liye bees chamakdar taaj aur nanhe khilone banana chahti thi! Magar Ustani Nadia ne muskura kar poocha, \"Sana, tumhara naya khayal aaj kisi doosre ki madad kaise kar sakta hai?\" Sana ne ghaur se socha toh use apne chhe saala padosi Bilal ka khayal aaya, jiske rangon wale lakri ke dabbe ka chota kunda toot gaya tha aur saare rang bikhar jaate the! Sana ne paimane se toote kunde ka sahi naap liya, screen par uske upar muskurata sitara banaya aur print ka button daba diya! Bees minute mein machine ne mazboot aur bilkul sahi naap ka naya kunda tayar kar diya! Dopehar ko jab Sana ne woh kunda Bilal ke dabbe par lagaya, toh saare rang mehfooz band ho gaye! Bilal ne khushi se Sana ko gale lagaya, aur Sana ne jaan liya ke ijadaat tab behtareen lagti hain jab woh kisi ki mushkil aasan karein.",
+          "moral": "Nayi soch aur ijadaat tab sab se zyada chamakti hain jab unse doosron ki madad ki jaye.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "3D printer amazing things story",
+          "creativity invention kids tale",
+          "STEM stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "تھری ڈی پرنٹر کی کہانی",
+          "تخلیق اور ایجاد کی کہانی",
+          "3d printer amazing things kahani",
+          "bachon ki science stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-187",
+      "category_code": "C-033",
+      "story_number_in_category": 3,
+      "topic": "The City Run by Robots",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-187-EN",
+          "dir": "ltr",
+          "title": "The Day Future City Woke Up",
+          "story": "In clean, bright Future City, cheerful helper robots watered park flowers, swept smooth streets, and delivered warm bread boxes cleanly to every house! Ten-year-old Tariq loved his metal helper robot, Riki, who packed his schoolbag, sharpened his pencils, and even carried his heavy books upstairs. Gradually, however, people in town started letting robots do every single tiny task! Kids stopped playing outdoor games because rolling robots fetched everything, and nobody bothered walking even two blocks to greet neighbors anymore. One cloudy Wednesday morning, a sudden strong solar wind knocked out the city's central battery signal! Suddenly, every robot stopped smoothly in place like quiet silver statues! Without robots moving, nobody knew where the spare pantry brooms were kept, kids forgot how to tie their own shoes fast, and the neighborhood park stayed empty! Stepping calmly onto his front porch, smart Tariq smiled and called his neighbors outside: \"Robots are wonderful helpers, not replacements for our own hands!\" Working happily together all afternoon, kids swept leaves, tied shoes proudly, and played joyful football while engineers restarted the friendly robots safely. Everyone promised to balance smart machines with active daily living.",
+          "moral": "Technology works best when used responsibly alongside our own active hands.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-187-UR",
+          "dir": "rtl",
+          "title": "روبوٹس کے ذریعے چلنے والا شہر",
+          "story": "مستقبل کے صاف ستھرے شہر میں خوش مزاج مددگار روبوٹ باغوں کے پھولوں کو پانی دیتے، سڑکیں صاف کرتے اور ہر گھر میں گرم روٹی کے ڈبے پہنچاتے تھے! دس سالہ طارق کو اپنا دھاتی روبوٹ رکی بہت پسند تھا، جو اس کا بستہ لگاتا، پنسلیں تراشتا اور بھاری کتابیں اوپر لے جاتا۔ مگر آہستہ آہستہ شہر کے لوگوں نے اپنا ہر چھوٹا کام روبوٹوں پر چھوڑ دیا! بچوں نے باہر کھیلنا کم کر دیا کیونکہ روبوٹ ہر چیز لا کر دیتے، اور کوئی پیدل چل کر پڑوسیوں سے ملنے بھی نہ جاتا۔ بدھ کی ایک صبح تیز شمسی ہوا سے شہر کے مرکزی بجلی والے سگنل بند ہو گئے! فوراً تمام روبوٹ مجسموں کی طرح خاموش رک گئے! روبوٹ رکنے پر کسی کو جھاڑو رکھنے کی جگہ تک یاد نہ رہی، اور بچے اپنے جوتوں کے تسمے باندھنا بھی بھول چکے تھے! ہوشیار طارق مسکرا کر باہر آیا اور سب سے بولا، \"روبوٹ ہمارے مددگار ہیں، ہمارے ہاتھوں کا بدل نہیں!\" پوری دوپہر بچوں نے مل کر پتے صاف کیے، جوتے باندھے اور فٹ بال کھیلی۔ روبوٹ دوبارہ چلنے پر سب نے اپنے کام خود کرنے کا توازن برقرار رکھنے کا وعدہ کیا۔",
+          "moral": "مشینوں اور ٹیکنالوجی کا ذمہ داری سے استعمال کریں اور اپنے روزمرہ کے کام خود بھی کرتے رہیں۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-187-RMU",
+          "dir": "ltr",
+          "title": "Robots Ke Zariye Chalne Wala Shehar",
+          "story": "Mustaqbil ke saaf suthre shehar mein khush-mizaj madadgar robot baghon ke phoolon ko paani dete, sarkein saaf karte aur har ghar mein garam roti ke dabbe pohanchate the! Das saala Tariq ko apna dhaati robot Riki bohot pasand tha, jo uska basta lagata, pencilein tarashta aur bhaari kitabein upar le jata. Magar aahista aahista shehar ke logon ne apna har chota kaam roboton par chhod diya! Bachon ne bahar khelna kam kar diya kyunki robot har cheez la kar dete, aur koi paidal chal kar padosiyon se milne bhi na jata. Budh ki ek subah tez shamsi hawa se shehar ke markazi bijli wale signal band ho gaye! Fauran tamaam robot mujassamon ki tarah khamosh ruk gaye! Robot rukne par kisi ko jhaadoo rakhne ki jagah tak yaad na rahi, aur bache apne jooton ke tasme baandhna bhi bhool chuke the! Hoshyar Tariq muskura kar bahar aaya aur sab se bola, \"Robot hamare madadgar hain, hamare haathon ka badal nahi!\" Poori dopehar bachon ne mil kar patte saaf kiye, joote baandhe aur football kheli. Robot dobara chalne par sab ne apne kaam khud karne ka tawazun barqarar rakhne ka wada kiya.",
+          "moral": "Mashinon aur technology ka zimmedari se istemal karein aur apne rozmarra ke kaam khud bhi karte rahein.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "city run by robots story",
+          "responsible technology kids tale",
+          "future world app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "روبوٹس کے ذریعے چلنے والا شہر کہانی",
+          "ٹیکنالوجی کا صحیح استعمال",
+          "robots ke zariye chalne wala shehar kahani",
+          "bachon ki future stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-188",
+      "category_code": "C-033",
+      "story_number_in_category": 4,
+      "topic": "The Garbage-Eating Machine",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-188-EN",
+          "dir": "ltr",
+          "title": "Muncher at Riverside Park",
+          "story": "Every Friday afternoon, ten-year-old Amina and her classmates noticed dusty plastic bottles and empty snack wrappers blowing across the edge of Riverside Park! Working together to pick up litter helped, yet careless wind kept scattering fresh trash from overflowing bins! Inside her uncle's sunny engineering workshop, creative Amina helped design a friendly green rolling machine named Muncher, a solar-powered Garbage-Eating Machine! Muncher rolled cheerfully on rubber wheels, spotted stray plastic and paper scraps with bright camera eyes, and turned crushed trash cleanly into neat colored bricks for park garden borders! On Saturday morning, Amina proudly brought Muncher to test beside the park gates. Chomp-whir! Within twenty minutes, Muncher gobbled up every loose bottle and wrapper cleanly! However, watching Muncher work so effortlessly, two lazy boys tossed empty juice cartons straight onto the clean grass laughing, \"Let Muncher clean it up!\" Stepping over calmly, Amina switched Muncher off and smiled firmly: \"Machines help clean parks, yet real respect means putting trash into bins ourselves!\" Feeling ashamed, both boys picked up their cartons neatly, keeping the park sparkling green together. Everyone cheered for clean teamwork and green habits.",
+          "moral": "Machines support a clean world, yet keeping our environment clean starts with us.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-188-UR",
+          "dir": "rtl",
+          "title": "کچرا کھانے والی مشین",
+          "story": "ہر جمعہ کی دوپہر دس سالہ آمنہ اور اس کے ہم جماعت دیکھتے کہ دریا کنارے باغ میں پلاسٹک کی بوتلیں اور خالی کاغذ اڑتے رہتے ہیں! سب مل کر صفائی کرتے، مگر تیز ہوا بھرے ڈبوں سے دوبارہ کچرا بکھیر دیتی! اپنے چچا کے روشن کارخانے میں ذہین آمنہ نے منچر نامی ایک پیاری ہری کچرا کھانے والی مشین بنانے میں مدد کی! دھوپ سے چلنے والی منچر ربڑ کے پہیوں پر گھومتی، کیمرے کی آنکھوں سے پلاسٹک اور کاغذ دیکھ کر اٹھا لیتی اور اسے باغ کی کیاریوں کے لیے رنگین اینٹوں میں بدل دیتی! ہفتے کی صبح آمنہ نے باغ میں منچر کو چلایا۔ بیس منٹ میں منچر نے ساری بوتلیں اور کاغذ صاف کر دیے! مگر مشین کو آسانی سے کام کرتا دیکھ کر دو سست لڑکوں نے ہنستے ہوئے خالی ڈبے صاف گھاس پر پھینک دیے اور بولے، \"منچر خود اٹھا لے گی!\" آمنہ نے فوراً مشین بند کی اور نرمی سے کہا، \"مشینیں صفائی میں مدد کرتی ہیں، مگر کچرا کوڑے دان میں ڈالنا ہماری اپنی ذمہ داری ہے!\" شرمندہ ہو کر دونوں لڑکوں نے اپنے ڈبے اٹھائے، اور سب نے صفائی کا وعدہ کیا۔",
+          "moral": "صفائی کی مشینیں صرف مددگار ہیں؛ ماحول کو صاف رکھنا ہم سب کی اپنی ذمہ داری ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-188-RMU",
+          "dir": "ltr",
+          "title": "Kachra Khane Wali Machine",
+          "story": "Har Jummah ki dopehar das saala Amina aur uske hum-jamaat dekhte ke darya kinare bagh mein plastic ki botlein aur khali kaghaz udte rehte hain! Sab mil kar safai karte, magar tez hawa bhare dabbon se dobara kachra bikher deti! Apne chacha ke roshan karkhane mein zaheen Amina ne Muncher naami ek pyari hari kachra khane wali machine banane mein madad ki! Dhoop se chalne wali Muncher rabar ke pahiyon par ghoomti, camera ki aankhon se plastic aur kaghaz dekh kar utha leti aur use bagh ki kyariyon ke liye rangeen eenton mein badal deti! Hafte ki subah Amina ne bagh mein Muncher ko chalaya. Bees minute mein Muncher ne saari botlein aur kaghaz saaf kar diye! Magar machine ko aasani se kaam karta dekh kar do sust larkon ne hanste hue khali dabbay saaf ghaas par phenk diye aur bole, \"Muncher khud utha le gi!\" Amina ne fauran machine band ki aur narmi se kaha, \"Machinein safai mein madad karti hain, magar kachra kooday-daan mein daalna hamari apni zimmedari hai!\" Sharminda ho kar dono larkon ne apne dabbay uthaye, aur sab ne safai ka wada kiya.",
+          "moral": "Safai ki machinein sirf madadgar hain; mahol ko saaf rakhna hum sab ki apni zimmedari hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "garbage eating machine story",
+          "clean environment kids tale",
+          "eco invention app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کچرا کھانے والی مشین کہانی",
+          "صفائی اور ماحول کی حفاظت",
+          "kachra khane wali machine kahani",
+          "bachon ki future stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-189",
+      "category_code": "C-033",
+      "story_number_in_category": 5,
+      "topic": "The House That Could Think",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-189-EN",
+          "dir": "ltr",
+          "title": "Sunny Cottage's Warm Answer",
+          "story": "Eight-year-old Bilal moved with his parents into Sunny Cottage, a clever smart-home built by his architect aunt! Every morning, the house gently opened bedroom curtains at sunrise, dimmed hallway bulbs when rooms stayed empty to save power, and played calm rain music whenever Bilal felt grumpy! At first, Bilal loved letting the thinking house do everything! Yet one rainy Tuesday afternoon, Bilal noticed Grandpa coughing softly beside the cool living-room window while Bilal sat wrapped in his warm wool blanket reading comics. \"Hey House!\" Bilal called lazily. \"Bring Grandpa warm tea and close the chilly window!\" Gently blinking a small blue light on the wall screen, the house answered kindly: \"I can close the window smoothly, Bilal, yet only loving hands can brew warm tea and bring soft comfort!\" Feeling thoughtful right away, Bilal smiled softly. Letting the house shut the drafty glass cleanly, Bilal hopped up warmly, asked Mother for a cup of hot ginger tea, and tucked a soft pillow behind smiling Grandpa! Sitting beside him chatting warmly, Bilal learned technology helps homes run safely, while caring hearts bring true warmth.",
+          "moral": "Smart technology serves our homes, while human kindness brings true love and care.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-189-UR",
+          "dir": "rtl",
+          "title": "سوچنے سمجھنے والا گھر",
+          "story": "آٹھ سالہ بلال اپنے امی ابو کے ساتھ ایک انوکھے سوچنے سمجھنے والے گھر میں رہنے آیا جسے اس کی انجینئر خالہ نے بنایا تھا! ہر صبح گھر سورج نکلتے ہی پردے کھول دیتا، خالی کمروں کی بتیاں بند کر کے بجلی بچاتا اور بلال کے اداس ہونے پر بارش کی پُرسکون آواز سناتا! شروع میں بلال کو گھر سے ہر کام کروانا بہت اچھا لگا! مگر منگل کی ایک بارش والی دوپہر بلال گرم کمبل میں بیٹھا کہانی پڑھ رہا تھا کہ اس نے دادا جان کو کھڑکی کے پاس ہلکی کھانسی کرتے دیکھا۔ بلال نے سستی سے آواز دی، \"اے گھر! ٹھنڈی کھڑکی بند کرو اور دادا جان کو گرم چائے لا دو!\" دیوار کی چھوٹی نیلی بتی جلا کر گھر نے نرمی سے جواب دیا، \"بلال، میں کھڑکی تو بند کر سکتا ہوں، مگر گرم چائے اور پیار صرف انسانی ہاتھ ہی دے سکتے ہیں!\" بلال فوراً سمجھ گیا اور مسکرا کر اٹھا۔ گھر نے کھڑکی بند کی اور بلال امی سے ادرک والی گرم چائے لے کر دادا جان کے پیچھے نرم تکیہ رکھ کر پاس بیٹھ گیا! بلال نے جانا کہ ٹیکنالوجی گھر چلاتی ہے، مگر محبت سے دل گرم رہتا ہے۔",
+          "moral": "ہوشیار ٹیکنالوجی ہماری مدد کے لیے ہے، مگر اصلی محبت اور خیال صرف انسان ہی دے سکتے ہیں۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-189-RMU",
+          "dir": "ltr",
+          "title": "Sochne Samajhne Wala Ghar",
+          "story": "Aath saala Bilal apne Ammi Abbu ke sath ek anokhe sochne samajhne wale ghar mein rehne aaya jise uski engineer khala ne banaya tha! Har subah ghar sooraj nikalte hi parde khol deta, khali kamron ki battiyan band kar ke bijli bachata aur Bilal ke udaas hone par barish ki pur-sukoon aawaz sunata! Shuru mein Bilal ko ghar se har kaam karwana bohot acha laga! Magar Mangal ki ek barish wali dopehar Bilal garam kambal mein baitha kahani parh raha tha ke usne Dada Jaan ko khidki ke paas halki khaansi karte dekha. Bilal ne susti se aawaz di, \"Ae Ghar! Thandi khidki band karo aur Dada Jaan ko garam chai la do!\" Deewar ki choti neeli batti jala kar ghar ne narmi se jawab diya, \"Bilal, main khidki toh band kar sakta hoon, magar garam chai aur pyar sirf insani haath hi de sakte hain!\" Bilal fauran samajh gaya aur muskura kar utha. Ghar ne khidki band ki aur Bilal Ammi se adrak wali garam chai le kar Dada Jaan ke peeche narm takiya rakh kar paas baith gaya! Bilal ne jaana ke technology ghar chalati hai, magar mohabbat se dil garam rehta hai.",
+          "moral": "Hoshyar technology hamari madad ke liye hai, magar asli mohabbat aur khayal sirf insaan hi de sakte hain.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "house that could think story",
+          "smart home human care kids tale",
+          "future world app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سوچنے سمجھنے والا گھر کہانی",
+          "ٹیکنالوجی اور انسانی محبت",
+          "sochne samajhne wala ghar kahani",
+          "bachon ki future stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-190",
+      "category_code": "C-033",
+      "story_number_in_category": 6,
+      "topic": "The Flying School Bus of 2050",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-190-EN",
+          "dir": "ltr",
+          "title": "Pine Hill's Solar Sky-Bus",
+          "story": "On a bright morning in the year 2050, nine-year-old Zain hopped cheerfully aboard his school's sunny yellow sky-bus! Unlike noisy old road buses, this quiet future bus ran smoothly on silent rooftop solar panels, lifting gently above traffic on smooth glowing air-wings! Sitting safely beside clear bubble windows with his classmate Hira, Zain loved watching green rooftop gardens and tiny silver wind-spinners glide far below! Today's class trip led toward Pine Hill Bird Park. Halfway through their smooth sky flight, soft white cloud mist drifted past the hills, hiding the park's rooftop landing pad! Staying calm, friendly driver Uncle Majeed tapped the bus's smart weather screen smoothly, letting the gentle sky-bus hover safely above sunny clouds until Hira spotted a bright green garden beacon blinking cleanly below! Guiding the silent bus gently down onto the sunny grass landing pad right beside singing mountain birds, everyone cheered happily! Exploring the clean green trees and taking neat sky photos for their school wall, Zain smiled warmly, imagining how smart future machines and careful humans can keep Earth clean, safe, and full of wonder together. The ride home felt just like gliding on sunshine.",
+          "moral": "Clean future technology and imagination make exploring our world safe and green.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-190-UR",
+          "dir": "rtl",
+          "title": "2050 کی اڑتی ہوئی اسکول بس",
+          "story": "سال 2050 کی ایک روشن صبح کو نو سالہ زین خوشی سے اپنے اسکول کی پیلی اڑنے والی بس میں سوار ہوا! شور مچانے والی پرانی بسوں کے برعکس مستقبل کی یہ پُرسکون بس چھت پر لگے شمسی پینلز سے چلتی تھی اور چمکتے پروں کی مدد سے ٹریفک کے اوپر آسمان میں اڑتی تھی! صاف گول کھڑکی کے پاس اپنی ہم جماعت حرا کے ساتھ بیٹھے زین کو نیچے ہرے بھرے باغ اور چاندی جیسی پن چکیاں دیکھنا بہت پسند تھا! آج ان کی کلاس پائن ہل پرندوں کے باغ کی سیر کو جا رہی تھی۔ آدھے راستے میں پہاڑیوں پر سفید بادل آ گئے اور باغ کے اترنے کی جگہ چھپ گئی! ڈرائیور مجید چچا نے گھبرانے کے بجائے موسم والی اسکرین دیکھی اور بس کو بادلوں کے اوپر روکے رکھا، یہاں تک کہ حرا کو نیچے باغ کی چمکتی ہری بتی نظر آ گئی! بس حفاظت سے گھاس پر اتری، سب نے خوشی سے تالیاں بجائیں، درختوں اور پرندوں کی تصویریں لیں اور دھوپ میں واپسی کا مزہ لیا۔ زین نے سوچا کہ اچھی ٹیکنالوجی زمین کو صاف رکھ سکتی ہے اور انسانوں کے لیے خوشیاں لا سکتی ہے۔",
+          "moral": "صاف ستھری مستقبل کی ٹیکنالوجی اور اچھی سوچ دنیا کو محفوظ اور سرسبز بناتی ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-190-RMU",
+          "dir": "ltr",
+          "title": "2050 Ki Udti Hui School Bus",
+          "story": "Saal 2050 ki ek roshan subah ko nau saala Zain khushi se apne school ki peeli udne wali bus mein sawar hua! Shor machane wali purani buson ke bar-aks mustaqbil ki yeh pur-sukoon bus chhat par lage shamsi panels se chalti thi aur chamakte paron ki madad se traffic ke upar aasman mein udti thi! Saaf gol khidki ke paas apni hum-jamaat Hira ke sath baithe Zain ko neeche hare bhare bagh aur chandi jaisi pan-chakkiyan dekhna bohot pasand tha! Aaj unki class Pine Hill parindon ke bagh ki sair ko ja rahi thi. Aadhe raste mein pahadiyon par safed badal aa gaye aur bagh ke utarne ki jagah chhup gayi! Driver Majeed Chacha ne ghabrane ke bajaye mausam wali screen dekhi aur bus ko badalon ke upar roke rakha, yahan tak ke Hira ko neeche bagh ki chamakti hari batti nazar aa gayi! Bus hifazat se ghaas par utri, sab ne khushi se taliyan bajayin, darakhton aur parindon ki tasweerein lein aur dhoop mein wapsi ka maza liya. Zain ne socha ke achi technology zameen ko saaf rakh sakti hai aur insaanon ke liye khushiyan la sakti hai.",
+          "moral": "Saaf suthri mustaqbil ki technology aur achi soch duniya ko mehfooz aur sarsabz banati hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "flying school bus 2050 story",
+          "solar future vehicle kids tale",
+          "future world app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "2050 کی اڑتی ہوئی اسکول بس کہانی",
+          "مستقبل کی ٹیکنالوجی کی کہانی",
+          "2050 ki urti hui school bus kahani",
+          "bachon ki future stories"
+        ]
+      }
+    }
+  ]
+}

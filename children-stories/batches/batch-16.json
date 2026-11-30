@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-16",
+  "category_code": "C-014",
+  "story_codes": [
+    "CS-076",
+    "CS-077",
+    "CS-078",
+    "CS-079",
+    "CS-080"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-076",
+      "category_code": "C-014",
+      "story_number_in_category": 1,
+      "topic": "The Dragon Who Wanted a Friend",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-076-EN",
+          "dir": "ltr",
+          "title": "Pipi and the Warm Bakery Oven",
+          "story": "High on a snowy hill above a quiet village lived a gentle green dragon named Pipi. Unlike scary storybook dragons, Pipi never roared or frightened anyone. Instead, Pipi loved baking sweet butter cookies and blowing warm, cozy puffs of breath to keep his stone cave warm! Every morning, Pipi flew down quietly hoping to play tag with the village children, yet whenever kids spotted his big scaly wings, they yelled and ran indoors! Sad and lonely, Pipi flew back to his hill. One freezing Friday afternoon, dark snowstorms blew straight into the village, putting out the wood fire inside Uncle Kareem's bakery oven just before the winter town dinner! Dozens of hungry children stared sadly at cold trays of unbaked bread rolls. Watching from a pine tree, nine-year-old Zain remembered seeing Pipi gently warming icy bird nests earlier that week! Walking bravely up the snowy path, Zain smiled warmly and asked Pipi for help. Overjoyed, gentle Pipi trotted down to the bakery, puffed warm golden heat safely into the brick oven, and baked every tray perfectly! Laughing happily, all the children hugged Pipi and shared warm sweet bread together.",
+          "moral": "Kindness helps others see your true good heart, not just how you look.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-076-UR",
+          "dir": "rtl",
+          "title": "پیپی اور گرم تندور",
+          "story": "ایک برفیلے پہاڑ پر ایک چھوٹے گاؤں کے اوپر پیپی نام کا ایک پیارا ہرا اژدہا رہتا تھا۔ کہانیوں کے خوفناک اژدہوں کے برعکس پیپی کبھی کسی کو نہیں ڈراتا تھا۔ وہ مکھن والے میٹھے بسکٹ بنانا اور اپنے غار کو گرم رکھنا پسند کرتا تھا! ہر صبح پیپی گاؤں کے بچوں کے ساتھ کھیلنے کی امید سے نیچے اترتا، مگر جب بھی بچے اس کے بڑے پر دیکھتے تو شور مچا کر گھروں میں بھاگ جاتے! اداس ہو کر پیپی پہاڑ پر لوٹ جاتا۔ ایک سخت سردی والے جمعہ کی دوپہر کو تیز برفانی طوفان آیا اور سردیوں کی دعوت سے عین پہلے کریم چچا کے تندور کی لکڑی کی آگ بجھ گئی! بہت سے بھوکے بچے کچی روٹیوں کی ٹھنڈی تھالیاں دیکھ کر اداس ہو گئے۔ نو سالہ زین کو یاد آیا کہ اس ہفتے اس نے پیپی کو برف میں جمی چڑیوں کے گھونسلے گرم کرتے دیکھا تھا! بہادر زین برفیلے راستے پر اوپر گیا اور مسکرا کر پیپی سے مدد مانگی۔ خوشی سے بھرا پیپی فوراً نیچے آیا، اینٹوں کے تندور میں محفوظ سنہری گرمی پھونکی اور ساری روٹیاں پکا دیں! سب بچوں نے ہنستے ہوئے پیپی کو گلے لگایا اور مل کر گرم میٹھی روٹی کھائی۔",
+          "moral": "شکل کے بجائے اچھے دل اور نیکی سے سچے دوست بنتے ہیں۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-076-RMU",
+          "dir": "ltr",
+          "title": "Pipi Aur Garam Tandoor",
+          "story": "Ek barfeele pahad par ek chote gaon ke upar Pipi naam ka ek pyara hara azhdaha rehta tha. Kahaniyon ke khaufnak azhdahon ke bar-aks Pipi kabhi kisi ko nahi darata tha. Woh makkhan wale meethe biscuit banana aur apne ghaar ko garam rakhna pasand karta tha! Har subah Pipi gaon ke bachon ke sath khelne ki umeed se neeche utarta, magar jab bhi bache uske bade par dekhte toh shor macha kar gharon mein bhaag jaate! Udaas ho kar Pipi pahad par laut jata. Ek sakht sardi wale Jummah ki dopehar ko tez barfani toofan aaya aur sardiyon ki dawat se ain pehle Kareem Chacha ke tandoor ki lakri ki aag bujh gayi! Bohot se bhooke bache kachi rotion ki thandi thaliyan dekh kar udaas ho gaye. Nau saala Zain ko yaad aaya ke is hafte usne Pipi ko baraf mein jami chidiyon ke ghonsle garam karte dekha tha! Bahadur Zain barfeele raste par upar gaya aur muskura kar Pipi se madad maangi. Khushi se bhara Pipi fauran neeche aaya, eenton ke tandoor mein mehfooz sunehri garmi phoonki aur saari rotiyan paka dein! Sab bachon ne hanste hue Pipi ko gale lagaya aur mil kar garam meethi roti khayi.",
+          "moral": "Shakal ke bajaye ache dil aur neki se sache dost bante hain.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "friendly dragon story for kids",
+          "friendship and acceptance tale",
+          "fantasy kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دوست بنانے والا اژدہا کہانی",
+          "دوستی اور قبولیت",
+          "dost banane wala azhdaha kahani",
+          "bachon ki jadui kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-077",
+      "category_code": "C-014",
+      "story_number_in_category": 2,
+      "topic": "The Unicorn and the Missing Rainbow",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-077-EN",
+          "dir": "ltr",
+          "title": "Lumi and the Seven Color Ribbons",
+          "story": "In a sunny flower valley lived a gentle white unicorn named Lumi with a silver horn that sparkled softly like morning dew. Every afternoon after spring showers, Lumi loved watching seven bright colors arch high above Crystal Falls, making every rose and daisy glow happily. One windy night, a mischievous gale blew the seven rainbow ribbons straight out of the sky and hid them across the sleepy valley! When morning arrived, the sky stayed dull grey, and every tired flower drooped without bright colors. Feeling worried, Lumi refused to give up hope! Calling her cheerful friends, tiny bluebird Chini and sharp-eyed hedgehog Koko, Lumi began searching patiently. First, Chini spotted the red ribbon wrapped around an apple branch and the orange ribbon beside golden marigolds. Next, Koko found yellow, green, and blue shining softly under river stones, while Lumi rescued indigo and violet ribbons caught behind mossy waterfall rocks! Carrying all seven bright ribbons together onto the sunny hilltop, Lumi touched her glowing silver horn gently against the ribbons. Up floated the bright colorful arch high across the clear sky! Instantly, every valley flower bloomed brightly again while everyone cheered happily.",
+          "moral": "Teamwork and steady hope bring bright colors back after hard storms.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-077-UR",
+          "dir": "rtl",
+          "title": "لومی اور سات رنگوں کی پٹیاں",
+          "story": "پھولوں کی ایک خوبصورت وادی میں لومی نام کی ایک جادوئی سفید گھوڑی رہتی تھی جس کا چاندی جیسا سینگ شبنم کی طرح چمکتا تھا۔ ہر دوپہر بارش کے بعد لومی آبشار کے اوپر سات رنگوں والی قوسِ قزح دیکھ کر بہت خوش ہوتی۔ ایک تیز ہوا والی رات آندھی نے قوسِ قزح کے ساتوں رنگ آسمان سے اڑا کر وادی میں بکھیر دیے! صبح ہوئی تو آسمان پھیکا سرمئی تھا اور رنگوں کے بغیر سارے پھول مرجھا گئے۔ لومی پریشان ہوئی، مگر اس نے امید نہیں ہاری! اس نے اپنے دوستوں، ننھی نیلی چڑیا چنی اور تیز نظر والے ننھے دوست کوکو کو بلایا اور سب مل کر تلاش کرنے لگے۔ پہلے چنی کو سیب کی شاخ پر لال پٹی اور گیندے کے پھولوں کے پاس نارنجی پٹی ملی۔ پھر کوکو نے ندی کے پتھروں کے نیچے سے پیلا، ہرا اور نیلا رنگ ڈھونڈا، جبکہ لومی نے آبشار کی چٹانوں کے پیچھے سے گہرا نیلا اور جامنی رنگ نکالا! ساتوں رنگ پہاڑی پر لے جا کر لومی نے اپنا چمکتا سینگ ان پر رکھا۔ فوراً ہی رنگ برنگی کمان آسمان پر چمک اٹھی اور وادی کے سارے پھول خوشی سے کھل گئے!",
+          "moral": "مل کر مدد کرنے اور امید نہ چھوڑنے سے مشکل کے بعد خوشیاں ضرور لوٹتی ہیں۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-077-RMU",
+          "dir": "ltr",
+          "title": "Lumi Aur Saat Rangon Ki Pattiyan",
+          "story": "Phoolon ki ek khoobsurat wadi mein Lumi naam ki ek jadui safed ghodi rehti thi jiska chandi jaisa seeng shabnam ki tarah chamakta tha. Har dopehar barish ke baad Lumi aabshaar ke upar saat rangon wali qaus-e-qazah dekh kar bohot khush hoti. Ek tez hawa wali raat aandhi ne qaus-e-qazah ke saaton rang aasman se uda kar wadi mein bikher diye! Subah hui toh aasman pheeka surmai tha aur rangon ke baghair saare phool murjha gaye. Lumi pareshan hui, magar usne umeed nahi haari! Usne apne doston, nanhi neeli chidiya Chini aur tez nazar wale nanhe dost Koko ko bulaya aur sab mil kar talash karne lage. Pehle Chini ko seb ki shaakh par laal patti aur gainde ke phoolon ke paas narangi patti mili. Phir Koko ne nadi ke patharon ke neeche se peela, hara aur neela rang dhoonda, jabke Lumi ne aabshaar ki chattanon ke peeche se gehra neela aur jamni rang nikaala! Saaton rang pahadi par le ja kar Lumi ne apna chamakta seeng un par rakha. Fauran hi rang-birangi kamaan aasman par chamak uthi aur wadi ke saare phool khushi se khil gaye!",
+          "moral": "Mil kar madad karne aur umeed na chhodne se mushkil ke baad khushiyan zaroor laut'ti hain.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "unicorn rainbow story for kids",
+          "hope and teamwork fantasy tale",
+          "kids story app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "یونیکورن اور گمشدہ قوس قزح کہانی",
+          "مدد اور امید کی کہانی",
+          "unicorn aur rainbow kahani",
+          "bachon ki fantasy stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-078",
+      "category_code": "C-014",
+      "story_number_in_category": 3,
+      "topic": "The Fairy Who Lost Her Wings",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-078-EN",
+          "dir": "ltr",
+          "title": "Rimi's Tall Tree Climb",
+          "story": "Every morning in Petal Woods, tiny fairy Rimi dusted morning dew gently off rose petals using her sparkling pink wings. One sunny afternoon, sticky pine sap splashed onto her wing tips, so Rimi unhooked her magic wings carefully and placed them inside a hollow coconut bowl beside a mossy stream to dry in the warm sun. Minutes later, a playful brown squirrel named Nutty mistook the shiny bowl for a leaf basket and scampered high up into the tallest oak tree! Seeing her wings sitting thirty branches up, Rimi gasped in worry! Without wings, she felt helpless and small. Sitting sadly on a soft mushroom, Rimi heard Queen Hira's gentle voice in her memory: \"True magic never lives only inside wings, Rimi; it lives inside your brave mind!\" Taking a deep breath, Rimi believed in herself! Wrapping strong green ivy vines securely like climbing boots, clever Rimi climbed slowly up the rough oak bark, resting neatly on tiny twigs whenever tired. Reaching the sunny top branch, she smiled warmly, offered Nutty two sweet acorns in trade, and clipped her clean wings back on! Gliding happily down, Rimi knew she was strong with or without wings.",
+          "moral": "Believing in yourself gives you real strength in any situation.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-078-UR",
+          "dir": "rtl",
+          "title": "رمی کا اونچے درخت پر چڑھنا",
+          "story": "پھولوں کے جنگل میں ننھی پری رمی روز صبح اپنے چمکتے گلابی پروں سے گلاب کی کلیوں سے شبنم صاف کرتی تھی۔ ایک دوپہر درخت کا چپچپا رس اس کے پروں پر لگ گیا، اس لیے رمی نے اپنے جادوئی پر اتار کر دھوپ میں سوکھنے کے لیے ناریل کے پیالے میں رکھ دیے۔ چند منٹ بعد نٹی نام کی ایک شرارتی گلہری نے پیالے کو پتوں کی ٹوکری سمجھا اور اسے لے کر سب سے اونچے درخت پر چڑھ گئی! اپنے پر تیس شاخیں اوپر دیکھ کر رمی گھبرا گئی! پروں کے بغیر وہ خود کو کمزور محسوس کرنے لگی۔ اداس بیٹھی رمی کو ملکہ حرا کی پیاری نصیحت یاد آئی، \"رمی، اصلی جادو صرف پروں میں نہیں بلکہ تمہارے ہمت والے دل اور دماغ میں ہوتا ہے!\" گہرا سانس لے کر رمی نے خود پر بھروسہ کیا! اس نے مضبوط ہری بیلیں جوتوں کی طرح پیروں پر باندھیں اور آہستہ آہستہ درخت کی چھال پر چڑھنے لگی، تھکنے پر چھوٹی ٹہنیوں پر سانس لیتی رہی۔ اوپر پہنچ کر اس نے نٹی کو دو میٹھے بیج دیے، اپنے صاف پر واپس لگائے اور خوشی سے نیچے اتر آئی۔ اسے یقین ہو گیا کہ وہ پروں کے بغیر بھی مضبوط ہے۔",
+          "moral": "خود پر یقین رکھنے سے انسان ہر مشکل حالات میں بھی مضبوط رہتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-078-RMU",
+          "dir": "ltr",
+          "title": "Rimi Ka Oonche Darakht Par Chadhna",
+          "story": "Phoolon ke jungle mein nanhi pari Rimi roz subah apne chamakte gulabi paron se gulab ki kaliyon se shabnam saaf karti thi. Ek dopehar darakht ka chipchipa ras uske paron par lag gaya, isliye Rimi ne apne jadui par utaar kar dhoop mein sookhne ke liye nariyal ke pyale mein rakh diye. Chand minute baad Nutty naam ki ek shararti gilahri ne pyale ko patton ki tokri samjha aur use le kar sab se oonche darakht par chadh gayi! Apne par tees shaakhein upar dekh kar Rimi ghabra gayi! Paron ke baghair woh khud ko kamzor mehsoos karne lagi. Udaas baithi Rimi ko Malka Hira ki pyari naseehat yaad aayi, \"Rimi, asli jadoo sirf paron mein nahi balke tumhare himmat wale dil aur dimagh mein hota hai!\" Gehra saans le kar Rimi ne khud par bharosa kiya! Usne mazboot hari belein jooton ki tarah pairon par baandhin aur aahista aahista darakht ki chhaal par chadhne lagi, thakne par choti tehniyon par saans leti rahi. Upar pohanch kar usne Nutty ko do meethe beej diye, apne saaf par wapas lagaye aur khushi se neeche utar aayi. Use yaqeen ho gaya ke woh paron ke baghair bhi mazboot hai.",
+          "moral": "Khud par yaqeen rakhne se insaan har mushkil halaat mein bhi mazboot rehta hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "fairy lost her wings story",
+          "believe in yourself kids tale",
+          "magical fairy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پری کے گمشدہ پر کہانی",
+          "خود پر یقین کی کہانی",
+          "pari ke gumshuda par kahani",
+          "bachon ki pariyon ki kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-079",
+      "category_code": "C-014",
+      "story_number_in_category": 4,
+      "topic": "The Wizard's Lost Wand",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-079-EN",
+          "dir": "ltr",
+          "title": "Baba Noor's Clever Helper",
+          "story": "Kind village wizard Baba Noor loved using his smooth wooden star-wand to mend cracked clay pots and light warm lanterns for neighbors. Every evening, his bright nine-year-old helper, Hamza, swept the workshop floor cleanly. One cloudy Thursday morning, Baba Noor hurried in looking worried because his favorite wooden wand was missing! \"Without my wand, how will we fix Mrs. Bano's cracked water jug before noon?\" Baba Noor sighed. Searching inside baskets and beneath purple cloaks showed nothing! Instead of panicking, clever Hamza paused and thought calmly like a detective. \"When did you hold the wand last, Baba Noor?\" Hamza asked gently. Baba Noor scratched his silver beard and remembered stirring thick honey jam inside the warm kitchen, then walking straight out to the garden shed to fetch firewood! Walking slowly along that exact path, Hamza checked the kitchen table, then spotted a small mouse hole behind the woodpile! Peering inside carefully with a pocket mirror, Hamza noticed the shiny brass star tip peeking out from a pile of soft dry straw, because a sleepy field mouse had borrowed it as a walking stick! Smiling kindly, Hamza traded a crisp almond biscuit for the wand, and Baba Noor fixed the jug happily.",
+          "moral": "Calm step-by-step thinking solves missing problems easily.",
+          "word_count": 201
+        },
+        "ur": {
+          "lang_code": "CS-079-UR",
+          "dir": "rtl",
+          "title": "بابا نور کا ہوشیار مددگار",
+          "story": "گاؤں کے مہربان جادوگر بابا نور کو اپنی لکڑی کی ستارے والی چھڑی سے ٹوٹے مٹی کے برتن جوڑنا اور پڑوسیوں کی لالٹینیں روشن کرنا بہت اچھا لگتا تھا۔ ہر شام ان کا نو سالہ مددگار حمزہ کمرے کی صفائی کرتا۔ جمعرات کی صبح بابا نور پریشان ہو کر آئے کیونکہ ان کی پیاری جادوئی چھڑی غائب تھی! انہوں نے آہ بھری، \"چھڑی کے بغیر ہم دوپہر سے پہلے بانو خالہ کا ٹوٹا گھڑا کیسے جوڑیں گے؟\" ٹوکریوں اور کپڑوں کے نیچے ڈھونڈنے پر کچھ نہ ملا! گھبرانے کے بجائے ہوشیار حمزہ رکا اور پرسکون ہو کر پوچھا، \"بابا نور، آپ نے چھڑی آخری بار کب پکڑی تھی؟\" بابا نور نے یاد کرتے ہوئے بتایا کہ وہ باورچی خانے میں شہد کا مربہ ہلا کر باغ کے لکڑی والے کمرے سے لکڑیاں لینے گئے تھے! حمزہ اسی راستے پر چلا اور لکڑیوں کے ڈھیر کے پیچھے چوہے کا بل دیکھا! چھوٹے آئینے سے جھانکنے پر نرم گھاس میں سے چھڑی کے پیتل والے ستارے کی چمک نظر آ گئی! ایک ننھا چوہا اسے ٹہلنے والی چھڑی سمجھ کر لے گیا تھا۔ حمزہ نے مسکرا کر بادام کا بسکٹ چوہے کو دیا، چھڑی واپس لی اور گھڑا خوشی سے ٹھیک کر دیا۔",
+          "moral": "گھبرانے کے بجائے سوچ سمجھ کر قدم بہ قدم تلاش کرنے سے ہر مسئلہ حل ہو جاتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-079-RMU",
+          "dir": "ltr",
+          "title": "Baba Noor Ka Hoshyar Madadgar",
+          "story": "Gaon ke meherban jadugar Baba Noor ko apni lakri ki sitare wali chhadi se toote mitti ke bartan jodna aur padosiyon ki laltenein roshan karna bohot acha lagta tha. Har shaam unka nau saala madadgar Hamza kamre ki safai karta. Jumerat ki subah Baba Noor pareshan ho kar aaye kyunki unki pyari jadui chhadi ghayab thi! Unhon ne aah bhari, \"Chhadi ke baghair hum dopehar se pehle Bano Khala ka toota ghada kaise jodein ge?\" Tokriyon aur kapron ke neeche dhoondne par kuch na mila! Ghabrane ke bajaye hoshyar Hamza ruka aur pur-sukoon ho kar poocha, \"Baba Noor, aap ne chhadi aakhri baar kab pakdi thi?\" Baba Noor ne yaad karte hue bataya ke woh bawarchi khane mein shehad ka murabba hila kar bagh ke lakri wale kamre se lakriyan lene gaye the! Hamza usi raste par chala aur lakriyon ke dher ke peeche chuhe ka bil dekha! Chote aaine se jhaankne par narm ghaas mein se chhadi ke peetal wale sitare ki chamak nazar aa gayi! Ek nanha chuha use tehalne wali chhadi samajh kar le gaya tha. Hamza ne muskura kar badam ka biscuit chuhe ko diya, chhadi wapas li aur ghada khushi se theek kar diya.",
+          "moral": "Ghabrane ke bajaye soch samajh kar qadam ba qadam talash karne se har masla hal ho jata hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "wizard lost wand story",
+          "problem solving kids story",
+          "magical adventure app",
+          "bedtime reading"
+        ],
+        "ur_rmu": [
+          "جادوگر کی گمشدہ چھڑی کہانی",
+          "مسئلہ حل کرنے کی کہانی",
+          "jadugar ki gumshuda chhadi kahani",
+          "bachon ki jadui kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-080",
+      "category_code": "C-014",
+      "story_number_in_category": 5,
+      "topic": "The Giant Who Was Afraid of Heights",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-080-EN",
+          "dir": "ltr",
+          "title": "Goga's Tall Hill Rescue",
+          "story": "Tall as a leafy banyan tree, friendly giant Goga loved helping village farmers carry heavy water drums across flat green fields. Yet big Goga hid one embarrassing secret: he was terribly afraid of heights! Standing even on a wooden stool made his giant knees shake like jelly! Whenever kids climbed mango branches happily, Goga sat safely on flat grass. One breezy afternoon, a mischievous little white goat named Chini chased a yellow butterfly straight up the steep, rocky path of Misty Hill and got stuck on a narrow ledge halfway up! Her scared mother bleated loudly below, too small to reach the steep rocks. Hearing Chini cry in the wind, Goga felt his big legs wobble nervously. Looking straight up at the frightened little goat, Goga took three slow deep breaths and whispered bravely, \"Do not look down, Goga. Look only at the next safe step!\" Holding onto sturdy pine roots carefully, giant Goga stepped slowly upward one boulder at a time. Reaching the high ledge calmly, he lifted little Chini gently onto his broad shoulder and walked steadily back down. Everyone cheered loudly, and Goga smiled proudly, having conquered his biggest fear.",
+          "moral": "Facing your fear one calm step at a time makes you brave and strong.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-080-UR",
+          "dir": "rtl",
+          "title": "گوگا اور اونچی پہاڑی کا بچاؤ",
+          "story": "برگد کے درخت جتنا لمبا اور نرم دل دیو گوگا کسانوں کے ساتھ سیدھے ہرے کھیتوں میں پانی کے بھاری برتن اٹھانے میں مدد کرتا تھا۔ مگر بڑے گوگا کا ایک راز تھا: اسے اونچائی سے بہت ڈر لگتا تھا! لکڑی کی چھوٹی سی چوکی پر کھڑے ہونے سے بھی اس کے گھٹنے کانپنے لگتے! جب بچے آم کی شاخوں پر چڑھتے تو گوگا نیچے گھاس پر بیٹھ جاتا۔ ایک دوپہر چنی نام کی ایک شرارتی سفید بکری کا بچہ پیلی تتلی کے پیچھے بھاگتا ہوا اونچی پتھریلی پہاڑی کے تنگ کنارے پر جا پھنسا! اس کی ماں نیچے سے روتی رہی، مگر چٹانوں پر نہیں چڑھ سکی۔ ہوا میں چنی کی آواز سن کر گوگا کے بڑے پاؤں گھبراہٹ سے کانپنے لگے۔ ڈرے ہوئے بچے کو دیکھ کر گوگا نے تین گہرے سانس لیے اور ہمت سے کہا، \"گوگا، نیچے مت دیکھو، صرف اگلے محفوظ قدم کو دیکھو!\" مضبوط جڑوں کو تھام کر گوگا آہستہ آہستہ ایک ایک چٹان پر چڑھا۔ اوپر پہنچ کر اس نے چنی کو پیار سے کندھے پر بٹھایا اور آرام سے نیچے لے آیا۔ سب نے خوشی سے تالیاں بجائیں، اور گوگا نے اپنا سب سے بڑا ڈر جیت لیا۔",
+          "moral": "اپنے ڈر کا ایک ایک قدم کر کے مقابلہ کرنے سے انسان بہادر بن جاتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-080-RMU",
+          "dir": "ltr",
+          "title": "Goga Aur Oonchi Pahadi Ka Bachao",
+          "story": "Bargad ke darakht jitna lamba aur narm dil deo Goga kisanon ke sath seedhe hare kheton mein paani ke bhaari bartan uthane mein madad karta tha. Magar bade Goga ka ek raaz tha: use oonchai se bohot dar lagta tha! Lakri ki choti si chauki par khade hone se bhi uske ghutne kaampne lagte! Jab bache aam ki shaakhon par chadhte toh Goga neeche ghaas par baith jata. Ek dopehar Chini naam ki ek shararti safed bakri ka bacha peeli titli ke peeche bhaagta hua oonchi pathreeli pahadi ke tang kinare par ja phansa! Uski maan neeche se roti rahi, magar chattanon par nahi chadh saki. Hawa mein Chini ki aawaz sun kar Goga ke bade paon ghabrahat se kaampne lage. Dare hue bache ko dekh kar Goga ne teen gehre saans liye aur himmat se kaha, \"Goga, neeche mat dekho, sirf agle mehfooz qadam ko dekho!\" Mazboot jaron ko thaam kar Goga aahista aahista ek ek chattan par chadha. Upar pohanch kar usne Chini ko pyar se kandhe par bithaya aur aaram se neeche le aaya. Sab ne khushi se taliyan bajayin, aur Goga ne apna sab se bada dar jeet liya.",
+          "moral": "Apne dar ka ek ek qadam kar ke muqabla karne se insaan bahadur ban jata hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "giant afraid of heights story",
+          "overcoming fear kids tale",
+          "fantasy moral stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بلندیوں سے ڈرنے والا دیو کہانی",
+          "خوف پر قابو پانا",
+          "bulandiyon se darne wala deo kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    }
+  ]
+}

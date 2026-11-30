@@ -57,7 +57,7 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
           kicker="Moral & Fable Chamber"
           title="Children's Stories & Tales"
           titleUrdu="بچوں کی کہانیاں اور داستانیں"
-          description="Explore 33 curated story categories in English, Urdu, and Roman Urdu — fostering empathy, wisdom, and imagination."
+          description="Explore 63 curated story categories in English, Urdu, and Roman Urdu — fostering empathy, wisdom, and imagination."
         />
 
         {/* View Mode Switcher */}
@@ -71,7 +71,7 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
             }`}
           >
             <Library className="w-3.5 h-3.5" />
-            <span>33 Story Categories</span>
+            <span>63 Story Categories</span>
           </button>
           <button
             onClick={() => setActiveTab('directory')}

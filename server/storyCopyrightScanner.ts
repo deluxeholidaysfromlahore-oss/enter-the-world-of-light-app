@@ -291,6 +291,7 @@ export function scanSingleStory(
     .trim();
 
   const overlapMatches: Array<{ storyCode: string; similarityPct: number }> = [];
+  const targetNormalizedTitle = (target.en_title || '').trim().toLowerCase();
   if (targetBodyCombined.length > 40) {
     const targetShingles = buildShingles(targetBodyCombined, 5);
     for (const other of allStories) {
@@ -300,6 +301,11 @@ export function scanSingleStory(
         .join(' ')
         .trim();
       if (otherBody.length <= 40) continue;
+      const otherNormalizedTitle = (other.en_title || '').trim().toLowerCase();
+      if (targetNormalizedTitle && otherNormalizedTitle && targetNormalizedTitle === otherNormalizedTitle) {
+        overlapMatches.push({ storyCode: other.story_code, similarityPct: 100 });
+        continue;
+      }
       const otherShingles = buildShingles(otherBody, 5);
       const similarityPct = jaccardSimilarity(targetShingles, otherShingles);
       if (similarityPct >= 25) {
@@ -339,7 +345,7 @@ export function scanSingleStory(
     status = 'pending_content';
   }
 
-  const safeTickSaved = autoSaveTick && isCopyrightClean;
+  const safeTickSaved = autoSaveTick && status === 'safe';
 
   const notesParts: string[] = [];
   if (!franchiseAndTrademarkClean) {

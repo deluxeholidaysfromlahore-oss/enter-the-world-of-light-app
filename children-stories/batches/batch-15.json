@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-15",
+  "category_code": "C-013",
+  "story_codes": ["CS-071", "CS-072", "CS-073", "CS-074", "CS-075"],
+  "stories": [
+    {
+      "story_code": "CS-071",
+      "category_code": "C-013",
+      "story_number_in_category": 1,
+      "topic": "Cinderella",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-071-EN",
+          "dir": "ltr",
+          "title": "Nadia's Kindness at the Royal Fair",
+          "story": "Kind nine-year-old Nadia lived with her strict aunt and two bossy cousins in a busy village cottage. Every morning, Nadia swept the dusty courtyard, fed the white goats, and washed big pots without ever complaining. Even when her cousins teased her dusty apron, Nadia stayed patient and hopeful. One autumn week, the kind Queen invited every child in the kingdom to the Royal Paper-Lantern Feast, promising a special prize for the prettiest handmade lantern! Nadia worked late at night gluing colored paper into a neat blue star lantern. Yet on feast morning, her jealous cousins hid Nadia's clean sandals and left for the palace laughing! Feeling sad, Nadia sat on the front steps until old weaver Aunt Bano walked past carrying a heavy basket of wool. Immediately, Nadia wiped her tears and helped carry the heavy basket all the way to Aunt Bano's house! Smiling warmly, Aunt Bano gifted Nadia a pair of soft red cloth shoes and walked her safely to the palace garden. At the feast, the Queen loved Nadia's simple star lantern and kind heart, awarding Nadia the Shining Kindness Medal! Patient Nadia smiled brightly, full of happy hope.",
+          "moral": "Patience, kindness, and steady hope always bring bright rewards.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-071-UR",
+          "dir": "rtl",
+          "title": "شاہی میلے میں نادیہ کی نیکی",
+          "story": "نرم دل نو سالہ نادیہ گاؤں کے ایک گھر میں اپنی سخت مزاج چچی اور دو رعب جمانے والی چچازاد بہنوں کے ساتھ رہتی تھی۔ ہر صبح نادیہ صحن میں جھاڑو دیتی، سفید بکریوں کو چارہ ڈالتی اور بڑے برتن دھوتی، مگر کبھی شکایت نہ کرتی۔ جب اس کی بہنیں اس کے میلے کپڑوں کا مذاق اڑاتیں، تب بھی نادیہ صبر اور امید سے کام لیتی۔ خزاں کے ایک ہفتے میں مہربان ملکہ نے شاہی کاغذی روشنی کے میلے میں تمام بچوں کو بلایا اور سب سے پیاری لالٹین پر انعام کا اعلان کیا! نادیہ نے رات دیر تک محنت کر کے نیلے ستارے والی لالٹین بنائی۔ مگر میلے کی صبح جلنے والی بہنوں نے نادیہ کی صاف چپلیں چھپا دیں اور ہنستی ہوئی محل چلی گئیں! اداس نادیہ سیڑھیوں پر بیٹھی تھی کہ کپڑا بننے والی بوڑھی بانو خالہ اون کی بھاری ٹوکری اٹھائے گزریں۔ نادیہ نے فوراً آنسو پونچھے اور ٹوکری ان کے گھر تک پہنچا دی! بانو خالہ نے مسکرا کر نادیہ کو نرم لال کپڑے کے جوتے تحفے میں دیے اور اسے محل کے باغ تک لے گئیں۔ میلے میں ملکہ کو نادیہ کی پیاری لالٹین اور اچھا دل بہت پسند آیا، اور انہوں نے نادیہ کو نیکی کا چمکتا انعام دیا! صابر نادیہ امید اور خوشی سے مسکرا اٹھی۔",
+          "moral": "صبر، نیکی اور اچھی امید ہمیشہ روشن کامیابی دلاتے ہیں۔",
+          "word_count": 214
+        },
+        "rmu": {
+          "lang_code": "CS-071-RMU",
+          "dir": "ltr",
+          "title": "Shahi Mele Mein Nadia Ki Neki",
+          "story": "Narm dil nau saala Nadia gaon ke ek ghar mein apni sakht mizaj chachi aur do roab jamane wali chachazad behanon ke sath rehti thi. Har subah Nadia sehan mein jhaadoo deti, safed bakriyon ko chara daalti aur bade bartan dhoti, magar kabhi shikayat na karti. Jab uski behanein uske maile kapron ka mazaaq uratin, tab bhi Nadia sabar aur umeed se kaam leti. Khizan ke ek hafte mein meherban Malka ne shahi kaghazi roshni ke mele mein tamaam bachon ko bulaya aur sab se pyari lalten par inaam ka elan kiya! Nadia ne raat der tak mehnat kar ke neele sitare wali lalten banayi. Magar mele ki subah jalne wali behanon ne Nadia ki saaf chappalein chhupa dein aur hansti hui mahal chali gayin! Udaas Nadia seedhiyon par baithi thi ke kapra bun'ne wali boorhi Bano Khala oon ki bhaari tokri uthaye guzrin. Nadia ne fauran aansoo ponchhe aur tokri unke ghar tak pohancha di! Bano Khala ne muskura kar Nadia ko narm laal kapray ke joote tohfe mein diye aur use mahal ke bagh tak le gayin. Mele mein Malka ko Nadia ki pyari lalten aur acha dil bohot pasand aaya, aur unhon ne Nadia ko neki ka chamakta inaam diya! Sabir Nadia umeed aur khushi se muskura uthi.",
+          "moral": "Sabar, neki aur achi umeed hamesha roshan kamyabi dilate hain.",
+          "word_count": 211
+        }
+      },
+      "seo_keywords": {
+        "en": ["Cinderella original kids story", "kindness princess story", "fairy tales app for kids", "ages 6 to 10"],
+        "ur_rmu": ["سنڈریلا نئی کہانی", "صبر اور نیکی کی کہانی", "cinderella new story in urdu", "bachon ki pariyon ki kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-072",
+      "category_code": "C-013",
+      "story_number_in_category": 2,
+      "topic": "Snow White and the Seven Dwarfs",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-072-EN",
+          "dir": "ltr",
+          "title": "Gul and the Seven Mountain Toymakers",
+          "story": "In a snowy mountain kingdom lived kind Princess Gul, who loved baking warm honey bread for village children. Sadly, the King's jealous new advisor, Wazir Zafar, wanted all royal attention for himself! Hoping to keep Gul away from the winter festival, greedy Zafar tricked her into taking a lonely forest path where snow fell thick and fast. Walking carefully through tall pine trees, shivering Gul spotted seven cheerful little lights glowing inside a cozy wooden workshop! Knocking gently, she met seven friendly tiny mountain toymakers, no taller than little tables, who carved wooden horses and painted spinning tops! Seeing Gul cold and tired, all seven kind brothers welcomed her warmly, pouring hot ginger milk and sharing soft wool blankets. In return, cheerful Gul organized their messy paint jars, mended their torn aprons, and baked delicious honey bread for everyone. Together, they built a bright wooden sleigh loaded with handmade toys and rode back into the town square right before the winter festival! Seeing Princess Gul's kindness and the seven toymakers' amazing toys, the King cheered happily and sent selfish Wazir Zafar far away. True friendship brightened the whole snowy town.",
+          "moral": "True friendship and kindness defeat selfishness and bring joy to all.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-072-UR",
+          "dir": "rtl",
+          "title": "گُل اور سات ننھے کھلونے بنانے والے",
+          "story": "برفیلے پہاڑوں کی ایک سلطنت میں رحم دل شہزادی گُل رہتی تھی جسے گاؤں کے بچوں کے لیے شہد والی گرم روٹی پکانا بہت پسند تھا۔ افسوس، بادشاہ کا نیا وزیر ظفر شہزادی سے جلتا تھا اور خود سب سے خاص بننا چاہتا تھا! گُل کو سردیوں کے میلے سے دور رکھنے کے لیے چالاک ظفر نے اسے جنگل کے سنسان راستے پر بھیج دیا جہاں تیز برف گر رہی تھی۔ اونچے درختوں سے گزرتے ہوئے سردی سے کانپتی گُل کو لکڑی کے ایک کمرے میں سات پیاری بتیاں جلتی نظر آئیں! دروازہ کھٹکھٹانے پر وہ سات چھوٹے قد کے دوستانہ کھلونے بنانے والوں سے ملی، جو میز کے برابر قد کے تھے اور لکڑی کے گھوڑے اور لٹو بناتے تھے! گُل کو تھکا دیکھ کر ساتوں بھائیوں نے گرم دودھ اور نرم اونی کمبل دیے۔ بدلے میں گُل نے ان کے رنگ ترتیب سے رکھے اور سب کے لیے شہد والی روٹی پکائی۔ سب نے مل کر کھلونوں سے بھری گاڑی بنائی اور میلے سے پہلے شہر پہنچ گئے! بادشاہ نے خوش ہو کر گُل اور ساتوں دوستوں کی تعریف کی اور خود غرض وزیر کو دور بھیج دیا۔ سچی دوستی نے پورے شہر کو خوش کر دیا۔",
+          "moral": "سچی دوستی اور اچھائی خود غرضی کو ہرا دیتی ہے اور سب کو خوشی دیتی ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-072-RMU",
+          "dir": "ltr",
+          "title": "Gul Aur Saat Nanhe Khilone Banane Wale",
+          "story": "Barfeele pahadon ki ek saltanat mein rehamdil Shehzadi Gul rehti thi jise gaon ke bachon ke liye shehad wali garam roti pakana bohot pasand tha. Afsos, Badshah ka naya wazeer Zafar shehzadi se jalta tha aur khud sab se khaas banna chahta tha! Gul ko sardiyon ke mele se door rakhne ke liye chalak Zafar ne use jungle ke sunsaan raste par bhej diya jahan tez baraf gir rahi thi. Oonche darakhton se guzarte hue sardi se kaampti Gul ko lakri ke ek kamre mein saat pyari battiyan jalti nazar aayin! Darwaza khatkhatane par woh saat chote qad ke dostana khilone banane walon se mili, jo mez ke barabar qad ke the aur lakri ke ghode aur lattu banate the! Gul ko thaka dekh kar saaton bhaiyon ne garam doodh aur narm ooni kambal diye. Badle mein Gul ne unke rang tarteeb se rakhe aur sab ke liye shehad wali roti pakayi. Sab ne mil kar khilonon se bhari gari banayi aur mele se pehle shehar pohanch gaye! Badshah ne khush ho kar Gul aur saaton doston ki tareef ki aur khud-gharz wazeer ko door bhej diya. Sachi dosti ne poore shehar ko khush kar diya.",
+          "moral": "Sachi dosti aur achai khud-gharzi ko hara deti hai aur sab ko khushi deti hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": ["Snow White original story", "princess and seven toymakers", "fairy tales app for kids", "bedtime reading"],
+        "ur_rmu": ["سنو وائٹ نئی کہانی", "دوستی اور اچھائی کی کہانی", "snow white new story in urdu", "bachon ki shehzadi kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-073",
+      "category_code": "C-013",
+      "story_number_in_category": 3,
+      "topic": "Rapunzel",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-073-EN",
+          "dir": "ltr",
+          "title": "Zara and the Cloth Ribbon Ladder",
+          "story": "In a tall grey clocktower at the edge of a quiet town lived brave ten-year-old weaver Zara. Her selfish guardian, Madam Dilbar, kept the heavy iron tower door locked all day so Zara could weave colorful silk scarves only for Dilbar's expensive market stall! Although Madam Dilbar left plenty of colored wool yarn and food baskets inside, Zara longed for fresh green grass, sunshine, and freedom. One windy afternoon, a friendly white pigeon named Safa landed right on Zara's high window ledge carrying a tiny green twig! Smiling warmly, Zara tied a polite little note onto a ribbon asking the friendly village baker below for help. Every day afterward, while Madam Dilbar went to the market, brave Zara secretly braided strong leftover wool strands and long cloth strips into a thick, sturdy climbing rope! Two weeks later, Safa fluttered back bringing good news: Baker Uncle Karim and his daughter waited safely beneath the tower window with soft hay bales! Tying her woven cloth ladder tightly around the heavy stone pillar inside, courageous Zara climbed carefully down step by step into the sunny meadow. Free at last, Zara began weaving lovely scarves for everyone happily!",
+          "moral": "Courage, smart planning, and hope help win your freedom safely.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-073-UR",
+          "dir": "rtl",
+          "title": "زارا اور رسی والی سیڑھی",
+          "story": "پُرسکون قصبے کے کنارے پتھر کی ایک اونچی عمارت میں دس سالہ بہادر زارا رہتی تھی۔ اس کی خود غرض مالکن بی بی دلبر لوہے کا دروازہ بند رکھتی تھی تاکہ زارا صرف اس کی مہنگی دکان کے لیے رنگین ریشمی دوپٹے بنتی رہے! اندر رنگین اون اور کھانا تو بہت تھا، مگر زارا ہری گھاس، دھوپ اور آزادی کے لیے ترستی تھی۔ ایک دوپہر صفا نام کی ایک سفید کبوتری ننھی ٹہنی لیے زارا کی اونچی کھڑکی پر آ بیٹھی! زارا نے مسکرا کر ربن پر ایک پیغام باندھا اور نیچے رہنے والے مہربان نانبائی سے مدد مانگی۔ اس کے بعد ہر روز جب بی بی دلبر بازار جاتی، تو زارا چپکے سے بچی ہوئی اون اور لمبے کپڑوں کو گوندھ کر ایک مضبوط رسی بناتی رہی! دو ہفتوں بعد صفا خوشخبری لائی کہ کریم چچا اور ان کی بیٹی نرم گھاس کے ڈھیر لیے کھڑکی کے نیچے انتظار کر رہے ہیں! زارا نے کپڑے والی مضبوط سیڑھی اندر کے بھاری پتھر کے ستون سے کس کر باندھی اور ہمت سے قدم بہ قدم نیچے ہری گھاس میں اتر آئی۔ آزاد ہو کر زارا سب کے لیے خوشی سے دوپٹے بننے لگی!",
+          "moral": "ہمت اور عقلمندی کی تیاری مشکل قید سے بھی آزادی کا محفوظ راستہ نکال دیتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-073-RMU",
+          "dir": "ltr",
+          "title": "Zara Aur Rassi Wali Seedhi",
+          "story": "Pur-sukoon qasbe ke kinare pathar ki ek oonchi imarat mein das saala bahadur Zara rehti thi. Uski khud-gharz maalkan Bibi Dilbar lohe ka darwaza band rakhti thi taake Zara sirf uski mehngi dukaan ke liye rangeen reshmi dupatte bunti rahe! Andar rangeen oon aur khana toh bohot tha, magar Zara hari ghaas, dhoop aur aazadi ke liye tarasti thi. Ek dopehar Safa naam ki ek safed kabootari nanhi tehni liye Zara ki oonchi khidki par aa baithi! Zara ne muskura kar ribbon par ek paigham baandha aur neeche rehne wale meherban nanbai se madad maangi. Uske baad har roz jab Bibi Dilbar bazaar jaati, toh Zara chupke se bachi hui oon aur lambe kapron ko goondh kar ek mazboot rassi banati rahi! Do hafton baad Safa khushkhabri laayi ke Kareem Chacha aur unki beti narm ghaas ke dher liye khidki ke neeche intezar kar rahe hain! Zara ne kapray wali mazboot seedhi andar ke bhaari pathar ke satoon se kas kar baandhi aur himmat se qadam ba qadam neeche hari ghaas mein utar aayi. Aazad ho kar Zara sab ke liye khushi se dupatte bun'ne lagi!",
+          "moral": "Himmat aur aqalmandi ki tayari mushkil qaid se bhi aazadi ka mehfooz rasta nikaal deti hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": ["Rapunzel original story for kids", "brave freedom fairy tale", "children story app", "ages 6 to 10"],
+        "ur_rmu": ["ریپنزل نئی کہانی", "ہمت اور آزادی کی کہانی", "rapunzel new story in urdu", "bachon ki fairy tales"]
+      }
+    },
+    {
+      "story_code": "CS-074",
+      "category_code": "C-013",
+      "story_number_in_category": 4,
+      "topic": "Sleeping Beauty",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-074-EN",
+          "dir": "ltr",
+          "title": "Mahnoor and the Sleepy Valley",
+          "story": "In a sunny rose valley stood a peaceful palace where kind Princess Mahnoor lived with her loving family. Everyone sang happily until a grumpy cloud wizard grew tired of the morning laughter and blew thick purple sleep-mist across the entire garden! Immediately, every flower closed its petals, every baker leaned asleep beside warm ovens, and Princess Mahnoor fell peacefully asleep on a velvet garden chair! Only brave nine-year-old gardener boy Daniyal, who had been picking mountain herbs high above the mist, stayed wide awake. Seeing his quiet town sleeping under purple fog, Daniyal refused to lose hope! Remembering how Princess Mahnoor always rang the golden morning bell to welcome sunshine, Daniyal climbed carefully back down holding a bunch of fresh peppermint leaves and a bright brass bell. Walking gently to the sleeping princess's chair, kind Daniyal waved cool peppermint breeze softly near everyone and rang the clear golden bell three joyful times! Ding, ding, ding! Filled with warm hope and morning music, the heavy purple mist melted right away! Princess Mahnoor opened her smiling eyes, the roses bloomed brightly again, and the whole grateful valley cheered together.",
+          "moral": "Love, care, and steady hope wake up brightness even in dark times.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-074-UR",
+          "dir": "rtl",
+          "title": "ماہ نور اور نیند والی وادی",
+          "story": "گلابوں کی ایک روشن وادی میں پُرسکون محل تھا جہاں پیاری شہزادی ماہ نور اپنے خاندان کے ساتھ رہتی تھی۔ سب لوگ خوشی سے گیت گاتے تھے، مگر ایک چڑچڑے بادل والے جادوگر نے صبح کی ہنسی سے تنگ آ کر پورے باغ پر گہری جامنی نیند والی ہوا چھوڑ دی! فوراً ہی تمام پھول بند ہو گئے، روٹی پکانے والے گرم تندور کے پاس ہی سو گئے، اور شہزادی ماہ نور باغ کی نرم کرسی پر میٹھی نیند سو گئی! صرف نو سالہ بہادر مالی دانیال، جو اونچے پہاڑ پر پودے چن رہا تھا، جاگتا رہا۔ پورے قصبے کو جامنی بادل میں سوتا دیکھ کر دانیال نے امید نہ چھوڑی! اسے یاد آیا کہ شہزادی ماہ نور روز صبح دھوپ کے وقت سنہری گھنٹی بجاتی تھی۔ دانیال تازہ پودینے کے خوشبودار پتے اور چمکتی گھنٹی لے کر نیچے اترا۔ سوتی ہوئی شہزادی کے پاس آ کر دانیال نے سب کے قریب پودینے کی ٹھنڈی ہوا جھلی اور تین بار پیار سے سنہری گھنٹی بجائی! ٹن، ٹن، ٹن! امید اور پیار بھری آواز سے جامنی دھواں غائب ہو گیا! شہزادی ماہ نور مسکراتے ہوئے جاگ اٹھی، گلاب کھل گئے اور پوری وادی خوشی سے چہک اٹھی۔",
+          "moral": "محبت، خیال اور سچی امید مشکل وقت میں بھی نئی روشنی اور خوشی لے آتے ہیں۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-074-RMU",
+          "dir": "ltr",
+          "title": "Mahnoor Aur Neend Wali Wadi",
+          "story": "Gulabon ki ek roshan wadi mein pur-sukoon mahal tha jahan pyari Shehzadi Mahnoor apne khandan ke sath rehti thi. Sab log khushi se geet gaate the, magar ek chidchide badal wale jadugar ne subah ki hansi se tang aa kar poore bagh par gehri jamni neend wali hawa chhod di! Fauran hi tamaam phool band ho gaye, roti pakane wale garam tandoor ke paas hi so gaye, aur Shehzadi Mahnoor bagh ki narm kursi par meethi neend so gayi! Sirf nau saala bahadur maali Daniyal, jo oonche pahad par paude chun raha tha, jaagta raha. Poore qasbe ko jamni badal mein sota dekh kar Daniyal ne umeed na chhodi! Use yaad aaya ke Shehzadi Mahnoor roz subah dhoop ke waqt sunehri ghanti bajati thi. Daniyal taza podeene ke khushbudar patte aur chamakti ghanti le kar neeche utra. Soti hui shehzadi ke paas aa kar Daniyal ne sab ke qareeb podeene ki thandi hawa jhali aur teen baar pyar se sunehri ghanti bajayi! Tan, tan, tan! Umeed aur pyar bhari aawaz se jamni dhuan ghayab ho gaya! Shehzadi Mahnoor muskurate hue jaag uthi, gulab khil gaye aur poori wadi khushi se chehak uthi.",
+          "moral": "Mohabbat, khayal aur sachi umeed mushkil waqt mein bhi nayi roshni aur khushi le aate hain.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": ["Sleeping Beauty original kids story", "hope and love fairy tale", "kids bedtime app", "ages 6 to 10"],
+        "ur_rmu": ["سوتی ہوئی شہزادی نئی کہانی", "محبت اور امید کی کہانی", "sleeping beauty new story in urdu", "bachon ki pariyon ki kahani"]
+      }
+    },
+    {
+      "story_code": "CS-075",
+      "category_code": "C-013",
+      "story_number_in_category": 5,
+      "topic": "The Frog Prince",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-075-EN",
+          "dir": "ltr",
+          "title": "Fariha's Lotus Pond Promise",
+          "story": "Young Princess Fariha loved playing near the palace lotus pond holding her small silver wind-up music box. One sunny morning, while winding the tiny silver key, the key slipped cleanly out of her fingers and sank straight under broad green lily pads! Fariha gasped in worry. Suddenly, a cheerful bright green frog wearing a tiny leaf crown hopped onto a stone. \"Do not cry, Princess!\" spoke the talking frog politely. \"I can dive down and rescue your silver key if you promise one honest thing: come listen to my evening pond music concert and bring me two sweet cookies!\" Quickly, Fariha promised, \"Yes, I promise!\" Diving smoothly under cool water, the friendly frog brought back her shiny silver key right away. Yet back inside the warm palace, Fariha almost forgot her promise, wanting to stay inside playing games! Remembering her father's wise rule about keeping promises truthfully, Fariha grabbed two sweet cookies, walked straight back to the lotus pond at sunset, and clapped happily for the frog's sweet reed-flute concert! Instantly, golden sparkles swirled softly around the pond, breaking an old spell and turning the kind frog back into Prince Sami, who thanked Fariha warmly.",
+          "moral": "Always keep your promises truthfully, no matter how small they seem.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-075-UR",
+          "dir": "rtl",
+          "title": "فریحہ اور تالاب کا وعدہ",
+          "story": "ننھی شہزادی فریحہ کو محل کے کنول والے تالاب کے پاس چاندی کے سریلے ڈبے سے کھیلنا بہت اچھا لگتا تھا۔ ایک صبح ڈبے کی چھوٹی چابی گھماتے ہوئے وہ فریحہ کے ہاتھ سے پھسل کر پانی کے چوڑے پتوں کے نیچے ڈوب گئی! فریحہ پریشان ہو گئی۔ اچانک سر پر ننھے پتے کا تاج پہنے ایک خوش مزاج ہرا مینڈک پتھر پر آ بیٹھا اور ادب سے بولا، \"شہزادی، روئیں مت! میں چابی نکال لاؤں گا، بس ایک سچا وعدہ کریں: شام کو تالاب پر میری بانسری کا گیت سننے آئیں اور دو میٹھے بسکٹ لائیں!\" فریحہ نے فوراً وعدہ کر لیا۔ مینڈک نے پانی میں غوطہ لگایا اور چمکتی چابی لے آیا۔ مگر محل میں جا کر فریحہ کھیلوں میں لگ کر اپنا وعدہ بھولنے لگی! تبھی اسے ابو کی نصیحت یاد آئی کہ وعدہ ہمیشہ پورا کرنا چاہیے۔ فریحہ نے دو میٹھے بسکٹ اٹھائے، شام کو تالاب پر گئی اور مینڈک کی پیاری بانسری سن کر خوشی سے تالیاں بجائیں! فوراً سنہری روشنی پھیلی، پرانا جادو ٹوٹ گیا اور مہربان مینڈک شہزادہ سمیع بن گیا، جس نے سچی فریحہ کا دل سے شکریہ ادا کیا۔",
+          "moral": "اپنے کیے ہوئے ہر وعدے کو سچائی سے پورا کرنا چاہیے، چاہے وہ کتنا ہی چھوٹا کیوں نہ ہو۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-075-RMU",
+          "dir": "ltr",
+          "title": "Fariha Aur Talaab Ka Wada",
+          "story": "Nanhi Shehzadi Fariha ko mahal ke kanwal wale talaab ke paas chandi ke sureele dabbe se khelna bohot acha lagta tha. Ek subah dabbe ki choti chabi ghumate hue woh Fariha ke haath se phisal kar paani ke chaude patton ke neeche doob gayi! Fariha pareshan ho gayi. Achanak sar par nanhe patte ka taaj pehne ek khush-mizaj hara mendak pathar par aa baitha aur adab se bola, \"Shehzadi, royein mat! Main chabi nikaal laoonga, bas ek sacha wada karein: shaam ko talaab par meri bansuri ka geet sunne aayein aur do meethe biscuit layein!\" Fariha ne fauran wada kar liya. Mendak ne paani mein ghota lagaya aur chamakti chabi le aaya. Magar mahal mein ja kar Fariha khelon mein lag kar apna wada bhoolne lagi! Tabhi use Abbu ki naseehat yaad aayi ke wada hamesha poora karna chahiye. Fariha ne do meethe biscuit uthaye, shaam ko talaab par gayi aur mendak ki pyari bansuri sun kar khushi se taliyan bajayin! Fauran sunehri roshni phaili, purana jadoo toot gaya aur meherban mendak Shehzada Sami ban gaya, jisne sachi Fariha ka dil se shukriya ada kiya.",
+          "moral": "Apne kiye hue har wade ko sachai se poora karna chahiye, chahe woh kitna hi chota kyun na ho.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": ["Frog Prince original story", "keeping promises princess tale", "fairy tales app for kids", "ages 6 to 10"],
+        "ur_rmu": ["مینڈک شہزادہ نئی کہانی", "وعدے کی پابندی کی کہانی", "mendak shehzada kahani", "bachon ki pariyon ki kahaniyan"]
+      }
+    }
+  ]
+}

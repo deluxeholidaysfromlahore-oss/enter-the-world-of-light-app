@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-47",
+  "category_code": [
+    "C-038",
+    "C-039"
+  ],
+  "story_codes": [
+    "CS-227",
+    "CS-228",
+    "CS-229",
+    "CS-230",
+    "CS-231"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-227",
+      "category_code": "C-038",
+      "story_number_in_category": 11,
+      "topic": "The Empty Seat at the Lunch Table",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-227-EN",
+          "dir": "ltr",
+          "title": "Sana's Bright Lunch Table",
+          "story": "On Monday afternoon at Riverview School, nine-year-old Sana carried her green steel lunchbox cheerfully toward the sunny courtyard picnic tables. Ahead near the corner neem tree, new transfer student Hiba stood nervously clutching her small cloth bag alone, scanning rows of full noisy benches! Whenever Hiba walked softly near the middle bench hoping to sit beside someone, noisy classmates Rima and Tania quickly spread their wide backpacks across the empty wood spaces whispering, \"Sorry, saving these spots!\" Feeling unwanted and lonely, quiet Hiba turned silently toward a cold stone step behind the water fountain to eat her sandwich all by herself. Watching from two benches away, kind Sana didn't like seeing anyone pushed out at lunchtime! Immediately sliding her own notebook slightly over to clear plenty of sunny space beside her best friend Maham, Sana waved warmly, \"Assalam-o-Alaikum, Hiba! Come sit right here with us!\" Smiling shyly in relief, Hiba hurried over happily. Sharing tasty cucumber sandwiches and swapping fun drawing ideas together, the three girls soon laughed like old pals! Next day, even Rima smiled warmly inviting others over too.",
+          "moral": "Inviting someone to sit with you turns lonely moments into bright new friendships.",
+          "word_count": 181
+        },
+        "ur": {
+          "lang_code": "CS-227-UR",
+          "dir": "rtl",
+          "title": "کھانے کی میز پر خالی جگہ",
+          "story": "پیر کی دوپہر ریور ویو اسکول میں نو سالہ ثنا اپنا ہرا اسٹیل کا لنچ باکس اٹھائے خوشی سے صحن میں لگی دھوپ والی میزوں کی طرف جا رہی تھی۔ سامنے نیم کے درخت کے پاس نئی آنے والی طالبہ حبا اپنا چھوٹا کپڑے کا تھیلا تھامے گھبرائی ہوئی بھری ہوئی بینچوں کو دیکھ رہی تھی! جب بھی حبا درمیان والی بینچ کے پاس بیٹھنے کی امید سے جاتی، شرارتی ریما اور تانیہ جلدی سے خالی جگہ پر اپنے بستے پھیلا کر کہتیں، \"معاف کرنا، یہ جگہ رکھی ہوئی ہے!\" خود کو تنہا محسوس کرتے ہوئے حبا خاموشی سے فوارے کے پیچھے ٹھنڈی سیڑھی پر اکیلے کھانے کے لیے مڑ گئی۔ دو بینچ دور سے دیکھتی مہربان ثنا کو کسی کا اکیلا رہنا بالکل اچھا نہ لگا! ثنا نے فوراً اپنی کاپی کھسکا کر اپنی دوست ماہم کے برابر اچھی جگہ بنائی اور پیار سے ہاتھ ہلایا، \"السلام علیکم حبا! آؤ ہمارے ساتھ بیٹھو!\" حبا خوشی سے مسکرا کر ان کے پاس آ گئی۔ کھیرے کے سینڈوچ اور تصویروں کے خیال بانٹ کر تینوں بچیاں پکی دوست بن گئیں! اگلے دن ریما نے بھی مسکرا کر دوسروں کو ساتھ بٹھایا۔",
+          "moral": "کسی نئے یا تنہا ساتھی کو اپنے ساتھ بٹھانے سے تنہائی ختم ہوتی ہے اور پیاری دوستی شروع ہوتی ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-227-RMU",
+          "dir": "ltr",
+          "title": "Khane Ki Mez Par Khali Jagah",
+          "story": "Peer ki dopehar Riverview School mein nau saala Sana apna hara steel ka lunchbox uthaye khushi se sehan mein lagi dhoop wali mezon ki taraf ja rahi thi. Saamne neem ke darakht ke paas nayi aane wali taliba Hiba apna chota kapre ka thaila thame ghabrayi hui bhari hui benchon ko dekh rahi thi! Jab bhi Hiba darmiyan wali bench ke paas baithne ki umeed se jaati, shararti Rima aur Tania jaldi se khali jagah par apne baste phaila kar kehtin, \"Maaf karna, yeh jagah rakhi hui hai!\" Khud ko tanha mehsoos karte hue Hiba khamoshi se faware ke peeche thandi seedhi par akele khane ke liye mud gayi. Do bench door se dekhti meherban Sana ko kisi ka akela rehna bilkul acha na laga! Sana ne fauran apni copy khiska kar apni dost Maham ke barabar achi jagah banayi aur pyar se haath hilaya, \"Assalam-o-Alaikum Hiba! Aao hamare sath baitho!\" Hiba khushi se muskura kar unke paas aa gayi. Kheere ke sandwich aur tasweeron ke khayal baant kar teenon bachiyan pakki dost ban gayin! Agle din Rima ne bhi muskura kar doosron ko sath bithaya.",
+          "moral": "Kisi naye ya tanha sathi ko apne sath bithane se tanhai khatam hoti hai aur pyari dosti shuru hoti hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "empty seat lunch table story",
+          "inclusion kids tale",
+          "anti bullying app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کھانے کی میز پر خالی جگہ کہانی",
+          "سب کو ساتھ بٹھانا",
+          "khane ki mez par khali jagah kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-228",
+      "category_code": "C-038",
+      "story_number_in_category": 12,
+      "topic": "Why Teasing Never Feels Funny",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-228-EN",
+          "dir": "ltr",
+          "title": "Yasir's Kindness Over Teasing",
+          "story": "In Grade Four at Pine Meadow School, energetic ten-year-old Yasir loved making classmates laugh during afternoon recess. Usually, Yasir told silly riddles about talking pineapples or hopping frogs! Lately, however, Yasir started teasing quiet classmate Bilal about wearing thick round eyeglasses, calling out \"Four-Eyes!\" whenever Bilal walked past the chalkboard! Hearing two boys giggle loudly behind him, Bilal quickly hid his face inside his book while Yasir beamed proudly, thinking his joke sounded hilarious! Watching from the next row, observant class monitor Hamza stepped quietly beside Yasir after bell time with a calm face. Smiling respectfully without shouting, Hamza asked gently, \"Yasir, do you notice how Bilal never laughs when you tease his glasses? Real jokes make everyone smile together—teasing only hurts one friend's heart quietly!\" Thinking back carefully, Yasir remembered Bilal rubbing his eyes sadly earlier beside the bicycle rack! Immediately feeling sorry inside, honest Yasir walked straight over to Bilal during art hour, apologized sincerely from the heart, and asked kindly if Bilal wanted to draw space rockets together! Smiling warmly in surprise, Bilal eagerly shared his silver crayon, proving real kindness feels far funnier than teasing.",
+          "moral": "True humor makes everyone smile together; teasing hurts feelings and is never funny.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-228-UR",
+          "dir": "rtl",
+          "title": "چھیڑ چھاڑ کبھی مزے کی نہیں ہوتی",
+          "story": "پائن میڈو اسکول کی چوتھی جماعت میں دس سالہ چست یاسر کو دوپہر کی تفریح میں دوستوں کو ہنسانا بہت پسند تھا۔ پہلے تو یاسر بولنے والے انناس یا اچھلتے مینڈکوں کی مزے دار پہیلیاں سناتا تھا! مگر آج کل یاسر خاموش ہم جماعت بلال کے موٹے گول چشمے کا مذاق اڑاتے ہوئے اسے چھیڑ کر بلانے لگا! پیچھے دو لڑکوں کی ہنسی سن کر بلال فوراً کتاب میں منہ چھپا لیتا جبکہ یاسر فخر سے سمجھتا کہ وہ بہت مزے دار لطیفہ سنا رہا ہے! اگلی قطار سے دیکھتے ہوئے مانیٹر حمزہ گھنٹی بجنے کے بعد پُرسکون انداز میں یاسر کے پاس آیا۔ حمزہ نے چلائے بغیر نرمی سے پوچھا، \"یاسر، کیا تم نے دیکھا کہ جب تم چشمے پر چھیڑتے ہو تو بلال کبھی نہیں ہنستا؟ اصلی مزاح وہ ہے جس پر سب مل کر ہنسیں، چھیڑ چھاڑ سے صرف دل دکھتا ہے!\" یاسر کو سائیکل اسٹینڈ کے پاس بلال کا اداس چہرہ یاد آ گیا! یاسر نے فوراً بلال کے پاس جا کر سچے دل سے معافی مانگی اور ساتھ خلائی راکٹ بنانے کی پیشکش کی۔ بلال نے خوش ہو کر اپنا چاندی والا رنگ بانٹ لیا۔",
+          "moral": "اصلی خوش مزاجی وہ ہے جس میں سب مل کر خوش ہوں؛ کسی کو چھیڑنا اور دل دکھانا کبھی اچھا نہیں ہوتا۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-228-RMU",
+          "dir": "ltr",
+          "title": "Chhed Chhad Kabhi Maze Ki Nahi Hoti",
+          "story": "Pine Meadow School ki chauthi jamaat mein das saala chust Yasir ko dopehar ki tafreeh mein doston ko hansana bohot pasand tha. Pehle toh Yasir bolne wale ananas ya uchhalte mendakon ki mazedaar paheliyan sunata tha! Magar aaj kal Yasir khamosh hum-jamaat Bilal ke mote gol chashme ka mazaaq urate hue use chhed kar bulane laga! Peeche do larkon ki hansi sun kar Bilal fauran kitab mein munh chhupa leta jabke Yasir fakhar se samajhta ke woh bohot mazedaar lateefa suna raha hai! Agli qatar se dekhte hue monitor Hamza ghanti bajne ke baad pur-sukoon andaz mein Yasir ke paas aaya. Hamza ne chillaye baghair narmi se poocha, \"Yasir, kya tum ne dekha ke jab tum chashme par chhedte ho toh Bilal kabhi nahi hansta? Asli mizah woh hai jis par sab mil kar hansein, chhed chhad se sirf dil dukhta hai!\" Yasir ko cycle stand ke paas Bilal ka udaas chehra yaad aa gaya! Yasir ne fauran Bilal ke paas ja kar sache dil se maafi maangi aur sath khalai rocket banane ki peshkash ki. Bilal ne khush ho kar apna chandi wala rang baant liya.",
+          "moral": "Asli khush-mizaji woh hai jismein sab mil kar khush hon; kisi ko chhedna aur dil dukhana kabhi acha nahi hota.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "why teasing never feels funny story",
+          "anti bullying kids tale",
+          "empathy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چھیڑ چھاڑ اور دل آزاری کہانی",
+          "اچھے مزاح کی پہچان",
+          "chhed chhad kabhi maze ki nahi hoti kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-229",
+      "category_code": "C-039",
+      "story_number_in_category": 1,
+      "topic": "The Case of the Vanished Mangoes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-229-EN",
+          "dir": "ltr",
+          "title": "Amina's Mango Basket Clues",
+          "story": "Every June morning, Grandpa Bashir placed a woven straw basket holding six sweet yellow Sindhri mangoes on his cool shaded veranda table to ripen peacefully for afternoon tea. On Friday afternoon, however, Grandpa gasped in surprise—three ripe mangoes had vanished cleanly right off the top layer! Before anyone guessed wildly, ten-year-old junior detective Amina pulled out her small pocket magnifying glass and blue clue pad! Checking around the wooden veranda table calmly, Amina spotted three neat clues nobody else had noticed: first, zero muddy footprints crossed the clean tiled floor; second, one tiny shiny silver mango seed thread lay curled neatly atop the tall railing; and third, three faint crescent claw scratches marked the wooden corner post! Looking straight upward into the shady neem branches overhead instead of blaming the neighbor's puppy below, sharp-eyed Amina chuckled warmly! Sitting lazily upon a sturdy green branch above the railing sat a plump gray garden squirrel chewing happily beside a tidy heap of golden mango peels! Calling Grandpa outside cheerfully, Detective Amina showed him how quiet observation solved the tasty mystery cleanly without blaming innocent pets, and Grandpa hung a neat mesh basket safely inside.",
+          "moral": "Careful clues and calm observation uncover the truth without blaming anyone unfairly.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-229-UR",
+          "dir": "rtl",
+          "title": "غائب ہونے والے آموں کا معمہ",
+          "story": "جون کی ہر صبح دادا بشیر برآمدے کے ٹھنڈے سائے میں رکھی میز پر تنکوں کی ٹوکری میں چھ میٹھے پیلے سندھڑی آم رکھتے تھے تاکہ شام کی چائے تک پک جائیں۔ جمعہ کی دوپہر دادا جان حیران رہ گئے — اوپر رکھے تین پکے آم غائب تھے! اس سے پہلے کہ کوئی الٹا سیدھا اندازہ لگائے، دس سالہ ننھی جاسوس آمنہ نے اپنا بڑا شیشہ اور نیلی نوٹ بک نکال لی! برآمدے کی میز کے پاس آرام سے دیکھتے ہوئے آمنہ نے تین صاف نشان پائے جن پر کسی کا دھیان نہیں گیا تھا: پہلا، صاف فرش پر کیچڑ کے کوئی قدم نہیں تھے؛ دوسرا، اونچے جنگلے پر آم کا باریک ریشہ پڑا تھا؛ اور تیسرا، لکڑی کے کونے پر ناخنوں کی تین ہلکی خراشیں تھیں! نیچے پڑوسی کے پلے پر الزام لگانے کے بجائے آمنہ نے اوپر نیم کی گھنی شاخوں میں دیکھا اور مسکرا دی! جنگلے کے عین اوپر مضبوط شاخ پر ایک موٹی بھوری گلہری سنہری چھلکوں کے ڈھیر کے پاس بیٹھی مزے سے آم کتر رہی تھی! دادا جان نے خوش ہو کر جالی والی محفوظ ٹوکری اندر لٹکا دی اور آمنہ کی سمجھداری پر شاباش دی۔",
+          "moral": "غور سے شواہد دیکھنے اور صبر سے سوچنے پر بغیر کسی بے گناہ پر الزام لگائے سچ سامنے آ جاتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-229-RMU",
+          "dir": "ltr",
+          "title": "Ghayab Hone Wale Aamon Ka Muamma",
+          "story": "June ki har subah Dada Bashir baramde ke thande saye mein rakhi mez par tinkon ki tokri mein chhe meethe peele Sindhri aam rakhte the taake shaam ki chai tak pak jayein. Jummah ki dopehar Dada Jaan hairan reh gaye — upar rakhe teen pakke aam ghayab the! Isse pehle ke koi ulta seedha andaza lagaye, das saala nanhi jasoos Amina ne apna bada sheesha aur neeli notebook nikaal li! Baramde ki mez ke paas aaram se dekhte hue Amina ne teen saaf nishan paye jin par kisi ka dhyan nahi gaya tha: pehla, saaf farsh par keechad ke koi qadam nahi the; doosra, oonche jangle par aam ka bareek resha pada tha; aur teesra, lakri ke kone par nakhunon ki teen halki kharashein thin! Neeche padosi ke pille par ilzam lagane ke bajaye Amina ne upar neem ki ghani shaakhon mein dekha aur muskura di! Jangle ke ain upar mazboot shaakh par ek moti bhoori gilahri sunehri chhilkon ke dher ke paas baithi maze se aam kutar rahi thi! Dada Jaan ne khush ho kar jaali wali mehfooz tokri andar latka di aur Amina ki samajhdari par shabash di.",
+          "moral": "Ghaur se shawahid dekhne aur sabar se sochne par baghair kisi be-gunah par ilzam lagaye sach saamne aa jata hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "case of vanished mangoes story",
+          "kid detective clues tale",
+          "puzzle mystery app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "غائب آموں کا معمہ کہانی",
+          "ننھی جاسوس اور شواہد",
+          "ghayab hone wale aamon ka muamma kahani",
+          "bachon ki detective stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-230",
+      "category_code": "C-039",
+      "story_number_in_category": 2,
+      "topic": "The Dry Mittens in the Snow Clue",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-230-EN",
+          "dir": "ltr",
+          "title": "Zain's Snowy Veranda Clue",
+          "story": "During winter break in snowy Murree Hills, nine-year-old Zain and his cousins played detective inside Grandpa's cozy wooden cabin! Someone had accidentally knocked over Grandma's prize ceramic cookie jar near the doorway, spilling crunchy almond biscuits across the rug! Earlier, ten-year-old Yasir rushed inside wiping his forehead loudly and claimed breathlessly, \"Not me! I just finished building a giant snowman outdoors for an entire hour!\" Pausing quietly before believing fast excuses, clever Zain asked softly to see Yasir's thick green wool mittens resting by the doorway hook. Holding the mittens gently, Zain raised one eyebrow and smiled calmly! Wait a second! Everyone stared closely—Yasir's wool mittens felt completely warm, crisp, and bone dry, without a single damp snowflake or icy drop anywhere! Even his heavy rubber snow boots carried zero wet slush along the soles! Smiling kindly instead of scolding harshly, Zain pointed out the dry mitten clue gently, reminding Yasir that snowball builders always get frosty wet gloves! Blushing sheepishly, honest Yasir apologized cleanly to Grandma, grabbed a broom cheerfully to sweep up biscuit crumbs, and learned logic always catches sneaky excuses quickly. Sami, Sara, and Tariq gasped in amazement at Zain's sharp snow clue.",
+          "moral": "Careful logic spots hidden clues, and honesty is always wiser than making excuses.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-230-UR",
+          "dir": "rtl",
+          "title": "برف میں خشک دستانوں کا سراغ",
+          "story": "سردیوں کی چھٹیوں میں برفیلے مری کے پہاڑوں میں دادا جان کے گرم لکڑی والے گھر میں نو سالہ زین اور اس کے کزن جاسوس بننے کا کھیل کھیل رہے تھے! دروازے کے پاس کسی سے غلطی سے دادی جان کا خوبصورت بسکٹ والا مرتبان گر کر ٹوٹ گیا تھا اور قالین پر بادام کے خستہ بسکٹ بکھرے پڑے تھے! کچھ دیر پہلے دس سالہ یاسر ماتھا صاف کرتا ہوا اندر آیا اور تیز سانس میں بولا، \"میں نے نہیں توڑا! میں تو پورا ایک گھنٹہ باہر برف کا بڑا پتلا بنا رہا تھا!\" جلدی میں بہانے پر یقین کرنے کے بجائے ہوشیار زین نے دروازے کی کھونٹی پر رکھے یاسر کے ہرے اونی دستانے دیکھنے کے لیے مانگے۔ دستانے ہاتھ میں لیتے ہی زین مسکرا کر چونک گیا! سب بچوں نے غور سے دیکھا — یاسر کے دستانے بالکل گرم اور سوکھے ہوئے تھے، ان پر برف یا پانی کا ایک قطرہ تک نہیں تھا! یہاں تک کہ اس کے بوٹوں کے تلوے بھی بالکل خشک تھے! زین نے ڈانٹنے کے بجائے نرمی سے بتایا کہ برف سے کھیلنے والے کے دستانے ہمیشہ گیلے ہوتے ہیں! شرمندہ یاسر نے فوراً دادی جان سے معافی مانگی اور جھاڑو لے کر ٹوٹے بسکٹ صاف کر دیے۔",
+          "moral": "سمجھداری اور منطق سے سچے سراغ مل جاتے ہیں، اس لیے بہانے بنانے کے بجائے سچ بولنا بہتر ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-230-RMU",
+          "dir": "ltr",
+          "title": "Baraf Mein Khushk Dastanon Ka Suraagh",
+          "story": "Sardiyon ki chhuttiyon mein barfeele Murree ke pahadon mein Dada Jaan ke garam lakri wale ghar mein nau saala Zain aur uske cousins jasoos banne ka khel khel rahe the! Darwaze ke paas kisi se ghalti se Dadi Jaan ka khoobsurat biscuit wala martaban gir kar toot gaya tha aur qaleen par badam ke khasta biscuit bikhre pade the! Kuch der pehle das saala Yasir maatha saaf karta hua andar aaya aur tez saans mein bola, \"Maine nahi toda! Main toh poora ek ghanta bahar baraf ka bada putla bana raha tha!\" Jaldi mein bahane par yaqeen karne ke bajaye hoshyar Zain ne darwaze ki khoonti par rakhe Yasir ke hare ooni dastane dekhne ke liye maange. Dastane haath mein lete hi Zain muskura kar chaunk gaya! Sab bachon ne ghaur se dekha — Yasir ke dastane bilkul garam aur sookhe hue the, un par baraf ya paani ka ek qatra tak nahi tha! Yahan tak ke uske booton ke talwe bhi bilkul khushk the! Zain ne daantne ke bajaye narmi se bataya ke baraf se khelne wale ke dastane hamesha geele hote hain! Sharminda Yasir ne fauran Dadi Jaan se maafi maangi aur jhaadoo le kar toote biscuit saaf kar diye.",
+          "moral": "Samajhdari aur mantiq se sache suraagh mil jaate hain, isliye bahane banane ke bajaye sach bolna behtar hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "dry mittens snow clue story",
+          "logic puzzle mystery kids tale",
+          "detective app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "برف میں خشک دستانوں کا سراغ کہانی",
+          "منطق اور سچائی",
+          "baraf mein khushk dastanon ka suraagh kahani",
+          "bachon ki detective stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-231",
+      "category_code": "C-039",
+      "story_number_in_category": 3,
+      "topic": "The Green Paint on the Sneakers",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-231-EN",
+          "dir": "ltr",
+          "title": "Hira's Wet Bench Paint Mystery",
+          "story": "On Friday morning at Bright Oak School, Uncle Kareem painted two garden benches bright leaf green and hung neat yellow paper signs reading: \"Wet Paint — Do Not Touch Until Tomorrow!\" During afternoon art recess, somebody brushed carelessly against the front wooden edge, smearing a wide handprint across the smooth green bench! Seeing the smudged paint, Miss Nadia frowned gently asking who forgot the warning sign. Right away, loud classmate Kamran pointed straight toward quiet Tariq eating biscuits nearby: \"Tariq sat near the garden gate all break!\" Stepping calmly into detective mode, sharp-eyed Hira knelt down and asked politely, \"Wait, Miss Nadia—let us check the real clues first!\" Checking Tariq's blue canvas shoes cleanly, Hira spotted zero green smudges anywhere, and Tariq's fingers looked clean! Next, looking closely along the garden path behind the bench, Hira noticed three tiny bright green paint droplets leading straight toward the football corner—and spotted one fresh green smudge along Kamran's own white sneaker heel and sleeve cuff! Surprised and blushing deeply, Kamran apologized honestly for bumping backward while chasing a bouncing ball! Smiling gently, Miss Nadia handed both boys clean rags and thanked Detective Hira warmly.",
+          "moral": "Checking real evidence stops unfair blame and encourages honest responsibility.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-231-UR",
+          "dir": "rtl",
+          "title": "جوتوں پر ہرے رنگ کا نشان",
+          "story": "جمعہ کی صبح برائٹ اوک اسکول میں کریم چچا نے باغ کی دو بینچوں پر چمکتا ہرا رنگ کیا اور پیلے کاغذ پر صاف لکھ کر لگا دیا: \"گیلا رنگ — کل تک مت چھوئیں!\" دوپہر کی تفریح میں کسی نے لاپرواہی سے بینچ کے اگلے کنارے کو چھو دیا جس سے ہرے رنگ پر بڑا نشان پڑ گیا! خراب رنگ دیکھ کر استانی نادیہ نے پوچھا کہ تنبیہ والا نشان کس نے بھلایا۔ فوراً تیز بولنے والے کامران نے پاس بیٹھے خاموش طارق کی طرف اشارہ کیا، \"طارق پوری تفریح میں باغ کے دروازے کے پاس کھڑا تھا!\" جاسوس کی طرح سوچتے ہوئے تیز نظر حرا نے نرمی سے کہا، \"رکیے استانی جی، پہلے اصلی ثبوت دیکھتے ہیں!\" طارق کے نیلے جوتے اور انگلیاں بالکل صاف تھیں، ان پر ہرے رنگ کا نام و نشان تک نہ تھا! پھر بینچ کے پیچھے راستے پر دیکھتے ہوئے حرا کو ہرے رنگ کے تین ننھے قطرے فٹ بال والی طرف جاتے دکھے — اور کامران کے سفید جوتے کی ایڑی اور آستین پر ہرا دھبہ لگا ملا! کامران نے شرمندہ ہو کر سچ بتا دیا کہ گیند پکڑتے ہوئے وہ پیچھے بینچ سے ٹکرا گیا تھا، اور سب نے حرا کی ذہانت کی تعریف کی۔",
+          "moral": "اصلی ثبوت دیکھے بغیر کسی پر الزام نہیں لگانا چاہیے، اور غلطی ہونے پر سچ مان لینا چاہیے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-231-RMU",
+          "dir": "ltr",
+          "title": "Jooton Par Hare Rang Ka Nishan",
+          "story": "Jummah ki subah Bright Oak School mein Kareem Chacha ne bagh ki do benchon par chamakta hara rang kiya aur peele kaghaz par saaf likh kar laga diya: \"Geela Rang — Kal Tak Mat Chhooein!\" Dopehar ki tafreeh mein kisi ne laparwahi se bench ke agle kinare ko chhoo diya jisse hare rang par bada nishan pad gaya! Kharab rang dekh kar Ustani Nadia ne poocha ke tanbeeh wala nishan kis ne bhulaya. Fauran tez bolne wale Kamran ne paas baitha khamosh Tariq ki taraf ishara kiya, \"Tariq poori tafreeh mein bagh ke darwaze ke paas khada tha!\" Jasoos ki tarah sochte hue tez nazar Hira ne narmi se kaha, \"Rukiye Ustani Ji, pehle asli saboot dekhte hain!\" Tariq ke neele joote aur ungliyan bilkul saaf thin, un par hare rang ka naam-o-nishan tak na tha! Phir bench ke peeche raste par dekhte hue Hira ko hare rang ke teen nanhe qatre football wali taraf jaate dikhe — aur Kamran ke safed joote ki aedi aur aasteen par hara dhabba laga mila! Kamran ne sharminda ho kar sach bata diya ke gend pakadte hue woh peeche bench se takra gaya tha, aur sab ne Hira ki zahanat ki tareef ki.",
+          "moral": "Asli saboot dekhe baghair kisi par ilzam nahi lagana chahiye, aur ghalti hone par sach maan lena chahiye.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "green paint sneakers clue story",
+          "young detective evidence kids tale",
+          "mystery app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جوتوں پر ہرے رنگ کا سراغ کہانی",
+          "ثبوت اور سچائی",
+          "jooton par hare rang ka nishan kahani",
+          "bachon ki detective stories"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-05",
+  "category_code": "C-003",
+  "story_codes": ["CS-021", "CS-022", "CS-023", "CS-024", "CS-025"],
+  "stories": [
+    {
+      "story_code": "CS-021",
+      "category_code": "C-003",
+      "story_number_in_category": 1,
+      "topic": "The Little Cloud Who Wanted to Rain",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-021-EN",
+          "dir": "ltr",
+          "title": "Milo's Rooftop Rain",
+          "story": "High in the warm summer sky floated a tiny white cloud named Milo. Every evening, big grey clouds rolled toward the far hills bringing heavy rain, while small Milo drifted quietly over towns feeling too little to help anyone. One warm night, Milo floated above a quiet house where a kind girl named Sana kept five little clay pots of mint and jasmine on the roof. Because there had been no rain for weeks, the green leaves looked dusty and thirsty under the stars! Wanting to help badly, Milo drifted slowly over a cool garden pond nearby and soaked up gentle evening mist until his soft belly felt full and cool. Then, floating quietly back above Sana's dark rooftop while everyone inside slept peacefully, Milo squeezed his fluffy edges tightly. Out fell a soft, twinkling shower of tiny cool raindrops right over the five clay pots! Drop by drop, the cool water washed away every speck of dust and soaked the dry soil. When morning arrived, Sana ran onto the roof and smiled joyfully at the sparkling, fresh green leaves. High above, happy Milo drifted softly to sleep.",
+          "moral": "Even the smallest kindness can bring fresh joy to someone.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-021-UR",
+          "dir": "rtl",
+          "title": "میلو کی چھت والی بارش",
+          "story": "گرمیوں کے اونچے آسمان میں میلو نام کا ایک ننھا سفید بادل تیرتا رہتا تھا۔ ہر شام بڑے سرمئی بادل دور پہاڑوں کی طرف تیز بارش برسانے چلے جاتے، جبکہ چھوٹا میلو خود کو کسی کام کا نہ سمجھ کر شہروں کے اوپر خاموشی سے گھومتا۔ ایک گرم رات میلو ایک پُرسکون گھر کے اوپر سے گزرا جہاں ثنا نام کی ایک اچھی بچی نے چھت پر پودینے اور چنبیلی کے پانچ مٹی کے گملے رکھے تھے۔ کئی ہفتوں سے بارش نہ ہونے کی وجہ سے پودوں کے پتے گرد سے بھرے اور پیاسے لگ رہے تھے! مدد کرنے کے شوق میں میلو آہستہ سے پاس کے ایک ٹھنڈے تالاب کے اوپر گیا اور شام کی ٹھنڈی نمی اپنے اندر جمع کر لی۔ پھر جب گھر کے اندر سب میٹھی نیند سو رہے تھے، میلو چپکے سے ثنا کی چھت کے اوپر آیا اور خود کو نرمی سے دبایا۔ فوراً ہی پانچوں گملوں کے اوپر ٹھنڈی اور ہلکی بارش کی بوندیں برسنے لگیں! قطرے قطرے کر کے پانی نے ساری گرد دھو دی اور سوکھی مٹی کو تر کر دیا۔ صبح جب ثنا چھت پر آئی تو چمکتے تازہ پتے دیکھ کر خوشی سے مسکرا دی، اور اوپر خوش میلو آرام سے سو گیا۔",
+          "moral": "چھوٹی سی نیکی بھی کسی کے لیے تازہ خوشی لا سکتی ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-021-RMU",
+          "dir": "ltr",
+          "title": "Milo Ki Chhat Wali Barish",
+          "story": "Garmiyon ke oonche aasman mein Milo naam ka ek nanha safed badal tairta rehta tha. Har shaam bade surmai badal door pahadon ki taraf tez barish barsane chale jaate, jabke chota Milo khud ko kisi kaam ka na samajh kar sheharon ke upar khamoshi se ghoomta. Ek garam raat Milo ek pur-sukoon ghar ke upar se guzra jahan Sana naam ki ek achi bachi ne chhat par podeene aur chambeli ke paanch mitti ke gamle rakhe the. Kai hafton se barish na hone ki wajah se paudon ke patte gard se bhare aur pyase lag rahe the! Madad karne ke shauq mein Milo aahista se paas ke ek thande talaab ke upar gaya aur shaam ki thandi nami apne andar jama kar li. Phir jab ghar ke andar sab meethi neend so rahe the, Milo chupke se Sana ki chhat ke upar aaya aur khud ko narmi se dabaya. Fauran hi panchon gamlon ke upar thandi aur halki barish ki boondein barasne lagin! Qatre qatre kar ke paani ne saari gard dho di aur sookhi mitti ko tar kar diya. Subah jab Sana chhat par aayi toh chamakte taza patte dekh kar khushi se muskura di, aur upar khush Milo aaram se so gaya.",
+          "moral": "Choti si neki bhi kisi ke liye taza khushi la sakti hai.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": ["little cloud bedtime story", "gentle sleep stories for kids", "3 minute bedtime tales app", "children story app"],
+        "ur_rmu": ["ننھے بادل کی کہانی", "سونے کے وقت کی کہانیاں", "nanha badal kahani", "bachon ki bedtime stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-022",
+      "category_code": "C-003",
+      "story_number_in_category": 2,
+      "topic": "The Sleepy Little Star",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-022-EN",
+          "dir": "ltr",
+          "title": "Zini's Cloud Bed",
+          "story": "In the dark blue night sky lived a tiny yellow star named Zini. Every morning when the bright sun rose, all the tired stars tucked themselves behind soft white clouds to rest peacefully until sunset. However, playful Zini hated sleeping on time! All day long, she peeked through cloud holes to watch colorful kites, passing airplanes, and little fishing boats dancing on the sea far below. When evening finally came and the sky turned dark, every rested star shone brightly to guide owls and night travelers. Poor Zini, though, felt terribly sleepy! Her little yellow light blinked weakly, and she gave huge yawns every two minutes until her eyes started closing right in her sky spot! Noticing her dim flicker, a gentle evening breeze floated softly beside her and asked, \"Why are you so tired, little Zini?\" Embarrassed, Zini admitted she had stayed awake all day long. Smiling kindly, the breeze carried Zini gently onto a soft, cozy pink cloud pillow for a calm rest. Sleeping deeply until midnight, Zini woke up full of fresh energy and sparkled brightly until morning, promising to rest on time every day.",
+          "moral": "Sleeping on time gives you fresh strength to shine every day.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-022-UR",
+          "dir": "rtl",
+          "title": "زنی کا نرم بادل والا بستر",
+          "story": "گہرے نیلے آسمان میں زنی نام کا ایک ننھا پیلا ستارہ رہتا تھا۔ ہر صبح سورج نکلنے پر باقی سارے ستارے شام تک آرام کرنے کے لیے نرم سفید بادلوں کے پیچھے سو جاتے۔ مگر شرارتی زنی کو وقت پر سونا بالکل پسند نہیں تھا! سارا دن وہ بادلوں سے جھانک کر نیچے اڑتی رنگین پتنگیں، ہوائی جہاز اور سمندر میں تیرتی کشتیاں دیکھتی رہتی۔ جب شام ہوئی اور آسمان پر اندھیرا چھایا تو آرام کرنے والے سارے ستارے مسافروں اور الوؤں کو راستہ دکھانے کے لیے خوب چمک اٹھے۔ مگر بیچاری زنی کو شدید نیند آ رہی تھی! اس کی پیلی روشنی مدھم پڑ گئی اور ہر دو منٹ بعد اسے بڑی جمائی آنے لگی یہاں تک کہ اس کی آنکھیں بند ہونے لگیں۔ اس کی کمزور روشنی دیکھ کر رات کی ٹھنڈی ہوا پیار سے پاس آئی اور پوچھا، \"ننھی زنی، تم اتنی تھکی ہوئی کیوں ہو؟\" زنی نے شرمندہ ہو کر بتایا کہ وہ سارا دن جاگتی رہی تھی۔ ہوا مسکرا کر زنی کو ایک نرم گلابی بادل کے تکیے پر لے گئی۔ آدھی رات تک گہری نیند سونے کے بعد زنی تازہ دم ہو کر صبح تک خوب چمکی اور روز وقت پر سونے کا وعدہ کیا۔",
+          "moral": "وقت پر سونے سے انسان تازہ دم رہتا ہے اور ہر روز اچھا کام کرتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-022-RMU",
+          "dir": "ltr",
+          "title": "Zini Ka Narm Badal Wala Bistar",
+          "story": "Gehre neele aasman mein Zini naam ka ek nanha peela sitara rehta tha. Har subah sooraj nikalne par baqi saare sitare shaam tak aaram karne ke liye narm safed badalon ke peeche so jaate. Magar shararti Zini ko waqt par sona bilkul pasand nahi tha! Saara din woh badalon se jhaank kar neeche udti rangeen patangein, hawai jahaaz aur samandar mein tairti kashtiyan dekhti rehti. Jab shaam hui aur aasman par andhera chhaya toh aaram karne wale saare sitare musafiron aur ulluon ko rasta dikhane ke liye khoob chamak uthe. Magar bechaari Zini ko shadeed neend aa rahi thi! Uski peeli roshni madham pad gayi aur har do minute baad use badi jamai aane lagi yahan tak ke uski aankhein band hone lagin. Uski kamzor roshni dekh kar raat ki thandi hawa pyar se paas aayi aur poocha, \"Nanhi Zini, tum itni thaki hui kyun ho?\" Zini ne sharminda ho kar bataya ke woh saara din jaagti rahi thi. Hawa muskura kar Zini ko ek narm gulabi badal ke takiye par le gayi. Aadhi raat tak gehri neend sone ke baad Zini taza dam ho kar subah tak khoob chamki aur roz waqt par sone ka wada kiya.",
+          "moral": "Waqt par sone se insaan taza dam rehta hai aur har roz acha kaam karta hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": ["sleepy little star story", "sleep on time kids story", "bedtime reading app", "ages 6 to 10 sleep tales"],
+        "ur_rmu": ["سونے والا ستارہ کہانی", "وقت پر سونے کی عادت", "sone wala sitara kahani", "bachon ki raat ki kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-023",
+      "category_code": "C-003",
+      "story_number_in_category": 3,
+      "topic": "The Moon's Lullaby",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-023-EN",
+          "dir": "ltr",
+          "title": "Ayan's Silver Night Song",
+          "story": "Eight-year-old Ayan had just moved into a new house with his parents. Everything in his new bedroom smelled like fresh paint, yet at bedtime Ayan sat wide awake hugging his soft blue blanket. Through the open window, tall tree shadows danced silently on the wall, making Ayan feel nervous in this unfamiliar room. Peeking through the curtains, the bright round Moon noticed Ayan staring outside with worried eyes. Gently, the kind Moon shone a calm silver beam right onto Ayan's bookshelf and began humming a soft, peaceful lullaby through the cool night breeze. Listening closely, Ayan felt his racing heart slow down right away. The gentle silver song seemed to tell him, \"Look calmly around your cozy room, little Ayan. See your friendly storybooks waiting safely, your warm soft pillow, and your loving family sleeping right next door.\" Taking a slow deep breath, Ayan looked at the shadows again, and they were just gentle jasmine branches swaying softly in the breeze! Smiling warmly, Ayan whispered a quiet \"Thank you, Allah\" for his safe new home, lay down happily, and closed his eyes under the Moon's calm song.",
+          "moral": "Gratitude and calm thoughts bring peaceful sleep anywhere.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-023-UR",
+          "dir": "rtl",
+          "title": "ایان کے کمرے میں چاند کا گیت",
+          "story": "آٹھ سالہ ایان ابھی اپنے امی ابو کے ساتھ ایک نئے گھر میں آیا تھا۔ نئے کمرے میں ہر چیز سے تازہ رنگ کی خوشبو آ رہی تھی، مگر سونے کے وقت ایان اپنا نیلا کمبل پکڑے جاگ رہا تھا۔ کھلی کھڑکی سے درختوں کے لمبے سائے دیوار پر ہل رہے تھے، جس سے ایان کو اس نئے کمرے میں تھوڑا ڈر لگ رہا تھا۔ پردوں کے بیچ سے جھانکتے ہوئے گول روشن چاند نے ایان کی پریشان آنکھیں دیکھ لیں۔ مہربان چاند نے نرمی سے ایان کی کتابوں والی الماری پر چاندنی کی ٹھنڈی روشنی ڈالی اور رات کی ہوا میں ایک میٹھی لوری گنگنانا شروع کر دی۔ غور سے سن کر ایان کا تیز دھڑکتا دل فوراً پُرسکون ہو گیا۔ چاند کی لوری جیسے کہہ رہی تھی، \"پیارے ایان، آرام سے اپنے کمرے کو دیکھو۔ تمہاری پیاری کہانیوں کی کتابیں، نرم تکیہ اور ساتھ والے کمرے میں سوتے ہوئے پیارے امی ابو سب محفوظ ہیں۔\" ایان نے گہرا سانس لے کر سایوں کو دوبارہ دیکھا، وہ تو بس ہوا میں جھومتی چنبیلی کی شاخیں تھیں! مسکرا کر ایان نے نئے گھر کے لیے اللہ کا شکر ادا کیا اور چاند کی لوری سنتے سنتے میٹھی نیند سو گیا۔",
+          "moral": "شکر ادا کرنے اور اچھی سوچ رکھنے سے ہر جگہ میٹھی اور پُرسکون نیند آتی ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-023-RMU",
+          "dir": "ltr",
+          "title": "Ayan Ke Kamre Mein Chand Ka Geet",
+          "story": "Aath saala Ayan abhi apne Ammi Abbu ke sath ek naye ghar mein aaya tha. Naye kamre mein har cheez se taza rang ki khushboo aa rahi thi, magar sone ke waqt Ayan apna neela kambal pakde jaag raha tha. Khuli khidki se darakhton ke lambe saye deewar par hil rahe the, jisse Ayan ko is naye kamre mein thoda dar lag raha tha. Pardon ke beech se jhaankte hue gol roshan Chand ne Ayan ki pareshan aankhein dekh lein. Meherban Chand ne narmi se Ayan ki kitabon wali almari par chandni ki thandi roshni daali aur raat ki hawa mein ek meethi lori gungunana shuru kar di. Ghaur se sun kar Ayan ka tez dhadakta dil fauran pur-sukoon ho gaya. Chand ki lori jaise keh rahi thi, \"Pyare Ayan, aaram se apne kamre ko dekho. Tumhari pyari kahaniyon ki kitabein, narm takiya aur sath wale kamre mein sote hue pyare Ammi Abbu sab mehfooz hain.\" Ayan ne gehra saans le kar sayon ko dobara dekha, woh toh bas hawa mein jhoomti chambeli ki shaakhein thin! Muskura kar Ayan ne naye ghar ke liye Allah ka shukar ada kiya aur Chand ki lori sunte sunte meethi neend so gaya.",
+          "moral": "Shukar ada karne aur achi soch rakhne se har jagah meethi aur pur-sukoon neend aati hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": ["moon lullaby story for kids", "calm bedtime story in English", "fear of new room story", "kids story app"],
+        "ur_rmu": ["چاند کی لوری کہانی", "نیند کی پیاری کہانی", "chand ki lori kahani", "bachon ke liye sukoon wali kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-024",
+      "category_code": "C-003",
+      "story_number_in_category": 4,
+      "topic": "The Whispering Trees",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-024-EN",
+          "dir": "ltr",
+          "title": "Hiba and the Backyard Trees",
+          "story": "Behind Grandpa Yousuf's quiet house stood two tall, shady trees, an old neem tree and a wide mango tree. Earlier that afternoon, seven-year-old Hiba felt grumpy when the breezy wind blew dry leaves straight over her pretty chalk picture on the yard floor! \"Silly noisy trees!\" Hiba grumbled while brushing the leaves aside before bedtime. That night, as Hiba sat beside her open bedroom window, the cool evening wind passed gently through the dark garden. Suddenly, Hiba heard soft, gentle whispering sounds coming from the two trees outside! Leaning closer, she smiled in amazement as the trees spoke softly to each other in the moonlight. \"Today, a tired postman rested under my cool shade,\" the neem tree whispered gently. \"And two baby sparrows slept safely inside my thick branches while I dropped soft dry leaves to cover a busy ant hill from the hot sun,\" replied the mango tree warmly. Hearing their kind secret work, Hiba felt sorry for grumbling earlier. Walking peacefully to bed, she decided to plant a small green flower beside their roots tomorrow, drifting off to sweet dreams loving nature deeply.",
+          "moral": "Trees silently care for everyone; love and protect nature.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-024-UR",
+          "dir": "rtl",
+          "title": "حبا اور آنگن کے درخت",
+          "story": "دادا یوسف کے پُرسکون گھر کے پیچھے دو اونچے سایہ دار درخت تھے، ایک پرانا نیم اور ایک چوڑا آم کا درخت۔ دوپہر کو سات سالہ حبا بہت خفا ہوئی جب تیز ہوا نے اس کی چاک سے بنائی پیاری تصویر پر سوکھے پتے بکھیر دیے! حبا نے پتے ہٹاتے ہوئے کہا، \"یہ شور مچانے والے درخت!\" رات کو سونے سے پہلے جب حبا اپنی کھلی کھڑکی کے پاس بیٹھی، تو ٹھنڈی ہوا باغ میں سے گزری۔ اچانک حبا نے باہر دونوں درختوں سے دھیمی دھیمی باتوں کی آواز سنی! اس نے حیرت سے مسکرا کر سنا کہ چاندنی میں دونوں درخت آپس میں پیار سے باتیں کر رہے تھے۔ نیم کے درخت نے آہستہ سے کہا، \"آج میں نے ایک تھکے ہوئے مسافر کو دھوپ سے سایہ دیا۔\" آم کے درخت نے جواب دیا، \"اور دو ننھی چڑیاں میری شاخوں میں آرام سے سوئیں، جبکہ میں نے دھوپ سے بچانے کے لیے چیونٹیوں کے گھر پر نرم پتے گرا دیے۔\" ان کی یہ نیکی سن کر حبا کو اپنی ناراضگی پر افسوس ہوا۔ اس نے کل ان کی جڑوں کے پاس پھول لگانے کا سوچا اور قدرت سے محبت کرتی ہوئی میٹھی نیند سو گئی۔",
+          "moral": "درخت خاموشی سے سب کی مدد کرتے ہیں؛ ہمیں قدرت سے پیار اور اس کی حفاظت کرنی چاہیے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-024-RMU",
+          "dir": "ltr",
+          "title": "Hiba Aur Aangan Ke Darakht",
+          "story": "Dada Yousuf ke pur-sukoon ghar ke peeche do oonche sayadar darakht the, ek purana neem aur ek chauda aam ka darakht. Dopehar ko saat saala Hiba bohot khafa hui jab tez hawa ne uski chalk se banayi pyari tasweer par sookhe patte bikher diye! Hiba ne patte hatate hue kaha, \"Yeh shor machane wale darakht!\" Raat ko sone se pehle jab Hiba apni khuli khidki ke paas baithi, toh thandi hawa bagh mein se guzri. Achanak Hiba ne bahar dono darakhton se dheemi dheemi baton ki aawaz suni! Usne hairat se muskura kar suna ke chandni mein dono darakht aapas mein pyar se baatein kar rahe the. Neem ke darakht ne aahista se kaha, \"Aaj maine ek thake hue musafir ko dhoop se saya diya.\" Aam ke darakht ne jawab diya, \"Aur do nanhi chidiyan meri shaakhon mein aaram se soyin, jabke maine dhoop se bachane ke liye cheentiyon ke ghar par narm patte gira diye.\" Unki yeh neki sun kar Hiba ko apni narazgi par afsos hua. Usne kal unki jaron ke paas phool lagane ka socha aur qudrat se mohabbat karti hui meethi neend so gayi.",
+          "moral": "Darakht khamoshi se sab ki madad karte hain; humein qudrat se pyar aur iski hifazat karni chahiye.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": ["whispering trees bedtime story", "love nature story for kids", "eco friendly kids story app", "short bedtime stories"],
+        "ur_rmu": ["باتیں کرنے والے درخت کہانی", "قدرت سے محبت کی کہانی", "baatein karne wale darakht kahani", "bachon ki urdu stories"]
+      }
+    },
+    {
+      "story_code": "CS-025",
+      "category_code": "C-003",
+      "story_number_in_category": 5,
+      "topic": "The Dream Catcher Bear",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-025-EN",
+          "dir": "ltr",
+          "title": "Bobo's Golden Dream Ring",
+          "story": "In a quiet pine valley lived a gentle brown bear named Bobo. Every autumn, chilly evening winds whistled loudly through the tall trees, making little woodland babies worry at bedtime. One afternoon, kind Bobo collected soft golden grass stems, woven willow twigs, and colorful fallen bird feathers. Sitting beside his warm fire, he wove them neatly into a pretty round ring, a Dream Catcher ring! As twilight arrived, Bobo hung the golden ring above the meadow gate, then walked softly to visit his tiny sleepy neighbors. First, he stopped beside little squirrel Nini's cozy tree hole, where windy sounds made her shiver. Bobo smiled warmly, sat gently on the moss, and told a peaceful bedtime story about sailing paper boats on warm strawberry milk lakes and bouncing softly on marshmallow clouds! Listening to Bobo's calm voice, Nini yawned happily and drifted straight into sweet dreams. Next, Bobo visited two tiny bunnies and told happy stories about friendly glowing fireflies until their eyes closed peacefully. Walking back to his own cozy bed, Bobo felt happy knowing every friend was sleeping safely under sweet dreams. Soon, gentle Bobo fell into sweet dreams too.",
+          "moral": "Kind words and comforting stories bring peaceful sleep to frightened hearts.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-025-UR",
+          "dir": "rtl",
+          "title": "بوبو کا سنہرا خوابوں والا گھیرا",
+          "story": "پہاڑی درختوں کی ایک پُرسکون وادی میں بوبو نام کا ایک نرم دل بھورا بھالو رہتا تھا۔ ہر خزاں میں شام کی ٹھنڈی ہوائیں زور سے چلتیں تو جنگل کے ننھے جانور سونے کے وقت ڈر جاتے۔ ایک دوپہر رحم دل بوبو نے سنہری گھاس، نرم ٹہنیاں اور رنگین گرے ہوئے پر جمع کیے اور ان سے ایک خوبصورت گول خواب پکڑنے والا گھیرا بنایا! شام ہوتے ہی بوبو نے وہ گول گھیرا میدان کے دروازے پر لٹکایا اور اپنے چھوٹے پڑوسیوں سے ملنے چل پڑا۔ سب سے پہلے وہ ننھی گلہری نینی کے گھر رکا جو ہوا کی آواز سے کانپ رہی تھی۔ بوبو پیار سے مسکرایا، نرم گھاس پر بیٹھا اور گرم گلابی دودھ کی جھیل پر کاغذ کی کشتی چلانے اور روئی جیسے بادلوں پر اچھلنے کی پیاری کہانی سنائی! بوبو کی پُرسکون آواز سن کر نینی مسکرائی اور میٹھے خوابوں میں سو گئی۔ پھر بوبو دو ننھے خرگوشوں کے پاس گیا اور جگنوؤں کے ساتھ کھیلنے کی خوشگوار کہانیاں سنائیں یہاں تک کہ ان کی آنکھیں بند ہو گئیں۔ اپنے بستر پر واپس آ کر بوبو بھی سب کو محفوظ جان کر میٹھے خوابوں میں سو گیا۔",
+          "moral": "پیاری باتیں اور تسلی دینے والی کہانیاں ڈرے ہوئے دلوں کو پُرسکون نیند دیتی ہیں۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-025-RMU",
+          "dir": "ltr",
+          "title": "Bobo Ka Sunehra Khwabon Wala Ghera",
+          "story": "Pahadi darakhton ki ek pur-sukoon wadi mein Bobo naam ka ek narm dil bhoora bhalu rehta tha. Har khizan mein shaam ki thandi hawayein zor se chaltin toh jungle ke nanhe janwar sone ke waqt dar jaate. Ek dopehar rehamdil Bobo ne sunehri ghaas, narm tehniyan aur rangeen gire hue par jama kiye aur unse ek khoobsurat gol khwab pakadne wala ghera banaya! Shaam hote hi Bobo ne woh gol ghera maidan ke darwaze par latkaya aur apne chote padosiyon se milne chal pada. Sab se pehle woh nanhi gilahri Nini ke ghar ruka jo hawa ki aawaz se kaamp rahi thi. Bobo pyar se muskuraya, narm ghaas par baitha aur garam gulabi doodh ki jheel par kaghaz ki kashti chalane aur rui jaise badalon par uchhalne ki pyari kahani sunayi! Bobo ki pur-sukoon aawaz sun kar Nini muskurayi aur meethe khwabon mein so gayi. Phir Bobo do nanhe khargoshon ke paas gaya aur jugnuon ke sath khelne ki khushgawar kahaniyan sunayin yahan tak ke unki aankhein band ho gayin. Apne bistar par wapas aa kar Bobo bhi sab ko mehfooz jaan kar meethe khwabon mein so gaya.",
+          "moral": "Pyari baatein aur tasalli dene wali kahaniyan dare hue dilon ko pur-sukoon neend deti hain.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": ["dream catcher bear bedtime story", "sweet dreams story for kids", "peaceful sleep stories app", "kids story library"],
+        "ur_rmu": ["خوابوں والا بھالو کہانی", "میٹھے خوابوں کی کہانی", "khwabon wala bhalu kahani", "bachon ke liye sone ki kahaniyan"]
+      }
+    }
+  ]
+}

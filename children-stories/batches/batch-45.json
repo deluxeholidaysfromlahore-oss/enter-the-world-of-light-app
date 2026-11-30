@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-45",
+  "category_code": "C-038",
+  "story_codes": [
+    "CS-217",
+    "CS-218",
+    "CS-219",
+    "CS-220",
+    "CS-221"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-217",
+      "category_code": "C-038",
+      "story_number_in_category": 1,
+      "topic": "Giving Up the Fair Ticket for a Friend",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-217-EN",
+          "dir": "ltr",
+          "title": "Sami's Blue Sky-Dome Ticket",
+          "story": "Nine-year-old Sami saved pocket coins for three weeks to buy one shiny blue ticket for the Giant Sky-Dome Show at his school Spring Carnival! Standing joyfully in the entrance line with his best friend Bilal, Sami grinned excitedly talking about glowing star projections inside the big tent. Suddenly, Bilal gasped loudly, patting both jacket pockets with worried eyes! A strong gust of afternoon wind had blown Bilal's blue paper ticket straight out of his loose pocket into a deep muddy drain beside the school fence! Because the final show had zero extra seats left, Bilal lowered his head quietly so nobody saw his sad tears. Watching his best friend swallow hard after waiting all month, kind Sami looked down at his own crisp blue ticket. Sami really wanted to watch the starry dome show too! Yet seeing Bilal smile mattered far more to him. Pressing his ticket gently into Bilal's palm, Sami smiled warmly, \"You go inside, Bilal! Tell me every story afterward!\" While Bilal watched joyfully inside, Sami happily helped Miss Nadia fold paper stars outside, feeling deeply warm inside his heart when Bilal hugged him tightly afterward and shared his glowing sticker badge.",
+          "moral": "True friendship and empathy shine brightest when we happily share our own joy with a friend.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-217-UR",
+          "dir": "rtl",
+          "title": "دوست کے لیے میلے کا ٹکٹ قربان کرنا",
+          "story": "نو سالہ سمیع نے تین ہفتوں تک اپنے سکے بچا کر اسکول کے بہار میلے میں چمکتے ستاروں والے بڑے خیمے کا ایک نیلا ٹکٹ خریدا! اپنے بہترین دوست بلال کے ساتھ دروازے کی قطار میں کھڑے سمیع خوشی سے اندر نظر آنے والے چمکتے ستاروں کی باتیں کر رہا تھا۔ اچانک بلال پریشانی سے اپنی جیکٹ کی دونوں جیبیں دیکھنے لگا! دوپہر کی تیز ہوا بلال کا نیلا کاغذی ٹکٹ اس کی ڈھیلی جیب سے اڑا کر کیچڑ والی گہری نالی میں گرا چکی تھی! آخری شو میں کوئی اضافی جگہ باقی نہ تھی، اس لیے بلال نے آنسو چھپانے کے لیے خاموشی سے سر جھکا لیا۔ اپنے دوست کو پورا مہینہ انتظار کے بعد اداس دیکھ کر مہربان سمیع نے اپنے ہاتھ میں پکڑے صاف نیلے ٹکٹ کو دیکھا۔ سمیع کا بھی وہ شو دیکھنے کا بہت دل تھا! مگر اسے بلال کی مسکراہٹ زیادہ عزیز تھی۔ سمیع نے پیار سے اپنا ٹکٹ بلال کے ہاتھ میں رکھا اور مسکرا کر بولا، \"بلال، تم اندر جاؤ اور بعد میں مجھے ساری کہانی سنانا!\" جب بلال اندر خوشی سے شو دیکھتا رہا، سمیع نے باہر استانی نادیہ کے ساتھ کاغذ کے ستارے بنائے، اور شو کے بعد بلال نے گلے مل کر اپنا چمکتا ستارہ دوست کے ساتھ بانٹ لیا۔",
+          "moral": "سچی دوستی اور ایثار میں اپنی خوشی دوست کے ساتھ بانٹنے سے دل کو سب سے زیادہ سکون ملتا ہے۔",
+          "word_count": 211
+        },
+        "rmu": {
+          "lang_code": "CS-217-RMU",
+          "dir": "ltr",
+          "title": "Dost Ke Liye Mele Ka Ticket Qurban Karna",
+          "story": "Nau saala Sami ne teen hafton tak apne sikke bacha kar school ke bahar mele mein chamakte sitaron wale bade khaime ka ek neela ticket khareeda! Apne behtareen dost Bilal ke sath darwaze ki qatar mein khade Sami khushi se andar nazar aane wale chamakte sitaron ki baatein kar raha tha. Achanak Bilal pareshani se apni jacket ki dono jebein dekhne laga! Dopehar ki tez hawa Bilal ka neela kaghazi ticket uski dheeli jeb se uda kar keechad wali gehri naali mein gira chuki thi! Aakhri show mein koi izafi jagah baqi na thi, isliye Bilal ne aansoo chhupane ke liye khamoshi se sar jhuka liya. Apne dost ko poora mahina intezar ke baad udaas dekh kar meherban Sami ne apne haath mein pakde saaf neele ticket ko dekha. Sami ka bhi woh show dekhne ka bohot dil tha! Magar use Bilal ki muskurahat zyada azeez thi. Sami ne pyar se apna ticket Bilal ke haath mein rakha aur muskura kar bola, \"Bilal, tum andar jao aur baad mein mujhe saari kahani sunana!\" Jab Bilal andar khushi se show dekhta raha, Sami ne bahar Ustani Nadia ke sath kaghaz ke sitare banaye, aur show ke baad Bilal ne gale mil kar apna chamakta sitara dost ke sath baant liya.",
+          "moral": "Sachi dosti aur eisaar mein apni khushi dost ke sath baantne se dil ko sab se zyada sukoon milta hai.",
+          "word_count": 209
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "giving up ticket for friend story",
+          "empathy sacrifice kids tale",
+          "friendship app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دوست کے لیے ٹکٹ قربان کرنا کہانی",
+          "ایثار اور سچی دوستی",
+          "dost ke liye mele ka ticket qurban karna kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-218",
+      "category_code": "C-038",
+      "story_number_in_category": 2,
+      "topic": "Standing Together in Tough Times",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-218-EN",
+          "dir": "ltr",
+          "title": "Rainy Ride on Poplar Lane",
+          "story": "Ten-year-old Zain and his best friend Tariq always rode their bicycles home together along quiet Poplar Lane after afternoon school. Every sunny day, noisy classmates Yasir and Kamran loved racing beside them laughing loudly and bragging about being loyal buddies forever! One windy Tuesday afternoon, right as dark rain clouds rolled overhead, Tariq's rusty bicycle chain suddenly snapped off its back gear with a sharp clank! Quickly glancing at the darkening sky, Yasir and Kamran didn't even slow down; instead, they waved carelessly and sped off toward their warm houses shouting, \"Good luck, Tariq!\" Stranded two kilometers from home with grease-stained fingers, Tariq felt worried and lonely as fat raindrops began pattering onto the dusty road. Moments later, loyal Zain braked gently and turned straight back! Hopping off his own dry bicycle without hesitating, Zain smiled warmly, \"Friends stand together through tough times, Tariq!\" Holding the heavy bicycle frame steady while Tariq fitted the loose chain back smoothly, Zain draped his yellow rain poncho over both their backpacks so Tariq's notebooks stayed completely dry! Pedaling cheerfully home together through gentle drizzle, Tariq learned who his real, dependable friend truly was.",
+          "moral": "A true friend stands beside you when trouble arrives, not just on sunny days.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-218-UR",
+          "dir": "rtl",
+          "title": "مشکل وقت میں ساتھ کھڑا سچا دوست",
+          "story": "دس سالہ زین اور اس کا بہترین دوست طارق روز اسکول سے چھٹی کے بعد درختوں والی خاموش سڑک پر ایک ساتھ سائیکل چلاتے ہوئے گھر آتے تھے۔ ہر دھوپ والے دن ہم جماعت یاسر اور کامران بھی ان کے ساتھ دوڑ لگاتے اور ہمیشہ ساتھ نبھانے کے بڑے دعوے کرتے! منگل کی ایک تیز ہوا والی دوپہر جب آسمان پر کالے بادل چھا گئے، اچانک طارق کی سائیکل کی زنجیر کھڑاک سے پچھلے پہیے سے اتر گئی! یاسر اور کامران نے کالا آسمان دیکھ کر ایک پل بھی نہ روکا، بلکہ ہاتھ ہلا کر تیزی سے اپنے گھروں کی طرف دوڑ گئے! گھر سے دو کلومیٹر دور تیل لگے ہاتھوں کے ساتھ کھڑے طارق کو بہت فکر ہونے لگی کیونکہ بارش کی بڑی بوندیں گرنا شروع ہو گئی تھیں۔ کچھ ہی لمحوں میں وفادار زین نے بریک لگائی اور فوراً واپس مڑ آیا! اپنی خشک سائیکل سے اتر کر زین مسکرا کر بولا، \"طارق، اصلی دوست مشکل وقت میں ساتھ کھڑے رہتے ہیں!\" زین نے سائیکل کو مضبوطی سے تھامے رکھا تاکہ طارق زنجیر چڑھا سکے، پھر دونوں کے بستے اپنی پیلی برساتی سے ڈھانپ دیے۔ ہلکی بارش میں ایک ساتھ گھر لوٹتے ہوئے طارق نے جان لیا کہ اس کا سچا دوست کون ہے۔",
+          "moral": "سچا دوست صرف خوشی کے دنوں میں نہیں بلکہ مشکل وقت میں بھی مضبوطی سے ساتھ کھڑا رہتا ہے۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-218-RMU",
+          "dir": "ltr",
+          "title": "Mushkil Waqt Mein Sath Khada Sacha Dost",
+          "story": "Das saala Zain aur uska behtareen dost Tariq roz school se chhutti ke baad darakhton wali khamosh sarak par ek sath cycle chalate hue ghar aate the. Har dhoop wale din hum-jamaat Yasir aur Kamran bhi unke sath daud lagate aur hamesha sath nibhane ke bade dawe karte! Mangal ki ek tez hawa wali dopehar jab aasman par kaale badal chha gaye, achanak Tariq ki cycle ki zanjeer khadaak se pichle pahiye se utar gayi! Yasir aur Kamran ne kaala aasman dekh kar ek pal bhi na roka, balke haath hila kar tezi se apne gharon ki taraf daud gaye! Ghar se do kilometer door tail lage haathon ke sath khade Tariq ko bohot fikr hone lagi kyunki barish ki badi boondein girna shuru ho gayi thin. Kuch hi lamhon mein wafadar Zain ne brake lagayi aur fauran wapas mud aaya! Apni khushk cycle se utar kar Zain muskura kar bola, \"Tariq, asli dost mushkil waqt mein sath khade rehte hain!\" Zain ne cycle ko mazbooti se thame rakha taake Tariq zanjeer chadha sake, phir dono ke baste apni peeli barsati se dhaanp diye. Halki barish mein ek sath ghar laut'te hue Tariq ne jaan liya ke uska sacha dost kaun hai.",
+          "moral": "Sacha dost sirf khushi ke dinon mein nahi balke mushkil waqt mein bhi mazbooti se sath khada rehta hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "friend in need story",
+          "standing together tough times kids tale",
+          "loyalty app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مشکل وقت میں سچا دوست کہانی",
+          "وفاداری اور دوستی",
+          "mushkil waqt mein sacha dost kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-219",
+      "category_code": "C-038",
+      "story_number_in_category": 3,
+      "topic": "Best Friends Beyond Fancy Things",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-219-EN",
+          "dir": "ltr",
+          "title": "Daniyal and Umar's Eagle Sketches",
+          "story": "Nine-year-old Daniyal lived in a big brick house and carried a shiny metal pencil case filled with thirty bright markers, while his quiet classmate Umar wore tidy patched shoes and kept three plain wooden pencils inside a sewn cloth pouch. During Thursday afternoon drawing class at Green Valley School, noisy classmates Yasir and Kamran pointed at Umar's simple cloth pouch and whispered rude jokes about fancy store boxes! Seeing Umar look quietly down at his wooden desk with tight shoulders, kind Daniyal stood right up without hesitating! Leaving his own shiny corner seat, Daniyal carried his sketchbook straight to Umar's wooden bench and sat cheerfully beside him! Setting his big marker box politely aside, Daniyal picked up a plain graphite pencil just like Umar's and asked warmly, \"Umar, could you teach me how you draw such neat mountain eagles?\" Surprised and smiling brightly, talented Umar happily showed Daniyal smooth shading lines across sky clouds and valley peaks! Moments later, both boys laughed freely sharing simple roasted peanuts during break time, proving real friendship cares about warm hearts and shared kindness between friends, never expensive shoes or shiny toys.",
+          "moral": "True friendship values good hearts and kindness, never money or fancy belongings.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-219-UR",
+          "dir": "rtl",
+          "title": "امیری اور غریبی سے بالاتر دوستی",
+          "story": "نو سالہ دانیال ایک بڑے پکے گھر میں رہتا تھا اور اس کے پاس تیس رنگین مارکرز والا چمکدار دھاتی ڈبہ تھا، جبکہ اس کا خاموش ہم جماعت عمر پیوند لگے صاف جوتے پہنتا اور کپڑے کی تھیلی میں تین سادہ لکڑی کی پنسلیں رکھتا تھا۔ جمعرات کی دوپہر تصویر بنانے والی کلاس میں شرارتی یاسر اور کامران نے عمر کی سادہ کپڑے والی تھیلی کی طرف اشارہ کر کے مہنگے ڈبوں کا مذاق اڑایا! عمر کو خاموشی سے سر جھکا کر اپنی میز کی طرف دیکھتے ہوئے پا کر مہربان دانیال فوراً اپنی جگہ سے کھڑا ہو گیا! دانیال اپنی چمکتی نشست چھوڑ کر تصویر والی کاپی اٹھائے سیدھا عمر کے پاس جا کر اس کی لکڑی والی بینچ پر بیٹھ گیا! اپنا بڑا ڈبہ ایک طرف رکھ کر دانیال نے عمر جیسی سادہ پنسل اٹھائی اور پیار سے پوچھا، \"عمر، کیا تم مجھے پہاڑوں کے اتنے اچھے عقاب بنانا سکھا سکتے ہو؟\" حیران اور خوش ہو کر ہنرمند عمر نے دانیال کو بادلوں اور وادیوں کی خوبصورت لکیریں سکھائیں! تفریح کے وقت دونوں دوستوں نے ہنستے ہوئے مونگ پھلی بانٹ کر کھائی، اور سب نے جانا کہ سچی دوستی مہنگے جوتوں سے نہیں بلکہ صاف دل اور محبت سے ہوتی ہے۔",
+          "moral": "سچی دوستی میں پیسے یا مہنگی چیزوں کی نہیں بلکہ اچھے دل اور انسانیت کی قدر ہوتی ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-219-RMU",
+          "dir": "ltr",
+          "title": "Ameeri Aur Ghareebi Se Balatar Dosti",
+          "story": "Nau saala Daniyal ek bade pakke ghar mein rehta tha aur uske paas tees rangeen markers wala chamakdar dhaati dabba tha, jabke uska khamosh hum-jamaat Umar paiwand lage saaf joote pehanta aur kapre ki thaili mein teen sada lakri ki pencilein rakhta tha. Jumerat ki dopehar tasweer banane wali class mein shararti Yasir aur Kamran ne Umar ki sada kapre wali thaili ki taraf ishara kar ke mehnge dabbon ka mazaaq udaya! Umar ko khamoshi se sar jhuka kar apni mez ki taraf dekhte hue paa kar meherban Daniyal fauran apni jagah se khada ho gaya! Daniyal apni chamakti nishast chhod kar tasweer wali copy uthaye seedha Umar ke paas ja kar uski lakri wali bench par baith gaya! Apna bada dabba ek taraf rakh kar Daniyal ne Umar jaisi sada pencil uthayi aur pyar se poocha, \"Umar, kya tum mujhe pahadon ke itne ache uqab banana sikha sakte ho?\" Hairan aur khush ho kar hunarmand Umar ne Daniyal ko badalon aur wadiyon ki khoobsurat lakeerein sikhayin! Tafreeh ke waqt dono doston ne hanste hue moong-phali baant kar khayi, aur sab ne jaana ke sachi dosti mehnge jooton se nahi balke saaf dil aur mohabbat se hoti hai.",
+          "moral": "Sachi dosti mein paise ya mehngi cheezon ki nahi balke ache dil aur insaniyat ki qadar hoti hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "friendship beyond wealth story",
+          "equality kindness kids tale",
+          "friendship app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "امیری غریبی سے بالاتر دوستی کہانی",
+          "انسانیت اور دوستی",
+          "ameeri aur ghareebi se balatar dosti kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-220",
+      "category_code": "C-038",
+      "story_number_in_category": 4,
+      "topic": "The Quiet Gift Without Showing Off",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-220-EN",
+          "dir": "ltr",
+          "title": "Sara's Secret Cubby Note",
+          "story": "Ten-year-old Sara noticed that her polite desk partner Hiba always stayed quietly inside the classroom during lunch break, reading library books instead of eating snacks. Worse yet, whenever loud classmate Nadia tried offering half a broken cookie in front of everyone, saying noisily, \"Here, poor Hiba, take my leftover food!\" proud Hiba blushed deeply and politely shook her head, feeling hurt inside! Watching carefully from the next desk, smart Sara realized that true kindness protects a friend's dignity and never embarrasses anyone in public! That evening, Sara asked Mother kindly to pack two extra warm cheese sandwiches and a neat, brand-new blue wool cardigan Aunt Fatima had knitted too small for Sara's older sister. Next morning before class began, while students lined up outside for assembly, Sara tiptoed quietly inside the empty room and placed the clean cardigan and warm lunchbox neatly onto Hiba's open desk shelf, tucked beside a cheerful handwritten note: \"For a wonderful drawing partner, enjoy!\" Returning moments later, surprised Hiba beamed warmly with quiet pride and zero embarrassment, sharing a happy thank-you smile with Sara across the sunny classroom row.",
+          "moral": "Silent, respectful kindness protects a friend's self-respect without showing off.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-220-UR",
+          "dir": "rtl",
+          "title": "خودداری کا خیال اور خاموش ہمدردی",
+          "story": "دس سالہ سارہ نے دیکھا کہ اس کی باادب ہم جماعت حبا کھانے کے وقفے میں ہمیشہ خاموشی سے کمرے کے اندر بیٹھ کر کتابیں پڑھتی رہتی۔ جب کبھی تیز بولنے والی نادیہ سب کے سامنے ٹوٹا ہوا بسکٹ بڑھاتے ہوئے اونچی آواز میں کہتی، \"یہ لو بیچاری حبا، میرا بچا ہوا کھانا کھا لو!\" تو خوددار حبا شرمندہ ہو کر نرمی سے سر ہلا دیتی اور دل ہی دل میں اداس ہو جاتی! برابر والی میز سے دیکھتے ہوئے ہوشیار سارہ نے جان لیا کہ سچی ہمدردی دوست کی عزت کا خیال رکھتی ہے اور کبھی سب کے سامنے شرمندہ نہیں کرتی! اس شام سارہ نے امی سے کہہ کر دو اضافی گرم سینڈوچ اور فاطمہ خالہ کا بنا ہوا نیا نیلا اونی سویٹر رکھوا لیا جو سارہ کی بڑی بہن کو تھوڑا چھوٹا ہو گیا تھا۔ اگلی صبح جب سب بچے دعا کے لیے باہر قطار میں کھڑے تھے، سارہ چپکے سے خالی کمرے میں آئی اور حبا کی کھلی میز پر صاف سویٹر اور گرم لنچ باکس ایک پیارے خط کے ساتھ رکھ دیا: \"بہترین ساتھی کے لیے — خوش رہیں!\" واپس آ کر حبا بغیر کسی شرمندگی کے خوشی اور وقار سے مسکرا دی۔",
+          "moral": "خاموشی سے کی گئی مدد دوست کی عزتِ نفس اور خودداری کو محفوظ رکھتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-220-RMU",
+          "dir": "ltr",
+          "title": "Khuddari Ka Khayal Aur Khamosh Hamdardi",
+          "story": "Das saala Sara ne dekha ke uski ba-adab hum-jamaat Hiba khane ke waqfe mein hamesha khamoshi se kamre ke andar baith kar kitabein parhti rehti. Jab kabhi tez bolne wali Nadia sab ke saamne toota hua biscuit badhate hue oonchi aawaz mein kehti, \"Yeh lo bechari Hiba, mera bacha hua khana kha lo!\" toh khud-daar Hiba sharminda ho kar narmi se sar hila deti aur dil hi dil mein udaas ho jaati! Barabar wali mez se dekhte hue hoshyar Sara ne jaan liya ke sachi hamdardi dost ki izzat ka khayal rakhti hai aur kabhi sab ke saamne sharminda nahi karti! Us shaam Sara ne Ammi se keh kar do izafi garam sandwich aur Fatima Khala ka bana hua naya neela ooni sweater rakhwa liya jo Sara ki badi behan ko thoda chota ho gaya tha. Agli subah jab sab bache dua ke liye bahar qatar mein khade the, Sara chupke se khali kamre mein aayi aur Hiba ki khuli mez par saaf sweater aur garam lunchbox ek pyare khat ke sath rakh diya: \"Behtareen sathi ke liye, khush rahein!\" Wapas aa kar Hiba baghair kisi sharmindagi ke khushi aur waqar se muskura di.",
+          "moral": "Khamoshi se ki gayi madad dost ki izzat-e-nafs aur khuddari ko mehfooz rakhti hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "quiet gift respecting self esteem story",
+          "silent empathy kids tale",
+          "kindness app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خودداری اور خاموش ہمدردی کہانی",
+          "دوست کی عزت کا خیال",
+          "khuddari aur khamosh hamdardi kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-221",
+      "category_code": "C-038",
+      "story_number_in_category": 5,
+      "topic": "Victory of Forgiveness Over Pride",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-221-EN",
+          "dir": "ltr",
+          "title": "Forgiveness at the Cycle Rack",
+          "story": "Nine-year-old best friends Bilal and Hamza had not spoken a single word for two whole weeks! Their silly argument started when Hamza accidentally stepped on Bilal's painted clay tower during craft class and felt too stubbornly proud to apologize immediately. Every afternoon since then, both boys walked separately on opposite sides of the school path, each secretly missing their best buddy yet waiting proudly for the other to speak first! On windy Wednesday afternoon, dark rain clouds rolled quickly across the sky while students hurried home. Near the bicycle stand, Bilal noticed Hamza struggling awkwardly because his heavy backpack strap had jammed tightly inside his rear bicycle spokes! Watching for one short second, Bilal's stubborn pride whispered, \"Walk away until Hamza says sorry first!\" Shaking his head firmly to silence that proud whisper, generous Bilal hurried straight over, knelt carefully beside the muddy wheel, and gently loosened the tangled strap free before rain poured down! Deeply touched and ashamed of his own stubbornness, Hamza immediately smiled softly, \"I am truly sorry about breaking your clay tower, Bilal!\" Laughing warmly together, both forgiven friends walked cheerfully side by side home.",
+          "moral": "Forgiveness and helping first always defeat stubborn pride and heal friendships.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-221-UR",
+          "dir": "rtl",
+          "title": "انا پر معافی اور دوستی کی جیت",
+          "story": "نو سالہ بہترین دوست بلال اور حمزہ نے پورے دو ہفتوں سے آپس میں ایک لفظ بھی نہیں بولا تھا! یہ فضول ناراضی اس وقت شروع ہوئی جب حمزہ کا پاؤں غلطی سے بلال کے مٹی والے مینار پر پڑ گیا اور انا کی وجہ سے اس نے فوراً معافی نہیں مانگی۔ تب سے ہر دوپہر دونوں دوست اسکول کے راستے میں الگ الگ کناروں پر چلتے، دل میں ایک دوسرے کو یاد کرتے مگر غرور میں انتظار کرتے کہ پہلے دوسرا بولے! بدھ کی تیز ہوا والی دوپہر آسمان پر بارش کے کالے بادل چھا گئے۔ سائیکل اسٹینڈ کے پاس بلال نے دیکھا کہ حمزہ پریشانی میں الجھا کھڑا ہے کیونکہ اس کے بھاری بستے کی پٹی پچھلے پہیے میں بری طرح پھنس گئی تھی! ایک لمحے کے لیے بلال کی انا نے سرگوشی کی، \"چلے جاؤ جب تک حمزہ معافی نہ مانگے!\" انا کی آواز کو جھٹک کر مہربان بلال فوراً دوڑ کر آیا، پہیے کے پاس جھکا اور بارش شروع ہونے سے پہلے بستے کی پٹی آرام سے نکال دی! حمزہ کا دل پگھل گیا اور اس نے فوراً کہا، \"بلال، مجھے تمہارا مینار توڑنے کا بہت افسوس ہے!\" دونوں دوست ہنس کر گلے ملے اور خوشی سے گھر لوٹ گئے۔",
+          "moral": "غرور اور انا پر معافی اور پہل کو ترجیح دینے سے ٹوٹی دوستی دوبارہ جڑ جاتی ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-221-RMU",
+          "dir": "ltr",
+          "title": "Ana Par Maafi Aur Dosti Ki Jeet",
+          "story": "Nau saala behtareen dost Bilal aur Hamza ne poore do hafton se aapas mein ek lafz bhi nahi bola tha! Yeh fazool narazi us waqt shuru hui jab Hamza ka paon ghalti se Bilal ke mitti wale meenar par pad gaya aur ana ki wajah se usne fauran maafi nahi maangi. Tab se har dopehar dono dost school ke raste mein alag alag kinaron par chalte, dil mein ek doosre ko yaad karte magar ghuroor mein intezar karte ke pehle doosra bole! Budh ki tez hawa wali dopehar aasman par barish ke kaale badal chha gaye. Cycle stand ke paas Bilal ne dekha ke Hamza pareshani mein uljha khada hai kyunki uske bhaari baste ki patti pichle pahiye mein buri tarah phans gayi thi! Ek lamhe ke liye Bilal ki ana ne sargoshi ki, \"Chale jao jab tak Hamza maafi na maange!\" Ana ki aawaz ko jhatak kar meherban Bilal fauran daud kar aaya, pahiye ke paas jhuka aur barish shuru hone se pehle baste ki patti aaram se nikaal di! Hamza ka dil pighal gaya aur usne fauran kaha, \"Bilal, mujhe tumhara meenar todne ka bohot afsos hai!\" Dono dost hans kar gale mile aur khushi se ghar laut gaye.",
+          "moral": "Ghuroor aur ana par maafi aur pehal ko tarjeeh dene se tooti dosti dobara jud jaati hai.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "forgiveness over pride story",
+          "true friendship kids tale",
+          "empathy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "انا پر معافی اور دوستی کی جیت کہانی",
+          "معافی اور درگزر",
+          "ana par maafi aur dosti ki jeet kahani",
+          "bachon ki friendship stories"
+        ]
+      }
+    }
+  ]
+}

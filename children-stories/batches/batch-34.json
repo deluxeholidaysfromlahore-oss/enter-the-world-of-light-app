@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-34",
+  "category_code": "C-030",
+  "story_codes": [
+    "CS-166",
+    "CS-167",
+    "CS-168",
+    "CS-169",
+    "CS-170"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-166",
+      "category_code": "C-030",
+      "story_number_in_category": 3,
+      "topic": "The Secret Door of the Ocean",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-166-EN",
+          "dir": "ltr",
+          "title": "Sami's Starfish Brass Door",
+          "story": "In calm Emerald Bay lived curious young sea turtle Sami and his cheerful bluefish friend Kiki. Every afternoon after school, they collected smooth colorful pebbles near the sunken garden rocks. One sunny Friday, while chasing a drifting yellow sponge, Sami bumped softly against a tall mossy stone wall hidden behind thick waving kelp! Pushing the soft green leaves aside gently, both friends gasped in wonder! Carved neatly into the dark stone sat a round brass door shaped just like a smiling sea star! \"Where could this secret door lead?\" Kiki whispered excitedly. Instead of forcing the rusty latch carelessly, smart Sami noticed three small hollow round holes carved right above the door handle, plus three colorful river pebbles, red, blue, and yellow, resting inside a sandy shell dish beside them! Remembering the bright rainbow stone chart they learned in Ocean Science Class, Kiki smiled brightly! Together, they placed the red, yellow, and blue pebbles neatly into the three holes in order. Click! Gently, the brass door swung wide open, revealing a peaceful crystal bubble cave glowing with sparkling golden sea-flowers! Laughing happily, Sami and Kiki sketched the pretty hidden garden to share with their whole class.",
+          "moral": "Curiosity and applying what you learn unlock amazing discoveries.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-166-UR",
+          "dir": "rtl",
+          "title": "سمندر کا خفیہ دروازہ",
+          "story": "پُرسکون سمندری خلیج میں متجسس ننھا سمندری کچھوا سمیع اور اس کی خوش مزاج نیلی مچھلی دوست کیکی رہتے تھے۔ ہر دوپہر پڑھائی کے بعد وہ ڈوبی ہوئی چٹانوں کے پاس رنگین پتھر جمع کرتے تھے۔ ایک جمعہ کو تیرتے ہوئے پیلے اسفنج کے پیچھے جاتے ہوئے سمیع گھنے سمندری پودوں کے پیچھے چھپی کائی والی پتھر کی دیوار سے ٹکرا گیا! نرم ہرے پتے ہٹانے پر دونوں حیرت سے دنگ رہ گئے! دیوار میں مسکراتے ستارے جیسا پیتل کا گول دروازہ بنا ہوا تھا! کیکی نے شوق سے پوچھا، \"یہ خفیہ دروازہ کہاں جاتا ہوگا؟\" زنگ لگے کنڈے کو زبردستی کھولنے کے بجائے ہوشیار سمیع نے دستے کے اوپر بنے تین چھوٹے گول سوراخ دیکھے، اور پاس ہی سیپی میں لال، نیلا اور پیلا پتھر رکھا دیکھا! سمندری سائنس میں پڑھے ہوئے رنگوں کے نقشے کو یاد کر کے کیکی مسکرا دی! دونوں نے مل کر لال، پیلا اور نیلا پتھر ترتیب سے سوراخوں میں رکھا۔ کلک! دروازہ آہستہ سے کھل گیا، اور اندر چمکتے سنہری سمندری پھولوں سے سجا پُرسکون باغ نکل آیا! دونوں نے خوشی سے تصویر بنا کر پوری کلاس کو دکھائی۔",
+          "moral": "تجسس اور سیکھے ہوئے علم کو استعمال کرنے سے نئی اور شاندار چیزیں دریافت ہوتی ہیں۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-166-RMU",
+          "dir": "ltr",
+          "title": "Samandar Ka Khufiya Darwaza",
+          "story": "Pur-sukoon samandari khaleej mein mutajassis nanha samandari kachhua Sami aur uski khush-mizaj neeli machli dost Kiki rehte the. Har dopehar parhai ke baad woh doobi hui chattanon ke paas rangeen pathar jama karte the. Ek Jummah ko tairte hue peele isfanj ke peeche jaate hue Sami ghane samandari paudon ke peeche chhupi kai wali pathar ki deewar se takra gaya! Narm hare patte hatane par dono hairat se dang reh gaye! Deewar mein muskurate sitare jaisa peetal ka gol darwaza bana hua tha! Kiki ne shauq se poocha, \"Yeh khufiya darwaza kahan jata hoga?\" Zang lage kunde ko zabardasti kholne ke bajaye hoshyar Sami ne daste ke upar bane teen chote gol surakh dekhe, aur paas hi seepi mein laal, neela aur peela pathar rakha dekha! Samandari science mein parhe hue rangon ke naqshe ko yaad kar ke Kiki muskura di! Dono ne mil kar laal, peela aur neela pathar tarteeb se surakhon mein rakha. Click! Darwaza aahista se khul gaya, aur andar chamakte sunehri samandari phoolon se saja pur-sukoon bagh nikal aaya! Dono ne khushi se tasweer bana kar poori class ko dikhayi.",
+          "moral": "Tajassus aur seekhe hue ilm ko istemal karne se nayi aur shandar cheezein daryaft hoti hain.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret door of ocean story",
+          "underwater discovery kids tale",
+          "ocean kingdom app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سمندر کا خفیہ دروازہ کہانی",
+          "تجسس اور دریافت کی کہانی",
+          "samandar ka khufiya darwaza kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-167",
+      "category_code": "C-030",
+      "story_number_in_category": 4,
+      "topic": "The Mermaid and the Crystal Crown",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-167-EN",
+          "dir": "ltr",
+          "title": "Nila's Truthful Crystal Point",
+          "story": "In Coral Palace Hall, kind young mermaid Nila helped polish the sparkling Crystal Crown before every Spring Sea Festival. Made from seven clear sea-quartz points, the royal crown rested proudly upon a soft velvet shell cushion. One windy Thursday morning, while Nila opened the tall palace arch windows to let fresh ocean currents sweep through, her careless cousin Rima bumped the velvet cushion trying to catch a shiny floating bubble! Clink! One bright crystal point snapped cleanly off the royal crown and rolled swiftly under a heavy stone pillar! Panicking, Rima whispered hurriedly, \"Quick, Nila! Glue a plain white sea pebble in its place before Queen Sadaf arrives! Nobody will notice!\" Looking at the broken crystal piece, honest Nila shook her head firmly. \"No, Rima! A fake stone might fool people for one hour, yet honesty keeps trust forever!\" Swimming bravely into Queen Sadaf's sunny study room together, Nila explained the accident truthfully while Rima apologized politely. Smiling warmly at their honesty, Queen Sadaf called the royal shell-carver, who mended the crystal point cleanly before noon, praising both girls' truthful hearts. During the joyful festival, the Crystal Crown shone brighter than ever before.",
+          "moral": "Speaking the truth honestly keeps trust strong and solves accidents kindly.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-167-UR",
+          "dir": "rtl",
+          "title": "جل پری اور شیشے کا تاج",
+          "story": "مونگوں کے محل میں پیاری ننھی جل پری نیلا ہر سال بہار کے سمندری میلے سے پہلے چمکتا ہوا شیشے کا تاج صاف کرنے میں مدد کرتی تھی۔ سات صاف سمندری پتھروں سے بنا شاہی تاج سیپی کے نرم مخملی تکیے پر رکھا رہتا۔ جمعرات کی صبح جب نیلا تازہ پانی اندر آنے کے لیے اونچی کھڑکیاں کھول رہی تھی، تو اس کی بے دھیان چچازاد ریما بلبلہ پکڑتے ہوئے مخملی تکیے سے ٹکرا گئی! ٹن! تاج کا ایک چمکتا شیشے والا کونہ ٹوٹ کر بھاری ستون کے نیچے جا گرا! گھبرا کر ریما بولی، \"جلدی کرو نیلا! ملکہ صدف کے آنے سے پہلے یہاں کوئی سادہ سفید کنکر چپکا دو، کسی کو پتا نہیں چلے گا!\" ایماندار نیلا نے سر ہلا کر صاف کہا، \"نہیں ریما! نقلی پتھر ایک گھنٹے کے لیے دھوکا دے سکتا ہے، مگر سچائی ہمیشہ بھروسہ قائم رکھتی ہے!\" دونوں مل کر ملکہ صدف کے کمرے میں گئیں اور سچ بتا کر معافی مانگی۔ ملکہ صدف نے خوش ہو کر شاہی کاریگر سے دوپہر سے پہلے تاج جڑوا دیا اور دونوں کی سچائی کی خوب تعریف کی، اور تہوار میں تاج پہلے سے بھی زیادہ چمکا۔",
+          "moral": "سچائی اور اچھائی سے کام لینا ہمیشہ بھروسہ قائم رکھتا ہے اور ہر غلطی سنبھال لیتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-167-RMU",
+          "dir": "ltr",
+          "title": "Jal Pari Aur Sheeshe Ka Taaj",
+          "story": "Moongon ke mahal mein pyari nanhi jal-pari Nila har saal bahar ke samandari mele se pehle chamakta hua sheeshe ka taaj saaf karne mein madad karti thi. Saat saaf samandari patharon se bana shahi taaj seepi ke narm makhmali takiye par rakha rehta. Jumerat ki subah jab Nila taza paani andar aane ke liye oonchi khidkiyan khol rahi thi, toh uski be-dhyan chachazad Rima bulbula pakadte hue makhmali takiye se takra gayi! Tan! Taaj ka ek chamakta sheeshe wala kona toot kar bhaari satoon ke neeche ja gira! Ghabra kar Rima boli, \"Jaldi karo Nila! Malka Sadaf ke aane se pehle yahan koi sada safed kankar chipka do, kisi ko pata nahi chale ga!\" Imaandar Nila ne sar hila kar saaf kaha, \"Nahi Rima! Naqli pathar ek ghante ke liye dhoka de sakta hai, magar sachai hamesha bharosa qayam rakhti hai!\" Dono mil kar Malka Sadaf ke kamre mein gayin aur sach bata kar maafi maangi. Malka Sadaf ne khush ho kar shahi karigar se dopehar se pehle taaj judwa diya aur dono ki sachai ki khoob tareef ki, aur tehwar mein taaj pehle se bhi zyada chamka.",
+          "moral": "Sachai aur achai se kaam lena hamesha bharosa qayam rakhta hai aur har ghalti sambhal leta hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mermaid crystal crown story",
+          "honesty mermaid kids tale",
+          "underwater fairy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جل پری اور شیشے کا تاج کہانی",
+          "سچائی اور اچھائی کی کہانی",
+          "jal pari aur sheeshe ka taaj kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-168",
+      "category_code": "C-030",
+      "story_number_in_category": 5,
+      "topic": "The Underwater School of Fish",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-168-EN",
+          "dir": "ltr",
+          "title": "Bubble Fin School's Shell Map",
+          "story": "Inside a sunny blue reef stood Bubble Fin School, where wise teacher Miss Pearl taught little fish how to count shiny pebbles, read wave signs, and swim safely in neat circles! However, speedy yellow fish Zuzu always swam ahead alone without waiting for quiet classmates like shy pink fish Mini! One Tuesday morning, Miss Pearl announced a fun group activity: building a tall glowing sea-garden map using smooth flat shells! \"Remember,\" Miss Pearl smiled gently, \"every classmate helps spot different treasures!\" Racing off swiftly by himself, impatient Zuzu picked up three plain gray shells, yet missed the shiny blue shells hidden inside tight rock cracks! Meanwhile, tiny Mini swam smoothly into the narrow crack and gently carried out five bright blue shells, while slow pufferfish Bobo rolled over a heavy round clam shell for the map's center! Seeing his friends build an amazing map together, Zuzu realized swimming together is far better than rushing alone. Swimming cheerfully back to the group, Zuzu helped place every colorful shell neatly in place! Miss Pearl clapped happily, praising the friendly teamwork of the whole school. Everyone swam home smiling side by side.",
+          "moral": "Learning and working together with friends helps everyone shine.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-168-UR",
+          "dir": "rtl",
+          "title": "مچھلیوں کا سمندری اسکول",
+          "story": "نیلے مونگوں کے بیچ مچھلیوں کا ایک خوبصورت اسکول تھا، جہاں استانی موتی ننھی مچھلیوں کو کنکر گننا، لہروں کے نشان پڑھنا اور مل کر تیرنا سکھاتی تھیں! مگر تیز پیلی مچھلی زوزو ہمیشہ اپنے شرمیلے ساتھیوں جیسے ننھی گلابی مچھلی منی کا انتظار کیے بغیر اکیلے آگے نکل جاتا! منگل کی صبح استانی موتی نے ایک مزے دار کام بتایا: چپٹی سیپیوں سے سمندری باغ کا خوبصورت نقشہ بنانا! انہوں نے مسکرا کر کہا، \"یاد رکھو، ہر دوست الگ اور خاص چیز ڈھونڈنے میں مدد کرتا ہے!\" تیزی سے اکیلے دوڑ کر بے صبر زوزو نے صرف تین عام سرمئی سیپیاں اٹھائیں، مگر تنگ چٹانوں میں چھپی چمکدار نیلی سیپیاں نہ دیکھ سکا! ادھر ننھی منی آسانی سے تنگ دراڑ میں گئی اور پانچ نیلی سیپیاں لے آئی، جبکہ موٹے بوبو نے بیچ کے لیے بڑی گول سیپی لڑھکا کر لایا! دوستوں کو مل کر شاندار نقشہ بناتے دیکھ کر زوزو کو احساس ہوا کہ اکیلے بھاگنے سے مل جل کر سیکھنا بہتر ہے۔ زوزو واپس گروپ میں آیا اور سب نے مل کر نقشہ مکمل کر کے خوشی سے تالیاں بجائیں۔ شام کو سب دوست مسکراتے ہوئے ایک ساتھ گھر لوٹے۔",
+          "moral": "دوستی کے ساتھ مل جل کر سیکھنے اور کام کرنے سے سب کی صلاحیت نکھرتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-168-RMU",
+          "dir": "ltr",
+          "title": "Machliyon Ka Samandari School",
+          "story": "Neele moongon ke beech machliyon ka ek khoobsurat school tha, jahan Ustani Moti nanhi machliyon ko kankar ginna, lehron ke nishan parhna aur mil kar tairna sikhati thin! Magar tez peeli machli Zuzu hamesha apne sharmeele sathiyon jaise nanhi gulabi machli Mini ka intezar kiye baghair akele aage nikal jata! Mangal ki subah Ustani Moti ne ek mazedaar kaam bataya: chapti seepiyon se samandari bagh ka khoobsurat naqsha banana! Unhon ne muskura kar kaha, \"Yaad rakho, har dost alag aur khaas cheez dhoondne mein madad karta hai!\" Tezi se akele daud kar be-sabar Zuzu ne sirf teen aam surmai seepiyan uthayin, magar tang chattanon mein chhupi chamakdar neeli seepiyan na dekh saka! Idhar nanhi Mini aasani se tang daraar mein gayi aur paanch neeli seepiyan le aayi, jabke mote Bobo ne beech ke liye badi gol seepi ludhka kar laaya! Doston ko mil kar shandar naqsha banate dekh kar Zuzu ko ehsaas hua ke akele bhaagne se mil jul kar seekhna behtar hai. Zuzu wapas toli mein aaya aur sab ne mil kar naqsha mukammal kar ke khushi se taliyan bajayin. Shaam ko sab dost muskurate hue ek sath ghar laute.",
+          "moral": "Dosti ke sath mil jul kar seekhne aur kaam karne se sab ki salahiyat nikharti hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "underwater school of fish story",
+          "friendship teamwork kids tale",
+          "ocean school app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مچھلیوں کا سمندری اسکول کہانی",
+          "مل جل کر سیکھنے کی کہانی",
+          "machliyon ki samandari school kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-169",
+      "category_code": "C-030",
+      "story_number_in_category": 6,
+      "topic": "The Battle of the Bubble Kingdom",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-169-EN",
+          "dir": "ltr",
+          "title": "The Rainbow Bubble Peace Parade",
+          "story": "At the sunny edge of Bubble Reef stood two playful ocean towns: Silver-Bubble Bay, home to cheerful spotted crabs, and Pearl-Bubble Cove, home to bouncy blue sea-otters! Normally, both towns traded sweet seaweed tarts peacefully until one windy week when a silly argument broke out over who owned the giant glowing Bubble Fountain sitting right between their gates! Angry crab guards blew huge noisy soap-foam walls across the water, while grumpy otter guards splashed muddy sand bubbles right back! Every baby fish hid nervously from the noisy mess. Watching the messy fight turn clear ocean water cloudy, brave ten-year-old sea-otter Hira and polite crab boy Bilal refused to join the battle. Swimming calmly right to the middle fountain with a white shell flag, Hira called softly, \"Wait! Fighting spoils clean water for every baby fish!\" Stepping forward gently beside her, Bilal smiled warmly and asked both sides one smart question: \"Can we share turns cleaning and blowing rainbow festival bubbles together instead?\" Pausing quietly, both leaders looked at the clean sparkling fountain and nodded ashamedly. Soon, crabs and otters cleared away the muddy foam together, hosting a peaceful Rainbow Bubble Parade side by side.",
+          "moral": "Choosing peace and sharing stops silly fights before anyone gets hurt.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-169-UR",
+          "dir": "rtl",
+          "title": "بلبلوں کی سلطنت کا مقابلہ",
+          "story": "بلبلوں والی سلطنت کے کنارے دو پیارے سمندری قصبے آباد تھے: ایک طرف خوش مزاج دھبوں والے کیکڑے رہتے اور دوسری طرف نیلی سمندری بلیاں! عام طور پر دونوں قصبے امن سے میٹھی سمندری مٹھائیاں بانٹتے، مگر ایک ہفتے دونوں کے درمیان رکھے چمکتے بلبلوں کے بڑے فوارے پر فضول جھگڑا شروع ہو گیا! غصے میں کیکڑوں نے پانی میں اونچے جھاگ کی دیواریں بنائیں، جبکہ سمندری بلیوں نے گدلی ریت کے بلبلے اچھالے! اور چھوٹی مچھلیاں ڈر کر چھپ گئیں۔ لڑائی سے صاف سمندری پانی گدلا ہوتا دیکھ کر دس سالہ حرا اور شریف کیکڑے بلال نے لڑائی میں شامل ہونے سے انکار کر دیا۔ سفید سیپی کا جھنڈا لے کر دونوں فوارے کے پاس گئے اور حرا نے نرمی سے کہا، \"رکو! لڑائی سے تمام ننھی مچھلیوں کا صاف پانی خراب ہو رہا ہے!\" بلال نے مسکرا کر پوچھا، \"کیا ہم لڑنے کے بجائے باری باری فوارہ صاف کر کے مل کر رنگین بلبلے اڑا سکتے ہیں؟\" دونوں طرف کے بڑوں نے شرمندہ ہو کر سر ہلایا، گندگی صاف کی اور مل کر امن و دوستی کا جشن منایا۔ دونوں قصبے پھر سے پیارے دوست بن گئے۔",
+          "moral": "لڑائی جھگڑے کے بجائے صلح، امن اور مل جل کر بانٹنے سے سب کی بھلائی ہوتی ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-169-RMU",
+          "dir": "ltr",
+          "title": "Bulbulon Ki Saltanat Ka Muqabla",
+          "story": "Bulbulon wali saltanat ke kinare do pyare samandari qasbe aabad the: ek taraf khush-mizaj dhabbon wale kekre rehte aur doosri taraf neeli samandari billiyan! Aam taur par dono qasbe aman se meethi samandari mithaiyan baant'te, magar ek hafte dono ke darmiyan rakhe chamakte bulbulon ke bade faware par fazool jhagda shuru ho gaya! Ghusse mein kekron ne paani mein oonche jhaag ki deewarein banayin, jabke samandari billiyon ne gadli rait ke bulbule uchhale! Choti machliyan dar kar chhup gayin! Ladaai se saaf samandari paani gadla hota dekh kar das saala Hira aur shareef kekre Bilal ne ladaai mein shamil hone se inkaar kar diya. Safed seepi ka jhanda le kar dono faware ke paas gaye aur Hira ne narmi se kaha, \"Ruko! Ladaai se tamaam nanhi machliyon ka saaf paani kharab ho raha hai!\" Bilal ne muskura kar poocha, \"Kya hum ladne ke bajaye baari baari fawara saaf kar ke mil kar rangeen bulbule uda sakte hain?\" Dono taraf ke badon ne sharminda ho kar sar hilaya, gandagi saaf ki aur mil kar aman aur dosti ka jashan manaya. Dono qasbe phir se pyare dost ban gaye.",
+          "moral": "Ladaai jhagde ke bajaye sulah, aman aur mil jul kar baantne se sab ki bhalai hoti hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "battle of bubble kingdom story",
+          "peace over fighting kids tale",
+          "ocean stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بلبلوں کی سلطنت کا مقابلہ کہانی",
+          "صلح اور امن کی کہانی",
+          "bulbulon ki saltanat ka muqabla kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-170",
+      "category_code": "C-030",
+      "story_number_in_category": 7,
+      "topic": "The Golden City Lost in the Ocean",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-170-EN",
+          "dir": "ltr",
+          "title": "Tariq and Zara's Sunburst Slate",
+          "story": "Grandpa Sailor often told nine-year-old Tariq and his best friend Zara about Sunburst, a friendly ancient seaside town made of shiny yellow limestone that had sunk gently beneath calm waves centuries ago. Looking through an old family compass box one bright Saturday, Tariq spotted a neat stone map showing three tall underwater arches! Diving safely in shallow crystal water wearing clear sea masks beside Uncle Karim's boat, Tariq, Zara, and their playful sea-turtle friend Tutu swam smoothly along the sandy floor. Suddenly, dark swirling kelp tangled across a steep stone gap, blocking the way forward! Feeling nervous in the dim green shadows, Zara almost turned back toward the boat. Encouraging her calmly, brave Tariq held her hand steadily while clever Tutu guided them gently past the swaying kelp leaves using bright glowing fish lights! Beyond the rocky arch, both kids gasped in pure amazement! Standing cleanly on golden sand shone Sunburst, with rows of smooth yellow stone houses, shell windows, and peaceful sea plants swaying silently like a golden dream! Sketching the wonderful lost city onto waterproof slates together, Tariq and Zara swam happily back to share their discovery.",
+          "moral": "Courage and caring teamwork lead explorers to extraordinary discoveries.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-170-UR",
+          "dir": "rtl",
+          "title": "سمندر میں گمشدہ سنہری شہر",
+          "story": "ملاح دادا جان اکثر نو سالہ طارق اور اس کی بہترین دوست زارا کو سنہری شہر کی کہانی سناتے تھے، وہ پیلا پتھر والا قدیم قصبہ جو صدیوں پہلے پرسکون لہروں کے نیچے ڈوب گیا تھا۔ ہفتے کی صبح پرانے قطب نما کے ڈبے میں طارق کو پتھر پر بنا تین سمندری محرابوں والا نقشہ ملا! کریم چچا کی کشتی کے پاس محفوظ کم گہرے صاف پانی میں اتر کر طارق، زارا اور ان کا دوست سمندری کچھوا ٹوٹو ریتیلے فرش پر تیرنے لگے۔ اچانک گہرے سمندری پودوں نے آگے کی چٹان کا راستہ روک لیا! ہلکے اندھیرے میں گھبرا کر زارا کشتی کی طرف واپس مڑنے لگی۔ مگر بہادر طارق نے پیار سے زارا کا ہاتھ تھام کر حوصلہ بڑھایا، جبکہ ہوشیار ٹوٹو نے چمکتی مچھلیوں کی روشنی سے پودوں کے پار محفوظ راستہ دکھایا! چٹانی دروازہ پار کرتے ہی دونوں حیرت سے چونک اٹھے! سنہری ریت پر پیلے پتھر کے صاف ستھرے گھر اور سیپیوں والی کھڑکیاں کسی خواب کی طرح چمک رہی تھیں! دونوں نے مل کر پانی سے محفوظ تختی پر تصویر بنائی اور خوشی سے اوپر لوٹ آئے اور یہ دریافت سب کو سنائی۔",
+          "moral": "ہمت اور دوستوں کے ساتھ مل کر کام کرنے سے شاندار اور یادگار دریافتیں ہوتی ہیں۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-170-RMU",
+          "dir": "ltr",
+          "title": "Samandar Mein Gumshuda Sunehri Shehar",
+          "story": "Mallah Dada Jaan aksar nau saala Tariq aur uski behtareen dost Zara ko sunehri shehar ki kahani sunate the, woh peela pathar wala qadeem qasba jo sadiyon pehle pur-sukoon lehron ke neeche doob gaya tha. Hafte ki subah purane qutub numa ke dabbe mein Tariq ko pathar par bana teen samandari mehrabon wala naqsha mila! Kareem Chacha ki kashti ke paas mehfooz kam gehre saaf paani mein utar kar Tariq, Zara aur unka dost samandari kachhua Tutu raiteele farsh par tairne lage. Achanak gehre samandari paudon ne aage ki chattan ka rasta rok liya! Halke andhere mein ghabra kar Zara kashti ki taraf wapas mudne lagi. Magar bahadur Tariq ne pyar se Zara ka haath thaam kar hausla badhaya, jabke hoshyar Tutu ne chamakti machliyon ki roshni se paudon ke paar mehfooz rasta dikhaya! Chattani darwaza paar karte hi dono hairat se chaunk uthe! Sunehri rait par peele pathar ke saaf suthre ghar aur seepiyon wali khidkiyan kisi khwab ki tarah chamak rahi thin! Dono ne mil kar paani se mehfooz takhti par tasweer banayi aur khushi se upar laut aaye, aur yeh daryaft sab ko sunayi.",
+          "moral": "Himmat aur doston ke sath mil kar kaam karne se shandar aur yaadgar daryaftein hoti hain.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "golden city lost in ocean story",
+          "underwater adventure kids tale",
+          "ocean kingdom app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سمندر میں گمشدہ سنہری شہر کہانی",
+          "ہمت اور ٹیم ورک",
+          "samandar mein gumshuda sunehri shehar kahani",
+          "bachon ki sea stories"
+        ]
+      }
+    }
+  ]
+}

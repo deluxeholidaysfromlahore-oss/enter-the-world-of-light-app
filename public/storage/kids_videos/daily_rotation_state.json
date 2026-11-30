@@ -1,115 +1,53 @@
 {
-  "currentCycle": 8,
-  "cycleTitle": "Day 8: H (Horse) • چ (چاند) • Number 8 • Moon & Stars",
-  "categoryTheme": "Day 8: Letter H, Harf Chay & Galloping Phonics",
+  "currentCycle": 20,
+  "cycleTitle": "Day 20: T (Tiger) • ع (عینک) • Number 10 • Reading Smart",
+  "categoryTheme": "Day 20: Letter T, Harf Ain & Brave Predators",
   "activeSpotlightSlugs": [
-    "short_h_horse",
-    "short_urdu_chay",
-    "short_num_8_butterflies",
-    "short_animal_lion"
+    "short_t_tiger",
+    "short_urdu_ain",
+    "short_num_10_toes",
+    "short_color_red"
   ],
   "activeItems": [
     {
-      "contentId": "KID-SHORT-ENG-H",
-      "category": "Alphabet",
-      "topic": "H for Horse (3D Phonics Short)",
-      "topicSlug": "short_h_horse",
-      "targetAge": "2-7 years",
-      "language": "en",
-      "durationSeconds": 8,
-      "script": {
-        "hook": "H is for Horse! Clip clop clip clop!",
-        "body": "Adorable 3D Pixar baby mascot explores H for Horse (3D Phonics Short)",
-        "phonics": "H for Horse (3D Phonics Short)",
-        "outro": "Galloping across the meadow! H... Horse! 🐴"
-      },
-      "voiceText": "H is for Horse! Clip clop clip clop! A strong friendly horse galloping across the sunny meadow! H... Horse! Great!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Intro to H for Horse (3D Phonics Short)",
-          "visualType": "3d_pixar_intro",
-          "duration": 3.8,
-          "subtitles": "H is for Horse! Clip clop clip clop!",
-          "displayWord": "H for Horse (3D Phonics Short)",
-          "displayUrdu": "ایچ - گھوڑا"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Displaying H for Horse (3D Phonics Short) Board",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 4.2,
-          "subtitles": "Galloping across the meadow! H... Horse! 🐴",
-          "displayWord": "H for Horse (3D Phonics Short)",
-          "displayUrdu": "ایچ - گھوڑا"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_h_horse.mp4",
-      "audioUrl": "/storage/kids_videos/short_h_horse.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_h_horse_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-11-11T00:46:00.000Z"
-      },
-      "creationDate": "2026-11-11T00:46:00.000Z",
-      "completedAt": "2026-11-11T00:46:00.000Z",
-      "youtubeSeoTitle": "H for Horse (3D Phonics Short) | 3D Pixar Kids Phonics & Learning #Shorts",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: H for Horse (3D Phonics Short)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
-      "topicId": "KID-SHORT-ENG-H",
-      "videoSrc": "/storage/kids_videos/short_h_horse.mp4",
-      "audioSrc": "/storage/kids_videos/short_h_horse.mp3",
-      "narrationSrc": "/storage/kids_videos/short_h_horse.mp3",
-      "title": "H for Horse (3D Phonics Short)",
-      "contentType": "Alphabet",
-      "verificationStatus": "verified",
-      "shortUrdu": "ایچ - گھوڑا",
-      "urduTitle": "ایچ - گھوڑا (Horse)",
-      "urduMeaning": "گھوڑا (Horse)"
-    },
-    {
-      "contentId": "KID-SHORT-ANIMAL-1",
-      "category": "Animals",
-      "topic": "Lion (Sher - ببر شیر)",
-      "topicSlug": "short_animal_lion",
+      "contentId": "KID-SHORT-COLOR-1",
+      "category": "Colors",
+      "topic": "Red Color (Laal Rang - لال رنگ)",
+      "topicSlug": "short_color_red",
       "targetAge": "2-7 years",
       "language": "en",
       "durationSeconds": 5.5,
       "script": {
-        "hook": "Hmm... L for Lion! Sher!",
-        "body": "Baby in safari khaki shirt surrounded by plush jungle leaves thinks of cute lion cub, then proudly shows Lion drawing!",
-        "phonics": "L is for Lion",
-        "outro": "Lion is the King of the Jungle! Roar!"
+        "hook": "Hmm... Red Color! Laal rang!",
+        "body": "Baby in crimson shirt by wooden easel thinks of red heart and red apple, then holds up bright Red color drawing!",
+        "phonics": "Red Color",
+        "outro": "Red is for Apple, Rose and Love! So bright!"
       },
-      "voiceText": "Hmm... L for Lion! Sher! Lion is the King of the Jungle! Roar!",
+      "voiceText": "Hmm... Red Color! Laal rang! Red is for Apple, Rose and Love! So bright!",
       "scenes": [
         {
           "sceneNumber": 1,
-          "title": "Safari Room: Lion Cub Thought Bubble",
+          "title": "Art Studio: Red Color Thought Bubble",
           "visualType": "3d_pixar_thought_bubble",
           "duration": 2.7,
-          "subtitles": "Hmm... L for Lion! Sher!",
-          "displayWord": "LION",
-          "displayUrdu": "ببر شیر (Lion)"
+          "subtitles": "Hmm... Red Color! Laal rang!",
+          "displayWord": "RED",
+          "displayUrdu": "لال رنگ (Red)"
         },
         {
           "sceneNumber": 2,
-          "title": "Displaying Lion Drawing",
+          "title": "Displaying Red Drawing",
           "visualType": "3d_pixar_proud_smile",
           "duration": 2.8,
-          "subtitles": "Lion is the King of the Jungle! Roar! 🦁",
-          "displayWord": "LION",
-          "displayUrdu": "شیر"
+          "subtitles": "Red is for Apple, Rose and Love! So bright! ❤️",
+          "displayWord": "RED",
+          "displayUrdu": "سرخ / لال"
         }
       ],
       "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_animal_lion.mp4",
-      "audioUrl": "/storage/kids_videos/short_animal_lion.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_animal_lion_thumb.jpg",
+      "videoUrl": "/storage/kids_videos/short_color_red.mp4",
+      "audioUrl": "/storage/kids_videos/short_color_red.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_color_red_thumb.jpg",
       "copyrightAudit": {
         "status": "verified_100_percent_safe",
         "visualOriginality": "100% Proprietary AI CGI",
@@ -120,18 +58,18 @@
       },
       "creationDate": "2026-10-06T15:03:00.000Z",
       "completedAt": "2026-10-06T15:03:00.000Z",
-      "youtubeSeoTitle": "L for Lion 🦁 | Wild Animals for Toddlers #Shorts #AnimalNames #LearnEnglish",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Lion (Sher - ببر شیر) (Animals)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Animals\n• Voice Narration: \"Hmm... L for Lion! Sher! Lion is the King of the Jungle! Roar!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #AnimalNames #LionKing #KidsLearning #WildAnimals #ToddlerFun #CuteAnimals\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-SHORT-ANIMAL-1",
-      "videoSrc": "/storage/kids_videos/short_animal_lion.mp4",
-      "audioSrc": "/storage/kids_videos/short_animal_lion.mp3",
-      "narrationSrc": "/storage/kids_videos/short_animal_lion.mp3",
-      "title": "Lion (Sher - ببر شیر)",
-      "contentType": "Animals",
+      "youtubeSeoTitle": "Red Color ❤️ | Learn Colors for Toddlers #Shorts #ColorsForKids",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Red Color (Laal Rang - لال رنگ) (Colors)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Colors\n• Voice Narration: \"Hmm... Red Color! Laal rang! Red is for Apple, Rose and Love! So bright!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #ColorsForKids #RedColor #LearningColors #PreschoolActivities #ToddlerArt\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-SHORT-COLOR-1",
+      "videoSrc": "/storage/kids_videos/short_color_red.mp4",
+      "audioSrc": "/storage/kids_videos/short_color_red.mp3",
+      "narrationSrc": "/storage/kids_videos/short_color_red.mp3",
+      "title": "Red Color (Laal Rang - لال رنگ)",
+      "contentType": "Colors",
       "verificationStatus": "verified",
-      "shortUrdu": "ببر شیر",
-      "urduTitle": "ببر شیر - جنگل کا بہادر بادشاہ",
-      "urduMeaning": "ببر شیر"
+      "shortUrdu": "لال رنگ",
+      "urduTitle": "لال رنگ - خوبصورت و چمکدار رنگ",
+      "urduMeaning": "لال رنگ"
     },
     {
       "contentId": "KID-SHORT-001-A",
@@ -256,12 +194,74 @@
       "shortUrdu": "بی - گیند",
       "urduTitle": "گیند (Ball)",
       "urduMeaning": "گیند"
+    },
+    {
+      "contentId": "KID-SHORT-003-C",
+      "category": "Alphabet",
+      "topic": "C for Cat (3D Drawing Short)",
+      "topicSlug": "short_c_cat",
+      "targetAge": "2-6 years",
+      "language": "en",
+      "durationSeconds": 5.5,
+      "script": {
+        "hook": "Hmm... C for Cat!",
+        "body": "Baby in mint-green shirt sits in cozy fairy-light teepee corner with head tilted, then holds up cute ginger cat drawing!",
+        "phonics": "C is for Cat",
+        "outro": "C for Cat! Cute furry kitty!"
+      },
+      "voiceText": "Hmm... C for Cat! C for Cat! Cute furry kitty!",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Baby Thinking: C for Cat",
+          "visualType": "3d_pixar_thought_bubble",
+          "duration": 2.7,
+          "subtitles": "Hmm... C for Cat!",
+          "displayWord": "CAT",
+          "displayUrdu": "بلی (Cat)"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Proud Smile: Holding Cat Drawing",
+          "visualType": "3d_pixar_proud_smile",
+          "duration": 2.8,
+          "subtitles": "C for Cat! Cute furry kitty! 🐱",
+          "displayWord": "CAT",
+          "displayUrdu": "بلی"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/short_c_cat.mp4",
+      "audioUrl": "/storage/kids_videos/short_c_cat.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_c_cat_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-10-06T15:03:00.000Z"
+      },
+      "creationDate": "2026-10-06T12:42:00.000Z",
+      "completedAt": "2026-10-06T12:42:00.000Z",
+      "youtubeSeoTitle": "C for Cat (3D Drawing Short) 🍎 | Learn ABC Phonics for Kids #Shorts #Phonics #LearnABC",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: C for Cat (3D Drawing Short) (Alphabet)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Alphabet\n• Voice Narration: \"Hmm... C for Cat! C for Cat! Cute furry kitty!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #YouTubeShorts #PhonicsSong #LearnABC #AlphabetSong #ToddlerLearning #KidsAnimation #Preschool\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-SHORT-003-C",
+      "videoSrc": "/storage/kids_videos/short_c_cat.mp4",
+      "audioSrc": "/storage/kids_videos/short_c_cat.mp3",
+      "narrationSrc": "/storage/kids_videos/short_c_cat.mp3",
+      "title": "C for Cat (3D Drawing Short)",
+      "contentType": "Alphabet",
+      "verificationStatus": "verified",
+      "shortUrdu": "سی - بلی",
+      "urduTitle": "بلی (Cat)",
+      "urduMeaning": "بلی"
     }
   ],
   "archivedItemsCount": 24,
   "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-11-18T08:49:04.079Z",
-  "nextRotationDueAt": "2026-11-19T08:49:04.079Z",
+  "lastRotatedAt": "2026-11-30T08:49:04.079Z",
+  "nextRotationDueAt": "2026-12-01T08:49:04.079Z",
   "hoursRemaining": 22.5,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",

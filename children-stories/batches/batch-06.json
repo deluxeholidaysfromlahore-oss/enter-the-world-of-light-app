@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-06",
+  "category_code": "C-004",
+  "story_codes": ["CS-026", "CS-027", "CS-028", "CS-029", "CS-030"],
+  "stories": [
+    {
+      "story_code": "CS-026",
+      "category_code": "C-004",
+      "story_number_in_category": 1,
+      "topic": "The Missing Ring (Akbar-Birbal)",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-026-EN",
+          "dir": "ltr",
+          "title": "Birbal and the White Flour Jar",
+          "story": "One breezy afternoon, Emperor Akbar flew colorful kites on the palace rooftop with four trusted helpers: Kamil, Zafar, Nadir, and Salim. Before pulling his kite string, Akbar took off his favorite red ruby ring and placed it on a shiny brass plate beside a bowl of roasted peanuts. Ten minutes later, when Akbar turned back to wear his ring, the brass plate was empty! All four helpers stared in shock, each claiming they never touched the ring. Smiling calmly, clever Birbal asked everyone to empty their pockets onto a red cloth, yet nothing fell out. Then Birbal pointed toward a tall wooden jar filled with clean white flour. \"Here is a smart test,\" Birbal announced loudly. \"Every helper must push his right hand deep into this white flour! If you are innocent, your hand stays white. If you took the ring, the magic flour turns your fingers black!\" Bravely, Kamil, Nadir, and Salim dipped their hands deep inside and pulled them out dusty white. Only Zafar barely touched the top with one fingertip, keeping his left fist tightly closed! Birbal smiled gently and asked Zafar to open his left hand, where the red ring sat hidden.",
+          "moral": "Smart thinking and calm observation easily uncover the truth.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-026-UR",
+          "dir": "rtl",
+          "title": "بیربل اور سفید آٹے کا ڈبہ",
+          "story": "ایک خوشگوار دوپہر کو بادشاہ اکبر محل کی چھت پر اپنے چار خاص ملازموں کامل، ظفر، نادر اور سلیم کے ساتھ رنگین پتنگیں اڑا رہے تھے۔ ڈور کھینچنے سے پہلے اکبر نے اپنی پسندیدہ لال انگوٹھی اتار کر بھنی ہوئی مونگ پھلی کے پاس چمکتی تھالی میں رکھ دی۔ دس منٹ بعد جب اکبر انگوٹھی پہننے مڑے تو تھالی خالی تھی! چاروں ملازم حیرت سے بولے کہ انہوں نے انگوٹھی نہیں دیکھی۔ عقلمند بیربل نے مسکرا کر سب کی جیبیں خالی کروائیں، مگر کچھ نہ ملا۔ پھر بیربل نے صاف سفید آٹے سے بھرے ایک بڑے لکڑی کے ڈبے کی طرف اشارہ کیا۔ بیربل نے اونچی آواز میں کہا، \"آؤ ایک آسان امتحان لیتے ہیں! ہر ملازم اپنا دایاں ہاتھ اس سفید آٹے میں گہرا ڈالے۔ بے قصور کا ہاتھ سفید رہے گا، مگر جس نے انگوٹھی لی ہے، اس جادوئی آٹے سے اس کی انگلیاں کالی ہو جائیں گی!\" کامل، نادر اور سلیم نے بے خوف ہو کر ہاتھ آٹے میں ڈالے اور سفید نکال لیے۔ صرف ظفر نے ڈر کے مارے صرف ایک انگلی اوپر لگائی اور اپنی بائیں مٹھی کس کر بند رکھی! بیربل نے مسکرا کر ظفر کا بایاں ہاتھ کھلوایا، جہاں لال انگوٹھی چھپی ہوئی تھی۔",
+          "moral": "سمجھداری اور گہری نظر سے سچائی آسانی سے سامنے آ جاتی ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-026-RMU",
+          "dir": "ltr",
+          "title": "Birbal Aur Safed Aate Ka Dabba",
+          "story": "Ek khushgawar dopehar ko Badshah Akbar mahal ki chhat par apne chaar khaas mulazimon Kamil, Zafar, Nadir aur Salim ke sath rangeen patangein uda rahe the. Dor kheenchne se pehle Akbar ne apni pasandeeda laal angoothi utaar kar bhuni hui moong-phali ke paas chamakti thali mein rakh di. Das minute baad jab Akbar angoothi pehanne mude toh thali khali thi! Chaaron mulazim hairat se bole ke unhon ne angoothi nahi dekhi. Aqalmand Birbal ne muskura kar sab ki jebein khali karwayin, magar kuch na mila. Phir Birbal ne saaf safed aate se bhare ek bade lakri ke dabbe ki taraf ishara kiya. Birbal ne oonchi aawaz mein kaha, \"Aao ek aasan imtihan lete hain! Har mulazim apna dayan haath is safed aate mein gehra daale. Be-qasoor ka haath safed rahe ga, magar jisne angoothi li hai, is jadui aate se uski ungliyan kaali ho jayein gi!\" Kamil, Nadir aur Salim ne be-khauf ho kar haath aate mein daale aur safed nikaal liye. Sirf Zafar ne dar ke maare sirf ek ungli upar lagayi aur apni bayin mutthi kas kar band rakhi! Birbal ne muskura kar Zafar ka bayan haath khulwaya, jahan laal angoothi chhupi hui thi.",
+          "moral": "Samajhdari aur gehri nazar se sachai aasani se saamne aa jaati hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": ["Akbar Birbal new story for kids", "clever mystery stories for children", "kids story app", "short moral stories"],
+        "ur_rmu": ["اکبر بیربل نئی کہانی", "عقلمندی کی کہانیاں", "akbar birbal missing ring kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-027",
+      "category_code": "C-004",
+      "story_number_in_category": 2,
+      "topic": "Sheikh Chilli's Daydream",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-027-EN",
+          "dir": "ltr",
+          "title": "Sheikh Chilli's Tomato Garden",
+          "story": "Funny young Sheikh Chilli loved dreaming about becoming rich without doing hard work. One sunny afternoon, kind Uncle Latif gave Sheikh Chilli a full wooden bucket of cool water and pointed toward ten small tomato plants in the garden. \"Please water these plants carefully while I go to the market,\" Uncle Latif said kindly. \"You will get five crisp rupees when I return.\" Carrying the bucket halfway, Sheikh Chilli felt tired and sat down in the shade of an old plum tree. Immediately, silly daydreams began dancing in his head! \"With five rupees, I will buy sweet seeds,\" he smiled happily. \"Those seeds will grow huge juicy tomatoes! Then I will sell ten baskets, buy a shiny red bicycle, and open a big sweet shop!\" Growing super excited, Sheikh Chilli closed his eyes, held up both hands as if steering a fast bicycle, and pretended to ring a loud bell while waving proudly to his friends! Suddenly, his swinging foot kicked the full wooden bucket hard! Splash! Cool water flooded the grass, soaking Sheikh Chilli's shoes completely while all ten tomato plants stayed bone dry! Uncle Latif returned, laughed kindly at the soaked shoes, and told him to finish real work before dreaming.",
+          "moral": "Do your real work first instead of getting lost in daydreams.",
+          "word_count": 203
+        },
+        "ur": {
+          "lang_code": "CS-027-UR",
+          "dir": "rtl",
+          "title": "شیخ چلی اور ٹماٹر کے پودے",
+          "story": "شیخ چلی کو محنت کیے بغیر امیر بننے کے خواب دیکھنا بہت پسند تھا۔ ایک دھوپ بھری دوپہر کو لطیف چچا نے شیخ چلی کو ٹھنڈے پانی سے بھری لکڑی کی بالٹی دی اور باغ میں ٹماٹر کے دس چھوٹے پودوں کی طرف اشارہ کیا۔ لطیف چچا نے پیار سے کہا، \"میرے بازار سے واپس آنے تک ان پودوں کو دھیان سے پانی دے دینا، تمہیں پانچ روپے ملیں گے۔\" بالٹی آدھے راستے لے جا کر شیخ چلی تھک گیا اور آلو بخارے کے درخت کے سائے میں بیٹھ گیا۔ فوراً اس کے دماغ میں مزے دار خواب آنے لگے! وہ مسکرا کر بولا، \"پانچ روپے سے میں اچھے بیج خریدوں گا۔ ان سے بڑے لال ٹماٹر اگیں گے! پھر دس ٹوکریاں بیچ کر میں چمکتی لال سائیکل لوں گا اور مٹھائی کی بڑی دکان کھولوں گا!\" خوشی میں آ کر شیخ چلی نے آنکھیں بند کیں، دونوں ہاتھوں سے سائیکل چلانے کی نقل کی اور دوستوں کو ہاتھ ہلانے لگا! اچانک اس کا پاؤں پانی کی بھری بالٹی سے جا ٹکرایا! چھپاک! سارا پانی گھاس میں بہہ گیا، شیخ چلی کے جوتے بھیگ گئے اور ٹماٹر کے پودے خشک ہی رہے! لطیف چچا واپس آئے، بھیگے جوتوں پر ہنسے اور کہا کہ خواب دیکھنے سے پہلے اصل کام پورا کرو۔",
+          "moral": "خیالی خوابوں میں کھونے کے بجائے پہلے اپنا اصل کام پورا کرنا چاہیے۔",
+          "word_count": 211
+        },
+        "rmu": {
+          "lang_code": "CS-027-RMU",
+          "dir": "ltr",
+          "title": "Sheikh Chilli Aur Tamatar Ke Paude",
+          "story": "Sheikh Chilli ko mehnat kiye baghair ameer banne ke khwab dekhna bohot pasand tha. Ek dhoop bhari dopehar ko Latif Chacha ne Sheikh Chilli ko thande paani se bhari lakri ki baalti di aur bagh mein tamatar ke das chote paudon ki taraf ishara kiya. Latif Chacha ne pyar se kaha, \"Mere bazaar se wapas aane tak in paudon ko dhyan se paani de dena, tumhein paanch rupay milein ge.\" Baalti aadhe raste le ja kar Sheikh Chilli thak gaya aur aaloo bukhare ke darakht ke saye mein baith gaya. Fauran uske dimagh mein mazedaar khwab aane lage! Woh muskura kar bola, \"Paanch rupay se main ache beej khareedoon ga. Unse bade laal tamatar ugein ge! Phir das tokriyan bech kar main chamakti laal cycle loon ga aur mithai ki badi dukaan kholoon ga!\" Josh mein aa kar Sheikh Chilli ne aankhein band kein, dono haathon se cycle chalane ki naqal ki aur doston ko haath hilane laga! Achanak uska paon paani ki bhaari baalti se ja takraya! Chhapaak! Saara paani ghaas mein beh gaya, Sheikh Chilli ke joote bheeg gaye aur tamatar ke paude khushk hi rahe! Latif Chacha wapas aaye, bheege jooton par hanse aur kaha ke khwab dekhne se pehle asal kaam poora karo.",
+          "moral": "Khayali khwabon mein khone ke bajaye pehle apna asal kaam poora karna chahiye.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": ["Sheikh Chilli funny story for kids", "daydreaming moral story", "funny Urdu English stories app", "kids reading"],
+        "ur_rmu": ["شیخ چلی کی نئی کہانی", "ہنسی مذاق کی کہانیاں", "sheikh chilli funny kahani", "bachon ki mazahiya kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-028",
+      "category_code": "C-004",
+      "story_number_in_category": 3,
+      "topic": "The Two Silly Goats",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-028-EN",
+          "dir": "ltr",
+          "title": "The Stuck Barn Door",
+          "story": "On Uncle Munir's cheerful farm lived two stubborn white goats named Cheeku and Meeku. Every morning, Cheeku loved rushing outside into the sunny meadow to munch green clover, while Meeku stayed inside sleeping late on dry hay. One sunny morning, Meeku finally woke up hungry and hurried toward the small narrow wooden barn door to reach the cool water bucket outside. At that exact same moment, cheeky Cheeku decided to run back inside to steal a crunchy carrot from Meeku's hay basket! Both goats met nose to nose right inside the narrow doorway! \"Move out of my way!\" bleated Cheeku loudly. \"No, you back up first!\" shouted Meeku angrily. Because neither silly goat wanted to take one step back, both lowered their heads and shoved forward as hard as they could! Within seconds, their curved horns locked tightly together, wedging both goats completely sideways inside the wooden frame! Back and forth they wiggled and grunted while the farm hens chuckled loudly. Hearing the funny noise, Uncle Munir walked over laughing, gently tilted their horns apart, and smiled, \"Sharing turns takes five seconds; stubborn pushing wastes the whole morning!\" Both goats felt silly and politely took turns afterward.",
+          "moral": "Drop stubbornness and take turns nicely with others.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-028-UR",
+          "dir": "rtl",
+          "title": "لکڑی کے دروازے میں پھنسی بکریاں",
+          "story": "منیر چچا کے پیارے کھیت پر چیکو اور میکو نام کی دو ضدی سفید بکریاں رہتی تھیں۔ ہر صبح چیکو باہر دھوپ میں ہری گھاس کھانے بھاگتی، جبکہ میکو اندر سوکھی گھاس پر دیر تک سوتی رہتی۔ ایک صبح میکو بھوکی جاگی اور باہر رکھی ٹھنڈے پانی کی بالٹی پینے کے لیے لکڑی کے تنگ دروازے کی طرف دوڑی۔ عین اسی وقت شرارتی چیکو میکو کی ٹوکری سے گاجر لینے اندر بھاگی! دونوں بکریاں تنگ دروازے کے عین بیچ آمنے سامنے رک گئیں! چیکو نے زور سے کہا، \"میرے راستے سے ہٹو!\" میکو غصے سے بولی، \"نہیں، پہلے تم پیچھے ہٹو!\" دونوں میں سے کسی نے ایک قدم پیچھے ہٹنا گوارا نہ کیا، بلکہ دونوں نے سر جھکا کر پوری طاقت سے آگے دھکا لگایا! چند ہی سیکنڈ میں ان کے مڑے ہوئے سینگ آپس میں مضبوطی سے پھنس گئے اور دونوں لکڑی کے دروازے میں ٹیڑھی ہو کر اٹک گئیں! وہ ادھر ادھر ہلتی ہوئیں آوازیں نکالنے لگیں اور مرغیاں ان پر ہنسنے لگیں۔ شور سن کر منیر چچا ہنستے ہوئے آئے، نرمی سے ان کے سینگ الگ کیے اور مسکرا کر بولے، \"باری دینے میں پانچ سیکنڈ لگتے ہیں، جبکہ ضد کرنے سے پوری صبح برباد ہو جاتی ہے!\" دونوں نے شرمندہ ہو کر اپنی باری کا انتظار کرنا سیکھ لیا۔",
+          "moral": "ضد چھوڑ دو اور دوسروں کے ساتھ پیار سے باری کا انتظار کرو۔",
+          "word_count": 213
+        },
+        "rmu": {
+          "lang_code": "CS-028-RMU",
+          "dir": "ltr",
+          "title": "Lakri Ke Darwaze Mein Phansi Bakriyan",
+          "story": "Munir Chacha ke pyare khet par Cheeku aur Meeku naam ki do ziddi safed bakriyan rehti thin. Har subah Cheeku bahar dhoop mein hari ghaas khane bhaagti, jabke Meeku andar sookhi ghaas par der tak soti rehti. Ek subah Meeku bhooki jaagi aur bahar rakhi thande paani ki baalti peene ke liye lakri ke tang darwaze ki taraf daudi. Ain usi waqt shararti Cheeku Meeku ki tokri se gajar lene andar bhaagi! Dono bakriyan tang darwaze ke ain beech aamne saamne ruk gayin! Cheeku ne zor se kaha, \"Mere raste se hato!\" Meeku ghusse se boli, \"Nahi, pehle tum peeche hato!\" Dono mein se kisi ne ek qadam peeche hatna gawara na kiya, balke dono ne sar jhuka kar poori taqat se aage dhakka lagaya! Chand hi second mein unke mude hue seeng aapas mein mazbooti se phans gaye aur dono lakri ke darwaze mein tedhi ho kar atak gayin! Woh idhar udhar hilti hui aawazein nikaalne lagin aur murghiyan un par hansne lagin. Shor sun kar Munir Chacha hanste hue aaye, narmi se unke seeng alag kiye aur muskura kar bole, \"Baari dene mein paanch second lagte hain, jabke zidd karne se poori subah barbad ho jaati hai!\" Dono ne sharminda ho kar apni baari ka intezar karna seekh liya.",
+          "moral": "Zidd chhod do aur doosron ke sath pyar se baari ka intezar karo.",
+          "word_count": 211
+        }
+      },
+      "seo_keywords": {
+        "en": ["two silly goats new story", "funny animal moral stories", "taking turns story for kids", "children story app"],
+        "ur_rmu": ["دو ضدی بکریاں نئی کہانی", "ضد چھوڑنے کی کہانی", "do ziddi bakriyan kahani", "bachon ki funny stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-029",
+      "category_code": "C-004",
+      "story_number_in_category": 4,
+      "topic": "The Clever Fox and the Crow",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-029-EN",
+          "dir": "ltr",
+          "title": "Zarina's Magic Mirror Trick",
+          "story": "One sunny morning, greedy black crow Kaalu found a warm, crispy potato samosa left on a park bench. Holding the tasty treat tightly in his beak, Kaalu landed proudly on a low wooden fence. Watching quietly from behind a rosebush, clever fox Zarina smelled the delicious snack right away! Knowing Kaalu never fell for silly flattery about singing, Zarina thought of a clever new plan. Picking up a shiny round pocket mirror dropped near the swings, Zarina walked smoothly up to the fence and held the glass up high. Pretending to look surprised, Zarina gasped loudly, \"Oh my! Look at this magic mirror! There is a second samosa right inside this glass!\" Curious, Kaalu leaned down and peeked closely into the shiny mirror. Sure enough, staring right back at him was another black crow holding another delicious samosa! Feeling greedy, Kaalu wanted both snacks for himself! Immediately, he opened his beak wide to peck at the mirror and grab the second samosa! Clink! Down fell his own crispy samosa straight onto the grass! Laughing softly, Zarina scooped up the fallen treat and trotted away happily, leaving surprised Kaalu blinking at his empty reflection, realizing greed had cost him his snack.",
+          "moral": "Greed and clever tricks can fool anyone who isn't careful.",
+          "word_count": 200
+        },
+        "ur": {
+          "lang_code": "CS-029-UR",
+          "dir": "rtl",
+          "title": "زرینہ کے آئینے کی چالاکی",
+          "story": "ایک روشن صبح لالچی کالے کوے کالو کو باغ کی بینچ پر ایک گرم اور خستہ آلو کا سموسہ ملا۔ مزیدار سموسہ چونچ میں دبا کر کالو لکڑی کی چھوٹی دیوار پر بیٹھ گیا۔ گلاب کی جھاڑی کے پیچھے چھپی چالاک لومڑی زرینہ نے سموسے کی خوشبو سونگھ لی! زرینہ جانتی تھی کہ کالو گانے کی جھوٹی تعریفوں میں نہیں آئے گا، اس لیے اس نے ایک نئی چال سوچی۔ جھولوں کے پاس گرا ایک گول چمکدار آئینہ اٹھا کر زرینہ چھوٹی دیوار کے پاس آئی اور آئینہ اوپر اٹھایا۔ حیران ہونے کا ناٹک کرتے ہوئے زرینہ بولی، \"ارے واہ! اس جادوئی آئینے میں تو ایک اور سموسہ رکھا ہے!\" کالو نے شوق سے نیچے جھک کر آئینے میں دیکھا۔ واقعی، اندر ایک اور کوا مزے دار سموسہ لیے بیٹھا تھا! لالچ میں آ کر کالو نے دونوں سموسے لینا چاہے! اس نے فوراً دوسرا سموسہ چھیننے کے لیے منہ کھول کر آئینے پر چونچ ماری! ٹن! اس کا اپنا سموسہ نیچے گھاس پر گر گیا! زرینہ ہنستی ہوئی سموسہ اٹھا کر بھاگ گئی، اور حیران کالو خالی آئینے میں اپنا منہ دیکھتا رہ گیا۔ اسے سمجھ آ گیا کہ لالچ نے نقصان کرا دیا۔",
+          "moral": "لالچ میں آنے سے انسان دھوکے میں پڑ جاتا ہے اور اپنا نقصان کر بیٹھتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-029-RMU",
+          "dir": "ltr",
+          "title": "Zarina Ke Aaine Ki Chalaki",
+          "story": "Ek roshan subah laalchi kaale kauwe Kaalu ko bagh ki bench par ek garam aur khasta aaloo ka samosa mila. Mazedaar samosa chonch mein daba kar Kaalu lakri ki choti deewar par baith gaya. Gulab ki jhadi ke peeche chhupi chalak lomri Zarina ne samose ki khushboo soongh li! Zarina jaanti thi ke Kaalu gaane ki jhooti tareefon mein nahi aaye ga, isliye usne ek nayi chaal sochi. Jhoolon ke paas gira ek gol chamakdar aaina utha kar Zarina choti deewar ke paas aayi aur aaina upar uthaya. Hairan hone ka natak karte hue Zarina boli, \"Are wah! Is jadui aaine mein toh ek aur samosa rakha hai!\" Kaalu ne shauq se neeche jhuk kar aaine mein dekha. Waqai, andar ek aur kauwa mazedaar samosa liye baitha tha! Laalach mein aa kar Kaalu ne dono samose lena chahe! Usne fauran doosra samosa chheenne ke liye munh khol kar aaine par chonch maari! Tan! Uska apna samosa neeche ghaas par gir gaya! Zarina hansti hui samosa utha kar bhaag gayi, aur hairan Kaalu khali aaine mein apna munh dekhta reh gaya. Use samajh aa gaya ke laalach ne nuqsan kara diya.",
+          "moral": "Laalach mein aane se insaan dhoke mein pad jata hai aur apna nuqsan kar baithta hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": ["clever fox and crow new story", "mirror trick animal tale", "kids funny moral stories app", "short stories"],
+        "ur_rmu": ["چالاک لومڑی اور کوا نئی کہانی", "لالچ اور چالاکی", "chalak lomri aur kauwa kahani", "bachon ki dilchasp kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-030",
+      "category_code": "C-004",
+      "story_number_in_category": 5,
+      "topic": "The Parrot Who Forgot His Words",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-030-EN",
+          "dir": "ltr",
+          "title": "Minto's Funny Kitchen Speech",
+          "story": "Playful green parrot Minto loved sitting on a wooden swing beside Grandma's kitchen window. Whenever Grandpa tried teaching him polite party words, silly Minto preferred whistling at pots and spoons instead! Before Grandma's big family dinner, Grandpa smiled warmly and told Minto, \"Practice saying, 'Welcome, Grandma, enjoy your tea!' and you will earn three sweet berries!\" Minto nodded proudly, yet instead of practicing carefully, he spent the whole week listening to busy kitchen noises! When Friday evening finally arrived, Grandma walked happily through the front door with the whole family cheering. Standing tall on his perch, proud Minto puffed his bright feathers and squawked loudly, \"Wash the spoons! Boil the milk! Pass the sugar!\" Everyone froze in surprise for one second, then burst out laughing together, even Grandma! Blushing brightly, Minto hid his green head under his wing. For the next two weeks, Minto stopped fooling around, listened closely to Grandpa, and practiced every morning calmly. When Grandma visited again, Minto greeted her clearly, \"Welcome, Grandma, enjoy your tea!\" Everyone clapped loudly, and Minto smiled while munching his three sweet berries happily on his swing.",
+          "moral": "Careful practice and listening closely help you remember what matters.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-030-UR",
+          "dir": "rtl",
+          "title": "منٹو طوطے کی مزے دار باتیں",
+          "story": "شرارتی سبز طوطا منٹو دادی جان کے باورچی خانے کی کھڑکی کے پاس لکڑی کے جھولے پر بیٹھنا بہت پسند کرتا تھا۔ جب بھی دادا جان اسے مہمانوں سے بات کرنے کے پیارے جملے سکھاتے، تو منٹو چمچوں اور برتنوں کی آواز پر سیٹیاں بجانے لگتا! دادی جان کی بڑی دعوت سے پہلے دادا جان نے مسکرا کر کہا، \"منٹو، روز یاد کرو: 'خوش آمدید دادی جان، چائے پیجیے!' تو تمہیں تین میٹھے بیر ملیں گے!\" منٹو نے سر تو ہلایا، مگر مشق کرنے کے بجائے پورا ہفتہ باورچی خانے کی آوازیں سنتا رہا! جب جمعہ کی شام دادی جان دروازے سے اندر آئیں تو سارا خاندان خوشی سے استقبال کرنے لگا۔ منٹو نے فخر سے اپنے پر پھلائے اور زور سے بولا، \"چمچے دھو لو! دودھ ابال لو! چینی پکڑا دو!\" سب ایک سیکنڈ کے لیے حیران رہ گئے اور پھر دادی جان سمیت سب کھلکھلا کر ہنس پڑے! شرمندہ ہو کر منٹو نے اپنا سر پر کے نیچے چھپا لیا۔ اگلے دو ہفتے منٹو نے دھیان سے دادا جان کی بات سنی اور روز مشق کی۔ جب دادی جان دوبارہ آئیں تو منٹو نے صاف آواز میں کہا، \"خوش آمدید دادی جان، چائے پیجیے!\" سب نے تالیاں بجائیں اور منٹو نے اپنے تین میٹھے بیر مزے سے کھائے۔",
+          "moral": "دھیان سے سننے اور روزانہ مشق کرنے سے ہر بات صحیح یاد رہتی ہے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-030-RMU",
+          "dir": "ltr",
+          "title": "Minto Tote Ki Mazedaar Baatein",
+          "story": "Shararti sabz tota Minto Dadi Jaan ke bawarchi khane ki khidki ke paas lakri ke jhoole par baithna bohot pasand karta tha. Jab bhi Dada Jaan use mehmanon se baat karne ke pyare jumle sikhate, toh Minto chamchon aur bartanon ki aawaz par seetiyan bajane lagta! Dadi Jaan ki badi dawat se pehle Dada Jaan ne muskura kar kaha, \"Minto, roz yaad karo: 'Khush aamdeed Dadi Jaan, chai pijiye!' toh tumhein teen meethe ber milein ge!\" Minto ne sar toh hilaya, magar mashq karne ke bajaye poora hafta bawarchi khane ki aawazein sunta raha! Jab Jummah ki shaam Dadi Jaan darwaze se andar aayin toh saara khandan khushi se istaqbal karne laga. Minto ne fakhar se apne par phulaye aur zor se bola, \"Chamche dho lo! Doodh ubaal lo! Cheeni pakra do!\" Sab ek second ke liye hairan reh gaye aur phir Dadi Jaan samet sab khilkhila kar hans pade! Sharminda ho kar Minto ne apna sar par ke neeche chhupa liya. Agle do hafte Minto ne dhyan se Dada Jaan ki baat suni aur roz mashq ki. Jab Dadi Jaan dobara aayin toh Minto ne saaf aawaz mein kaha, \"Khush aamdeed Dadi Jaan, chai pijiye!\" Sab ne taliyan bajayin aur Minto ne apne teen meethe ber maze se khaye.",
+          "moral": "Dhyan se sunne aur rozana mashq karne se har baat sahi yaad rehti hai.",
+          "word_count": 210
+        }
+      },
+      "seo_keywords": {
+        "en": ["talking parrot funny story", "kids comedy story app", "practice makes perfect story", "ages 6 to 10 reading"],
+        "ur_rmu": ["بھلکڑ طوطے کی کہانی", "بچوں کی مزاحیہ کہانیاں", "bhulakkad tota kahani", "mazedar bachon ki kahaniyan"]
+      }
+    }
+  ]
+}

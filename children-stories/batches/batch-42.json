@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-42",
+  "category_code": [
+    "C-035",
+    "C-036"
+  ],
+  "story_codes": [
+    "CS-202",
+    "CS-203",
+    "CS-204",
+    "CS-205",
+    "CS-206"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-202",
+      "category_code": "C-035",
+      "story_number_in_category": 5,
+      "topic": "The Offline Backyard Adventure Day",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-202-EN",
+          "dir": "ltr",
+          "title": "Hamza and Hira's Wi-Fi-Free Hunt",
+          "story": "On Saturday morning, ten-year-old twins Hamza and Hira groaned loudly when the home internet box blinked off for town wire repairs! \"No Saturday cartoons or tablet racing games until evening!\" Hamza sighed on the front sofa. Hearing their gloomy sighs, cheerful Uncle Tariq walked out smiling with two yellow clipboards and wooden pencils. \"Today is our Offline Backyard Adventure Day!\" Uncle Tariq announced warmly. Printed neatly on their paper cards were four outdoor challenges: find one shiny smooth stone shaped like a triangle, spot three harmless garden insects without disturbing them, construct a sturdy stick bridge over the dry flower channel, and build a working string telephone using two clean paper cups! Stepping outside into warm morning sunlight, both twins quickly forgot all about glowing screens! Crawling patiently near mint bushes, Hira spotted four tiny red ladybugs marching along green leaves, while Hamza balanced flat bamboo twigs into a strong little bridge! Next, stretching tight cotton string between two paper cups across the mango tree, they whispered funny secret messages and laughed wildly! By lunchtime, Uncle Tariq joined their joyful outdoor picnic, proving real backyard adventures beat screen boredom every time.",
+          "moral": "Stepping offline opens the door to creative games, fresh air, and joyful family memories.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-202-UR",
+          "dir": "rtl",
+          "title": "انٹرنیٹ کے بغیر باغ کی مہم",
+          "story": "ہفتے کی صبح دس سالہ جڑواں بہن بھائی حمزہ اور حرا اس وقت اداس ہو گئے جب تاروں کی مرمت کے باعث گھر کا انٹرنیٹ بند ہو گیا! حمزہ صوفے پر بیٹھ کر بولا، \"اب شام تک نہ کارٹون چلیں گے اور نہ ٹیبلیٹ والے کھیل!\" ان کی اداسی دیکھ کر خوش مزاج طارق چچا مسکراتے ہوئے دو پیلے کلپ بورڈ اور لکڑی کی پنسلیں لے کر آئے۔ انہوں نے خوشی سے کہا، \"آج انٹرنیٹ کے بغیر باغ کی مہم کا دن ہے!\" کاغذ پر چار مزے دار کام لکھے تھے: تکون جیسا ایک ہموار چمکتا پتھر ڈھونڈنا، پودوں کو چھیڑے بغیر باغ کے تین پیارے کیڑے دیکھنا، سوکھی کیاری پر تنکوں کا مضبوط پل بنانا، اور دو کاغذی کپ اور ڈوری سے بولنے والا ٹیلیفون تیار کرنا! صبح کی میٹھی دھوپ میں باہر نکلتے ہی دونوں بچے روشن اسکرین کو بالکل بھول گئے! پودینے کی جھاڑیوں کے پاس حرا نے ہرے پتوں پر چلتی چار لال بھونریاں دیکھیں، جبکہ حمزہ نے چپٹی لکڑیوں سے مضبوط چھوٹا پل بنا دیا! پھر آم کے درخت کے پاس دو کاغذی کپوں میں ڈوری باندھ کر دونوں نے چپکے سے مزے دار پیغامات سنائے اور خوب ہنسے! دوپہر کو طارق چچا بھی ان کی پکنک میں شامل ہو گئے۔",
+          "moral": "انٹرنیٹ سے وقفہ لینے پر تخلیقی کھیل، تازہ ہوا اور گھر والوں کے ساتھ خوبصورت یادیں ملتی ہیں۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-202-RMU",
+          "dir": "ltr",
+          "title": "Internet Ke Baghair Bagh Ki Muhim",
+          "story": "Hafte ki subah das saala judwan behan bhai Hamza aur Hira us waqt udaas ho gaye jab taaron ki marammat ke bais ghar ka internet band ho gaya! Hamza sofe par baith kar bola, \"Ab shaam tak na cartoon chalein ge aur na tablet wale khel!\" Unki udasi dekh kar khush-mizaj Tariq Chacha muskurate hue do peele clipboard aur lakri ki pencilein le kar aaye. Unhon ne khushi se kaha, \"Aaj internet ke baghair bagh ki muhim ka din hai!\" Kaghaz par chaar mazedaar kaam likhe the: tikon jaisa ek hamwar chamakta pathar dhoondna, paudon ko chhede baghair bagh ke teen pyare keere dekhna, sookhi kyari par tinkon ka mazboot pul banana, aur do kaghazi cup aur dori se bolne wala telephone tayar karna! Subah ki meethi dhoop mein bahar nikalte hi dono bache roshan screen ko bilkul bhool gaye! Podeene ki jhadiyon ke paas Hira ne hare patton par chalti chaar laal bhonriyan dekhin, jabke Hamza ne chapti lakriyon se mazboot chota pul bana diya! Phir aam ke darakht ke paas do kaghazi cuppon mein dori baandh kar dono ne chupke se mazedaar paighamat sunaye aur khoob hanse! Dopehar ko Tariq Chacha bhi unki picnic mein shamil ho gaye.",
+          "moral": "Internet se waqfa lene par takhleeqi khel, taza hawa aur ghar walon ke sath khoobsurat yaadein milti hain.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "offline backyard adventure story",
+          "screen-free kids play tale",
+          "digital balance app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "انٹرنیٹ کے بغیر باغ کی مہم کہانی",
+          "اسکرین سے دور کھیل",
+          "internet ke baghair bagh ki muhim kahani",
+          "bachon ki digital stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-203",
+      "category_code": "C-035",
+      "story_number_in_category": 6,
+      "topic": "Checking Truth Before Sharing News",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-203-EN",
+          "dir": "ltr",
+          "title": "Sara's Three-Check Truth Rule",
+          "story": "On Thursday afternoon, nine-year-old Sara heard her tablet chime inside the supervised Family School Group! A dramatic forwarded picture showed fallen tree branches beside a rusty gate with big red words: \"Green Bird Park Closed All Month — Stay Away!\" Instantly, impulsive classmate Yasir shouted in voice chat, \"Oh no! Let us forward this warning to every cousin right now!\" Three friends immediately canceled their sunny Saturday family picnic! Pausing calmly before pressing share, thoughtful Sara remembered her teacher Miss Nadia's Three-Check Truth Rule: Who sent it, when was the photo taken, and what does the official notice say? Looking closely at the picture corner with Father, Sara spotted a small date stamp from four years ago and noticed the warm winter jackets in the background during hot June weather! Calling the official park office helpline politely together, Father put the phone on speaker, and the friendly park guard laughed warmly, confirming every bird garden stood clean, sunny, and wide open! Posting the real park check inside the group right away, Sara cheered up every classmate and saved their Saturday bird picnic happily. Everyone thanked Sara for checking the truth first.",
+          "moral": "Always verify whether digital news is true and recent before sharing it with others.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-203-UR",
+          "dir": "rtl",
+          "title": "خبر بھیجنے سے پہلے سچائی کی جانچ",
+          "story": "جمعرات کی دوپہر نو سالہ سارہ کے خاندانی اور اسکول گروپ میں ٹیبلیٹ پر ایک نیا پیغام آیا! ایک بھیجی گئی تصویر میں ٹوٹی شاخیں اور زنگ لگا دروازہ دکھا کر بڑے لال حروف میں لکھا تھا: \"پرندوں والا سبز باغ پورا مہینہ بند ہے — کوئی نہ جائے!\" جلدباز یاسر نے فوراً کہا، \"اوہ! چلو یہ پیغام سب کزنز کو آگے بھیج دیتے ہیں!\" تین دوستوں نے ہفتے کی پکنک فوراً منسوخ کر دی! پیغام آگے بھیجنے سے پہلے سمجھدار سارہ نے اپنی استانی نادیہ کا اصول یاد کیا: تصویر کس نے بھیجی، کب کی ہے، اور اصل دفتر کیا کہتا ہے؟ ابو کے ساتھ تصویر کا کونا غور سے دیکھنے پر سارہ نے دیکھا کہ تصویر پر چار سال پرانی تاریخ لکھی تھی اور گرمیوں کے مہینے میں لوگوں نے موٹی سردیوں کی جیکٹیں پہن رکھی تھیں! ابو نے باغ کے دفتر فون ملا کر اسپیکر کھولا تو رکھوالے نے ہنس کر بتایا کہ باغ بالکل صاف، کھلا اور محفوظ ہے! سارہ نے فوراً گروپ میں سچی خبر بتا کر سب کی ہفتے والی پکنک بچا لی۔ سب دوستوں نے سچائی جانچنے پر سارہ کا شکریہ ادا کیا۔",
+          "moral": "کوئی بھی خبر یا تصویر دوسروں کو آگے بھیجنے سے پہلے ہمیشہ اس کی سچائی اور تاریخ چیک کرنی چاہیے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-203-RMU",
+          "dir": "ltr",
+          "title": "Khabar Bhejne Se Pehle Sachai Ki Jaanch",
+          "story": "Jumerat ki dopehar nau saala Sara ke khandani aur school group mein tablet par ek naya paigham aaya! Ek bheji gayi tasweer mein tooti shaakhein aur zang laga darwaza dikha kar bade laal huroof mein likha tha: \"Parindon wala sabz bagh poora mahina band hai — koi na jaye!\" Jald-baaz Yasir ne fauran kaha, \"Oh! Chalo yeh paigham sab cousins ko aage bhej dete hain!\" Teen doston ne hafte ki picnic fauran mansookh kar di! Paigham aage bhejne se pehle samajhdar Sara ne apni Ustani Nadia ka usool yaad kiya: tasweer kis ne bheji, kab ki hai, aur asal daftar kya kehta hai? Abbu ke sath tasweer ka kona ghaur se dekhne par Sara ne dekha ke tasweer par chaar saal purani tareekh likhi thi aur garmiyon ke mahine mein logon ne moti sardiyon ki jacketein pehan rakhi thin! Abbu ne bagh ke daftar phone mila kar speaker khola toh rakhwale ne hans kar bataya ke bagh bilkul saaf, khula aur mehfooz hai! Sara ne fauran group mein sachi khabar bata kar sab ki hafte wali picnic bacha li. Sab doston ne sachai jaanchne par Sara ka shukriya ada kiya.",
+          "moral": "Koi bhi khabar ya tasweer doosron ko aage bhejne se pehle hamesha uski sachai aur tareekh check karni chahiye.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "checking truth before sharing news story",
+          "verify digital rumor kids tale",
+          "media smarts app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خبر کی تصدیق کی کہانی",
+          "سچائی جانچ کر شیئر کرنا",
+          "khabar bhejne se pehle sachai ki jaanch kahani",
+          "bachon ki digital stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-204",
+      "category_code": "C-036",
+      "story_number_in_category": 1,
+      "topic": "The Plastic Bottle Greenhouse",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-204-EN",
+          "dir": "ltr",
+          "title": "Amina's Clear Bottle House",
+          "story": "After Annual Sports Day at Crescent School, ten-year-old Amina stared unhappily at three giant sacks filled with empty clear plastic water bottles sitting behind the school canteen! \"Throwing all this plastic into dusty fields will pollute soil for years,\" Amina sighed thoughtfully. Remembering how cold winter wind often froze their tiny school garden tomato sprouts every December, clever Amina smiled brightly with an exciting idea! Gathering five Eco-Club friends after class, Amina asked Sir Tariq if they could build a warm, cozy Greenhouse out of the leftover clear plastic bottles! Loving the creative plan immediately, Sir Tariq helped the children rinse every bottle clean and cut neat round bottoms carefully with safe craft scissors. Working cheerfully side by side all Saturday morning, the friends slipped empty bottles one inside another along thin bamboo poles to build four tall sparkling clear walls and a slanted sunny roof! Packing warm sand around the bottom row kept the bottle house sturdy against brisk wind. Days later, warm golden sunbeams poured smoothly through the clear recycled walls while cold air stayed outside, helping dozens of green mint and tomato shoots grow tall and healthy.",
+          "moral": "Reusing plastic waste creatively protects the Earth and helps new life grow.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-204-UR",
+          "dir": "rtl",
+          "title": "پلاسٹک کی بوتلوں والا سبز پودا گھر",
+          "story": "اسکول کے کھیلوں والے دن کے بعد دس سالہ آمنہ نے کینٹین کے پیچھے خالی صاف پلاسٹک بوتلوں کے تین بڑے تھیلے دیکھے تو بہت اداس ہوئی! اس نے سوچا، \"یہ سارا پلاسٹک مٹی میں پھینکنے سے زمین برسوں تک گندی رہے گی۔\" آمنہ کو یاد آیا کہ ہر دسمبر میں سرد ہوا سے ان کے اسکول کے باغ کے ننھے ٹماٹر کے پودے مرجھا جاتے تھے، تو اس کے ذہن میں ایک شاندار خیال آیا! اس نے ماحول دوست کلب کے پانچ دوستوں کو بلایا اور طارق سر سے پوچھا کہ کیا وہ ان خالی بوتلوں سے پودوں کے لیے گرم گھر بنا سکتے ہیں! طارق سر بہت خوش ہوئے اور انہوں نے بچوں کے ساتھ مل کر بوتلیں دھوئیں اور احتیاط سے نچلے حصے کاٹے۔ ہفتے کی صبح سب دوستوں نے مل کر بانس کی پتلی لکڑیوں میں بوتلیں ایک کے اندر ایک پرو کر چار چمکدار شفاف دیواریں اور ڈھلوان چھت بنا دی! نیچے والی قطار میں ریت بھرنے سے گھر تیز ہوا میں بھی مضبوط رہا۔ کچھ ہی دنوں میں سورج کی دھوپ دیواروں سے اندر آئی اور پودینے اور ٹماٹر کے ننھے پودے سردی سے بچ کر ہرے بھرے بڑے ہونے لگے!",
+          "moral": "بیکار پلاسٹک کو سمجھداری سے دوبارہ استعمال کرنے سے زمین صاف رہتی ہے اور نئے پودے بڑھتے ہیں۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-204-RMU",
+          "dir": "ltr",
+          "title": "Plastic Ki Botlon Wala Sabz Pauda Ghar",
+          "story": "School ke khelon wale din ke baad das saala Amina ne canteen ke peeche khali saaf plastic botlon ke teen bade thele dekhe toh bohot udaas hui! Usne socha, \"Yeh saara plastic mitti mein phenkne se zameen barson tak gandi rahe gi.\" Amina ko yaad aaya ke har December mein sard hawa se unke school ke bagh ke nanhe tamatar ke paude murjha jaate the, toh uske zehan mein ek shandar khayal aaya! Usne mahol-dost club ke paanch doston ko bulaya aur Tariq Sir se poocha ke kya woh un khali botlon se paudon ke liye garam ghar bana sakte hain! Tariq Sir bohot khush hue aur unhon ne bachon ke sath mil kar botlein dhoyin aur ehtiyat se nichle hisse kaate. Hafte ki subah sab doston ne mil kar baans ki patli lakriyon mein botlein ek ke andar ek piro kar chaar chamakdar shafaf deewarein aur dhalwan chhat bana di! Neeche wali qatar mein rait bharne se ghar tez hawa mein bhi mazboot raha. Kuch hi dinon mein sooraj ki dhoop deewaron se andar aayi aur podeene aur tamatar ke nanhe paude sardi se bach kar hare bhare bade hone lage!",
+          "moral": "Bekaar plastic ko samajhdari se dobara istemal karne se zameen saaf rehti hai aur naye paude badhte hain.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "plastic bottle greenhouse story",
+          "eco recycling kids tale",
+          "green planet app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پلاسٹک بوتلوں والا پودا گھر کہانی",
+          "ری سائیکلنگ اور ماحول",
+          "plastic ki botlon wala pauda ghar kahani",
+          "bachon ki eco stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-205",
+      "category_code": "C-036",
+      "story_number_in_category": 2,
+      "topic": "The Dripping Tap Squad",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-205-EN",
+          "dir": "ltr",
+          "title": "Zain's Measuring Cup Test",
+          "story": "During Tuesday recess at Pine Hill School, nine-year-old Zain stood near the garden fountain listening to a quiet \"plip, plop, plip\" sound! Three loose brass taps kept dripping tiny silver drops into the drain even after students turned the handles shut. Watching Zain frown at the sink, classmate Bilal shrugged lightly, \"Relax, Zain! It is only one tiny drop at a time!\" Curious to see how fast tiny drops add up, smart Zain grabbed an empty plastic measuring cup from the science shelf and slid it gently under one dripping tap while Bilal timed five short minutes on the hallway clock! Ding! When both boys peeked inside the cup five minutes later, Bilal gasped in shock—the entire tall cup stood brimming full to the rim! Multiplying those five minutes across an entire day and night showed hundreds of liters of clean drinking water slipping straight down the drain! Immediately, Zain and Bilal formed the Dripping Tap Squad! First, they placed clean buckets beneath every dripping tap to collect water for thirsty garden jasmine bushes, then politely showed Uncle Kareem which washers needed tightening, saving buckets of fresh water daily.",
+          "moral": "Fixing even tiny water leaks saves precious clean water for our whole planet.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-205-UR",
+          "dir": "rtl",
+          "title": "ٹپکتے نل بچانے والی ٹولی",
+          "story": "منگل کی تفریح میں نو سالہ زین اسکول کے باغ والے حوض کے پاس کھڑا ہلکی سی ٹپ، ٹپ کی آواز سن رہا تھا! بچوں کے بند کرنے کے باوجود تین ڈھیلے پیتل کے نلوں سے مسلسل چاندی جیسے قطرے نالی میں گر رہے تھے۔ زین کو پریشان دیکھ کر اس کے ساتھی بلال نے بے فکری سے کہا، \"ارے زین! بس ایک چھوٹا سا قطرہ ہی تو گر رہا ہے!\" یہ دیکھنے کے لیے کہ چھوٹے قطرے کتنی جلدی جمع ہوتے ہیں، ہوشیار زین سائنس کی الماری سے ناپنے والا خالی پلاسٹک کپ لایا اور ایک ٹپکتے نل کے نیچے رکھ دیا، جبکہ بلال نے دیوار کی گھڑی پر پانچ منٹ کا وقت دیکھا! پانچ منٹ بعد جب دونوں لڑکوں نے کپ میں جھانکا تو بلال حیرت سے اچھل پڑا — پورا لمبا کپ کنارے تک پانی سے بھرا ہوا تھا! پورے دن اور رات کا حساب لگانے پر پتا چلا کہ سینکڑوں لیٹر صاف پینے کا پانی نالی میں ضائع ہو رہا تھا! فوراً زین اور بلال نے ٹپکتے نل بچانے والی ٹولی بنا لی! انہوں نے نلوں کے نیچے صاف بالٹیاں رکھ کر وہ پانی چنبیلی کے پودوں کو دیا اور کریم چچا سے کہہ کر سارے ڈھیلے نل ٹھیک کروا دیے۔",
+          "moral": "چھوٹے سے ٹپکتے نل کو بھی ٹھیک کرانے سے روزانہ بے شمار قیمتی صاف پانی بچایا جا سکتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-205-RMU",
+          "dir": "ltr",
+          "title": "Tapakte Nal Bachane Wali Toli",
+          "story": "Mangal ki tafreeh mein nau saala Zain school ke bagh wale hauz ke paas khada halki si tip, tip ki aawaz sun raha tha! Bachon ke band karne ke bawajood teen dheele peetal ke nalon se musalsal chandi jaise qatre naali mein gir rahe the. Zain ko pareshan dekh kar uske sathi Bilal ne be-fikri se kaha, \"Are Zain! Bas ek chota sa qatra hi toh gir raha hai!\" Yeh dekhne ke liye ke chote qatre kitni jaldi jama hote hain, hoshyar Zain science ki almari se naapne wala khali plastic cup laaya aur ek tapakte nal ke neeche rakh diya, jabke Bilal ne deewar ki ghadi par paanch minute ka waqt dekha! Paanch minute baad jab dono larkon ne cup mein jhaanka toh Bilal hairat se uchhal pada — poora lamba cup kinare tak paani se bhara hua tha! Poore din aur raat ka hisab lagane par pata chala ke sainkdon liter saaf peene ka paani naali mein zaya ho raha tha! Fauran Zain aur Bilal ne tapakte nal bachane wali toli bana li! Unhon ne nalon ke neeche saaf baltiyan rakh kar woh paani chambeli ke paudon ko diya aur Kareem Chacha se keh kar saare dheele nal theek karwa diye.",
+          "moral": "Chote se tapakte nal ko bhi theek karane se rozana be-shumar qeemti saaf paani bachaya ja sakta hai.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "dripping tap squad story",
+          "save water kids tale",
+          "eco warriors app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ٹپکتے نل بچانے والی ٹولی کہانی",
+          "پانی بچانے کی عادت",
+          "tapakte nal bachane wali toli kahani",
+          "bachon ki eco stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-206",
+      "category_code": "C-036",
+      "story_number_in_category": 3,
+      "topic": "The Zero-Waste School Picnic",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-206-EN",
+          "dir": "ltr",
+          "title": "Grade Four's Zero-Waste Picnic",
+          "story": "Every April, Grade Four students at Sunbeam School loved celebrating their Spring Picnic under shady banyan trees at Lake Meadow Park! However, after lunch games ended, Miss Nadia always looked sad seeing two huge black garbage bags stuffed with crumpled foam plates, plastic spoons, and paper tissues! This spring, ten-year-old Hira and her classmate Daniyal smiled brightly with a better plan: \"Let us host a Zero-Waste Picnic!\" Designing colorful posters neatly, both friends invited every classmate to bring washable steel tiffins instead of throwaway plastic boxes, cloth napkins instead of paper tissues, and reusable water flasks filled with cool lemon drink! At first, playful Yasir groaned thinking cloth napkins felt old-fashioned! Yet during Friday's sunny picnic, nobody chased flying paper plates in the wind, steel lunchboxes kept crisp mango slices cool, and reusable spoons never snapped in half! After finishing lunch cleanly, Hira carried one small green bucket where everyone placed apple cores and orange peels to feed the school garden compost bin back home! Packing up at five o'clock, Grade Four cheered proudly—their empty garbage bag stayed flat in Miss Nadia's tote, leaving the park grass spotless and green.",
+          "moral": "Choosing reusable items over throwaway plastic keeps our parks and Earth clean.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-206-UR",
+          "dir": "rtl",
+          "title": "بغیر کچرے والی اسکول پکنک",
+          "story": "ہر اپریل میں چوتھی جماعت کے بچے جھیل کنارے باغ میں برگد کے سایہ دار درختوں کے نیچے بہار کی پکنک مناتے تھے! مگر کھانے کے بعد استانی نادیہ کو کاغذ کی پلیٹوں، پلاسٹک کے چمچوں اور ٹشو سے بھرے دو بڑے کالے تھیلے دیکھ کر بہت دکھ ہوتا! اس بہار میں دس سالہ حرا اور اس کے ہم جماعت دانیال نے مسکرا کر ایک نیا منصوبہ بنایا: \"آؤ بغیر کچرے والی پکنک منائیں!\" دونوں نے رنگین پوسٹر بنا کر سب ساتھیوں سے کہا کہ ایک بار استعمال ہونے والے پلاسٹک کے ڈبوں کے بجائے دھلنے والے اسٹیل کے ٹفن، کاغذی ٹشو کے بجائے کپڑے کے رومال، اور بار بار استعمال ہونے والی پانی کی بوتلیں لائیں! شروع میں شرارتی یاسر نے منہ بنایا، مگر جمعہ کی دھوپ والی پکنک میں تیز ہوا سے کوئی کاغذی پلیٹ نہیں اڑی اور مضبوط چمچ بھی نہیں ٹوٹا! کھانے کے بعد حرا ہری بالٹی لے کر آئی جس میں سب نے سیب اور مالٹے کے چھلکے ڈالے تاکہ اسکول کے باغ کی مٹی کے لیے کھاد بن سکے! واپسی پر کچرے کا تھیلا بالکل خالی تھا اور باغ کی گھاس صاف اور ہری بھری رہی۔",
+          "moral": "ایک بار پھینکنے والے پلاسٹک کے بجائے بار بار استعمال ہونے والی چیزوں سے باغ اور زمین صاف رہتے ہیں۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-206-RMU",
+          "dir": "ltr",
+          "title": "Baghair Kachre Wali School Picnic",
+          "story": "Har April mein chauthi jamaat ke bache jheel kinare bagh mein bargad ke sayadar darakhton ke neeche bahar ki picnic manate the! Magar khane ke baad Ustani Nadia ko kaghaz ki platon, plastic ke chamachon aur tissue se bhare do bade kaale thele dekh kar bohot dukh hota! Is bahar mein das saala Hira aur uske hum-jamaat Daniyal ne muskura kar ek naya mansooba banaya: \"Aao baghair kachre wali picnic manayein!\" Dono ne rangeen poster bana kar sab sathiyon se kaha ke ek baar istemal hone wale plastic ke dabbon ke bajaye dhulne wale steel ke tiffin, kaghazi tissue ke bajaye kapre ke roomal, aur baar baar istemal hone wali paani ki botlein layein! Shuru mein shararti Yasir ne munh banaya, magar Jummah ki dhoop wali picnic mein tez hawa se koi kaghazi plate nahi udi aur mazboot chamach bhi nahi toota! Khane ke baad Hira hari balti le kar aayi jismein sab ne seb aur malte ke chhilke daale taake school ke bagh ki mitti ke liye khaad ban sake! Wapsi par kachre ka thela bilkul khali tha aur bagh ki ghaas saaf aur hari bhari rahi.",
+          "moral": "Ek baar phenkne wale plastic ke bajaye baar baar istemal hone wali cheezon se bagh aur zameen saaf rehte hain.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "zero waste school picnic story",
+          "reusable tiffin eco kids tale",
+          "green planet app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بغیر کچرے والی پکنک کہانی",
+          "ماحول دوستی اور صفائی",
+          "baghair kachre wali school picnic kahani",
+          "bachon ki eco stories"
+        ]
+      }
+    }
+  ]
+}

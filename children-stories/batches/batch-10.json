@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-10",
+  "category_code": "C-008",
+  "story_codes": ["CS-046", "CS-047", "CS-048", "CS-049", "CS-050"],
+  "stories": [
+    {
+      "story_code": "CS-046",
+      "category_code": "C-008",
+      "story_number_in_category": 1,
+      "topic": "Bilal's First Fast",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-046-EN",
+          "dir": "ltr",
+          "title": "Bilal's First Ramzan Smile",
+          "story": "Nine-year-old Bilal woke up early before sunrise with his parents to eat warm paratha and sweet yogurt for his very first fast. Feeling proud and grown up, Bilal promised himself he would stay patient and cheerful all day long. By late afternoon, however, the warm spring sun felt bright, and Bilal's throat grew very dry! Walking past the kitchen, he saw his mother pouring cold pink milk for his six-year-old sister, Sara, while crispy fried pakoras cooled beside sweet brown dates on the counter. For one quick moment, Bilal felt grumpy watching Sara sip her cold drink happily. Noticing his tired face, his mother smiled gently and asked, \"Do you remember why we fast, Bilal?\" Bilal paused and thought quietly. \"To feel thankful to Allah, practice patience, and understand how hungry people feel,\" he answered softly. Smiling warmly, Bilal asked his mother if they could pack an extra box of warm food, sweet dates, and cool water for old watchman Baba Majeed sitting outside the gate. Carrying that box together made Bilal forget his thirst completely! When the sunset call for prayer echoed clearly, Bilal broke his first fast happily beside smiling Baba Majeed.",
+          "moral": "Fasting teaches patience, gratitude, and caring kindly for others.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-046-UR",
+          "dir": "rtl",
+          "title": "بلال کا پہلا روزہ",
+          "story": "نو سالہ بلال اپنے پہلے روزے کے لیے صبح سورج نکلنے سے پہلے امی ابو کے ساتھ جاگا اور گرم پراٹھا اور میٹھی دہی کھائی۔ بلال بہت خوش تھا اور اس نے پورا دن صبر اور خوشی سے گزارنے کا وعدہ کیا۔ مگر شام کے قریب دھوپ تیز محسوس ہوئی اور بلال کا گلا سوکھنے لگا! باورچی خانے کے پاس سے گزرتے ہوئے اس نے دیکھا کہ امی اس کی چھ سالہ بہن سارہ کے لیے ٹھنڈا گلابی دودھ نکال رہی تھیں، اور پاس ہی میٹھی کھجوریں اور تلے ہوئے پکوڑے رکھے تھے۔ ایک لمحے کے لیے سارہ کو ٹھنڈا شربت پیتے دیکھ کر بلال تھوڑا چڑچڑا ہو گیا۔ اس کا تھکا چہرہ دیکھ کر امی پیار سے مسکرائیں اور پوچھا، \"بلال، کیا تمہیں یاد ہے ہم روزہ کیوں رکھتے ہیں؟\" بلال نے رک کر سوچا اور بولا، \"تاکہ ہم اللہ کا شکر ادا کریں، صبر سیکھیں اور بھوکے لوگوں کا حال سمجھ سکیں۔\" بلال نے خوش ہو کر امی سے کہا کہ وہ دروازے کے باہر بیٹھے بوڑھے چوکیدار بابا مجید کے لیے بھی کھانا، کھجوریں اور ٹھنڈا پانی رکھ دیں۔ بابا مجید کو کھانا دیتے ہوئے بلال اپنی پیاس بالکل بھول گیا! مغرب کی اذان ہوتے ہی بلال نے مسکراتے بابا مجید کے ساتھ اپنا پہلا روزہ کھولا۔",
+          "moral": "روزہ ہمیں صبر، اللہ کا شکر ادا کرنا اور دوسروں کا خیال رکھنا سکھاتا ہے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-046-RMU",
+          "dir": "ltr",
+          "title": "Bilal Ka Pehla Roza",
+          "story": "Nau saala Bilal apne pehle roze ke liye subah sooraj nikalne se pehle Ammi Abbu ke sath jaaga aur garam paratha aur meethi dahi khayi. Bilal bohot khush tha aur usne poora din sabar aur khushi se guzarne ka wada kiya. Magar shaam ke qareeb dhoop tez mehsoos hui aur Bilal ka gala sookhne laga! Bawarchi khane ke paas se guzarte hue usne dekha ke Ammi uski chhe saala behan Sara ke liye thanda gulabi doodh nikaal rahi thin, aur paas hi meethi khajoorein aur tale hue pakore rakhe the. Ek lamhe ke liye Sara ko thanda sharbat peete dekh kar Bilal thoda chidchida ho gaya. Uska thaka chehra dekh kar Ammi pyar se muskurayin aur poocha, \"Bilal, kya tumhein yaad hai hum roza kyun rakhte hain?\" Bilal ne ruk kar socha aur bola, \"Taake hum Allah ka shukar ada karein, sabar seekhein aur bhooke logon ka haal samajh sakein.\" Bilal ne khush ho kar Ammi se kaha ke woh darwaze ke bahar baithe boorhe chaukidar Baba Majeed ke liye bhi khana, khajoorein aur thanda paani rakh dein. Baba Majeed ko khana dete hue Bilal apni pyaas bilkul bhool gaya! Maghrib ki azaan hote hi Bilal ne muskurate Baba Majeed ke sath apna pehla roza khola.",
+          "moral": "Roza humein sabar, Allah ka shukar ada karna aur doosron ka khayal rakhna sikhata hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": ["Bilal first fast story", "Ramzan kids story", "Islamic bedtime stories for children", "kids story app"],
+        "ur_rmu": ["بلال کا پہلا روزہ کہانی", "بچوں کی اسلامی کہانیاں", "bilal ka pehla roza kahani", "ramzan kids stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-047",
+      "category_code": "C-008",
+      "story_number_in_category": 2,
+      "topic": "The Three Eidi Boxes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-047-EN",
+          "dir": "ltr",
+          "title": "The Best Eid Gift",
+          "story": "On bright Eid morning, after morning prayer, Grandfather smiled warmly and handed three wrapped boxes to Amina, Hamza, and little Zain. Inside each box sat crisp Eidi notes! Excitedly, Hamza counted his money and cheered, \"I will buy a shiny red racing car today!\" Little Zain hugged his notes happily, saying, \"I want sweet lemon candies and a green balloon!\" Eight-year-old Amina smiled too, yet as she looked out the kitchen window, she spotted little Fariha, the daughter of their kind house helper Aunt Sakina, wearing faded old slippers on Eid day. Gently, Amina walked over to her brothers and shared what she saw. \"We already have new clothes and toys,\" Amina said softly. \"What if each of us puts some money from our Eidi box together to buy shiny Eid shoes and red bangles for Fariha?\" Hamza looked at his money and nodded brightly, \"Yes! That sounds even better than a toy car!\" Little Zain happily dropped his biggest note into Amina's hand too! Hurrying to the corner shop with Grandfather, they bought bright pink shoes and sparkling glass bangles. Seeing Fariha spin around joyfully in her new Eid shoes gave all three children the happiest Eid ever!",
+          "moral": "Sharing happiness on Eid brings the greatest joy of all.",
+          "word_count": 199
+        },
+        "ur": {
+          "lang_code": "CS-047-UR",
+          "dir": "rtl",
+          "title": "عیدی کے تین ڈبے",
+          "story": "عید کی روشن صبح نماز کے بعد دادا جان نے مسکرا کر آمنہ، حمزہ اور ننھے زین کو تین خوبصورت ڈبے دیے۔ ہر ڈبے میں عیدی کے نئے نوٹ رکھے تھے! حمزہ نے خوشی سے اپنے پیسے گنے اور بولا، \"آج میں لال دوڑنے والی گاڑی خریدوں گا!\" ننھا زین بولا، \"مجھے میٹھی ٹافیاں اور ہرا غبارہ لینا ہے!\" آٹھ سالہ آمنہ بھی مسکرائی، مگر باورچی خانے کی کھڑکی سے باہر دیکھ کر اس کی نظر سکینہ خالہ کی چھوٹی بیٹی فریحہ پر پڑی، جس نے عید کے دن بھی پرانے اور گھسے ہوئے جوتے پہنے تھے۔ آمنہ نے جا کر اپنے بھائیوں کو بتایا اور نرمی سے کہا، \"ہمارے پاس نئے کپڑے اور کھلونے تو پہلے سے ہیں۔ کیوں نہ ہم تینوں اپنے ڈبوں سے تھوڑی تھوڑی عیدی ملا کر فریحہ کے لیے نئے جوتے اور لال چوڑیاں خرید لیں؟\" حمزہ نے فوراً سر ہلایا، \"ہاں! یہ کھلونا گاڑی سے بھی زیادہ اچھا کام ہے!\" ننھے زین نے بھی اپنا بڑا نوٹ آمنہ کے ہاتھ میں رکھ دیا۔ دادا جان کے ساتھ دکان جا کر انہوں نے چمکتے گلابی جوتے اور چوڑیاں خریدیں۔ فریحہ کو خوشی سے گھومتی ہوئی دیکھ کر تینوں کو سب سے پیاری عید ملی۔",
+          "moral": "عید پر دوسروں کے ساتھ خوشیاں بانٹنا سب سے بڑی خوشی دیتا ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-047-RMU",
+          "dir": "ltr",
+          "title": "Eidi Ke Teen Dabbay",
+          "story": "Eid ki roshan subah namaz ke baad Dada Jaan ne muskura kar Amina, Hamza aur nanhe Zain ko teen khoobsurat dabbay diye. Har dabbe mein Eidi ke naye note rakhe the! Hamza ne khushi se apne paise gine aur bola, \"Aaj main laal daudne wali gari khareedoon ga!\" Nanha Zain bola, \"Mujhe meethi toffeeyan aur hara ghubbara lena hai!\" Aath saala Amina bhi muskurayi, magar bawarchi khane ki khidki se bahar dekh kar uski nazar Sakina Khala ki choti beti Fariha par padi, jisne Eid ke din bhi purane aur ghise hue joote pehne the. Amina ne ja kar apne bhaiyon ko bataya aur narmi se kaha, \"Hamare paas naye kapray aur khilone toh pehle se hain. Kyun na hum teeno apne dabbon se thodi thodi Eidi mila kar Fariha ke liye naye joote aur laal chudiyan khareed lein?\" Hamza ne fauran sar hilaya, \"Haan! Yeh khilona gari se bhi zyada acha kaam hai!\" Nanhe Zain ne bhi apna bada note Amina ke haath mein rakh diya. Dada Jaan ke sath dukaan ja kar unhon ne chamakte gulabi joote aur chudiyan khareedein. Fariha ko khushi se ghoomti hui dekh kar teeno ko sab se pyari Eid mili.",
+          "moral": "Eid par doosron ke sath khushiyan baantna sab se badi khushi deta hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": ["Eid gift story for kids", "sharing Eidi moral tale", "Muslim kids stories app", "ages 6 to 10 reading"],
+        "ur_rmu": ["عیدی کے تین ڈبے کہانی", "عید پر خوشیاں بانٹنا", "eidi ke teen dabbay kahani", "eid kids stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-048",
+      "category_code": "C-008",
+      "story_number_in_category": 3,
+      "topic": "The Little Boy's Charity",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-048-EN",
+          "dir": "ltr",
+          "title": "Rayyan's Quiet Coin Box",
+          "story": "For two whole months, seven-year-old Rayyan dropped every saved coin into his little green clay money box. He dreamed of buying a shiny willow cricket bat before the spring holidays! One breezy Friday after afternoon prayers, Rayyan walked home beside his father past the stone mosque gate. Sitting quietly near the corner sat old flower seller Chacha Noor, rubbing his cold hands together while staring sadly at his broken wooden cart wheel. His thin cotton shawl was torn, and nobody had bought a single rose yet! Looking closely, Rayyan remembered his Islamic teacher's kind words: \"Even a small silent charity brings huge blessings from Allah and warms two hearts at once.\" Holding his father's hand gently, Rayyan whispered, \"Abbu, can we break my green money box today? I still have my old wooden bat, and Chacha Noor really needs a warm wool shawl and a strong new wheel!\" Smiling proudly, his father nodded warmly. Quietly, they bought a thick brown shawl from the market and paid the carpenter to fix Chacha Noor's cart wheel before evening. Walking home, Rayyan smiled brightly, realizing giving charity felt far sweeter than owning ten new bats.",
+          "moral": "Giving charity quietly for Allah's sake brings peace and blessings.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-048-UR",
+          "dir": "rtl",
+          "title": "ریان کا ننھا صدقہ",
+          "story": "دو مہینے سے سات سالہ ریان اپنے پیسے مٹی کی چھوٹی سی ہری گولک میں جمع کر رہا تھا۔ اس کا خواب تھا کہ چھٹیوں سے پہلے نیا کرکٹ بلا خریدے! ایک ٹھنڈے جمعہ کو نماز کے بعد ریان اپنے ابو کے ساتھ مسجد کے دروازے کے باہر سے گزر رہا تھا۔ کونے میں پھول بیچنے والے بوڑھے نور چچا بیٹھے سردی سے ہاتھ مل رہے تھے اور اپنے ٹھیلے کا ٹوٹا ہوا پہیہ دیکھ کر اداس تھے۔ ان کی پتلی چادر پھٹی ہوئی تھی اور ابھی تک کوئی پھول نہیں بکا تھا! ریان کو اپنے استاد کی پیاری بات یاد آ گئی، \"چھوٹا سا خاموش صدقہ بھی اللہ کو بہت پسند آتا ہے اور دو دلوں کو خوشی دیتا ہے۔\" ابو کا ہاتھ تھام کر ریان نے آہستہ سے کہا، \"ابو، کیا ہم آج میری ہری گولک کھول لیں؟ میرے پاس پرانا بلا ابھی موجود ہے، اور نور چچا کو گرم چادر اور نئے پہیے کی زیادہ ضرورت ہے!\" ابو نے فخر سے مسکرا کر ہاں کر دی۔ دونوں نے بازار سے گرم بھوری چادر خریدی اور نور چچا کا ٹھیلا ٹھیک کرا دیا۔ ریان کو لگا کہ صدقہ دینے کی خوشی دس نئے بلوں سے بھی زیادہ میٹھی ہے۔",
+          "moral": "اللہ کی رضا کے لیے خاموشی سے صدقہ دینا دل کو سکون اور زندگی میں برکت دیتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-048-RMU",
+          "dir": "ltr",
+          "title": "Rayyan Ka Nanha Sadqa",
+          "story": "Do mahine se saat saala Rayyan apne paise mitti ki choti si hari gullak mein jama kar raha tha. Uska khwab tha ke chhutiyon se pehle naya cricket balla khareede! Ek thande Jummah ko namaz ke baad Rayyan apne Abbu ke sath masjid ke darwaze ke bahar se guzar raha tha. Kone mein phool bechne wale boorhe Noor Chacha baithe sardi se haath mal rahe the aur apne thele ka toota hua pahiya dekh kar udaas the. Unki patli chadar phati hui thi aur abhi tak koi phool nahi bika tha! Rayyan ko apne ustad ki pyari baat yaad aa gayi, \"Chota sa khamosh sadqa bhi Allah ko bohot pasand aata hai aur do dilon ko khushi deta hai.\" Abbu ka haath thaam kar Rayyan ne aahista se kaha, \"Abbu, kya hum aaj meri hari gullak khol lein? Mere paas purana balla abhi maujood hai, aur Noor Chacha ko garam chadar aur naye pahiye ki zyada zaroorat hai!\" Abbu ne fakhar se muskura kar haan kar di. Dono ne bazaar se garam bhoori chadar khareedi aur Noor Chacha ka thela theek kara diya. Rayyan ko laga ke sadqa dene ki khushi das naye ballon se bhi zyada meethi hai.",
+          "moral": "Allah ki raza ke liye khamoshi se sadqa dena dil ko sukoon aur zindagi mein barkat deta hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": ["charity story for Muslim kids", "Sadaqah moral story", "Islamic children stories app", "bedtime reading"],
+        "ur_rmu": ["ننھے بچے کا صدقہ کہانی", "صدقہ کی فضیلت", "nanhe bache ka sadqa kahani", "bachon ki islami kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-049",
+      "category_code": "C-008",
+      "story_number_in_category": 4,
+      "topic": "The Honest Shopkeeper",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-049-EN",
+          "dir": "ltr",
+          "title": "The Two Stuck Notes",
+          "story": "Uncle Yousuf ran a neat little fruit and spice shop where ten-year-old nephew Tariq helped every afternoon after school. Uncle Yousuf always reminded Tariq, \"Full weight and clean earnings bring Allah's real blessing, even when coins seem few.\" One busy Tuesday evening, a hurried traveler named Farhan stopped by before catching the last village bus. He bought sweet brown dates, roasted almonds, and pure mountain honey, paid quickly, and ran straight toward the bus stand! Twenty minutes later, while tidying the wooden cash box, Tariq gasped! Two crisp bank notes had stuck tightly together, meaning Farhan had accidentally paid twice! \"Should we keep it as lucky profit?\" Tariq asked curiously. Uncle Yousuf shook his head firmly and smiled, \"No, Tariq. Only honest, halal earnings stay blessed!\" Looking inside a small paper bag Farhan dropped beside the counter, they noticed a local tailor shop address printed near the village bus stop. Locking the shop early, Uncle Yousuf and Tariq cycled briskly down the road and caught Farhan just before his bus departed. Amazed and grateful, Farhan thanked them warmly, telling everyone in his village about Uncle Yousuf's honest shop.",
+          "moral": "Honest and halal earnings always bring respect and true blessings.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-049-UR",
+          "dir": "rtl",
+          "title": "آپس میں جڑے دو نوٹ",
+          "story": "یوسف چچا کی پھلوں اور میووں کی ایک صاف ستھری چھوٹی دکان تھی جہاں دس سالہ بھتیجا طارق روز اسکول کے بعد مدد کرتا۔ یوسف چچا ہمیشہ کہتے، \"پورا وزن اور حلال کمائی میں اللہ کی برکت ہوتی ہے، چاہے پیسے کم ہی نظر آئیں۔\" منگل کی ایک مصروف شام کو فرحان نام کا ایک مسافر گاؤں کی آخری بس پکڑنے سے پہلے دکان پر آیا۔ اس نے میٹھی کھجوریں، بادام اور خالص شہد خریدا، جلدی سے پیسے دیے اور بس کے اڈے کی طرف دوڑ پڑا! بیس منٹ بعد لکڑی کا گلہ سمیٹتے ہوئے طارق حیران رہ گیا! دو نئے نوٹ آپس میں جڑے ہوئے تھے، یعنی فرحان نے غلطی سے دگنے پیسے دے دیے تھے! طارق نے پوچھا، \"چچا جان، کیا ہم یہ اضافی پیسے منافع سمجھ کر رکھ لیں؟\" یوسف چچا نے نرمی سے سر ہلایا، \"نہیں طارق، صرف ایماندار اور حلال کمائی میں ہی برکت رہتی ہے!\" فرحان کے گرائے ہوئے کاغذی لفافے پر گاؤں کے بس اڈے کے پاس درزی کی دکان کا پتا لکھا تھا۔ دکان جلدی بند کر کے یوسف چچا اور طارق سائیکل چلا کر بس نکلنے سے پہلے فرحان تک پہنچ گئے اور اضافی پیسے واپس کر دیے۔ فرحان نے حیران ہو کر شکریہ ادا کیا اور پورے گاؤں میں ان کی ایمانداری کا چرچا کیا۔",
+          "moral": "حلال کمائی اور ایمانداری سے کاروبار کرنے میں عزت اور اللہ کی برکت ہوتی ہے۔",
+          "word_count": 215
+        },
+        "rmu": {
+          "lang_code": "CS-049-RMU",
+          "dir": "ltr",
+          "title": "Aapas Mein Jude Do Note",
+          "story": "Yousuf Chacha ki phalon aur mewon ki ek saaf suthri choti dukaan thi jahan das saala bhatija Tariq roz school ke baad madad karta. Yousuf Chacha hamesha kehte, \"Poora wazan aur halal kamai mein Allah ki barkat hoti hai, chahe paise kam hi nazar aayein.\" Mangal ki ek masroof shaam ko Farhan naam ka ek musafir gaon ki aakhri bus pakadne se pehle dukaan par aaya. Usne meethi khajoorein, badam aur khalis shehad khareeda, jaldi se paise diye aur bus ke adde ki taraf daud pada! Bees minute baad lakri ka galla samet'te hue Tariq hairan reh gaya! Do naye note aapas mein jude hue the, yani Farhan ne ghalti se dugne paise de diye the! Tariq ne poocha, \"Chacha Jaan, kya hum yeh izafi paise munafa samajh kar rakh lein?\" Yousuf Chacha ne narmi se sar hilaya, \"Nahi Tariq, sirf imaandar aur halal kamai mein hi barkat rehti hai!\" Farhan ke giraye hue kaghazi lifafe par gaon ke bus adde ke paas darzi ki dukaan ka pata likha tha. Dukaan jaldi band kar ke Yousuf Chacha aur Tariq cycle chala kar bus nikalne se pehle Farhan tak pohanch gaye aur izafi paise wapas kar diye. Farhan ne hairan ho kar shukriya ada kiya aur poore gaon mein unki imaandari ka charcha kiya.",
+          "moral": "Halal kamai aur imaandari se karobar karne mein izzat aur Allah ki barkat hoti hai.",
+          "word_count": 213
+        }
+      },
+      "seo_keywords": {
+        "en": ["honest shopkeeper Islamic story", "halal earnings story for kids", "kids moral stories app", "short stories"],
+        "ur_rmu": ["ایماندار دکاندار کی کہانی", "حلال کمائی کی برکت", "imaandar dukandaar kahani", "bachon ki islami stories"]
+      }
+    },
+    {
+      "story_code": "CS-050",
+      "category_code": "C-008",
+      "story_number_in_category": 5,
+      "topic": "The Promise Keeper",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-050-EN",
+          "dir": "ltr",
+          "title": "Usman's Four O'Clock Promise",
+          "story": "Ten-year-old Usman promised his seven-year-old neighbor, Taimoor, that he would walk him safely to the neighborhood Quran class at four o'clock every Thursday. Taimoor's leg still wore a soft bandage after a bicycle fall, so walking alone felt hard for him. At half past three that afternoon, Usman's favorite cousin, Kamran, stopped by on a shiny motorbike smiling brightly. \"Hurry, Usman! My father is treating us to cold pistachio ice cream and taking us to watch the big neighborhood cricket match!\" Usman's eyes sparkled immediately, because he loved pistachio ice cream more than anything! Reaching for his shoes, Usman suddenly glanced at the wall clock. It was almost four o'clock! Nobody else could walk Taimoor safely down the busy street today. For a moment, Usman wanted to send a quick excuse, yet he remembered his mother's wise lesson: \"A true Muslim always keeps every promise, even to a young child.\" Smiling calmly, Usman thanked Kamran politely and stayed back. At exactly four o'clock, Usman knocked gently on Taimoor's gate. Taimoor cheered happily! Afterward, Usman's proud mother rewarded him with cold mango milk, sweeter than any ice cream.",
+          "moral": "Keeping every promise builds strong trust and pleases Allah.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-050-UR",
+          "dir": "rtl",
+          "title": "عثمان کا چار بجے کا وعدہ",
+          "story": "دس سالہ عثمان نے اپنے سات سالہ پڑوسی تیمور سے وعدہ کیا تھا کہ وہ ہر جمعرات کو چار بجے اسے حفاظت سے قرآن کلاس لے کر جائے گا۔ سائیکل سے گرنے کے بعد تیمور کے پاؤں پر پٹی بندھی تھی، اس لیے اکیلے چلنا مشکل تھا۔ اس دوپہر ساڑھے تین بجے عثمان کا چچازاد بھائی کامران چمکتی موٹرسائیکل پر خوشی سے آیا اور بولا، \"جلدی آؤ عثمان! ابو ہمیں ٹھنڈی پستہ آئس کریم کھلانے اور بڑا کرکٹ میچ دکھانے لے جا رہے ہیں!\" عثمان کی آنکھیں خوشی سے چمک اٹھیں، کیونکہ اسے پستہ آئس کریم بہت پسند تھی! جوتے اٹھاتے ہوئے عثمان نے اچانک دیوار والی گھڑی دیکھی۔ چار بجنے والے تھے! آج تیمور کو سڑک پار کرانے والا کوئی اور نہیں تھا۔ ایک پل کے لیے عثمان نے کوئی بہانہ سوچا، مگر اسے امی کی نصیحت یاد آ گئی، \"سچا مسلمان اپنا ہر وعدہ پورا کرتا ہے، چاہے وہ چھوٹے بچے سے ہی کیا ہو۔\" عثمان نے نرمی سے کامران کا شکریہ ادا کیا اور رک گیا۔ ٹھیک چار بجے عثمان نے تیمور کا دروازہ کھٹکھٹایا، اور تیمور خوشی سے جھوم اٹھا! بعد میں امی نے عثمان کو ٹھنڈا آم والا دودھ دیا جو ہر آئس کریم سے زیادہ میٹھا تھا۔",
+          "moral": "اپنا ہر وعدہ پورا کرنا لوگوں کا بھروسہ جیتتا ہے اور اللہ کو خوش کرتا ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-050-RMU",
+          "dir": "ltr",
+          "title": "Usman Ka Chaar Baje Ka Wada",
+          "story": "Das saala Usman ne apne saat saala padosi Taimoor se wada kiya tha ke woh har Jumerat ko chaar baje use hifazat se Quran class le kar jaye ga. Cycle se girne ke baad Taimoor ke paon par patti bandhi thi, isliye akele chalna mushkil tha. Us dopehar saadhe teen baje Usman ka chachazad bhai Kamran chamakti motorcycle par khushi se aaya aur bola, \"Jaldi aao Usman! Abbu humein thandi pista ice cream khilane aur bada cricket match dikhane le ja rahe hain!\" Usman ki aankhein khushi se chamak uthin, kyunki use pista ice cream bohot pasand thi! Joote uthate hue Usman ne achanak deewar wali ghadi dekhi. Chaar bajne wale the! Aaj Taimoor ko sarak paar karane wala koi aur nahi tha. Ek pal ke liye Usman ne koi bahana socha, magar use Ammi ki naseehat yaad aa gayi, \"Sacha Musalman apna har wada poora karta hai, chahe woh chote bache se hi kiya ho.\" Usman ne narmi se Kamran ka shukriya ada kiya aur ruk gaya. Theek chaar baje Usman ne Taimoor ka darwaza khatkhataya, aur Taimoor khushi se jhoom utha! Baad mein Ammi ne Usman ko thanda aam wala doodh diya jo har ice cream se zyada meetha tha.",
+          "moral": "Apna har wada poora karna logon ka bharosa jeet'ta hai aur Allah ko khush karta hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": ["promise keeper Islamic story", "keeping promises for kids", "Muslim moral stories app", "ages 6 to 10 reading"],
+        "ur_rmu": ["وعدہ نبھانے والا بچہ کہانی", "وعدہ پورا کرنے کی اہمیت", "wada nibhane wala bacha kahani", "bachon ki islami kahaniyan"]
+      }
+    }
+  ]
+}

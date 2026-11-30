@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-17",
+  "category_code": "C-015",
+  "story_codes": [
+    "CS-081",
+    "CS-082",
+    "CS-083",
+    "CS-084",
+    "CS-085"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-081",
+      "category_code": "C-015",
+      "story_number_in_category": 1,
+      "topic": "The Dolphin's Rescue Mission",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-081-EN",
+          "dir": "ltr",
+          "title": "Zora and the Tangled Sea Turtle",
+          "story": "In the sunny blue Arabian Sea near quiet rocks lived a cheerful young silver dolphin named Zora. Every morning, Zora leaped over gentle sparkling waves playing tag with colorful striped reef fish. One breezy afternoon, while chasing floating seaweed, Zora heard soft, frightened squeaks coming from behind a tall coral rock! Swimming swiftly around the corner, she discovered a tiny green sea turtle named Tutu trapped inside a tangled piece of old broken fishing rope! Poor Tutu flapped his little flippers hard, yet the thick wet rope pulled tighter around his shell. Knowing she needed sharp helpers quickly, smart Zora swam straight over to two friendly yellow crabs, Piku and Miku, resting on a flat rock. Explaining Tutu's trouble calmly, Zora gave them a smooth ride on her sleek silver back! Reaching the trapped turtle, Piku and Miku used their strong claws carefully like tiny scissors, snipping one thick rope strand at a time without hurting Tutu's shell. Soon, snap! Tutu swam free! Joyfully, Zora guided Tutu safely back to his grateful mother near the warm sandy shore, and everyone cheered together happily for their brave ocean rescue.",
+          "moral": "Teamwork and kind help can rescue friends from big trouble.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-081-UR",
+          "dir": "rtl",
+          "title": "زورا کا سمندری بچاؤ مشن",
+          "story": "دھوپ سے چمکتے نیلے سمندر میں چٹانوں کے پاس زورا نام کی ایک خوش مزاج چاندی جیسی ڈولفن رہتی تھی۔ ہر صبح زورا لہروں پر چھلانگیں لگاتی اور رنگین مچھلیوں کے ساتھ پکڑن پکڑائی کھیلتی۔ ایک دوپہر تیرتے پودوں کے پیچھے جاتے ہوئے زورا نے ایک بڑی چٹان کے پیچھے سے ڈری ہوئی ہلکی آوازیں سنیں! تیزی سے مڑ کر دیکھا تو ٹوٹو نام کا ایک ننھا ہرا سمندری کچھوا مچھلی پکڑنے والی پرانی ٹوٹی رسی میں الجھا ہوا تھا! بیچارے ٹوٹو نے اپنے چھوٹے پاؤں بہت چلائے، مگر گیلی موٹی رسی اس کے خول کے گرد اور کس گئی۔ ہوشیار زورا فوراً سمجھ گئی کہ اسے تیز مددگاروں کی ضرورت ہے، اس لیے وہ چپٹی چٹان پر بیٹھے دو دوستانہ پیلے کیکڑوں پیکو اور میکو کے پاس گئی۔ زورا نے انہیں پیار سے ٹوٹو کی مشکل بتائی اور اپنی چمکتی پیٹھ پر بٹھا کر تیزی سے واپس آئی! پیکو اور میکو نے اپنے مضبوط پنجوں کو چھوٹی قینچی کی طرح احتیاط سے چلایا اور ٹوٹو کو چوٹ لگائے بغیر ایک ایک رسی کاٹ دی۔ جلد ہی ٹوٹو آزاد ہو گیا! خوش ہو کر زورا نے ٹوٹو کو ریتیلے کنارے پر اس کی ماں کے پاس پہنچایا، اور سب نے اس بہادری پر خوشی منائی۔",
+          "moral": "مل جل کر کام کرنے اور مدد کرنے سے مشکل میں پھنسے دوستوں کو بچایا جا سکتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-081-RMU",
+          "dir": "ltr",
+          "title": "Zora Ka Samandari Bachao Mission",
+          "story": "Dhoop se chamakte neele samandar mein chattanon ke paas Zora naam ki ek khush-mizaj chandi jaisi dolphin rehti thi. Har subah Zora lehron par chhalangein lagati aur rangeen machliyon ke sath pakran-pakrai khelti. Ek dopehar tairte paudon ke peeche jaate hue Zora ne ek badi chattan ke peeche se dari hui halki aawazein sunin! Tezi se mud kar dekha toh Tutu naam ka ek nanha hara samandari kachhua machli pakadne wali purani tooti rassi mein uljha hua tha! Bechaare Tutu ne apne chote paon bohot chalaye, magar geeli moti rassi uske khol ke gird aur kas gayi. Hoshyar Zora fauran samajh gayi ke use tez madadgaron ki zaroorat hai, isliye woh chapti chattan par baithe do dostana peele kekron Piku aur Miku ke paas gayi. Zora ne unhein pyar se Tutu ki mushkil batayi aur apni chamakti peeth par bitha kar tezi se wapas aayi! Piku aur Miku ne apne mazboot panjon ko choti qainchi ki tarah ehtiyat se chalaya aur Tutu ko chot lagaye baghair ek ek rassi kaat di. Jald hi Tutu aazad ho gaya! Khush ho kar Zora ne Tutu ko raiteele kinare par uski maan ke paas pohanchaya, aur sab ne is bahaduri par khushi manayi.",
+          "moral": "Mil jul kar kaam karne aur madad karne se mushkil mein phanse doston ko bachaya ja sakta hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "dolphin rescue story for kids",
+          "ocean adventure kids tale",
+          "sea animals stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ڈولفن کا بچاؤ مشن کہانی",
+          "سمندری جانوروں کی کہانیاں",
+          "dolphin rescue kahani",
+          "bachon ki samandari kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-082",
+      "category_code": "C-015",
+      "story_number_in_category": 2,
+      "topic": "The Little Mermaid's Pearl",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-082-EN",
+          "dir": "ltr",
+          "title": "Neelam and the Lost Pink Pearl",
+          "story": "Deep beneath clear ocean waves lived a kind young mermaid named Neelam, who loved singing to baby seahorses and cleaning shiny seashells. One morning, while swimming past a sunken wooden rowboat, Neelam spotted a glowing pink pearl resting inside a half-open velvet pouch! \"Ooh, how pretty!\" Neelam whispered joyfully, thinking it would look lovely on her seaweed crown. Just as she swam happily homeward, she noticed old Grandma Oyster sitting beside a smooth rock looking terribly sad. Gently stopping beside her, Neelam asked softly, \"Why are you crying, Grandma Oyster?\" Wiping a tear, Grandma Oyster sighed, \"I saved one rare pink pearl for my granddaughter's winter necklace, yet strong morning waves washed my little velvet pouch away!\" Looking at the shiny pink pearl in her own hand, Neelam felt tempted to stay silent and keep it. Remembering her mother's lesson about honesty, Neelam smiled warmly and held out the velvet pouch. \"Look, Grandma! I found your lost pearl near the old boat!\" Overjoyed, Grandma Oyster hugged Neelam kindly and gifted her a lovely singing white shell that played sweet ocean music every evening at bedtime.",
+          "moral": "Honesty brings greater happiness than keeping something that belongs to others.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-082-UR",
+          "dir": "rtl",
+          "title": "نیلم اور کھویا ہوا گلابی موتی",
+          "story": "صاف سمندری لہروں کے نیچے نیلم نام کی ایک مہربان ننھی جل پری رہتی تھی، جسے ننھی مچھلیوں کو گیت سنانا اور سیپیاں صاف کرنا بہت پسند تھا۔ ایک صبح پرانی ڈوبی ہوئی کشتی کے پاس تیرتے ہوئے نیلم کو ایک کھلی مخملی تھیلی میں چمکتا ہوا گلابی موتی ملا! نیلم خوشی سے بولی، \"واہ، کتنا پیارا ہے!\" اس نے سوچا کہ یہ اس کے تاج پر خوب جچے گا۔ گھر جاتے ہوئے اس نے دیکھا کہ بوڑھی سیپی اماں چٹان کے پاس بیٹھی بہت اداس رو رہی تھیں۔ نیلم نے پیار سے پوچھا، \"سیپی اماں، آپ کیوں رو رہی ہیں؟\" انہوں نے آنسو پونچھ کر کہا، \"میں نے اپنی پوتی کے ہار کے لیے ایک انمول گلابی موتی رکھا تھا، مگر صبح کی تیز لہر میری مخملی تھیلی بہا لے گئی!\" اپنے ہاتھ میں موجود گلابی موتی کو دیکھ کر ایک پل کے لیے نیلم کا دل للچایا۔ مگر اسے امی کی ایمانداری والی نصیحت یاد آ گئی۔ نیلم نے مسکرا کر تھیلی آگے بڑھائی اور بولی، \"دیکھیے اماں! مجھے آپ کا موتی پرانی کشتی کے پاس سے مل گیا!\" خوشی سے سیپی اماں نے نیلم کو گلے لگایا اور رات کو سونے کے وقت میٹھے گیت سنانے والی سفید سیپی تحفے میں دی۔",
+          "moral": "ایمانداری سے دوسروں کی چیز واپس لوٹانے میں سب سے بڑی خوشی ملتی ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-082-RMU",
+          "dir": "ltr",
+          "title": "Neelam Aur Khoya Hua Gulabi Moti",
+          "story": "Saaf samandari lehron ke neeche Neelam naam ki ek meherban nanhi jal-pari rehti thi, jise nanhi machliyon ko geet sunana aur seepiyan saaf karna bohot pasand tha. Ek subah purani doobi hui kashti ke paas tairte hue Neelam ko ek khuli makhmali thaili mein chamakta hua gulabi moti mila! Neelam khushi se boli, \"Wah, kitna pyara hai!\" Usne socha ke yeh uske taaj par khoob jache ga. Ghar jaate hue usne dekha ke boorhi Seepi Amma chattan ke paas baithi bohot udaas ro rahi thin. Neelam ne pyar se poocha, \"Seepi Amma, aap kyun ro rahi hain?\" Unhon ne aansoo ponchh kar kaha, \"Maine apni poti ke haar ke liye ek anmol gulabi moti rakha tha, magar subah ki tez lehar meri makhmali thaili baha le gayi!\" Apne haath mein maujood gulabi moti ko dekh kar ek pal ke liye Neelam ka dil lalchaya. Magar use Ammi ki imaandari wali naseehat yaad aa gayi. Neelam ne muskura kar thaili aage badhayi aur boli, \"Dekhiye Amma! Mujhe aapka moti purani kashti ke paas se mil gaya!\" Khushi se Seepi Amma ne Neelam ko gale lagaya aur raat ko sone ke waqt meethe geet sunane wali safed seepi tohfe mein di.",
+          "moral": "Imaandari se doosron ki cheez wapas lautane mein sab se badi khushi milti hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little mermaid pearl story",
+          "honesty mermaid tale for kids",
+          "ocean fairy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھی جل پری کا موتی کہانی",
+          "ایمانداری اور محبت کی کہانی",
+          "nanhi jal pari ka moti kahani",
+          "bachon ki samandari kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-083",
+      "category_code": "C-015",
+      "story_number_in_category": 3,
+      "topic": "The Octopus Who Painted the Sea",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-083-EN",
+          "dir": "ltr",
+          "title": "Otto's Colorful Coral Festival",
+          "story": "In a quiet rocky bay lived a cheerful purple octopus named Otto who had eight busy arms and a heart full of bright ideas. Unlike dull grey stones around his home, Otto loved pretty colors! One week, after a strong winter storm shook the ocean floor, all the bright coral plants turned pale and muddy, making the little reef fish look gloomy and quiet. Wanting to cheer up his underwater neighborhood, Otto smiled brightly and thought of a wonderful art plan! Using colorful natural berry juices, bright yellow sponge dust, and shiny crushed shells gathered gently from the ocean sand, Otto mixed seven bowls of safe sea paint inside empty clam shells! Holding one soft sea-sponge brush in each of his eight clever arms, Otto danced joyfully past the rocks painting bright smiling suns on flat stones, rosy flowers on empty shells, and rainbow stripes along sandy trails! Soon, dozens of delighted little fish swam out giggling and helping him hang colorful seaweed ribbons everywhere. When the Ocean Festival began that evening, everyone cheered loudly for Otto's colorful art, realizing one creative friend can brighten the gloomiest day!",
+          "moral": "Creativity and kindness bring bright joy to everyone around you.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-083-UR",
+          "dir": "rtl",
+          "title": "اوٹو کے رنگوں بھرا سمندری میلہ",
+          "story": "سمندر کے ایک پُرسکون پتھریلے کونے میں اوٹو نام کا ایک خوش مزاج جامنی آکٹوپس رہتا تھا جس کے آٹھ مصروف بازو تھے اور دل نئے خیالات سے بھرا ہوا تھا۔ اوٹو کو رنگین چیزیں بہت اچھی لگتی تھیں! ایک ہفتے سردیوں کے تیز طوفان سے سمندر کا فرش ہل گیا، جس سے رنگین پودے مٹی میں دھندلے ہو گئے اور چھوٹی مچھلیاں اداس ہو کر بیٹھ گئیں۔ اپنے سمندری محلے کو خوش کرنے کے لیے اوٹو نے ایک خوبصورت منصوبہ سوچا! اس نے سمندری ریت سے چمکتی سیپیوں کا چورا، پیلے پودوں کا رنگ اور قدرتی رس جمع کر کے خالی سیپیوں کے سات پیالوں میں محفوظ سمندری رنگ گھولے! اپنے آٹھوں بازوؤں میں ایک ایک نرم برش پکڑ کر اوٹو خوشی سے ناچتا ہوا چٹانوں پر مسکراتے سورج، خالی سیپیوں پر گلابی پھول اور ریتیلے راستوں پر سات رنگوں کی لکیریں بنانے لگا! جلد ہی درجنوں خوش مچھلیاں ہنستے ہوئے باہر آئیں اور رنگین پودوں کی لڑیاں لٹکانے میں اس کی مدد کرنے لگیں۔ شام کو سمندری میلے میں سب نے اوٹو کے رنگوں کے لیے خوشی سے تالیاں بجائیں! سب نے جانا کہ ایک فنکار دوست اداس دن کو بھی روشن کر سکتا ہے۔",
+          "moral": "نئے خیالات اور نیکی سے اداس ماحول کو بھی خوشیوں سے بھرا جا سکتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-083-RMU",
+          "dir": "ltr",
+          "title": "Otto Ke Rangon Bhara Samandari Mela",
+          "story": "Samandar ke ek pur-sukoon pathreele kone mein Otto naam ka ek khush-mizaj jamni octopus rehta tha jiske aath masroof bazu the aur dil naye khayalat se bhara hua tha. Otto ko rangeen cheezein bohot achi lagti thin! Ek hafte sardiyon ke tez toofan se samandar ka farsh hil gaya, jisse rangeen paude mitti mein dhundle ho gaye aur choti machliyan udaas ho kar baith gayin. Apne samandari mohalle ko khush karne ke liye Otto ne ek khoobsurat mansooba socha! Usne samandari rait se chamakti seepiyon ka choora, peele paudon ka rang aur qudrati ras jama kar ke khali seepiyon ke saat pyalon mein mehfooz samandari rang ghole! Apne aathon bazuon mein ek ek narm brush pakad kar Otto khushi se nachta hua chattanon par muskurate sooraj, khali seepiyon par gulabi phool aur raiteele raston par saat rangon ki lakeerein banane laga! Jald hi darjanon khush machliyan hanste hue bahar aayin aur rangeen paudon ki ladiyan latkane mein uski madad karne lagin. Shaam ko samandari mele mein sab ne Otto ke rangon ke liye khushi se taliyan bajayin! Sab ne jaana ke ek fankar dost udaas din ko bhi roshan kar sakta hai.",
+          "moral": "Naye khayalat aur neki se udaas mahol ko bhi khushiyon se bhara ja sakta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "octopus painted the sea story",
+          "creativity kids story",
+          "underwater animals app",
+          "bedtime reading"
+        ],
+        "ur_rmu": [
+          "سمندر کو رنگنے والا آکٹوپس کہانی",
+          "فن اور خوشی کی کہانی",
+          "samandar ko rangne wala octopus kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-084",
+      "category_code": "C-015",
+      "story_number_in_category": 4,
+      "topic": "The Secret of Coral Castle",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-084-EN",
+          "dir": "ltr",
+          "title": "The Singing Shells of Coral Castle",
+          "story": "Along the edge of a bright coral reef stood a grand pink Coral Castle built smoothly from natural sea limestone. Everyone wondered why the castle towers hummed sweet, gentle music whenever ocean tides rolled in! Curious little clownfish Pip and his friend, starry starfish Tara, decided to explore and discover the castle's musical secret. Swimming carefully past swaying green kelp curtains, they reached the tall pink archway and listened closely. Hum-m-m! The gentle tune echoed softly from inside the northern tower! Peeking gently inside a round sea window, Pip and Tara gasped happily! Resting inside hollow pink stone walls were dozens of natural spiral conch shells lined up neatly from biggest to smallest like giant ocean flutes! Whenever cool ocean water rushed gently through tiny holes behind the wall, air bubbles whistled softly through each shell, playing natural calm music for baby fish! Even better, Pip noticed two small stones blocking the smallest shell hole! Carefully nudging the pebbles clear together, Pip and Tara restored the missing high note cleanly. Hearing the full sweet melody ring across the reef, all the sea families smiled and thanked the curious explorers.",
+          "moral": "Curious eyes discover nature's wonderful hidden secrets everywhere.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-084-UR",
+          "dir": "rtl",
+          "title": "مونگوں کے محل کا سریلا راز",
+          "story": "چمکتے مونگوں کی وادی کے کنارے گلابی پتھر سے بنا ہوا ایک خوبصورت مونگوں کا محل کھڑا تھا۔ سب حیران رہتے تھے کہ جب بھی سمندر کی لہریں آتیں تو محل کے میناروں سے میٹھی اور پُرسکون دھن کیوں سنائی دیتی ہے! متجسس ننھی مچھلی پپ اور اس کی دوست تارا مچھلی نے اس سریلے راز کو جاننے کا فیصلہ کیا۔ ہرے سمندری پودوں کے پیچھے سے تیرتے ہوئے دونوں گلابی دروازے پر پہنچے اور غور سے سنا۔ ہُوں ہُوں! پیاری آواز شمالی مینار کے اندر سے آ رہی تھی! گول کھڑکی سے اندر جھانکنے پر پپ اور تارا خوشی سے حیران رہ گئیں! کھوکھلی گلابی دیواروں کے اندر بڑے سے چھوٹے کی ترتیب میں درجنوں گول مڑی ہوئی سیپیاں بانسریوں کی طرح سجی تھیں! جب ٹھنڈا پانی دیوار کے باریک سوراخوں سے گزرتا تو ہوا کے بلبلے ان سیپیوں میں سے گزر کر ننھی مچھلیوں کے لیے قدرتی موسیقی بجاتے! پپ نے دیکھا کہ سب سے چھوٹی سیپی کا سوراخ دو چھوٹے کنکروں سے بند ہو گیا تھا! دونوں نے مل کر کنکر ہٹائے تو کھوئی ہوئی میٹھی دھن دوبارہ گونج اٹھی، اور تمام سمندری مچھلیوں نے خوش ہو کر ان کا شکریہ ادا کیا۔",
+          "moral": "تجسس اور غور و فکر سے قدرت کے چھپے ہوئے پیارے راز سمجھ میں آتے ہیں۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-084-RMU",
+          "dir": "ltr",
+          "title": "Moongon Ke Mahal Ka Sureela Raaz",
+          "story": "Chamakte moongon ki wadi ke kinare gulabi pathar se bana hua ek khoobsurat moongon ka mahal khada tha. Sab hairan rehte the ke jab bhi samandar ki lehrein aatin toh mahal ke meenaron se meethi aur pur-sukoon dhun kyun sunai deti hai! Mutajassis nanhi machli Pip aur uski dost Tara machli ne is sureele raaz ko jaanne ka faisla kiya. Hare samandari paudon ke peeche se tairte hue dono gulabi darwaze par pohanche aur ghaur se suna. Hoom-m-m! Pyari aawaz shumali meenar ke andar se aa rahi thi! Gol khidki se andar jhaankne par Pip aur Tara khushi se hairan reh gayin! Khokhli gulabi deewaron ke andar bade se chote ki tarteeb mein darjanon gol mudi hui seepiyan bansuriyon ki tarah saji thin! Jab thanda paani deewar ke bareek surakhon se guzarta toh hawa ke bulbule un seepiyon mein se guzar kar nanhi machliyon ke liye qudrati dhun bajate! Pip ne dekha ke sab se choti seepi ka surakh do chote kankaron se band ho gaya tha! Dono ne mil kar kankar hataye toh khoyi hui meethi dhun dobara goonj uthi, aur tamaam samandari machliyon ne khush ho kar unka shukriya ada kiya.",
+          "moral": "Tajassus aur ghaur-o-fikr se qudrat ke chhupe hue pyare raaz samajh mein aate hain.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret of coral castle story",
+          "underwater mystery kids story",
+          "ocean discovery app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مونگوں کے محل کا راز کہانی",
+          "سمندری دریافت کی کہانی",
+          "moongon ke mahal ka raaz kahani",
+          "bachon ki samandari stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-085",
+      "category_code": "C-015",
+      "story_number_in_category": 5,
+      "topic": "The Baby Whale's First Journey",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-085-EN",
+          "dir": "ltr",
+          "title": "Wally's Big Ocean Trip",
+          "story": "In a warm sunny lagoon lived a playful baby blue whale named Wally with his gentle mother. Now that spring had arrived, it was time for Wally's very first big ocean journey north toward cooler feeding waters! Looking out past the calm coral rocks into the vast deep blue sea, little Wally felt his fins shake nervously. \"The open ocean looks so huge, Mama!\" Wally whispered softly. \"What if I get tired or lose my way?\" Smiling lovingly, Mother Whale nudged Wally gently and sang a steady ocean song: \"Swim beside my fin, listen to our family's humming call, and take one steady breath at a time.\" Taking a brave deep breath, Wally swam steadily out into the open sea beside his mother. Soon, he watched shiny silver flying fish glide across waves, met friendly sea otters floating peacefully on their backs, and helped guide a tiny lost seahorse back toward safety! Whenever strong waves rolled past, Wally remembered his mother's calm song and kept swimming bravely. Reaching the cool northern bay happily, proud Wally blew a tall, joyful water spout into the sunny sky!",
+          "moral": "Courage and steady steps help you succeed on new adventures.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-085-UR",
+          "dir": "rtl",
+          "title": "والی وہیل کا پہلا سمندری سفر",
+          "story": "ایک گرم اور دھوپ والی جھیل جیسے سمندری کنارے پر والی نام کا ایک پیارا ننھا نیلا وہیل اپنی مہربان امی کے ساتھ رہتا تھا۔ بہار آنے پر اب والی کی زندگی کے پہلے بڑے سمندری سفر کا وقت آ گیا تھا! چٹانوں کے باہر پھیلا ہوا گہرا اور بڑا سمندر دیکھ کر والی کے پر گھبراہٹ سے کانپنے لگے۔ والی نے آہستہ سے کہا، \"امی، کھلا سمندر تو بہت بڑا ہے! اگر میں تھک گیا یا راستہ بھول گیا تو؟\" امی وہیل نے پیار سے والی کو ساتھ لگایا اور میٹھا گیت سنایا، \"میرے ساتھ تیرو، خاندان کی آواز سنو اور ایک وقت میں ایک ہی گہرا سانس لو۔\" ہمت کر کے والی امی کے ساتھ کھلے سمندر میں تیرنے لگا۔ راستے میں اس نے چمکتی اڑنے والی مچھلیاں دیکھیں، آرام سے تیرتے سمندری جانور دیکھے اور ایک بھٹکی ہوئی ننھی سمندری گھوڑا مچھلی کو محفوظ جگہ تک پہنچایا! جب بھی اونچی لہریں آتیں، والی امی کا گیت یاد کر کے بہادری سے آگے بڑھتا رہا۔ ٹھنڈے شمال کے ساحل پر پہنچ کر خوشی سے والی نے آسمان کی طرف پانی کا اونچا فوارہ اڑایا!",
+          "moral": "ہمت اور خود اعتمادی سے ہر نیا اور بڑا سفر کامیابی سے پورا ہو جاتا ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-085-RMU",
+          "dir": "ltr",
+          "title": "Wally Whale Ka Pehla Samandari Safar",
+          "story": "Ek garam aur dhoop wali jheel jaise samandari kinare par Wally naam ka ek pyara nanha neela whale apni meherban Ammi ke sath rehta tha. Bahar aane par ab Wally ki zindagi ke pehle bade samandari safar ka waqt aa gaya tha! Chattanon ke bahar phaila hua gehra aur bada samandar dekh kar Wally ke par ghabrahat se kaampne lage. Wally ne aahista se kaha, \"Ammi, khula samandar toh bohot bada hai! Agar main thak gaya ya rasta bhool gaya toh?\" Ammi Whale ne pyar se Wally ko sath lagaya aur meetha geet sunaya, \"Mere sath tairo, khandan ki aawaz suno aur ek waqt mein ek hi gehra saans lo.\" Himmat kar ke Wally Ammi ke sath khule samandar mein tairne laga. Raste mein usne chamakti udne wali machliyan dekhin, aaram se tairte samandari janwar dekhe aur ek bhatki hui nanhi samandari ghoda machli ko mehfooz jagah tak pohanchaya! Jab bhi oonchi lehrein aatin, Wally Ammi ka geet yaad kar ke bahaduri se aage badhta raha. Thande shumaal ke sahil par pohanch kar khushi se Wally ne aasman ki taraf paani ka ooncha fawara uraya!",
+          "moral": "Himmat aur khud-aitmadi se har naya aur bada safar kamyabi se poora ho jata hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "baby whale first journey story",
+          "ocean confidence story for kids",
+          "sea adventures app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھی وہیل کا پہلا سفر کہانی",
+          "ہمت اور خود اعتمادی کی کہانی",
+          "nanhi whale ka pehla safar kahani",
+          "bachon ki samandari kahaniyan"
+        ]
+      }
+    }
+  ]
+}

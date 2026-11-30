@@ -197,6 +197,186 @@
       "ur": "نئی ایجادات، روبوٹس، ماحول دوست مشینوں اور سال 2050 کی روشن دنیا کی کہانیاں۔",
       "rmu": "Nayi ijaadaat, robots, mahol dost machino aur 2050 ki roshan duniya ki kahaniyan.",
       "folder_slug": "inventions-future"
+    },
+    "C-034": {
+      "en": "Learning saving, spending wisely, sharing, and earning through honest effort.",
+      "ur": "بچت، سمجھداری سے خرچ، بانٹنے اور محنت سے کمانے کی کہانیاں۔",
+      "rmu": "Bachat, samajhdari se kharch, baantne aur mehnat se kamane ki kahaniyan.",
+      "folder_slug": "smart-money-saving"
+    },
+    "C-035": {
+      "en": "Smart screen balance, online kindness, strong passwords, and checking facts before sharing.",
+      "ur": "اسکرین کا متوازن استعمال، محفوظ پاس ورڈ اور آن لائن احتیاط کی کہانیاں۔",
+      "rmu": "Screen ka mutawazin istemal, mehfooz password aur online ehtiyat ki kahaniyan.",
+      "folder_slug": "digital-safety-screen-smart"
+    },
+    "C-036": {
+      "en": "Young planet helpers recycling, saving water, protecting wildlife, and caring for nature.",
+      "ur": "ری سائیکلنگ، پانی کی بچت اور قدرت کی حفاظت کرنے والے ماحول دوست بچے۔",
+      "rmu": "Recycling, paani ki bachat aur qudrat ki hifazat karne wale mahol dost bache.",
+      "folder_slug": "eco-warriors-green-planet"
+    },
+    "C-037": {
+      "en": "Inspiring true-spirit tales of curiosity, optics, libraries, astronomy, and engineering pioneers.",
+      "ur": "مسلم سائنسدانوں، موجدوں اور سنہری دور کے علمی ہیروز کی حوصلہ افزا کہانیاں۔",
+      "rmu": "Muslim sciencedanon, mojidon aur sunehri daur ke ilmi heroes ki kahaniyan.",
+      "folder_slug": "muslim-inventors-golden-age"
+    },
+    "C-038": {
+      "en": "Deep tales of forgiveness, loyal companionship, quiet generosity, and standing by friends.",
+      "ur": "معافی، ایثار، سچی دوستی اور مشکل وقت میں ساتھی کا سہارا بننے کی کہانیاں۔",
+      "rmu": "Maafi, eisaar, sachi dosti aur mushkil waqt mein sathi ka sahara banne ki kahaniyan.",
+      "folder_slug": "empathy-sacrifice-friendship"
+    },
+    "C-039": {
+      "en": "Brainy kid detectives solving backyard and classroom mysteries through keen observation.",
+      "ur": "مشاہدے اور ذہانت سے گھریلو اور اسکول کی پہیلیاں سلجھانے والے ننھے جاسوس۔",
+      "rmu": "Mushahide aur zahanat se gharelu aur school ki paheliyan suljhane wale nanhe jasoos.",
+      "folder_slug": "young-detectives-mysteries"
+    },
+    "C-040": {
+      "en": "Tasting, measuring, cooking safely with family, and discovering kitchen teamwork.",
+      "ur": "گھر والوں کے ساتھ محفوظ پکوان، ناپ تول اور کچن میں ٹیم ورک کی کہانیاں۔",
+      "rmu": "Ghar walon ke sath mehfooz pakwan, naap-tol aur kitchen mein teamwork ki kahaniyan.",
+      "folder_slug": "little-chefs-kitchen"
+    },
+    "C-041": {
+      "en": "Painting, crafts, calligraphy, music rhythms, origami, and expressing imagination joyfully.",
+      "ur": "مصوری، خطاطی، دھنیں، کاغذ کی شکلیں اور تخلیقی فنون کی رنگین کہانیاں۔",
+      "rmu": "Musawwari, khattati, dhunein, kaghaz ki shaklein aur takhleeqi funoon ki kahaniyan.",
+      "folder_slug": "art-rhythm-creative-dreams"
+    },
+    "C-042": {
+      "en": "Step-by-step thinking, debugging puzzles, patterns, and calm quick decisions.",
+      "ur": "مرحلہ وار سوچ، غلطیاں ڈھونڈنا، پیٹرن پہچاننا اور حاضر دماغی کی کہانیاں۔",
+      "rmu": "Marhala-war soch, ghaltiyan dhoondna, pattern pehchanna aur hazir dimaghi ki kahaniyan.",
+      "folder_slug": "coding-logic-presence-mind"
+    },
+    "C-043": {
+      "en": "Fresh village mornings, honey harvesting, camping under stars, and outdoor trail skills.",
+      "ur": "گاؤں کے کھیت، شہد اتارنے، خیمہ لگانے اور پہاڑی پگڈنڈیوں کی دلچسپ مہمات۔",
+      "rmu": "Gaon ke khet, shehad utarne, khaima lagane aur pahadi pagdandiyon ki muhimaat.",
+      "folder_slug": "farm-village-camping"
+    },
+    "C-044": {
+      "en": "Warm stories of sharing bedrooms, twin fun, teamwork, and caring for brothers and sisters.",
+      "ur": "بہن بھائیوں کی میٹھی نوک جھونک، جڑواں شرارتیں اور ایک دوسرے کا خیال رکھنے کے قصے۔",
+      "rmu": "Behan bhaiyon ki meethi nok-jhonk, judwan shararatein aur mohabbat ke qisse.",
+      "folder_slug": "sibling-bond-twins"
+    },
+    "C-045": {
+      "en": "Tiny garden wonders with honeybees, spiders, fireflies, migrating storks, and ants.",
+      "ur": "شہد کی مکھی، مکڑی، جگنو، تتلی اور چیونٹیوں کی محنتی قدرتی دنیا کی کہانیاں۔",
+      "rmu": "Shehad ki makkhi, makri, jugnu, titli aur cheontiyon ki qudrati duniya ki kahaniyan.",
+      "folder_slug": "bugs-birds-backyard-wildlife"
+    },
+    "C-046": {
+      "en": "Handwashing, good sleep, drinking water, clean teeth, morning exercise, and eye care.",
+      "ur": "ہاتھ دھونے، پوری نیند، دانتوں کی صفائی، ورزش اور آنکھوں کی حفاظت کی کہانیاں۔",
+      "rmu": "Haath dhone, poori neend, danton ki safai, warzish aur aankhon ki hifazat ki kahaniyan.",
+      "folder_slug": "health-hygiene-strong-bodies"
+    },
+    "C-047": {
+      "en": "Camel caravans, Samarkand tiles, old paper crafts, spice routes, and honest merchants.",
+      "ur": "اونٹوں کے قافلے، سمرقند کے ٹائل، کاغذ سازی اور قدیم تجارتی راستوں کی کہانیاں۔",
+      "rmu": "Oonton ke qafile, Samarkand ke tile, kaghaz-sazi aur qadeem tijarati raston ki kahaniyan.",
+      "folder_slug": "caravan-silk-road-crafts"
+    },
+    "C-048": {
+      "en": "Giggle-filled mix-ups, backwards school days, mismatched socks, and playful surprises.",
+      "ur": "قہقہوں سے بھرپور الٹے دن، بکھری جرابوں اور مزے دار گڑبڑ کی کہانیاں۔",
+      "rmu": "Qehqahon se bharpoor ulte din, bikhri jurabon aur mazedaar gadbad ki kahaniyan.",
+      "folder_slug": "funny-mixups-wacky-days"
+    },
+    "C-049": {
+      "en": "Counting everyday blessings, saying Alhamdulillah, and trusting patient growth.",
+      "ur": "شکر ادا کرنے، نعمتیں گننے، صبر اور قناعت سے خوش رہنے کی کہانیاں۔",
+      "rmu": "Shukar ada karne, naimatein ginne, sabar aur qanaat se khush rehne ki kahaniyan.",
+      "folder_slug": "gratitude-patience-contentment"
+    },
+    "C-050": {
+      "en": "Caring for neighbors, helping elders gently, cleaning shared parks, and summer bird bowls.",
+      "ur": "پڑوسیوں کی خبرگیری، بزرگوں کی خدمت اور محلے کی صفائی و بھلائی کی کہانیاں۔",
+      "rmu": "Padosiyon ki khabargiri, buzurgon ki khidmat aur mohalle ki safai ki kahaniyan.",
+      "folder_slug": "neighbours-elders-community"
+    },
+    "C-051": {
+      "en": "Beating procrastination, finishing homework early, checklists, and steady small steps.",
+      "ur": "وقت کی پابندی، یکسوئی سے کام مکمل کرنے اور چھوٹے قدموں سے بڑے ہدف پانے کی کہانیاں۔",
+      "rmu": "Waqt ki pabandi, tawajjo se kaam mukammal karne aur hadaf paane ki kahaniyan.",
+      "folder_slug": "time-management-focus-goals"
+    },
+    "C-052": {
+      "en": "Joyful Sehri mornings, sharing Iftar trays, mosque manners, patience, and Ramzan charity.",
+      "ur": "سحری کی رونق، افطار بانٹنے، صبر، نیکی اور رمضان کی برکتوں کی پیاری کہانیاں۔",
+      "rmu": "Sehri ki raunaq, Iftar baantne, sabar, neki aur Ramzan ki barkaton ki kahaniyan.",
+      "folder_slug": "ramzan-mubarak-stories"
+    },
+    "C-053": {
+      "en": "Chand Raat glow, Eidgah prayers, sheer khurma, hugs, and sharing Eidi with kindness.",
+      "ur": "چاند رات کی رونق، عیدگاہ، شیر خورمہ، سلام و محبت اور عیدی بانٹنے کی کہانیاں۔",
+      "rmu": "Chand Raat ki raunaq, Eidgah, sheer khurma aur Eidi baantne ki kahaniyan.",
+      "folder_slug": "eid-ul-fitr-chand-raat"
+    },
+    "C-054": {
+      "en": "Caring kindly for animals, dividing three equal shares, clean streets, and helping neighbors.",
+      "ur": "جانوروں سے شفقت، تین برابر حصے بانٹنے، گلیوں کی صفائی اور بقرہ عید کی ہمدردی۔",
+      "rmu": "Janwaron se shafqat, teen barabar hisse baantne aur galiyon ki safai ki kahaniyan.",
+      "folder_slug": "bakra-eid-celebrations"
+    },
+    "C-055": {
+      "en": "Clean Friday preparation, charity coins, respectful mosque manners, and family Jummah lunch.",
+      "ur": "جمعہ کی تیاری، صدقہ، مسجد کے آداب، خاموشی سے سننا اور جمعہ کا خاندانی کھانا۔",
+      "rmu": "Jummah ki tayyari, sadqa, masjid ke aadaab aur khandani khane ki kahaniyan.",
+      "folder_slug": "jummah-mubarak-masjid"
+    },
+    "C-056": {
+      "en": "Honesty, soft speech, removing road hazards, keeping secrets, and planting shade trees.",
+      "ur": "سچائی، نرم گفتاری، راستے سے تکلیف ہٹانا، امانت داری اور نیک اخلاق کی کہانیاں۔",
+      "rmu": "Sachai, narm guftari, raste se takleef hatana aur nek akhlaq ki kahaniyan.",
+      "folder_slug": "good-character-akhlaq"
+    },
+    "C-057": {
+      "en": "Exploring Khewra salt mines, Hunza peaks, Indus River, Ziarat junipers, and Karachi mangroves.",
+      "ur": "کھیوڑہ، ہنزہ، دریائے سندھ، زیارت کے جنگلات اور سوات کے حسین نظاروں کی کہانیاں۔",
+      "rmu": "Khewra, Hunza, Darya-e-Sindh, Ziarat aur Swat ke haseen nazaron ki kahaniyan.",
+      "folder_slug": "pakistan-mountains-rivers"
+    },
+    "C-058": {
+      "en": "Playful counting, fair sharing division, shapes, symmetry, and clever measurement games.",
+      "ur": "گنتی، اشکال، برابر تقسیم، توازن اور دلچسپ حسابی پہیلیوں کی کہانیاں۔",
+      "rmu": "Ginti, ashkal, barabar taqseem aur dilchasp hisabi paheliyon ki kahaniyan.",
+      "folder_slug": "numbers-shapes-math-puzzles"
+    },
+    "C-059": {
+      "en": "Monsoon clouds, morning dew, winter fog, sun shadows, windmills, and seasonal skies.",
+      "ur": "مون سون کے بادل، شبنم، دھند، سایوں اور بدلتی رتوں کے حسین رازوں کی کہانیاں۔",
+      "rmu": "Monsoon ke badal, shabnam, dhund, sayon aur badalte mausamon ki kahaniyan.",
+      "folder_slug": "weather-seasons-sky"
+    },
+    "C-060": {
+      "en": "Speaking without fear, trying again, listening to teammates, and fair leadership.",
+      "ur": "بے خوف بولنا، گر کر سنبھلنا، سب کی رائے سننا اور بہترین ٹیم ورک کی کہانیاں۔",
+      "rmu": "Be-khauf bolna, gir kar sambhalna, sab ki raye sunna aur teamwork ki kahaniyan.",
+      "folder_slug": "confidence-leadership-teamwork"
+    },
+    "C-061": {
+      "en": "Treasure-filled bookshelves, neighborhood book boxes, bookmarks, and reading aloud.",
+      "ur": "کتابوں سے دوستی، محلے کی کتاب پیٹی، پھولوں والا بُک مارک اور مطالعے کے شوق کی کہانیاں۔",
+      "rmu": "Kitabon se dosti, mohalle ki book box aur mutale ke shauq ki kahaniyan.",
+      "folder_slug": "books-libraries-reading"
+    },
+    "C-062": {
+      "en": "Road crossing rules, phone number memory, kitchen safety, first-aid basics, and evening reflectors.",
+      "ur": "سڑک پار کرنے، آگ سے بچاؤ، فرسٹ ایڈ اور روزمرہ کی حفاظتی ہوشیاری کی کہانیاں۔",
+      "rmu": "Sadak paar karne, aag se bachao, first-aid aur rozmarra hifazati usoolon ki kahaniyan.",
+      "folder_slug": "safe-habits-smart-rules"
+    },
+    "C-063": {
+      "en": "Helping injured sparrows, rescuing trapped kittens, keeping fields clean, and gentle pet care.",
+      "ur": "زخمی چڑیا، پھنسے بلی کے بچے، بے زبان جانوروں کی حفاظت اور دیکھ بھال کی کہانیاں۔",
+      "rmu": "Zakhmi chidiya, phanse billi ke bache aur bezuban janwaron ki hifazat ki kahaniyan.",
+      "folder_slug": "animal-rescue-wildlife"
     }
   },
   "topics": [
@@ -1727,6 +1907,1686 @@
       "en": "The Inventor's Secret Laboratory",
       "ur": "موجد کی خفیہ لیبارٹری",
       "rmu": "Mojid Ki Khufiya Laboratory"
+    },
+    {
+      "category_code": "C-034",
+      "story_code": "CS-192",
+      "story_number_in_category": 1,
+      "en": "The Three Clay Jars (Save, Spend & Share)",
+      "ur": "مٹی کے تین مرتبان (بچت، خرچ اور بانٹنا)",
+      "rmu": "Mitti Ke Teen Martaban (Bachat, Kharch Aur Baantna)"
+    },
+    {
+      "category_code": "C-034",
+      "story_code": "CS-193",
+      "story_number_in_category": 2,
+      "en": "Wants vs Needs at the Village Fair",
+      "ur": "گاؤں کے میلے میں خواہش بمقابلہ ضرورت",
+      "rmu": "Gaon Ke Mele Mein Khwahish Banam Zaroorat"
+    },
+    {
+      "category_code": "C-034",
+      "story_code": "CS-194",
+      "story_number_in_category": 3,
+      "en": "The Mango & Lemonade Stall Plan",
+      "ur": "آم اور لیموں پانی کے اسٹال کا منصوبہ",
+      "rmu": "Aam Aur Leemu Paani Ke Stall Ka Mansooba"
+    },
+    {
+      "category_code": "C-034",
+      "story_code": "CS-195",
+      "story_number_in_category": 4,
+      "en": "The Patience Money Box",
+      "ur": "صبر والا پیسوں کا ڈبہ",
+      "rmu": "Sabar Wala Paison Ka Dabba"
+    },
+    {
+      "category_code": "C-034",
+      "story_code": "CS-196",
+      "story_number_in_category": 5,
+      "en": "The Saved Coin That Helped a Friend",
+      "ur": "بچایا ہوا سکہ جس نے دوست کی مدد کی",
+      "rmu": "Bachaya Hua Sikka Jisne Dost Ki Madad Ki"
+    },
+    {
+      "category_code": "C-034",
+      "story_code": "CS-197",
+      "story_number_in_category": 6,
+      "en": "Earning Pocket Money Through Small Chores",
+      "ur": "چھوٹے کاموں سے جیب خرچ کمانا",
+      "rmu": "Chote Kaamon Se Jaib Kharch Kamana"
+    },
+    {
+      "category_code": "C-035",
+      "story_code": "CS-198",
+      "story_number_in_category": 1,
+      "en": "The Boy Who Forgot to Look Up",
+      "ur": "وہ لڑکا جو سر اٹھا کر دیکھنا بھول گیا",
+      "rmu": "Woh Larka Jo Sar Utha Kar Dekhna Bhool Gaya"
+    },
+    {
+      "category_code": "C-035",
+      "story_code": "CS-199",
+      "story_number_in_category": 2,
+      "en": "The Secret Password Treasure Lock",
+      "ur": "خفیہ پاس ورڈ والا خزانے کا تالا",
+      "rmu": "Khufiya Password Wala Khazane Ka Taala"
+    },
+    {
+      "category_code": "C-035",
+      "story_code": "CS-200",
+      "story_number_in_category": 3,
+      "en": "Think Before You Tap the Link",
+      "ur": "لنک دبانے سے پہلے سوچو",
+      "rmu": "Link Dabane Se Pehle Socho"
+    },
+    {
+      "category_code": "C-035",
+      "story_code": "CS-201",
+      "story_number_in_category": 4,
+      "en": "Kind Words Behind the Screen",
+      "ur": "اسکرین کے پیچھے پیارے الفاظ",
+      "rmu": "Screen Ke Peeche Pyare Alfaaz"
+    },
+    {
+      "category_code": "C-035",
+      "story_code": "CS-202",
+      "story_number_in_category": 5,
+      "en": "The Offline Backyard Adventure Day",
+      "ur": "اسکرین کے بغیر باغ کی مہم کا دن",
+      "rmu": "Screen Ke Baghair Bagh Ki Muhim Ka Din"
+    },
+    {
+      "category_code": "C-035",
+      "story_code": "CS-203",
+      "story_number_in_category": 6,
+      "en": "Checking Truth Before Sharing News",
+      "ur": "خبر شیئر کرنے سے پہلے سچائی کی جانچ",
+      "rmu": "Khabar Share Karne Se Pehle Sachai Ki Jaanch"
+    },
+    {
+      "category_code": "C-036",
+      "story_code": "CS-204",
+      "story_number_in_category": 1,
+      "en": "The Plastic Bottle Greenhouse",
+      "ur": "پلاسٹک کی بوتلوں والا سبز گھر",
+      "rmu": "Plastic Ki Botlon Wala Sabz Ghar"
+    },
+    {
+      "category_code": "C-036",
+      "story_code": "CS-205",
+      "story_number_in_category": 2,
+      "en": "The Dripping Tap Squad",
+      "ur": "ٹپکتے نل بچانے والا دستہ",
+      "rmu": "Tapakte Nal Bachane Wala Dasta"
+    },
+    {
+      "category_code": "C-036",
+      "story_code": "CS-206",
+      "story_number_in_category": 3,
+      "en": "The Zero-Waste School Picnic",
+      "ur": "بغیر کچرے کے اسکول پکنک",
+      "rmu": "Baghair Kachre Ke School Picnic"
+    },
+    {
+      "category_code": "C-036",
+      "story_code": "CS-207",
+      "story_number_in_category": 4,
+      "en": "Saving the Riverbank Turtles",
+      "ur": "ندی کنارے کے کچھوؤں کی حفاظت",
+      "rmu": "Nadi Kinare Ke Kachhuon Ki Hifazat"
+    },
+    {
+      "category_code": "C-036",
+      "story_code": "CS-208",
+      "story_number_in_category": 5,
+      "en": "The Old Toy Repair Workshop",
+      "ur": "پرانے کھلونے ٹھیک کرنے کی ورکشاپ",
+      "rmu": "Purane Khilone Theek Karne Ki Workshop"
+    },
+    {
+      "category_code": "C-036",
+      "story_code": "CS-209",
+      "story_number_in_category": 6,
+      "en": "Turning Kitchen Peels into Garden Soil",
+      "ur": "کچن کے چھلکوں سے باغ کی زرخیز مٹی",
+      "rmu": "Kitchen Ke Chhilkon Se Bagh Ki Zarkhez Mitti"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-210",
+      "story_number_in_category": 1,
+      "en": "Ibn al-Haytham and the Dark Camera Room",
+      "ur": "ابن الہیثم اور تاریک کیمرے کا کمرہ",
+      "rmu": "Ibn al-Haytham Aur Tareek Camera Ka Kamra"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-211",
+      "story_number_in_category": 2,
+      "en": "Fatima al-Fihri's Dream Library",
+      "ur": "فاطمہ الفہری کی خوابوں کی لائبریری",
+      "rmu": "Fatima al-Fihri Ki Khwabon Ki Library"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-212",
+      "story_number_in_category": 3,
+      "en": "Al-Jazari's Clever Water Clock",
+      "ur": "الجزری کی ذہین آبی گھڑی",
+      "rmu": "Al-Jazari Ki Zaheen Aabi Ghari"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-213",
+      "story_number_in_category": 4,
+      "en": "Mariam and the Star-Finding Wheel",
+      "ur": "مریم اور ستارے کھوجنے والا پہیہ",
+      "rmu": "Mariam Aur Sitare Khojne Wala Pahiya"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-214",
+      "story_number_in_category": 5,
+      "en": "Al-Biruni Measures a Tall Mountain",
+      "ur": "البیرونی کی اونچے پہاڑ کی پیمائش",
+      "rmu": "Al-Biruni Ki Oonche Pahaar Ki Paimaish"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-215",
+      "story_number_in_category": 6,
+      "en": "Abbas ibn Firnas and the Glider Wings",
+      "ur": "عباس بن فرناس اور اڑنے والے پر",
+      "rmu": "Abbas Ibn Firnas Aur Udne Wale Par"
+    },
+    {
+      "category_code": "C-037",
+      "story_code": "CS-216",
+      "story_number_in_category": 7,
+      "en": "Jabir's Clean Science Notebook",
+      "ur": "جابر کی صاف ستھری سائنس کاپی",
+      "rmu": "Jabir Ki Saaf Suthri Science Copy"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-217",
+      "story_number_in_category": 1,
+      "en": "Giving Up the Fair Ticket for a Friend",
+      "ur": "دوست کے لیے میلے کا ٹکٹ قربان کرنا",
+      "rmu": "Dost Ke Liye Mele Ka Ticket Qurban Karna"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-218",
+      "story_number_in_category": 2,
+      "en": "Standing Together in Tough Times",
+      "ur": "مشکل وقت میں ساتھ کھڑے رہنا",
+      "rmu": "Mushkil Waqt Mein Sath Khade Rehna"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-219",
+      "story_number_in_category": 3,
+      "en": "Best Friends Beyond Fancy Things",
+      "ur": "قیمتی چیزوں سے بڑھ کر سچی دوستی",
+      "rmu": "Qeemti Cheezon Se Badh Kar Sachi Dosti"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-220",
+      "story_number_in_category": 4,
+      "en": "The Quiet Gift Without Showing Off",
+      "ur": "دکھاوے کے بغیر خاموش تحفہ",
+      "rmu": "Dikhawe Ke Baghair Khamosh Tohfa"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-221",
+      "story_number_in_category": 5,
+      "en": "Victory of Forgiveness Over Pride",
+      "ur": "غرور پر معافی کی جیت",
+      "rmu": "Ghuroor Par Maafi Ki Jeet"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-222",
+      "story_number_in_category": 6,
+      "en": "Notes and Warm Soup for a Sick Friend",
+      "ur": "بیمار دوست کے لیے نوٹس اور گرم سوپ",
+      "rmu": "Bimar Dost Ke Liye Notes Aur Garam Soup"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-223",
+      "story_number_in_category": 7,
+      "en": "Listening to a Worried Classmate",
+      "ur": "پریشان ہم جماعت کی بات سننا",
+      "rmu": "Pareshan Hum-Jamaat Ki Baat Sunna"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-224",
+      "story_number_in_category": 8,
+      "en": "Being a Pillar of Strength for Tariq",
+      "ur": "طارق کے لیے مضبوط سہارا بننا",
+      "rmu": "Tariq Ke Liye Mazboot Sahara Banna"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-225",
+      "story_number_in_category": 9,
+      "en": "Real Helpful Actions vs Show-Off Words",
+      "ur": "دکھاوے کی باتوں بمقابلہ عملی مدد",
+      "rmu": "Dikhawe Ki Baaton Banam Amli Madad"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-226",
+      "story_number_in_category": 10,
+      "en": "Helping the Lost Newcomer Next Door",
+      "ur": "پڑوس کے نئے کھوئے ہوئے ساتھی کی مدد",
+      "rmu": "Pados Ke Naye Khoye Hue Sathi Ki Madad"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-227",
+      "story_number_in_category": 11,
+      "en": "The Empty Seat at the Lunch Table",
+      "ur": "دوپہر کے کھانے کی میز پر خالی کرسی",
+      "rmu": "Dopehar Ke Khane Ki Mez Par Khali Kursi"
+    },
+    {
+      "category_code": "C-038",
+      "story_code": "CS-228",
+      "story_number_in_category": 12,
+      "en": "Why Teasing Never Feels Funny",
+      "ur": "چڑانا کبھی مزے کی بات کیوں نہیں ہوتا",
+      "rmu": "Chidana Kabhi Maze Ki Baat Kyun Nahi Hota"
+    },
+    {
+      "category_code": "C-039",
+      "story_code": "CS-229",
+      "story_number_in_category": 1,
+      "en": "The Case of the Vanished Mangoes",
+      "ur": "غائب ہونے والے آموں کا معمہ",
+      "rmu": "Ghayab Hone Wale Aamon Ka Muamma"
+    },
+    {
+      "category_code": "C-039",
+      "story_code": "CS-230",
+      "story_number_in_category": 2,
+      "en": "The Dry Mittens in the Snow Clue",
+      "ur": "برف میں خشک دستانوں کا سراغ",
+      "rmu": "Baraf Mein Khushk Dastanon Ka Suraagh"
+    },
+    {
+      "category_code": "C-039",
+      "story_code": "CS-231",
+      "story_number_in_category": 3,
+      "en": "The Green Paint on the Sneakers",
+      "ur": "جوتوں پر ہرے رنگ کا نشان",
+      "rmu": "Jooton Par Hare Rang Ka Nishan"
+    },
+    {
+      "category_code": "C-039",
+      "story_code": "CS-232",
+      "story_number_in_category": 4,
+      "en": "The Secret Code on the Chalkboard",
+      "ur": "تختہ سیاہ پر خفیہ کوڈ",
+      "rmu": "Takhta-e-Siyah Par Khufiya Code"
+    },
+    {
+      "category_code": "C-039",
+      "story_code": "CS-233",
+      "story_number_in_category": 5,
+      "en": "The Missing School Trophy Key",
+      "ur": "اسکول ٹرافی کی گمشدہ چابی",
+      "rmu": "School Trophy Ki Gumshuda Chabi"
+    },
+    {
+      "category_code": "C-039",
+      "story_code": "CS-234",
+      "story_number_in_category": 6,
+      "en": "The Setting Sun Direction Clue",
+      "ur": "ڈوبتے سورج کی سمت کا اشارہ",
+      "rmu": "Doobte Sooraj Ki Simt Ka Ishara"
+    },
+    {
+      "category_code": "C-040",
+      "story_code": "CS-235",
+      "story_number_in_category": 1,
+      "en": "The Great Biryani Spice Mix-Up",
+      "ur": "بریانی کے مصالحوں کی دلچسپ گڑبڑ",
+      "rmu": "Biryani Ke Masalon Ki Dilchasp Gadbad"
+    },
+    {
+      "category_code": "C-040",
+      "story_code": "CS-236",
+      "story_number_in_category": 2,
+      "en": "Grandma's Secret Mango Jam Recipe",
+      "ur": "دادی جان کے آم کے مربے کی ترکیب",
+      "rmu": "Dadi Jaan Ke Aam Ke Murabbe Ki Tarkeeb"
+    },
+    {
+      "category_code": "C-040",
+      "story_code": "CS-237",
+      "story_number_in_category": 3,
+      "en": "Baking Bread Without Measuring Cups",
+      "ur": "ناپنے والے پیالوں کے بغیر ڈبل روٹی پکانا",
+      "rmu": "Naapne Wale Pyalon Ke Baghair Roti Pakana"
+    },
+    {
+      "category_code": "C-040",
+      "story_code": "CS-238",
+      "story_number_in_category": 4,
+      "en": "The Rainbow Fruit Chaat Contest",
+      "ur": "قوس قزح فروٹ چاٹ کا مقابلہ",
+      "rmu": "Qaus-e-Qazah Fruit Chaat Ka Muqabla"
+    },
+    {
+      "category_code": "C-040",
+      "story_code": "CS-239",
+      "story_number_in_category": 5,
+      "en": "The Burnt Paratha Rescue Plan",
+      "ur": "جلتے پراٹھے کو بچانے کا منصوبہ",
+      "rmu": "Jalte Parathe Ko Bachane Ka Mansooba"
+    },
+    {
+      "category_code": "C-040",
+      "story_code": "CS-240",
+      "story_number_in_category": 6,
+      "en": "The Vegetables' Kitchen Teamwork",
+      "ur": "سبزیوں کا کچن میں مل جل کر کام",
+      "rmu": "Sabziyon Ka Kitchen Mein Mil Jul Kar Kaam"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-241",
+      "story_number_in_category": 1,
+      "en": "The Golden Cracks on the Clay Vase",
+      "ur": "مٹی کے گلدان پر سنہری لکیریں",
+      "rmu": "Mitti Ke Guldan Par Sunehri Lakeerein"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-242",
+      "story_number_in_category": 2,
+      "en": "The Girl Who Painted with Leaves and Mud",
+      "ur": "پتوں اور مٹی سے تصویر بنانے والی لڑکی",
+      "rmu": "Patton Aur Mitti Se Tasweer Banane Wali Larki"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-243",
+      "story_number_in_category": 3,
+      "en": "The Shy Flute Player's First Tune",
+      "ur": "شرمیلے بانسری نواز کی پہلی دھن",
+      "rmu": "Sharmeele Bansuri Nawaz Ki Pehli Dhun"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-244",
+      "story_number_in_category": 4,
+      "en": "The Neighborhood Wall Mural Project",
+      "ur": "محلے کی دیوار پر تصویری منصوبہ",
+      "rmu": "Mohalle Ki Deewar Par Tasweeri Mansooba"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-245",
+      "story_number_in_category": 5,
+      "en": "Turning Kitchen Pots into Happy Beats",
+      "ur": "کچن کے برتنوں سے خوشگوار تال بنانا",
+      "rmu": "Kitchen Ke Bartanon Se Khushgawar Taal Banana"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-246",
+      "story_number_in_category": 6,
+      "en": "The Paper Origami Garden",
+      "ur": "کاغذی شکلوں والا اوریگامی باغ",
+      "rmu": "Kaghazi Shaklon Wala Origami Bagh"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-247",
+      "story_number_in_category": 7,
+      "en": "Learning Neat Calligraphy with Grandma",
+      "ur": "دادی جان سے خوبصورت خطاطی سیکھنا",
+      "rmu": "Dadi Jaan Se Khoobsurat Khattati Seekhna"
+    },
+    {
+      "category_code": "C-041",
+      "story_code": "CS-248",
+      "story_number_in_category": 8,
+      "en": "The Cardboard Puppet Theater",
+      "ur": "گتے کا کٹھ پتلی تھیٹر",
+      "rmu": "Gatte Ka Kathputli Theater"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-249",
+      "story_number_in_category": 1,
+      "en": "The Sandwich Step-by-Step Bug",
+      "ur": "سینڈوچ کے ترتیب وار مراحل کی غلطی",
+      "rmu": "Sandwich Ke Tarteeb-War Marahil Ki Ghalti"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-250",
+      "story_number_in_category": 2,
+      "en": "Debugging the Garden Sprinkler",
+      "ur": "باغ کے فوارے کی خرابی ڈھونڈنا",
+      "rmu": "Bagh Ke Faware Ki Kharabi Dhoondna"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-251",
+      "story_number_in_category": 3,
+      "en": "The Secret Bracelet of Binary Beads",
+      "ur": "بائنری موتیوں کا خفیہ کنگن",
+      "rmu": "Binary Motiyon Ka Khufiya Kangan"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-252",
+      "story_number_in_category": 4,
+      "en": "Teaching the Classroom Helper Program",
+      "ur": "کلاس کے مددگار پروگرام کو سکھانا",
+      "rmu": "Class Ke Madadgar Program Ko Sikhana"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-253",
+      "story_number_in_category": 5,
+      "en": "The Pattern Puzzle Relay Race",
+      "ur": "پیٹرن پہیلی کی ریلے دوڑ",
+      "rmu": "Pattern Paheli Ki Relay Daud"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-254",
+      "story_number_in_category": 6,
+      "en": "Quick Thinking During the Power Outage",
+      "ur": "بجلی جانے پر فوری عقلمندی",
+      "rmu": "Bijli Jaane Par Fauri Aqalmandi"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-255",
+      "story_number_in_category": 7,
+      "en": "The Clever Answer That Saved the Picnic",
+      "ur": "پکنک بچانے والا ذہین جواب",
+      "rmu": "Picnic Bachane Wala Zaheen Jawab"
+    },
+    {
+      "category_code": "C-042",
+      "story_code": "CS-256",
+      "story_number_in_category": 8,
+      "en": "Opening the Locked Gate in Three Tries",
+      "ur": "تین کوششوں میں بند گیٹ کھولنا",
+      "rmu": "Teen Koshishon Mein Band Gate Kholna"
+    },
+    {
+      "category_code": "C-043",
+      "story_code": "CS-257",
+      "story_number_in_category": 1,
+      "en": "The First Night Under a Canvas Tent",
+      "ur": "خیمے کے نیچے پہلی رات",
+      "rmu": "Khaime Ke Neeche Pehli Raat"
+    },
+    {
+      "category_code": "C-043",
+      "story_code": "CS-258",
+      "story_number_in_category": 2,
+      "en": "Harvesting Honey on Uncle's Farm",
+      "ur": "چچا کے کھیت سے شہد نکالنا",
+      "rmu": "Chacha Ke Khet Se Shehad Nikaalna"
+    },
+    {
+      "category_code": "C-043",
+      "story_code": "CS-259",
+      "story_number_in_category": 3,
+      "en": "The Lost Rooster of Green Barn Farm",
+      "ur": "گرین بارن فارم کا گمشدہ مرغا",
+      "rmu": "Green Barn Farm Ka Gumshuda Murgha"
+    },
+    {
+      "category_code": "C-043",
+      "story_code": "CS-260",
+      "story_number_in_category": 4,
+      "en": "Compass and Trail Markers in the Hills",
+      "ur": "پہاڑوں میں قطب نما اور راستے کے نشان",
+      "rmu": "Pahaadon Mein Qutub Numa Aur Raste Ke Nishan"
+    },
+    {
+      "category_code": "C-043",
+      "story_code": "CS-261",
+      "story_number_in_category": 5,
+      "en": "Planting Corn Rows With Grandpa",
+      "ur": "دادا جان کے ساتھ مکئی کی قطاریں لگانا",
+      "rmu": "Dada Jaan Ke Sath Makai Ki Qatarein Lagana"
+    },
+    {
+      "category_code": "C-043",
+      "story_code": "CS-262",
+      "story_number_in_category": 6,
+      "en": "Morning Breeze by the Tube-Well",
+      "ur": "ٹیوب ویل کے پاس صبح کی ٹھنڈی ہوا",
+      "rmu": "Tubewell Ke Paas Subah Ki Thandi Hawa"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-263",
+      "story_number_in_category": 1,
+      "en": "The Chalk Line Down the Bedroom",
+      "ur": "کمرے کے درمیان چاک کی لکیر",
+      "rmu": "Kamre Ke Darmiyan Chalk Ki Lakeer"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-264",
+      "story_number_in_category": 2,
+      "en": "Big Sister's Rainy Day Rescue",
+      "ur": "بڑی بہن کی بارش والے دن مدد",
+      "rmu": "Badi Behan Ki Barish Wale Din Madad"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-265",
+      "story_number_in_category": 3,
+      "en": "The Day the Twins Switched Notebooks",
+      "ur": "جس دن جڑواں بھائیوں نے کاپیاں بدل لیں",
+      "rmu": "Jis Din Judwan Bhaiyon Ne Copiyan Badal Lein"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-266",
+      "story_number_in_category": 4,
+      "en": "My Little Brother's Brilliant Idea",
+      "ur": "میرے چھوٹے بھائی کا شاندار خیال",
+      "rmu": "Mere Chote Bhai Ka Shandar Khayal"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-267",
+      "story_number_in_category": 5,
+      "en": "The Shared Red Bicycle Promise",
+      "ur": "مشترکہ لال سائیکل کا وعدہ",
+      "rmu": "Mushtaraka Laal Cycle Ka Waada"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-268",
+      "story_number_in_category": 6,
+      "en": "Welcoming Baby Sister Home",
+      "ur": "ننھی بہن کا گھر میں استقبال",
+      "rmu": "Nanhi Behan Ka Ghar Mein Istaqbal"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-269",
+      "story_number_in_category": 7,
+      "en": "Teamwork to Fix Mom's Broken Teacup",
+      "ur": "امی کا ٹوٹا کپ ٹھیک کرنے کا منصوبہ",
+      "rmu": "Ammi Ka Toota Cup Theek Karne Ka Mansooba"
+    },
+    {
+      "category_code": "C-044",
+      "story_code": "CS-270",
+      "story_number_in_category": 8,
+      "en": "Secret Midnight Torch Reading Together",
+      "ur": "آدھی رات کو ٹارچ کی روشنی میں مطالعہ",
+      "rmu": "Aadhi Raat Ko Torch Ki Roshni Mein Mutala"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-271",
+      "story_number_in_category": 1,
+      "en": "The Honeybee Who Lost Her Scent Trail",
+      "ur": "خوشبو کا راستہ بھولنے والی شہد کی مکھی",
+      "rmu": "Khushboo Ka Rasta Bhoolne Wali Shehad Ki Makkhi"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-272",
+      "story_number_in_category": 2,
+      "en": "The Spider's Rainproof Silver Web",
+      "ur": "مکڑی کا بارش سے محفوظ چاندی کا جالا",
+      "rmu": "Makri Ka Barish Se Mehfooz Chandi Ka Jaala"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-273",
+      "story_number_in_category": 3,
+      "en": "The Migrating Stork's Long Journey",
+      "ur": "ہجرت کرنے والے بگلے کا لمبا سفر",
+      "rmu": "Hijrat Karne Wale Bagle Ka Lamba Safar"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-274",
+      "story_number_in_category": 4,
+      "en": "The Firefly Who Lit the Garden Path",
+      "ur": "باغ کا راستہ روشن کرنے والا جگنو",
+      "rmu": "Bagh Ka Rasta Roshan Karne Wala Jugnu"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-275",
+      "story_number_in_category": 5,
+      "en": "The Ladybug's Polka-Dot Teamwork",
+      "ur": "نقطوں والی لیڈی بگ کا ٹیم ورک",
+      "rmu": "Nuqton Wali Ladybug Ka Teamwork"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-276",
+      "story_number_in_category": 6,
+      "en": "The Caterpillar's Patient Cocoon",
+      "ur": "کیٹرپلر کا صبر بھرا خول",
+      "rmu": "Caterpillar Ka Sabar Bhara Khol"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-277",
+      "story_number_in_category": 7,
+      "en": "Building a Cozy Birdhouse on the Neem Tree",
+      "ur": "نیم کے درخت پر پرندوں کا آرام دہ گھر",
+      "rmu": "Neem Ke Darakht Par Parindon Ka Aaram-Deh Ghar"
+    },
+    {
+      "category_code": "C-045",
+      "story_code": "CS-278",
+      "story_number_in_category": 8,
+      "en": "How Ants Build Underground Cities",
+      "ur": "چیونٹیاں زمین کے نیچے شہر کیسے بناتی ہیں",
+      "rmu": "Cheontiyan Zameen Ke Neeche Shehar Kaise Banati Hain"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-279",
+      "story_number_in_category": 1,
+      "en": "The Invisible Soap Germ Shield",
+      "ur": "صابن کی جراثیم سے بچانے والی ڈھال",
+      "rmu": "Saban Ki Jaraseem Se Bachane Wali Dhaal"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-280",
+      "story_number_in_category": 2,
+      "en": "Why the Brain Loves Eight Hours of Sleep",
+      "ur": "دماغ کو آٹھ گھنٹے کی نیند کیوں پسند ہے",
+      "rmu": "Dimagh Ko Aath Ghante Ki Neend Kyun Pasand Hai"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-281",
+      "story_number_in_category": 3,
+      "en": "The Thirsty Runner's Water Break",
+      "ur": "پیاسے دوڑنے والے کا پانی کا وقفہ",
+      "rmu": "Pyase Daudne Wale Ka Paani Ka Waqfa"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-282",
+      "story_number_in_category": 4,
+      "en": "The Night the Cavity Monsters Left",
+      "ur": "وہ رات جب دانتوں کے کیڑے بھاگ گئے",
+      "rmu": "Woh Raat Jab Danton Ke Keere Bhaag Gaye"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-283",
+      "story_number_in_category": 5,
+      "en": "Morning Stretch in the Sunny Courtyard",
+      "ur": "دھوپ والے صحن میں صبح کی ورزش",
+      "rmu": "Dhoop Wale Sehan Mein Subah Ki Warzish"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-284",
+      "story_number_in_category": 6,
+      "en": "Cover Your Sneeze, Protect Your Friends",
+      "ur": "چھینک ڈھانپو، دوستوں کی حفاظت کرو",
+      "rmu": "Chheenk Dhaanpo, Doston Ki Hifazat Karo"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-285",
+      "story_number_in_category": 7,
+      "en": "Resting Young Eyes from Bright Screens",
+      "ur": "تیز اسکرین سے آنکھوں کو آرام دینا",
+      "rmu": "Tez Screen Se Aankhon Ko Aaram Dena"
+    },
+    {
+      "category_code": "C-046",
+      "story_code": "CS-286",
+      "story_number_in_category": 8,
+      "en": "Clean Nails and Tidy Hands Club",
+      "ur": "صاف ناخن اور ستھرے ہاتھوں کا کلب",
+      "rmu": "Saaf Nakhun Aur Suthre Haathon Ka Club"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-287",
+      "story_number_in_category": 1,
+      "en": "The Young Camel Guide on the Silk Road",
+      "ur": "شاہراہ ریشم کا کم عمر قافلہ رہنما",
+      "rmu": "Shahrah-e-Resham Ka Kam-Umar Qafila Rehnuma"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-288",
+      "story_number_in_category": 2,
+      "en": "The Merchant Who Traded Stories for Silk",
+      "ur": "ریشم کے بدلے کہانیاں بانٹنے والا تاجر",
+      "rmu": "Resham Ke Badle Kahaniyan Baantne Wala Tajir"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-289",
+      "story_number_in_category": 3,
+      "en": "The Blue Tile Maker of Samarkand",
+      "ur": "سمرقند کا نیلی اینٹیں بنانے والا کاریگر",
+      "rmu": "Samarkand Ka Neele Tile Banane Wala Karigar"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-290",
+      "story_number_in_category": 4,
+      "en": "Paper-Making Secrets of the Old Town",
+      "ur": "پرانے شہر میں کاغذ بنانے کے راز",
+      "rmu": "Purane Shehar Mein Kaghaz Banane Ke Raaz"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-291",
+      "story_number_in_category": 5,
+      "en": "Salt and Spice Bags Across the Mountain Pass",
+      "ur": "پہاڑی درے کے پار نمک اور مصالحوں کے تھیلے",
+      "rmu": "Pahadi Darre Ke Paar Namak Aur Masalon Ke Thaile"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-292",
+      "story_number_in_category": 6,
+      "en": "The Caravan Lanterns in the Cold Night",
+      "ur": "سرد رات میں قافلے کی روشن لالٹینیں",
+      "rmu": "Sard Raat Mein Qafile Ki Roshan Laltenein"
+    },
+    {
+      "category_code": "C-047",
+      "story_code": "CS-293",
+      "story_number_in_category": 7,
+      "en": "Honest Weights in the Old Market",
+      "ur": "پرانے بازار میں دیانتدار ترازو",
+      "rmu": "Purane Bazaar Mein Diyanatdar Tarazu"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-294",
+      "story_number_in_category": 1,
+      "en": "Backwards-Day at Maple School",
+      "ur": "میپل اسکول میں الٹا پلٹا دن",
+      "rmu": "Maple School Mein Ulta Pulta Din"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-295",
+      "story_number_in_category": 2,
+      "en": "The Runaway Wind Umbrella",
+      "ur": "تیز ہوا میں بھاگنے والی چھتری",
+      "rmu": "Tez Hawa Mein Bhaagne Wali Chhatri"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-296",
+      "story_number_in_category": 3,
+      "en": "The Great Pajama Day Mix-Up",
+      "ur": "پاجامہ ڈے کی مزے دار گڑبڑ",
+      "rmu": "Pajama Day Ki Mazedaar Gadbad"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-297",
+      "story_number_in_category": 4,
+      "en": "The Talking Echo in the Empty Hall",
+      "ur": "خالی ہال میں بولتی گونج",
+      "rmu": "Khali Hall Mein Bolti Goonj"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-298",
+      "story_number_in_category": 5,
+      "en": "Ten Mismatched Socks in One Basket",
+      "ur": "ایک ٹوکری میں دس بے جوڑ جرابیں",
+      "rmu": "Ek Tokri Mein Das Be-Jod Jurabein"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-299",
+      "story_number_in_category": 6,
+      "en": "The Day the Alarm Clock Rang at Noon",
+      "ur": "جب الارم گھڑی دوپہر کو بجی",
+      "rmu": "Jab Alarm Ghari Dopehar Ko Baji"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-300",
+      "story_number_in_category": 7,
+      "en": "The Salt-Instead-of-Sugar Lemonade",
+      "ur": "چینی کی جگہ نمک والا شربت",
+      "rmu": "Cheeni Ki Jagah Namak Wala Sharbat"
+    },
+    {
+      "category_code": "C-048",
+      "story_code": "CS-301",
+      "story_number_in_category": 8,
+      "en": "Grandpa's Hat on the Neighbor's Goat",
+      "ur": "پڑوسی کی بکری کے سر پر دادا کی ٹوپی",
+      "rmu": "Padosi Ki Bakri Ke Sar Par Dada Ki Topi"
+    },
+    {
+      "category_code": "C-049",
+      "story_code": "CS-302",
+      "story_number_in_category": 1,
+      "en": "The Grateful Little Pigeon on the Rooftop",
+      "ur": "چھت پر بیٹھا شکر گزار ننھا کبوتر",
+      "rmu": "Chhat Par Baitha Shukar-Guzar Nanha Kabootar"
+    },
+    {
+      "category_code": "C-049",
+      "story_code": "CS-303",
+      "story_number_in_category": 2,
+      "en": "Counting Blessings on a Rainy Day",
+      "ur": "بارش کے دن نعمتیں گننا",
+      "rmu": "Barish Ke Din Naimatein Ginna"
+    },
+    {
+      "category_code": "C-049",
+      "story_code": "CS-304",
+      "story_number_in_category": 3,
+      "en": "Waiting Patiently for the Sweet Dates",
+      "ur": "میٹھی کھجوروں کا صبر سے انتظار",
+      "rmu": "Meethi Khajooron Ka Sabar Se Intezar"
+    },
+    {
+      "category_code": "C-049",
+      "story_code": "CS-305",
+      "story_number_in_category": 4,
+      "en": "Happy with What We Have",
+      "ur": "جو پاس ہے اس پر خوش رہنا",
+      "rmu": "Jo Paas Hai Us Par Khush Rehna"
+    },
+    {
+      "category_code": "C-049",
+      "story_code": "CS-306",
+      "story_number_in_category": 5,
+      "en": "Saying Alhamdulillah for Small Joys",
+      "ur": "چھوٹی خوشیوں پر الحمدللہ کہنا",
+      "rmu": "Choti Khushiyon Par Alhamdulillah Kehna"
+    },
+    {
+      "category_code": "C-049",
+      "story_code": "CS-307",
+      "story_number_in_category": 6,
+      "en": "The Green Apple That Needed Time",
+      "ur": "وہ ہرا سیب جسے وقت درکار تھا",
+      "rmu": "Woh Hara Seb Jise Waqt Darkar Tha"
+    },
+    {
+      "category_code": "C-050",
+      "story_code": "CS-308",
+      "story_number_in_category": 1,
+      "en": "Sharing Fresh Soup Next Door",
+      "ur": "پڑوسی کے گھر تازہ سوپ بھیجنا",
+      "rmu": "Padosi Ke Ghar Taza Soup Bhejna"
+    },
+    {
+      "category_code": "C-050",
+      "story_code": "CS-309",
+      "story_number_in_category": 2,
+      "en": "Teaching Grandpa How to Video Call",
+      "ur": "دادا جان کو ویڈیو کال کرنا سکھانا",
+      "rmu": "Dada Jaan Ko Video Call Karna Sikhana"
+    },
+    {
+      "category_code": "C-050",
+      "story_code": "CS-310",
+      "story_number_in_category": 3,
+      "en": "Cleaning the Mohalla Park Together",
+      "ur": "مل کر محلے کا پارک صاف کرنا",
+      "rmu": "Mil Kar Mohalle Ka Park Saaf Karna"
+    },
+    {
+      "category_code": "C-050",
+      "story_code": "CS-311",
+      "story_number_in_category": 4,
+      "en": "Water Bowls on Hot Summer Roofs",
+      "ur": "گرمیوں کی چھت پر پانی کے پیالے",
+      "rmu": "Garmiyon Ki Chhat Par Paani Ke Pyale"
+    },
+    {
+      "category_code": "C-050",
+      "story_code": "CS-312",
+      "story_number_in_category": 5,
+      "en": "Keeping Voices Soft Near Resting Elders",
+      "ur": "آرام کرتے بزرگوں کے پاس دھیمی آواز رکھنا",
+      "rmu": "Aaram Karte Buzurgon Ke Paas Dheemi Aawaz Rakhna"
+    },
+    {
+      "category_code": "C-050",
+      "story_code": "CS-313",
+      "story_number_in_category": 6,
+      "en": "Welcoming the New Family on Our Street",
+      "ur": "گلی میں نئے آنے والے خاندان کا استقبال",
+      "rmu": "Gali Mein Naye Aane Wale Khandan Ka Istaqbal"
+    },
+    {
+      "category_code": "C-051",
+      "story_code": "CS-314",
+      "story_number_in_category": 1,
+      "en": "The Boy Who Always Said \"Five Minutes More\"",
+      "ur": "ہمیشہ پانچ منٹ اور کہنے والا لڑکا",
+      "rmu": "Hamesha Paanch Minute Aur Kehne Wala Larka"
+    },
+    {
+      "category_code": "C-051",
+      "story_code": "CS-315",
+      "story_number_in_category": 2,
+      "en": "One Task at a Time Wins the Day",
+      "ur": "ایک وقت میں ایک کام سے کامیابی",
+      "rmu": "Ek Waqt Mein Ek Kaam Se Kamyabi"
+    },
+    {
+      "category_code": "C-051",
+      "story_code": "CS-316",
+      "story_number_in_category": 3,
+      "en": "The Morning Checklist Race",
+      "ur": "صبح کی فہرست والی دوڑ",
+      "rmu": "Subah Ki Fehrist Wali Daud"
+    },
+    {
+      "category_code": "C-051",
+      "story_code": "CS-317",
+      "story_number_in_category": 4,
+      "en": "Finishing Homework Before Sunset Play",
+      "ur": "شام کے کھیل سے پہلے ہوم ورک مکمل کرنا",
+      "rmu": "Shaam Ke Khel Se Pehle Homework Mukammal Karna"
+    },
+    {
+      "category_code": "C-051",
+      "story_code": "CS-318",
+      "story_number_in_category": 5,
+      "en": "Saving Ten Minutes Every Morning",
+      "ur": "ہر صبح دس منٹ بچانا",
+      "rmu": "Har Subah Das Minute Bachana"
+    },
+    {
+      "category_code": "C-051",
+      "story_code": "CS-319",
+      "story_number_in_category": 6,
+      "en": "Tiny Steps Toward a Big Goal",
+      "ur": "بڑے مقصد کی طرف چھوٹے قدم",
+      "rmu": "Bade Maqsad Ki Taraf Chote Qadam"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-320",
+      "story_number_in_category": 1,
+      "en": "Waking Up for Sehri with Grandpa",
+      "ur": "دادا جان کے ساتھ سحری کے لیے جاگنا",
+      "rmu": "Dada Jaan Ke Sath Sehri Ke Liye Jaagna"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-321",
+      "story_number_in_category": 2,
+      "en": "The Neighborhood Iftar Tray",
+      "ur": "محلے کی افطار والی ٹرے",
+      "rmu": "Mohalle Ki Iftar Wali Tray"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-322",
+      "story_number_in_category": 3,
+      "en": "Helping Mom Arrange Dates Before Maghrib",
+      "ur": "مغرب سے پہلے امی کے ساتھ کھجوریں سجانا",
+      "rmu": "Maghrib Se Pehle Ammi Ke Sath Khajoorein Sajana"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-323",
+      "story_number_in_category": 4,
+      "en": "Quiet Steps at the Evening Mosque",
+      "ur": "شام کی مسجد میں پُرسکون قدم",
+      "rmu": "Shaam Ki Masjid Mein Pur-Sukoon Qadam"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-324",
+      "story_number_in_category": 5,
+      "en": "Cold Water Bottles Before Sunset",
+      "ur": "غروب آفتاب سے پہلے ٹھنڈے پانی کی بوتلیں",
+      "rmu": "Ghuroob-e-Aftab Se Pehle Thande Paani Ki Botlein"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-325",
+      "story_number_in_category": 6,
+      "en": "Filling the Ramzan Kindness Box",
+      "ur": "رمضان کی نیکی کا ڈبہ بھرنا",
+      "rmu": "Ramzan Ki Neki Ka Dabba Bharna"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-326",
+      "story_number_in_category": 7,
+      "en": "Wishing Well for Everyone at Iftar",
+      "ur": "افطار پر سب کے لیے نیک دعائیں",
+      "rmu": "Iftar Par Sab Ke Liye Nek Duayein"
+    },
+    {
+      "category_code": "C-052",
+      "story_code": "CS-327",
+      "story_number_in_category": 8,
+      "en": "Keeping a Calm Tongue While Fasting",
+      "ur": "روزے میں زبان کو نرم اور پُرسکون رکھنا",
+      "rmu": "Roze Mein Zuban Ko Narm Aur Pur-Sukoon Rakhna"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-328",
+      "story_number_in_category": 1,
+      "en": "The Chand Raat Bangles and Mehndi",
+      "ur": "چاند رات کی چوڑیاں اور مہندی",
+      "rmu": "Chand Raat Ki Choodiyan Aur Mehndi"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-329",
+      "story_number_in_category": 2,
+      "en": "Walking Together to Eidgah",
+      "ur": "سب کا مل کر عیدگاہ جانا",
+      "rmu": "Sab Ka Mil Kar Eidgah Jaana"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-330",
+      "story_number_in_category": 3,
+      "en": "Grandma's Sweet Sheer Khurma Bowl",
+      "ur": "دادی جان کا میٹھا شیر خورمہ",
+      "rmu": "Dadi Jaan Ka Meetha Sheer Khurma"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-331",
+      "story_number_in_category": 4,
+      "en": "Two New Kurtas for Eid Morning",
+      "ur": "عید کی صبح کے لیے دو نئے کرتے",
+      "rmu": "Eid Ki Subah Ke Liye Do Naye Kurte"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-332",
+      "story_number_in_category": 5,
+      "en": "Salams and Hugs Across Town",
+      "ur": "پورے شہر میں سلام اور گلے ملنا",
+      "rmu": "Poore Shehar Mein Salam Aur Gale Milna"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-333",
+      "story_number_in_category": 6,
+      "en": "The Special Gift Bought with Eidi",
+      "ur": "عیدی سے خریدا گیا خاص تحفہ",
+      "rmu": "Eidi Se Khareeda Gaya Khaas Tohfa"
+    },
+    {
+      "category_code": "C-053",
+      "story_code": "CS-334",
+      "story_number_in_category": 7,
+      "en": "Inviting Little Tariq to Eid Lunch",
+      "ur": "ننھے طارق کو عید کے کھانے پر بلانا",
+      "rmu": "Nanhe Tariq Ko Eid Ke Khane Par Bulana"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-335",
+      "story_number_in_category": 1,
+      "en": "Taking Care of Whitey the Eid Goat",
+      "ur": "عید کے سفید بکرے کی دیکھ بھال",
+      "rmu": "Eid Ke Safed Bakre Ki Dekh-Bhaal"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-336",
+      "story_number_in_category": 2,
+      "en": "Saying Goodbye Gently to Our Eid Goat",
+      "ur": "اپنے بکرے کو پیار سے الوداع کہنا",
+      "rmu": "Apne Bakre Ko Pyar Se Alwida Kehna"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-337",
+      "story_number_in_category": 3,
+      "en": "The Three Equal Baskets of Bakra Eid",
+      "ur": "بقرہ عید کی تین برابر ٹوکریاں",
+      "rmu": "Bakra Eid Ki Teen Barabar Tokriyan"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-338",
+      "story_number_in_category": 4,
+      "en": "Delivering Warm Meat Parcels Before Noon",
+      "ur": "دوپہر سے پہلے حصے تقسیم کرنا",
+      "rmu": "Dopehar Se Pehle Hisse Taqseem Karna"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-339",
+      "story_number_in_category": 5,
+      "en": "Clean Streets After Bakra Eid",
+      "ur": "بقرہ عید کے بعد صاف ستھری گلیاں",
+      "rmu": "Bakra Eid Ke Baad Saaf Suthri Galiyan"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-340",
+      "story_number_in_category": 6,
+      "en": "Inviting Grandma for Bakra Eid Lunch",
+      "ur": "دادی جان کو بقرہ عید کے کھانے پر بلانا",
+      "rmu": "Dadi Jaan Ko Bakra Eid Ke Khane Par Bulana"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-341",
+      "story_number_in_category": 7,
+      "en": "Making Lemon Drink for the Helpers",
+      "ur": "مددگاروں کے لیے لیموں پانی بنانا",
+      "rmu": "Madadgaron Ke Liye Leemu Paani Banana"
+    },
+    {
+      "category_code": "C-054",
+      "story_code": "CS-342",
+      "story_number_in_category": 8,
+      "en": "Sharing Sweet Dates with Neighbors on Bakra Eid",
+      "ur": "بقرہ عید پر پڑوسیوں میں میٹھی کھجوریں بانٹنا",
+      "rmu": "Bakra Eid Par Padosiyon Mein Meethi Khajoorein Baantna"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-343",
+      "story_number_in_category": 1,
+      "en": "Friday Morning Shower, Attar and Clean Clothes",
+      "ur": "جمعہ کی صبح غسل، عطر اور صاف کپڑے",
+      "rmu": "Jummah Ki Subah Ghusal, Attar Aur Saaf Kapde"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-344",
+      "story_number_in_category": 2,
+      "en": "Putting the Charity Coin in the Friday Box",
+      "ur": "جمعہ کے صدقہ ڈبے میں سکہ ڈالنا",
+      "rmu": "Jummah Ke Sadqa Dabbe Mein Sikka Daalna"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-345",
+      "story_number_in_category": 3,
+      "en": "Holding Grandpa's Hand on the Walk to Jummah",
+      "ur": "جمعہ کے لیے دادا جان کا ہاتھ تھام کر چلنا",
+      "rmu": "Jummah Ke Liye Dada Jaan Ka Haath Thaam Kar Chalna"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-346",
+      "story_number_in_category": 4,
+      "en": "Family Jummah Lunch After Prayer",
+      "ur": "نماز کے بعد گھر والوں کا جمعہ کا کھانا",
+      "rmu": "Namaz Ke Baad Ghar Walon Ka Jummah Ka Khana"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-347",
+      "story_number_in_category": 5,
+      "en": "Spreading Peace with Assalam-o-Alaikum",
+      "ur": "السلام علیکم سے سلامتی پھیلانا",
+      "rmu": "Assalam-o-Alaikum Se Salamti Phailana"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-348",
+      "story_number_in_category": 6,
+      "en": "Listening Quietly During the Friday Gathering",
+      "ur": "جمعہ کے اجتماع میں خاموشی سے سننا",
+      "rmu": "Jummah Ke Ijtima Mein Khamoshi Se Sunna"
+    },
+    {
+      "category_code": "C-055",
+      "story_code": "CS-349",
+      "story_number_in_category": 7,
+      "en": "Lining Up Shoes Neatly at the Masjid",
+      "ur": "مسجد میں جوتے ترتیب سے رکھنا",
+      "rmu": "Masjid Mein Joote Tarteeb Se Rakhna"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-350",
+      "story_number_in_category": 1,
+      "en": "Returning a Lost Wallet at the Bazaar",
+      "ur": "بازار میں گمشدہ بٹوا واپس لوٹانا",
+      "rmu": "Bazaar Mein Gumshuda Batwa Wapas Lautana"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-351",
+      "story_number_in_category": 2,
+      "en": "Speaking Softly to Parents and Elders",
+      "ur": "والدین اور بزرگوں سے نرمی سے بات کرنا",
+      "rmu": "Walidain Aur Buzurgon Se Narmi Se Baat Karna"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-352",
+      "story_number_in_category": 3,
+      "en": "Removing a Thorny Branch from the Path",
+      "ur": "راستے سے کانٹے دار ٹہنی ہٹانا",
+      "rmu": "Raste Se Kaante-Dar Tehni Hatana"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-353",
+      "story_number_in_category": 4,
+      "en": "Carrying Heavy Water Pitchers for an Elder",
+      "ur": "بزرگ کے لیے بھاری مٹکا اٹھانا",
+      "rmu": "Buzurg Ke Liye Bhaari Matka Uthana"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-354",
+      "story_number_in_category": 5,
+      "en": "Keeping a Friend's Secret Safely",
+      "ur": "دوست کا راز امانت سے محفوظ رکھنا",
+      "rmu": "Dost Ka Raaz Amanat Se Mehfooz Rakhna"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-355",
+      "story_number_in_category": 6,
+      "en": "Answering Harsh Words with Kindness",
+      "ur": "سخت بات کا جواب نرمی سے دینا",
+      "rmu": "Sakht Baat Ka Jawab Narmi Se Dena"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-356",
+      "story_number_in_category": 7,
+      "en": "Planting a Shade Tree on Our Street",
+      "ur": "گلی میں سایہ دار درخت لگانا",
+      "rmu": "Gali Mein Saya-Dar Darakht Lagana"
+    },
+    {
+      "category_code": "C-056",
+      "story_code": "CS-357",
+      "story_number_in_category": 8,
+      "en": "Gentle Words That Heal Hearts",
+      "ur": "دل جوڑ دینے والے میٹھے الفاظ",
+      "rmu": "Dil Jod Dene Wale Meethe Alfaaz"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-358",
+      "story_number_in_category": 1,
+      "en": "The Salt Lamp of Khewra Mines",
+      "ur": "کھیوڑہ کی کان کا نمک والا چراغ",
+      "rmu": "Khewra Ki Kaan Ka Namak Wala Chiragh"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-359",
+      "story_number_in_category": 2,
+      "en": "Snow Leopards and Peaks of Hunza",
+      "ur": "ہنزہ کی برفیلی چوٹیاں اور برفانی چیتا",
+      "rmu": "Hunza Ki Barfeeli Chotiyan Aur Barfani Cheeta"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-360",
+      "story_number_in_category": 3,
+      "en": "Boat Ride Down the Indus River",
+      "ur": "دریائے سندھ میں کشتی کا سفر",
+      "rmu": "Darya-e-Sindh Mein Kashti Ka Safar"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-361",
+      "story_number_in_category": 4,
+      "en": "Colorful Trucks of the Karakoram Road",
+      "ur": "شاہراہ قراقرم کے رنگین ٹرک",
+      "rmu": "Shahrah-e-Karakoram Ke Rangeen Truck"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-362",
+      "story_number_in_category": 5,
+      "en": "Juniper Forests of Ziarat Valley",
+      "ur": "وادی زیارت کے صنوبر کے جنگلات",
+      "rmu": "Wadi-e-Ziarat Ke Sanobar Ke Janglaat"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-363",
+      "story_number_in_category": 6,
+      "en": "Mangrove Trees by the Karachi Sea",
+      "ur": "کراچی کے سمندر کنارے تمر کے درخت",
+      "rmu": "Karachi Ke Samandar Kinare Tamar Ke Darakht"
+    },
+    {
+      "category_code": "C-057",
+      "story_code": "CS-364",
+      "story_number_in_category": 7,
+      "en": "The Cool Springs of Swat Valley",
+      "ur": "وادی سوات کے ٹھنڈے چشمے",
+      "rmu": "Wadi-e-Swat Ke Thande Chashme"
+    },
+    {
+      "category_code": "C-058",
+      "story_code": "CS-365",
+      "story_number_in_category": 1,
+      "en": "The Missing Slice of Triangle Pie",
+      "ur": "تکون پائی کا گمشدہ ٹکڑا",
+      "rmu": "Tikon Pie Ka Gumshuda Tukda"
+    },
+    {
+      "category_code": "C-058",
+      "story_code": "CS-366",
+      "story_number_in_category": 2,
+      "en": "Counting Stars in Tens and Twos",
+      "ur": "دس اور دو کے جوڑوں میں ستارے گننا",
+      "rmu": "Das Aur Do Ke Jodon Mein Sitare Ginna"
+    },
+    {
+      "category_code": "C-058",
+      "story_code": "CS-367",
+      "story_number_in_category": 3,
+      "en": "Measuring the Treehouse Without a Tape",
+      "ur": "فیتے کے بغیر درخت گھر کی پیمائش",
+      "rmu": "Feete Ke Baghair Darakht Ghar Ki Paimaish"
+    },
+    {
+      "category_code": "C-058",
+      "story_code": "CS-368",
+      "story_number_in_category": 4,
+      "en": "The Odd-and-Even Garden Stepping Stones",
+      "ur": "طاق اور جفت اعداد والے باغ کے پتھر",
+      "rmu": "Taaq Aur Juft Adaad Wale Bagh Ke Pathar"
+    },
+    {
+      "category_code": "C-058",
+      "story_code": "CS-369",
+      "story_number_in_category": 5,
+      "en": "Sharing Twenty Dates Fairly Among Five",
+      "ur": "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم",
+      "rmu": "Paanch Doston Mein Bees Khajooron Ki Barabar Taqseem"
+    },
+    {
+      "category_code": "C-058",
+      "story_code": "CS-370",
+      "story_number_in_category": 6,
+      "en": "The Symmetry Butterfly Wings",
+      "ur": "ہم آہنگ پروں والی تتلی",
+      "rmu": "Hum-Aahang Paron Wali Titli"
+    },
+    {
+      "category_code": "C-059",
+      "story_code": "CS-371",
+      "story_number_in_category": 1,
+      "en": "Why Monsoon Clouds Bring Cool Breeze",
+      "ur": "مون سون کے بادل ٹھنڈی ہوا کیوں لاتے ہیں",
+      "rmu": "Monsoon Ke Badal Thandi Hawa Kyun Laate Hain"
+    },
+    {
+      "category_code": "C-059",
+      "story_code": "CS-372",
+      "story_number_in_category": 2,
+      "en": "The Dancing Morning Dew on Rose Petals",
+      "ur": "گلاب کی پتیوں پر صبح کی شبنم",
+      "rmu": "Gulab Ki Pattiyon Par Subah Ki Shabnam"
+    },
+    {
+      "category_code": "C-059",
+      "story_code": "CS-373",
+      "story_number_in_category": 3,
+      "en": "When Fog Hid the Morning School Bus",
+      "ur": "جب دھند نے صبح کی اسکول بس چھپا دی",
+      "rmu": "Jab Dhund Ne Subah Ki School Bus Chhupa Di"
+    },
+    {
+      "category_code": "C-059",
+      "story_code": "CS-374",
+      "story_number_in_category": 4,
+      "en": "Catching Shadows at Noon and Sunset",
+      "ur": "دوپہر اور شام کے سائے پکڑنا",
+      "rmu": "Dopehar Aur Shaam Ke Saye Pakadna"
+    },
+    {
+      "category_code": "C-059",
+      "story_code": "CS-375",
+      "story_number_in_category": 5,
+      "en": "The Little Windmill That Measured Breeze",
+      "ur": "ہوا ناپنے والی ننھی پون چکی",
+      "rmu": "Hawa Naapne Wali Nanhi Pawan Chakki"
+    },
+    {
+      "category_code": "C-059",
+      "story_code": "CS-376",
+      "story_number_in_category": 6,
+      "en": "Why Winter Nights Feel Extra Long",
+      "ur": "سردیوں کی راتیں لمبی کیوں لگتی ہیں",
+      "rmu": "Sardiyon Ki Raatein Lambi Kyun Lagti Hain"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-377",
+      "story_number_in_category": 1,
+      "en": "Leading the School Assembly Without Fear",
+      "ur": "بغیر خوف کے اسکول اسمبلی کی قیادت",
+      "rmu": "Baghair Khauf Ke School Assembly Ki Qayadat"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-378",
+      "story_number_in_category": 2,
+      "en": "Listening to Every Teammate's Idea",
+      "ur": "ہر ساتھی کا مشورہ توجہ سے سننا",
+      "rmu": "Har Sathi Ka Mashwara Tawajjo Se Sunna"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-379",
+      "story_number_in_category": 3,
+      "en": "Trying Again After Falling Off the Bike",
+      "ur": "سائیکل سے گرنے کے بعد دوبارہ کوشش",
+      "rmu": "Cycle Se Girne Ke Baad Dobara Koshish"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-380",
+      "story_number_in_category": 4,
+      "en": "Saying \"I Don't Know Yet\" Bravely",
+      "ur": "ہمت سے \"ابھی نہیں جانتا\" کہنا",
+      "rmu": "Himmat Se \"Abhi Nahi Jaanta\" Kehna"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-381",
+      "story_number_in_category": 5,
+      "en": "Sharing Credit When the Team Wins",
+      "ur": "ٹیم کی جیت میں سب کو شریک کرنا",
+      "rmu": "Team Ki Jeet Mein Sab Ko Shareek Karna"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-382",
+      "story_number_in_category": 6,
+      "en": "Helping a Younger Kid Cross Safely",
+      "ur": "چھوٹے بچے کو حفاظت سے سڑک پار کرانا",
+      "rmu": "Chote Bache Ko Hifazat Se Sadak Paar Karana"
+    },
+    {
+      "category_code": "C-060",
+      "story_code": "CS-383",
+      "story_number_in_category": 7,
+      "en": "Turning Stage Fright into Calm Focus",
+      "ur": "اسٹیج کے ڈر کو پُرسکون توجہ میں بدلنا",
+      "rmu": "Stage Ke Dar Ko Pur-Sukoon Tawajjo Mein Badalna"
+    },
+    {
+      "category_code": "C-061",
+      "story_code": "CS-384",
+      "story_number_in_category": 1,
+      "en": "The Dusty Book That No One Borrowed",
+      "ur": "دھول بھری کتاب جو کسی نے نہ لی",
+      "rmu": "Dhool Bhari Kitab Jo Kisi Ne Na Li"
+    },
+    {
+      "category_code": "C-061",
+      "story_code": "CS-385",
+      "story_number_in_category": 2,
+      "en": "Building a Little Free Book Box on Our Lane",
+      "ur": "گلی میں مفت کتابوں کا چھوٹا ڈبہ بنانا",
+      "rmu": "Gali Mein Muft Kitabon Ka Chota Dabba Banana"
+    },
+    {
+      "category_code": "C-061",
+      "story_code": "CS-386",
+      "story_number_in_category": 3,
+      "en": "The Bookmark Made of Pressed Flowers",
+      "ur": "دبائے ہوئے پھولوں کا بُک مارک",
+      "rmu": "Dabaye Hue Phoolon Ka Bookmark"
+    },
+    {
+      "category_code": "C-061",
+      "story_code": "CS-387",
+      "story_number_in_category": 4,
+      "en": "Reading Stories Aloud to Grandpa",
+      "ur": "دادا جان کو بلند آواز سے کہانیاں سنانا",
+      "rmu": "Dada Jaan Ko Buland Aawaz Se Kahaniyan Sunana"
+    },
+    {
+      "category_code": "C-061",
+      "story_code": "CS-388",
+      "story_number_in_category": 5,
+      "en": "Why Library Books Need Gentle Hands",
+      "ur": "لائبریری کی کتابوں کو پیار سے تھامنا",
+      "rmu": "Library Ki Kitabon Ko Pyar Se Thaamna"
+    },
+    {
+      "category_code": "C-061",
+      "story_code": "CS-389",
+      "story_number_in_category": 6,
+      "en": "Traveling the World Inside One Book",
+      "ur": "ایک کتاب کے اندر دنیا کی سیر",
+      "rmu": "Ek Kitab Ke Andar Duniya Ki Sair"
+    },
+    {
+      "category_code": "C-062",
+      "story_code": "CS-390",
+      "story_number_in_category": 1,
+      "en": "Look Left, Look Right Before Crossing",
+      "ur": "پار کرنے سے پہلے بائیں اور دائیں دیکھو",
+      "rmu": "Paar Karne Se Pehle Bayein Aur Dayein Dekho"
+    },
+    {
+      "category_code": "C-062",
+      "story_code": "CS-391",
+      "story_number_in_category": 2,
+      "en": "Staying Inside the Safe Market Boundary",
+      "ur": "بازار میں محفوظ حدود کے اندر رہنا",
+      "rmu": "Bazaar Mein Mehfooz Hudood Ke Andar Rehna"
+    },
+    {
+      "category_code": "C-062",
+      "story_code": "CS-392",
+      "story_number_in_category": 3,
+      "en": "Knowing Parents' Phone Number by Heart",
+      "ur": "والدین کا فون نمبر زبانی یاد رکھنا",
+      "rmu": "Walidain Ka Phone Number Zubani Yaad Rakhna"
+    },
+    {
+      "category_code": "C-062",
+      "story_code": "CS-393",
+      "story_number_in_category": 4,
+      "en": "Safe Hands Around Hot Pots and Stoves",
+      "ur": "گرم برتنوں اور چولہے سے ہاتھ محفوظ رکھنا",
+      "rmu": "Garam Bartanon Aur Choolhe Se Haath Mehfooz Rakhna"
+    },
+    {
+      "category_code": "C-062",
+      "story_code": "CS-394",
+      "story_number_in_category": 5,
+      "en": "What Goes Inside the First-Aid Tin",
+      "ur": "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے",
+      "rmu": "First-Aid Ke Dabbe Mein Kya Hota Hai"
+    },
+    {
+      "category_code": "C-062",
+      "story_code": "CS-395",
+      "story_number_in_category": 6,
+      "en": "Wearing Reflector Strips on Evening Bikes",
+      "ur": "شام کی سائیکل پر چمکدار پٹیاں لگانا",
+      "rmu": "Shaam Ki Cycle Par Chamakdar Pattiyan Lagana"
+    },
+    {
+      "category_code": "C-063",
+      "story_code": "CS-396",
+      "story_number_in_category": 1,
+      "en": "The Injured Sparrow in the Courtyard",
+      "ur": "صحن میں زخمی ننھی چڑیا",
+      "rmu": "Sehan Mein Zakhmi Nanhi Chidiya"
+    },
+    {
+      "category_code": "C-063",
+      "story_code": "CS-397",
+      "story_number_in_category": 2,
+      "en": "Rescue of the Trapped Street Kitten",
+      "ur": "گلی میں پھنسے بلی کے بچے کا بچاؤ",
+      "rmu": "Gali Mein Phanse Billi Ke Bache Ka Bachao"
+    },
+    {
+      "category_code": "C-063",
+      "story_code": "CS-398",
+      "story_number_in_category": 3,
+      "en": "Keeping Plastic Bags Out of Grazing Fields",
+      "ur": "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا",
+      "rmu": "Charagahon Se Plastic Ki Thailiyan Door Rakhna"
+    },
+    {
+      "category_code": "C-063",
+      "story_code": "CS-399",
+      "story_number_in_category": 4,
+      "en": "Building a Cozy Winter Box for Stray Cats",
+      "ur": "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر",
+      "rmu": "Gali Ki Billiyon Ke Liye Sardiyon Ka Aaram-Deh Ghar"
+    },
+    {
+      "category_code": "C-063",
+      "story_code": "CS-400",
+      "story_number_in_category": 5,
+      "en": "Returning the Baby Hedgehog to the Bushes",
+      "ur": "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا",
+      "rmu": "Nanhe Kharpusht Ko Jhadiyon Mein Wapas Chhodna"
+    },
+    {
+      "category_code": "C-063",
+      "story_code": "CS-401",
+      "story_number_in_category": 6,
+      "en": "Learning to Be Gentle with Quiet Pets",
+      "ur": "خاموش پالتو جانوروں سے نرمی سے پیش آنا",
+      "rmu": "Khamosh Paaltu Janwaron Se Narmi Se Pesh Aana"
     }
   ]
 }

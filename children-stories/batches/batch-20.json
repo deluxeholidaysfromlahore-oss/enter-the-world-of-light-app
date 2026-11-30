@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-20",
+  "category_code": "C-018",
+  "story_codes": [
+    "CS-096",
+    "CS-097",
+    "CS-098",
+    "CS-099",
+    "CS-100"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-096",
+      "category_code": "C-018",
+      "story_number_in_category": 1,
+      "topic": "The Night the Toys Came Alive",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-096-EN",
+          "dir": "ltr",
+          "title": "The Midnight Eraser Helpers",
+          "story": "Eight-year-old Zain often left his painted wooden blocks scattered across the carpet while his soft stuffed cat, Mishi, slipped upside down behind the bed. One starry midnight, while Zain slept soundly, bright silver moonlight touched his bedroom shelf and woke the toys gently! Climbing down together, red wooden car Zoomy, toy camel Rustam, and soft Mishi whispered happily in the moonlight. Soon, Mishi noticed Zain's lost blue school eraser hiding deep under the heavy wooden cupboard! Remembering how sad Zain had looked searching for it before bedtime, the three friends decided to help him! Zoomy shone his tiny yellow headlight under the cupboard, Rustam pushed the eraser forward using a flat wooden ruler, and Mishi placed it neatly right beside Zain's pencil box! Before sunrise arrived, the three happy toys tiptoed back onto the shelf and froze quietly. Waking up in the morning, Zain gasped cheerfully seeing his blue eraser waiting cleanly on his desk! Imagining how his toys might secretly be his nighttime helpers, Zain smiled warmly, fixed Mishi's pink ribbon, parked Zoomy neatly, and promised to care for every toy with love and friendship.",
+          "moral": "Care kindly for your toys, and imagination makes every room feel alive.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-096-UR",
+          "dir": "rtl",
+          "title": "جس رات کھلونے جاگ اٹھے",
+          "story": "آٹھ سالہ زین اکثر اپنے رنگے ہوئے لکڑی کے ٹکڑے قالین پر بکھرے چھوڑ دیتا تھا، اور اس کی نرم روئی والی بلی مشی پلنگ کے پیچھے الٹی پڑی رہتی۔ ستاروں بھری ایک آدھی رات جب زین گہری نیند سو رہا تھا، تو چاند کی روشنی الماری پر پڑی اور کھلونے آہستہ سے جاگ اٹھے! نیچے اتر کر لکڑی کی لال گاڑی زومی، کھلونا اونٹ رستم اور نرم مشی چاندنی میں خوشی سے باتیں کرنے لگے۔ جلد ہی مشی نے دیکھا کہ زین کا کھویا ہوا نیلا ربر بھاری لکڑی کی الماری کے نیچے چھپا پڑا ہے! سونے سے پہلے زین کا اداس چہرہ یاد کر کے تینوں دوستوں نے اس کی مدد کرنے کا فیصلہ کیا۔ زومی نے الماری کے نیچے اپنی چھوٹی پیلی بتی جلائی، رستم نے لکڑی کے چپٹے پیمانے سے ربر آگے دھکیلا، اور مشی نے اسے زین کے پنسل والے ڈبے کے پاس رکھ دیا! سورج نکلنے سے پہلے تینوں خوش کھلونے واپس الماری پر جا کر خاموش ہو گئے۔ صبح جاگ کر زین میز پر نیلا ربر دیکھ کر خوشی سے حیران رہ گیا! یہ سوچ کر کہ شاید کھلونے اس کے دوست ہیں، زین نے مسکرا کر مشی کا ربن ٹھیک کیا، زومی کو سیدھا کھڑا کیا اور سب کھلونوں سے پیار سے پیش آنے کا وعدہ کیا۔",
+          "moral": "اپنے کھلونوں کی قدر اور خیال رکھیں؛ اچھی سوچ ہر چیز کو دوست بنا دیتی ہے۔",
+          "word_count": 215
+        },
+        "rmu": {
+          "lang_code": "CS-096-RMU",
+          "dir": "ltr",
+          "title": "Jis Raat Khilone Jaag Uthe",
+          "story": "Aath saala Zain aksar apne range hue lakri ke tukde qaleen par bikhre chhod deta tha, aur uski narm rui wali billi Mishi palang ke peeche ulti padi rehti. Sitaron bhari ek aadhi raat jab Zain gehri neend so raha tha, toh chand ki roshni almari par padi aur khilone aahista se jaag uthe! Neeche utar kar lakri ki laal gari Zoomy, khilona oont Rustam aur narm Mishi chandni mein khushi se baatein karne lage. Jald hi Mishi ne dekha ke Zain ka khoya hua neela rabar bhaari lakri ki almari ke neeche chhupa pada hai! Sone se pehle Zain ka udaas chehra yaad kar ke teeno doston ne uski madad karne ka faisla kiya. Zoomy ne almari ke neeche apni choti peeli batti jalayi, Rustam ne lakri ke chapte paimane se rabar aage dhakela, aur Mishi ne use Zain ke pencil wale dabbe ke paas rakh diya! Sooraj nikalne se pehle teeno khush khilone wapas almari par ja kar khamosh ho gaye. Subah jaag kar Zain mez par neela rabar dekh kar khushi se hairan reh gaya! Yeh soch kar ke shayad khilone uske dost hain, Zain ne muskura kar Mishi ka ribbon theek kiya, Zoomy ko seedha khada kiya aur sab khilonon se pyar se pesh aane ka wada kiya.",
+          "moral": "Apne khilonon ki qadar aur khayal rakhein; achi soch har cheez ko dost bana deti hai.",
+          "word_count": 212
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "night the toys came alive story",
+          "talking toys kids tale",
+          "imagination stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جس رات کھلونے زندہ ہو گئے کہانی",
+          "کھلونوں کی کہانیاں",
+          "jis raat khilone zinda ho gaye kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-097",
+      "category_code": "C-018",
+      "story_number_in_category": 2,
+      "topic": "The Little Toy Soldier's Big Journey",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-097-EN",
+          "dir": "ltr",
+          "title": "Bahadur and the Silver Whistle",
+          "story": "Nine-year-old Bilal kept a tiny carved wooden toy guard named Bahadur standing proudly near his garden window. Bahadur wore a bright green coat and carried a tiny wooden drum. One breezy Friday morning, while Bilal walked outside carrying his picnic basket, Bahadur slipped out of Bilal's open pocket and landed softly among yellow marigolds near the gate! Looking up, brave Bahadur spotted Bilal's shiny silver whistle left forgotten on the grass far from the house, just as dark rain clouds rolled overhead! Determined to guard Bilal's favorite whistle, tiny Bahadur pushed the heavy silver whistle step by step across the wide sunny lawn! First, he guided it quietly around two sleeping kittens without waking them. Next, he paused politely to let busy ants cross the path, then used a smooth wooden twig ramp to push the whistle up three tall porch steps! Right as the first raindrops fell, tired Bahadur placed the whistle safely under the dry front door mat. Opening the door soon after, Bilal cheered happily finding both his whistle and brave Bahadur safe and dry! Bilal smiled warmly and gave Bahadur the best shelf spot.",
+          "moral": "Courage and steady care help even tiny heroes finish big duties.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-097-UR",
+          "dir": "rtl",
+          "title": "ننھے کھلونا سپاہی کا بڑا سفر",
+          "story": "نو سالہ بلال اپنے باغ والی کھڑکی کے پاس بہادر نام کا لکڑی کا ایک ننھا کھلونا سپاہی رکھتا تھا۔ بہادر نے چمکتا ہرا کوٹ پہن رکھا تھا اور اس کے پاس چھوٹا سا لکڑی کا ڈھول تھا۔ ایک جمعہ کی صبح پکنک کی ٹوکری لے کر باہر جاتے ہوئے بہادر بلال کی کھلی جیب سے پھسل کر دروازے کے پاس پیلے گیندے کے پھولوں میں آ گرا! اوپر دیکھ کر بہادر نے دیکھا کہ بلال کی چمکتی چاندی کی سیٹی گھر سے دور گھاس پر بھول گئی ہے، جبکہ اوپر بارش کے گہرے بادل آ رہے تھے! سیٹی بچانے کے لیے ننھا بہادر قدم بہ قدم بھاری سیٹی کو دھکیل کر چوڑے میدان کے پار لے جانے لگا! پہلے اس نے بغیر جگائے دو سوتی ہوئی بلیوں کے پاس سے اسے خاموشی سے گزارا۔ پھر وہ چیونٹیوں کی قطار گزرنے کے لیے ادب سے رکا، اور لکڑی کی چکنی ٹہنی کے سہارے سیٹی کو برآمدے کی تین اونچی سیڑھیوں کے اوپر چڑھا دیا! بارش کی پہلی بوندیں گرتے ہی تھکے ہوئے بہادر نے سیٹی کو خشک پائیدان کے نیچے محفوظ رکھ دیا۔ تھوڑی دیر بعد دروازہ کھولتے ہی بلال سیٹی اور بہادر دونوں کو محفوظ دیکھ کر خوشی سے جھوم اٹھا اور بہادر کو الماری کی سب سے اچھی جگہ پر سجایا۔",
+          "moral": "بہادری اور ذمہ داری سے چھوٹا سا ساتھی بھی بڑا کام پورا کر لیتا ہے۔",
+          "word_count": 213
+        },
+        "rmu": {
+          "lang_code": "CS-097-RMU",
+          "dir": "ltr",
+          "title": "Nanhe Khilona Sipahi Ka Bada Safar",
+          "story": "Nau saala Bilal apne bagh wali khidki ke paas Bahadur naam ka lakri ka ek nanha khilona sipahi rakhta tha. Bahadur ne chamakta hara coat pehan rakha tha aur uske paas chota sa lakri ka dhol tha. Ek Jummah ki subah picnic ki tokri le kar bahar jaate hue Bahadur Bilal ki khuli jeb se phisal kar darwaze ke paas peele gainde ke phoolon mein aa gira! Upar dekh kar Bahadur ne dekha ke Bilal ki chamakti chandi ki seeti ghar se door ghaas par bhool gayi hai, jabke upar barish ke gehre badal aa rahe the! Seeti bachane ke liye nanha Bahadur qadam ba qadam bhaari seeti ko dhakel kar chaude maidan ke paar le jaane laga! Pehle usne baghair jagaye do soti hui billiyon ke paas se use khamoshi se guzara. Phir woh cheentiyon ki qatar guzarne ke liye adab se ruka, aur lakri ki chikni tehni ke sahare seeti ko baramde ki teen oonchi seedhiyon ke upar chadha diya! Barish ki pehli boondein girte hi thake hue Bahadur ne seeti ko khushk paidaan ke neeche mehfooz rakh diya. Thodi der baad darwaza kholte hi Bilal seeti aur Bahadur dono ko mehfooz dekh kar khushi se jhoom utha aur Bahadur ko almari ki sab se achi jagah par sajaya.",
+          "moral": "Bahaduri aur zimmedari se chota sa sathi bhi bada kaam poora kar leta hai.",
+          "word_count": 211
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little toy soldier journey story",
+          "brave toy adventure for kids",
+          "kids story app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھے کھلونا سپاہی کا سفر کہانی",
+          "بہادری اور ذمہ داری",
+          "nanhe khilona sipahi ka safar kahani",
+          "bachon ki toy stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-098",
+      "category_code": "C-018",
+      "story_number_in_category": 3,
+      "topic": "The Teddy Bear Who Lost His Button",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-098-EN",
+          "dir": "ltr",
+          "title": "Bhalu's Blue Vest Button",
+          "story": "Soft golden-brown teddy bear Bhalu belonged to seven-year-old Sara, who carried him everywhere in her cozy house. Bhalu wore a pretty sky-blue cotton vest fastened neatly by three shiny yellow flower buttons! One sunny afternoon, while Sara played hopscotch in the garden, Bhalu sat watching peacefully from the wooden porch swing. Suddenly, the middle yellow button snapped off his blue vest and rolled silently into tall green mint plants! Feeling sad and messy with one button gone, Bhalu waited patiently until nightfall. When the house grew quiet, friendly plastic duck Quack and toy wooden giraffe Lamby offered to help search the garden! Instead of rushing carelessly through the dark leaves, patient Bhalu suggested checking near the porch swing step by step. Shining a tiny keychain light gently, Quack spotted the shiny yellow button resting safely beneath a smooth garden pebble! Still, they lacked a needle and thread. Asking kind old garden spider Nani calmly for help, Nani wove strong silver silk neatly, fastening Bhalu's yellow button back onto his vest! Next morning, smiling Sara hugged Bhalu warmly, wondering who fixed his vest so nicely. Bhalu smiled quietly with happy friends.",
+          "moral": "Patience and helpful teamwork solve little accidents smoothly.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-098-UR",
+          "dir": "rtl",
+          "title": "بھالو کا پیلا بٹن",
+          "story": "سنہری بھورے رنگ کا نرم ٹیڈی بیئر بھالو سات سالہ سارہ کا پیارا کھلونا تھا، جو اسے پورے گھر میں ساتھ رکھتی تھی۔ بھالو نے آسمانی نیلی واسکٹ پہن رکھی تھی جس پر پیلے پھولوں جیسے تین چمکتے بٹن لگے تھے! ایک دوپہر جب سارہ باغ میں کھیل رہی تھی تو بھالو برآمدے کے لکڑی والے جھولے پر بیٹھا دیکھ رہا تھا۔ اچانک اس کی نیلی واسکٹ کا درمیانی پیلا بٹن ٹوٹ کر پودینے کے ہرے پودوں میں جا گرا! بٹن کھونے پر بھالو اداس ہو گیا، مگر اس نے رات ہونے تک صبر سے انتظار کیا۔ جب گھر میں خاموشی چھا گئی تو پلاسٹک کی بطخ کویک اور لکڑی کے زرافے لمبی نے باغ میں بٹن ڈھونڈنے میں مدد کی پیشکش کی! جلد بازی کرنے کے بجائے صابر بھالو نے جھولے کے پاس ایک ایک قدم کر کے دیکھنے کو کہا۔ چابی والی چھوٹی بتی جلا کر کویک نے ایک چکنے پتھر کے نیچے چمکتا پیلا بٹن ڈھونڈ نکالا! مگر ان کے پاس سوئی دھاگا نہیں تھا۔ باغ کی مہربان مکڑی نانی نے مضبوط چاندی جیسے ریشمی دھاگے سے بٹن واپس واسکٹ پر سی دیا! اگلی صبح سارہ نے بھالو کو گلے لگایا، اور بھالو اپنے دوستوں کے ساتھ مسکرا دیا۔",
+          "moral": "صبر اور مل جل کر مدد کرنے سے کھوئی ہوئی چیزیں بھی واپس مل جاتی ہیں۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-098-RMU",
+          "dir": "ltr",
+          "title": "Bhalu Ka Peela Button",
+          "story": "Sunehri bhoore rang ka narm teddy bear Bhalu saat saala Sara ka pyara khilona tha, jo use poore ghar mein sath rakhti thi. Bhalu ne aasmani neeli waskat pehan rakhi thi jis par peele phoolon jaise teen chamakte button lage the! Ek dopehar jab Sara bagh mein khel rahi thi toh Bhalu baramde ke lakri wale jhoole par baitha dekh raha tha. Achanak uski neeli waskat ka darmiyani peela button toot kar podeene ke hare paudon mein ja gira! Button khone par Bhalu udaas ho gaya, magar usne raat hone tak sabar se intezar kiya. Jab ghar mein khamoshi chha gayi toh plastic ki batakh Quack aur lakri ke zarafe Lamby ne bagh mein button dhoondne mein madad ki peshkash ki! Jald-baazi karne ke bajaye sabir Bhalu ne jhoole ke paas ek ek qadam kar ke dekhne ko kaha. Chabi wali choti batti jala kar Quack ne ek chikne pathar ke neeche chamakta peela button dhoond nikaala! Magar unke paas sui dhaga nahi tha. Bagh ki meherban makdi Nani ne mazboot chandi jaise reshmi dhage se button wapas waskat par si diya! Agli subah Sara ne Bhalu ko gale lagaya, aur Bhalu apne doston ke sath muskura diya.",
+          "moral": "Sabar aur mil jul kar madad karne se khoyi hui cheezein bhi wapas mil jaati hain.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "teddy bear lost button story",
+          "patience toy story for kids",
+          "bedtime reading app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ٹیڈی بیئر کا گمشدہ بٹن کہانی",
+          "صبر اور مدد کی کہانی",
+          "teddy bear ka button kahani",
+          "bachon ki pyari kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-099",
+      "category_code": "C-018",
+      "story_number_in_category": 4,
+      "topic": "The Doll Who Wanted to Dance",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-099-EN",
+          "dir": "ltr",
+          "title": "Pari on the Puppet Stage",
+          "story": "On the top shelf of Uncle Rashid's friendly wooden toy shop stood a cheerful cloth doll named Pari wearing a bright pink cotton dress. Every afternoon, Pari watched happy village girls skipping and twirling along the cobblestone street outside the shop window. \"How wonderful it looks to dance freely!\" Pari whispered wistfully, even though she was made of soft cloth and had no wind-up dancing key like the fancy music-box toys nearby! Whenever wind-up toys spun briefly when customers tested them, Pari practiced swaying gently with the breeze whenever the shop door swung open. One warm evening, eight-year-old Amina visited the shop with her grandmother looking for a lively partner for her school puppet show! While metal wind-up toys stood stiff once their keys stopped, soft cloth Pari bent smoothly, waved her arms gracefully, and danced freely whenever Amina hummed sweet folk songs! Smiling brightly, Amina hugged Pari and brought her home to join the school stage. Under bright lanterns that Friday, Amina's joyful hands helped Pari twirl, leap, and dance happily across the whole stage while everyone clapped loudly, proving dreams can come true in wonderful ways.",
+          "moral": "Believe in your unique strengths; dreams come true when you find the right chance.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-099-UR",
+          "dir": "rtl",
+          "title": "ناچنے کی شوقین گڑیا",
+          "story": "رشید چچا کی کھلونوں والی دکان کے اوپری خانے میں گلابی کپڑے پہنے پری نام کی ایک نرم کپڑے کی گڑیا کھڑی رہتی تھی۔ ہر دوپہر پری دکان کی کھڑکی سے باہر گلی میں خوشی سے ناچتی اور گھومتی بچیوں کو دیکھتی رہتی۔ پری آہستہ سے کہتی، \"آزاد ہو کر ناچنا کتنا اچھا لگتا ہے!\" حالانکہ وہ نرم کپڑے سے بنی تھی اور اس کے اندر چابی والا پرزہ نہیں تھا! جب چابی والے کھلونے تھوڑی دیر گھوم کر رک جاتے، تو پری دروازہ کھلنے پر ہوا کے ساتھ ہلکے ہلکے جھومنے کی مشق کرتی رہتی۔ ایک گرم شام آٹھ سالہ آمنہ دادی جان کے ساتھ دکان پر آئی، جو اپنے اسکول کے کٹھ پتلی کھیل کے لیے پیاری ساتھی ڈھونڈ رہی تھی! دھات کے چابی والے کھلونے چابی ختم ہوتے ہی سخت کھڑے ہو جاتے، مگر نرم کپڑے والی پری آمنہ کے گیت پر آسانی سے مڑتی، بازو ہلاتی اور خوبصورتی سے ناچنے لگتی! آمنہ نے خوشی سے پری کو گلے لگایا اور اسکول کے رنگین اسٹیج پر لے گئی۔ جمعہ کو روشن بتیوں تلے آمنہ کے ہاتھوں کے ساتھ پری پورے اسٹیج پر خوشی سے ناچی، اور سب نے تالیاں بجا کر ثابت کیا کہ خواب پیارے طریقوں سے پورے ہو سکتے ہیں۔",
+          "moral": "اپنی الگ خوبیوں پر بھروسہ رکھو؛ صحیح وقت اور دوست ملنے پر ہر خواب پورا ہوتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-099-RMU",
+          "dir": "ltr",
+          "title": "Naachne Ki Shauqeen Guriya",
+          "story": "Rashid Chacha ki khilonon wali dukaan ke oopri khane mein gulabi kapray pehne Pari naam ki ek narm kapray ki guriya khadi rehti thi. Har dopehar Pari dukaan ki khidki se bahar gali mein khushi se nachti aur ghoomti bachiyon ko dekhti rehti. Pari aahista se kehti, \"Aazad ho kar naachna kitna acha lagta hai!\" Halanke woh narm kapray se bani thi aur uske andar chabi wala purza nahi tha! Jab chabi wale khilone thodi der ghoom kar ruk jaate, toh Pari darwaza khulne par hawa ke sath halke halke jhoomne ki mashq karti rehti. Ek garam shaam aath saala Amina Dadi Jaan ke sath dukaan par aayi, jo apne school ke kath-putli khel ke liye pyari sathi dhoond rahi thi! Dhaat ke chabi wale khilone chabi khatam hote hi sakht khade ho jaate, magar narm kapray wali Pari Amina ke geet par aasani se mudti, bazu hilati aur khoobsurati se naachne lagti! Amina ne khushi se Pari ko gale lagaya aur school ke rangeen stage par le gayi. Jummah ko roshan battiyon tale Amina ke haathon ke sath Pari poore stage par khushi se naachi, aur sab ne taliyan baja kar sabit kiya ke khwab pyare tareeqon se poore ho sakte hain.",
+          "moral": "Apni alag khoobiyon par bharosa rakho; sahi waqt aur dost milne par har khwab poora hota hai.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "doll who wanted to dance story",
+          "dreams come true kids tale",
+          "toys stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ناچنے کی شوقین گڑیا کہانی",
+          "خواب پورے ہونے کی کہانی",
+          "naachne ki shauqeen guriya kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-100",
+      "category_code": "C-018",
+      "story_number_in_category": 5,
+      "topic": "The Clock That Forgot to Tick",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-100-EN",
+          "dir": "ltr",
+          "title": "Tiko's Nine O'Clock Nap",
+          "story": "Hanging on the sunny kitchen wall lived a cheerful round yellow clock named Tiko. Every second, Tiko sang happily, \"Tick-tock, tick-tock!\" reminding nine-year-old Fahad when to wake up for school, when to eat lunch, and when to sleep on time! However, one windy Saturday, lazy Tiko sighed loudly, \"I am tired of ticking all day and all night! Today I want a silent nap!\" Stopping his shiny hands right at nine o'clock, Tiko closed his eyes and went quiet! Soon, funny trouble started everywhere in the house! Because Tiko stayed stuck at nine, Mother's warm cake baked ten minutes too long and darkened around the edges! Next, Fahad missed his morning cricket practice because he thought it was still early! Even Grandma nearly missed her afternoon medicine! Hearing Mother sigh and seeing sad Fahad holding his bat, Tiko felt awful. Immediately, he swung his little red pendulum smoothly again: \"Tick-tock, tick-tock!\" Relieved, Mother wiped Tiko's dusty glass clean and smiled warmly. From that day on, Tiko ticked proudly, knowing every careful second helps everyone live happily and stay right on time for important tasks.",
+          "moral": "Respecting time and staying punctual keeps every day running smoothly.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-100-UR",
+          "dir": "rtl",
+          "title": "ٹک ٹاک بھولنے والی گھڑی",
+          "story": "باورچی خانے کی روشن دیوار پر ٹیکو نام کی ایک پیاری گول پیلی گھڑی لٹکی ہوئی تھی۔ ہر سیکنڈ ٹیکو خوشی سے گاتی، \"ٹک ٹاک، ٹک ٹاک!\" اور نو سالہ فہد کو اسکول جانے، دوپہر کا کھانا کھانے اور وقت پر سونے کی یاد دلاتی! مگر ایک ہفتے کی صبح سست ٹیکو نے آہ بھری، \"میں دن رات چل چل کر تھک گئی ہوں! آج میں خاموشی سے تھوڑی دیر سوؤں گی!\" اپنی چمکتی سوئیاں ٹھیک نو بجے پر روک کر ٹیکو آنکھیں بند کر کے چپ ہو گئی! جلد ہی پورے گھر میں گڑبڑ شروع ہو گئی! گھڑی نو پر رکی رہنے سے امی کا گرم کیک چولہے میں دس منٹ زیادہ پک کر کناروں سے جل گیا! پھر فہد صبح کی کرکٹ مشق کے لیے دیر سے پہنچا کیونکہ اسے لگا ابھی صبح جلدی ہے! یہاں تک کہ دادی جان کی دوپہر کی دوا کا وقت بھی نکلنے لگا! امی کی فکر اور بلا پکڑے اداس فہد کو دیکھ کر ٹیکو کو بہت افسوس ہوا۔ فوراً ہی اس نے اپنی لال سوئی دوبارہ چلائی، \"ٹک ٹاک!\" امی نے مسکرا کر شیشہ صاف کیا، اور ٹیکو نے وقت پر رہنے کی اہمیت سمجھ لی۔",
+          "moral": "وقت کی قدر اور پابندی کرنے سے ہر کام صحیح وقت پر اور آرام سے مکمل ہوتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-100-RMU",
+          "dir": "ltr",
+          "title": "Tik-Tok Bhoolne Wali Ghadi",
+          "story": "Bawarchi khane ki roshan deewar par Tiko naam ki ek pyari gol peeli ghadi latki hui thi. Har second Tiko khushi se gaati, \"Tik-tok, tik-tok!\" aur nau saala Fahad ko school jaane, dopehar ka khana khane aur waqt par sone ki yaad dilati! Magar ek hafte ki subah sust Tiko ne aah bhari, \"Main din raat chal chal kar thak gayi hoon! Aaj main khamoshi se thodi der soun gi!\" Apni chamakti suiyan theek nau baje par rok kar Tiko aankhein band kar ke chup ho gayi! Jald hi poore ghar mein gadbad shuru ho gayi! Ghadi nau par ruki rehne se Ammi ka garam cake chulhe mein das minute zyada pak kar kinaron se jal gaya! Phir Fahad subah ki cricket mashq ke liye der se pohancha kyunki use laga abhi subah jaldi hai! Yahan tak ke Dadi Jaan ki dopehar ki dawa ka waqt bhi nikalne laga! Ammi ki fikr aur balla pakde udaas Fahad ko dekh kar Tiko ko bohot afsos hua. Fauran hi usne apni laal sui dobara chalayi, \"Tik-tok!\" Ammi ne muskura kar sheesha saaf kiya, aur Tiko ne waqt par rehne ki ahmiyat samajh li.",
+          "moral": "Waqt ki qadar aur pabandi karne se har kaam sahi waqt par aur aaram se mukammal hota hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "clock forgot to tick story",
+          "value of time story for kids",
+          "talking objects app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ٹک ٹک بھولنے والی گھڑی کہانی",
+          "وقت کی اہمیت کی کہانی",
+          "tik tik bhoolne wali ghadi kahani",
+          "bachon ki moral stories"
+        ]
+      }
+    }
+  ]
+}

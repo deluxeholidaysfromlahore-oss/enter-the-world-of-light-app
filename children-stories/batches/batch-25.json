@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-25",
+  "category_code": "C-023",
+  "story_codes": [
+    "CS-121",
+    "CS-122",
+    "CS-123",
+    "CS-124",
+    "CS-125"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-121",
+      "category_code": "C-023",
+      "story_number_in_category": 1,
+      "topic": "Stone Soup",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-121-EN",
+          "dir": "ltr",
+          "title": "Zain's Mountain Stone Soup",
+          "story": "During a cool mountain school camp, five tired classmates sat in separate corners holding small snack bags tightly. Nobody wanted to share! Nine-year-old Zain noticed little Bilal staring hungrily at dry bread because his jam jar had broken on the bus. Hoping to bring everyone together warmly, Zain smiled brightly and washed three smooth colorful river stones cleanly in a bowl. Holding up a large camp pot, Zain called cheerfully to Scout Leader Uncle Tariq and the kids, \"Who wants to taste real Mountain Stone Soup?\" Curious, everyone gathered around quickly! Watching Zain drop the three clean shiny pebbles into simmering warm water, classmate Hira frowned, \"Pebbles have no taste, Zain!\" Smiling kindly, Zain replied, \"True, yet if each friend adds one tiny bite from their bag, magic happens!\" Immediately, Sara dropped in two diced potatoes, Bilal added a pinch of salt and dried mint, Kamran tossed sweet yellow corn, and Hira sliced bright orange carrots! Stirring together happily, the delicious warm smell filled the whole campsite. Ladling out five steaming bowls, everyone laughed and ate together gladly, realizing sharing tiny bits creates a joyful feast.",
+          "moral": "When everyone shares a little, there is plenty of joy for all.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-121-UR",
+          "dir": "rtl",
+          "title": "زین کا پہاڑی پتھروں کا شوربہ",
+          "story": "پہاڑی اسکول کیمپ میں پانچ تھکے ہوئے ہم جماعت الگ الگ کونوں میں اپنے کھانے کے چھوٹے تھیلے پکڑے بیٹھے تھے۔ کوئی بھی چیزیں بانٹنا نہیں چاہتا تھا! نو سالہ زین نے دیکھا کہ ننھا بلال بھوک سے سوکھی روٹی دیکھ رہا ہے کیونکہ بس میں اس کے جام کی شیشی ٹوٹ گئی تھی۔ سب کو پیار سے اکٹھا کرنے کے لیے زین مسکرایا اور ندی کے تین چکنے رنگین پتھر پیالے میں صاف دھوئے۔ کھانا پکانے والی بڑی دیگچی اٹھا کر زین نے استاد طارق اور بچوں کو خوشی سے بلایا، \"پہاڑی پتھروں کا مزے دار شوربہ کون چکھے گا؟\" شوق سے سب فوراً پاس جمع ہو گئے! گرم پانی میں تین صاف پتھر ڈالتے دیکھ کر حرا بولی، \"زین، پتھروں کا تو کوئی ذائقہ نہیں ہوتا!\" زین نے مسکرا کر کہا، \"سچ ہے، مگر ہر دوست اپنے تھیلے سے بس ایک چھوٹی چیز ملا دے تو کمال ہو جائے گا!\" فوراً سارہ نے دو کٹے آلو ڈالے، بلال نے نمک اور سوکھا پودینہ ڈالا، کامران نے میٹھے مکئی کے دانے اور حرا نے گاجریں کاٹ کر ڈالیں! مل کر ہلانے سے مزیدار خوشبو پھیل گئی، اور سب نے پانچ گرم پیالے ہنستے ہوئے بانٹ کر کھائے۔",
+          "moral": "جب سب مل کر تھوڑا تھوڑا بانٹتے ہیں تو سب کے لیے بھرپور خوشی اور دعوت بن جاتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-121-RMU",
+          "dir": "ltr",
+          "title": "Zain Ka Pahadi Patharon Ka Shorba",
+          "story": "Pahadi school camp mein paanch thake hue hum-jamaat alag alag konon mein apne khane ke chote thaile pakde baithe the. Koi bhi cheezein baantna nahi chahta tha! Nau saala Zain ne dekha ke nanha Bilal bhook se sookhi roti dekh raha hai kyunki bus mein uske jam ki sheeshi toot gayi thi. Sab ko pyar se ikatha karne ke liye Zain muskuraya aur nadi ke teen chikne rangeen pathar pyale mein saaf dhoye. Khana pakane wali badi degchi utha kar Zain ne Ustad Tariq aur bachon ko khushi se bulaya, \"Pahadi patharon ka mazedaar shorba kaun chakhe ga?\" Shauq se sab fauran paas jama ho gaye! Garam paani mein teen saaf pathar daalte dekh kar Hira boli, \"Zain, patharon ka toh koi zaiqa nahi hota!\" Zain ne muskura kar kaha, \"Sach hai, magar har dost apne thaile se bas ek choti cheez mila de toh kamaal ho jaye ga!\" Fauran Sara ne do kate aaloo daale, Bilal ne namak aur sookha podeena daala, Kamran ne meethe makai ke daane aur Hira ne gajrein kaat kar daalin! Mil kar hilane se mazedaar khushboo phail gayi, aur sab ne paanch garam pyale hanste hue baant kar khaye.",
+          "moral": "Jab sab mil kar thoda thoda baant'te hain toh sab ke liye bharpoor khushi aur dawat ban jaati hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "stone soup original story",
+          "sharing teamwork kids tale",
+          "world folktales app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پتھر کا شوربہ نئی کہانی",
+          "مل جل کر بانٹنے کی کہانی",
+          "pathar ka shorba kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-122",
+      "category_code": "C-023",
+      "story_number_in_category": 2,
+      "topic": "The Three Billy Goats Gruff",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-122-EN",
+          "dir": "ltr",
+          "title": "The Three Whistling Mountain Goats",
+          "story": "High in sunny Clover Hills lived three clever young goat brothers named Mini, Kiku, and Bholu. Every afternoon, they loved walking through a narrow rocky mountain pass to nibble sweet purple flowers on Sunset Meadow. One spring week, a grumpy giant wild bear named Goga moved beside the narrow stone gate and blocked the path! Whenever small goats walked near, Goga stomped his hooves loudly and grunted, \"This meadow belongs only to me! Go away!\" Feeling scared, Mini and Kiku turned back home sadly. Seeing his little brothers upset, brave Bholu smiled calmly and suggested a smart, gentle plan without fighting! Picking three hollow dry wooden reeds from the hillside, each brother stood behind a different tall rock facing the noisy pass. Together, they blew steadily into their reed whistles at the exact same second! Whooo-whooo-whooo! The mountain walls echoed their whistles loudly like ten giant mountain horn blasts! Hearing loud echoing music coming from three directions at once, startled Goga thought a whole team of strong forest guards was marching uphill! Dropping his grumpy frown, Goga hurried far into the woods. Happily, all three clever goats walked cleanly through the pass and shared sweet meadow flowers peacefully.",
+          "moral": "Bravery and clever teamwork overcome bullies without fighting.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-122-UR",
+          "dir": "rtl",
+          "title": "تین ہوشیار بکرے بھائی",
+          "story": "اونچی ہری پہاڑیوں پر منی، کیکو اور بھولو نام کے تین ہوشیار بکرے بھائی رہتے تھے۔ ہر دوپہر وہ پتھر کے تنگ پہاڑی راستے سے گزر کر میٹھے جامنی پھول کھانے میدان میں جاتے تھے۔ بہار کے ایک ہفتے میں گوگا نام کا ایک غصے والا بڑا جنگلی بھالو پتھر کے تنگ دروازے کے پاس آ بیٹھا اور راستہ روک لیا! جب بھی چھوٹے بکرے قریب آتے، گوگا پاؤں پٹخ کر غراتا، \"یہ میدان صرف میرا ہے! بھاگ جاؤ!\" ڈر کر منی اور کیکو اداس گھر لوٹ آئے۔ بھائیوں کو پریشان دیکھ کر بہادر بھولو مسکرایا اور لڑائی کے بغیر ایک عقلمندی کا منصوبہ بنایا! پہاڑی سے لکڑی کی تین کھوکھلی نلکیاں لے کر تینوں بھائی تین الگ اونچی چٹانوں کے پیچھے کھڑے ہو گئے۔ سب نے ایک ہی وقت میں زور سے سیٹیاں بجائیں! پُوں، پُوں، پُوں! پہاڑ کی دیواروں سے آواز دس گنا گونجی! تین طرف سے اونچی آوازیں سن کر گوگا سمجھا کہ جنگل کے مضبوط رکھوالوں کی پوری ٹولی اوپر آ رہی ہے! گھبرا کر گوگا دور جنگل میں بھاگ گیا۔ تینوں ہوشیار بکرے خوشی سے راستہ پار کر کے پھولوں کا مزہ لینے لگے۔",
+          "moral": "بہادری اور عقلمندی سے مل کر کام کرنے پر بغیر لڑے بڑی مشکل حل ہو جاتی ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-122-RMU",
+          "dir": "ltr",
+          "title": "Teen Hoshyar Bakre Bhai",
+          "story": "Oonchi hari pahadiyon par Mini, Kiku aur Bholu naam ke teen hoshyar bakre bhai rehte the. Har dopehar woh pathar ke tang pahadi raste se guzar kar meethe jamni phool khane maidan mein jaate the. Bahar ke ek hafte mein Goga naam ka ek ghusse wala bada jangli bhalu pathar ke tang darwaze ke paas aa baitha aur rasta rok liya! Jab bhi chote bakre qareeb aate, Goga paon patakh kar ghurrata, \"Yeh maidan sirf mera hai! Bhaag jao!\" Dar kar Mini aur Kiku udaas ghar laut aaye. Bhaiyon ko pareshan dekh kar bahadur Bholu muskuraya aur ladaai ke baghair ek aqalmandi ka mansooba banaya! Pahadi se lakri ki teen khokhli nalkiyan le kar teeno bhai teen alag oonchi chattanon ke peeche khade ho gaye. Sab ne ek hi waqt mein zor se seetiyan bajayin! Poon, poon, poon! Pahad ki deewaron se aawaz das guna goonji! Teen taraf se oonchi aawazein sun kar Goga samjha ke jungle ke mazboot rakhwalon ki poori toli upar aa rahi hai! Ghabra kar Goga door jungle mein bhaag gaya. Teeno hoshyar bakre khushi se rasta paar kar ke phoolon ka maza lene lage.",
+          "moral": "Bahaduri aur aqalmandi se mil kar kaam karne par baghair lade badi mushkil hal ho jaati hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "three billy goats original story",
+          "bravery and cleverness kids tale",
+          "folktales app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "تین بکرے اور بھالو نئی کہانی",
+          "بہادری اور عقلمندی کی کہانی",
+          "teen bakre kahani",
+          "bachon ki folktales in urdu"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-123",
+      "category_code": "C-023",
+      "story_number_in_category": 3,
+      "topic": "The Elves and the Shoemaker",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-123-EN",
+          "dir": "ltr",
+          "title": "Uncle Bashir's Moonlight Helpers",
+          "story": "Kind old cobbler Uncle Bashir ran a tiny wooden shoe shop beside an old willow tree. Whenever village children walked in with torn sandals, Bashir always mended their straps gently for free! One freezing December week, thick snow blocked the market road, so no thread or warm lining arrived at Bashir's shop. Worse, five poor children needed warm winter boots before Monday school! Looking sadly at his empty tool basket, Bashir sighed softly and went inside to rest. Hidden happily inside the hollow willow tree behind his shop lived three tiny friendly garden elves named Pip, Lumi, and Toto. Knowing how kindly Bashir always helped children and even left crumbs for winter sparrows, the three cheerful elves decided to help! Quietly under silver moonlight, Pip gathered soft white wool tufts from garden fences, Lumi spun strong plant threads cleanly, and Toto carved five pairs of neat wooden shoe buttons! Arranging everything cleanly inside Bashir's empty basket on the porch, the little elves tiptoed happily back inside their tree. Finding his basket full of soft wool and thread at sunrise, joyful Bashir stitched all five warm boots on time and left sweet honey milk outside for his kind friends.",
+          "moral": "Kindness to others always returns as unexpected help and gratitude.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-123-UR",
+          "dir": "rtl",
+          "title": "بونے اور جوتے بنانے والا",
+          "story": "مہربان بوڑھے موچی بشیر چچا کی لکڑی کی چھوٹی دکان پرانے درخت کے پاس تھی۔ جب بھی گاؤں کے بچے پھٹی چپلیں لے کر آتے، بشیر چچا ہمیشہ مفت میں ان کے تسمے جوڑ دیتے! دسمبر کے ایک سرد ہفتے میں برف باری سے بازار کا راستہ بند ہو گیا، اس لیے دکان پر دھاگا اور گرم روئی نہ پہنچ سکی۔ پیر کے اسکول سے پہلے پانچ غریب بچوں کو سردیوں کے گرم جوتے چاہیے تھے! خالی ٹوکری دیکھ کر بشیر چچا اداس ہو کر سونے چلے گئے۔ دکان کے پیچھے کھوکھلے درخت میں پپ، لومی اور ٹوٹو نام کے تین ننھے دوستانہ بونے رہتے تھے۔ وہ جانتے تھے کہ بشیر چچا بچوں کی مدد کرتے ہیں اور سردی میں چڑیوں کو دانہ بھی ڈالتے ہیں، اس لیے تینوں نے مدد کا فیصلہ کیا! چاندنی رات میں پپ نے جھاڑیوں سے نرم سفید اون جمع کی، لومی نے مضبوط دھاگا کاتا، اور ٹوٹو نے لکڑی کے پیارے بٹن تراشے! سب کچھ بشیر چچا کی ٹوکری میں سجا کر وہ چپکے سے درخت میں لوٹ گئے۔ صبح بھری ٹوکری دیکھ کر خوش بشیر چچا نے پانچوں گرم جوتے وقت پر سی دیے اور اپنے پیارے دوستوں کے لیے میٹھا شہد والا دودھ باہر رکھ دیا۔",
+          "moral": "دوسروں کے ساتھ نیکی اور مدد کرنے سے مشکل وقت میں خود بھی مدد ملتی ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-123-RMU",
+          "dir": "ltr",
+          "title": "Baune Aur Joote Banane Wala",
+          "story": "Meherban boorhe mochi Bashir Chacha ki lakri ki choti dukaan purane darakht ke paas thi. Jab bhi gaon ke bache phati chappalein le kar aate, Bashir Chacha hamesha muft mein unke tasme jod dete! December ke ek sard hafte mein baraf-bari se bazaar ka rasta band ho gaya, isliye dukaan par dhaga aur garam rui na pohanch saki. Peer ke school se pehle paanch ghareeb bachon ko sardiyon ke garam joote chahiye the! Khali tokri dekh kar Bashir Chacha udaas ho kar sone chale gaye. Dukaan ke peeche khokhle darakht mein Pip, Lumi aur Toto naam ke teen nanhe dostana baune rehte the. Woh jaante the ke Bashir Chacha bachon ki madad karte hain aur sardi mein chidiyon ko daana bhi daalte hain, isliye teeno ne madad ka faisla kiya! Chandni raat mein Pip ne jhadiyon se narm safed oon jama ki, Lumi ne mazboot dhaga kaata, aur Toto ne lakri ke pyare button tarashe! Sab kuch Bashir Chacha ki tokri mein saja kar woh chupke se darakht mein laut gaye. Subah bhari tokri dekh kar khush Bashir Chacha ne panchon garam joote waqt par si diye aur apne pyare doston ke liye meetha shehad wala doodh bahar rakh diya.",
+          "moral": "Doosron ke sath neki aur madad karne se mushkil waqt mein khud bhi madad milti hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "elves and shoemaker original story",
+          "kindness moral tale for kids",
+          "folktale app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بونے اور جوتے بنانے والا نئی کہانی",
+          "نیکی اور مدد کی کہانی",
+          "baune aur joote banane wala kahani",
+          "bachon ki asaan kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-124",
+      "category_code": "C-023",
+      "story_number_in_category": 4,
+      "topic": "The Empty Pot",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-124-EN",
+          "dir": "ltr",
+          "title": "Amina's Honest Clay Pot",
+          "story": "During Spring Nature Month at Oak Valley School, teacher Sir Tariq gave every Grade Four student one small clay pot and one secret brown flower seed. \"Care kindly for your pot for three weeks,\" Sir Tariq smiled warmly. \"Bring whatever grows to Friday's school garden show!\" Eight-year-old Amina planted her brown seed carefully, watered it gently every morning, and placed it on her sunny balcony. One week passed, then two, yet nothing poked above the damp soil! Meanwhile, her neighbor friend Kamran already carried a pot bursting with tall pink petunias! Seeing Amina's bare dark dirt on Thursday afternoon, Kamran whispered, \"Quick, buy a small daisy from the corner stall so nobody laughs tomorrow!\" Sad as she felt, honest Amina shook her head firmly, \"I cared for my real seed faithfully, so I will never pretend!\" Next morning, Amina placed her plain empty pot nervously beside twenty bright blooming pots on the school table. Smiling kindly, Sir Tariq lifted Amina's empty pot first! \"Look closely, class,\" he explained warmly. \"Five seeds at the bottom of my jar were dry empty husks that could never sprout, and only honest Amina brought the truth!\" Everyone clapped loudly for brave Amina.",
+          "moral": "Truthfulness is far more valuable than pretending to succeed.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-124-UR",
+          "dir": "rtl",
+          "title": "آمنہ کا خالی گملا",
+          "story": "اوک ویلی اسکول میں بہار کے مہینے کے دوران استاد طارق نے چوتھی جماعت کے ہر بچے کو مٹی کا ایک چھوٹا گملا اور پھول کا ایک بھورا بیج دیا۔ استاد نے مسکرا کر کہا، \"تین ہفتے اپنے گملے کا خیال رکھو، اور جو کچھ اگے اسے جمعہ کو باغ کی نمائش میں لے آنا!\" آٹھ سالہ آمنہ نے بیج احتیاط سے بویا، روز صبح نرمی سے پانی دیا اور دھوپ والی بالکونی میں رکھا۔ ایک ہفتہ گزرا، پھر دو گزر گئے، مگر گیلی مٹی سے کچھ نہیں نکلا! ادھر اس کے دوست کامران کے گملے میں لمبے گلابی پھول کھل آئے! جمعرات کو آمنہ کی خالی مٹی دیکھ کر کامران آہستہ سے بولا، \"جلدی سے دکان سے چھوٹا پودا خرید کر لگا دو تاکہ کل کوئی ہنسے نہیں!\" اداس آمنہ نے مضبوطی سے سر ہلایا، \"میں نے اپنے اصل بیج کی پوری ایمانداری سے دیکھ بھال کی ہے، میں جھوٹا دکھاوا کبھی نہیں کروں گی!\" اگلی صبح آمنہ نے بیس رنگین گملوں کے ساتھ اپنا خالی گملا میز پر رکھا۔ استاد طارق نے مسکرا کر سب سے پہلے آمنہ کا خالی گملا اٹھایا اور بولے، \"بچو، میرے ڈبے کے نیچے پانچ پرانے خالی بیج تھے جو کبھی نہیں اگ سکتے تھے، مگر صرف ایماندار آمنہ سچائی لے کر آئی!\" سب نے تالیاں بجائیں۔",
+          "moral": "جھوٹے دکھاوے سے کامیابی پانے کے بجائے سچائی اور ایمانداری سب سے بڑی جیت ہے۔",
+          "word_count": 214
+        },
+        "rmu": {
+          "lang_code": "CS-124-RMU",
+          "dir": "ltr",
+          "title": "Amina Ka Khali Gamla",
+          "story": "Oak Valley school mein bahar ke mahine ke dauran Ustad Tariq ne chauthi jamaat ke har bache ko mitti ka ek chota gamla aur phool ka ek bhoora beej diya. Ustad ne muskura kar kaha, \"Teen hafte apne gamle ka khayal rakho, aur jo kuch uge use Jummah ko bagh ki numaish mein le aana!\" Aath saala Amina ne beej ehtiyat se boya, roz subah narmi se paani diya aur dhoop wali balcony mein rakha. Ek hafta guzra, phir do guzar gaye, magar geeli mitti se kuch nahi nikla! Idhar uske dost Kamran ke gamle mein lambe gulabi phool khil aaye! Jumerat ko Amina ki khali mitti dekh kar Kamran aahista se bola, \"Jaldi se dukaan se chota pauda khareed kar laga do taake kal koi hanse nahi!\" Udaas Amina ne mazbooti se sar hilaya, \"Maine apne asal beej ki poori imaandari se dekh-bhaal ki hai, main jhoota dikhawa kabhi nahi karoon gi!\" Agli subah Amina ne bees rangeen gamlon ke sath apna khali gamla mez par rakha. Ustad Tariq ne muskura kar sab se pehle Amina ka khali gamla uthaya aur bole, \"Bacho, mere dabbe ke neeche paanch purane khali beej the jo kabhi nahi ug sakte the, magar sirf imaandar Amina sachai le kar aayi!\" Sab ne taliyan bajayin.",
+          "moral": "Jhoote dikhawe se kamyabi paane ke bajaye sachai aur imaandari sab se badi jeet hai.",
+          "word_count": 211
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "empty pot honesty story",
+          "truthfulness story for kids",
+          "school folktale app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خالی گملا سچائی کی کہانی",
+          "ایمانداری کی کہانی بچوں کے لیے",
+          "khali gamla kahani",
+          "bachon ki sachai ki kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-125",
+      "category_code": "C-023",
+      "story_number_in_category": 5,
+      "topic": "The Magic Paintbrush",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-125-EN",
+          "dir": "ltr",
+          "title": "Sana's Kind Silver Brush",
+          "story": "Nine-year-old Sana loved painting cheerful flowers on clay pots in her peaceful village. One evening, after helping old lantern-maker Uncle Majeed fix his fallen porch steps, Uncle Majeed smiled warmly and gifted her a carved wooden paintbrush with soft silver hair. \"Use your gift only to help others, Sana,\" he advised gently. Next afternoon, dry summer heat cracked the dusty village well, leaving birds and kids thirsty! Remembering Uncle Majeed's gift, Sana dipped the silver brush into clean well mist and painted a bubbling cool water spring onto the dry flat courtyard stone! Sparkling softly, the painted water turned real, filling thirsty buckets cleanly! Hearing about the magic brush, greedy landlord Murad snatched it rudely from Sana's bag that evening! Hurrying into his big locked courtyard, Murad painted huge piles of shiny gold coins across his marble floor! Yet because greed guided his hand, the silver hair stayed dull and only painted messy puddles of cold gray mud all over his rugs! Ashamed, Murad returned the brush quietly. Smiling kindly, Sana painted shady almond trees and warm glowing lanterns for her whole grateful village.",
+          "moral": "Using your talents kindly helps everyone, while greed brings only mess.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-125-UR",
+          "dir": "rtl",
+          "title": "ثنا کا جادوئی برش",
+          "story": "نو سالہ ثنا کو اپنے پُرسکون گاؤں میں مٹی کے گملوں پر پیارے پھول بنانا بہت اچھا لگتا تھا۔ ایک شام لالٹینیں بنانے والے بوڑھے مجید چچا کی گری ہوئی سیڑھیاں ٹھیک کرانے پر انہوں نے ثنا کو چاندی جیسے نرم بالوں والا لکڑی کا جادوئی برش تحفے میں دیا۔ انہوں نے پیار سے کہا، \"ثنا، اپنی خوبی صرف دوسروں کی مدد کے لیے استعمال کرنا۔\" اگلی دوپہر سخت گرمی سے گاؤں کا کنواں خشک ہو گیا، جس سے بچے اور پرندے پیاسے رہ گئے! ثنا نے صحن کے خشک پتھر پر برش سے ٹھنڈے پانی کا چشمہ بنا دیا! ہلکی چمک کے ساتھ بنایا ہوا پانی اصلی بن گیا اور پیاسے بچوں کی بالٹیاں بھر گئیں! یہ سن کر لالچی زمیندار مراد نے ثنا کے تھیلے سے برش چھین لیا اور اپنے بند صحن میں سنگِ مرمر کے فرش پر سونے کے سکوں کے ڈھیر بنانے لگا! مگر لالچ کی وجہ سے چاندی والا برش چمکنے کے بجائے قالینوں پر ٹھنڈے سرمئی کیچڑ کے گڑھے بناتا گیا! شرمندہ ہو کر مراد نے برش واپس کر دیا، اور ثنا نے پورے گاؤں کے لیے سایہ دار بادام کے درخت اور گرم لالٹینیں بنا دیں۔",
+          "moral": "اپنی صلاحیت سے دوسروں کی مدد کرنے میں برکت ہے، جبکہ لالچ سے صرف نقصان ہوتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-125-RMU",
+          "dir": "ltr",
+          "title": "Sana Ka Jadui Brush",
+          "story": "Nau saala Sana ko apne pur-sukoon gaon mein mitti ke gamlon par pyare phool banana bohot acha lagta tha. Ek shaam laltenein banane wale boorhe Majeed Chacha ki giri hui seedhiyan theek karane par unhon ne Sana ko chandi jaise narm baalon wala lakri ka jadui brush tohfe mein diya. Unhon ne pyar se kaha, \"Sana, apni khoobi sirf doosron ki madad ke liye istemal karna.\" Agli dopehar sakht garmi se gaon ka kunwan khushk ho gaya, jisse bache aur parinde pyase reh gaye! Sana ne sehan ke khushk pathar par brush se thande paani ka chashma bana diya! Halki chamak ke sath banaya hua paani asli ban gaya aur pyase bachon ki baaltiyan bhar gayin! Yeh sun kar laalchi zameendar Murad ne Sana ke thaile se brush chheen liya aur apne band sehan mein sang-e-marmar ke farsh par sone ke sikkon ke dher banane laga! Magar laalach ki wajah se chandi wala brush chamakne ke bajaye qaleenon par thande surmai keechad ke garhe banata gaya! Sharminda ho kar Murad ne brush wapas kar diya, aur Sana ne poore gaon ke liye sayadar badam ke darakht aur garam laltenein bana dein.",
+          "moral": "Apni salahiyat se doosron ki madad karne mein barkat hai, jabke laalach se sirf nuqsan hota hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "magic paintbrush original story",
+          "generosity vs greed kids tale",
+          "folktale app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جادوئی قلم کی کہانی",
+          "دوسروں کی مدد کرنے کی کہانی",
+          "jadui qalam kahani",
+          "bachon ki jadui kahaniyan"
+        ]
+      }
+    }
+  ]
+}

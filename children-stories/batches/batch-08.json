@@ -1,0 +1,197 @@
+{
+  "batch_id": "batch-08",
+  "category_code": "C-006",
+  "story_codes": ["CS-036", "CS-037", "CS-038", "CS-039", "CS-040"],
+  "stories": [
+    {
+      "story_code": "CS-036",
+      "category_code": "C-006",
+      "story_number_in_category": 1,
+      "topic": "The Journey of a Water Drop",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-036-EN",
+          "dir": "ltr",
+          "title": "Boond's Big Mountain Trip",
+          "story": "High on a cold snowy mountain, a tiny clear water drop named Boond slept inside soft white snow. When warm spring sunshine kissed the mountain, Boond melted happily and slid into a fast, bubbly stream! \"Whee!\" Boond cheered, racing past smooth grey rocks and green bushes. Soon, the stream reached a quiet forest where two thirsty baby deer dipped their noses to sip cool water. Boond smiled, happy to help! Next, the stream flowed smoothly into a wide village canal that carried Boond straight toward sunny yellow wheat fields. Gentle wooden gates guided Boond right to the roots of tall wheat plants, helping sweet grain grow big and strong! Later that hot afternoon, warm wind lifted extra drops upward from the damp soil. Floating high into the bright blue sky like invisible mist, Boond met thousands of friendly drops and formed a fluffy white cloud! Looking down, Boond noticed a small dusty yard where a boy named Omar had left a garden tap dripping wastefully. Suddenly, Boond's cloud turned cool and heavy, dropping gentle rain onto Omar's garden. Seeing the rain, Omar quickly ran over and shut the dripping tap tightly, learning to save every drop.",
+          "moral": "Nature shares water generously; always protect and save every drop.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-036-UR",
+          "dir": "rtl",
+          "title": "بوند کا پہاڑی سفر",
+          "story": "اونچے برفیلے پہاڑ پر بوند نام کا پانی کا ایک ننھا صاف قطرہ سفید برف میں سوئی ہوئی تھی۔ جب بہار کی گرم دھوپ نے پہاڑ کو چھوا تو بوند خوشی سے پگھل کر ایک تیز ندی میں شامل ہو گئی! بوند خوشی سے بولی، \"واہ!\" اور چکنی چٹانوں اور ہری جھاڑیوں کے پاس سے دوڑتی چلی گئی۔ جلد ہی ندی ایک پُرسکون جنگل میں پہنچی جہاں دو پیاسے ننھے ہرنوں نے ٹھنڈا پانی پیا۔ مدد کر کے بوند مسکرا دی! پھر ندی گاؤں کی ایک چوڑی نہر میں داخل ہوئی جو بوند کو سیدھا پیلے گندم کے کھیتوں میں لے گئی۔ لکڑی کے چھوٹے راستوں نے بوند کو گندم کے پودوں کی جڑوں تک پہنچایا، جس سے اناج مضبوط اور بڑا ہوا! دوپہر کی گرمی میں بھاپ بن کر بوند ہلکی ہوا کے ساتھ نیلے آسمان کی طرف اڑ گئی۔ اوپر ہزاروں ساتھی قطروں سے مل کر اس نے ایک نرم سفید بادل بنا لیا! نیچے دیکھ کر بوند نے دیکھا کہ عمر نام کے بچے نے صحن میں نل کھلا چھوڑ دیا ہے اور پانی ضائع ہو رہا ہے۔ اچانک بادل ٹھنڈا ہو کر برسا اور عمر کے باغ میں ہلکی بارش ہوئی۔ بارش دیکھ کر عمر فوراً دوڑا اور ٹپکتا نل کس کر بند کر دیا، اور ہر قطرہ بچانا سیکھ لیا۔",
+          "moral": "قدرت ہمیں پانی کا تحفہ دیتی ہے؛ اس کا ہر قطرہ بچانا ہماری ذمہ داری ہے۔",
+          "word_count": 215
+        },
+        "rmu": {
+          "lang_code": "CS-036-RMU",
+          "dir": "ltr",
+          "title": "Boond Ka Pahadi Safar",
+          "story": "Oonche barfeele pahad par Boond naam ka paani ka ek nanha saaf qatra safed baraf mein soyi hui thi. Jab bahar ki garam dhoop ne pahad ko chhua toh Boond khushi se pighal kar ek tez nadi mein shamil ho gayi! Boond khushi se boli, \"Wah!\" aur chikni chattanon aur hari jhadiyon ke paas se daudti chali gayi. Jald hi nadi ek pur-sukoon jungle mein pohanchi jahan do pyase nanhe hiranon ne thanda paani piya. Madad kar ke Boond muskura di! Phir nadi gaon ki ek chaudi nehar mein dakhil hui jo Boond ko seedha peele gandum ke kheton mein le gayi. Lakri ke chote raston ne Boond ko gandum ke paudon ki jaron tak pohanchaya, jisse daana mazboot aur bada hua! Dopehar ki garmi mein bhaap ban kar Boond halki hawa ke sath neele aasman ki taraf ud gayi. Upar hazaron sathi qatron se mil kar usne ek narm safed badal bana liya! Neeche dekh kar Boond ne dekha ke Umar naam ke bache ne sehan mein nal khula chhod diya hai aur paani zaya ho raha hai. Achanak badal thanda ho kar barsa aur Umar ke bagh mein halki barish hui. Barish dekh kar Umar fauran dauda aur tapakta nal kas kar band kar diya, aur har qatra bachana seekh gaya.",
+          "moral": "Qudrat humein paani ka tohfa deti hai; iska har qatra bachana hamari zimmedari hai.",
+          "word_count": 213
+        }
+      },
+      "seo_keywords": {
+        "en": ["journey of a water drop story", "save water kids story", "nature stories for ages 6 to 10", "children story app"],
+        "ur_rmu": ["پانی کے قطرے کا سفر کہانی", "پانی بچانے کی کہانی", "paani ke qatre ka safar kahani", "qudrat ki kahaniyan bachon ke liye"]
+      }
+    },
+    {
+      "story_code": "CS-037",
+      "category_code": "C-006",
+      "story_number_in_category": 2,
+      "topic": "The Lost Puppy",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-037-EN",
+          "dir": "ltr",
+          "title": "Hero Across the Hill Bridge",
+          "story": "While walking along a misty mountain path with Uncle Farooq, nine-year-old Sana heard soft barking coming from inside a hollow fallen tree trunk. Peeking inside carefully, Sana and her brother Daniyal spotted a tiny golden puppy shivering beside dry leaves! Around the puppy's neck hung a shiny red ribbon holding a small wooden tag that said, \"Simba, Hilltop Farm.\" Looking ahead across the valley, they saw the wooden hillside bridge leading toward the shepherd's cottage, yet dark rain clouds were rolling in fast! \"Can we walk across before the rain starts?\" asked Daniyal nervously. Brave Sana wrapped Simba warmly inside her dry yellow raincoat and nodded firmly, \"He must be scared and missing his home!\" With Uncle Farooq leading carefully with a walking stick, they stepped over wet stones and crossed the long, swaying wooden bridge above the rushing stream. Soon, they reached a small stone cottage where old shepherd Baba Karim stood outside calling Simba's name worriedly. When Simba barked happily and leaped straight into Baba Karim's arms, the old man smiled with tears of joy and gifted Sana a basket of sweet red apples.",
+          "moral": "Kindness and courage help lost friends find their way home.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-037-UR",
+          "dir": "rtl",
+          "title": "پہاڑی پل کے اس پار",
+          "story": "فاروق چچا کے ساتھ پہاڑی راستے پر چلتے ہوئے نو سالہ ثنا نے گرے ہوئے کھوکھلے درخت کے اندر سے بھونکنے کی ہلکی آواز سنی۔ اندر جھانکنے پر ثنا اور اس کے بھائی دانیال کو سوکھے پتوں کے پاس ایک ننھا سنہرا پلا سردی سے کانپتا ہوا ملا! پلے کے گلے میں لال ربن سے لکڑی کا چھوٹا سا ٹکڑا بندھا تھا جس پر لکھا تھا، \"سمبا، پہاڑی کھیت۔\" وادی کے پار انہوں نے چرواہے کے گھر جانے والا لکڑی کا پل دیکھا، مگر آسمان پر بارش کے گہرے بادل تیزی سے آ رہے تھے! دانیال نے گھبرا کر پوچھا، \"کیا ہم بارش سے پہلے پار پہنچ جائیں گے؟\" بہادر ثنا نے سمبا کو اپنی پیلی برساتی میں گرم لپیٹا اور ہمت سے بولی، \"یہ ڈرا ہوا ہے اور اپنے گھر کو یاد کر رہا ہوگا!\" فاروق چچا کی چھڑی کے سہارے وہ گیلے پتھروں سے ہوتے ہوئے تیز ندی کے اوپر بنے لکڑی کے لمبے پل کو پار کر گئے۔ جلد ہی وہ پتھر کے چھوٹے گھر پہنچے جہاں بوڑھے کریم بابا پریشانی سے سمبا کو پکار رہے تھے۔ سمبا خوشی سے بھونک کر ان کی گود میں کود گیا، اور کریم بابا نے خوشی کے آنسوؤں کے ساتھ ثنا کو میٹھے لال سیبوں کی ٹوکری دی۔",
+          "moral": "ہمت اور رحم دلی سے بے سہارا جانوروں کی مدد کر کے سچی خوشی ملتی ہے۔",
+          "word_count": 208
+        },
+        "rmu": {
+          "lang_code": "CS-037-RMU",
+          "dir": "ltr",
+          "title": "Pahadi Pul Ke Us Paar",
+          "story": "Farooq Chacha ke sath pahadi raste par chalte hue nau saala Sana ne gire hue khokhle darakht ke andar se bhonkne ki halki aawaz suni. Andar jhaankne par Sana aur uske bhai Daniyal ko sookhe patton ke paas ek nanha sunehra pilla sardi se kaampta hua mila! Pille ke gale mein laal ribbon se lakri ka chota sa tukda bandha tha jis par likha tha, \"Simba, Pahadi Khet.\" Wadi ke paar unhon ne charwahe ke ghar jaane wala lakri ka pul dekha, magar aasman par barish ke gehre badal tezi se aa rahe the! Daniyal ne ghabra kar poocha, \"Kya hum barish se pehle paar pohanch jayein ge?\" Bahadur Sana ne Simba ko apni peeli barsati mein garam lapeta aur himmat se boli, \"Yeh dara hua hai aur apne ghar ko yaad kar raha hoga!\" Farooq Chacha ki chhadi ke sahare woh geele patharon se hote hue tez nadi ke upar bane lakri ke lambe pul ko paar kar gaye. Jald hi woh pathar ke chote ghar pohanche jahan boorhe Kareem Baba pareshani se Simba ko pukar rahe the. Simba khushi se bhonk kar unki god mein kood gaya, aur Kareem Baba ne khushi ke aansuon ke sath Sana ko meethe laal sebon ki tokri di.",
+          "moral": "Himmat aur rehamdili se be-sahara janwaron ki madad kar ke sachi khushi milti hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": ["lost puppy adventure story", "rescue pet story for kids", "animal kindness app", "short stories 6 to 10"],
+        "ur_rmu": ["گمشدہ پلے کی کہانی", "جانوروں سے پیار کی کہانی", "gumshuda pilla kahani", "bachon ki adventure stories in urdu"]
+      }
+    },
+    {
+      "story_code": "CS-038",
+      "category_code": "C-006",
+      "story_number_in_category": 3,
+      "topic": "The Hidden Garden",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-038-EN",
+          "dir": "ltr",
+          "title": "The Rooftop Green Corner",
+          "story": "While staying at his aunt's quiet townhouse, ten-year-old Hamza noticed colorful butterflies always flying behind a tall wooden fence at the end of the lane. Curious, Hamza climbed a sturdy wooden crate beside the fence and peeked over. To his amazement, behind an empty glass shed lay a hidden garden filled with sweet lavender, strawberry plants, and sunny yellow sunflowers! Sadly, careless neighbors had tossed empty plastic bags over the fence, covering tiny sprouts, and dry autumn leaves blocked the pipe leading from the rainwater tank! Jumping carefully inside with his neighbor friend Tariq, Hamza smiled firmly, \"Let us rescue this hidden place!\" Every afternoon after homework, the two boys picked up every stray wrapper, pulled dry leaves out of the rainwater pipe, and gently watered the thirsty flower roots. Soon, red strawberries ripened under warm sunlight, sweet purple flowers bloomed everywhere, and dozens of bright butterflies and hummingbirds returned to dance among the petals! When Hamza invited his aunt and the neighbors to see the rescued garden, everyone cheered proudly and promised never to toss litter over the fence again. Nature always shines brightest when cared for kindly.",
+          "moral": "Keeping gardens clean and protecting plants helps nature thrive.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-038-UR",
+          "dir": "rtl",
+          "title": "چھپا ہوا باغیچہ",
+          "story": "اپنی خالہ کے پُرسکون گھر میں چھٹیاں گزارتے ہوئے دس سالہ حمزہ نے دیکھا کہ گلی کے آخر میں لکڑی کی اونچی دیوار کے پیچھے رنگین تتلیاں اڑتی ہیں۔ شوق میں آ کر حمزہ نے لکڑی کے ڈبے پر چڑھ کر اندر جھانکا۔ وہ حیران رہ گیا، کیونکہ خالی شیشے کے کمرے کے پیچھے ایک چھپا ہوا باغ تھا جہاں خوشبودار جامنی پھول، اسٹرابیری اور پیلے سورج مکھی کے پودے تھے! افسوس، لاپرواہ پڑوسیوں نے دیوار کے پار خالی پلاسٹک کی تھیلیاں پھینکی تھیں جو ننھے پودوں پر پڑی تھیں، اور سوکھے پتوں نے بارش کے پانی والی ٹنکی کا پائپ بند کر دیا تھا! اپنے دوست طارق کے ساتھ اندر جا کر حمزہ بولا، \"آؤ اس چھپے ہوئے باغ کو بچائیں!\" ہر دوپہر پڑھائی کے بعد دونوں لڑکوں نے سارا کچرا اٹھایا، پانی کا پائپ صاف کیا اور پیاسے پودوں کو پانی دیا۔ جلد ہی لال اسٹرابیری پک گئیں، پھول کھل اٹھے اور تتلیاں اور ننھی چڑیاں واپس آ گئیں! جب خالہ اور پڑوسیوں نے باغ دیکھا تو سب نے خوش ہو کر کچرا نہ پھینکنے کا وعدہ کیا، اور دیکھا کہ محبت سے قدرت نکھر جاتی ہے۔",
+          "moral": "باغات کی صفائی اور پودوں کی حفاظت کرنے سے دنیا خوبصورت اور سرسبز رہتی ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-038-RMU",
+          "dir": "ltr",
+          "title": "Chhupa Hua Bagheecha",
+          "story": "Apni Khala ke pur-sukoon ghar mein chhutiyan guzarte hue das saala Hamza ne dekha ke gali ke aakhir mein lakri ki oonchi deewar ke peeche rangeen titliyan udti hain. Shauq mein aa kar Hamza ne lakri ke dabbe par chadh kar andar jhanka. Woh hairan reh gaya, kyunki khali sheeshe ke kamre ke peeche ek chhupa hua bagh tha jahan khushbudar jamni phool, strawberry aur peele sooraj-mukhi ke paude the! Afsos, laparwah padosiyon ne deewar ke paar khali plastic ki thailiyan phenki thin jo nanhe paudon par padi thin, aur sookhe patton ne barish ke paani wali tanki ka pipe band kar diya tha! Apne dost Tariq ke sath andar ja kar Hamza bola, \"Aao is chhupe hue bagh ko bachayein!\" Har dopehar parhai ke baad dono larkon ne saara kachra uthaya, paani ka pipe saaf kiya aur pyase paudon ko paani diya. Jald hi laal strawberry pak gayin, phool khil uthe aur titliyan aur nanhi chidiyan wapas aa gayin! Jab Khala aur padosiyon ne bagh dekha toh sab ne khush ho kar kachra na phenkne ka wada kiya, aur dekha ke mohabbat se qudrat nikhar jaati hai.",
+          "moral": "Baghaat ki safai aur paudon ki hifazat karne se duniya khoobsurat aur sarsabz rehti hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": ["hidden garden story for kids", "protect plants nature tale", "clean environment kids app", "bedtime reading"],
+        "ur_rmu": ["چھپا ہوا باغ کہانی", "پودوں اور پھولوں کی حفاظت", "chhupa hua bagh kahani", "bachon ki qudrat wali kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-039",
+      "category_code": "C-006",
+      "story_number_in_category": 4,
+      "topic": "The Brave Little Butterfly",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-039-EN",
+          "dir": "ltr",
+          "title": "Neelu's Flight Over Sunflower Hill",
+          "story": "In a peaceful rose corner lived a tiny sky-blue butterfly named Neelu. Although her wings shimmered brightly in the sun, Neelu stayed low beneath the rosebushes because the wide, breezy sunflower hill beyond the fence scared her. She worried the big hill wind might carry her far from home! One warm afternoon, Neelu's best friend, a fuzzy little honeybee named Bini, flew over the fence to gather sweet yellow nectar and did not return before sunset. Watching the pink twilight sky grow darker, Neelu trembled nervously. If Bini lost her way in the cool evening mist, she would stay cold all night! Taking a deep breath, brave Neelu whispered, \"I must help my friend!\" Spreading her tiny blue wings wide, Neelu rose steadily above the garden fence and glided straight up over the breezy sunflower hill. Though cool wind pushed against her wings, Neelu kept fluttering firmly from flower to flower until she heard soft buzzing! Sitting tiredly inside a giant yellow sunflower sat little Bini with pollen on her nose! Smiling joyfully, Neelu flew slowly beside Bini, guiding her safely back home before the first star appeared.",
+          "moral": "True friendship gives you the courage to overcome your biggest fears.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-039-UR",
+          "dir": "rtl",
+          "title": "نیلو کی پہاڑی اڑان",
+          "story": "گلاب کے پُرسکون کونے میں نیلو نام کی ایک ننھی آسمانی نیلی تتلی رہتی تھی۔ اس کے پر دھوپ میں چمکتے تھے، مگر نیلو ہمیشہ گلاب کی جھاڑیوں کے نیچے رہتی کیونکہ باغ کے باہر سورج مکھی کی ہوا والی پہاڑی سے اسے ڈر لگتا تھا۔ اسے لگتا تھا کہ تیز ہوا اسے گھر سے دور اڑا لے جائے گی! ایک دوپہر نیلو کی پیاری دوست شہد کی مکھی بینی پھولوں کا رس لینے پہاڑی پر گئی اور سورج ڈوبنے تک واپس نہ آئی۔ شام کا اندھیرا بڑھتا دیکھ کر نیلو گھبرا گئی۔ اگر بینی راستہ بھٹک گئی تو وہ ساری رات سردی میں پھنسی رہے گی! نیلو نے گہرا سانس لے کر ہمت سے کہا، \"مجھے اپنی دوست کی مدد کرنی ہوگی!\" اپنے ننھے نیلے پر پھیلا کر نیلو باغ کی دیوار سے اوپر اٹھی اور ہوا والی پہاڑی کی طرف اڑ چلی۔ ٹھنڈی ہوا اسے روکتی رہی، مگر نیلو پھول در پھول آگے بڑھتی گئی یہاں تک کہ اسے دھیمی بھنبھناہٹ سنائی دی! ایک بڑے پیلے سورج مکھی کے اندر تھکی ہوئی بینی بیٹھی تھی۔ نیلو خوشی سے مسکرائی اور پہلا ستارہ نکلنے سے پہلے بینی کو حفاظت سے گھر لے آئی۔",
+          "moral": "سچی دوستی اور ہمدردی انسان کو اپنے خوف پر قابو پانے کی ہمت دیتی ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-039-RMU",
+          "dir": "ltr",
+          "title": "Neelu Ki Pahadi Udaan",
+          "story": "Gulab ke pur-sukoon kone mein Neelu naam ki ek nanhi aasmani neeli titli rehti thi. Uske par dhoop mein chamakte the, magar Neelu hamesha gulab ki jhadiyon ke neeche rehti kyunki bagh ke bahar sooraj-mukhi ki hawa wali pahadi se use dar lagta tha. Use lagta tha ke tez hawa use ghar se door uda le jaye gi! Ek dopehar Neelu ki pyari dost shehad ki makhi Bini phoolon ka ras lene pahadi par gayi aur sooraj doobne tak wapas na aayi. Shaam ka andhera badhta dekh kar Neelu ghabra gayi. Agar Bini rasta bhatak gayi toh woh saari raat sardi mein phansi rahe gi! Neelu ne gehra saans le kar himmat se kaha, \"Mujhe apni dost ki madad karni hogi!\" Apne nanhe neele par phaila kar Neelu bagh ki deewar se upar uthi aur hawa wali pahadi ki taraf ud chali. Thandi hawa use rokti rahi, magar Neelu phool dar phool aage badhti gayi yahan tak ke use dheemi bhanbhanahat sunai di! Ek bade peele sooraj-mukhi ke andar thaki hui Bini baithi thi. Neelu khushi se muskurayi aur pehla sitara nikalne se pehle Bini ko hifazat se ghar le aayi.",
+          "moral": "Sachi dosti aur hamdardi insaan ko apne khauf par qabu paane ki himmat deti hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": ["brave little butterfly story", "overcome fear kids tale", "nature adventure app", "stories for ages 6 to 10"],
+        "ur_rmu": ["ننھی بہادر تتلی کی کہانی", "ڈر پر قابو پانے کی کہانی", "nanhi bahadur titli kahani", "bachon ki asaan kahaniyan"]
+      }
+    },
+    {
+      "story_code": "CS-040",
+      "category_code": "C-006",
+      "story_number_in_category": 5,
+      "topic": "The Paper Boat's Adventure",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-040-EN",
+          "dir": "ltr",
+          "title": "Zara's Yellow Sailboat",
+          "story": "After light afternoon rain, nine-year-old Zara folded a crisp sheet of yellow paper into a bright sailboat and drew a smiling sun on its side. Racing beside Grandma's clear village stream, Zara placed a tiny dry walnut shell on deck as the boat's captain and set it gently on the cool moving water. Instantly, the clear stream carried the yellow sailboat past tall green reeds and two sleepy white ducks bobbing gently on tiny waves. Suddenly, the little boat bumped against a floating plastic straw near a tree root and spun sideways! Hurrying along the bank, Zara used a long stick to lift the plastic straw cleanly into her pocket so the stream stayed clean. Free again, the yellow boat glided smoothly under a low brick arch until it drifted safely into a quiet garden pond. Sitting beside the pond, a friendly girl named Mahi picked up the soaked yellow boat and cheered loudly, \"Look! A sunny yellow captain!\" Walking around the bridge, Zara laughed happily, and soon both curious girls were folding two fresh paper boats together to test how fast the breeze pushed them across the water.",
+          "moral": "Curiosity and caring for nature turn simple moments into joyful discoveries.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-040-UR",
+          "dir": "rtl",
+          "title": "زارا کی پیلی کشتی",
+          "story": "دوپہر کی ہلکی بارش کے بعد نو سالہ زارا نے پیلے کاغذ سے ایک چمکتی کشتی بنائی اور اس پر مسکراتے سورج کی تصویر بنائی۔ نانی اماں کے گاؤں کی صاف ندی کے پاس پہنچ کر زارا نے اخروٹ کا ننھا چھلکا کشتی میں کپتان بنا کر رکھا اور کشتی کو آہستہ سے چلتے پانی میں چھوڑ دیا۔ فوراً ہی ندی پیلی کشتی کو ہرے پودوں اور ہلکی لہروں پر تیرتی دو سفید بطخوں کے پاس سے لے گئی۔ اچانک درخت کی جڑ کے پاس کشتی پانی میں تیرتے ایک پلاسٹک کے تنکے سے ٹکرا کر گھوم گئی! کنارے کے ساتھ دوڑ کر زارا نے لمبی چھڑی سے پلاسٹک کا کچرا باہر نکال کر جیب میں رکھ لیا تاکہ ندی صاف رہے۔ آزاد ہو کر پیلی کشتی اینٹوں کے چھوٹے پل کے نیچے سے ہوتی ہوئی ایک پُرسکون تالاب میں جا پہنچی۔ تالاب کے پاس بیٹھی ماہی نام کی ایک پیاری بچی نے گیلی کشتی اٹھا کر خوشی سے کہا، \"دیکھو! سورج والا پیلا کپتان!\" پل کے پاس سے چل کر زارا ہنستے ہوئے وہاں آئی، اور جلد ہی دونوں سہیلیاں دو نئی کاغذ کی کشتیاں بنا کر ہوا کی رفتار دیکھنے لگیں۔",
+          "moral": "تجسس اور قدرت کا خیال رکھنا سادہ لمحوں کو بھی مزے دار تجربہ بنا دیتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-040-RMU",
+          "dir": "ltr",
+          "title": "Zara Ki Peeli Kashti",
+          "story": "Dopehar ki halki barish ke baad nau saala Zara ne peele kaghaz se ek chamakti kashti banayi aur us par muskurate sooraj ki tasweer banayi. Nani Amma ke gaon ki saaf nadi ke paas pohanch kar Zara ne akhrot ka nanha chhilka kashti mein kaptan bana kar rakha aur kashti ko aahista se chalte paani mein chhod diya. Fauran hi nadi peeli kashti ko hare paudon aur halki lehron par tairti do safed batakhon ke paas se le gayi. Achanak darakht ki jad ke paas kashti paani mein tairte ek plastic ke tinke se takra kar ghoom gayi! Kinare ke sath daud kar Zara ne lambi chhadi se plastic ka kachra bahar nikaal kar jeb mein rakh liya taake nadi saaf rahe. Aazad ho kar peeli kashti eenton ke chote pul ke neeche se hoti hui ek pur-sukoon talaab mein ja pohanchi. Talaab ke paas baithi Mahi naam ki ek pyari bachi ne geeli kashti utha kar khushi se kaha, \"Dekho! Sooraj wala peela kaptan!\" Pul ke paas se chal kar Zara hanste hue wahan aayi, aur jald hi dono saheliyan do nayi kaghaz ki kashtiyan bana kar hawa ki raftaar dekhne lagin.",
+          "moral": "Tajassus aur qudrat ka khayal rakhna sada lamhon ko bhi mazedaar tajurba bana deta hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": ["paper boat adventure story", "kids nature discovery story", "rainy day kids story app", "short English Urdu stories"],
+        "ur_rmu": ["کاغذ کی کشتی کا سفر کہانی", "بارش اور کشتی کی کہانی", "kaghaz ki kashti kahani", "bachon ki dilchasp kahaniyan"]
+      }
+    }
+  ]
+}

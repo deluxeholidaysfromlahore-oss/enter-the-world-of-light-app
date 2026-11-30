@@ -1437,8 +1437,11 @@ app.post("/api/stories/copyright-scan", (req, res) => {
   try {
     const body = req.body || {};
     const targetStoryCode = body.storyCode || body.storyId;
+    const targetStoryCodes: string[] = Array.isArray(body.storyCodes)
+      ? body.storyCodes.map((c: unknown) => String(c || "").trim()).filter(Boolean)
+      : [];
     const targetCategoryCode = body.categoryCode || body.categoryId;
-    const scope = body.scope || "story";
+    const scope = body.scope || (targetStoryCodes.length > 0 ? "stories" : "story");
     const autoSaveTick = body.autoSaveTick !== undefined ? Boolean(body.autoSaveTick) : true;
     const customStory = body.customStory;
 
@@ -1446,7 +1449,10 @@ app.post("/api/stories/copyright-scan", (req, res) => {
     const existingScans = readSavedScans();
 
     let targets = masterInputs;
-    if (scope === "story" && targetStoryCode) {
+    if (scope === "stories" && targetStoryCodes.length > 0) {
+      const codeSet = new Set(targetStoryCodes);
+      targets = masterInputs.filter((item) => codeSet.has(item.story_code));
+    } else if (scope === "story" && targetStoryCode) {
       const found = masterInputs.find((item) => item.story_code === targetStoryCode);
       if (customStory && typeof customStory === "object") {
         targets = [

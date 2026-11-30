@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-43",
+  "category_code": [
+    "C-036",
+    "C-037"
+  ],
+  "story_codes": [
+    "CS-207",
+    "CS-208",
+    "CS-209",
+    "CS-210",
+    "CS-211"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-207",
+      "category_code": "C-036",
+      "story_number_in_category": 4,
+      "topic": "Saving the Riverbank Turtles",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-207-EN",
+          "dir": "ltr",
+          "title": "Tariq and Sana's Riverbank Rescue",
+          "story": "On Friday morning, nine-year-old Tariq and his younger sister Sana visited Grandpa Bashir's peaceful fruit orchard beside the sparkling Ravi riverbank. Carrying cool water flasks, both children walked down to the sandy bank hoping to watch small green river turtles sunning upon smooth flat stones. Instead of peaceful rocks, Tariq frowned seeing crumpled plastic snack bags, tangled nylon twine, and broken drink rings scattered across the damp sand! Worse yet, near a clump of tall river reeds, one tiny brown-and-green turtle struggled helplessly with a tight blue plastic band looped around its front flipper! Staying calm and gentle, Sana hurried back to call Grandpa Bashir right away. Wearing soft cotton cloth gloves, Grandpa held the frightened turtle steady in cool wet shade while Tariq carefully snipped the blue band cleanly with rounded craft scissors. Freed safely, the little turtle splashed happily back into clear water! Knowing more turtles faced danger from drifting trash, Tariq and Sana gathered four neighbor cousins after lunch with big cloth sacks. Together, they cleared every scrap of plastic along the sandy shore and painted a bright wooden sign reading, \"Keep Our River Clean for Turtles!\"",
+          "moral": "Keeping rivers clean protects helpless creatures sharing our water and land.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-207-UR",
+          "dir": "rtl",
+          "title": "دریا کنارے کچھوؤں کو بچانا",
+          "story": "جمعہ کی صبح نو سالہ طارق اور اس کی چھوٹی بہن ثنا چمکتے دریائے راوی کے کنارے دادا بشیر کے پُرسکون پھلوں والے باغ میں آئے۔ ٹھنڈے پانی کی بوتلیں اٹھائے دونوں بچے کنارے پر گئے تاکہ ہموار چپٹے پتھروں پر دھوپ سینکتے ننھے ہرے دریائی کچھوؤں کو دیکھ سکیں۔ مگر صاف پتھروں کے بجائے طارق نے دیکھا کہ گیلی ریت پر مڑے تڑے پلاسٹک کے تھیلے، الجھی ہوئی ڈوریاں اور ٹوٹے ہوئے پلاسٹک کے چھلے بکھرے پڑے تھے! پاس ہی کنارے کی لمبی گھاس میں ایک ننھا بھورا ہرا کچھوا تڑپ رہا تھا کیونکہ اس کے اگلے پاؤں میں نیلی پلاسٹک کی تنگ پٹی پھنس گئی تھی! ثنا نے گھبرانے کے بجائے فوراً دوڑ کر دادا بشیر کو بلایا۔ کپڑے کے دستانے پہن کر دادا جان نے ٹھنڈے سائے میں ڈرے ہوئے کچھوے کو آرام سے پکڑا اور طارق نے گول سرے والی قینچی سے نیلی پٹی احتیاط سے کاٹ دی۔ آزاد ہوتے ہی ننھا کچھوا خوشی سے صاف پانی میں چلا گیا! دوپہر کو طارق اور ثنا نے محلے کے چار کزنوں کو کپڑے کے بڑے تھیلوں کے ساتھ بلایا۔ سب نے مل کر ریتیلے کنارے سے سارا پلاسٹک صاف کیا اور لکڑی پر پیارا بورڈ لگایا: \"کچھوؤں کے لیے دریا صاف رکھیں!\"",
+          "moral": "دریاؤں اور ساحلوں کو صاف رکھنے سے بے زبان آبی جانوروں کی جان محفوظ رہتی ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-207-RMU",
+          "dir": "ltr",
+          "title": "Darya Kinare Kachhuon Ko Bachana",
+          "story": "Jummah ki subah nau saala Tariq aur uski choti behan Sana chamakte Darya-e-Ravi ke kinare Dada Bashir ke pur-sukoon phalon wale bagh mein aaye. Thande paani ki botlein uthaye dono bache kinare par gaye taake hamwar chapte patharon par dhoop senkte nanhe hare daryai kachhuon ko dekh sakein. Magar saaf patharon ke bajaye Tariq ne dekha ke geeli rait par mude tude plastic ke thele, uljhi hui doriyan aur toote hue plastic ke chhalle bikhre pade the! Paas hi kinare ki lambi ghaas mein ek nanha bhoora hara kachhua tadap raha tha kyunki uske agle paon mein neeli plastic ki tang patti phans gayi thi! Sana ne ghabrane ke bajaye fauran daud kar Dada Bashir ko bulaya. Kapre ke dastane pehan kar Dada Jaan ne thande saye mein dare hue kachhue ko aaram se pakda aur Tariq ne gol sire wali qainchi se neeli patti ehtiyat se kaat di. Aazad hote hi nanha kachhua khushi se saaf paani mein chala gaya! Dopehar ko Tariq aur Sana ne mohalle ke chaar cousins ko kapre ke bade thelon ke sath bulaya. Sab ne mil kar raiteele kinare se saara plastic saaf kiya aur lakri par pyara board lagaya: \"Kachhuon ke liye darya saaf rakhein!\"",
+          "moral": "Daryaon aur sahilon ko saaf rakhne se be-zaban aabi janwaron ki jaan mehfooz rehti hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "saving riverbank turtles story",
+          "clean water wildlife kids tale",
+          "eco app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دریا کنارے کچھوؤں کو بچانا کہانی",
+          "پانی اور جانوروں کی حفاظت",
+          "darya kinare kachhuon ko bachana kahani",
+          "bachon ki eco stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-208",
+      "category_code": "C-036",
+      "story_number_in_category": 5,
+      "topic": "The Old Toy Repair Workshop",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-208-EN",
+          "dir": "ltr",
+          "title": "Grandpa Yusuf's Porch Workshop",
+          "story": "While tidying their hall cupboard before summer vacation, ten-year-old Bilal and little sister Zoya uncovered a dusty cardboard box packed with broken old toys. Inside sat a red wooden fire truck missing one front wheel, a knitted wool rabbit with one loose ear, a painted spinning top with a bent nail, and a paper kite with a snapped bamboo stick. \"Let us throw this broken junk box into the trash bin and buy brand new shiny plastic toys!\" Zoya sighed sadly. Smiling warmly, carpenter Grandpa Yusuf shook his head gently, explaining that throwing broken toys away piles useless garbage across green fields while fixing them saves the Earth! Setting up a sunny Old Toy Repair Workshop across Grandpa's porch table on Saturday afternoon, the team started working joyfully! First, Bilal sanded a sturdy round cork into a smooth replacement wheel for the little fire truck. Next, Zoya learned neat stitches to sew the wool rabbit's ear securely with soft blue thread. Grandpa tapped the spinning top straight and glued a fresh bamboo splint onto the paper kite! By evening, every broken toy worked like magic, bringing big smiles when they gifted extra fixed toys to happy younger neighbors.",
+          "moral": "Repairing broken things saves money, protects the Earth, and spreads kindness.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-208-UR",
+          "dir": "rtl",
+          "title": "پرانے کھلونوں کی مرمت والی دکان",
+          "story": "گرمیوں کی چھٹیوں سے پہلے الماری صاف کرتے وقت دس سالہ بلال اور ننھی بہن زویا کو ٹوٹے پرانے کھلونوں سے بھرا ایک گتے کا ڈبہ ملا۔ اندر لکڑی کا لال فائر ٹرک تھا جس کا اگلا پہیہ غائب تھا، ایک اونی خرگوش جس کا کان ادھڑا تھا، ٹیڑھی کیل والا لٹو اور ٹوٹی تیلی والی کاغذی پتنگ تھی۔ زویا اداس ہو کر بولی، \"یہ ٹوٹا کچرا کوڑے میں پھینک کر نئے کھلونے لے آتے ہیں!\" بڑھئی دادا یوسف نے نرمی سے سر ہلا کر سمجھایا کہ ٹوٹے کھلونے پھینکنے سے زمین پر کچرا بڑھتا ہے جبکہ مرمت کرنے سے زمین بچتی ہے! ہفتے کی دوپہر برآمدے کی میز پر پرانے کھلونوں کی مرمت والی دکان سجا کر تینوں خوشی سے کام میں جٹ گئے! پہلے بلال نے مضبوط گول کارک رگڑ کر ٹرک کا نیا پہیہ بنایا۔ پھر زویا نے نیلے دھاگے سے خرگوش کا کان مضبوطی سے سیا۔ دادا جان نے لٹو کی کیل سیدھی کی اور پتنگ پر نئی بانس کی تیلی چپکائی! شام تک ہر ٹوٹا کھلونا بالکل نیا لگنے لگا، اور اضافی کھلونے محلے کے چھوٹے بچوں کو دینے پر سب کے چہروں پر مسکراہٹ آ گئی۔",
+          "moral": "ٹوٹی چیزیں پھینکنے کے بجائے مرمت کرنے سے پیسے بچتے ہیں، ماحول صاف رہتا ہے اور دوسروں کو خوشی ملتی ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-208-RMU",
+          "dir": "ltr",
+          "title": "Purane Khilonon Ki Marammat Wali Dukaan",
+          "story": "Garmiyon ki chhuttiyon se pehle almari saaf karte waqt das saala Bilal aur nanhi behan Zoya ko toote purane khilonon se bhara ek gatte ka dabba mila. Andar lakri ka laal fire truck tha jiska agla pahiya ghayab tha, ek ooni khargosh jiska kaan udhra tha, terhi keel wala lattu aur tooti teeli wali kaghazi patang thi. Zoya udaas ho kar boli, \"Yeh toota kachra koode mein phenk kar naye khilone le aate hain!\" Barhai Dada Yusuf ne narmi se sar hila kar samjhaya ke toote khilone phenkne se zameen par kachra badhta hai jabke marammat karne se zameen bachti hai! Hafte ki dopehar baramde ki mez par purane khilonon ki marammat wali dukaan saja kar teeno khushi se kaam mein jut gaye! Pehle Bilal ne mazboot gol kork ragad kar truck ka naya pahiya banaya. Phir Zoya ne neele dhaage se khargosh ka kaan mazbooti se siya. Dada Jaan ne lattu ki keel seedhi ki aur patang par nayi baans ki teeli chipkayi! Shaam tak har toota khilona bilkul naya lagne laga, aur izafi khilone mohalle ke chote bachon ko dene par sab ke chehron par muskurahat aa gayi.",
+          "moral": "Tooti cheezein phenkne ke bajaye marammat karne se paise bachte hain, mahol saaf rehta hai aur doosron ko khushi milti hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "old toy repair workshop story",
+          "fixing broken toys kids tale",
+          "eco habits app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کھلونوں کی مرمت کی کہانی",
+          "چیزیں ضائع نہ کرنا",
+          "purane khilonon ki marammat kahani",
+          "bachon ki eco stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-209",
+      "category_code": "C-036",
+      "story_number_in_category": 6,
+      "topic": "Turning Kitchen Peels into Garden Soil",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-209-EN",
+          "dir": "ltr",
+          "title": "Maham's Clay Compost Barrel",
+          "story": "Every morning after family breakfast, eight-year-old Maham noticed yellow banana skins, brown potato peels, crushed eggshells, and apple cores getting tossed straight into the black kitchen trash bin! Meanwhile, out beside the sunny porch, Maham's backyard flowerbed soil looked pale, hard, and dry, making her little marigold sprouts droop tiredly. Seeing Maham water the dry bed sadly, Aunt Nadia carried out a large clay barrel pierced with tiny air holes and smiled warmly: \"Fruit and vegetable peels are not useless garbage, Maham—they are sleepy plant vitamins!\" Teaching Maham carefully how to layer damp kitchen peels with dry crunchy neem leaves, crushed eggshells, and one small cup of water, Aunt Nadia reminded her never to drop plastic or oily food inside! Every Sunday morning, Maham stirred the clay barrel gently with a long wooden stick so fresh air reached every corner. One sunny morning four weeks later, Maham lifted the wooden lid and gasped in amazement! All those kitchen scraps had turned into dark, crumbly, sweet-smelling garden soil! Spreading rich scoops around her drooping marigolds every morning, Maham cheered proudly as bright golden blossoms opened wide in the garden.",
+          "moral": "Turning kitchen scraps into compost feeds gardens naturally and cuts down waste.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-209-UR",
+          "dir": "rtl",
+          "title": "باورچی خانے کے چھلکوں سے باغ کی مٹی بنانا",
+          "story": "ہر صبح ناشتے کے بعد آٹھ سالہ ماہم دیکھتی تھی کہ کیلے کے پیلے چھلکے، آلو کے چھلکے، انڈوں کے ٹوٹے ہوئے خول اور سیب کے ٹکڑے سیدھے کالے کچرے کے ڈبے میں پھینک دیے جاتے! ادھر برآمدے کے پاس ماہم کے باغ کی کیاری کی مٹی سخت اور خشک لگتی تھی جس سے گیندے کے ننھے پودے مرجھا رہے تھے۔ ماہم کو اداس دیکھ کر نادیہ خالہ ہوا کے چھوٹے سوراخوں والا مٹی کا بڑا ڈرم لے آئیں اور مسکرا کر بولیں، \"ماہم، پھل اور سبزی کے چھلکے بیکار کچرا نہیں بلکہ پودوں کی طاقتور خوراک ہیں!\" نادیہ خالہ نے ماہم کو سکھایا کہ گیلے چھلکوں کے اوپر نیم کے سوکھے پتے، انڈوں کے خول اور تھوڑا سا پانی ڈال کر تہہ لگائیں، اور اندر کبھی پلاسٹک یا تیل والی چیز نہ ڈالیں! ہر اتوار کی صبح ماہم لکڑی کے ڈنڈے سے ڈرم کو آہستہ ہلاتی تاکہ اندر تازہ ہوا جاتی رہے۔ چار ہفتوں بعد ڈھکن کھولتے ہی ماہم حیرت سے خوش ہو گئی! سارے چھلکے کالی، نرم اور مٹی جیسی خوشبو والی کھاد بن چکے تھے! کیاری میں وہ کھاد ڈالتے ہی سنہرے گیندے کے پھول خوبصورتی سے کھل اٹھے۔",
+          "moral": "کچن کے چھلکوں سے قدرتی کھاد بنانے سے کچرا کم ہوتا ہے اور پودے خوبصورتی سے بڑھتے ہیں۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-209-RMU",
+          "dir": "ltr",
+          "title": "Bawarchi Khane Ke Chhilkon Se Bagh Ki Mitti Banana",
+          "story": "Har subah nashte ke baad aath saala Maham dekhti thi ke kele ke peele chhilke, aalu ke chhilke, andon ke toote hue khol aur seb ke tukde seedhe kaale kachre ke dabbe mein phenk diye jaate! Idhar baramde ke paas Maham ke bagh ki kyari ki mitti sakht aur khushk lagti thi jisse gainde ke nanhe paude murjha rahe the. Maham ko udaas dekh kar Nadia Khala hawa ke chote surakhon wala mitti ka bada drum le aayin aur muskura kar bolin, \"Maham, phal aur sabzi ke chhilke bekaar kachra nahi balke paudon ki taqatwar khurak hain!\" Nadia Khala ne Maham ko sikhaya ke geele chhilkon ke upar neem ke sookhe patte, andon ke khol aur thoda sa paani daal kar teh lagayein, aur andar kabhi plastic ya tail wali cheez na daalein! Har Itwar ki subah Maham lakri ke dande se drum ko aahista hilati taake andar taza hawa jaati rahe. Chaar hafton baad dhakkan kholte hi Maham hairat se khush ho gayi! Saare chhilke kaali, narm aur mitti jaisi khushbu wali khaad ban chuke the! Kyari mein woh khaad daalte hi sunehre gainde ke phool khoobsurati se khil uthe.",
+          "moral": "Kitchen ke chhilkon se qudrati khaad banane se kachra kam hota hai aur paude khoobsurati se badhte hain.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "kitchen peels garden soil story",
+          "composting kids tale",
+          "eco warriors app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چھلکوں سے کھاد بنانا کہانی",
+          "قدرتی باغبانی اور ماحول",
+          "chhilkon se bagh ki mitti banana kahani",
+          "bachon ki eco stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-210",
+      "category_code": "C-037",
+      "story_number_in_category": 1,
+      "topic": "Ibn al-Haytham and the Dark Camera Room",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-210-EN",
+          "dir": "ltr",
+          "title": "The First Dark Camera Room",
+          "story": "Long ago in sunny Cairo, a curious scholar named Hasan ibn al-Haytham loved asking big questions about how human eyes see colors and shapes! Most people back then guessed invisible light beams shot out from our eyes to touch objects! Sitting thoughtfully inside his quiet courtyard one afternoon, Hasan wondered softly, \"If light shoots out from eyes, why can nobody see inside a completely dark room?\" Testing his idea carefully instead of merely guessing, clever Hasan covered every window of a quiet stone room with heavy black wool curtains until zero sunlight slipped inside. Next, he poked one tiny round pinhole right through the thick curtain facing the bright courtyard outside! Setting three cheerful brass oil lanterns along a wooden bench outside the curtain, Hasan stepped back into the dark room and watched the smooth white plaster wall opposite the pinhole! Suddenly, Hasan gasped in pure joy! Three neat glowing lantern pictures appeared upside down right upon the white plaster wall! Blocking one lantern outside made its wall picture vanish instantly! Proving sunlight travels in straight lines into our eyes, Hasan invented the first dark camera room, changing science forever.",
+          "moral": "Careful experiments and testing ideas prove true scientific wonders.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-210-UR",
+          "dir": "rtl",
+          "title": "ابن الہیثم اور اندھیرے کیمرہ کمرے کی ایجاد",
+          "story": "پرانے زمانے میں دھوپ بھرے قاہرہ شہر میں حسن ابن الہیثم نام کے ایک متجسس عالم رہتے تھے جنہیں یہ جاننے کا بڑا شوق تھا کہ انسانی آنکھیں رنگ اور شکلیں کیسے دیکھتی ہیں! اس زمانے کے زیادہ تر لوگ اندازہ لگاتے تھے کہ ہماری آنکھوں سے روشنی نکل کر چیزوں کو چھوتی ہے! ایک دوپہر اپنے پُرسکون صحن میں بیٹھ کر حسن نے سوچا، \"اگر آنکھوں سے روشنی نکلتی ہے تو بالکل اندھیرے کمرے میں کچھ نظر کیوں نہیں آتا؟\" صرف اندازے لگانے کے بجائے تجربہ کرنے کے لیے ہوشیار حسن نے پتھر کے ایک کمرے کی کھڑکیوں پر سیاہ موٹے اونی پردے ڈال کر ساری روشنی روک دی۔ پھر انہوں نے روشن صحن کی طرف والے پردے میں سوئی جیسا ایک ننھا گول سوراخ کیا! پردے کے باہر لکڑی کی بینچ پر پیتل کی تین روشن لالٹینیں رکھ کر حسن اندھیرے کمرے میں آئے اور سامنے کی سفید دیوار دیکھنے لگے! اچانک حسن خوشی سے مسکرا اٹھے! سفید دیوار پر تینوں لالٹینوں کی چمکتی تصویریں الٹی بنی نظر آ رہی تھیں! باہر سے ایک لالٹین ڈھانپنے پر دیوار سے اس کی تصویر فوراً غائب ہو گئی! یوں انہوں نے ثابت کیا کہ روشنی سیدھی لکیر میں چل کر ہماری آنکھوں میں آتی ہے، اور دنیا کا پہلا تاریک کیمرہ کمرہ ایجاد کیا۔",
+          "moral": "صرف اندازے لگانے کے بجائے غور، سوال اور سائنسی تجربے سے عظیم ایجادات ہوتی ہیں۔",
+          "word_count": 214
+        },
+        "rmu": {
+          "lang_code": "CS-210-RMU",
+          "dir": "ltr",
+          "title": "Ibn al-Haytham Aur Andhere Camera Kamre Ki Ijad",
+          "story": "Purane zamane mein dhoop bhare Qahira shehar mein Hasan ibn al-Haytham naam ke ek mutajassis aalim rehte the jinhein yeh jaanne ka bada shauq tha ke insani aankhein rang aur shaklein kaise dekhti hain! Us zamane ke zyada-tar log andaza lagate the ke hamari aankhon se roshni nikal kar cheezon ko chhooti hai! Ek dopehar apne pur-sukoon sehan mein baith kar Hasan ne socha, \"Agar aankhon se roshni nikalti hai toh bilkul andhere kamre mein kuch nazar kyun nahi aata?\" Sirf andaze lagane ke bajaye tajurba karne ke liye hoshyar Hasan ne pathar ke ek kamre ki khidkiyon par siyah mote ooni parde daal kar saari roshni rok di. Phir unhon ne roshan sehan ki taraf wale parde mein sui jaisa ek nanha gol surakh kiya! Parde ke bahar lakri ki bench par peetal ki teen roshan laltenein rakh kar Hasan andhere kamre mein aaye aur saamne ki safed deewar dekhne lage! Achanak Hasan khushi se muskura uthe! Safed deewar par teenon laltenon ki chamakti tasweerein ulti bani nazar aa rahi thin! Bahar se ek lalten dhaanpne par deewar se uski tasweer fauran ghayab ho gayi! Yun unhon ne sabit kiya ke roshni seedhi lakeer mein chal kar hamari aankhon mein aati hai, aur duniya ka pehla tareek camera kamra ijad kiya.",
+          "moral": "Sirf andaze lagane ke bajaye ghaur, sawal aur science ke tajurbe se azeem ijadaat hoti hain.",
+          "word_count": 212
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "ibn al haytham dark camera room story",
+          "muslim scientist kids tale",
+          "science history app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ابن الہیثم کی کہانی",
+          "مسلم سائنسدان اور ایجادات",
+          "ibn al haytham camera kamra kahani",
+          "bachon ki muslim heroes stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-211",
+      "category_code": "C-037",
+      "story_number_in_category": 2,
+      "topic": "Fatima al-Fihri's Dream Library",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-211-EN",
+          "dir": "ltr",
+          "title": "The Welcoming Library of Fez",
+          "story": "Over a thousand years ago in the lively city of Fez, a thoughtful young woman named Fatima al-Fihri loved reading handwritten scrolls about stars, medicine, and gardens. Her father, a kind merchant, had taught Fatima and her sister Maryam that sharing knowledge helps an entire city shine. When Fatima inherited her father's savings, neighbors expected her to buy shiny silk robes or build a quiet private palace for herself. Instead, generous Fatima looked around the crowded streets and dreamed of something far greater: a bright, welcoming library and school open freely to every eager young learner! Working patiently for years, Fatima hired skilled stone carvers and carpenters to build wide shady courtyards, cool stone fountains, and tall wooden shelves filled with hundreds of precious handwritten books. Even when building work took long tiring seasons, patient Fatima stayed cheerful, checking every sunny classroom with care. Soon, curious students traveled across deserts and seas to read inside Fatima's peaceful library of al-Qarawiyyin! Centuries later, that very school still welcomes learners today, proving one generous dream of building a free school and library can light up the whole world forever.",
+          "moral": "Sharing education and books freely creates a lasting gift for generations.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-211-UR",
+          "dir": "rtl",
+          "title": "فاطمہ الفہری کا خوابوں والا کتب خانہ",
+          "story": "ایک ہزار سال سے بھی پہلے مراکش کے خوبصورت شہر فاس میں فاطمہ الفہری نام کی ایک ذہین خاتون رہتی تھیں جنہیں ستاروں، طب اور باغات پر لکھی کتابیں پڑھنے کا بہت شوق تھا۔ ان کے مہربان تاجر والد نے فاطمہ اور ان کی بہن مریم کو سکھایا تھا کہ علم بانٹنے سے پورا شہر روشن ہوتا ہے۔ جب والد کی جمع پونجی فاطمہ کو ملی، تو لوگوں نے سوچا کہ وہ قیمتی ریشمی کپڑے خریدیں گی یا اپنے لیے بڑا محل بنوائیں گی۔ مگر سخی فاطمہ نے سوچا کہ وہ ایک روشن، کھلی لائبریری اور درسگاہ بنائیں گی جہاں ہر شوقین طالب علم مفت پڑھ سکے! برسوں تک صبر کے ساتھ محنت کر کے فاطمہ نے ہنرمند معماروں اور بڑھئیوں سے کشادہ سایہ دار صحن، ٹھنڈے فوارے اور ہاتھ سے لکھی سینکڑوں قیمتی کتابوں والی لکڑی کی الماریاں بنوائیں۔ لمبی تعمیر کے باوجود فاطمہ ہمت سے ہر کمرے کا خیال رکھتیں۔ جلد ہی دور دراز صحراؤں اور سمندروں سے علم کے پیاسے بچے اور طالب علم القرویین کی اس لائبریری میں آنے لگے! صدیوں بعد آج بھی وہ عظیم درسگاہ خوشی سے آباد ہے، جو بتاتی ہے کہ تعلیم کا ایک نیک خواب پوری دنیا کو روشن کر دیتا ہے۔",
+          "moral": "تعلیم، کتابیں اور علم سب کے لیے عام کرنا ایسا صدقہ ہے جو صدیوں تک دنیا کو روشن رکھتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-211-RMU",
+          "dir": "ltr",
+          "title": "Fatima al-Fihri Ka Khwabon Wala Kutub-Khana",
+          "story": "Ek hazar saal se bhi pehle Marakash ke khoobsurat shehar Fez mein Fatima al-Fihri naam ki ek zaheen khatoon rehti thin jinhein sitaron, tibb aur baghaat par likhi kitabein parhne ka bohot shauq tha. Unke meherban tajir walid ne Fatima aur unki behan Maryam ko sikhaya tha ke ilm baantne se poora shehar roshan hota hai. Jab walid ki jama poonji Fatima ko mili, toh logon ne socha ke woh qeemti reshmi kapray khareedein gi ya apne liye bada mahal banwayein gi. Magar sakhi Fatima ne socha ke woh ek roshan, khuli library aur darsgah banayein gi jahan har shauqeen talib-e-ilm muft parh sake! Barson tak sabar ke sath mehnat kar ke Fatima ne hunarmand memaron aur barhaiyon se kushada sayadar sehan, thande faware aur haath se likhi sainkdon qeemti kitabon wali lakri ki almariyan banwayin. Lambi tameer ke bawajood Fatima himmat se har kamre ka khayal rakhtin. Jald hi door daraz sehraon aur samandaron se ilm ke pyase bache aur talib-e-ilm al-Qarawiyyin ki is library mein aane lage! Sadiyon baad aaj bhi woh azeem darsgah khushi se aabad hai, jo batati hai ke taleem ka ek nek khwab poori duniya ko roshan kar deta hai.",
+          "moral": "Taleem, kitabein aur ilm sab ke liye aam karna aisa sadqa hai jo sadiyon tak duniya ko roshan rakhta hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "fatima al fihri dream library story",
+          "al qarawiyyin muslim hero tale",
+          "education app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "فاطمہ الفہری کی لائبریری کہانی",
+          "تعلیم اور علم کا فروغ",
+          "fatima al fihri kutub khana kahani",
+          "bachon ki muslim heroes stories"
+        ]
+      }
+    }
+  ]
+}
