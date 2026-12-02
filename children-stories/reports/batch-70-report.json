@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-70",
+  "generated_at": "2026-12-02T13:11:48.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-342",
+      "story_number": 8,
+      "topic": "Sharing Sweet Dates with Neighbors on Bakra Eid",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-343",
+      "story_number": 1,
+      "topic": "Friday Morning Shower, Attar and Clean Clothes",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-344",
+      "story_number": 2,
+      "topic": "Putting the Charity Coin in the Friday Box",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-345",
+      "story_number": 3,
+      "topic": "Holding Grandpa's Hand on the Walk to Jummah",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-346",
+      "story_number": 4,
+      "topic": "Family Jummah Lunch After Prayer",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "neighborly hospitality kids tale",
+      "پڑوسیوں کی میزبانی اور محبت",
+      "jummah cleanliness manners kids tale",
+      "جمعہ کی تیاری اور صفائی",
+      "quiet sadqa charity kids tale",
+      "خاموش صدقہ اور بچت",
+      "helping elders walk friday kids tale",
+      "بزرگوں کا ادب اور سہارا",
+      "friday family meal togetherness kids tale",
+      "خاندانی اتحاد اور دسترخوان"
+    ],
+    "long_tail_keywords": [
+      "sharing sweet dates bakra eid story",
+      "بقرہ عید پر کھجوریں بانٹنا کہانی",
+      "bakra eid par padosiyon mein meethi khajoorein baantna kahani",
+      "friday morning shower attar story",
+      "جمعہ کی صبح غسل اور عطر کہانی",
+      "jummah ki subah ghusal attar aur saaf kapde kahani",
+      "charity coin friday box story",
+      "جمعہ کے صدقہ ڈبے میں سکہ کہانی",
+      "jummah ke sadqa dabbe mein sikka daalna kahani",
+      "holding grandpa hand jummah story",
+      "جمعہ کے لیے دادا جان کا ہاتھ تھامنا کہانی",
+      "jummah ke liye dada jaan ka haath thaam kar chalna kahani",
+      "family jummah lunch after prayer story",
+      "نماز کے بعد جمعہ کا کھانا کہانی",
+      "namaz ke baad ghar walon ka jummah ka khana kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-342": {
+      "EN": 185,
+      "URDU": 195,
+      "ROMAN": 193,
+      "status": "Valid"
+    },
+    "CS-343": {
+      "EN": 183,
+      "URDU": 192,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-344": {
+      "EN": 183,
+      "URDU": 214,
+      "ROMAN": 207,
+      "status": "Valid"
+    },
+    "CS-345": {
+      "EN": 187,
+      "URDU": 182,
+      "ROMAN": 206,
+      "status": "Valid"
+    },
+    "CS-346": {
+      "EN": 192,
+      "URDU": 194,
+      "ROMAN": 192,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-342": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-343": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-344": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-345": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-346": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "346 / 401",
+    "last_completed_story_code": "CS-346",
+    "next_pending_batch": "batch-71",
+    "remaining_stories": 55
+  }
+}

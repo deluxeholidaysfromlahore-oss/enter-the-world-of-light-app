@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-57",
+  "category_code": [
+    "C-045",
+    "C-046"
+  ],
+  "story_codes": [
+    "CS-277",
+    "CS-278",
+    "CS-279",
+    "CS-280",
+    "CS-281"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-277",
+      "category_code": "C-045",
+      "story_number_in_category": 7,
+      "topic": "Building a Cozy Birdhouse on the Neem Tree",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-277-EN",
+          "dir": "ltr",
+          "title": "Bilal's Shady Neem Birdhouse",
+          "story": "On Saturday morning, ten-year-old Bilal and his younger sister Maham painted a small pine-wood birdhouse bright sunny red for the chirping sparrows visiting Grandma's courtyard! Excited to see birds move inside immediately, hurried Bilal hung the red house on a low sunlit fence post right beside the kitchen door! Three whole days crept past, yet not a single sparrow hopped near the little round entrance! Watching disappointed Bilal sit beside his bedroom window, wise Grandpa Kareem smiled warmly and pointed toward the tall shady courtyard neem tree. \"Think like a tiny mother sparrow, Bilal!\" Grandpa explained gently. \"Hot midday sunshine bakes that red box like an oven, noisy kitchen doors rattle nearby, and curious street cats climb low wooden fences easily!\" Moving carefully together with Grandpa's sturdy wooden ladder, Bilal and Maham hung the birdhouse high among cool green neem leaves facing away from direct afternoon sun, tucking a shallow clay bowl of fresh drinking water upon a nearby forked branch! Within two calm mornings, a cheerful brown sparrow pair happily carried soft dry grass stems inside, filling the courtyard with sweet morning songs.",
+          "moral": "True kindness thinks carefully about what little creatures truly need to stay safe.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-277-UR",
+          "dir": "rtl",
+          "title": "نیم کے درخت پر پرندوں کا آرام دہ گھر",
+          "story": "ہفتے کی صبح دس سالہ بلال اور اس کی چھوٹی بہن ماہم نے دادی جان کے صحن میں آنے والی چڑیوں کے لیے لکڑی کا ایک چھوٹا سا گھر لال رنگ سے سجایا! چڑیوں کو فوراً اندر آتے دیکھنے کے شوق میں جلدی کرتے ہوئے بلال نے وہ لال گھر باورچی خانے کے دروازے کے پاس نیچی اور دھوپ والی باڑ پر لٹکا دیا! تین پورے دن گزر گئے، مگر ایک بھی چڑیا اس چھوٹے گول دروازے کے قریب نہ آئی! کھڑکی کے پاس اداس بیٹھے بلال کو دیکھ کر عقلمند دادا کریم مسکرائے اور صحن کے اونچے سایہ دار نیم کے درخت کی طرف اشارہ کیا۔ دادا جان نے نرمی سے سمجھایا، \"بلال، ننھی چڑیا کی طرح سوچو! دوپہر کی تیز دھوپ اس لال ڈبے کو تندور کی طرح گرم کر دیتی ہے، کچن کے دروازے کا شور پاس ہے اور گلیاں گھومنے والی بلیاں نیچی باڑ پر آسانی سے چڑھ جاتی ہیں!\" دادا جان کی سیڑھی سے دونوں نے وہ گھر نیم کی ٹھنڈی ہری شاخوں میں اونچا لگایا اور پاس ہی مٹی کے پیالے میں تازہ پانی رکھ دیا، جہاں جلد ہی چڑیوں نے گھونسلہ بنا لیا۔",
+          "moral": "سچی ہمدردی صرف اپنی پسند سے نہیں بلکہ بے زبان جانوروں کی اصل حفاظت اور ضرورت سوچ کر کی جاتی ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-277-RMU",
+          "dir": "ltr",
+          "title": "Neem Ke Darakht Par Parindon Ka Aaram-Deh Ghar",
+          "story": "Hafte ki subah das saala Bilal aur uski choti behan Maham ne Dadi Jaan ke sehan mein aane wali chidiyon ke liye lakri ka ek chota sa ghar laal rang se sajaya! Chidiyon ko fauran andar aate dekhne ke shauq mein jaldi karte hue Bilal ne woh laal ghar bawarchi-khane ke darwaze ke paas neechi aur dhoop wali baad par latka diya! Teen poore din guzar gaye, magar ek bhi chidiya us chote gol darwaze ke qareeb na aayi! Khidki ke paas udaas baithe Bilal ko dekh kar aqalmand Dada Kareem muskuraye aur sehan ke oonche sayadar neem ke darakht ki taraf ishara kiya. Dada Jaan ne narmi se samjhaya, \"Bilal, nanhi chidiya ki tarah socho! Dopehar ki tez dhoop is laal dabbe ko tandoor ki tarah garam kar deti hai, kitchen ke darwaze ka shor paas hai aur galiyan ghoomne wali billiyan neechi baad par aasani se chadh jaati hain!\" Dada Jaan ki seedhi se dono ne woh ghar neem ki thandi hari shaakhon mein ooncha lagaya aur paas hi mitti ke pyale mein taza paani rakh diya, jahan jald hi chidiyon ne ghonsla bana liya.",
+          "moral": "Sachi hamdardi sirf apni pasand se nahi balke be-zaban janwaron ki asal hifazat aur zaroorat soch kar ki jaati hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cozy birdhouse neem tree story",
+          "caring for sparrows kids tale",
+          "wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "نیم کے درخت پر پرندوں کا گھر کہانی",
+          "پرندوں کی حفاظت",
+          "neem ke darakht par parindon ka ghar kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-278",
+      "category_code": "C-045",
+      "story_number_in_category": 8,
+      "topic": "How Ants Build Underground Cities",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-278-EN",
+          "dir": "ltr",
+          "title": "Zoya's Ant City Discovery",
+          "story": "While helping Aunt Nadia weed the rose garden on Friday afternoon, nine-year-old Zoya noticed a tiny brown mound of dry sand beside the patio bricks! Peering down curiously with her pocket magnifying glass, Zoya watched dozens of little black ants marching smoothly in a tidy single file, carrying tiny sand grains outside and bright crumbs inside! Smiling warmly, Uncle Tariq knelt beside Zoya and whispered softly, \"Look closely, Zoya! Beneath this little sand hill lies an amazing underground city!\" Leaning attentively, Zoya listened in wonder as Uncle Tariq explained how ants work like clever little builders: digging neat winding tunnels so fresh air flows safely downward, carving separate round storage rooms for sweet seeds, setting cool nursery chambers deep down for baby eggs, and shaping raised sand doorways to keep heavy rainwater from flooding inside! Suddenly, playful little brother Sami lifted a garden stick pretending to poke the tidy anthill! Gently guiding Sami's stick aside right away, protective Zoya smiled warmly and reminded him that tiny hardworking ants deserve peace inside their clever home just like people do! Together, both children placed two sweet biscuit crumbs politely beside the path and watched gratefully.",
+          "moral": "Respecting tiny creatures lets us admire how hard work and teamwork build amazing homes.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-278-UR",
+          "dir": "rtl",
+          "title": "چیونٹیاں زیرِ زمین شہر کیسے بناتی ہیں",
+          "story": "جمعہ کی دوپہر نادیہ خالہ کے ساتھ گلاب کے باغ کی صفائی کرتے ہوئے نو سالہ زویا نے صحن کی اینٹوں کے پاس خشک ریت کا ایک ننھا بھورا ٹیلہ دیکھا! جیب والے بڑے شیشے سے غور سے دیکھنے پر زویا کو درجنوں چھوٹی کالی چیونٹیاں ایک سیدھی قطار میں چلتی دکھائی دیں جو باہر ریت کے ذرے لا رہی تھیں اور اندر کھانے کے ٹکڑے لے جا رہی تھیں! طارق چچا مسکرا کر زویا کے پاس بیٹھے اور آہستہ سے بولے، \"زویا، اس چھوٹے ریت کے ڈھیر کے نیچے چیونٹیوں کا حیرت انگیز زیرِ زمین شہر آباد ہے!\" طارق چچا نے بتایا کہ چیونٹیاں ہوشیار معماروں کی طرح کام کرتی ہیں: تازہ ہوا کے لیے بل کھاتی سرنگیں کھودتی ہیں، بیج رکھنے کے الگ گول کمرے اور انڈوں کے لیے ٹھنڈے محفوظ حصے بناتی ہیں، اور بارش کا پانی اندر جانے سے روکنے کے لیے اونچے ریت کے دروازے بناتی ہیں! اتنے میں ننھا بھائی سمیع لکڑی لے کر بل چھیڑنے لگا! زویا نے پیار سے اسے روک کر سمجھایا کہ محنتی چیونٹیوں کا گھر بھی حفاظت کے قابل ہے، پھر دونوں نے راستے کے پاس بسکٹ کے دو ذرے رکھ دیے۔",
+          "moral": "ننھی مخلوق کے گھروں کا احترام کرنے سے ہمیں محنت اور مل جل کر کام کرنے کا شاندار سبق ملتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-278-RMU",
+          "dir": "ltr",
+          "title": "Chiyuntiyan Zer-e-Zameen Shehar Kaise Banati Hain",
+          "story": "Jummah ki dopehar Nadia Khala ke sath gulab ke bagh ki safai karte hue nau saala Zoya ne sehan ki eenton ke paas khushk rait ka ek nanha bhoora teela dekha! Jeb wale bade sheeshe se ghaur se dekhne par Zoya ko darjanon choti kaali chiyuntiyan ek seedhi qatar mein chalti dikhai dein jo bahar rait ke zarre la rahi thin aur andar khane ke tukde le ja rahi thin! Tariq Chacha muskura kar Zoya ke paas baithe aur aahista se bole, \"Zoya, is chote rait ke dher ke neeche chiyuntiyon ka hairat-angez zer-e-zameen shehar aabad hai!\" Tariq Chacha ne bataya ke chiyuntiyan hoshyar memaron ki tarah kaam karti hain: taza hawa ke liye bal khati surangein khodti hain, beej rakhne ke alag gol kamre aur andon ke liye thande mehfooz hisse banati hain, aur barish ka paani andar jaane se rokne ke liye oonche rait ke darwaze banati hain! Itne mein nanha bhai Sami lakri le kar bil chhedne laga! Zoya ne pyar se use rok kar samjhaya ke mehnati chiyuntiyon ka ghar bhi hifazat ke qabil hai, phir dono ne raste ke paas biscuit ke do zarre rakh diye.",
+          "moral": "Nanhi makhlooq ke gharon ka ehtram karne se humein mehnat aur mil jul kar kaam karne ka shandar sabaq milta hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "how ants build underground cities story",
+          "backyard insects kids tale",
+          "wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چیونٹیوں کا زیر زمین شہر کہانی",
+          "قدرت اور محنت کی مثال",
+          "chiyuntiyan zer e zameen shehar kaise banati hain kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-279",
+      "category_code": "C-046",
+      "story_number_in_category": 1,
+      "topic": "The Invisible Soap Germ Shield",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-279-EN",
+          "dir": "ltr",
+          "title": "Tariq's Twenty-Second Peppermint Shield",
+          "story": "Eight-year-old Tariq loved zooming indoors straight from muddy evening football matches to grab warm buttered roti slices right away! Whenever Aunt Fatima reminded him gently, \"Wash your hands properly with soap first, Tariq!\" impatient Tariq simply held two palms under cold tap water for three quick seconds, shook drops onto his shorts, and cheered, \"All clean!\" Looking closely at his palms, Tariq grinned proudly because zero dark mud remained visible! On Thursday evening, his science-loving older cousin Amina brought out a small shiny black pocket light and dusted two drops of harmless glowing chalk powder onto Tariq's clean-looking football hands! \"Now wash your quick three-second way using plain cold water!\" Amina smiled warmly. Stepping proudly back from the sink, Tariq froze wide-eyed under the special light—bright glowing dust still clung tightly between every knuckle, beneath fingernails, and around both thumbs! Laughing gently, Amina taught Tariq the Twenty-Second Soap Shield: scrubbing palms, backs of hands, between fingers, and nails thoroughly with bubbly soap while singing one happy verse! Rinsing under clear water afterward, Tariq cheered seeing zero glowing spots left, welcoming spotless, healthy, germ-free hands before dinner!",
+          "moral": "Scrubbing properly with soap for twenty seconds washes invisible germs completely away.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-279-UR",
+          "dir": "rtl",
+          "title": "صابن کا نادیدہ جراثیم سے بچانے والا غلاف",
+          "story": "آٹھ سالہ طارق شام کو مٹی بھرے فٹ بال میچ سے سیدھا اندر دوڑ کر گرم مکھن لگی روٹی کھانے کا شوقین تھا! جب بھی فاطمہ خالہ نرمی سے یاد دلاتیں، \"طارق، پہلے صابن سے اچھی طرح ہاتھ دھو لو!\" بے صبرا طارق صرف تین سیکنڈ کے لیے ٹھنڈے نل کے نیچے ہاتھ رکھتا، پانی جھٹکتا اور خوشی سے کہتا، \"بالکل صاف!\" اس کی ہتھیلی پر مٹی نظر نہیں آتی تھی۔ جمعرات کی شام سائنس کی شوقین بڑی کزن آمنہ ایک چھوٹی چمکدار ٹارچ لائی اور طارق کے ہاتھوں پر بے ضرر چمکنے والا چاک پاؤڈر چھڑک کر بولی، \"اب اپنے تین سیکنڈ والے طریقے سے صرف سادہ پانی سے دھو کر آؤ!\" سنک سے واپس آ کر خاص روشنی میں ہاتھ دیکھتے ہی طارق حیران رہ گیا — انگلیوں کے بیچ، ناخنوں کے نیچے اور انگوٹھوں کے گرد چمکتا پاؤڈر ابھی تک چپکا تھا! آمنہ نے ہنس کر بیس سیکنڈ والا صابن کا طریقہ سکھایا: بیس سیکنڈ تک صابن کی جھاگ سے ہتھیلیاں، پشت، انگلیوں کے بیچ اور ناخن اچھی طرح ملنا! دوبارہ دھونے پر سارے دھبے غائب ہو گئے اور طارق نے صاف ہاتھوں سے کھانا کھایا۔",
+          "moral": "بیس سیکنڈ تک صابن سے اچھی طرح ہاتھ دھونے سے نظر نہ آنے والے جراثیم بھی مکمل صاف ہو جاتے ہیں۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-279-RMU",
+          "dir": "ltr",
+          "title": "Saban Ka Nadeeda Jaraseem Se Bachane Wala Ghilaf",
+          "story": "Aath saala Tariq shaam ko mitti bhare football match se seedha andar daud kar garam makhan lagi roti khane ka shauqeen tha! Jab bhi Fatima Khala narmi se yaad dilatin, \"Tariq, pehle saban se achi tarah haath dho lo!\" Be-sabra Tariq sirf teen second ke liye thande nal ke neeche haath rakhta, paani jhatakta aur khushi se kehta, \"Bilkul saaf!\" Uski hatheli par mitti nazar nahi aati thi. Jumerat ki shaam science ki shauqeen badi cousin Amina ek choti chamakdar torch laayi aur Tariq ke haathon par be-zarar chamakne wala chalk powder chhidak kar boli, \"Ab apne teen second wale tareeqe se sirf sada paani se dho kar aao!\" Sink se wapas aa kar khaas roshni mein haath dekhte hi Tariq hairan reh gaya — ungliyon ke beech, nakhunon ke neeche aur angoothon ke gird chamakta powder abhi tak chipka tha! Amina ne hans kar bees second wala saban ka tareeqa sikhaya: bees second tak saban ki jhaag se hatheliyan, pusht, ungliyon ke beech aur nakhun achi tarah malna! Dobara dhone par saare dhabbe ghayab ho gaye aur Tariq ne saaf haathon se khana khaya.",
+          "moral": "Bees second tak saban se achi tarah haath dhone se nazar na aane wale jaraseem bhi mukammal saaf ho jaate hain.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "invisible soap germ shield story",
+          "handwashing 20 seconds kids tale",
+          "health hygiene app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صابن سے ہاتھ دھونا کہانی",
+          "جراثیم سے بچاؤ اور صفائی",
+          "saban ka nadeeda jaraseem se bachane wala ghilaf kahani",
+          "bachon ki health stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-280",
+      "category_code": "C-046",
+      "story_number_in_category": 2,
+      "topic": "Why the Brain Loves Eight Hours of Sleep",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-280-EN",
+          "dir": "ltr",
+          "title": "Hamza's Sleepy Memory Helpers",
+          "story": "Nine-year-old Hamza hated hearing his bedroom alarm clock chime at nine o'clock every school night! Whenever Mother tucked his warm cotton blanket gently around him, cheeky Hamza begged for extra comic chapters until eleven o'clock, yawning wildly while rubbing tired eyes! Next morning inside Grade Four, sleepy Hamza frowned hard staring at easy multiplication numbers that suddenly slipped cleanly out of his head! Worse yet, during afternoon relay races, his heavy legs tripped clumsily over a flat rope marker! Sitting gently beside Hamza after lunch, School Nurse Miss Nadia smiled kindly and drew a cheerful picture of a busy nighttime Cleaning Crew inside a human brain! \"Hamza, while you play and study all day, your hard-working brain gets cluttered with messy notes!\" Miss Nadia explained brightly. \"Only during eight peaceful hours of deep sleep do tiny brain helpers sweep away tired cobwebs, file today's lessons neatly into memory shelves, and recharge your running muscles!\" Testing an early bedtime that very night cleanly without screens or comics, rested Hamza woke up bouncing brightly like a spring—solving every math puzzle swiftly and racing fastest across the afternoon grass field!",
+          "moral": "Eight peaceful hours of sleep refresh your brain, boost memory, and energize your body.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-280-UR",
+          "dir": "rtl",
+          "title": "دماغ آٹھ گھنٹے کی نیند کو کیوں پسند کرتا ہے",
+          "story": "نو سالہ حمزہ کو اسکول کی ہر رات نو بجے سونے کا الارم سننا بالکل پسند نہیں تھا! جب بھی امی اس پر نرم سوتی کمبل ڈالتیں، شرارتی حمزہ آنکھیں ملتے ہوئے گیارہ بجے تک کہانیوں کے رسالے پڑھنے کی ضد کرتا! اگلی صبح چوتھی جماعت میں نیند سے بھرے حمزہ کو حساب کے آسان پہاڑے بھی یاد نہ رہے اور دوپہر کی دوڑ میں اس کے بھاری پاؤں رسی کے نشان سے الجھ کر گر پڑے! کھانے کے بعد اسکول کی نرس نادیہ نے حمزہ کے پاس بیٹھ کر مسکراتے ہوئے دماغ کے اندر رات کو صفائی کرنے والی ٹیم کی پیاری تصویر بنائی اور بولی، \"حمزہ، دن بھر پڑھائی اور کھیل سے دماغ میں بے شمار باتیں بکھر جاتی ہیں! آٹھ گھنٹے کی پرسکون نیند کے دوران ہی دماغ کے مددگار تھکن صاف کرتے ہیں، آج کا سبق یادداشت کی الماری میں سجاتے ہیں اور پٹھوں کو نئی طاقت دیتے ہیں!\" اس رات حمزہ اسکرین یا رسالوں کے بغیر وقت پر سو گیا، اور اگلی صبح تازہ دم و چست اٹھ کر اس نے حساب کا ہر سوال تیزی سے حل کیا اور دوپہر کو گھاس کے میدان میں سب سے تیز دوڑ لگائی!",
+          "moral": "رات کو آٹھ گھنٹے کی بھرپور نیند دماغ کو تیز کرتی ہے، یادداشت بڑھاتی ہے اور جسم کو طاقتور بناتی ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-280-RMU",
+          "dir": "ltr",
+          "title": "Dimagh Aath Ghante Ki Neend Ko Kyun Pasand Karta Hai",
+          "story": "Nau saala Hamza ko school ki har raat nau baje sone ka alarm sunna bilkul pasand nahi tha! Jab bhi Ammi us par narm sooti kambal daaltin, shararti Hamza aankhein malte hue gyarah baje tak kahaniyon ke risale parhne ki zid karta! Agli subah chauthi jamaat mein neend se bhare Hamza ko hisab ke aasan pahade bhi yaad na rahe aur dopehar ki daud mein uske bhaari paon rassi ke nishan se ulajh kar gir pade! Khane ke baad school ki Nurse Nadia ne Hamza ke paas baith kar muskurate hue dimagh ke andar raat ko safai karne wali team ki pyari tasweer banayi aur boli, \"Hamza, din bhar parhai aur khel se dimagh mein be-shumar baatein bikhar jaati hain! Aath ghante ki pur-sukoon neend ke dauran hi dimagh ke madadgar thakan saaf karte hain, aaj ka sabaq yaddasht ki almari mein sajate hain aur patthon ko nayi taqat dete hain!\" Us raat Hamza screen ya risalon ke baghair waqt par so gaya, aur agli subah taza-dam aur chust uth kar usne hisab ka har sawal tezi se hal kiya aur dopehar ko ghaas ke maidan mein sab se tez daud lagayi!",
+          "moral": "Raat ko aath ghante ki bharpoor neend dimagh ko tez karti hai, yaddasht badhati hai aur jism ko taqatwar banati hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "why brain loves eight hours sleep story",
+          "healthy bedtime kids tale",
+          "health hygiene app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "آٹھ گھنٹے کی نیند کہانی",
+          "دماغ اور صحت کا راز",
+          "dimagh aath ghante ki neend ko kyun pasand karta hai kahani",
+          "bachon ki health stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-281",
+      "category_code": "C-046",
+      "story_number_in_category": 3,
+      "topic": "The Thirsty Runner's Water Break",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-281-EN",
+          "dir": "ltr",
+          "title": "Sana's Cool Green Water Flask",
+          "story": "On a bright, sunny Friday morning at Oakwood School, ten-year-old Sana felt super excited for the big Three-Round Courtyard Relay Race! Lining up beside the white starting chalk line with her green cloth headband, Sana wanted to save time during warm-ups, so she skipped her morning water break and tucked her cool steel water flask deep inside her locker! When Coach Tariq blew the bright brass whistle, Sana dashed fast around Round One feeling light and cheerful! Midway through Round Two under warm morning sunlight, however, her dry mouth felt sticky like cotton, a dull throb tapped gently behind her forehead, and her speedy legs slowed down noticeably! Stepping gently beside the track fence during water break, sharp-eyed Coach Tariq noticed Sana breathing fast with dry pale lips instead of glowing smoothly! Handing Sana cool plain drinking water right away, Coach Tariq smiled kindly: \"Wait, Sana! Every fast runner needs cool water breaks just like a green garden plant needs morning watering—skipping water slows both your body and sharp thinking down!\" Drinking calm cool sips before the final round, Sana bounced right back energized, crossing the finish ribbon smiling strongly and feeling fresh all afternoon.",
+          "moral": "Drinking plenty of clean water keeps both running muscles and thinking brains fresh and strong.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-281-UR",
+          "dir": "rtl",
+          "title": "پیاسے دوڑنے والے کا پانی کا وقفہ",
+          "story": "اوک ووڈ اسکول میں جمعہ کی روشن صبح دس سالہ ثنا تین چکر والی دوڑ کے مقابلے کے لیے بہت پرجوش تھی! سبز ہیڈ بینڈ باندھے سفید لکیر پر کھڑی ثنا نے وقت بچانے کے لیے تیاری کے دوران پانی پینے کا وقفہ چھوڑ دیا اور اپنی اسٹیل کی ٹھنڈی بوتل الماری میں بند رکھ دی! کوچ طارق کی سیٹی بجتے ہی ثنا نے پہلا چکر بڑی تیزی سے پورا کیا! مگر دھوپ میں دوسرے چکر کے درمیان ہی اس کا منہ روئی کی طرح خشک ہو گیا، ماتھے میں ہلکا درد شروع ہوا اور اس کی تیز ٹانگیں سست پڑنے لگیں! وقفے میں دوڑ کی باڑ کے پاس کھڑے کوچ طارق نے ثنا کے خشک ہونٹ اور تیز سانس فوراً دیکھ لیے! ثنا کو ٹھنڈا سادہ پانی دیتے ہوئے کوچ طارق نے نرمی سے سمجھایا، \"ثنا، ہر تیز کھلاڑی کو باغ کے ہرے پودوں کی طرح پانی کی ضرورت ہوتی ہے! پانی چھوڑنے سے جسم اور سوچ دونوں سست ہو جاتے ہیں!\" آخری چکر سے پہلے آرام سے پانی پی کر ثنا میں نئی جان آ گئی اور وہ مسکراتی ہوئی آخری لکیر پار کر گئی۔",
+          "moral": "صاف پانی کی مناسب مقدار پینے سے جسم کے پٹھے اور دماغ دونوں تازہ دم اور مضبوط رہتے ہیں۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-281-RMU",
+          "dir": "ltr",
+          "title": "Pyase Daudne Wale Ka Paani Ka Waqfa",
+          "story": "Oakwood School mein Jummah ki roshan subah das saala Sana teen chakkar wali daud ke muqable ke liye bohot pur-josh thi! Sabz headband baandhe safed lakeer par khadi Sana ne waqt bachane ke liye tayari ke dauran paani peene ka waqfa chhod diya aur apni steel ki thandi botal almari mein band rakh di! Coach Tariq ki seeti bajte hi Sana ne pehla chakkar badi tezi se poora kiya! Magar dhoop mein doosre chakkar ke darmiyan hi uska munh rui ki tarah khushk ho gaya, maathe mein halka dard shuru hua aur uski tez taangein sust padne lagin! Waqfe mein daud ki baad ke paas khade Coach Tariq ne Sana ke khushk hont aur tez saans fauran dekh liye! Sana ko thanda sada paani dete hue Coach Tariq ne narmi se samjhaya, \"Sana, har tez khiladi ko bagh ke hare paudon ki tarah paani ki zaroorat hoti hai! Paani chhodne se jism aur soch dono sust ho jaate hain!\" Aakhri chakkar se pehle aaram se paani pi kar Sana mein nayi jaan aa gayi aur woh muskurati hui aakhri lakeer paar kar gayi.",
+          "moral": "Saaf paani ki munasib miqdar peene se jism ke patthe aur dimagh dono taza-dam aur mazboot rehte hain.",
+          "word_count": 183
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "thirsty runner water break story",
+          "hydration health kids tale",
+          "strong bodies app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دوڑنے والے کا پانی کا وقفہ کہانی",
+          "پانی کی اہمیت اور صحت",
+          "pyase daudne wale ka paani ka waqfa kahani",
+          "bachon ki health stories"
+        ]
+      }
+    }
+  ]
+}

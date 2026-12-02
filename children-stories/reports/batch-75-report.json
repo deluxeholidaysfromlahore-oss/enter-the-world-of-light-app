@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-75",
+  "generated_at": "2026-12-02T13:35:30.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Numbers, Shapes & Math Puzzles",
+      "category_code": "C-058",
+      "story_code": "CS-367",
+      "story_number": 3,
+      "topic": "Measuring the Treehouse Without a Tape",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Numbers, Shapes & Math Puzzles",
+      "category_code": "C-058",
+      "story_code": "CS-368",
+      "story_number": 4,
+      "topic": "The Odd-and-Even Garden Stepping Stones",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Numbers, Shapes & Math Puzzles",
+      "category_code": "C-058",
+      "story_code": "CS-369",
+      "story_number": 5,
+      "topic": "Sharing Twenty Dates Fairly Among Five",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Numbers, Shapes & Math Puzzles",
+      "category_code": "C-058",
+      "story_code": "CS-370",
+      "story_number": 6,
+      "topic": "The Symmetry Butterfly Wings",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Weather, Seasons & Sky Wonders",
+      "category_code": "C-059",
+      "story_code": "CS-371",
+      "story_number": 1,
+      "topic": "Why Monsoon Clouds Bring Cool Breeze",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "measuring treehouse handspans kids tale",
+      "فیتے کے بغیر درخت گھر کی پیمائش",
+      "odd and even garden stones kids story",
+      "طاق اور جفت اعداد والے باغ کے پتھر",
+      "sharing twenty dates equal division tale",
+      "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم",
+      "symmetry butterfly wings art math story",
+      "ہم آہنگ پروں والی تتلی",
+      "monsoon clouds cool breeze weather story",
+      "مون سون کے بادل ٹھنڈی ہوا کیوں لاتے ہیں"
+    ],
+    "long_tail_keywords": [
+      "measuring treehouse without tape story",
+      "فیتے کے بغیر درخت گھر کی پیمائش کہانی",
+      "feete ke baghair darakht ghar ki paimaish kahani",
+      "odd even stepping stones story",
+      "طاق اور جفت اعداد والے باغ کے پتھر کہانی",
+      "taaq aur juft adaad wale bagh ke pathar kahani",
+      "sharing twenty dates division story",
+      "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم کہانی",
+      "paanch doston mein bees khajooron ki barabar taqseem kahani",
+      "symmetry butterfly wings story",
+      "ہم آہنگ پروں والی تتلی کہانی",
+      "hum aahang paron wali titli kahani",
+      "monsoon clouds cool breeze story",
+      "مون سون کے بادل ٹھنڈی ہوا کہانی",
+      "monsoon ke badal thandi hawa kyun laate hain kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-367": {
+      "EN": 194,
+      "URDU": 191,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-368": {
+      "EN": 195,
+      "URDU": 198,
+      "ROMAN": 193,
+      "status": "Valid"
+    },
+    "CS-369": {
+      "EN": 189,
+      "URDU": 198,
+      "ROMAN": 191,
+      "status": "Valid"
+    },
+    "CS-370": {
+      "EN": 191,
+      "URDU": 205,
+      "ROMAN": 201,
+      "status": "Valid"
+    },
+    "CS-371": {
+      "EN": 186,
+      "URDU": 187,
+      "ROMAN": 185,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-367": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-368": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-369": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-370": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-371": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "371 / 401",
+    "last_completed_story_code": "CS-371",
+    "next_pending_batch": "batch-76",
+    "remaining_stories": 30
+  }
+}

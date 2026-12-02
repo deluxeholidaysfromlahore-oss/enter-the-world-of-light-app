@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T10:49:22.479Z",
-  "totalScanned": 236,
-  "totalSafeTicked": 236,
+  "updatedAt": "2026-12-02T13:35:33.698Z",
+  "totalScanned": 376,
+  "totalSafeTicked": 376,
   "scans": {
     "CS-001": {
       "story_code": "CS-001",
@@ -5660,6 +5660,3366 @@
           "en": 191,
           "ur": 196,
           "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-237": {
+      "story_code": "CS-237",
+      "topic": "Baking Bread Without Measuring Cups",
+      "category_code": "C-040",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:51:33.793Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 207,
+          "rmu": 206
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-238": {
+      "story_code": "CS-238",
+      "topic": "The Rainbow Fruit Chaat Contest",
+      "category_code": "C-040",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:51:33.858Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 196,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-239": {
+      "story_code": "CS-239",
+      "topic": "The Burnt Paratha Rescue Plan",
+      "category_code": "C-040",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:51:33.948Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 193,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-240": {
+      "story_code": "CS-240",
+      "topic": "The Vegetables' Kitchen Teamwork",
+      "category_code": "C-040",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:51:34.078Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 194,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-241": {
+      "story_code": "CS-241",
+      "topic": "The Golden Cracks on the Clay Vase",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:51:34.191Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 204,
+          "rmu": 203
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-242": {
+      "story_code": "CS-242",
+      "topic": "The Girl Who Painted with Leaves and Mud",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:53:54.528Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 208,
+          "rmu": 206
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-243": {
+      "story_code": "CS-243",
+      "topic": "The Shy Flute Player's First Tune",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:53:54.609Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 196,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-244": {
+      "story_code": "CS-244",
+      "topic": "The Neighborhood Wall Mural Project",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:53:54.711Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 193,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-245": {
+      "story_code": "CS-245",
+      "topic": "Turning Kitchen Pots into Happy Beats",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:53:54.801Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 188,
+          "rmu": 184
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-246": {
+      "story_code": "CS-246",
+      "topic": "The Paper Origami Garden",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:53:54.877Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 194,
+          "rmu": 194
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-247": {
+      "story_code": "CS-247",
+      "topic": "Learning Neat Calligraphy with Grandma",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:58:23.321Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 208,
+          "rmu": 205
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-248": {
+      "story_code": "CS-248",
+      "topic": "The Cardboard Puppet Theater",
+      "category_code": "C-041",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:58:23.440Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 197,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-249": {
+      "story_code": "CS-249",
+      "topic": "The Sandwich Step-by-Step Bug",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:58:23.554Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 193,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-250": {
+      "story_code": "CS-250",
+      "topic": "Debugging the Garden Sprinkler",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:58:23.683Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 197,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-251": {
+      "story_code": "CS-251",
+      "topic": "The Secret Bracelet of Binary Beads",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T10:58:23.779Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 197,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-252": {
+      "story_code": "CS-252",
+      "topic": "Teaching the Classroom Helper Program",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T11:58:10.154Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 198,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-253": {
+      "story_code": "CS-253",
+      "topic": "The Pattern Puzzle Relay Race",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T11:58:10.299Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 189,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-254": {
+      "story_code": "CS-254",
+      "topic": "Quick Thinking During the Power Outage",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T11:58:10.398Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 196,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-255": {
+      "story_code": "CS-255",
+      "topic": "The Clever Answer That Saved the Picnic",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T11:58:10.490Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 198,
+          "ur": 194,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-256": {
+      "story_code": "CS-256",
+      "topic": "Opening the Locked Gate in Three Tries",
+      "category_code": "C-042",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T11:58:10.558Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 196,
+          "ur": 206,
+          "rmu": 202
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-257": {
+      "story_code": "CS-257",
+      "topic": "The First Night Under a Canvas Tent",
+      "category_code": "C-043",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:02:17.609Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 197,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-258": {
+      "story_code": "CS-258",
+      "topic": "Harvesting Honey on Uncle's Farm",
+      "category_code": "C-043",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:02:17.793Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 206,
+          "rmu": 204
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-259": {
+      "story_code": "CS-259",
+      "topic": "The Lost Rooster of Green Barn Farm",
+      "category_code": "C-043",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:02:17.994Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 198,
+          "ur": 196,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-260": {
+      "story_code": "CS-260",
+      "topic": "Compass and Trail Markers in the Hills",
+      "category_code": "C-043",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:02:18.199Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 193,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-261": {
+      "story_code": "CS-261",
+      "topic": "Planting Corn Rows With Grandpa",
+      "category_code": "C-043",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:02:18.330Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 189,
+          "rmu": 188
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-262": {
+      "story_code": "CS-262",
+      "topic": "Morning Breeze by the Tube-Well",
+      "category_code": "C-043",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:10:59.058Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 216,
+          "rmu": 209
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-263": {
+      "story_code": "CS-263",
+      "topic": "The Chalk Line Down the Bedroom",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:10:59.160Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 207,
+          "rmu": 204
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-264": {
+      "story_code": "CS-264",
+      "topic": "Big Sister's Rainy Day Rescue",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:10:59.252Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 205,
+          "rmu": 200
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-265": {
+      "story_code": "CS-265",
+      "topic": "The Day the Twins Switched Notebooks",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:10:59.336Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 198,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-266": {
+      "story_code": "CS-266",
+      "topic": "My Little Brother's Brilliant Idea",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:10:59.442Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 201,
+          "ur": 206,
+          "rmu": 205
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-267": {
+      "story_code": "CS-267",
+      "topic": "The Shared Red Bicycle Promise",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:20:14.022Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 205,
+          "rmu": 203
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-268": {
+      "story_code": "CS-268",
+      "topic": "Welcoming Baby Sister Home",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:20:14.119Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 199,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-269": {
+      "story_code": "CS-269",
+      "topic": "Teamwork to Fix Mom's Broken Teacup",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:20:14.209Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 194,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-270": {
+      "story_code": "CS-270",
+      "topic": "Secret Midnight Torch Reading Together",
+      "category_code": "C-044",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:20:14.299Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 203,
+          "rmu": 202
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-271": {
+      "story_code": "CS-271",
+      "topic": "The Honeybee Who Lost Her Scent Trail",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-11-30T12:20:14.390Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 196,
+          "ur": 202,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-272": {
+      "story_code": "CS-272",
+      "topic": "The Spider's Rainproof Silver Web",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T09:40:18.682Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 209,
+          "rmu": 207
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-273": {
+      "story_code": "CS-273",
+      "topic": "The Migrating Stork's Long Journey",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T09:40:18.899Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 206,
+          "rmu": 201
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-274": {
+      "story_code": "CS-274",
+      "topic": "The Firefly Who Lit the Garden Path",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T09:40:19.160Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 196,
+          "rmu": 194
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-275": {
+      "story_code": "CS-275",
+      "topic": "The Ladybug's Polka-Dot Teamwork",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T09:40:19.349Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 193,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-276": {
+      "story_code": "CS-276",
+      "topic": "The Caterpillar's Patient Cocoon",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T09:40:19.544Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 189,
+          "rmu": 188
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-277": {
+      "story_code": "CS-277",
+      "topic": "Building a Cozy Birdhouse on the Neem Tree",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:11:25.363Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 184,
+          "ur": 190,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-278": {
+      "story_code": "CS-278",
+      "topic": "How Ants Build Underground Cities",
+      "category_code": "C-045",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:11:25.466Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 193,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-279": {
+      "story_code": "CS-279",
+      "topic": "The Invisible Soap Germ Shield",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:11:25.557Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 186,
+          "ur": 189,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-280": {
+      "story_code": "CS-280",
+      "topic": "Why the Brain Loves Eight Hours of Sleep",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:11:25.731Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 196,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-281": {
+      "story_code": "CS-281",
+      "topic": "The Thirsty Runner's Water Break",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:11:25.942Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 187,
+          "rmu": 183
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-282": {
+      "story_code": "CS-282",
+      "topic": "The Night the Cavity Monsters Left",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:36:04.199Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 199,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-283": {
+      "story_code": "CS-283",
+      "topic": "Morning Stretch in the Sunny Courtyard",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:36:04.312Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 191,
+          "rmu": 188
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-284": {
+      "story_code": "CS-284",
+      "topic": "Cover Your Sneeze, Protect Your Friends",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:36:04.411Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 191,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-285": {
+      "story_code": "CS-285",
+      "topic": "Resting Young Eyes from Bright Screens",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:36:04.529Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 188,
+          "rmu": 184
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-286": {
+      "story_code": "CS-286",
+      "topic": "Clean Nails and Tidy Hands Club",
+      "category_code": "C-046",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:36:04.683Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 193,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-287": {
+      "story_code": "CS-287",
+      "topic": "The Young Camel Guide on the Silk Road",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:40:42.345Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 197,
+          "ur": 188,
+          "rmu": 186
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-288": {
+      "story_code": "CS-288",
+      "topic": "The Merchant Who Traded Stories for Silk",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:40:42.439Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 202,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-289": {
+      "story_code": "CS-289",
+      "topic": "The Blue Tile Maker of Samarkand",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:40:42.533Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 189,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-290": {
+      "story_code": "CS-290",
+      "topic": "Paper-Making Secrets of the Old Town",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:40:42.650Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 197,
+          "ur": 194,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-291": {
+      "story_code": "CS-291",
+      "topic": "Salt and Spice Bags Across the Mountain Pass",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:40:42.832Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 197,
+          "ur": 187,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-292": {
+      "story_code": "CS-292",
+      "topic": "The Caravan Lanterns in the Cold Night",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:54:26.248Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 199,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-293": {
+      "story_code": "CS-293",
+      "topic": "Honest Weights in the Old Market",
+      "category_code": "C-047",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:54:26.439Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 198,
+          "rmu": 194
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-294": {
+      "story_code": "CS-294",
+      "topic": "Backwards-Day at Maple School",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:54:26.627Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 185,
+          "rmu": 182
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-295": {
+      "story_code": "CS-295",
+      "topic": "The Runaway Wind Umbrella",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:54:26.825Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 205,
+          "rmu": 205
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-296": {
+      "story_code": "CS-296",
+      "topic": "The Great Pajama Day Mix-Up",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T10:54:27.036Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 188,
+          "rmu": 188
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-297": {
+      "story_code": "CS-297",
+      "topic": "The Talking Echo in the Empty Hall",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:21:54.746Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 206,
+          "rmu": 204
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-298": {
+      "story_code": "CS-298",
+      "topic": "Ten Mismatched Socks in One Basket",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:21:54.878Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 191,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-299": {
+      "story_code": "CS-299",
+      "topic": "The Day the Alarm Clock Rang at Noon",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:21:54.982Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 191,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-300": {
+      "story_code": "CS-300",
+      "topic": "The Salt-Instead-of-Sugar Lemonade",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:21:55.075Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 192,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-301": {
+      "story_code": "CS-301",
+      "topic": "Grandpa's Hat on the Neighbor's Goat",
+      "category_code": "C-048",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:21:55.178Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 190,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-302": {
+      "story_code": "CS-302",
+      "topic": "The Grateful Little Pigeon on the Rooftop",
+      "category_code": "C-049",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:52:05.649Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 197,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-303": {
+      "story_code": "CS-303",
+      "topic": "Counting Blessings on a Rainy Day",
+      "category_code": "C-049",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:52:05.782Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 190,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-304": {
+      "story_code": "CS-304",
+      "topic": "Waiting Patiently for the Sweet Dates",
+      "category_code": "C-049",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:52:05.882Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 189,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-305": {
+      "story_code": "CS-305",
+      "topic": "Happy with What We Have",
+      "category_code": "C-049",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:52:06.031Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 188,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-306": {
+      "story_code": "CS-306",
+      "topic": "Saying Alhamdulillah for Small Joys",
+      "category_code": "C-049",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T11:52:06.161Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 191,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-307": {
+      "story_code": "CS-307",
+      "topic": "The Green Apple That Needed Time",
+      "category_code": "C-049",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:20:07.344Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 198,
+          "rmu": 194
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-308": {
+      "story_code": "CS-308",
+      "topic": "Sharing Fresh Soup Next Door",
+      "category_code": "C-050",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:20:07.457Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 188,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-309": {
+      "story_code": "CS-309",
+      "topic": "Teaching Grandpa How to Video Call",
+      "category_code": "C-050",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:20:07.556Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 192,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-310": {
+      "story_code": "CS-310",
+      "topic": "Cleaning the Mohalla Park Together",
+      "category_code": "C-050",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:20:07.663Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 189,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-311": {
+      "story_code": "CS-311",
+      "topic": "Water Bowls on Hot Summer Roofs",
+      "category_code": "C-050",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:20:07.774Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 190,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-312": {
+      "story_code": "CS-312",
+      "topic": "Keeping Voices Soft Near Resting Elders",
+      "category_code": "C-050",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:25:24.245Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 207,
+          "rmu": 203
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-313": {
+      "story_code": "CS-313",
+      "topic": "Welcoming the New Family on Our Street",
+      "category_code": "C-050",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:25:24.357Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 198,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-314": {
+      "story_code": "CS-314",
+      "topic": "The Boy Who Always Said \"Five Minutes More\"",
+      "category_code": "C-051",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:25:24.491Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 202,
+          "rmu": 200
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-315": {
+      "story_code": "CS-315",
+      "topic": "One Task at a Time Wins the Day",
+      "category_code": "C-051",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:25:24.611Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 191,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-316": {
+      "story_code": "CS-316",
+      "topic": "The Morning Checklist Race",
+      "category_code": "C-051",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:25:24.751Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 209,
+          "rmu": 205
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-317": {
+      "story_code": "CS-317",
+      "topic": "Finishing Homework Before Sunset Play",
+      "category_code": "C-051",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:20.718Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 196,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-318": {
+      "story_code": "CS-318",
+      "topic": "Saving Ten Minutes Every Morning",
+      "category_code": "C-051",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:20.933Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 188,
+          "rmu": 186
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-319": {
+      "story_code": "CS-319",
+      "topic": "Tiny Steps Toward a Big Goal",
+      "category_code": "C-051",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:21.150Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 190,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-320": {
+      "story_code": "CS-320",
+      "topic": "Waking Up for Sehri with Grandpa",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:21.336Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 191,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-321": {
+      "story_code": "CS-321",
+      "topic": "The Neighborhood Iftar Tray",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:21.579Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 187,
+          "rmu": 186
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-322": {
+      "story_code": "CS-322",
+      "topic": "Helping Mom Arrange Dates Before Maghrib",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:21.778Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 201,
+          "rmu": 197
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-323": {
+      "story_code": "CS-323",
+      "topic": "Quiet Steps at the Evening Mosque",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:21.972Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 189,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-324": {
+      "story_code": "CS-324",
+      "topic": "Cold Water Bottles Before Sunset",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:22.242Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 196,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-325": {
+      "story_code": "CS-325",
+      "topic": "Filling the Ramzan Kindness Box",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:22.489Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 186,
+          "rmu": 184
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-326": {
+      "story_code": "CS-326",
+      "topic": "Wishing Well for Everyone at Iftar",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:42:22.742Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 200,
+          "rmu": 197
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-327": {
+      "story_code": "CS-327",
+      "topic": "Keeping a Calm Tongue While Fasting",
+      "category_code": "C-052",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:48:59.432Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 196,
+          "ur": 210,
+          "rmu": 206
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-328": {
+      "story_code": "CS-328",
+      "topic": "The Chand Raat Bangles and Mehndi",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:48:59.531Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 195,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-329": {
+      "story_code": "CS-329",
+      "topic": "Walking Together to Eidgah",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:48:59.656Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 200,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-330": {
+      "story_code": "CS-330",
+      "topic": "Grandma's Sweet Sheer Khurma Bowl",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:48:59.761Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 200,
+          "ur": 200,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-331": {
+      "story_code": "CS-331",
+      "topic": "Two New Kurtas for Eid Morning",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:48:59.862Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 200,
+          "ur": 196,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-332": {
+      "story_code": "CS-332",
+      "topic": "Salams and Hugs Across Town",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:48:59.960Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 202,
+          "ur": 200,
+          "rmu": 197
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-333": {
+      "story_code": "CS-333",
+      "topic": "The Special Gift Bought with Eidi",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:49:00.059Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 196,
+          "ur": 192,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-334": {
+      "story_code": "CS-334",
+      "topic": "Inviting Little Tariq to Eid Lunch",
+      "category_code": "C-053",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:49:00.178Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 197,
+          "ur": 189,
+          "rmu": 188
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-335": {
+      "story_code": "CS-335",
+      "topic": "Taking Care of Whitey the Eid Goat",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:49:00.281Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 197,
+          "ur": 203,
+          "rmu": 195
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-336": {
+      "story_code": "CS-336",
+      "topic": "Saying Goodbye Gently to Our Eid Goat",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T12:49:00.395Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 189,
+          "rmu": 184
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-337": {
+      "story_code": "CS-337",
+      "topic": "The Three Equal Baskets of Bakra Eid",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.187Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 191,
+          "rmu": 186
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-338": {
+      "story_code": "CS-338",
+      "topic": "Delivering Warm Meat Parcels Before Noon",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.312Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 185,
+          "ur": 188,
+          "rmu": 181
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-339": {
+      "story_code": "CS-339",
+      "topic": "Clean Streets After Bakra Eid",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.425Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 201,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-340": {
+      "story_code": "CS-340",
+      "topic": "Inviting Grandma for Bakra Eid Lunch",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.525Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 185,
+          "ur": 187,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-341": {
+      "story_code": "CS-341",
+      "topic": "Making Lemon Drink for the Helpers",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.628Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 185,
+          "ur": 195,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-342": {
+      "story_code": "CS-342",
+      "topic": "Sharing Sweet Dates with Neighbors on Bakra Eid",
+      "category_code": "C-054",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.725Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 185,
+          "ur": 195,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-343": {
+      "story_code": "CS-343",
+      "topic": "Friday Morning Shower, Attar and Clean Clothes",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.824Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 183,
+          "ur": 192,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-344": {
+      "story_code": "CS-344",
+      "topic": "Putting the Charity Coin in the Friday Box",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:46.961Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 183,
+          "ur": 214,
+          "rmu": 207
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-345": {
+      "story_code": "CS-345",
+      "topic": "Holding Grandpa's Hand on the Walk to Jummah",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:47.097Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 182,
+          "rmu": 206
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-346": {
+      "story_code": "CS-346",
+      "topic": "Family Jummah Lunch After Prayer",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:11:47.208Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 194,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-347": {
+      "story_code": "CS-347",
+      "topic": "Spreading Peace with Assalam-o-Alaikum",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:34.576Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 204,
+          "ur": 205,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-348": {
+      "story_code": "CS-348",
+      "topic": "Listening Quietly During the Friday Gathering",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:34.670Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 195,
+          "rmu": 189
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-349": {
+      "story_code": "CS-349",
+      "topic": "Lining Up Shoes Neatly at the Masjid",
+      "category_code": "C-055",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:34.770Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 190,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-350": {
+      "story_code": "CS-350",
+      "topic": "Returning a Lost Wallet at the Bazaar",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:34.863Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 193,
+          "ur": 198,
+          "rmu": 194
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-351": {
+      "story_code": "CS-351",
+      "topic": "Speaking Softly to Parents and Elders",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:34.961Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 201,
+          "rmu": 200
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-352": {
+      "story_code": "CS-352",
+      "topic": "Removing a Thorny Branch from the Path",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:35.057Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 197,
+          "ur": 199,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-353": {
+      "story_code": "CS-353",
+      "topic": "Carrying Heavy Water Pitchers for an Elder",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:35.160Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 199,
+          "ur": 201,
+          "rmu": 197
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-354": {
+      "story_code": "CS-354",
+      "topic": "Keeping a Friend's Secret Safely",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:35.258Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 204,
+          "rmu": 199
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-355": {
+      "story_code": "CS-355",
+      "topic": "Answering Harsh Words with Kindness",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:35.355Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 199,
+          "ur": 194,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-356": {
+      "story_code": "CS-356",
+      "topic": "Planting a Shade Tree on Our Street",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:19:35.451Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 196,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-357": {
+      "story_code": "CS-357",
+      "topic": "Gentle Words That Heal Hearts",
+      "category_code": "C-056",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:57.597Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 212,
+          "rmu": 206
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-358": {
+      "story_code": "CS-358",
+      "topic": "The Salt Lamp of Khewra Mines",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:57.707Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 192,
+          "ur": 194,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-359": {
+      "story_code": "CS-359",
+      "topic": "Snow Leopards and Peaks of Hunza",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:57.807Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 191,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-360": {
+      "story_code": "CS-360",
+      "topic": "Boat Ride Down the Indus River",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:57.906Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 200,
+          "rmu": 196
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-361": {
+      "story_code": "CS-361",
+      "topic": "Colorful Trucks of the Karakoram Road",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:58.017Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 197,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-362": {
+      "story_code": "CS-362",
+      "topic": "Juniper Forests of Ziarat Valley",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:58.129Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 190,
+          "ur": 191,
+          "rmu": 186
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-363": {
+      "story_code": "CS-363",
+      "topic": "Mangrove Trees by the Karachi Sea",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:58.239Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 185,
+          "ur": 192,
+          "rmu": 187
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-364": {
+      "story_code": "CS-364",
+      "topic": "The Cool Springs of Swat Valley",
+      "category_code": "C-057",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:58.358Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 187,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-365": {
+      "story_code": "CS-365",
+      "topic": "The Missing Slice of Triangle Pie",
+      "category_code": "C-058",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:58.478Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 194,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-366": {
+      "story_code": "CS-366",
+      "topic": "Counting Stars in Tens and Twos",
+      "category_code": "C-058",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:25:58.592Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 185,
+          "ur": 193,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-367": {
+      "story_code": "CS-367",
+      "topic": "Measuring the Treehouse Without a Tape",
+      "category_code": "C-058",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:32.707Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 194,
+          "ur": 191,
+          "rmu": 190
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-368": {
+      "story_code": "CS-368",
+      "topic": "The Odd-and-Even Garden Stepping Stones",
+      "category_code": "C-058",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:32.806Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 195,
+          "ur": 198,
+          "rmu": 193
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-369": {
+      "story_code": "CS-369",
+      "topic": "Sharing Twenty Dates Fairly Among Five",
+      "category_code": "C-058",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:32.908Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 189,
+          "ur": 198,
+          "rmu": 191
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-370": {
+      "story_code": "CS-370",
+      "topic": "The Symmetry Butterfly Wings",
+      "category_code": "C-058",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.020Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 191,
+          "ur": 205,
+          "rmu": 201
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-371": {
+      "story_code": "CS-371",
+      "topic": "Why Monsoon Clouds Bring Cool Breeze",
+      "category_code": "C-059",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.151Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 186,
+          "ur": 187,
+          "rmu": 185
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-372": {
+      "story_code": "CS-372",
+      "topic": "The Dancing Morning Dew on Rose Petals",
+      "category_code": "C-059",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.260Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 183,
+          "ur": 193,
+          "rmu": 192
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-373": {
+      "story_code": "CS-373",
+      "topic": "When Fog Hid the Morning School Bus",
+      "category_code": "C-059",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.379Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 188,
+          "ur": 187,
+          "rmu": 184
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-374": {
+      "story_code": "CS-374",
+      "topic": "Catching Shadows at Noon and Sunset",
+      "category_code": "C-059",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.488Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 186,
+          "ur": 204,
+          "rmu": 201
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-375": {
+      "story_code": "CS-375",
+      "topic": "The Little Windmill That Measured Breeze",
+      "category_code": "C-059",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.593Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 187,
+          "ur": 186,
+          "rmu": 186
+        },
+        "wordCountValid": true,
+        "allLanguagesPopulated": true,
+        "externalSimilarityStatus": "External Similarity Check Pending"
+      },
+      "notes": "Zero trademark/franchise terms detected · Zero internal copy overlap · All 3 languages populated & within 180-220 word target"
+    },
+    "CS-376": {
+      "story_code": "CS-376",
+      "topic": "Why Winter Nights Feel Extra Long",
+      "category_code": "C-059",
+      "status": "safe",
+      "safeTickSaved": true,
+      "scannedAt": "2026-12-02T13:35:33.698Z",
+      "scannedBy": "deluxeholidaysfromlahore@gmail.com",
+      "checks": {
+        "franchiseAndTrademarkClean": true,
+        "franchiseHits": [],
+        "internalDuplicateFree": true,
+        "overlapMatches": [],
+        "wordCounts": {
+          "en": 183,
+          "ur": 196,
+          "rmu": 193
         },
         "wordCountValid": true,
         "allLanguagesPopulated": true,

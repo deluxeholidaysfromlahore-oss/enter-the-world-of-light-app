@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-65",
+  "generated_at": "2026-12-02T12:42:23.045Z",
+  "story_metadata_summary": [
+    {
+      "part": "Time Management, Focus & Goals",
+      "category_code": "C-051",
+      "story_code": "CS-317",
+      "story_number": 4,
+      "topic": "Finishing Homework Before Sunset Play",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Time Management, Focus & Goals",
+      "category_code": "C-051",
+      "story_code": "CS-318",
+      "story_number": 5,
+      "topic": "Saving Ten Minutes Every Morning",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Time Management, Focus & Goals",
+      "category_code": "C-051",
+      "story_code": "CS-319",
+      "story_number": 6,
+      "topic": "Tiny Steps Toward a Big Goal",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-320",
+      "story_number": 1,
+      "topic": "Waking Up for Sehri with Grandpa",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-321",
+      "story_number": 2,
+      "topic": "The Neighborhood Iftar Tray",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "golden hour study rule kids tale",
+      "وقت کی پابندی اور توجہ",
+      "bedtime backpack prep kids tale",
+      "رات کی تیاری اور سلیقہ",
+      "breaking projects into steps kids tale",
+      "ہدف اور مستقل مزاجی",
+      "ramzan family pre dawn table kids tale",
+      "رمضان کی خاندانی محبت",
+      "sharing food ramzan kids tale",
+      "پڑوسیوں میں افطار بانٹنا"
+    ],
+    "long_tail_keywords": [
+      "finishing homework before sunset play story",
+      "شام کے کھیل سے پہلے ہوم ورک کہانی",
+      "shaam ke khel se pehle homework kahani",
+      "saving ten minutes every morning story",
+      "ہر صبح دس منٹ بچانا کہانی",
+      "har subah das minute ki bachat kahani",
+      "tiny steps toward big goal story",
+      "بڑے مقصد کی طرف چھوٹے قدم کہانی",
+      "bade maqsad ki taraf nanhe qadam kahani",
+      "waking up for sehri grandpa story",
+      "دادا جان کے ساتھ سحری کہانی",
+      "dada jaan ke sath sehri ka waqt kahani",
+      "neighborhood iftar tray story",
+      "محلے کی افطار ٹرے کہانی",
+      "mohalle ki chamakti iftar tray kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-317": {
+      "EN": 190,
+      "URDU": 196,
+      "ROMAN": 192,
+      "status": "Valid"
+    },
+    "CS-318": {
+      "EN": 191,
+      "URDU": 188,
+      "ROMAN": 186,
+      "status": "Valid"
+    },
+    "CS-319": {
+      "EN": 193,
+      "URDU": 190,
+      "ROMAN": 189,
+      "status": "Valid"
+    },
+    "CS-320": {
+      "EN": 187,
+      "URDU": 191,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-321": {
+      "EN": 189,
+      "URDU": 187,
+      "ROMAN": 186,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-317": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-318": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-319": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-320": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-321": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "321 / 401",
+    "last_completed_story_code": "CS-321",
+    "next_pending_batch": "batch-66",
+    "remaining_stories": 80
+  }
+}

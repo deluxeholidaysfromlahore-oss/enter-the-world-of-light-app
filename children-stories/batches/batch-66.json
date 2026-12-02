@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-66",
+  "category_code": "C-052",
+  "story_codes": [
+    "CS-322",
+    "CS-323",
+    "CS-324",
+    "CS-325",
+    "CS-326"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-322",
+      "category_code": "C-052",
+      "story_number_in_category": 3,
+      "topic": "Helping Mom Arrange Dates Before Maghrib",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-322-EN",
+          "dir": "ltr",
+          "title": "Areesha's Flower Ring of Dates",
+          "story": "Ten minutes before evening sunset in Ramzan, seven-year-old Areesha hurried proudly into the bright tiled kitchen wearing her sunny yellow apron to help Ammi prepare the family Iftar mat! While Ammi poured fragrant pink rose milk carefully into tall chilled glass tumblers and arranged crisp fresh mint leaves beside savory chickpea bowls, careful Areesha handled the sweetest evening job: washing plump shiny brown dates gently inside a clean wire strainer and patting every single one completely dry using soft white linen cloth! Using a round porcelain dish, Areesha carefully placed soft dark dates in neat petals like a cheerful blooming flower surrounding a tiny silver saucer filled with crunchy peeled almonds! Just as older nine-year-old brother Talha peeked cheerfully over the kitchen counter reaching one hungry finger toward a glossy corner date, smiling Areesha gently held up her decorated paper sunset clock! Laughing warmly together, both siblings carried their colorful platter neatly onto the woven mat and waited patiently beside Father and Grandma until the peaceful Maghrib evening call floated softly across quiet neighborhood rooftops. Sharing those sweet carefully arranged dates together right on time made their joyful family evening taste infinitely sweeter and calmer!",
+          "moral": "Helping patiently before Iftar makes family meals peaceful, loving, and extra sweet.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-322-UR",
+          "dir": "rtl",
+          "title": "مغرب سے پہلے کھجوریں سجانا",
+          "story": "رمضان میں غروب آفتاب سے دس منٹ پہلے سات سالہ عریشہ اپنا پیلا ایپرن پہن کر فخر سے روشن کچن میں امی کے ساتھ دسترخوان سجانے میں مدد کرنے آئی! جب امی لمبے ٹھنڈے شیشے کے گلاسوں میں خوشبودار گلابی شربت ڈال رہی تھیں اور چنوں کے پیالوں کے پاس تازہ پودینہ رکھ رہی تھیں، تو عریشہ نے سب سے میٹھا کام سنبھالا: جالی والی چھلنی میں نرم بھوری کھجوریں احتیاط سے دھو کر صاف سفید کپڑے سے خشک کرنا! گول چینی کی پلیٹ میں عریشہ نے کھجوروں کو کھلتے ہوئے پیارے پھول کی پتیوں کی طرح سجایا جس کے بیچ چمکتی چاندی جیسی پیالی میں چھیلے ہوئے بادام رکھے تھے! جب نو سالہ بڑا بھائی طلحہ کاؤنٹر سے جھانک کر ایک چمکدار کھجور اٹھانے لگا، مسکراتی عریشہ نے کاغذ کی غروب والی گھڑی دکھا کر پیار سے صبر کی یاد دلائی! دونوں بہن بھائی ہنستے ہوئے رنگین پلیٹ لے کر دسترخوان پر ابو اور دادی جان کے پاس بیٹھ گئے اور محلے کی خاموش چھتوں پر مغرب کی پُرسکون آواز گونجنے تک صبر سے انتظار کرتے رہے۔ وقت پر مل کر پیار سے سجائی گئی میٹھی کھجوریں بانٹنے سے ان کی خاندانی شام بے حد خوشگوار اور پرسکون لگنے لگی!",
+          "moral": "افطار سے پہلے پیار اور صبر سے مدد کرنے سے خاندانی دسترخوان پرسکون اور مزید میٹھا بن جاتا ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-322-RMU",
+          "dir": "ltr",
+          "title": "Maghrib Se Pehle Khajoorein Sajana",
+          "story": "Ramzan mein ghuroob-e-aftab se das minute pehle saat saala Areesha apna peela apron pehan kar fakhar se roshan kitchen mein Ammi ke sath dastarkhwan sajane mein madad karne aayi! Jab Ammi lambe thande sheeshe ke glasson mein khushbudaar gulabi sharbat daal rahi thin aur chanon ke pyalon ke paas taza podeena rakh rahi thin, toh Areesha ne sab se meetha kaam sambhala: jaali wali chhalni mein narm bhoori khajoorein ehtiyat se dho kar saaf safed kapre se khushk karna! Gol cheeni ki plate mein Areesha ne khajooron ko khilte hue pyare phool ki pattiyon ki tarah sajaya jiske beech chamakti chandi jaisi pyali mein chheele hue badam rakhe the! Jab nau saala bada bhai Talha counter se jhaank kar ek chamakdar khajoor uthane laga, muskurati Areesha ne kaghaz ki ghuroob wali ghadi dikha kar pyar se sabar ki yaad dilayi! Dono behan bhai hanste hue rangeen plate le kar dastarkhwan par Abbu aur Dadi Jaan ke paas baith gaye aur mohalle ki khamosh chhaton par Maghrib ki pur-sukoon aawaz goonjne tak sabar se intezar karte rahe. Waqt par mil kar pyar se sajayi gayi meethi khajoorein baantne se unki khandani shaam be-had khushgawar aur pur-sukoon lagne lagi!",
+          "moral": "Iftar se pehle pyar aur sabar se madad karne se khandani dastarkhwan pur-sukoon aur mazeed meetha ban jata hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "helping mom arrange dates maghrib story",
+          "ramzan patience kids tale",
+          "iftar family app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مغرب سے پہلے کھجوریں سجانا کہانی",
+          "افطار کی تیاری اور صبر",
+          "maghrib se pehle khajoorein sajana kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-323",
+      "category_code": "C-052",
+      "story_number_in_category": 4,
+      "topic": "Quiet Steps at the Evening Mosque",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-323-EN",
+          "dir": "ltr",
+          "title": "Hassan's Peaceful Mosque Sandals",
+          "story": "On a peaceful Ramzan Friday evening, eight-year-old Hassan walked cheerfully holding Father's warm hand down the shaded stone lane toward their neighborhood mosque glowing softly under white courtyard bulbs. Usually during busy afternoon playtimes, Hassan and lively classmate Usman loved racing down garden footpaths laughing loudly while dusty leather sandals clattered noisily across tiles! Stopping calmly beside the carved wooden entrance arch where clean striped prayer mats stretched quietly inside, Father knelt warmly to remind Hassan how quiet respectful feet protect peaceful silence for elders resting and reading softly indoors. Nodding thoughtfully, careful Hassan slipped off both dusty sandals cleanly, lining them neatly side-by-side along the lowest wooden shoe shelf instead of tossing them sideways across the step! Spotting eager Usman trotting toward the courtyard doorway next, Hassan smiled softly and pressed one finger politely near his lips with a friendly wink! Stepping quietly together on soft clean socks without bumping seated neighbors or whispering loudly across mats, both respectful boys listened peacefully until evening prayers finished. Stepping outside beneath cool stars afterward, smiling Imam Uncle Rashid handed both polite boys sweet chilled dates praising their gentle mosque manners.",
+          "moral": "Walking softly and keeping tidy manners in the mosque shows deep respect for everyone praying.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-323-UR",
+          "dir": "rtl",
+          "title": "شام کی مسجد میں دھیمے قدم",
+          "story": "رمضان میں جمعہ کی پرسکون شام آٹھ سالہ حسن اپنے ابو کا گرم ہاتھ تھامے سایہ دار پتھریلی گلی سے محلے کی مسجد کی طرف خوشی سے جا رہا تھا جہاں صحن کے سفید بلب نرم روشنی بکھیر رہے تھے۔ دوپہر کے کھیل کے وقت حسن اور اس کا چست ہم جماعت عثمان اکثر باغ کے راستوں پر چمڑے کی چپلیں بجاتی دوڑ لگاتے تھے! لکڑی کی خوبصورت محراب کے پاس رک کر جہاں اندر صاف دھاری دار صفیں بچھیں تھیں، ابو نے نرمی سے یاد دلایا کہ دھیمے باادب قدم اندر بیٹھے بزرگوں کا سکون محفوظ رکھتے ہیں۔ سمجھداری سے سر ہلاتے ہوئے حسن نے اپنی دونوں چپلیں اتار کر سیڑھی پر بکھیرنے کے بجائے لکڑی کے نچلے خانے میں سلیقے سے جوڑ کر رکھیں! جیسے ہی دوست عثمان دروازے کی طرف دوڑتا نظر آیا، حسن نے مسکرا کر ہونٹوں پر انگلی رکھ کر خاموشی کا پیارا اشارہ کیا! صاف جرابوں پر آہستہ چلتے ہوئے دونوں لڑکے کسی کو ٹکر مارے بغیر ادب سے بیٹھ گئے۔ باہر ستاروں تلے نکلتے وقت امام رشید چچا نے خوش ہو کر دونوں باادب بچوں کو ٹھنڈی میٹھی کھجوریں تحفے میں دیں۔",
+          "moral": "مسجد میں دھیمے قدموں سے چلنا اور صاف آداب اپنانا سب نمازیوں کے احترام کی پیاری علامت ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-323-RMU",
+          "dir": "ltr",
+          "title": "Shaam Ki Masjid Mein Dheeme Qadam",
+          "story": "Ramzan mein Jummah ki pur-sukoon shaam aath saala Hassan apne Abbu ka garam haath thame sayadar pathreeli gali se mohalle ki masjid ki taraf khushi se ja raha tha jahan sehan ke safed bulb narm roshni bikher rahe the. Dopehar ke khel ke waqt Hassan aur uska chust hum-jamaat Usman aksar bagh ke raston par chamde ki chappalein bajate daud lagate the! Lakri ki khoobsurat mehraab ke paas ruk kar jahan andar saaf dhari-daar safein bichhi thin, Abbu ne narmi se yaad dilaya ke dheeme ba-adab qadam andar baithe buzurgon ka sukoon mehfooz rakhte hain. Samajhdari se sar hilate hue Hassan ne apni dono chappalein utar kar seedhi par bikherne ke bajaye lakri ke nichle khane mein saleeqe se jod kar rakhin! Jaise hi dost Usman darwaze ki taraf daudta nazar aaya, Hassan ne muskura kar honton par ungli rakh kar khamoshi ka pyara ishara kiya! Saaf jurabon par aahista chalte hue dono larke kisi ko takkar maare baghair adab se baith gaye. Bahar sitaron tale nikalte waqt Imam Rashid Chacha ne khush ho kar dono ba-adab bachon ko thandi meethi khajoorein tohfe mein dein.",
+          "moral": "Masjid mein dheeme qadamon se chalna aur saaf aadaab apnana sab namaziyon ke ehtram ki pyari alamat hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "quiet steps evening mosque story",
+          "mosque manners kids tale",
+          "ramzan manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شام کی مسجد میں پرسکون قدم کہانی",
+          "مسجد کے آداب اور احترام",
+          "shaam ki masjid mein dheeme qadam kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-324",
+      "category_code": "C-052",
+      "story_number_in_category": 5,
+      "topic": "Cold Water Bottles Before Sunset",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-324-EN",
+          "dir": "ltr",
+          "title": "Kamran's Cool Sunset Water Bag",
+          "story": "During a warm sunny afternoon in late May Ramzan, ten-year-old Kamran glanced down from his shaded balcony toward busy Oak Street below just fifteen minutes before evening sunset! Cycling fast along crowded lanes rode tired carpenters, fruit-cart pushers, and uniformed delivery riders hurrying hard trying to reach home before evening bells chimed! Feeling deeply moved watching workers wipe warm brows under humid evening air, caring Kamran called eight-year-old sister Maryam and Uncle Tariq straight into the kitchen with a generous thoughtful plan. Packing twelve small clean bottles of icy filtered spring water snugly inside blue insulated freezer bags alongside tidy tiny paper packets holding three soft sweet dates each, the family walked calmly out to the shaded sidewalk beside the main street traffic light! Every time the glowing red corner signal paused bicycles, wooden fruit carts, and rattling auto rickshaws safely beside the curb, cheerful Kamran and Maryam stepped politely forward handing cool refreshing water bottles and wrapped dates neatly through open side windows! Beaming with bright grateful smiles, tired workers thanked them warmly before riding safely onward while peaceful orange sunset glowed softly across calm neighborhood trees.",
+          "moral": "Helping thirsty travelers before sunset fills neighborhood streets with kindness, gratitude, and joy.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-324-UR",
+          "dir": "rtl",
+          "title": "غروب سے پہلے ٹھنڈا پانی",
+          "story": "مئی کے گرم رمضان کی سہ پہر غروب آفتاب سے پندرہ منٹ پہلے دس سالہ کامران نے اپنی سایہ دار بالکونی سے نیچے مصروف اوک اسٹریٹ پر نظر ڈالی! سڑک پر تھکے ہوئے بڑھئی، پھلوں کی ریڑھی والے اور سامان پہنچانے والے سوار شام کی گھنٹی سے پہلے گھر پہنچنے کی جلدی میں سائیکل چلا رہے تھے! گرم ہوا میں مزدوروں کو ماتھے سے پسینہ پونچھتے دیکھ کر مہربان کامران نے آٹھ سالہ بہن مریم اور طارق چچا کو ایک نیک منصوبے کے لیے کچن میں بلایا۔ صاف فلٹر شدہ برفیلے پانی کی بارہ چھوٹی بوتلیں نیلے ٹھنڈے بیگ میں رکھ کر اور ہر ایک کے ساتھ تین میٹھی کھجوروں کی صاف کاغذی پڑیا باندھ کر پورا خاندان سڑک کے سگنل کے پاس سایہ دار فٹ پاتھ پر آ گیا! جب بھی لال بتی پر سائیکلیں، لکڑی کی ریڑھیاں اور رکشے کنارے رکتے، خوش مزاج کامران اور مریم ادب سے آگے بڑھ کر کھلی کھڑکیوں سے اندر ٹھنڈے تازہ پانی کی بوتل اور کھجوریں پیش کرتے! روشن شکرگزاری بھری مسکراہٹ کے ساتھ تھکے مزدوروں نے بحفاظت آگے بڑھتے ہوئے پیار سے شکریہ ادا کیا جبکہ نارنجی پرسکون شام محلے کے درختوں پر نرمی سے چھا گئی۔",
+          "moral": "غروب سے پہلے پیاسے مسافروں اور مزدوروں کی مدد کرنے سے گلیوں میں رحمت اور خوشی پھیلتی ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-324-RMU",
+          "dir": "ltr",
+          "title": "Ghuroob Se Pehle Thanda Paani",
+          "story": "May ke garam Ramzan ki seh-pehar ghuroob-e-aftab se pandrah minute pehle das saala Kamran ne apni sayadar balcony se neeche masroof Oak Street par nazar daali! Sarak par thake hue badhai, phalon ki rerhi wale aur saman pohanchane wale sawar shaam ki ghanti se pehle ghar pohanchne ki jaldi mein cycle chala rahe the! Garam hawa mein mazdooron ko mathe se paseena ponchhte dekh kar meherban Kamran ne aath saala behan Maryam aur Tariq Chacha ko ek nek mansoobe ke liye kitchen mein bulaya. Saaf filter shuda barfeele paani ki barah choti botlein neele thande bag mein rakh kar aur har ek ke sath teen meethi khajooron ki saaf kaghazi pudiya baandh kar poora khandan sarak ke signal ke paas sayadar footpath par aa gaya! Jab bhi laal batti par cyclein, lakri ki rerhiyan aur rikshe kinare rukte, khush-mizaj Kamran aur Maryam adab se aage badh kar khuli khidkiyon se andar thande taza paani ki botal aur khajoorein pesh karte! Roshan shukar-guzari bhari muskurahat ke sath thake mazdooron ne ba-hifazat aage badhte hue pyar se shukriya ada kiya jabke naranji pur-sukoon shaam mohalle ke darakhton par narmi se chha gayi.",
+          "moral": "Ghuroob se pehle pyase musafiron aur mazdooron ki madad karne se galiyon mein rehmat aur khushi phailti hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cold water bottles before sunset story",
+          "ramzan traffic kindness kids tale",
+          "charity app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "غروب آفتاب سے پہلے ٹھنڈے پانی کی بوتلیں کہانی",
+          "پیاسوں کو پانی پلانا",
+          "ghuroob se pehle thanda paani kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-325",
+      "category_code": "C-052",
+      "story_number_in_category": 6,
+      "topic": "Filling the Ramzan Kindness Box",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-325-EN",
+          "dir": "ltr",
+          "title": "Zainab's Green-and-Gold Tin",
+          "story": "On the crisp first morning of Ramzan, Grandma brought out an empty sturdy biscuit tin wrapped neatly in shimmering green-and-gold craft paper with a narrow coin slot cut straight across the smooth lid! Placing the bright box safely beside the dining bookshelf, smiling Grandma named it their family Ramzan Kindness Box, inviting nine-year-old Zainab and seven-year-old brother Hamza to drop small saved pocket coins or kind folded helper notes inside whenever they chose generosity over impulse spending! Passing the colorful neighborhood sweet cart after school on Wednesday afternoon, sweet-toothed Zainab paused before buying coated lollipops and chose saving her coins instead, giggling happily hearing bright silver coins clink inside the green tin back home! Inspired by his elder sister, playful Hamza skipped noisy plastic whistles at the street corner stall too, sliding crisp paper allowance notes proudly through the narrow gold slot alongside small helpful promises like watering Grandma's courtyard roses! By the twenty-fifth peaceful evening of Ramzan, rattling joyfully together, Zainab and Hamza opened their heavy glowing tin with Grandma, buying soft new cotton scarves and crisp rice sacks to gift warmly to hardworking neighborhood helpers before Eid!",
+          "moral": "Small daily acts of saving and kindness grow into wonderful gifts that brighten others' lives.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-325-UR",
+          "dir": "rtl",
+          "title": "رمضان کی نیکی کا ڈبہ",
+          "story": "رمضان کی پہلی روشن صبح دادی جان بسکٹ کا ایک مضبوط خالی ٹین کا ڈبہ لائیں جس پر چمکدار ہرا اور سنہری کاغذ چڑھا تھا اور ڈھکن میں سکوں کے لیے صاف سوراخ بنا تھا! کتابوں والی الماری کے پاس یہ روشن ڈبہ رکھ کر دادی جان نے اسے خاندان کا رمضان نیکی ڈبہ قرار دیا، اور نو سالہ زینب اور سات سالہ بھائی حمزہ سے کہا کہ جب بھی فضول خرچ روک کر نیکی چنو تو بچے ہوئے سکے یا مدد کی پرچی اس میں ڈالو! بدھ کی دوپہر اسکول سے واپسی پر رنگین مٹھائی کی ٹھیلی کے پاس زینب نے لالی پاپ خریدنے کے بجائے پیسے بچائے اور گھر آ کر ڈبے میں سکوں کی کھنک سن کر خوشی سے مسکرائی! بڑی بہن کو دیکھ کر حمزہ نے بھی شور والی پلاسٹک کی سیٹی نہ لی اور اپنا جیب خرچ اور گلابوں کو پانی دینے کا وعدہ ڈبے میں ڈالا! پچیسویں رمضان کو دونوں نے دادی جان کے ساتھ مل کر بھاری ڈبہ کھولا اور عید سے پہلے محلے کے محنتی ملازمین کے لیے نئے سوتی دوپٹے اور چاول کے تھیلے تحفے میں خریدے!",
+          "moral": "روزانہ کی چھوٹی چھوٹی بچت اور نیکی مل کر دوسروں کی زندگی خوشگوار بنانے والا بڑا تحفہ بن جاتی ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-325-RMU",
+          "dir": "ltr",
+          "title": "Ramzan Ki Neki Ka Dabba",
+          "story": "Ramzan ki pehli roshan subah Dadi Jaan biscuit ka ek mazboot khali tin ka dabba layin jis par chamakdar hara aur sunehri kaghaz chadha tha aur dhakkan mein sikkon ke liye saaf surakh bana tha! Kitabon wali almari ke paas yeh roshan dabba rakh kar Dadi Jaan ne use khandan ka Ramzan Neki Dabba qarar diya, aur nau saala Zainab aur saat saala bhai Hamza se kaha ke jab bhi fazool kharch rok kar neki chuno toh bache hue sikke ya madad ki parchi ismein daalo! Budh ki dopehar school se wapsi par rangeen mithai ki theli ke paas Zainab ne lollipop khareedne ke bajaye paise bachaye aur ghar aa kar dabbe mein sikkon ki khanak sun kar khushi se muskurayi! Badi behan ko dekh kar Hamza ne bhi shor wali plastic ki seeti na li aur apna jeb kharch aur gulabon ko paani dene ka wada dabbe mein daala! Pachiswein Ramzan ko dono ne Dadi Jaan ke sath mil kar bhaari dabba khola aur Eid se pehle mohalle ke mehnati mulazimeen ke liye naye sooti dupatte aur chawal ke thaile tohfe mein khareede!",
+          "moral": "Rozana ki choti choti bachat aur neki mil kar doosron ki zindagi khushgawar banane wala bada tohfa ban jaati hai.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "filling ramzan kindness box story",
+          "saving charity tin kids tale",
+          "ramzan generosity app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "رمضان کی نیکی کا ڈبہ بھرنا کہانی",
+          "بچت اور مدد کی عادت",
+          "ramzan ki neki ka dabba kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-326",
+      "category_code": "C-052",
+      "story_number_in_category": 7,
+      "topic": "Wishing Well for Everyone at Iftar",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-326-EN",
+          "dir": "ltr",
+          "title": "Salman's Worldwide Sunset Wishes",
+          "story": "Every calm evening right before Ramzan sunset, nine-year-old Salman gathered happily with his family beneath their cool courtyard awning around tall chilled pitchers of lemon mint juice and crisp sweet fruit bowls. Usually while counting down those final quiet minutes before Maghrib, eager Salman thought only of wishing for bright new willow cricket bats or shiny racing board games just for himself! One peaceful Tuesday evening, wise Grandpa Haroon gently suggested a heartwarming sunset circle: before anyone drank cool water or asked for personal treats, each family member would share one generous good wish aloud for someone else near or far! Listening thoughtfully beside her green saucer, seven-year-old sister Rabia beamed softly wishing steady gentle summer rain for thirsty village mango farms outside town! Smiling warmly next, caring Ammi wished restful strength and comfort for tireless hospital nurses working late evening shifts! Thinking quietly for a moment, kind Salman wished peaceful cool rest and joyful health for lonely elderly neighbor Baba Rafiq resting across their quiet street! Saying hopeful kind wishes aloud around that calm sunset circle filled Salman's chest with warm peaceful brightness far happier than any toy shop gift.",
+          "moral": "Wishing kindness and comfort for others at Iftar brings deep peace and warmth to our own heart.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-326-UR",
+          "dir": "rtl",
+          "title": "افطار پر سب کے لیے بھلائی",
+          "story": "رمضان میں غروب آفتاب سے ٹھیک پہلے نو سالہ سلمان روز شام اپنے خاندان کے ساتھ ٹھنڈے صحن کے سائبان تلے لیموں پودینے کے ٹھنڈے جگ اور تازہ پھلوں کے پیالوں کے گرد خوشی سے بیٹھتا تھا۔ عام طور پر مغرب سے پہلے کے آخری خاموش منٹوں میں سلمان صرف اپنے لیے نیا لکڑی کا کرکٹ بیٹ یا چمکدار دوڑ والا بورڈ گیم مانگنے کی خواہش سوچتا رہتا! منگل کی پرسکون شام عقلمند دادا ہارون نے نرمی سے ایک خوبصورت حلقہ تجویز کیا: ٹھنڈا پانی پینے یا اپنی چیز مانگنے سے پہلے گھر کا ہر فرد دور یا پاس کے کسی دوسرے انسان کے لیے ایک اچھی خواہش بلند آواز سے بیان کرے! ہری تشتری کے پاس بیٹھی سات سالہ بہن رابعہ نے مسکرا کر شہر سے باہر پیاسے آم کے باغوں کے لیے میٹھی بارش کی تمنا کی! امی نے شام کی دیر تک کام کرنے والی اسپتال کی محنتی نرسوں کے آرام اور طاقت کی خواہش کی! ایک لمحے سوچ کر مہربان سلمان نے پرسکون گلی کے پار تنہا بزرگ بابا رفیق کے لیے اچھی صحت اور پرسکون نیند چاہی، جس سے اس کے دل کو کھلونوں کی دکان کے کسی بھی تحفے سے بڑھ کر سکون ملا۔",
+          "moral": "افطار کے وقت دوسروں کی بھلائی اور راحت چاہنے سے اپنے دل کو بھی گہرا سکون اور خوشی ملتی ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-326-RMU",
+          "dir": "ltr",
+          "title": "Iftar Par Sab Ke Liye Bhalai",
+          "story": "Ramzan mein ghuroob-e-aftab se theek pehle nau saala Salman roz shaam apne khandan ke sath thande sehan ke saiban tale leemu podeene ke thande jug aur taza phalon ke pyalon ke gird khushi se baithta tha. Aam taur par Maghrib se pehle ke aakhri khamosh minaton mein Salman sirf apne liye naya lakri ka cricket bat ya chamakdar daud wala board game maangne ki khwahish sochta rehta! Mangal ki pur-sukoon shaam aqalmand Dada Haroon ne narmi se ek khoobsurat halqa tajweez kiya: thanda paani peene ya apni cheez maangne se pehle ghar ka har fard door ya paas ke kisi doosre insaan ke liye ek achi khwahish buland aawaz se bayan kare! Hari tashtari ke paas baithi saat saala behan Rabia ne muskura kar shehar se bahar pyase aam ke baghon ke liye meethi barish ki tamanna ki! Ammi ne shaam ki der tak kaam karne wali hospital ki mehnati nurson ke aaram aur taqat ki khwahish ki! Ek lamhe soch kar meherban Salman ne pur-sukoon gali ke paar tanha buzurg Baba Rafiq ke liye achi sehat aur pur-sukoon neend chahi, jisse uske dil ko khilonon ki dukaan ke kisi bhi tohfe se badh kar sukoon mila.",
+          "moral": "Iftar ke waqt doosron ki bhalai aur rahat chahne se apne dil ko bhi gehra sukoon aur khushi milti hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "wishing well everyone at iftar story",
+          "sunset empathy wishes kids tale",
+          "ramzan kindness app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "افطار پر سب کے لیے نیک دعائیں کہانی",
+          "دوسروں کی بھلائی اور ہمدردی",
+          "iftar par sab ke liye bhalai kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    }
+  ]
+}

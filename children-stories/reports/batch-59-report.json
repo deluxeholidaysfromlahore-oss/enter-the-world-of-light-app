@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-59",
+  "generated_at": "2026-12-02T12:38:57.793Z",
+  "story_metadata_summary": [
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-287",
+      "story_number": 1,
+      "topic": "The Young Camel Guide on the Silk Road",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-288",
+      "story_number": 2,
+      "topic": "The Merchant Who Traded Stories for Silk",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-289",
+      "story_number": 3,
+      "topic": "The Blue Tile Maker of Samarkand",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-290",
+      "story_number": 4,
+      "topic": "Paper-Making Secrets of the Old Town",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-291",
+      "story_number": 5,
+      "topic": "Salt and Spice Bags Across the Mountain Pass",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "caravan kindness kids tale",
+      "قافلوں کا سفر اور نرمی",
+      "Bukhara Silk Road kids tale",
+      "سخاوت اور اچھی کہانیاں",
+      "pottery mosaic craft kids tale",
+      "سچائی اور کاریگری",
+      "craft history kids tale",
+      "صبر اور علم کا ہنر",
+      "caravan fairness kids tale",
+      "انصاف اور توازن"
+    ],
+    "long_tail_keywords": [
+      "young camel guide silk road story",
+      "شاہراہ ریشم کا اونٹ والا کہانی",
+      "shahrah e resham ka naujawan oont wala kahani",
+      "merchant traded stories for silk story",
+      "ریشم کے بدلے کہانی کہانی",
+      "resham ke badle kahani sunne wala tajir kahani",
+      "blue tile maker Samarkand story",
+      "سمرقند کی نیلی ٹائلیں کہانی",
+      "samarkand ka neeli tilein banane wala kahani",
+      "paper making secrets old town story",
+      "پرانے قصبے میں کاغذ بنانا کہانی",
+      "purane qasbe mein kaghaz banane ka raaz kahani",
+      "salt spice bags mountain pass story",
+      "پہاڑی درے پر نمک اور مصالحے کہانی",
+      "pahadi dare ke paar namak aur masale ke thele kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-287": {
+      "EN": 197,
+      "URDU": 188,
+      "ROMAN": 186,
+      "status": "Valid"
+    },
+    "CS-288": {
+      "EN": 195,
+      "URDU": 202,
+      "ROMAN": 199,
+      "status": "Valid"
+    },
+    "CS-289": {
+      "EN": 188,
+      "URDU": 189,
+      "ROMAN": 187,
+      "status": "Valid"
+    },
+    "CS-290": {
+      "EN": 197,
+      "URDU": 194,
+      "ROMAN": 192,
+      "status": "Valid"
+    },
+    "CS-291": {
+      "EN": 197,
+      "URDU": 187,
+      "ROMAN": 185,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-287": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-288": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-289": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-290": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-291": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "291 / 401",
+    "last_completed_story_code": "CS-291",
+    "next_pending_batch": "batch-60",
+    "remaining_stories": 110
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-69",
+  "generated_at": "2026-12-02T13:11:47.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-337",
+      "story_number": 3,
+      "topic": "The Three Equal Baskets of Bakra Eid",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-338",
+      "story_number": 4,
+      "topic": "Delivering Warm Meat Parcels Before Noon",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-339",
+      "story_number": 5,
+      "topic": "Clean Streets After Bakra Eid",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-340",
+      "story_number": 6,
+      "topic": "Inviting Grandma for Bakra Eid Lunch",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-341",
+      "story_number": 7,
+      "topic": "Making Lemon Drink for the Helpers",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "fair sharing eid kids tale",
+      "بقرہ عید کی منصفانہ تقسیم",
+      "timely bakra eid sharing kids tale",
+      "بروقت ہمدردی اور مدد",
+      "neighborhood cleanup kids tale",
+      "محلے کی صفائی اور تعاون",
+      "respecting elders holiday kids tale",
+      "بزرگوں کا احترام اور پیار",
+      "serving cold water summer kindness tale",
+      "پیاسوں کو ٹھنڈا پانی پلانا"
+    ],
+    "long_tail_keywords": [
+      "three equal baskets bakra eid story",
+      "بقرہ عید کی تین برابر ٹوکریاں کہانی",
+      "bakra eid ki teen barabar tokriyan kahani",
+      "delivering meat parcels before noon story",
+      "دوپہر سے پہلے حصے تقسیم کرنا کہانی",
+      "dopehar se pehle hisse taqseem karna kahani",
+      "clean streets bakra eid story",
+      "بقرہ عید کے بعد صاف گلیاں کہانی",
+      "bakra eid ke baad saaf suthri galiyan kahani",
+      "inviting grandma bakra eid lunch story",
+      "دادی جان کو کھانے پر بلانا کہانی",
+      "dadi jaan ko bakra eid ke khane par bulana kahani",
+      "lemon drink helpers bakra eid story",
+      "مددگاروں کے لیے لیموں پانی کہانی",
+      "madadgaron ke liye leemu paani banana kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-337": {
+      "EN": 188,
+      "URDU": 191,
+      "ROMAN": 186,
+      "status": "Valid"
+    },
+    "CS-338": {
+      "EN": 185,
+      "URDU": 188,
+      "ROMAN": 181,
+      "status": "Valid"
+    },
+    "CS-339": {
+      "EN": 188,
+      "URDU": 201,
+      "ROMAN": 199,
+      "status": "Valid"
+    },
+    "CS-340": {
+      "EN": 185,
+      "URDU": 187,
+      "ROMAN": 185,
+      "status": "Valid"
+    },
+    "CS-341": {
+      "EN": 185,
+      "URDU": 195,
+      "ROMAN": 193,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-337": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-338": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-339": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-340": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-341": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "341 / 401",
+    "last_completed_story_code": "CS-341",
+    "next_pending_batch": "batch-70",
+    "remaining_stories": 60
+  }
+}

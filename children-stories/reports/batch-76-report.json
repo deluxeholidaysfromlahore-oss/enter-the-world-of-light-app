@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-76",
+  "generated_at": "2026-12-02T13:35:35.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Weather, Seasons & Sky Wonders",
+      "category_code": "C-059",
+      "story_code": "CS-372",
+      "story_number": 2,
+      "topic": "The Dancing Morning Dew on Rose Petals",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Weather, Seasons & Sky Wonders",
+      "category_code": "C-059",
+      "story_code": "CS-373",
+      "story_number": 3,
+      "topic": "When Fog Hid the Morning School Bus",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Weather, Seasons & Sky Wonders",
+      "category_code": "C-059",
+      "story_code": "CS-374",
+      "story_number": 4,
+      "topic": "Catching Shadows at Noon and Sunset",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Weather, Seasons & Sky Wonders",
+      "category_code": "C-059",
+      "story_code": "CS-375",
+      "story_number": 5,
+      "topic": "The Little Windmill That Measured Breeze",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Weather, Seasons & Sky Wonders",
+      "category_code": "C-059",
+      "story_code": "CS-376",
+      "story_number": 6,
+      "topic": "Why Winter Nights Feel Extra Long",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "morning dew rose petals science story",
+      "گلاب کی پتیوں پر صبح کی شبنم",
+      "winter fog morning school bus safety tale",
+      "جب دھند نے صبح کی اسکول بس چھپا دی",
+      "noon sunset shadows sun earth story",
+      "دوپہر اور شام کے سائے پکڑنا",
+      "homemade windmill measure wind speed tale",
+      "ہوا ناپنے والی ننھی پون چکی",
+      "why winter nights feel extra long story",
+      "سردیوں کی راتیں لمبی کیوں لگتی ہیں"
+    ],
+    "long_tail_keywords": [
+      "morning dew rose petals story",
+      "گلاب کی پتیوں پر صبح کی شبنم کہانی",
+      "gulab ki pattiyon par subah ki shabnam kahani",
+      "fog hid morning school bus story",
+      "جب دھند نے صبح کی اسکول بس چھپا دی کہانی",
+      "jab dhund ne subah ki school bus chhupa di kahani",
+      "catching shadows noon sunset story",
+      "دوپہر اور شام کے سائے پکڑنا کہانی",
+      "dopehar aur shaam ke saye pakadna kahani",
+      "little windmill measured breeze story",
+      "ہوا ناپنے والی ننھی پون چکی کہانی",
+      "hawa naapne wali nanhi pawan chakki kahani",
+      "why winter nights long story",
+      "سردیوں کی راتیں لمبی کیوں لگتی ہیں کہانی",
+      "sardiyon ki raatein lambi kyun lagti hain kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-372": {
+      "EN": 183,
+      "URDU": 193,
+      "ROMAN": 192,
+      "status": "Valid"
+    },
+    "CS-373": {
+      "EN": 188,
+      "URDU": 187,
+      "ROMAN": 184,
+      "status": "Valid"
+    },
+    "CS-374": {
+      "EN": 186,
+      "URDU": 204,
+      "ROMAN": 201,
+      "status": "Valid"
+    },
+    "CS-375": {
+      "EN": 187,
+      "URDU": 186,
+      "ROMAN": 186,
+      "status": "Valid"
+    },
+    "CS-376": {
+      "EN": 183,
+      "URDU": 196,
+      "ROMAN": 193,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-372": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-373": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-374": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-375": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-376": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "376 / 401",
+    "last_completed_story_code": "CS-376",
+    "next_pending_batch": "batch-77",
+    "remaining_stories": 25
+  }
+}

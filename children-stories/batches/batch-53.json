@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-53",
+  "category_code": "C-043",
+  "story_codes": [
+    "CS-257",
+    "CS-258",
+    "CS-259",
+    "CS-260",
+    "CS-261"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-257",
+      "category_code": "C-043",
+      "story_number_in_category": 1,
+      "topic": "The First Night Under a Canvas Tent",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-257-EN",
+          "dir": "ltr",
+          "title": "Hamza's Starry Meadow Tent",
+          "story": "On Saturday evening during autumn break, nine-year-old Hamza and his cousin Tariq helped Uncle Kareem hammer wooden pegs into soft grass beside a quiet pine meadow! Soon, their sturdy green canvas tent stood neatly pitched beneath tall starry pine trees, just a short walk from Grandpa's warm stone cottage. Inside, thick wool blankets and two bright battery lanterns felt cozy at sunset. However, once dark night settled across the meadow, unfamiliar outdoor noises echoed softly past the thin canvas walls! Hearing sharp rustling dry leaves, steady cricket chirps, and a distant owl call, nervous Hamza sat upright clutching his pillow tightly! \"Uncle Kareem, let us carry our blankets back inside the brick house right now!\" Hamza whispered worriedly. Smiling gently, Uncle Kareem zipped open the mesh tent window calmly instead of rushing indoors. Pointing softly with a flashlight beam, Uncle Kareem helped both boys match every scary-sounding noise to its peaceful source: cool mountain breeze swaying dry pine needles, tiny crickets singing in tall grass, and a gentle brook bubbling over smooth pebbles! Feeling calm and safe immediately, brave Hamza zipped up smiling and slept soundly till sunrise.",
+          "moral": "Understanding unfamiliar things calmly chases away fear and builds quiet courage.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-257-UR",
+          "dir": "rtl",
+          "title": "خیمے میں پہلی رات",
+          "story": "ہفتے کی شام خزاں کی چھٹیوں میں نو سالہ حمزہ اور اس کے کزن طارق نے کریم چچا کے ساتھ پرسکون چراگاہ کی نرم گھاس میں لکڑی کی کھونٹیاں گاڑنے میں مدد کی! جلد ہی ان کا مضبوط ہرا خیمہ ستاروں بھرے آسمان اور اونچے درختوں کے نیچے لگ گیا، جو دادا جان کے پتھر والے گھر سے تھوڑی ہی دور تھا۔ شام ڈھلتے ہی اندر موٹے اونی کمبل اور دو روشن لالٹینیں بہت پیاری لگ رہی تھیں۔ مگر رات کا اندھیرا پھیلتے ہی خیمے کے پتلے پردوں کے باہر سے انجان آوازیں آنے لگیں! سوکھے پتوں کی سرسراہٹ، جھینگروں کی آواز اور دور الو کی پکار سن کر حمزہ گھبرا کر تکیہ تھامے اٹھ بیٹھا! حمزہ نے ڈرتے ہوئے کہا، \"کریم چچا، آئیں ابھی کمبل اٹھا کر پکے گھر کے اندر چلیں!\" کریم چچا نے مسکرا کر اندر بھاگنے کے بجائے خیمے کی جالی والی کھڑکی آرام سے کھولی۔ ٹارچ کی ہلکی روشنی باہر ڈالتے ہوئے کریم چچا نے ہر آواز کی پرامن وجہ دکھائی: پہاڑی ہوا سے ہلتے سوکھے پتے، گھاس میں گاتے ننھے جھینگر، اور ہموار پتھروں پر بہتی ندی! فوراً اطمینان پا کر بہادر حمزہ مسکرا کر صبح تک آرام سے سو گیا۔",
+          "moral": "انجان چیزوں کو آرام سے سمجھ لینے سے خوف دور ہو جاتا ہے اور دل میں حوصلہ آتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-257-RMU",
+          "dir": "ltr",
+          "title": "Khaime Mein Pehli Raat",
+          "story": "Hafte ki shaam khizan ki chhuttiyon mein nau saala Hamza aur uske cousin Tariq ne Kareem Chacha ke sath pur-sukoon charagah ki narm ghaas mein lakri ki khoontiyan gaadne mein madad ki! Jald hi unka mazboot hara khaima sitaron bhare aasman aur oonche darakhton ke neeche lag gaya, jo Dada Jaan ke pathar wale ghar se thodi hi door tha. Shaam dhalte hi andar mote ooni kambal aur do roshan laltenein bohot pyari lag rahi thin. Magar raat ka andhera phailte hi khaime ke patle pardon ke bahar se anjaan aawazein aane lagin! Sookhe patton ki sarsarahat, jheengaron ki aawaz aur door ullu ki pukar sun kar Hamza ghabra kar takiya thame uth baitha! Hamza ne darte hue kaha, \"Kareem Chacha, aayein abhi kambal utha kar pakke ghar ke andar chalein!\" Kareem Chacha ne muskura kar andar bhaagne ke bajaye khaime ki jaali wali khidki aaram se kholi. Torch ki halki roshni bahar daalte hue Kareem Chacha ne har aawaz ki pur-aman wajah dikhayi: pahadi hawa se hilte sookhe patte, ghaas mein gaate nanhe jheengar, aur hamwar patharon par behti nadi! Fauran itminan paa kar bahadur Hamza muskura kar subah tak aaram se so gaya.",
+          "moral": "Anjaan cheezon ko aaram se samajh lene se khauf door ho jata hai aur dil mein hausla aata hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "first night canvas tent story",
+          "camping courage kids tale",
+          "farm village app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "خیمے میں پہلی رات کہانی",
+          "ڈر پر قابو پانا",
+          "khaime mein pehli raat kahani",
+          "bachon ki camping stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-258",
+      "category_code": "C-043",
+      "story_number_in_category": 2,
+      "topic": "Harvesting Honey on Uncle's Farm",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-258-EN",
+          "dir": "ltr",
+          "title": "Sana and the Five Honey Frames",
+          "story": "On a warm spring Friday morning, ten-year-old Sana stepped cheerfully through Uncle Bashir's blooming clover orchard wearing a crisp white mesh veil and soft cotton gloves! Along the sunny stone fence stood six neat painted wooden beehives humming peacefully like tiny singing boxes. Holding a gentle cool-smoke bellows calmly, Uncle Bashir lifted one wooden lid and pulled out a heavy golden frame gleaming with pure amber honey! Stepping carefully closer, amazed Sana watched hundreds of busy brown honeybees working smoothly without bumping anyone because everyone moved slowly and stayed quiet. Looking into the wooden box containing ten full honeycombs, eager Sana smiled brightly, \"Uncle Bashir, let us take out all ten golden frames today so we fill twenty glass jars!\" Smiling kindly, Uncle Bashir gently shook his head and placed five heavy frames neatly right back inside the hive! \"Bees work hard all spring collecting sweet nectar, Sana,\" Uncle Bashir explained warmly. \"We take only extra honey and always leave enough behind to feed our bees safely through chilly rainy winter months!\" Nodding respectfully, Sana carried five golden jars cheerfully inside, sharing sweet gratitude for tiny farm helpers.",
+          "moral": "Sharing nature's gifts fairly protects little creatures who work hard for us.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-258-UR",
+          "dir": "rtl",
+          "title": "چچا کے فارم پر شہد اتارنا",
+          "story": "بہار کی گرم جمعہ کی صبح دس سالہ ثنا سفید جالی والی ٹوپی اور نرم سوتی دستانے پہن کر خوشی سے بشیر چچا کے کھلتے پھولوں والے باغ میں آئی! پتھر کی روشن دیوار کے ساتھ شہد کی مکھیوں کے چھ رنگین لکڑی کے ڈبے رکھے تھے جن سے ہلکی سریلی آواز آ رہی تھی۔ ہاتھ میں ہلکا دھواں دینے والا پمپ لیے بشیر چچا نے ایک لکڑی کا ڈھکن اٹھایا اور خالص سنہری شہد سے بھرا بھاری چھتہ باہر نکالا! قریب آ کر حیران ثنا نے دیکھا کہ سینکڑوں بھوری مکھیاں آرام سے کام کر رہی تھیں اور کسی کو کچھ نہیں کہہ رہی تھیں کیونکہ سب خاموش اور پرسکون تھے۔ ڈبے میں شہد کے دس بھرے چھتے دیکھ کر ثنا نے خوشی سے کہا، \"بشیر چچا، آج دس کے دس چھتے نکال لیتے ہیں تاکہ بیس مرتبان بھر جائیں!\" بشیر چچا نے مسکرا کر سر ہلایا اور پانچ چھتے واپس ڈبے میں رکھ دیے اور نرمی سے بولے، \"ثنا، مکھیاں پوری بہار محنت سے رس جمع کرتی ہیں! ہم صرف فالتو شہد لیتے ہیں اور باقی سردی و بارش میں ان کی خوراک کے لیے چھوڑ دیتے ہیں!\" ثنا نے مسکرا کر پانچ سنہری مرتبان اٹھائے اور ننھی مکھیوں کی محنت کی قدر کی۔",
+          "moral": "قدرت کے تحفے انصاف سے استعمال کرنے اور چھوٹے جانوروں کا حصہ چھوڑنے سے سب محفوظ رہتے ہیں۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-258-RMU",
+          "dir": "ltr",
+          "title": "Chacha Ke Farm Par Shehad Utarna",
+          "story": "Bahar ki garam Jummah ki subah das saala Sana safed jaali wali topi aur narm sooti dastane pehan kar khushi se Bashir Chacha ke khilte phoolon wale bagh mein aayi! Pathar ki roshan deewar ke sath shehad ki makhiyon ke chhe rangeen lakri ke dabbay rakhe the jinse halki sureeli aawaz aa rahi thi. Haath mein halka dhuan dene wala pump liye Bashir Chacha ne ek lakri ka dhakkan uthaya aur khalis sunehri shehad se bhara bhaari chhatta bahar nikaala! Qareeb aa kar hairan Sana ne dekha ke sainkdon bhoori makhiyan aaram se kaam kar rahi thin aur kisi ko kuch nahi keh rahi thin kyunki sab khamosh aur pur-sukoon the. Dabbe mein shehad ke das bhare chhatte dekh kar Sana ne khushi se kaha, \"Bashir Chacha, aaj das ke das chhatte nikaal lete hain taake bees martaban bhar jayein!\" Bashir Chacha ne muskura kar sar hilaya aur paanch chhatte wapas dabbe mein rakh diye aur narmi se bole, \"Sana, makhiyan poori bahar mehnat se ras jama karti hain! Hum sirf faltu shehad lete hain aur baqi sardi aur barish mein unki khurak ke liye chhod dete hain!\" Sana ne muskura kar paanch sunehri martaban uthaye aur nanhi makhiyon ki mehnat ki qadar ki.",
+          "moral": "Qudrat ke tohfe insaaf se istemal karne aur chote janwaron ka hissa chhodne se sab mehfooz rehte hain.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "harvesting honey uncle farm story",
+          "bees gratitude kids tale",
+          "nature farm app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "فارم پر شہد اتارنا کہانی",
+          "مکھیوں کی محنت کی قدر",
+          "chacha ke farm par shehad utarna kahani",
+          "bachon ki village stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-259",
+      "category_code": "C-043",
+      "story_number_in_category": 3,
+      "topic": "The Lost Rooster of Green Barn Farm",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-259-EN",
+          "dir": "ltr",
+          "title": "Raja's Trail of Corn Kernels",
+          "story": "Every sunrise at Green Barn Farm, eight-year-old Bilal woke up smiling to the cheerful crow of Raja, Uncle Tariq's proud red-and-gold rooster! On Sunday morning, however, the whole yard stayed strangely quiet past six o'clock! Hurrying outside in his slippers with seven-year-old Zoya, Bilal peeked into the neat wire chicken coop and gasped—Raja had slipped out through a loose wooden slat and disappeared! Instead of running noisily across muddy fields shouting and scaring farm animals, calm Bilal knelt beside the coop gate looking for clear clues. Right on the damp morning path lay three golden corn kernels and one bright orange tail feather pointing straight toward the red tool barn! Following those gentle feather clues quietly, both children tiptoed beside stacked hay bales and heard a soft muffled rustle overhead! Looking up onto a high wooden hay shelf, Bilal grinned warmly seeing Raja perched sheepishly inside an old straw basket beside a shiny yellow plastic toy beetle he had chased up there! Gently holding out two handfuls of sweet millet seeds instead of grabbing suddenly, Zoya coaxed Raja calmly down onto dry straw, returning the proud farm alarm safely home. Uncle Tariq beamed proudly at both smart kids.",
+          "moral": "Staying calm, following clues, and being gentle brings lost animals safely back home.",
+          "word_count": 198
+        },
+        "ur": {
+          "lang_code": "CS-259-UR",
+          "dir": "rtl",
+          "title": "گرین بارن فارم کا کھویا ہوا مرغا",
+          "story": "گرین بارن فارم میں ہر صبح آٹھ سالہ بلال طارق چچا کے سنہری لال مرغے راجہ کی خوشگوار بانگ سن کر مسکراتا ہوا جاگتا تھا! مگر اتوار کی صبح چھ بجے کے بعد بھی پورا صحن بالکل خاموش تھا! سات سالہ زویا کے ساتھ چپل پہن کر باہر دوڑتے ہوئے بلال نے جالی والے مرغی خانے میں جھانکا اور گھبرا گیا — راجہ لکڑی کی ڈھیلی پٹی سے نکل کر غائب ہو گیا تھا! شور مچا کر کھیتوں میں دوڑنے اور جانوروں کو ڈرانے کے بجائے پُرسکون بلال دروازے کے پاس جھک کر نشان ڈھونڈنے لگا۔ گیلی صبح والی پگڈنڈی پر مکئی کے تین سنہری دانے اور ایک نارنجی دم کا پر اوزار والے لال کمرے کی طرف اشارہ کر رہے تھے! ان نشانات کے پیچھے آہستہ چلتے ہوئے دونوں بھوسے کے گٹھوں کے پاس پہنچے تو اوپر ہلکی سی سرسراہٹ سنائی دی! اونچی لکڑی کی الماری پر راجہ ایک پرانی ٹوکری میں پیلے کھلونا کیڑے کے پاس بیٹھا تھا! جھپٹنے کے بجائے زویا نے ہاتھ میں باجرے کے میٹھے دانے بڑھا کر پیار سے راجہ کو نیچے اتارا اور محفوظ گھر لے آئی۔ طارق چچا نے بھی خوشی سے دونوں کی سمجھداری پر شاباش دی۔",
+          "moral": "گھبرانے کے بجائے آرام سے نشان دیکھنے اور نرمی سے کام لینے سے کھوئے ہوئے جانور بحفاظت مل جاتے ہیں۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-259-RMU",
+          "dir": "ltr",
+          "title": "Green Barn Farm Ka Khoya Hua Murgha",
+          "story": "Green Barn Farm mein har subah aath saala Bilal Tariq Chacha ke sunehri laal murghe Raja ki khushgawar baang sun kar muskurata hua jaagta tha! Magar Itwar ki subah chhe baje ke baad bhi poora sehan bilkul khamosh tha! Saat saala Zoya ke sath chappal pehan kar bahar daudte hue Bilal ne jaali wale murghi-khane mein jhaanka aur ghabra gaya — Raja lakri ki dheeli patti se nikal kar ghayab ho gaya tha! Shor macha kar kheton mein daudne aur janwaron ko darane ke bajaye pur-sukoon Bilal darwaze ke paas jhuk kar nishan dhoondne laga. Geeli subah wali pagdandi par makai ke teen sunehri daane aur ek naranji dum ka par auzar wale laal kamre ki taraf ishara kar rahe the! Un nishanaat ke peeche aahista chalte hue dono bhoose ke gatthon ke paas pohanche toh upar halki si sarsarahat sunai di! Oonchi lakri ki almari par Raja ek purani tokri mein peele khilona keere ke paas baitha tha! Jhapatne ke bajaye Zoya ne haath mein bajre ke meethe daane badha kar pyar se Raja ko neeche utara aur mehfooz ghar le aayi. Tariq Chacha ne bhi khushi se dono ki samajhdari par shabash di.",
+          "moral": "Ghabrane ke bajaye aaram se nishan dekhne aur narmi se kaam lene se khoye hue janwar ba-hifazat mil jaate hain.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "lost rooster green barn farm story",
+          "farm clues kids tale",
+          "animal village app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کھویا ہوا مرغا کہانی",
+          "فارم کے جانور اور نرمی",
+          "green barn farm ka khoya hua murgha kahani",
+          "bachon ki village stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-260",
+      "category_code": "C-043",
+      "story_number_in_category": 4,
+      "topic": "Compass and Trail Markers in the Hills",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-260-EN",
+          "dir": "ltr",
+          "title": "Zain's Yellow Ribbon Fork",
+          "story": "On Saturday morning, ten-year-old Zain and his sister Hira laced up sturdy hiking boots to join Scout Leader Miss Nadia along the Pine Valley Hill Trail! Before starting up the winding dirt path, Miss Nadia showed every student two simple rules: follow the neat yellow ribbon markers tied on branches and check the small pocket compass pointing north whenever paths split! Halfway up the sunny slope, energetic classmate Yasir bolted eagerly ahead chasing a bright blue jay and skipped right past a forked stone marker! Minutes later, hearing Yasir shout nervously from a steep rocky ledge lined with prickly blackberry bushes, everyone froze! Holding up a calm hand, smart Zain held his flat pocket compass steady and checked their trail map cleanly. Because the sunny picnic ridge lay strictly northeast past three stacked flat rocks, Yasir had turned straight west into a dead-end gully! Calling Yasir calmly back up to the yellow ribbon fork together, Miss Nadia and Zain guided their entire group safely along the marked trail to the breezy picnic ridge, cheering proudly as everyone shared apples overlooking snowy mountain peaks together. Yasir thanked Zain warmly for staying calm.",
+          "moral": "Following trail markers and checking your compass keeps everyone safe in the hills.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-260-UR",
+          "dir": "rtl",
+          "title": "پہاڑوں میں قطب نما اور راستے کے نشان",
+          "story": "ہفتے کی صبح دس سالہ زین اور اس کی بہن حرا مضبوط جوتے پہن کر استانی نادیہ کے ساتھ پائن ویلی کی پہاڑی پگڈنڈی پر سیر کو نکلے! کچے راستے پر چڑھنے سے پہلے استانی نادیہ نے سب بچوں کو دو آسان اصول بتائے: شاخوں پر بندھے پیلے ربن کے نشان دیکھتے رہو اور دو راستے آنے پر چھوٹا قطب نما چیک کر کے شمال کی سمت دیکھو! آدھے راستے پر تیز یاسر نیلے پرندے کے پیچھے بھاگتا ہوا پتھر کے نشان والے دوراہے سے آگے نکل گیا! کچھ منٹ بعد کانٹے دار جھاڑیوں والی ڈھلوان سے یاسر کے پریشانی سے پکارنے کی آواز آئی تو سب رک گئے! ہوشیار زین نے اپنا قطب نما سیدھا پکڑا اور نقشہ چیک کیا۔ پکنک والی دھوپ دار چوٹی شمال مشرق میں چپٹے پتھروں کے نشان کے آگے تھی، جبکہ یاسر مغرب کی بند گھاٹی میں چلا گیا تھا! استانی نادیہ اور زین نے یاسر کو پیلے ربن والے موڑ پر واپس بلایا اور پوری ٹولی حفاظت سے چوٹی پر پہنچ گئی۔ یاسر نے زین کا شکریہ ادا کیا اور سب نے برفیلے پہاڑوں کے سامنے سیب کھائے۔ سب نے مل کر خوشی سے تالیاں بجائیں۔",
+          "moral": "پہاڑوں میں راستے کے نشان اور قطب نما دھیان سے دیکھنے سے پورا قافلہ محفوظ رہتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-260-RMU",
+          "dir": "ltr",
+          "title": "Pahadon Mein Qutub Numa Aur Raste Ke Nishan",
+          "story": "Hafte ki subah das saala Zain aur uski behan Hira mazboot joote pehan kar Ustani Nadia ke sath Pine Valley ki pahadi pagdandi par sair ko nikle! Kachay raste par chadhne se pehle Ustani Nadia ne sab bachon ko do aasan usool bataye: shaakhon par bandhe peele ribbon ke nishan dekhte raho aur do raste aane par chota qutub numa check kar ke shumal ki simt dekho! Aadhe raste par tez Yasir neele parinde ke peeche bhaagta hua pathar ke nishan wale dorahe se aage nikal gaya! Kuch minute baad kaante-daar jhadiyon wali dhalwan se Yasir ke pareshani se pukarne ki aawaz aayi toh sab ruk gaye! Hoshyar Zain ne apna qutub numa seedha pakda aur naqsha check kiya. Picnic wali dhoop-dar choti shumal mashriq mein chapte patharon ke nishan ke aage thi, jabke Yasir maghrib ki band ghaati mein chala gaya tha! Ustani Nadia aur Zain ne Yasir ko peele ribbon wale mod par wapas bulaya aur poori toli hifazat se choti par pohanch gayi. Yasir ne Zain ka shukriya ada kiya aur sab ne barfeele pahadon ke saamne seb khaye. Sab ne mil kar khushi se taliyan bajayin.",
+          "moral": "Pahadon mein raste ke nishan aur qutub numa dhyan se dekhne se poora qafla mehfooz rehta hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "compass trail markers hills story",
+          "hiking safety kids tale",
+          "camping app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پہاڑوں میں قطب نما کہانی",
+          "محفوظ سفر کے اصول",
+          "pahadon mein qutub numa aur raste ke nishan kahani",
+          "bachon ki camping stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-261",
+      "category_code": "C-043",
+      "story_number_in_category": 5,
+      "topic": "Planting Corn Rows With Grandpa",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-261-EN",
+          "dir": "ltr",
+          "title": "Amina's Straight Cotton String",
+          "story": "On a bright Friday morning in Grandpa Bashir's sunny village field, nine-year-old Amina held a woven basket brimming with plump golden corn seeds! Excited to finish early before afternoon swings, hurried Amina wanted to toss handfuls of seeds randomly across the soft brown soil. Gently smiling, Grandpa Bashir shook his head and brought out two wooden pegs tied with a long white cotton string! Pulling the string taut from one end of the rich soil bed to the other, Grandpa showed Amina how to press one shiny seed cleanly every palm-width along the straight line and cover each neat pocket gently with crumbly dirt. \"Why measure straight rows, Dada Jan, when seeds grow underground anyway?\" curious Amina asked calmly. Smiling warmly, Grandpa explained that neat straight rows give every growing corn stalk equal golden sunlight, open morning breeze, and clear channels for cool canal water without crowding neighbors! Following Grandpa's straight string line patiently row after tidy row, Amina finished smoothly before noon! Two sunny months later, tall leafy green corn stalks stood straight like happy soldiers, producing sweet juicy golden cobs for the whole village family feast!",
+          "moral": "Patience and neat spacing help living things share sunlight and grow strong together.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-261-UR",
+          "dir": "rtl",
+          "title": "دادا جان کے ساتھ مکئی کی قطاریں لگانا",
+          "story": "جمعہ کی روشن صبح دادا بشیر کے گاؤں والے دھوپ بھرے کھیت میں نو سالہ آمنہ سنہری مکئی کے بیجوں سے بھری ٹوکری تھامے کھڑی تھی! دوپہر کے جھولوں سے پہلے جلدی ختم کرنے کے شوق میں بے صبری آمنہ مٹھی بھر کر بیج نرم مٹی پر بکھیرنا چاہتی تھی۔ دادا بشیر نے مسکرا کر سر ہلایا اور لمبے سفید سوتی دھاگے سے بندھی لکڑی کی دو کھونٹیاں نکال لیں! کھیت کے ایک سرے سے دوسرے سرے تک سیدھا دھاگہ کھینچ کر دادا جان نے آمنہ کو سکھایا کہ سیدھی لکیر پر ہتھیلی برابر فاصلے پر ایک بیج دبا کر نرم مٹی سے ڈھانپ دیں۔ حیران آمنہ نے پوچھا، \"دادا جان، بیج تو زمین کے اندر اگتے ہیں، پھر سیدھی قطاریں ناپنے کا کیا فائدہ؟\" دادا جان نے پیار سے سمجھایا کہ سیدھی قطاروں سے ہر اگتے پودے کو برابر دھوپ، تازہ ہوا اور نہر کا ٹھنڈا پانی ملتا ہے! صبر کے ساتھ قطار در قطار کام مکمل کر کے آمنہ دوپہر سے پہلے کام ختم کر کے بہت خوش ہوئی، اور دو مہینے بعد لمبے ہرے پودوں پر پورے گاؤں کی دعوت کے لیے میٹھے سنہری بھٹے لگے۔",
+          "moral": "صبر اور سلیقے سے کی گئی محنت ہر پودے کو برابر دھوپ اور اچھی نشوونما دیتی ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-261-RMU",
+          "dir": "ltr",
+          "title": "Dada Jaan Ke Sath Makai Ki Qatarein Lagana",
+          "story": "Jummah ki roshan subah Dada Bashir ke gaon wale dhoop bhare khet mein nau saala Amina sunehri makai ke beejon se bhari tokri thame khadi thi! Dopehar ke jhoolon se pehle jaldi khatam karne ke shauq mein be-sabri Amina mutthi bhar kar beej narm mitti par bikherna chahti thi. Dada Bashir ne muskura kar sar hilaya aur lambe safed sooti dhaage se bandhi lakri ki do khoontiyan nikaal lein! Khet ke ek sire se doosre sire tak seedha dhaaga kheench kar Dada Jaan ne Amina ko sikhaya ke seedhi lakeer par hatheli barabar faasle par ek beej daba kar narm mitti se dhaanp dein. Hairan Amina ne poocha, \"Dada Jaan, beej toh zameen ke andar ugte hain, phir seedhi qatarein naapne ka kya faida?\" Dada Jaan ne pyar se samjhaya ke seedhi qataron se har ugte paude ko barabar dhoop, taza hawa aur nehar ka thanda paani milta hai! Sabar ke sath qatar dar qatar kaam mukammal kar ke Amina dopehar se pehle kaam khatam kar ke bohot khush hui, aur do mahine baad lambe hare paudon par poore gaon ki dawat ke liye meethe sunehri bhutte lage.",
+          "moral": "Sabar aur saleeqe se ki gayi mehnat har paude ko barabar dhoop aur achi nashonuma deti hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "planting corn rows grandpa story",
+          "village farming kids tale",
+          "farm app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادا جان کے ساتھ مکئی بونا کہانی",
+          "کھیتی باڑی اور صبر",
+          "dada jaan ke sath makai ki qatarein lagana kahani",
+          "bachon ki village stories"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-66",
+  "generated_at": "2026-12-02T12:42:23.122Z",
+  "story_metadata_summary": [
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-322",
+      "story_number": 3,
+      "topic": "Helping Mom Arrange Dates Before Maghrib",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-323",
+      "story_number": 4,
+      "topic": "Quiet Steps at the Evening Mosque",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-324",
+      "story_number": 5,
+      "topic": "Cold Water Bottles Before Sunset",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-325",
+      "story_number": 6,
+      "topic": "Filling the Ramzan Kindness Box",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-326",
+      "story_number": 7,
+      "topic": "Wishing Well for Everyone at Iftar",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "ramzan patience kids tale",
+      "افطار کی تیاری اور صبر",
+      "mosque manners kids tale",
+      "مسجد کے آداب اور احترام",
+      "ramzan traffic kindness kids tale",
+      "پیاسوں کو پانی پلانا",
+      "saving charity tin kids tale",
+      "بچت اور مدد کی عادت",
+      "sunset empathy wishes kids tale",
+      "دوسروں کی بھلائی اور ہمدردی"
+    ],
+    "long_tail_keywords": [
+      "helping mom arrange dates maghrib story",
+      "مغرب سے پہلے کھجوریں سجانا کہانی",
+      "maghrib se pehle khajoorein sajana kahani",
+      "quiet steps evening mosque story",
+      "شام کی مسجد میں پرسکون قدم کہانی",
+      "shaam ki masjid mein dheeme qadam kahani",
+      "cold water bottles before sunset story",
+      "غروب آفتاب سے پہلے ٹھنڈے پانی کی بوتلیں کہانی",
+      "ghuroob se pehle thanda paani kahani",
+      "filling ramzan kindness box story",
+      "رمضان کی نیکی کا ڈبہ بھرنا کہانی",
+      "ramzan ki neki ka dabba kahani",
+      "wishing well everyone at iftar story",
+      "افطار پر سب کے لیے نیک دعائیں کہانی",
+      "iftar par sab ke liye bhalai kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-322": {
+      "EN": 195,
+      "URDU": 201,
+      "ROMAN": 197,
+      "status": "Valid"
+    },
+    "CS-323": {
+      "EN": 189,
+      "URDU": 189,
+      "ROMAN": 185,
+      "status": "Valid"
+    },
+    "CS-324": {
+      "EN": 188,
+      "URDU": 196,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-325": {
+      "EN": 189,
+      "URDU": 186,
+      "ROMAN": 184,
+      "status": "Valid"
+    },
+    "CS-326": {
+      "EN": 191,
+      "URDU": 200,
+      "ROMAN": 197,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-322": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-323": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-324": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-325": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-326": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "326 / 401",
+    "last_completed_story_code": "CS-326",
+    "next_pending_batch": "batch-67",
+    "remaining_stories": 75
+  }
+}

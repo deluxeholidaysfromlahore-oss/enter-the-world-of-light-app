@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-60",
+  "generated_at": "2026-12-02T12:38:57.797Z",
+  "story_metadata_summary": [
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-292",
+      "story_number": 6,
+      "topic": "The Caravan Lanterns in the Cold Night",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Caravan Travels & Silk Road Crafts",
+      "category_code": "C-047",
+      "story_code": "CS-293",
+      "story_number": 7,
+      "topic": "Honest Weights in the Old Market",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Funny Mix-Ups & Wacky Days",
+      "category_code": "C-048",
+      "story_code": "CS-294",
+      "story_number": 1,
+      "topic": "Backwards-Day at Maple School",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Funny Mix-Ups & Wacky Days",
+      "category_code": "C-048",
+      "story_code": "CS-295",
+      "story_number": 2,
+      "topic": "The Runaway Wind Umbrella",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Funny Mix-Ups & Wacky Days",
+      "category_code": "C-048",
+      "story_code": "CS-296",
+      "story_number": 3,
+      "topic": "The Great Pajama Day Mix-Up",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "Silk Road preparation kids tale",
+      "احتیاط اور تیاری",
+      "truthfulness kids tale",
+      "ایمانداری کی برکت",
+      "funny school mix up kids tale",
+      "مزاحیہ اور سمجھداری کا سبق",
+      "funny monsoon kids tale",
+      "مزاحیہ برسات کی کہانی",
+      "school calendar mistake kids tale",
+      "دوست کی مدد اور مزاح"
+    ],
+    "long_tail_keywords": [
+      "caravan lanterns cold night story",
+      "قافلے کی روشن لالٹینیں کہانی",
+      "sard raat mein qafile ki roshan laltenein kahani",
+      "honest weights old market story",
+      "دیانتدارانہ ناپ تول کہانی",
+      "purane bazaar mein diyanatdarana naap tol kahani",
+      "backwards day Maple School story",
+      "میپل اسکول میں الٹا دن کہانی",
+      "maple school mein ulta din kahani",
+      "runaway wind umbrella story",
+      "ہوا میں بھاگتی چھتری کہانی",
+      "tez hawa mein bhaagti hui chhatri kahani",
+      "great pajama day mix up story",
+      "پاجامہ دن کی گڑبڑ کہانی",
+      "pajama din ki badi mazahiya gadbad kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-292": {
+      "EN": 190,
+      "URDU": 199,
+      "ROMAN": 199,
+      "status": "Valid"
+    },
+    "CS-293": {
+      "EN": 189,
+      "URDU": 198,
+      "ROMAN": 194,
+      "status": "Valid"
+    },
+    "CS-294": {
+      "EN": 188,
+      "URDU": 185,
+      "ROMAN": 182,
+      "status": "Valid"
+    },
+    "CS-295": {
+      "EN": 192,
+      "URDU": 205,
+      "ROMAN": 205,
+      "status": "Valid"
+    },
+    "CS-296": {
+      "EN": 190,
+      "URDU": 188,
+      "ROMAN": 188,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-292": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-293": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-294": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-295": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-296": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "296 / 401",
+    "last_completed_story_code": "CS-296",
+    "next_pending_batch": "batch-61",
+    "remaining_stories": 105
+  }
+}

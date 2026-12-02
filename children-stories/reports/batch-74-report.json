@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-74",
+  "generated_at": "2026-12-02T13:26:40.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-362",
+      "story_number": 5,
+      "topic": "Juniper Forests of Ziarat Valley",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-363",
+      "story_number": 6,
+      "topic": "Mangrove Trees by the Karachi Sea",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-364",
+      "story_number": 7,
+      "topic": "The Cool Springs of Swat Valley",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Numbers, Shapes & Math Puzzles",
+      "category_code": "C-058",
+      "story_code": "CS-365",
+      "story_number": 1,
+      "topic": "The Missing Slice of Triangle Pie",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Numbers, Shapes & Math Puzzles",
+      "category_code": "C-058",
+      "story_code": "CS-366",
+      "story_number": 2,
+      "topic": "Counting Stars in Tens and Twos",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "juniper forests ziarat valley kids tale",
+      "وادی زیارت کے صنوبر کے جنگلات",
+      "karachi coastal mangrove trees kids story",
+      "کراچی کے سمندر کنارے تمر کے درخت",
+      "cool mountain springs swat valley tale",
+      "وادی سوات کے ٹھنڈے چشمے",
+      "triangle fractions pie math puzzle story",
+      "تکون پائی کا گمشدہ ٹکڑا",
+      "skip counting stars tens twos kids tale",
+      "دس اور دو کے جوڑوں میں ستارے گننا"
+    ],
+    "long_tail_keywords": [
+      "juniper forests ziarat valley story",
+      "وادی زیارت کے صنوبر کے جنگلات کہانی",
+      "wadi e ziarat ke sanobar ke janglaat kahani",
+      "mangrove trees karachi sea story",
+      "کراچی کے سمندر کنارے تمر کے درخت کہانی",
+      "karachi ke samandar kinare tamar ke darakht kahani",
+      "cool springs swat valley story",
+      "وادی سوات کے ٹھنڈے چشمے کہانی",
+      "wadi e swat ke thande chashme kahani",
+      "missing slice triangle pie story",
+      "تکون پائی کا گمشدہ ٹکڑا کہانی",
+      "tikon pie ka gumshuda tukda kahani",
+      "counting stars tens twos story",
+      "دس اور دو کے جوڑوں میں ستارے گننا کہانی",
+      "das aur do ke jodon mein sitare ginna kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-362": {
+      "EN": 190,
+      "URDU": 191,
+      "ROMAN": 186,
+      "status": "Valid"
+    },
+    "CS-363": {
+      "EN": 185,
+      "URDU": 192,
+      "ROMAN": 187,
+      "status": "Valid"
+    },
+    "CS-364": {
+      "EN": 189,
+      "URDU": 187,
+      "ROMAN": 185,
+      "status": "Valid"
+    },
+    "CS-365": {
+      "EN": 195,
+      "URDU": 194,
+      "ROMAN": 192,
+      "status": "Valid"
+    },
+    "CS-366": {
+      "EN": 185,
+      "URDU": 193,
+      "ROMAN": 191,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-362": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-363": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-364": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-365": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-366": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "366 / 401",
+    "last_completed_story_code": "CS-366",
+    "next_pending_batch": "batch-75",
+    "remaining_stories": 35
+  }
+}

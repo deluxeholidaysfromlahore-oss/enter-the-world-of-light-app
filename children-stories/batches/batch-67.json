@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-67",
+  "category_code": [
+    "C-052",
+    "C-053"
+  ],
+  "story_codes": [
+    "CS-327",
+    "CS-328",
+    "CS-329",
+    "CS-330",
+    "CS-331"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-327",
+      "category_code": "C-052",
+      "story_number_in_category": 8,
+      "topic": "Keeping a Calm Tongue While Fasting",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-327-EN",
+          "dir": "ltr",
+          "title": "Adeel's Gentle Classroom Words",
+          "story": "On a warm Ramzan Wednesday morning inside Grade Four, ten-year-old Adeel felt slightly hungry and tired while drawing a neat science diagram of buzzing honeybees and leafy garden flowers beside sunny classroom windows. Suddenly, hurried classmate Furqan tripped over a loose backpack strap, bumping Adeel's elbow hard and splashing bright yellow highlighter drops straight across Adeel's crisp tidy page! Hot frustration bubbled fast inside Adeel's chest, nearly turning into loud angry shouting right in front of twenty silent classmates! Pausing just one quiet second, thoughtful Adeel remembered Father's calm breakfast reminder before dawn: keeping a true fast means guarding our tongue with gentleness and kindness, not merely skipping snacks until evening Iftar! Taking one slow calm breath instead of snapping sharply, Adeel blinked softly and smiled politely at worried Furqan: \"No problem at all, Furqan, clumsy accidents happen sometimes!\" Instantly relieved, grateful Furqan grabbed clean tissues right away, blotted the damp wooden desk dry swiftly, and stayed back during quiet break minutes helping Adeel trace and color a fresh chart neatly! Watching warmly from her desk, Miss Humaira pinned a shiny golden star sticker beside Adeel's name, praising his gentle self-control joyfully across the whole room.",
+          "moral": "Guarding our words with patience and gentleness makes fasting meaningful and builds warm friendships.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-327-UR",
+          "dir": "rtl",
+          "title": "روزے میں عدیل کے نرم الفاظ",
+          "story": "رمضان میں بدھ کی گرم صبح چوتھی جماعت میں دس سالہ عدیل دھوپ والی کھڑکی کے پاس بیٹھا شہد کی مکھیوں اور باغ کے ہرے پھولوں کا صاف سائنس چارٹ بناتے ہوئے کچھ بھوک اور تھکان محسوس کر رہا تھا۔ اچانک جلدباز ہم جماعت فرقان کا پاؤں کھلے بستے کی پٹی میں الجھ گیا، جس سے عدیل کی کہنی سے ٹکرا کر پیلے ہائی لائٹر کی بوندیں صاف صفحے پر پھیل گئیں! عدیل کے سینے میں فوراً غصے کی لہر دوڑی اور وہ بیس خاموش ساتھیوں کے سامنے زور سے چلانے ہی والا تھا! بس ایک خاموش لمحہ رک کر عدیل کو سحری کے وقت ابو کی پیاری نصیحت یاد آ گئی: سچا روزہ صرف شام کے افطار تک کھانا چھوڑنے کا نام نہیں، بلکہ اپنی زبان کو نرمی اور صبر کے قابو میں رکھنا بھی ہے! سخت بات کہنے کے بجائے عدیل نے گہرا سانس لیا اور پریشان فرقان سے نرمی سے مسکرا کر کہا، \"کوئی بات نہیں فرقان، غلطی سے ایسا ہو جاتا ہے!\" شکر گزار فرقان نے فوراً صاف ٹشو سے گیلی لکڑی کی میز پونچھی اور بریک میں رک کر نیا چارٹ بنانے اور رنگ بھرنے میں مدد کی، جس پر استانی حمیرا نے عدیل کے نام کے ساتھ سنہرا ستارہ لگا کر خوب تعریف کی۔",
+          "moral": "صبر اور نرمی سے اپنے الفاظ کی حفاظت کرنا روزے کو خوبصورت اور دوستی کو مضبوط بناتا ہے۔",
+          "word_count": 210
+        },
+        "rmu": {
+          "lang_code": "CS-327-RMU",
+          "dir": "ltr",
+          "title": "Roze Mein Adeel Ke Narm Alfaaz",
+          "story": "Ramzan mein Budh ki garam subah chauthi jamaat mein das saala Adeel dhoop wali khidki ke paas baitha shehad ki makkhiyon aur bagh ke hare phoolon ka saaf science chart banate hue kuch bhook aur thakan mehsoos kar raha tha. Achanak jald-baaz hum-jamaat Furqan ka paon khule baste ki patti mein ulajh gaya, jisse Adeel ki kohni se takra kar peele highlighter ki boondein saaf safhe par phail gayin! Adeel ke seene mein fauran ghusse ki lehar daudi aur woh bees khamosh sathiyon ke saamne zor se chillane hi wala tha! Bas ek khamosh lamha ruk kar Adeel ko sehri ke waqt Abbu ki pyari naseehat yaad aa gayi: sacha roza sirf shaam ke iftar tak khana chhodne ka naam nahi, balke apni zuban ko narmi aur sabar ke qabu mein rakhna bhi hai! Sakht baat kehne ke bajaye Adeel ne gehra saans liya aur pareshan Furqan se narmi se muskura kar kaha, \"Koi baat nahi Furqan, ghalti se aisa ho jata hai!\" Shukar-guzar Furqan ne fauran saaf tissue se geeli lakri ki mez ponchhi aur break mein ruk kar naya chart banane aur rang bharne mein madad ki, jis par Ustani Humaira ne Adeel ke naam ke sath sunehra sitara laga kar khoob tareef ki.",
+          "moral": "Sabar aur narmi se apne alfaaz ki hifazat karna roze ko khoobsurat aur dosti ko mazboot banata hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "calm tongue while fasting story",
+          "ramzan gentle speech kids tale",
+          "ramzan manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "روزے میں زبان نرم رکھنا کہانی",
+          "صبر اور نرم گفتاری",
+          "roze mein adeel ke narm alfaaz kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-328",
+      "category_code": "C-053",
+      "story_number_in_category": 1,
+      "topic": "The Chand Raat Bangles and Mehndi",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-328-EN",
+          "dir": "ltr",
+          "title": "Nimra's Chand Raat Bangle Box",
+          "story": "The moment Grandma spotted the thin gleaming silver Eid moon floating calmly above evening trees, cheerful cries of \"Chand Mubarak!\" rang happily across every neighborhood rooftop! Sipping chilled rose milk quickly, nine-year-old Nimra and seven-year-old sister Hina slipped on crisp embroidered cotton frocks and walked joyfully beside Ammi to Auntie Parveen's bright courtyard stall glowing warmly under golden and white string lights! Across velvet cushion trays sparkled rows of emerald green, ruby pink, and silver-trimmed glass bangles chiming softly like tiny morning bells whenever children tried them on! Choosing six shimmering green bangles neatly for each wrist, joyful Nimra sat steadily on a woven mat while Auntie Parveen traced delicate curling leaves and blooming henna flowers across both palms using cool fragrant paste! Turning gently toward the iron garden gate, observant Nimra noticed new neighbor girl Laiba standing shyly holding her little brother's hand without any colorful bangles at all! Smiling warmly, generous Nimra slipped two glittering spare silver bangles softly onto Laiba's wrist and pulled up a spare wooden stool beside Auntie Parveen so Laiba received pretty floral henna designs too, waving their cool hands happily beneath the moonlight breeze together!",
+          "moral": "Sharing Eid treats and Chand Raat sparkle with shy neighbors doubles festive joy for everyone.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-328-UR",
+          "dir": "rtl",
+          "title": "چاند رات کی چوڑیاں اور مہندی",
+          "story": "جیسے ہی دادی جان نے شام کے درختوں کے اوپر چمکتا چاندی جیسا نیا عید کا چاند دیکھا، محلے کی ہر چھت پر \"چاند مبارک!\" کی خوشی بھری آوازیں گونج اٹھیں! ٹھنڈا گلاب والا دودھ جلدی پی کر نو سالہ نمرہ اور سات سالہ بہن حنا نے کڑھائی والے صاف سوتی کپڑے پہنے اور امی کے ساتھ پروین خالہ کے روشن صحن کی دکان پر پہنچیں جو سنہری اور سفید لڑیوں میں جگمگا رہی تھی! مخملی گدوں والی ٹرے میں ہری، گلابی اور چاندی والی شیشے کی چوڑیاں صبح کی گھنٹیوں کی طرح بجتی چمک رہی تھیں! ہر کلائی کے لیے چھ ہری چمکتی چوڑیاں چن کر نمرہ چٹائی پر سکون سے بیٹھ گئی جبکہ پروین خالہ نے ٹھنڈی خوشبودار مہندی سے اس کی دونوں ہتھیلیوں پر بیل بوٹے اور کھلتے پھول رچا دیے! لوہے کے دروازے کی طرف دیکھ کر نمرہ نے دیکھا کہ نئی پڑوسن بچی لائبہ اپنے چھوٹے بھائی کا ہاتھ تھامے چوڑیوں کے بغیر شرماتے ہوئے کھڑی تھی! نمرہ نے مسکرا کر اپنی دو چاندی جیسی چوڑیاں پیار سے لائبہ کو پہنائیں اور اسٹول پاس کر کے خوبصورت مہندی لگوائی، اور سب نے چاندنی ہوا میں ہاتھ جھلاتے ہوئے خوشی منائی!",
+          "moral": "چاند رات کی خوشیاں اور چوڑیاں شرمیلے پڑوسیوں کے ساتھ بانٹنے سے تہوار کا مزہ سب کے لیے بڑھ جاتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-328-RMU",
+          "dir": "ltr",
+          "title": "Chand Raat Ki Choodiyan Aur Mehndi",
+          "story": "Jaise hi Dadi Jaan ne shaam ke darakhton ke upar chamakta chandi jaisa naya Eid ka chand dekha, mohalle ki har chhat par \"Chand Mubarak!\" ki khushi bhari aawazein goonj uthin! Thanda gulab wala doodh jaldi pee kar nau saala Nimra aur saat saala behan Hina ne kadhai wale saaf sooti kapre pehne aur Ammi ke sath Parveen Khala ke roshan sehan ki dukaan par pohanchin jo sunehri aur safed ladiyon mein jagmaga rahi thi! Makhmali gaddon wali tray mein hari, gulabi aur chandi wali sheeshe ki choodiyan subah ki ghantiyon ki tarah bajti chamak rahi thin! Har kalayi ke liye chhe hari chamakti choodiyan chun kar Nimra chatai par sukoon se baith gayi jabke Parveen Khala ne thandi khushbudaar mehndi se uski dono hatheliyon par bel-boote aur khilte phool racha diye! Lohe ke darwaze ki taraf dekh kar Nimra ne dekha ke nayi padosan bachi Laiba apne chote bhai ka haath thame choodiyon ke baghair sharmate hue khadi thi! Nimra ne muskura kar apni do chandi jaisi choodiyan pyar se Laiba ko pehnayin aur stool paas kar ke khoobsurat mehndi lagwayi, aur sab ne chandni hawa mein haath jhulate hue khushi manayi!",
+          "moral": "Chand Raat ki khushiyan aur choodiyan sharmeele padosiyon ke sath baantne se tehwar ka maza sab ke liye badh jata hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "chand raat bangles mehndi story",
+          "sharing eid joy kids tale",
+          "eid festival app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چاند رات کی چوڑیاں اور مہندی کہانی",
+          "عید کی خوشیاں بانٹنا",
+          "chand raat ki choodiyan aur mehndi kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-329",
+      "category_code": "C-053",
+      "story_number_in_category": 2,
+      "topic": "Walking Together to Eidgah",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-329-EN",
+          "dir": "ltr",
+          "title": "Faraz's Sunny Eid Morning Walk",
+          "story": "Early on bright Eid-ul-Fitr morning, nine-year-old Faraz woke happily smelling sweet toasted dates and crisp ironed cotton clothes laid neatly across his chair! Wearing his clean cream shalwar kameez and black leather shoes polished until shining like mirrors, proud Faraz stood smiling as Father dabbed one gentle drop of sweet rose scent across his shoulder! Instead of starting their noisy motorcycle inside the crowded driveway, wise Grandpa Bashir suggested strolling calmly on foot toward the wide green Eidgah field just ten sunny minutes down Cedar Avenue. Carrying a neatly rolled prayer mat under one arm while holding Grandpa's steady hand lovingly along the cool shaded sidewalk, joyful Faraz waved cheerfully to neighbors stepping outside dressed in crisp colorful kurtas, polished caps, and warm sunny smiles! Passing smiling Uncle Karim's bakery handing out tiny cardamom candies beside the grassy stone arch, Faraz spotted classmate Rayyan walking happily beside his uncle too, so both smiling families shook hands cheerfully shouting \"Eid Mubarak!\" Rolling out woven grass mats side by side beneath crisp fluttering flags and fresh rustling neem leaves, Faraz beamed gratefully feeling part of one huge cheerful neighborhood celebrating peaceful Eid morning together!",
+          "moral": "Walking calmly together to Eidgah lets us share warm greetings and feel united as one joyful community.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-329-UR",
+          "dir": "rtl",
+          "title": "سب کا مل کر عیدگاہ جانا",
+          "story": "عید الفطر کی روشن صبح سویرے نو سالہ فراز میٹھی بھنی کھجوروں کی خوشبو اور کرسی پر تہہ رکھے استری شدہ سوتی کپڑوں کو دیکھ کر خوشی سے جاگ اٹھا! صاف کریم رنگ کا شلوار قمیض اور آئینے جیسے چمکتے کالے چمڑے کے جوتے پہن کر فخر سے کھڑے فراز کے کندھے پر ابو نے میٹھی گلاب کی خوشبو کا ہلکا قطرہ لگایا! بھیڑ بھری گلی میں شور مچاتی موٹر سائیکل چلانے کے بجائے عقلمند دادا بشیر نے مشورہ دیا کہ سیڈر ایونیو پر دس منٹ کے فاصلے پر ہرے عیدگاہ میدان تک سب پیدل چہل قدمی کرتے چلیں۔ بغل میں صاف مصلے کا رول دبائے اور دادا جان کا ہاتھ پیار سے تھامے فراز نے رنگ برنگے کرتے اور چمکتی ٹوپیاں پہن کر نکلتے پڑوسیوں کو خوشی سے سلام کیا! گھاس والے پتھر کے دروازے کے پاس مسکراتے کریم چچا کی بیکری سے الائچی کی میٹھی ٹافی لیتے ہوئے فراز کا ہم جماعت ریان بھی اپنے چچا کے ساتھ آ ملا، اور دونوں خاندانوں نے خوشی سے ہاتھ ملا کر \"عید مبارک!\" کہا! لہراتے جھنڈوں اور نیم کے ہلتے پتوں کے نیچے ساتھ چٹائیاں بچھاتے ہوئے فراز نے پورے محلے کے ساتھ ایک خاندان جیسی خوبصورت اپنائیت محسوس کی۔",
+          "moral": "سب کے ساتھ مل کر سکون سے عیدگاہ پیدل جانے سے سلام دعا اور محلے کا پیارا اتحاد بڑھتا ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-329-RMU",
+          "dir": "ltr",
+          "title": "Sab Ka Mil Kar Eidgah Jaana",
+          "story": "Eid-ul-Fitr ki roshan subah sawere nau saala Faraz meethi bhuni khajooron ki khushbu aur kursi par teh rakhe istari shuda sooti kapron ko dekh kar khushi se jaag utha! Saaf cream rang ka shalwar qameez aur aaine jaise chamakte kaale chamde ke joote pehan kar fakhar se khade Faraz ke kandhe par Abbu ne meethi gulab ki khushbu ka halka qatra lagaya! Bheed bhari gali mein shor machati motorcycle chalane ke bajaye aqalmand Dada Bashir ne mashwara diya ke Cedar Avenue par das minute ke faasle par hare Eidgah maidan tak sab paidal chahal-qadmi karte chalein. Baghal mein saaf musalle ka roll dabaye aur Dada Jaan ka haath pyar se thame Faraz ne rang-birange kurte aur chamakti topiyan pehan kar nikalte padosiyon ko khushi se salam kiya! Ghaas wale pathar ke darwaze ke paas muskurate Karim Chacha ki bakery se elaichi ki meethi toffee lete hue Faraz ka hum-jamaat Rayyan bhi apne Chacha ke sath aa mila, aur dono khandanon ne khushi se haath mila kar \"Eid Mubarak!\" kaha! Lehrate jhandon aur neem ke hilte patton ke neeche sath chataiyan bichhate hue Faraz ne poore mohalle ke sath ek khandan jaisi khoobsurat apnaiyat mehsoos ki.",
+          "moral": "Sab ke sath mil kar sukoon se Eidgah paidal jaane se salam dua aur mohalle ka pyara ittehad badhta hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "walking together to eidgah story",
+          "eid morning community walk kids tale",
+          "eid festival app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مل کر عیدگاہ جانا کہانی",
+          "عید کا اتحاد اور محبت",
+          "sab ka mil kar eidgah jaana kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-330",
+      "category_code": "C-053",
+      "story_number_in_category": 3,
+      "topic": "Grandma's Sweet Sheer Khurma Bowl",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-330-EN",
+          "dir": "ltr",
+          "title": "Mahnoor's Cardamom Eid Pudding",
+          "story": "Before morning sunlight even peeked through kitchen curtains on Eid day, delicious sweet scents of roasted golden vermicelli, simmering milk, crushed green cardamom, and toasted almonds drifted merrily upstairs! Wearing her cheerful rose-pink dress neatly, eight-year-old Mahnoor hurried down quietly to climb her sturdy wooden step-stool beside Grandma Nazeer's gleaming copper pot! Stirring gently with a bright silver ladle while creamy milk bubbles steamed warmly, careful Mahnoor handled the prettiest finishing touch: sprinkling crisp chopped green pistachios, plump sweet dates, and fragrant dried pink rose petals neatly atop rows of white porcelain bowls! Seconds later, noisy seven-year-old cousin Saim dashed excitedly into the kitchen waving a big spoon, eager to snatch the very fullest bowl before anyone else even sat down! Smiling kindly, thoughtful Mahnoor gently guided Saim to help fill Grandma's covered glass thermos bowl first for sweet elderly neighbor Auntie Razia living quietly next door! Carrying the warm pudding politely across the blooming garden path together, both children beamed brightly as Auntie Razia opened her wooden door smiling warmly with grateful blessings! Returning happily to sit around their own sunny family table afterward, both cousins tasted creamy warm Sheer Khurma filled with caring neighborhood love and holiday sweetness!",
+          "moral": "Sharing Grandma's festive sweets with neighbors first makes every holiday bite taste warmer and sweeter.",
+          "word_count": 200
+        },
+        "ur": {
+          "lang_code": "CS-330-UR",
+          "dir": "rtl",
+          "title": "دادی جان کا میٹھا شیر خورمہ",
+          "story": "عید کی صبح کھڑکی کے پردوں سے دھوپ جھانکنے سے پہلے ہی تانبے کی دیگچی سے بھنی سنہری سویوں، پکتے گاڑھے دودھ، پسی ہری الائچی اور تلے باداموں کی میٹھی خوشبو اوپر تک پھیل گئی! اپنا گلابی لباس پہن کر آٹھ سالہ ماہ نور خوشی سے نیچے آئی اور دادی نظیر کے پاس لکڑی کے مضبوط اسٹول پر کھڑی ہو گئی! چمکتے چاندی جیسے چمچ سے آہستہ ہلاتے ہوئے ماہ نور نے سفید چینی کے پیالوں پر کٹے ہوئے ہرے پستے، نرم میٹھی کھجوریں اور خوشبودار گلاب کی خشک پتیاں سجانے کا پیارا کام سنبھالا! چند لمحوں بعد سات سالہ کزن صائم بڑا چمچ ہلاتا ہوا کچن میں دوڑا آیا تاکہ سب کے بیٹھنے سے پہلے سب سے بھرا پیالہ خود اٹھا لے! مسکراتے ہوئے ماہ نور نے پیار سے صائم کو پہلے برابر میں تنہا رہنے والی بزرگ رضیہ خالہ کے لیے گرم شیشے والا ڈھکا تھرماس پیالہ بھرنے پر راضی کیا! پھولوں والے باغ کے راستے سے پیالہ پہنچا کر دونوں بچے خوش ہو گئے جب رضیہ خالہ نے لکڑی کا دروازہ کھول کر مسکراتے ہوئے پیاری دعائیں دیں! پھر گھر کی روشن میز پر لوٹ کر میٹھا شیر خورمہ محلے کی محبت سے بے حد لذیذ لگا!",
+          "moral": "تہوار کی مٹھائی پہلے پڑوسیوں کے ساتھ بانٹنے سے ہر نوالے میں محبت اور مٹھاس بڑھ جاتی ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-330-RMU",
+          "dir": "ltr",
+          "title": "Dadi Jaan Ka Meetha Sheer Khurma",
+          "story": "Eid ki subah khidki ke pardon se dhoop jhaankne se pehle hi taambe ki degchi se bhuni sunehri seviyon, pakte gaarhe doodh, pisi hari elaichi aur tale badamon ki meethi khushbu upar tak phail gayi! Apna gulabi libas pehan kar aath saala Mahnoor khushi se neeche aayi aur Dadi Nazeer ke paas lakri ke mazboot stool par khadi ho gayi! Chamakte chandi jaise chamach se aahista hilate hue Mahnoor ne safed cheeni ke pyalon par kate hue hare piste, narm meethi khajoorein aur khushbudaar gulab ki khushk pattiyan sajane ka pyara kaam sambhala! Chand lamhon baad saat saala cousin Saim bada chamach hilata hua kitchen mein dauda aaya taake sab ke baithne se pehle sab se bhara pyala khud utha le! Muskurate hue Mahnoor ne pyar se Saim ko pehle barabar mein tanha rehne wali buzurg Razia Khala ke liye garam sheeshe wala dhaka thermos pyala bharne par razi kiya! Phoolon wale bagh ke raste se pyala pohancha kar dono bache khush ho gaye jab Razia Khala ne lakri ka darwaza khol kar muskurate hue pyari duayein dein! Phir ghar ki roshan mez par laut kar meetha Sheer Khurma mohalle ki mohabbat se be-had lazeez laga!",
+          "moral": "Tehwar ki mithai pehle padosiyon ke sath baantne se har niwale mein mohabbat aur mithas badh jaati hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "grandma sweet sheer khurma story",
+          "eid dessert sharing kids tale",
+          "eid family app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادی جان کا شیر خورمہ کہانی",
+          "عید کی مٹھائی اور پڑوسی",
+          "dadi jaan ka meetha sheer khurma kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-331",
+      "category_code": "C-053",
+      "story_number_in_category": 4,
+      "topic": "Two New Kurtas for Eid Morning",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-331-EN",
+          "dir": "ltr",
+          "title": "Daud and Kashif's Sky-Blue Kurtas",
+          "story": "For two whole busy weeks before Eid, skilled Tailor Master Idris stitched two handsome matching sky-blue cotton kurtas trimmed with neat white thread embroidery along the collars for ten-year-old Daud and seven-year-old brother Kashif! On bright Eid morning, both cheerful brothers dressed early and admired their crisp sleeves proudly beside Mother's sunny dining table set warmly with toasted parathas, golden honey, and steaming cardamom tea! Jumping up eagerly to reach the bread plate first, clumsy excited Kashif accidentally brushed his crisp blue cuff straight against an open glass jar lid sticky with bright yellow mango jam! Blinking quickly as a bright golden smudge stained his sleeve, little Kashif's lip trembled sadly right before Uncle Wasim's smiling family rang the front doorbell! Stepping beside him immediately instead of teasing him once, caring big brother Daud gently hugged Kashif's shoulders calmly! While Mother dabbed cool soapy water over the jam spot with a soft towel and hung the damp blue kurta neatly across the sunny courtyard clothesline, generous Daud proudly buttoned his own crisp cream embroidered cotton waistcoat snugly over Kashif's clean spare white shirt so both brothers greeted guests joyfully together on the porch swing without missing one happy Eid photo!",
+          "moral": "Kind brothers help calm tears swiftly and share cheerfully when holiday accidents happen.",
+          "word_count": 200
+        },
+        "ur": {
+          "lang_code": "CS-331-UR",
+          "dir": "rtl",
+          "title": "عید کی صبح کے لیے دو نئے کرتے",
+          "story": "عید سے پہلے دو پورے ہفتوں تک ماہر درزی ادریس چچا نے دس سالہ داؤد اور سات سالہ بھائی کاشف کے لیے کالر پر سفید کڑھائی والے دو خوبصورت آسمانی نیلے سوتی کرتے سلے! عید کی روشن صبح دونوں خوش بھائی جلدی تیار ہوئے اور امی کی دھوپ والی میز کے پاس فخر سے کھڑے ہوئے جہاں گرم پراٹھے، سنہرا شہد اور الائچی کی چائے سجی تھی! روٹی کی پلیٹ پہلے اٹھانے کے لیے اچھلتے وقت جلدباز کاشف کی نئی نیلی آستین کھلے ہوئے پیلے آم کے جیم والے ڈھکن سے لگ گئی! آستین پر چمکدار پیلا داغ دیکھ کر ننھے کاشف کی آنکھوں میں وسیم چچا کے خاندان کی گھنٹی بجنے سے پہلے آنسو آ گئے! مذاق اڑانے کے بجائے مہربان بڑے بھائی داؤد نے پیار سے کاشف کو گلے لگا کر تسلی دی! جب امی نے نرم کپڑے اور ٹھنڈے صابن والے پانی سے داغ دھو کر نیلا کرتا صحن کی دھوپ والی تار پر سکھانے لٹکایا، تب سخی داؤد نے فورا اپنی سفید کڑھائی والی واسکٹ کاشف کی صاف سفید قمیض پر پہنا دی، جس سے دونوں بھائیوں نے برآمدے کے جھولے پر مہمانوں کا استقبال کیا اور عید کی پیاری تصویریں بنوائیں!",
+          "moral": "مہربان بہن بھائی چھوٹے حادثات پر گھبراہٹ دور کرتے ہیں اور تہوار کی خوشی پیار سے بانٹتے ہیں۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-331-RMU",
+          "dir": "ltr",
+          "title": "Eid Ki Subah Ke Liye Do Naye Kurte",
+          "story": "Eid se pehle do poore hafton tak mahir darzi Idris Chacha ne das saala Daud aur saat saala bhai Kashif ke liye collar par safed kadhai wale do khoobsurat aasmani neele sooti kurte sile! Eid ki roshan subah dono khush bhai jaldi tayar hue aur Ammi ki dhoop wali mez ke paas fakhar se khade hue jahan garam parathe, sunehra shehad aur elaichi ki chai saji thi! Roti ki plate pehle uthane ke liye uchhalte waqt jald-baaz Kashif ki nayi neeli aasteen khule hue peele aam ke jam wale dhakkan se lag gayi! Aasteen par chamakdar peela daagh dekh kar nanhe Kashif ki aankhon mein Wasim Chacha ke khandan ki ghanti bajne se pehle aansu aa gaye! Mazaq udaane ke bajaye meherban bade bhai Daud ne pyar se Kashif ko gale laga kar tasalli di! Jab Ammi ne narm kapre aur thande sabun wale paani se daagh dho kar neela kurta sehan ki dhoop wali taar par sukhane latkaya, tab sakhi Daud ne fauran apni safed kadhai wali waistcoat Kashif ki saaf safed qameez par pehna di, jisse dono bhaiyon ne baramde ke jhoole par mehmaanon ka istaqbal kiya aur Eid ki pyari tasweerein banwayin!",
+          "moral": "Meherban behan bhai chote hadsaat par ghabrahat door karte hain aur tehwar ki khushi pyar se baant'te hain.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "two new kurtas eid morning story",
+          "brother kindness eid outfit kids tale",
+          "eid festival app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "عید کے دو نئے کرتے کہانی",
+          "بھائی کی ہمدردی اور محبت",
+          "eid ki subah ke liye do naye kurte kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-71",
+  "generated_at": "2026-12-02T13:19:35.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-347",
+      "story_number": 5,
+      "topic": "Spreading Peace with Assalam-o-Alaikum",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-348",
+      "story_number": 6,
+      "topic": "Listening Quietly During the Friday Gathering",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Jummah Mubarak & Mosque Manners",
+      "category_code": "C-055",
+      "story_code": "CS-349",
+      "story_number": 7,
+      "topic": "Lining Up Shoes Neatly at the Masjid",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-350",
+      "story_number": 1,
+      "topic": "Returning a Lost Wallet at the Bazaar",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-351",
+      "story_number": 2,
+      "topic": "Speaking Softly to Parents and Elders",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "greeting neighbors first kids tale",
+      "سلام میں پہل کرنا",
+      "mosque silence manners kids tale",
+      "مسجد میں توجہ سے سننا",
+      "neat mosque manners kids tale",
+      "نظم و ضبط اور خدمت",
+      "honesty integrity kids tale",
+      "ایمانداری اور امانت داری",
+      "respectful gentle voice kids tale",
+      "نرم گفتاری اور ادب"
+    ],
+    "long_tail_keywords": [
+      "spreading peace assalam o alaikum story",
+      "السلام علیکم سے سلامتی کہانی",
+      "assalam o alaikum se salamti phailana kahani",
+      "listening quietly friday gathering story",
+      "جمعہ کے اجتماع میں خاموشی کہانی",
+      "jummah ke ijtima mein khamoshi se sunna kahani",
+      "lining up shoes masjid story",
+      "مسجد میں جوتے ترتیب سے رکھنا کہانی",
+      "masjid mein joote tarteeb se rakhna kahani",
+      "returning lost wallet bazaar story",
+      "بازار میں گمشدہ بٹوا لوٹانا کہانی",
+      "bazaar mein gumshuda batwa wapas lautana kahani",
+      "speaking softly parents elders story",
+      "والدین اور بزرگوں سے نرمی کہانی",
+      "walidain aur buzurgon se narmi se baat karna kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-347": {
+      "EN": 204,
+      "URDU": 205,
+      "ROMAN": 199,
+      "status": "Valid"
+    },
+    "CS-348": {
+      "EN": 193,
+      "URDU": 195,
+      "ROMAN": 189,
+      "status": "Valid"
+    },
+    "CS-349": {
+      "EN": 193,
+      "URDU": 190,
+      "ROMAN": 185,
+      "status": "Valid"
+    },
+    "CS-350": {
+      "EN": 193,
+      "URDU": 198,
+      "ROMAN": 194,
+      "status": "Valid"
+    },
+    "CS-351": {
+      "EN": 194,
+      "URDU": 201,
+      "ROMAN": 200,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-347": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-348": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-349": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-350": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-351": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "351 / 401",
+    "last_completed_story_code": "CS-351",
+    "next_pending_batch": "batch-72",
+    "remaining_stories": 50
+  }
+}

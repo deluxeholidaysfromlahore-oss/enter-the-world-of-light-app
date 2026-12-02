@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-65",
+  "category_code": [
+    "C-051",
+    "C-052"
+  ],
+  "story_codes": [
+    "CS-317",
+    "CS-318",
+    "CS-319",
+    "CS-320",
+    "CS-321"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-317",
+      "category_code": "C-051",
+      "story_number_in_category": 4,
+      "topic": "Finishing Homework Before Sunset Play",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-317-EN",
+          "dir": "ltr",
+          "title": "Saad's Golden-Hour Football Rule",
+          "story": "Nine-year-old Saad loved playing cheerful street football outside with his neighbors every sunny afternoon before dusk! However, Saad kept postponing his daily Math sums and Urdu handwriting until dark evening after dinner when sleepy eyelids drooped heavy over wooden desks. One windy Tuesday afternoon, rushing inside tired after evening play, sleepy Saad copied three subtraction columns crookedly, smudged ink across his neat notebook margin, and missed twenty minutes of bedtime story reading correcting messy pages! Next afternoon after returning home from school, wise Mother served a tall glass of cool milk beside his sunlit study chair and introduced the Golden-Hour Homework Rule: finish school assignments peacefully during bright afternoon light while fresh energy stays high, then enjoy carefree outdoor games until orange sunset! Grumbling slightly at first, Saad opened his crisp yellow workbook right at three-thirty. Without noisy interruptions or sleepy yawns, every neat subtraction sum and tidy Urdu line finished smoothly in twenty-five calm minutes! Zipping his clean bag shut early, relieved Saad laced his blue canvas sneakers and dashed onto the grass lawn, enjoying forty joyful minutes kicking goals freely without worrying once about unfinished homework waiting inside!",
+          "moral": "Finishing schoolwork first while your mind is fresh leaves outdoor playtime completely calm and worry-free.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-317-UR",
+          "dir": "rtl",
+          "title": "شام کے کھیل سے پہلے ہوم ورک",
+          "story": "نو سالہ سعد کو ہر روشن دوپہر غروب آفتاب سے پہلے محلے کے دوستوں کے ساتھ گلی میں فٹ بال کھیلنا بہت پسند تھا! مگر سعد اپنے روزانہ کے حساب کے سوال اور اردو خوشخطی رات کے کھانے کے بعد تک ٹالتا رہتا جب نیند سے بھاری پلکیں میز پر جھکنے لگتیں۔ منگل کی شام کھیل سے تھک کر اندر آتے ہی نیند بھرے سعد نے تفریق کے تین سوال ٹیڑھے لکھے، صاف کاپی کے حاشیے پر سیاہی پھیلا دی، اور خراب صفحے درست کرنے میں سونے سے پہلے کی کہانی کے بیس منٹ گنوا بیٹھا! اگلے روز اسکول سے واپسی پر عقلمند امی نے دھوپ والی کرسی کے پاس ٹھنڈے دودھ کا گلاس رکھا اور سنہری وقت کا اصول سکھایا: دن کی روشن روشنی میں تازہ ذہن کے ساتھ ہوم ورک پورا کرو، پھر بے فکر ہو کر غروب تک باہر کھیلو! پہلے ذرا جھجکتے ہوئے سعد نے ساڑھے تین بجے پیلی کاپی کھولی، اور بغیر تھکان یا جمائی کے پچیس پرسکون منٹوں میں سارا کام صاف مکمل کر لیا! بستہ بند کر کے خوش سعد نے نیلے جوتے پہنے اور گھاس پر چالیس منٹ خوب گول کیے بغیر کسی ادھورے کام کی فکر کے!",
+          "moral": "ذہن تازہ ہونے پر پہلے اسکول کا کام مکمل کرنے سے کھیل کا وقت بالکل بے فکر اور خوشگوار گزرتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-317-RMU",
+          "dir": "ltr",
+          "title": "Shaam Ke Khel Se Pehle Homework",
+          "story": "Nau saala Saad ko har roshan dopehar ghuroob-e-aftab se pehle mohalle ke doston ke sath gali mein football khelna bohot pasand tha! Magar Saad apne rozana ke hisab ke sawal aur Urdu khush-khati raat ke khane ke baad tak taalta rehta jab neend se bhaari palkein mez par jhukne lagtin. Mangal ki shaam khel se thak kar andar aate hi neend bhare Saad ne tafreeq ke teen sawal terhe likhe, saaf copy ke hashiye par siyahi phaila di, aur kharab safhe durust karne mein sone se pehle ki kahani ke bees minute ganwa baitha! Agle roz school se wapsi par aqalmand Ammi ne dhoop wali kursi ke paas thande doodh ka glass rakha aur sunehri waqt ka usool sikhaya: din ki roshan roshni mein taza zehan ke sath homework poora karo, phir be-fikr ho kar ghuroob tak bahar khelo! Pehle zara jhijhakte hue Saad ne saarhe teen baje peeli copy kholi, aur baghair thakan ya jamayi ke pachis pur-sukoon minaton mein saara kaam saaf mukammal kar liya! Basta band kar ke khush Saad ne neele joote pehne aur ghaas par chalis minute khoob goal kiye baghair kisi adhoore kaam ki fikr ke!",
+          "moral": "Zehan taza hone par pehle school ka kaam mukammal karne se khel ka waqt bilkul be-fikr aur khushgawar guzarta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "finishing homework before sunset play story",
+          "golden hour study rule kids tale",
+          "time management app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شام کے کھیل سے پہلے ہوم ورک کہانی",
+          "وقت کی پابندی اور توجہ",
+          "shaam ke khel se pehle homework kahani",
+          "bachon ki time stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-318",
+      "category_code": "C-051",
+      "story_number_in_category": 5,
+      "topic": "Saving Ten Minutes Every Morning",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-318-EN",
+          "dir": "ltr",
+          "title": "Maha's Bedtime Backpack Basket",
+          "story": "Every morning before school, ten-year-old Maha raced anxiously up and down stairs hunting for loose hair clips, dull wooden pencils, and her misplaced blue plastic ruler inside crowded desk drawers. Because small searches stole precious morning time, Maha gulped warm milk standing near the gate while the green school van honked impatiently outside! Watching tidy Aunt Saima pack her teacher's leather tote effortlessly before sleeping on Sunday night, observant Maha asked how mornings looked so calm for her aunt. Smiling warmly, Aunt Saima shared her Ten-Minute Night Prep secret: spend just ten quiet minutes before bedtime lining up polished shoes, sharpening two pencils, slipping geometry boxes cleanly inside backpacks, and pinning neat hair ribbons beside folded uniforms! Trying Aunt Saima's tidy evening basket right before sleep, Maha smoothed every stray item swiftly into place before switching off her bedside lamp. Next morning, sunlight felt wonderfully calm and unhurried! Dressing swiftly without frantic searches, Maha sat peacefully at the dining table eating hot golden omelet toast with her little brother Daniyal, stepping onto the sunlit porch ten full minutes early to listen happily to cheerful sparrows singing across the quiet morning garden!",
+          "moral": "Spending ten calm minutes preparing at night saves stress and brings peaceful mornings.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-318-UR",
+          "dir": "rtl",
+          "title": "ہر صبح دس منٹ کی بچت",
+          "story": "اسکول سے پہلے ہر صبح دس سالہ ماہا گھبراہٹ میں سیڑھیوں پر اوپر نیچے بھاگتی اور بھری درازوں میں بالوں کی کلپیں، کند پینسلیں اور کھویا ہوا نیلا پیمانہ ڈھونڈتی رہتی! ان چھوٹی تلاشوں میں قیمتی وقت ضائع ہونے کی وجہ سے ماہا دروازے پر کھڑے ہو کر گرم دودھ پیتی جبکہ باہر ہری اسکول وین ہارن بجاتی رہتی! اتوار کی رات سونے سے پہلے صائمہ خالہ کو اپنا بستہ آرام سے سمیٹتے دیکھ کر ماہا نے پوچھا کہ ان کی صبح اتنی پرسکون کیسے ہوتی ہے؟ صائمہ خالہ نے مسکرا کر دس منٹ کی رات والی تیاری کا راز بتایا: سونے سے پہلے صرف دس پرسکون منٹ نکال کر چمکتے جوتے قطار میں رکھو، دو پینسلیں تراشو، جیومیٹری باکس بستے میں رکھو اور تہہ کی وردی کے پاس ربن سجا دو! خالہ کی ٹوکری والا طریقہ آزما کر ماہا نے بتی بجھانے سے پہلے ہر چیز سلیقے سے رکھی۔ اگلی صبح بغیر دوڑ دھوپ کے اس نے چھوٹے بھائی دانیال کے ساتھ میز پر بیٹھ کر گرم آملیٹ توس کھایا اور دس منٹ پہلے برآمدے میں آ کر باغ کی پیاری چڑیوں کے گیت خوشی سے سنے!",
+          "moral": "رات کو سونے سے پہلے دس منٹ تیاری میں لگانے سے صبح کی گھبراہٹ ختم ہو کر سکون ملتا ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-318-RMU",
+          "dir": "ltr",
+          "title": "Har Subah Das Minute Ki Bachat",
+          "story": "School se pehle har subah das saala Maha ghabrahat mein seedhiyon par upar neeche bhaagti aur bhari darazon mein baalon ki clipein, kund pencilein aur khoya hua neela paimana dhoondti rehti! In choti talashon mein qeemti waqt zaya hone ki wajah se Maha darwaze par khade ho kar garam doodh peeti jabke bahar hari school van horn bajati rehti! Itwar ki raat sone se pehle Saima Khala ko apna basta aaram se samet'te dekh kar Maha ne poocha ke unki subah itni pur-sukoon kaise hoti hai? Saima Khala ne muskura kar das minute ki raat wali tayari ka raaz bataya: sone se pehle sirf das pur-sukoon minute nikaal kar chamakte joote qatar mein rakho, do pencilein tarasho, geometry box baste mein rakho aur teh ki wardi ke paas ribbon saja do! Khala ki tokri wala tareeqa aazma kar Maha ne batti bujhane se pehle har cheez saleeqe se rakhi. Agli subah baghair daud dhoop ke usne chote bhai Daniyal ke sath mez par baith kar garam omelet toast khaya aur das minute pehle baramde mein aa kar bagh ki pyari chidiyon ke geet khushi se sune!",
+          "moral": "Raat ko sone se pehle das minute tayari mein lagane se subah ki ghabrahat khatam ho kar sukoon milti hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "saving ten minutes every morning story",
+          "bedtime backpack prep kids tale",
+          "time management app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہر صبح دس منٹ بچانا کہانی",
+          "رات کی تیاری اور سلیقہ",
+          "har subah das minute ki bachat kahani",
+          "bachon ki time stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-319",
+      "category_code": "C-051",
+      "story_number_in_category": 6,
+      "topic": "Tiny Steps Toward a Big Goal",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-319-EN",
+          "dir": "ltr",
+          "title": "Raza's Ten Yellow Paper Squares",
+          "story": "Nine-year-old Raza stared frozen at his wooden bedroom table where twenty thick wildlife library books sat piled beside an empty cardboard box for his upcoming ten-day school science exhibition. Hoping to conquer the giant mountain in one single afternoon, eager Raza read four hurried pages, cut two crooked cardboard windmill blades, grew dizzy from rushing, and sighed sadly ready to give up completely! Stepping quietly onto the porch where Grandpa Saleem carefully watered brick garden beds, discouraged Raza admitted his huge project felt impossible. Pointing gently toward their tall brick courtyard wall, wise Grandpa asked how masons raised something so sturdy without breaking their backs. \"Brick by single brick, Grandpa!\" Raza answered brightly. Smiling warmly, Grandpa handed Raza ten crisp yellow paper squares and a blue marker: write just two book chapters and one neat cardboard piece onto each tiny square, finishing one yellow square calmly every afternoon! Stacking each finished square proudly into a clear glass jar day after day, steady Raza never felt overwhelmed once. On exhibition Friday, proud Raza carried his spinning cardboard windmill and neat nature notes joyfully into class, smiling at how small daily steps build giant dreams!",
+          "moral": "Big goals become easy and enjoyable when broken into small steady daily steps.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-319-UR",
+          "dir": "rtl",
+          "title": "بڑے مقصد کی طرف ننھے قدم",
+          "story": "نو سالہ رضا کمرے کی لکڑی والی میز کو حیرت سے دیکھ رہا تھا جہاں دس دن بعد آنے والی اسکول سائنس نمائش کے لیے جنگلی حیات کی بیس موٹی کتابیں اور ایک خالی گتے کا ڈبہ رکھا تھا۔ ایک ہی دوپہر میں اتنا بڑا کام نمٹانے کے شوق میں رضا نے جلدی میں چار صفحے پڑھے، گتے کے دو ٹیڑھے پنکھے کاٹے، جلدبازی سے تھک کر چکرا گیا اور ہار ماننے لگا! برآمدے میں اینٹوں کی کیاری کو پانی دیتے ہوئے دادا سلیم سے رضا نے اداس ہو کر کہا کہ اتنا بڑا کام ناممکن لگتا ہے۔ صحن کی اونچی اینٹوں والی دیوار کی طرف اشارہ کر کے عقلمند دادا جان نے پوچھا کہ مستری اتنی مضبوط دیوار کیسے بناتے ہیں؟ رضا مسکرا کر بولا، \"ایک ایک اینٹ رکھ کر، دادا جان!\" دادا جان نے اسے دس پیلے کاغذ کے چوکور ٹکڑے دیے تاکہ روز صرف دو باب اور گتے کا ایک صاف ٹکڑا پورا کر کے پرچی شیشے کے مرتبان میں ڈالتا جائے! روز ایک ننھا قدم اٹھانے سے جمعہ کو رضا اپنا گھومتا ہوا گتے کا ونڈ مل اور صاف تحریریں فخر سے کلاس میں لے آیا!",
+          "moral": "بڑے سے بڑا ہدف بھی روزانہ کے چھوٹے اور مستقل قدموں سے آسان اور خوشگوار بن جاتا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-319-RMU",
+          "dir": "ltr",
+          "title": "Bade Maqsad Ki Taraf Nanhe Qadam",
+          "story": "Nau saala Raza kamre ki lakri wali mez ko hairat se dekh raha tha jahan das din baad aane wali school science numaish ke liye jangli hayat ki bees moti kitabein aur ek khali gatte ka dabba rakha tha. Ek hi dopehar mein itna bada kaam nimtane ke shauq mein Raza ne jaldi mein chaar safhe parhe, gatte ke do terhe pankhe kaate, jald-baazi se thak kar chakra gaya aur haar maanne laga! Baramde mein eenton ki kyari ko paani dete hue Dada Saleem se Raza ne udaas ho kar kaha ke itna bada kaam namumkin lagta hai. Sehan ki oonchi eenton wali deewar ki taraf ishara kar ke aqalmand Dada Jaan ne poocha ke mistri itni mazboot deewar kaise banate hain? Raza muskura kar bola, \"Ek ek eent rakh kar, Dada Jaan!\" Dada Jaan ne use das peele kaghaz ke chaukoor tukde diye taake roz sirf do baab aur gatte ka ek saaf tukda poora kar ke parchi sheeshe ke martaban mein daalta jaye! Roz ek nanha qadam uthane se Jummah ko Raza apna ghoomta hua gatte ka windmill aur saaf tehreerein fakhar se class mein le aaya!",
+          "moral": "Bade se bada hadaf bhi rozana ke chote aur mustaqil qadamon se aasan aur khushgawar ban jata hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "tiny steps toward big goal story",
+          "breaking projects into steps kids tale",
+          "focus goals app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بڑے مقصد کی طرف چھوٹے قدم کہانی",
+          "ہدف اور مستقل مزاجی",
+          "bade maqsad ki taraf nanhe qadam kahani",
+          "bachon ki time stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-320",
+      "category_code": "C-052",
+      "story_number_in_category": 1,
+      "topic": "Waking Up for Sehri with Grandpa",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-320-EN",
+          "dir": "ltr",
+          "title": "Omar's Pre-Dawn Lantern Table",
+          "story": "During peaceful Ramzan evenings, eight-year-old Omar always asked Grandpa Yusuf before bedtime to wake him gently for warm family Sehri before sunrise. Although sleeping late beneath thick cozy quilts felt tempting on cool mornings, Omar loved sharing the quiet pre-dawn table glowing warmly beneath one yellow kitchen lamp! At four o'clock in the calm starry darkness, Grandpa Yusuf tapped Omar's shoulder softly while neighborhood rooftops slept peacefully outside. Blinking sleepy eyes open bravely, Omar splashed cool clean water across his cheeks, wrapped a soft plaid shawl snugly around his shoulders, and tiptoed carefully beside six-year-old sister Nadia into the fragrant kitchen. Steam rose invitingly off crisp flaky parathas, cool creamy yogurt, sweet brown dates, and tall steel tumblers of chilled sweet lassi Mother poured kindly. While everyone ate calmly together before morning light appeared, smiling Grandpa Yusuf shared warm childhood stories of gentle neighborhood drummers walking quiet streets years ago! Feeling cheerful, thankful, and warmly loved beside glowing family faces, Omar sipped cool water gratefully before going back to cozy rest, treasuring peaceful pre-dawn Ramzan moments shared quietly beside wise Grandpa Yusuf across the bright glowing room.",
+          "moral": "Waking calmly together for family Sehri brings warm memories, gratitude, and joyful closeness.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-320-UR",
+          "dir": "rtl",
+          "title": "دادا جان کے ساتھ سحری کا وقت",
+          "story": "رمضان کی پرسکون راتوں میں آٹھ سالہ عمر سونے سے پہلے ہمیشہ دادا یوسف سے کہتا تھا کہ صبح سویرے خاندان کے ساتھ گرم سحری کے لیے اسے نرمی سے جگا دیں۔ اگرچہ ٹھنڈی صبح گرم لحاف کے اندر سوتے رہنا دلچسپ لگتا تھا، مگر عمر کو کچن کے پیلے بلب کی روشنی میں سجی پرسکون میز پر بیٹھنا بے حد پسند تھا! تاروں بھری خاموش رات میں چار بجے دادا یوسف نے عمر کا کندھا پیار سے تھپتھپایا جبکہ باہر محلے کی چھتیں سکون سے سو رہی تھیں۔ نیند بھری آنکھیں ہمت سے کھول کر عمر نے چہرے پر ٹھنڈا صاف پانی ڈالا، اونی شال کندھوں پر لپیٹی اور چھ سالہ بہن نادیہ کے ساتھ آہستہ قدموں سے خوشبودار کچن میں آیا۔ خستہ گرم پراٹھوں سے بھاپ اٹھ رہی تھی اور میز پر ٹھنڈا دہی، میٹھی بھوری کھجوریں اور میٹھی لسی کے اسٹیل گلاس رکھے تھے جو امی نے پیار سے سجائے تھے۔ سب کے کھانے کے دوران دادا جان نے پرانے وقتوں میں گلیوں میں ڈھول بجا کر جگانے والوں کے پیارے قصے سنائے، اور عمر نے شکرگزاری اور خوشی کے ساتھ روشن خاندانی سحری کا خوب مزہ لیا۔",
+          "moral": "خاندان کے ساتھ سحری کے لیے محبت سے جاگنا شکرگزاری، اپنائیت اور خوبصورت یادیں دیتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-320-RMU",
+          "dir": "ltr",
+          "title": "Dada Jaan Ke Sath Sehri Ka Waqt",
+          "story": "Ramzan ki pur-sukoon raaton mein aath saala Omar sone se pehle hamesha Dada Yusuf se kehta tha ke subah sawere khandan ke sath garam Sehri ke liye use narmi se jaga dein. Agarche thandi subah garam lihaaf ke andar sote rehna dilchasp lagta tha, magar Omar ko kitchen ke peele bulb ki roshni mein saji pur-sukoon mez par baithna be-had pasand tha! Taaron bhari khamosh raat mein chaar baje Dada Yusuf ne Omar ka kandha pyar se thapthapaya jabke bahar mohalle ki chhatein sukoon se so rahi thin. Neend bhari aankhein himmat se khol kar Omar ne chehre par thanda saaf paani daala, ooni shawl kandhon par lapeti aur chhe saala behan Nadia ke sath aahista qadamon se khushbudaar kitchen mein aaya. Khasta garam parathon se bhaap uth rahi thi aur mez par thanda dahi, meethi bhoori khajoorein aur meethi lassi ke steel glass rakhe the jo Ammi ne pyar se sajaye the. Sab ke khane ke dauran Dada Jaan ne purane waqton mein galiyon mein dhol baja kar jagane walon ke pyare qisse sunaye, aur Omar ne shukar-guzari aur khushi ke sath roshan khandani Sehri ka khoob maza liya.",
+          "moral": "Khandan ke sath Sehri ke liye mohabbat se jaagna shukar-guzari, apnaiyat aur khoobsurat yaadein deta hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "waking up for sehri grandpa story",
+          "ramzan family pre dawn table kids tale",
+          "ramzan app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادا جان کے ساتھ سحری کہانی",
+          "رمضان کی خاندانی محبت",
+          "dada jaan ke sath sehri ka waqt kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-321",
+      "category_code": "C-052",
+      "story_number_in_category": 2,
+      "topic": "The Neighborhood Iftar Tray",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-321-EN",
+          "dir": "ltr",
+          "title": "Fiza's Shining Brass Iftar Tray",
+          "story": "Every breezy Ramzan afternoon at five o'clock, nine-year-old Fiza tied on her cheerful flower apron to help Ammi dress their shining round brass Iftar tray! Across crisp white paper doilies, Fiza carefully arranged glossy sweet dates, golden crispy potato pakoras, fresh green mint chutney, and cool ruby watermelon wedges sliced cleanly by Ammi. Glancing happily at the brimming platter, Fiza asked brightly why Ammi always prepared extra portions larger than their own dining table needed. Smiling gently while tucking a spotless embroidered cloth over the warm dish, Ammi explained that sending even one loving plate across neighborhood doorsteps multiplies Ramzan warmth across the entire street! Holding the warm tray steady beside Father down the shaded stone steps, Fiza knocked politely at Auntie Rukhsana's green wooden gate next door first, receiving warm hugs and glowing thankful smiles. Walking toward the street corner next, thoughtful Fiza also handed a neat warm box and chilled mint juice cleanly to hardworking elderly watchman Baba Rafiq resting beside his gatehouse stool! Returning home cradling Auntie Rukhsana's warm bowl of sweet vermicelli dessert, Fiza smiled proudly, realizing neighborhood Iftar trays carry friendship in happy circles!",
+          "moral": "Sharing neighborhood Iftar trays spreads warmth, friendship, and thoughtful care across every doorstep.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-321-UR",
+          "dir": "rtl",
+          "title": "محلے کی چمکتی افطار ٹرے",
+          "story": "رمضان کی ہر خوشگوار سہ پہر پانچ بجے نو سالہ فضا اپنا پھولوں والا ایپرن باندھ کر امی کے ساتھ پیتل کی چمکتی گول افطار ٹرے سجانے میں مدد کرتی تھی! سفید کاغذی سجاوٹ پر فضا نے پیار سے چمکدار میٹھی کھجوریں، سنہرے خستہ آلو کے پکوڑے، تازہ ہرے پودینے کی چٹنی اور امی کے کاٹے ہوئے ٹھنڈے لال تربوز کے قتلے سجائے۔ بھری ہوئی ٹرے دیکھ کر فضا نے پوچھا کہ امی ہمیشہ اپنی میز سے زیادہ کھانا کیوں بناتی ہیں؟ گرم برتن پر کڑھائی والا صاف کپڑا ڈھکتے ہوئے امی نے مسکرا کر سمجھایا کہ پڑوس کے دروازے پر پیار سے ایک پلیٹ بھیجنے سے پوری گلی میں رمضان کی خوشیاں دوگنی ہو جاتی ہیں! ابو کے ساتھ ٹھنڈی سیڑھیوں سے اتر کر فضا نے پہلے برابر والی رخسانہ خالہ کے ہرے دروازے پر ادب سے دستک دی اور پیاری دعائیں لیں۔ پھر گلی کے کونے پر بیٹھے محنتی بزرگ چوکیدار بابا رفیق کو بھی گرم ڈبہ اور ٹھنڈا پودینہ شربت دیا! رخسانہ خالہ کی بھیجی میٹھی سویاں لے کر لوٹتے ہوئے فضا نے جانا کہ افطار کی ٹرے محبت کو گلی میں گھماتی ہے!",
+          "moral": "محلے میں افطار کی ٹرے بانٹنے سے ہر دروازے پر محبت، دوستی اور خوشیاں پھیلتی ہیں۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-321-RMU",
+          "dir": "ltr",
+          "title": "Mohalle Ki Chamakti Iftar Tray",
+          "story": "Ramzan ki har khushgawar seh-pehar paanch baje nau saala Fiza apna phoolon wala apron baandh kar Ammi ke sath peetal ki chamakti gol iftar tray sajane mein madad karti thi! Safed kaghazi sajawat par Fiza ne pyar se chamakdar meethi khajoorein, sunehre khasta aalu ke pakore, taza hare podeene ki chutney aur Ammi ke kaate hue thande laal tarbooz ke qatle sajaye. Bhari hui tray dekh kar Fiza ne poocha ke Ammi hamesha apni mez se zyada khana kyun banati hain? Garam bartan par kadhai wala saaf kapra dhakte hue Ammi ne muskura kar samjhaya ke pados ke darwaze par pyar se ek plate bhejne se poori gali mein Ramzan ki khushiyan dugni ho jaati hain! Abbu ke sath thandi seedhiyon se utar kar Fiza ne pehle barabar wali Rukhsana Khala ke hare darwaze par adab se dastak di aur pyari duayein lein. Phir gali ke kone par baithe mehnati buzurg chowkidar Baba Rafiq ko bhi garam dabba aur thanda podeena sharbat diya! Rukhsana Khala ki bheji meethi seviyan le kar laut'te hue Fiza ne jaana ke iftar ki tray mohabbat ko gali mein ghumati hai!",
+          "moral": "Mohalle mein iftar ki tray baantne se har darwaze par mohabbat, dosti aur khushiyan phailti hain.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "neighborhood iftar tray story",
+          "sharing food ramzan kids tale",
+          "community ramzan app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "محلے کی افطار ٹرے کہانی",
+          "پڑوسیوں میں افطار بانٹنا",
+          "mohalle ki chamakti iftar tray kahani",
+          "bachon ki ramzan stories"
+        ]
+      }
+    }
+  ]
+}

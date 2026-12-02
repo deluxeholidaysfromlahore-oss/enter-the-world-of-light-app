@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-72",
+  "generated_at": "2026-12-02T13:19:35.500Z",
+  "story_metadata_summary": [
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-352",
+      "story_number": 3,
+      "topic": "Removing a Thorny Branch from the Path",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-353",
+      "story_number": 4,
+      "topic": "Carrying Heavy Water Pitchers for an Elder",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-354",
+      "story_number": 5,
+      "topic": "Keeping a Friend's Secret Safely",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-355",
+      "story_number": 6,
+      "topic": "Answering Harsh Words with Kindness",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-356",
+      "story_number": 7,
+      "topic": "Planting a Shade Tree on Our Street",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "clearing road hazards kids tale",
+      "راستے کی صفائی اور نیکی",
+      "helping elderly neighbors kids tale",
+      "بزرگوں کی مدد اور خدمت",
+      "loyalty trust friendship kids tale",
+      "امانت داری اور سچی دوستی",
+      "gentle reply anger control kids tale",
+      "غصے پر قابو اور نرمی",
+      "community tree planting kids tale",
+      "درخت لگانے کی نیکی"
+    ],
+    "long_tail_keywords": [
+      "removing thorny branch path story",
+      "راستے سے کانٹے دار ٹہنی ہٹانا کہانی",
+      "raste se kaante dar tehni hatana kahani",
+      "carrying water pitchers elder story",
+      "بزرگ کے لیے بھاری مٹکا اٹھانا کہانی",
+      "buzurg ke liye bhaari matka uthana kahani",
+      "keeping friend secret safely story",
+      "دوست کا راز محفوظ رکھنا کہانی",
+      "dost ka raaz amanat se mehfooz rakhna kahani",
+      "answering harsh words kindness story",
+      "سخت بات کا جواب نرمی سے دینا کہانی",
+      "sakht baat ka jawab narmi se dena kahani",
+      "planting shade tree street story",
+      "گلی میں سایہ دار درخت لگانا کہانی",
+      "gali mein saya dar darakht lagana kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-352": {
+      "EN": 197,
+      "URDU": 199,
+      "ROMAN": 196,
+      "status": "Valid"
+    },
+    "CS-353": {
+      "EN": 199,
+      "URDU": 201,
+      "ROMAN": 197,
+      "status": "Valid"
+    },
+    "CS-354": {
+      "EN": 192,
+      "URDU": 204,
+      "ROMAN": 199,
+      "status": "Valid"
+    },
+    "CS-355": {
+      "EN": 199,
+      "URDU": 194,
+      "ROMAN": 193,
+      "status": "Valid"
+    },
+    "CS-356": {
+      "EN": 187,
+      "URDU": 196,
+      "ROMAN": 190,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-352": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-353": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-354": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-355": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-356": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "356 / 401",
+    "last_completed_story_code": "CS-356",
+    "next_pending_batch": "batch-73",
+    "remaining_stories": 45
+  }
+}

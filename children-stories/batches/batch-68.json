@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-68",
+  "category_code": [
+    "C-053",
+    "C-054"
+  ],
+  "story_codes": [
+    "CS-332",
+    "CS-333",
+    "CS-334",
+    "CS-335",
+    "CS-336"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-332",
+      "category_code": "C-053",
+      "story_number_in_category": 5,
+      "topic": "Salams and Hugs Across Town",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-332-EN",
+          "dir": "ltr",
+          "title": "Sohail's Townwide Eid Greetings",
+          "story": "Every Eid afternoon right after family lunch, nine-year-old Sohail straightened his crisp white collar beside Father as they packed the back seat of their clean blue car with silver-ribboned baskets of roasted almonds and colorful mithai boxes to visit relatives across town! Usually shy when walking into crowded sunlit sitting rooms full of tall older cousins, Sohail sometimes hid quietly behind Father's sleeve instead of speaking up cheerfully! Noticing Sohail hesitate softly beside the first carved wooden doorway, smiling Father whispered warmly that bright \"Assalam-o-Alaikum, Eid Mubarak!\" greetings and gentle warm hugs light up elders' faces and shrink shy distances across whole towns! Taking one cheerful breath at Auntie Shamim's cozy veranda, polite Sohail stepped ahead smiling brightly, handed her the ribboned almond basket first, greeted everyone clearly, and gave gentle happy hugs! Instantly, laughing aunts, proud uncles, and giggling little cousins beamed warmly right back over chilled rose drinks, filling the sunny porch with happy stories! Continuing cheerfully across four lively neighborhoods—from elderly Grandpa Naeem's quiet brick patio to kindly gatekeeper Chacha outside Uncle Tariq's street gate receiving a crisp mithai box—outgoing Sohail carried warm holiday joy everywhere, returning home glowing happily realizing friendly hugs unite an entire town like family!",
+          "moral": "Warm salams and genuine Eid hugs break shyness and unite relatives and neighbors across town.",
+          "word_count": 202
+        },
+        "ur": {
+          "lang_code": "CS-332-UR",
+          "dir": "rtl",
+          "title": "پورے شہر میں سلام اور گلے ملنا",
+          "story": "عید کی ہر دوپہر خاندانی کھانے کے فوراً بعد نو سالہ سہیل نے اپنا صاف سفید کالر درست کیا اور ابو کے ساتھ نیلی گاڑی کی پچھلی سیٹ پر چاندی ربن سے سجی بھنے باداموں کی ٹوکریاں اور مٹھائی کے رنگین ڈبے رکھ کر شہر میں رشتہ داروں سے ملنے نکلا! بڑے کزنوں سے بھرے کمروں میں جاتے وقت سہیل اکثر شرماتے ہوئے ابو کے پیچھے چھپ جاتا تھا! پہلے نقش دار لکڑی کے دروازے پر سہیل کی جھجک دیکھ کر ابو نے مسکرا کر سمجھایا کہ خوشدلی سے \"السلام علیکم، عید مبارک!\" کہنا اور پیار سے گلے ملنا بزرگوں کے چہرے روشن کر دیتا اور پورے شہر کے فاصلے مٹا دیتا ہے! شمیم خالہ کے روشن برآمدے میں ہمت کر کے سہیل آگے بڑھا، پہلے باداموں کی ٹوکری پیش کی اور سب کو مسکرا کر سلام کیا اور گلے ملا! فوراً خالہ، چچا اور کزن ٹھنڈے گلاب شربت کے ساتھ ہنسنے لگے اور برآمدہ پیاری باتوں سے گونج اٹھا! دادا نعیم کے صحن سے لے کر طارق چچا کے دروازے پر مٹھائی کا ڈبہ پانے والے چوکیدار چچا تک چار محلوں میں خوشیاں بانٹ کر سہیل نے جانا کہ پیارے سلام پورے شہر کو ایک خاندان بنا دیتے ہیں!",
+          "moral": "خوشدلی سے سلام اور عید کے گلے ملنے سے جھجک ختم ہوتی ہے اور پورے شہر میں محبت پھیلتی ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-332-RMU",
+          "dir": "ltr",
+          "title": "Poore Shehar Mein Salam Aur Gale Milna",
+          "story": "Eid ki har dopehar khandani khane ke fauran baad nau saala Sohail ne apna saaf safed collar durust kiya aur Abbu ke sath neeli gari ki pichli seat par chandi ribbon se saji bhune badamon ki tokriyan aur mithai ke rangeen dabbe rakh kar shehar mein rishtedaron se milne nikla! Bade cousinon se bhare kamron mein jaate waqt Sohail aksar sharmate hue Abbu ke peeche chhup jata tha! Pehle naqsh-daar lakri ke darwaze par Sohail ki jhijhak dekh kar Abbu ne muskura kar samjhaya ke khush-dili se \"Assalam-o-Alaikum, Eid Mubarak!\" kehna aur pyar se gale milna buzurgoon ke chehre roshan kar deta aur poore shehar ke faasle mita deta hai! Shamim Khala ke roshan baramde mein himmat kar ke Sohail aage badha, pehle badamon ki tokri pesh ki aur sab ko muskura kar salam kiya aur gale mila! Fauran Khala, Chacha aur cousin thande gulab sharbat ke sath hansne lage aur baramda pyari baaton se goonj utha! Dada Naeem ke sehan se le kar Tariq Chacha ke darwaze par mithai ka dabba paane wale chowkidar chacha tak chaar mohallon mein khushiyan baant kar Sohail ne jaana ke pyare salam poore shehar ko ek khandan bana dete hain!",
+          "moral": "Khush-dili se salam aur Eid ke gale milne se jhijhak khatam hoti hai aur poore shehar mein mohabbat phailti hai.",
+          "word_count": 197
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "salams hugs across town eid story",
+          "visiting relatives eid kids tale",
+          "eid festival app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پورے شہر میں سلام اور گلے ملنا کہانی",
+          "رشتہ داروں سے ملاقات",
+          "poore shehar mein salam aur gale milna kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-333",
+      "category_code": "C-053",
+      "story_number_in_category": 6,
+      "topic": "The Special Gift Bought with Eidi",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-333-EN",
+          "dir": "ltr",
+          "title": "Iqra's Glowing Reading Lamp Gift",
+          "story": "Sitting happily atop her patterned bed quilt on Eid evening, nine-year-old Iqra carefully counted crisp colorful Eidi banknotes gifted warmly by smiling grandparents and visiting uncles before tucking them neatly inside a small beaded cloth purse! At first, excited Iqra whispered plans with seven-year-old brother Jawad to dash straight toward the toy market for a giant neon remote-controlled racing helicopter! Walking down the sunny bazaar sidewalk beside Father on Tuesday morning, however, observant Iqra paused quietly before a bright stationery shop window displaying a sleek brass desk reading lamp beside a clear round magnifying glass! Immediately, thoughtful Iqra pictured beloved Grandma squinting gently near the shaded veranda window every afternoon whenever reading thick history storybooks! Smiling brightly with an even better holiday dream as Jawad gladly agreed, generous Iqra stepped inside happily, counted out her saved Eidi notes neatly at the wooden counter, and still held plenty of change left over to pick crisp twelve-color wooden pencils for thrilled Jawad! Watching the cheerful shopkeeper wrap the lamp in shiny star paper and blue ribbon, Grandma unwrapped Iqra's sparkling gift that evening, switched on its warm golden glow, and hugged both grandchildren joyfully reading stories aloud together!",
+          "moral": "Using Eidi thoughtfully to brighten someone else's daily comfort brings deeper happiness than fleeting toys.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-333-UR",
+          "dir": "rtl",
+          "title": "عیدی سے خریدا گیا خاص تحفہ",
+          "story": "عید کی شام کڑھائی والی چادر پر بیٹھ کر نو سالہ اقرا نے دادا دادی اور چچاؤں کی دی ہوئی عیدی کے رنگین کرارے نوٹ خوشی سے گنے اور انہیں موتیوں والے چھوٹے بٹوے میں سنبھال لیا! پہلے تو پرجوش اقرا نے سات سالہ بھائی جواد کے ساتھ کھلونوں کے بازار سے ریموٹ کنٹرول والا بڑا چمکدار ہیلی کاپٹر خریدنے کا منصوبہ بنایا! مگر منگل کی صبح ابو کے ساتھ دھوپ بھرے بازار میں چلتے ہوئے اقرا کتابوں کی دکان کے شیشے کے پاس رک گئی جہاں پیتل کا روشن مطالعہ لیمپ اور صاف عدسہ رکھا تھا! فوراً اقرا کو یاد آیا کہ پیاری دادی جان ہر دوپہر کم روشنی والے برآمدے میں موٹی تاریخ کی کتابیں پڑھتے وقت آنکھیں سکیڑ کر دیکھتی ہیں! جواد کے خوشی سے مان جانے پر اقرا نے اپنی عیدی سے دادی جان کے لیے وہ روشن لیمپ خریدا اور بچی ہوئی رقم سے جواد کے لیے بارہ رنگوں والی پینسلیں بھی لیں! دکاندار نے لیمپ کو ستاروں والے چمکتے کاغذ اور نیلے ربن میں باندھا، اور شام کو دادی جان نے لیمپ جلا کر خوشی کے آنسوؤں سے دونوں بچوں کو گلے لگا کر کہانی سنائی!",
+          "moral": "اپنی عیدی کسی پیارے کی آسانی اور خوشی کے لیے خرچ کرنے سے کھلونوں سے کہیں زیادہ سچی خوشی ملتی ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-333-RMU",
+          "dir": "ltr",
+          "title": "Eidi Se Khareeda Gaya Khaas Tohfa",
+          "story": "Eid ki shaam kadhai wali chadar par baith kar nau saala Iqra ne Dada Dadi aur chachaon ki di hui Eidi ke rangeen karare note khushi se gine aur unhein motiyon wale chote batwe mein sambhal liya! Pehle toh pur-josh Iqra ne saat saala bhai Jawad ke sath khilonon ke bazaar se remote control wala bada chamakdar helicopter khareedne ka mansooba banaya! Magar Mangal ki subah Abbu ke sath dhoop bhare bazaar mein chalte hue Iqra kitabon ki dukaan ke sheeshe ke paas ruk gayi jahan peetal ka roshan mutala lamp aur saaf adsa rakha tha! Fauran Iqra ko yaad aaya ke pyari Dadi Jaan har dopehar kam roshni wale baramde mein moti tareekh ki kitabein parhte waqt aankhein siked kar dekhti hain! Jawad ke khushi se maan jaane par Iqra ne apni Eidi se Dadi Jaan ke liye woh roshan lamp khareeda aur bachi hui raqam se Jawad ke liye barah rangon wali pencilein bhi lein! Dukaandar ne lamp ko sitaron wale chamakte kaghaz aur neele ribbon mein baandha, aur shaam ko Dadi Jaan ne lamp jala kar khushi ke aansuon se dono bachon ko gale laga kar kahani sunayi!",
+          "moral": "Apni Eidi kisi pyare ki aasani aur khushi ke liye kharch karne se khilonon se kahin zyada sachi khushi milti hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "special gift bought with eidi story",
+          "spending eidi thoughtfully kids tale",
+          "eid generosity app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "عیدی سے خاص تحفہ کہانی",
+          "دادی جان کے لیے تحفہ",
+          "eidi se khareeda gaya khaas tohfa kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-334",
+      "category_code": "C-053",
+      "story_number_in_category": 7,
+      "topic": "Inviting Little Tariq to Eid Lunch",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-334-EN",
+          "dir": "ltr",
+          "title": "Subhan's Sunny Eid Feast Seat",
+          "story": "Across the quiet tree-lined lane from ten-year-old Subhan's home lived six-year-old little Tariq with his kind elderly Grandma Zahida, who had moved into the brick cottage just two days before Eid! Peeking warmly from his porch window on Eid morning, caring Subhan noticed taped cardboard moving boxes still stacked high beside Grandma Zahida's veranda while little Tariq sat quietly bouncing one small rubber ball alone on the stone steps! Knowing how tiring unpacking feels during holidays, thoughtful Subhan hurried inside asking Mother if they could invite Grandma Zahida and little Tariq to join their sunny family Eid lunch! Smiling warmly immediately, Mother tied a pretty satin ribbon around a basket of sugared almonds and handed Subhan folded invitation cards while Father carried chilled rose sherbet across the brick lane! By one o'clock, Grandma Zahida's eyes sparkled warmly as their bright dining mat glowed happily with aromatic rice biryani, crispy kebabs, chilled fruit salad, and warm neighborly laughter! Setting little Tariq right beside him on soft cushions and gifting him a bright green flying kite afterward, Subhan beamed proudly watching joyful Tariq run across the sunny green lawn flying his dancing kite high into the golden afternoon breeze!",
+          "moral": "Welcoming lonely or newly arrived neighbors to our Eid table turns holidays into shared belonging.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-334-UR",
+          "dir": "rtl",
+          "title": "ننھے طارق کو عید کے کھانے پر بلانا",
+          "story": "دس سالہ سبحان کے گھر کے سامنے درختوں والی پرسکون گلی کے پار چھ سالہ ننھا طارق اپنی مہربان بزرگ دادی زاہدہ کے ساتھ رہتا تھا جو عید سے صرف دو دن پہلے اینٹوں والے گھر میں شفٹ ہوئے تھے! عید کی صبح برآمدے کی کھڑکی سے دیکھ کر مہربان سبحان نے دیکھا کہ دادی زاہدہ کے گھر سامان کے بند گتے کے ڈبے ابھی اونچے رکھے تھے اور ننھا طارق پتھر کی سیڑھیوں پر اکیلا ربڑ کی گیند اچھال رہا تھا! تہوار میں سامان کھولنے کی تھکان سمجھتے ہوئے سبحان نے امی سے پوچھا کہ کیا ہم دادی زاہدہ اور ننھے طارق کو دوپہر کے عید کھانے پر بلا لیں؟ امی نے فوراً میٹھے باداموں کی ٹوکری پر خوبصورت ربن باندھا اور دعوت نامے دیے جبکہ ابو ٹھنڈا گلاب کا شربت لے کر گلی پار گئے! ایک بجے دادی زاہدہ کی آنکھیں چمک اٹھیں جب دسترخوان خوشبودار بریانی، کباب، پھلوں اور پڑوسیوں کی ہنسی سے سج گیا! نرم تکیے پر پاس بٹھا کر اور بعد میں ہری پتنگ تحفے میں دے کر سبحان طارق کو ہری گھاس پر سنہری ہوا میں پتنگ اڑاتے دیکھ کر بہت خوش ہوا!",
+          "moral": "نئے یا تنہا پڑوسیوں کو عید کے دسترخوان پر بلانے سے تہوار کی خوشی اپنائیت میں بدل جاتی ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-334-RMU",
+          "dir": "ltr",
+          "title": "Nanhe Tariq Ko Eid Ke Khane Par Bulana",
+          "story": "Das saala Subhan ke ghar ke saamne darakhton wali pur-sukoon gali ke paar chhe saala nanha Tariq apni meherban buzurg Dadi Zahida ke sath rehta tha jo Eid se sirf do din pehle eenton wale ghar mein shift hue the! Eid ki subah baramde ki khidki se dekh kar meherban Subhan ne dekha ke Dadi Zahida ke ghar saman ke band gatte ke dabbe abhi oonche rakhe the aur nanha Tariq pathar ki seedhiyon par akela rubber ki gend uchhal raha tha! Tehwar mein saman kholne ki thakan samajhte hue Subhan ne Ammi se poocha ke kya hum Dadi Zahida aur nanhe Tariq ko dopehar ke Eid khane par bula lein? Ammi ne fauran meethay badamon ki tokri par khoobsurat ribbon baandha aur dawat-naame diye jabke Abbu thanda gulab ka sharbat le kar gali paar gaye! Ek baje Dadi Zahida ki aankhein chamak uthin jab dastarkhwan khushbudaar biryani, kabab, phalon aur padosiyon ki hansi se saj gaya! Narm takiye par paas bitha kar aur baad mein hari patang tohfe mein de kar Subhan Tariq ko hari ghaas par sunehri hawa mein patang udate dekh kar bohat khush hua!",
+          "moral": "Naye ya tanha padosiyon ko Eid ke dastarkhwan par bulane se tehwar ki khushi apnaiyat mein badal jaati hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "inviting little tariq eid lunch story",
+          "welcoming neighbors eid feast kids tale",
+          "eid kindness app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھے طارق کو عید پر بلانا کہانی",
+          "پڑوسیوں کی مہمان نوازی",
+          "nanhe tariq ko eid ke khane par bulana kahani",
+          "bachon ki eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-335",
+      "category_code": "C-054",
+      "story_number_in_category": 1,
+      "topic": "Taking Care of Whitey the Eid Goat",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-335-EN",
+          "dir": "ltr",
+          "title": "Hamid's Fluffy Courtyard Friend Whitey",
+          "story": "Five sunny days before Bakra Eid, Father walked gently through the wooden courtyard gate leading a cheerful snow-white goat with floppy ears, soft woolly curls, and gentle amber eyes! Delighted nine-year-old Hamid and seven-year-old sister Lubna immediately named their furry guest Whitey and tied a pretty sky-blue cloth bell softly around her neck! Right away, Father handed careful Hamid a big grown-up duty: caring tenderly for Whitey every single morning and afternoon so she stayed cool, clean, and peaceful inside their shady brick corner! Waking cheerfully before breakfast every sunrise, responsible Hamid swept fallen dry hay neatly away, tied a wide leafy straw shade overhead against noon sunshine, and scrubbed Whitey's shiny steel water tub spotless before pouring cool fresh water! Meanwhile, smiling Lubna brushed Whitey's soft white wool gently with a wooden brush while Whitey happily nibbled crisp green mulberry and acacia leaves straight from Hamid's open palm! Whenever noisy neighborhood boys peered over the low wall clapping loudly or rattling sticks to make Whitey jump, kind Hamid stepped calmly outside explaining gently that animals feel startled by loud noises—even inviting one curious boy softly to feed Whitey fresh green clover gently with peaceful daily kindness!",
+          "moral": "Caring gently for animals with fresh water, shade, and kind voices shows true responsibility and mercy.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-335-UR",
+          "dir": "rtl",
+          "title": "عید کے سفید بکرے کی دیکھ بھال",
+          "story": "بقرہ عید سے پانچ روشن دن پہلے ابو لکڑی کے صحن والے دروازے سے برف جیسے سفید بکرے کو پیار سے اندر لائے جس کے نرم لٹکتے کان، اونی بال اور خوبصورت چمکتی آنکھیں تھیں! نو سالہ حامد اور سات سالہ بہن لبنیٰ نے فوراً اس پیارے مہمان کا نام وائٹی رکھا اور اس کی گردن میں آسمانی نیلے کپڑے کی گھنٹی والا ربن نرمی سے باندھ دیا! ابو نے ذمہ دار حامد کو بڑا کام سونپا کہ ہر صبح و شام وائٹی کی محبت سے دیکھ بھال کرے تاکہ وہ سایہ دار کونے میں صاف اور پرسکون رہے! روز صبح ناشتے سے پہلے جاگ کر حامد سوکھی گھاس صاف کرتا، دوپہر کی دھوپ روکنے کے لیے اوپر گھاس پھوس کی چھتری باندھتا اور اسٹیل کی بالٹی دھو کر ٹھنڈا تازہ پانی بھرتا! لبنیٰ لکڑی کے برش سے وائٹی کی نرم سفید اون سنوارتی جبکہ وائٹی حامد کی کھلی ہتھیلی سے شہتوت اور ببول کے ہرے پتے شوق سے کھاتی! جب محلے کے شرارتی لڑکے دیوار سے تالیاں بجا کر وائٹی کو ڈرانے لگے تو مہربان حامد نے نرمی سے سمجھایا کہ جانور شور سے گھبراتے ہیں، اور ایک لڑکے کو پیار سے وائٹی کو تازہ ہری گھاس کھلانے کا موقع بھی دیا!",
+          "moral": "جانوروں کو صاف پانی، سایہ اور پیار بھرا آرام دینا سچی ذمہ داری اور رحم دلی کی نشانی ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-335-RMU",
+          "dir": "ltr",
+          "title": "Eid Ke Safed Bakre Ki Dekh-Bhaal",
+          "story": "Bakra Eid se paanch roshan din pehle Abbu lakri ke sehan wale darwaze se baraf jaise safed bakre ko pyar se andar laye jiske narm latakte kaan, ooni baal aur khoobsurat chamakti aankhein thin! Nau saala Hamid aur saat saala behan Lubna ne fauran is pyare mehmaan ka naam Whitey rakha aur uski gardan mein aasmani neele kapre ki ghanti wala ribbon narmi se baandh diya! Abbu ne zimmedar Hamid ko bada kaam saumpa ke har subah-o-shaam Whitey ki mohabbat se dekh-bhaal kare taake woh sayadar kone mein saaf aur pur-sukoon rahe! Roz subah nashte se pehle jaag kar Hamid sookhi ghaas saaf karta, dopehar ki dhoop rokne ke liye upar ghaas-phoos ki chhatri baandhta aur steel ki balti dho kar thanda taza paani bharta! Lubna lakri ke brush se Whitey ki narm safed oon sanwarti jabke Whitey Hamid ki khuli hatheli se shehtoot aur babool ke hare patte shauq se khati! Jab mohalle ke shararti larke deewar se taliyan baja kar Whitey ko darane lage toh meherban Hamid ne narmi se samjhaya ke janwar shor se ghabrate hain, aur ek larke ko pyar se Whitey ko taza hari ghaas khilane ka mauqa bhi diya!",
+          "moral": "Janwaron ko saaf paani, saya aur pyar bhara aaram dena sachi zimmedari aur reham-dili ki nishani hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "taking care whitey eid goat story",
+          "animal kindness bakra eid kids tale",
+          "bakra eid app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "عید کے سفید بکرے کی دیکھ بھال کہانی",
+          "جانوروں سے رحم دلی",
+          "eid ke safed bakre ki dekh bhaal kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-336",
+      "category_code": "C-054",
+      "story_number_in_category": 2,
+      "topic": "Saying Goodbye Gently to Our Eid Goat",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-336-EN",
+          "dir": "ltr",
+          "title": "Taha's Loving Goodbye to Sona",
+          "story": "After spending six sunny days brushing and feeding sweet golden-brown goat Sona beneath their shady neem tree, eight-year-old Taha sat quietly on the stone veranda steps beside the brick courtyard fountain on Bakra Eid morning listening to morning birds while feeling a soft lump inside his throat. Knowing it was time to say goodbye to his gentle courtyard friend made Taha blink bright quiet tears! Noticing his son hugging his knees softly in the morning breeze, caring Father sat down calmly beside Taha and wrapped one warm arm gently around his shoulders. Speaking soothingly about sharing and gratitude, Father explained how Bakra Eid teaches generous hearts to let go of something dear so clean shared meal baskets would soon reach Auntie Nasreen's quiet cottage, the smiling street sweeper's family, and dozens of hardworking neighbors around clean dinner mats! Listening calmly as Ammi handed him a small bowl of crisp clover leaves and his tiny wooden comb, brave Taha walked gently beside Sona, combed her silky golden ears lovingly one more time, fed her the crisp green treat patiently, and whispered a peaceful thankful goodbye feeling proud knowing their kindness would bring warm smiles everywhere!",
+          "moral": "Saying goodbye gently with gratitude turns hard moments into generous love that feeds many families.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-336-UR",
+          "dir": "rtl",
+          "title": "اپنے بکرے کو پیار سے الوداع کہنا",
+          "story": "سایہ دار نیم کے درخت کے نیچے سنہری بھوری بکری سونا کو چھ دن تک پیار سے پالنے اور کھلانے کے بعد آٹھ سالہ طہٰ بقرہ عید کی صبح اینٹوں کے فوارے کے پاس برآمدے کی سیڑھیوں پر صبح کے پرندوں کی آواز سنتے ہوئے خاموش اور اداس بیٹھا تھا۔ اپنے پیارے ساتھی کو الوداع کہنے کا سوچ کر طہٰ کی آنکھیں ہلکی نم ہو گئیں! صبح کی ہوا میں بیٹے کی اداسی دیکھ کر مہربان ابو پیار سے پاس بیٹھے اور اس کے کندھے پر محبت بھرا ہاتھ رکھا۔ شکرگزاری اور بانٹنے کی نیکی سمجھاتے ہوئے ابو نے نرمی سے بتایا کہ بقرہ عید ہمیں اپنی پیاری چیز خوشی سے بانٹنا سکھاتی ہے تاکہ صاف ٹوکریاں نسرین خالہ کے گھر، صفائی کرنے والے بھائی کے خاندان اور محلے کے کئی محنتی گھروں تک پہنچ کر خوشیوں بھرا کھانا بن سکیں! امی کے ہاتھ سے ہری گھاس کے تازہ پتے اور چھوٹی لکڑی کی کنگھی لے کر بہادر طہٰ سونا کے پاس گیا، اس کے ریشمی سنہری کان پیار سے سنوارے، پتے کھلائے اور مسکرا کر پرسکون الوداع کہا کہ ان کا عمل پورے محلے میں خوشیاں بانٹے گا!",
+          "moral": "شکرگزاری اور پیار سے الوداع کہنا مشکل لمحے کو دوسروں کے لیے بڑی خوشی اور محبت میں بدل دیتا ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-336-RMU",
+          "dir": "ltr",
+          "title": "Apne Bakre Ko Pyar Se Alwida Kehna",
+          "story": "Sayadar neem ke darakht ke neeche sunehri bhoori bakri Sona ko chhe din tak pyar se paalne aur khilane ke baad aath saala Taha Bakra Eid ki subah eenton ke fawaare ke paas baramde ki seedhiyon par subah ke parindon ki aawaz sunte hue khamosh aur udaas baitha tha. Apne pyare sathi ko alwida kehne ka soch kar Taha ki aankhein halki nam ho gayin! Subah ki hawa mein bete ki udasi dekh kar meherban Abbu pyar se paas baithe aur uske kandhe par mohabbat bhara haath rakha. Shukar-guzari aur baantne ki neki samjhate hue Abbu ne narmi se bataya ke Bakra Eid humein apni pyari cheez khushi se baantna sikhati hai taake saaf tokriyan Nasreen Khala ke ghar, safai karne wale bhai ke khandan aur mohalle ke kayi mehnati gharon tak pohanch kar khushiyon bhara khana ban sakein! Ammi ke haath se hari ghaas ke taza patte aur choti lakri ki kanghi le kar bahadur Taha Sona ke paas gaya, uske reshmi sunehri kaan pyar se sanware, patte khilaye aur muskura kar pur-sukoon alwida kaha ke unka amal poore mohalle mein khushiyan baantega!",
+          "moral": "Shukar-guzari aur pyar se alwida kehna mushkil lamhe ko doosron ke liye badi khushi aur mohabbat mein badal deta hai.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "saying goodbye gently eid goat story",
+          "bakra eid sharing gratitude kids tale",
+          "bakra eid app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بقرہ عید کے بکرے کو الوداع کہنا کہانی",
+          "شکرگزاری اور ہمدردی",
+          "apne bakre ko pyar se alwida kehna kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    }
+  ]
+}

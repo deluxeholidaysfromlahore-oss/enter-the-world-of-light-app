@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-76",
+  "category_code": "C-059",
+  "story_codes": [
+    "CS-372",
+    "CS-373",
+    "CS-374",
+    "CS-375",
+    "CS-376"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-372",
+      "category_code": "C-059",
+      "story_number_in_category": 2,
+      "topic": "The Dancing Morning Dew on Rose Petals",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-372-EN",
+          "dir": "ltr",
+          "title": "Maham's Dawn Rose-Dew Magnifier",
+          "story": "Stepping softly onto crisp green garden grass just as golden sunrise touched cool Murree flowerbeds, eight-year-old Maham blinked amazed at dozens of crystal-clear water beads resting calmly across velvet red rose petals! Zero rainclouds floated anywhere overhead during starry midnight hours, and Grandma's green garden hose stayed coiled tightly beside the brick porch—so where had all those tiny trembling silver diamonds arrived from? Holding Father's neat pocket magnifying glass gently beside one sparkling crimson rosebud, curious Maham watched tiny round droplets gleam like rainbow glass marbles before one gentle breeze sent two silver drops sliding playfully together! Smiling warmly beside the garden bench holding steaming breakfast tea, observant Father poured chilled cold juice into a dry clean tumbler right in front of Maham! Seconds later, tiny silver beads formed quietly outside cold glass walls too! Explaining softly how invisible water vapor hiding naturally in warm afternoon air turns gently back into cool liquid droplets whenever chilled night flower petals cool the air down, Father delighted Maham—watching morning sunshine warm every flower again as shimmering dew droplets danced cleanly back into invisible morning breeze!",
+          "moral": "Chilly night petals gently turn invisible air moisture into sparkling morning dew, refreshing flowers naturally at dawn.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-372-UR",
+          "dir": "rtl",
+          "title": "گلاب کی پتیوں پر صبح کی شبنم",
+          "story": "مری میں سورج کی سنہری کرنیں نکلتے ہی ٹھنڈی ہری گھاس پر قدم رکھ کر آٹھ سالہ ماہم سرخ مخملی گلاب کی پتیوں پر سجے پانی کے درجنوں شفاف موتی دیکھ کر حیران رہ گئی! ستاروں بھری آدھی رات میں آسمان پر کوئی بادل نہیں تھا اور دادی جان کا باغ والا سبز پائپ بھی اینٹوں کے برآمدے میں لپٹا پڑا تھا—تو چاندی جیسے چمکتے یہ ہیرے قطرے کہاں سے آ گئے؟ ابو کی جیب والا صاف عدسہ ایک چمکتی سرخ کلی کے پاس رکھ کر متجسس ماہم نے ان ننھے قطروں کو قوس قزح کے شیشے کی طرح چمکتے دیکھا جو ہلکی ہوا سے آپس میں مل کر پھسل رہے تھے! ناشتے کی گرم چائے لیے باغ کے بنچ کے پاس مسکراتے ہوئے ابو نے ماہم کے سامنے خشک صاف گلاس میں بالکل ٹھنڈا شربت ڈالا! چند سیکنڈ بعد ٹھنڈے گلاس کے باہر بھی ویسی ہی چاندی جیسی بوندیں بن گئیں! ابو نے پیار سے سمجھایا کہ دوپہر کی گرم ہوا میں چھپی نادیدہ نمی رات کو ٹھنڈی پتیوں سے ٹکرا کر شبنم بن جاتی ہے اور صبح کی دھوپ پاتے ہی دوبارہ ہوا میں رقص کرتے ہوئے غائب ہو جاتی ہے!",
+          "moral": "رات کی ٹھنڈک ہوا میں چھپی نادیدہ نمی کو چمکتی صبح کی شبنم میں بدل کر پھولوں کو تروتازہ کر دیتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-372-RMU",
+          "dir": "ltr",
+          "title": "Gulab Ki Pattiyon Par Subah Ki Shabnam",
+          "story": "Murree mein suraj ki sunehri kirnein nikalte hi thandi hari ghaas par qadam rakh kar aath saala Maham surkh makhmali gulab ki pattiyon par saje paani ke darjanon shaffaf moti dekh kar hairan reh gayi! Sitaron bhari aadhi raat mein aasman par koi badal nahi tha aur Dadi Jaan ka bagh wala sabz pipe bhi eenton ke baramde mein lipta pada tha—toh chandi jaise chamakte yeh heere qatre kahan se aa gaye? Abbu ki jaib wala saaf adsa ek chamakti surkh kali ke paas rakh kar mutajassis Maham ne un nanhe qatron ko qaus-e-qazah ke sheeshe ki tarah chamakte dekha jo halki hawa se aapas mein mil kar phisal rahe the! Nashte ki garam chai liye bagh ke bench ke paas muskurate hue Abbu ne Maham ke saamne khushk saaf glass mein bilkul thanda sharbat daala! Chand second baad thande glass ke bahar bhi waisi hi chandi jaisi boondein ban gayin! Abbu ne pyar se samjhaya ke dopehar ki garam hawa mein chhupi nadida nami raat ko thandi pattiyon se takra kar shabnam ban jaati hai aur subah ki dhoop paate hi dobara hawa mein raqs karte hue ghaib ho jaati hai!",
+          "moral": "Raat ki thandak hawa mein chhupi nadida nami ko chamakti subah ki shabnam mein badal kar phoolon ko tar-o-taza kar deti hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "morning dew rose petals story",
+          "condensation weather science kids tale",
+          "weather seasons kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "گلاب کی پتیوں پر صبح کی شبنم کہانی",
+          "صبح کی شبنم اور سائنس",
+          "gulab ki pattiyon par subah ki shabnam kahani",
+          "bachon ki weather stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-373",
+      "category_code": "C-059",
+      "story_number_in_category": 3,
+      "topic": "When Fog Hid the Morning School Bus",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-373-EN",
+          "dir": "ltr",
+          "title": "Usman's Bright Yellow Fog-Lantern Morning",
+          "story": "Opening his cozy wooden front door wrapped warmly in a knitted woolen muffler on a chilly January morning in Lahore, nine-year-old Usman froze astonished upon the brick porch! Thick silky white winter fog hugged quiet garden bushes and streetlights so closely that even the big corner mulberry tree vanished completely inside soft misty clouds! Worrying briefly whether his bright yellow school bus could ever spot their gate through thick swirling haze, cautious Usman turned hopefully toward caring Mother wearing her warm cream shawl! Smiling reassuringly while holding his gloved hand safely beside their bright porch lamp, gentle Mother explained calmly how winter fog is simply a friendly daytime cloud resting softly right upon chilly ground! Better yet, warm amber yellow fog lamps shine cleanly farther through floating water droplets than plain white lights ever can! Moments later, hearing gentle low honks down the quiet lane, thrilled Usman watched two warm golden yellow headlights glow clearly like helpful fireflies guiding Uncle Iqbal's steady yellow bus cleanly up to the curb! Climbing aboard smiling calmly with warm scarf and reflective schoolbag strip, Usman waved cheerfully thanking safe winter fog lights!",
+          "moral": "Winter fog acts like a ground-level cloud, so patient waiting and bright amber lights keep every traveler safe.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-373-UR",
+          "dir": "rtl",
+          "title": "جب دھند نے صبح کی اسکول بس چھپا دی",
+          "story": "جنوری کی ٹھنڈی صبح لاہور میں گرم اونی مفلر لپیٹے گھر کا لکڑی کا دروازہ کھولتے ہی نو سالہ عثمان برآمدے میں حیرت سے ٹھٹک کر رک گیا! سردیوں کی گاڑھی سفید دھند نے باغ کی جھاڑیوں اور گلی کی بتیوں کو اس قدر ڈھانپ لیا تھا کہ کونے والا بڑا شہتوت کا درخت بھی روئی جیسے بادلوں میں غائب لگ رہا تھا! تھوڑی سی فکر کے ساتھ کہ آیا پیلی اسکول بس اتنی دھند میں ان کا دروازہ دیکھ پائے گی، ہوشیار عثمان نے گرم کریم شال اوڑھے امی کی طرف دیکھا! روشن برآمدے کے بلب کے پاس اس کا دستانہ پہنا ہاتھ نرمی سے تھام کر امی نے پیار سے سمجھایا کہ دھند دراصل سرد زمین پر اترا ہوا ایک دوستانہ بادل ہی ہے، اور پیلی روشنی والی فوگ لائٹس سفید بتیوں سے زیادہ دور تک راستہ دکھاتی ہیں! چند لمحوں بعد گلی سے آہستہ ہارن کی آواز آئی اور اقبال چچا کی بس دو سنہری پیلی بتیوں کی مدد سے حفاظت سے گیٹ پر آ رکی، جس پر گرم مفلر اور چمکتی پٹی والے بستے سمیت عثمان مسکرا کر بس میں سوار ہو گیا!",
+          "moral": "سردیوں کی دھند زمین پر اترا ہوا بادل ہے، اس لیے صبر اور تیز پیلی حفاظتی روشنیاں سفر کو محفوظ بناتی ہیں۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-373-RMU",
+          "dir": "ltr",
+          "title": "Jab Dhund Ne Subah Ki School Bus Chhupa Di",
+          "story": "January ki thandi subah Lahore mein garam ooni muffler lapete ghar ka lakri ka darwaza kholte hi nau saala Usman baramde mein hairat se thitak kar ruk gaya! Sardiyon ki gaadhi safed dhund ne bagh ki jhaadiyon aur gali ki battiyon ko is qadar dhaanp liya tha ke kone wala bada shahtoot ka darakht bhi rui jaise badalon mein ghaib lag raha tha! Thodi si fikar ke sath ke aaya peeli school bus itni dhund mein unka darwaza dekh payegi, hoshyar Usman ne garam cream shawl odhe Ammi ki taraf dekha! Roshan baramde ke bulb ke paas uska dastana pehna haath narmi se thaam kar Ammi ne pyar se samjhaya ke dhund darasal sard zameen par utra hua ek dostana badal hi hai, aur peeli roshni wali fog lights safed battiyon se zyada door tak rasta dikhati hain! Chand lamhon baad gali se aahista horn ki aawaz aayi aur Iqbal Chacha ki bus do sunehri peeli battiyon ki madad se hifazat se gate par aa ruki, jis par garam muffler aur chamakti patti wale baste samait Usman muskura kar bus mein sawar ho gaya!",
+          "moral": "Sardiyon ki dhund zameen par utra hua badal hai, is liye sabar aur tez peeli hifazati roshniyan safar ko mehfooz banati hain.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "fog hid morning school bus story",
+          "winter fog safety kids tale",
+          "weather seasons kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جب دھند نے صبح کی اسکول بس چھپا دی کہانی",
+          "سردیوں کی دھند اور حفاظت",
+          "jab dhund ne subah ki school bus chhupa di kahani",
+          "bachon ki weather stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-374",
+      "category_code": "C-059",
+      "story_number_in_category": 4,
+      "topic": "Catching Shadows at Noon and Sunset",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-374-EN",
+          "dir": "ltr",
+          "title": "Nadia's Courtyard Chalk Shadow Clock",
+          "story": "Stepping outside into her bright brick courtyard right at twelve noon holding colorful chalk sticks, ten-year-old Nadia giggled trying to jump onto her tiny shadow—only to see her dark outline huddle completely tucked underneath both sandals! Yet hours later, right before golden Maghrib evening light faded behind mango branches, Nadia dashed outside again and gasped amazed: her shadow had suddenly stretched taller than Father's bicycle completely across the red courtyard tiles! Calling Grandfather Kareem cheerfully onto the sunny steps to solve this puzzling afternoon mystery, eager Nadia marked bright blue chalk around her motionless shoes and asked kindly why shadows keep changing size and direction all day long! Chuckling warmly while helping Nadia trace three crisp chalk arrows—short noon shadow straight under feet, slanted middle shadow at three o'clock, and giant stretching shadow pointing eastward at five-thirty!—wise Grandfather explained clearly how sunlight shining high overhead makes tiny shadows, whereas low golden sunset rays stretch silhouettes far across courtyard stones as Earth turns steadily beneath the sky! Smiling proudly tracing her glowing courtyard chalk sundial afterward, Nadia learned Earth's gentle spin paints time cleanly in sunlit shadows!",
+          "moral": "Earth's gentle daily spin changes the sun's angle overhead, shrinking noon shadows and stretching long golden sunset outlines.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-374-UR",
+          "dir": "rtl",
+          "title": "دوپہر اور شام کے سائے پکڑنا",
+          "story": "عین بارہ بجے رنگین چاک لیے پکے روشن صحن میں قدم رکھتے ہی دس سالہ نادیہ اپنے ننھے سائے پر چھلانگ لگاتے ہوئے ہنس پڑی—کیونکہ اس کا سایہ دونوں چپلوں کے بالکل نیچے سمٹ گیا تھا! مگر چند گھنٹے بعد آم کی شاخوں کے پیچھے مغرب کی سنہری روشنی ڈھلنے سے پہلے نادیہ دوبارہ صحن میں دوڑی تو حیران رہ گئی: اب اس کا لمبا سایہ ابو کی سائیکل سے بھی زیادہ بڑا ہو کر سرخ فرش پر پھیل چکا تھا! اس دلچسپ پہیلی کو سمجھنے کے لیے دادا کریم کو دھوپ والی سیڑھیوں پر بلا کر نادیہ نے جوتوں کے گرد نیلے چاک سے نشان لگایا اور پوچھا کہ دن بھر سائے کا ناپ اور رخ کیوں بدلتا رہتا ہے؟ پیار سے ہنس کر دادا جان نے نادیہ کے ساتھ چاک سے تین تیر بنائے—دوپہر کا چھوٹا سایہ، تین بجے کا ترچھا سایہ اور ساڑھے پانچ بجے مشرق کی طرف پھیلتا لمبا سایہ! انہوں نے سمجھایا کہ زمین کے گھومنے سے دوپہر کی اونچی دھوپ چھوٹا سایہ بناتی ہے جبکہ ڈوبتے سورج کی نیچی کرنیں سائے کو لمبا کر دیتی ہیں، یوں صحن کی اس دھوپ گھڑی پر فخر کرتے ہوئے نادیہ نے جانا کہ زمین کی گردش سایوں سے وقت لکھتی ہے!",
+          "moral": "زمین کی گردش سورج کا زاویہ بدلتی رہتی ہے، جس سے دوپہر کا سایہ چھوٹا اور غروب کا سایہ لمبا ہو جاتا ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-374-RMU",
+          "dir": "ltr",
+          "title": "Dopehar Aur Shaam Ke Saye Pakadna",
+          "story": "Ain barah baje rangeen chalk liye pakke roshan sehan mein qadam rakhte hi das saala Nadia apne nanhe saye par chhalang lagate hue hans padi—kyunki uska saya dono chappalon ke bilkul neeche simat gaya tha! Magar chand ghante baad aam ki shakhon ke peeche Maghrib ki sunehri roshni dhalne se pehle Nadia dobara sehan mein daudi toh hairan reh gayi: ab uska lamba saya Abbu ki cycle se bhi zyada bada ho kar surkh farsh par phail chuka tha! Is dilchasp paheli ko samajhne ke liye Dada Karim ko dhoop wali seedhiyon par bula kar Nadia ne jooton ke gird neele chalk se nishan lagaya aur poocha ke din bhar saye ka naap aur rukh kyun badalta rehta hai? Pyar se hans kar Dada Jaan ne Nadia ke sath chalk se teen teer banaye—dopehar ka chota saya, teen baje ka tirchha saya aur saadhe paanch baje mashriq ki taraf phailta lamba saya! Unhon ne samjhaya ke zameen ke ghoomne se dopehar ki oonchi dhoop chota saya banati hai jabke doobte suraj ki neechi kirnein saye ko lamba kar deti hain, yun sehan ki is dhoop-ghadi par fakhar karte hue Nadia ne jaana ke zameen ki gardish sayon se waqt likhti hai!",
+          "moral": "Zameen ki gardish suraj ka zawiya badalti rehti hai, jisse dopehar ka saya chota aur ghuroob ka saya lamba ho jaata hai.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "catching shadows noon sunset story",
+          "sun earth shadow science kids tale",
+          "weather seasons kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دوپہر اور شام کے سائے پکڑنا کہانی",
+          "سائے اور سورج کی حرکت",
+          "dopehar aur shaam ke saye pakadna kahani",
+          "bachon ki weather stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-375",
+      "category_code": "C-059",
+      "story_number_in_category": 5,
+      "topic": "The Little Windmill That Measured Breeze",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-375-EN",
+          "dir": "ltr",
+          "title": "Zain's Pinwheel Wind-Speed Meter",
+          "story": "Holding his brightly painted diamond tissue-paper kite eagerly beside sister Mariam on Saturday afternoon, nine-year-old Zain felt puzzled choosing where along the wide flat roof breezy wind blew strongest! Tall stone parapet walls sheltered one quiet terrace corner completely, whereas open railings caught lively fresh gusts—yet evening breeze stayed totally invisible! Smiling brightly remembering an exciting instrument discussed inside Science class yesterday, clever Zain folded crisp square white cardstock neatly into a four-blade pinwheel windmill, pinning one bright red paper wing clearly so full spinning circles stayed super easy to count! Mounting the spinning paper windmill onto a straight smooth pencil tip held steady inside a heavy clay cup, Zain asked Mariam to watch Father's wristwatch carefully ten seconds at each rooftop corner! Beside the sheltered brick wall, the windmill turned barely four lazy spins—yet lifted gently beside the open east railing, the red blade whirred swiftly counting sixteen joyful turns in ten smooth seconds! Cheering proudly testing brisk east breezes cleanly right afterward, both thrilled siblings launched their painted diamond kite effortlessly into crisp blue afternoon sky—grateful how one tiny homemade windmill measured invisible wind cleanly!",
+          "moral": "Simple homemade pinwheels let curious minds observe and measure invisible wind speed safely and accurately.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-375-UR",
+          "dir": "rtl",
+          "title": "ہوا ناپنے والی ننھی پون چکی",
+          "story": "ہفتے کی دوپہر بہن مریم کے ساتھ رنگین کاغذ کی پتنگ تھامے نو سالہ زین الجھن میں تھا کہ کھلی چھت کے کس کونے میں سب سے اچھی اور تیز ہوا چل رہی ہے! اونچی اینٹوں کی دیوار ایک کونے میں ہوا روک رہی تھی جبکہ کھلی ریلنگ کے پاس تیز تازہ جھونکے آتے تھے—مگر شام کی ہوا تو آنکھوں سے نظر نہیں آتی! کل کی سائنس کلاس میں سیکھی ہوئی ایک دلچسپ ترکیب یاد آنے پر ذہین زین نے مضبوط سفید کارڈ سے چار پروں والی خوبصورت پون چکی بنائی اور گنتی آسان رکھنے کے لیے ایک پر پر روشن لال نشان لگا دیا! چکی کو سیدھی پنسل پر لگا کر مٹی کے پیالے میں جماتے ہوئے زین نے مریم سے کہا کہ چھت کے ہر کونے پر ابو کی گھڑی میں دس سیکنڈ غور سے دیکھے! دیوار کے پاس چکی بمشکل چار بار دھیرے گھومی، مگر کھلی مشرقی ریلنگ کے پاس لال پر دس سیکنڈ میں سولہ بار تیز دوڑا! دونوں بہن بھائیوں نے فوراً وہیں سے پتنگ صاف نیلے آسمان میں اونچی اڑا کر نادیدہ ہوا ناپنے والی ننھی چکی کی کامیابی منائی!",
+          "moral": "گھر پر بنی سادہ پون چکی متجسس بچوں کو نظر نہ آنے والی ہوا کی رفتار محفوظ اور درست طریقے سے ناپنا سکھاتی ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-375-RMU",
+          "dir": "ltr",
+          "title": "Hawa Naapne Wali Nanhi Pawan Chakki",
+          "story": "Hafte ki dopehar behan Mariam ke sath rangeen kaghaz ki patang thame nau saala Zain uljhan mein tha ke khuli chhat ke kis kone mein sab se achi aur tez hawa chal rahi hai! Oonchi eenton ki deewar ek kone mein hawa rok rahi thi jabke khuli railing ke paas tez taza jhonke aate the—magar shaam ki hawa toh aankhon se nazar nahi aati! Kal ki Science class mein seekhi hui ek dilchasp tarkeeb yaad aane par zaheen Zain ne mazboot safed card se chaar paron wali khoobsurat pawan chakki banayi aur ginti aasan rakhne ke liye ek par par roshan laal nishan laga diya! Chakki ko seedhi pencil par laga kar matti ke pyale mein jamate hue Zain ne Mariam se kaha ke chhat ke har kone par Abbu ki ghadi mein das second ghaur se dekhe! Deewar ke paas chakki ba-mushkil chaar baar dheere ghoomi, magar khuli mashriqi railing ke paas laal par das second mein solah baar tez dauda! Dono behan bhaiyon ne fauran wahin se patang saaf neele aasman mein oonchi uda kar nadida hawa naapne wali nanhi chakki ki kamyabi manayi!",
+          "moral": "Ghar par bani sada pawan chakki mutajassis bachon ko nazar na aane wali hawa ki raftar mehfooz aur durust tareeqe se naapna sikhati hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little windmill measured breeze story",
+          "homemade anemometer wind kids tale",
+          "weather seasons kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہوا ناپنے والی ننھی پون چکی کہانی",
+          "ہوا کی رفتار اور سادہ سائنس",
+          "hawa naapne wali nanhi pawan chakki kahani",
+          "bachon ki weather stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-376",
+      "category_code": "C-059",
+      "story_number_in_category": 6,
+      "topic": "Why Winter Nights Feel Extra Long",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-376-EN",
+          "dir": "ltr",
+          "title": "Ayesha's Tilted Globe Lantern Experiment",
+          "story": "Pulling a cozy knitted green sweater tight over her school uniform right at quarter past five on a frosty December evening, seven-year-old Ayesha pressed her cheek wonderingly against cool kitchen glass! Outside, silvery stars already twinkled cheerfully above dark rooftop trees—yet back during warm July holidays, bright golden sunshine stayed awake cheerfully past seven every evening! Asking Father kindly over steaming spiced soup why winter nights stretched early while summer sunshine lingered late, eager Ayesha followed Father happily into his cozy study carrying one round world globe! Switching off ceiling bulbs so just one warm glowing desk lamp shone brightly like the afternoon sun, smiling Father tilted the spinning globe gently sideways just like real planet Earth leans through space! Pointing softly toward Pakistan glued midway up the northern half leaning gently away from warm lamp light, Father spun the tilted globe slowly once around: look how tiny Pakistan crossed narrow lamp warmth swiftly before resting long hours inside cool dark shadow! Beaming delightedly understanding Earth's gentle seasonal tilt right away, sleepy Ayesha snuggled happily under warm blankets appreciating long cozy winter nights!",
+          "moral": "Earth's gentle seasonal tilt gives our towns shorter sunny hours and longer peaceful cozy nights every winter.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-376-UR",
+          "dir": "rtl",
+          "title": "سردیوں کی راتیں لمبی کیوں لگتی ہیں",
+          "story": "دسمبر کی ٹھنڈی شام سوا پانچ بجے اپنے اسکول یونیفارم پر گرم ہرا سویٹر چڑھاتے ہوئے سات سالہ عائشہ نے حیرت سے کچن کی ٹھنڈی کھڑکی کے شیشے سے باہر جھانکا! باہر چھت کے درختوں کے اوپر چاندی جیسے چمکتے ستارے اور گہرا اندھیرا پھیل چکا تھا—حالانکہ جولائی کی گرمیوں کی چھٹیوں میں شام سات بجے کے بعد بھی سنہری دھوپ چمکتی رہتی تھی! گرم مصالحہ دار سوپ پیتے ہوئے ابو سے پیار سے پوچھنے پر کہ سردیوں کی راتیں اتنی جلدی اور لمبی کیوں آتی ہیں جبکہ گرمیوں کی دھوپ دیر تک رہتی ہے، شوقین عائشہ خوشی سے ابو کے آرام دہ مطالعے کے کمرے میں دنیا کا گول ماڈل لے کر آئی! چھت کی بتی بجھا کر صرف میز کا روشن لیمپ دوپہر کے سورج کی طرح جلاتے ہوئے ابو نے گلوب کو حقیقی زمین کی طرح ہلکا سا ایک طرف جھکایا! جب پاکستان والا شمالی حصہ لیمپ کی گرمی سے ذرا پیچھے جھکا تھا تو دھیرے گھمانے پر وہ کم دیر روشنی میں رہا اور زیادہ گھنٹے ٹھنڈے سائے میں، یوں زمین کا موسمی جھکاؤ سمجھ کر عائشہ مسکراتے ہوئے گرم کمبل میں لمبی پرسکون رات سے لطف اندوز ہو کر سو گئی!",
+          "moral": "زمین کا قدرتی جھکاؤ سردیوں میں دھوپ کے گھنٹے کم کر کے ہمارے شہروں کو لمبی اور پرسکون راتیں عطا کرتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-376-RMU",
+          "dir": "ltr",
+          "title": "Sardiyon Ki Raatein Lambi Kyun Lagti Hain",
+          "story": "December ki thandi shaam sawa paanch baje apne school uniform par garam hara sweater charhate hue saat saala Ayesha ne hairat se kitchen ki thandi khidki ke sheeshe se bahar jhaanka! Bahar chhat ke darakhton ke upar chandi jaise chamakte sitare aur gehra andhera phail chuka tha—halanke July ki garmiyon ki chhuttiyon mein shaam saat baje ke baad bhi sunehri dhoop chamakti rehti thi! Garam masala-daar soup peete hue Abbu se pyar se poochne par ke sardiyon ki raatein itni jaldi aur lambi kyun aati hain jabke garmiyon ki dhoop der tak rehti hai, shauqeen Ayesha khushi se Abbu ke aaram-deh mutale ke kamre mein duniya ka gol model le kar aayi! Chhat ki batti bujha kar sirf mez ka roshan lamp dopehar ke suraj ki tarah jalate hue Abbu ne globe ko haqeeqi zameen ki tarah halka sa ek taraf jhukaya! Jab Pakistan wala shumali hissa lamp ki garmi se zara peeche jhuka tha toh dheere ghumane par woh kam der roshni mein raha aur zyada ghante thande saye mein, yun zameen ka mausami jhukao samajh kar Ayesha muskurate hue garam kambal mein lambi pur-sukoon raat se lutf-andoz ho kar so gayi!",
+          "moral": "Zameen ka qudrati jhukao sardiyon mein dhoop ke ghante kam kar ke hamare shehron ko lambi aur pur-sukoon raatein ata karta hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "why winter nights long story",
+          "earth tilt seasons science kids tale",
+          "weather seasons kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سردیوں کی راتیں لمبی کیوں لگتی ہیں کہانی",
+          "زمین کا جھکاؤ اور موسم",
+          "sardiyon ki raatein lambi kyun lagti hain kahani",
+          "bachon ki weather stories"
+        ]
+      }
+    }
+  ]
+}

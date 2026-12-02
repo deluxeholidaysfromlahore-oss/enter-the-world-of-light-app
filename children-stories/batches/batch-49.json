@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-49",
+  "category_code": [
+    "C-040",
+    "C-041"
+  ],
+  "story_codes": [
+    "CS-237",
+    "CS-238",
+    "CS-239",
+    "CS-240",
+    "CS-241"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-237",
+      "category_code": "C-040",
+      "story_number_in_category": 3,
+      "topic": "Baking Bread Without Measuring Cups",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-237-EN",
+          "dir": "ltr",
+          "title": "Tariq's Blue Teacup Rolls",
+          "story": "On a rainy Saturday morning, nine-year-old Tariq stepped inside Grandpa Kareem's cozy brick kitchen wearing his yellow baker's apron! Mother had asked them to bake warm homemade yogurt bread buns before Uncle Bashir's family arrived for afternoon tea. Opening the pantry cupboard eagerly, Tariq searched top and bottom shelves and sighed loudly: \"Dada Jan, all the plastic measuring cups are still packed inside the attic boxes!\" Instead of giving up or guessing handfuls carelessly, smiling Grandpa Kareem lifted one ordinary blue ceramic teacup and one clean soup spoon off the wooden rack. \"Remember, Tariq, baking cares about equal balance, not fancy tools!\" Grandpa explained cheerfully. Using that single blue teacup as their steady unit, careful Tariq measured four level cups of soft wheat flour, one cup of fresh warm yogurt, half a cup of golden oil, and one level soup spoon of baking powder with a pinch of salt! Kneading smooth elastic dough patiently for ten minutes, they shaped twelve neat round rolls and slid the tray inside the warm oven for baking. Moments later, delicious golden bread filled the whole house with wonderful fresh aroma, cheering Uncle Bashir's delighted family.",
+          "moral": "Smart thinking and equal proportions help solve problems even without fancy tools.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-237-UR",
+          "dir": "rtl",
+          "title": "ناپنے والے کپ کے بغیر روٹی پکانا",
+          "story": "بارش والے ہفتے کی صبح نو سالہ طارق پیلا ایپرن پہن کر دادا کریم کے آرام دہ کچن میں داخل ہوا! امی نے کہا تھا کہ شام کی چائے پر بشیر چچا کے گھر والوں کے آنے سے پہلے گھر کی نرم دہی والی روٹی پکا لیں۔ الماری کھول کر طارق نے اوپر نیچے دیکھا اور اداسی سے بولا، \"دادا جان، ناپنے والے پلاسٹک کے سارے کپ تو اوپر والے ڈبوں میں بند پڑے ہیں!\" ہمت ہارنے یا اندازے سے مٹھی بھر کر ڈالنے کے بجائے دادا کریم نے مسکرا کر لکڑی کے خانے سے چائے کا ایک عام نیلا کپ اور ایک بڑا چمچ اتارا۔ دادا جان نے خوشی سے سمجھایا، \"طارق، یاد رکھو کہ کھانا پکانے میں صحیح توازن اہم ہوتا ہے، مہنگے برتن نہیں!\" اس ایک نیلے کپ کو ناپ بنا کر طارق نے احتیاط سے چار برابر کپ گندم کا آٹا، ایک کپ تازہ دہی، آدھا کپ تیل، ایک چمچ بیکنگ پاؤڈر اور ذرا سا نمک ملایا! دس منٹ تک نرم آٹا گوندھ کر دونوں نے بارہ گول پیارے بن بنائے اور ٹرے گرم اوون میں رکھ دی۔ کچھ ہی دیر میں سنہری روٹی کی مزیدار خوشبو پورے گھر میں پھیل گئی، اور بشیر چچا کے گھر والے خوش ہو کر کھانے لگے۔",
+          "moral": "سمجھداری اور صحیح توازن سے ہم بغیر خاص اوزاروں کے بھی اچھے کام مکمل کر سکتے ہیں۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-237-RMU",
+          "dir": "ltr",
+          "title": "Naapne Wale Cup Ke Baghair Roti Pakana",
+          "story": "Barish wale hafte ki subah nau saala Tariq peela apron pehan kar Dada Kareem ke aaram-deh kitchen mein dakhil hua! Ammi ne kaha tha ke shaam ki chai par Bashir Chacha ke ghar walon ke aane se pehle ghar ki narm dahi wali roti paka lein. Almari khol kar Tariq ne upar neeche dekha aur udasi se bola, \"Dada Jaan, naapne wale plastic ke saare cup toh upar wale dabbon mein band pade hain!\" Himmat haarne ya andaze se mutthi bhar kar daalne ke bajaye Dada Kareem ne muskura kar lakri ke khane se chai ka ek aam neela cup aur ek bada chamach utara. Dada Jaan ne khushi se samjhaya, \"Tariq, yaad rakho ke khana pakane mein sahi tawazun ahem hota hai, mehnge bartan nahi!\" Is ek neele cup ko naap bana kar Tariq ne ehtiyat se chaar barabar cup gandum ka aata, ek cup taza dahi, aadha cup tail, ek chamach baking powder aur zara sa namak milaya! Das minute tak narm aata goondh kar dono ne barah gol pyare bun banaye aur tray garam oven mein rakh di. Kuch hi der mein sunehri roti ki mazedaar khushbu poore ghar mein phail gayi, aur Bashir Chacha ke ghar wale khush ho kar khane lage.",
+          "moral": "Samajhdari aur sahi tawazun se hum baghair khaas auzaron ke bhi ache kaam mukammal kar sakte hain.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "baking bread without measuring cups story",
+          "kitchen math kids tale",
+          "little chefs app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کپ کے بغیر روٹی پکانا کہانی",
+          "کچن اور حساب کا توازن",
+          "naapne wale cup ke baghair roti pakana kahani",
+          "bachon ki kitchen stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-238",
+      "category_code": "C-040",
+      "story_number_in_category": 4,
+      "topic": "The Rainbow Fruit Chaat Contest",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-238-EN",
+          "dir": "ltr",
+          "title": "Sara and Bilal's Fresh Bowl",
+          "story": "At Sunbeam School's Healthy Snack Day, ten-year-old Sara and her calm partner Bilal stood behind a clean kitchen table ready for the Rainbow Fruit Chaat Contest! Around the courtyard, excited teams hurriedly piled sticky chocolate syrups and bright candy sprinkles over chopped bananas trying to impress the judges. Remembering Miss Nadia's lesson about natural fresh nutrition, smart Sara and Bilal skipped artificial sugar toppings completely! First, both partners scrubbed their hands cleanly with soap and rinsed every fruit under cool tap water before peeling. Next, Sara sliced sweet red apples, crisp green guavas, golden banana coins, and bright orange kinnow wedges neatly, while careful Bilal scattered sparkling ruby pomegranate seeds and purple grapes like a real rainbow! Squeezing fresh yellow lemon juice over the bowl kept every crisp apple slice snow white, while a tiny pinch of roasted cumin brought everyone's smile out! When Principal Sir Kareem and Nurse Fatima tasted each dish, sweet candy dishes felt far too heavy and sticky, whereas Sara and Bilal's crisp, refreshing Rainbow Fruit Chaat burst with pure natural sweetness, winning the gleaming Green Chef ribbon proudly for their colorful healthy teamwork!",
+          "moral": "Fresh, clean natural foods taste wonderful and keep bodies strong and healthy.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-238-UR",
+          "dir": "rtl",
+          "title": "رنگین فروٹ چاٹ کا مقابلہ",
+          "story": "سن بیم اسکول کے صحت بخش کھانوں والے دن دس سالہ سارہ اور اس کے پرسکون ساتھی بلال رنگین فروٹ چاٹ کے مقابلے کے لیے صاف کچن میز کے پیچھے کھڑے تھے! صحن میں دوسری ٹولیاں ججوں کو خوش کرنے کے لیے کٹے کیلوں پر میٹھی چاکلیٹ اور رنگین ٹافیاں ڈال رہی تھیں۔ استانی نادیہ کا تازہ غذا والا سبق یاد رکھتے ہوئے ہوشیار سارہ اور بلال نے بناوٹی چینی بالکل نہ ڈالی! پہلے دونوں نے صابن سے ہاتھ دھوئے اور ہر پھل کو صاف ٹھنڈے پانی سے دھویا۔ پھر سارہ نے میٹھے لال سیب، کرکرے ہرے امرود، پیلے کیلے اور نارنجی کینو کے ٹکڑے خوبصورتی سے کاٹے، جبکہ بلال نے لال انار کے دانے اور جامنی انگور قوسِ قزح کی طرح سجا دیے! اوپر تازہ لیموں کا رس نچوڑنے سے سیب بالکل سفید اور تازہ رہے، اور بھنے زیرے کی چٹکی نے خوشبو بڑھا دی! جب پرنسپل کریم سر اور نرس فاطمہ نے ہر پیالہ چکھا، تو ٹافیوں والے پیالے زیادہ میٹھے اور بھاری لگے جبکہ سارہ اور بلال کی قدرتی مٹھاس والی رنگین فروٹ چاٹ نے چمکتا سبز شیف ربن جیت لیا۔ سب بچوں نے ان کی صحت بخش محنت پر خوب تالیاں بجائیں۔",
+          "moral": "تازہ اور صاف قدرتی پھل ذائقے میں بہترین ہوتے ہیں اور جسم کو صحت مند رکھتے ہیں۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-238-RMU",
+          "dir": "ltr",
+          "title": "Rangeen Fruit Chaat Ka Muqabla",
+          "story": "Sunbeam School ke sehat-bakhsh khanon wale din das saala Sara aur uske pur-sukoon sathi Bilal rangeen fruit chaat ke muqable ke liye saaf kitchen mez ke peeche khade the! Sehan mein doosri toliyan jujon ko khush karne ke liye kate kelon par meethi chocolate aur rangeen toffeeyan daal rahi thin. Ustani Nadia ka taza ghiza wala sabaq yaad rakhte hue hoshyar Sara aur Bilal ne banawati cheeni bilkul na daali! Pehle dono ne saban se haath dhoye aur har phal ko saaf thande paani se dhoya. Phir Sara ne meethe laal seb, kurkure hare amrood, peele kele aur naranji kinnow ke tukde khoobsurati se kaate, jabke Bilal ne laal anaar ke daane aur jamni angoor qaus-e-qazah ki tarah saja diye! Upar taza leemu ka ras nichodne se seb bilkul safed aur taza rahe, aur bhune zeere ki chutki ne khushbu badha di! Jab Principal Kareem Sir aur Nurse Fatima ne har pyala chakha, toh toffeeyon wale pyale zyada meethe aur bhaari lage jabke Sara aur Bilal ki qudrati mithaas wali rangeen fruit chaat ne chamakta sabz chef ribbon jeet liya. Sab bachon ne unki sehat-bakhsh mehnat par khoob taliyan bajayin.",
+          "moral": "Taza aur saaf qudrati phal zaiqe mein behtareen hote hain aur jism ko sehat-mand rakhte hain.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "rainbow fruit chaat contest story",
+          "healthy fruit snack kids tale",
+          "cooking app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "رنگین فروٹ چاٹ کا مقابلہ کہانی",
+          "تازہ پھل اور صحت",
+          "rangeen fruit chaat ka muqabla kahani",
+          "bachon ki kitchen stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-239",
+      "category_code": "C-040",
+      "story_number_in_category": 5,
+      "topic": "The Burnt Paratha Rescue Plan",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-239-EN",
+          "dir": "ltr",
+          "title": "Zain's Crispy Garlic Crackers",
+          "story": "On sunny Sunday morning, nine-year-old Zain tied on a big blue apron hoping to surprise his parents with crisp golden parathas under his older sister Hira's safe eye! Hira rolled out round layered dough discs cleanly while Zain stood carefully beside the iron griddle holding a wide flat turner. Excited to cook fast, impatient Zain turned the stove flame up way too high without asking first! Moments later, thick toast smoke curled up, and the first two parathas turned dark burnt brown along one side! Lowering his shoulders sadly, Zain reached toward the kitchen bin sighing, \"Let us throw these ruined parathas out, Hira!\" Gently stopping his hand, smart Hira smiled warmly: \"Never waste good wheat bread when we can rescue it cleanly!\" First, Hira lowered the stove flame to gentle golden heat so the rest baked evenly and flaky. Next, using a clean serrated bread knife, they carefully scraped off only the thin black burnt flakes from those first two parathas, cut the warm crisp golden centers into neat bite-sized triangles, and toasted them with garlic butter into crunchy breakfast crackers! Everyone loved the crispy snacks and zero food got wasted.",
+          "moral": "Patience prevents burning food, and creative rescue stops good food from going to waste.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-239-UR",
+          "dir": "rtl",
+          "title": "جلے ہوئے پراٹھے بچانے کا منصوبہ",
+          "story": "اتوار کی روشن صبح نو سالہ زین نے بڑا نیلا ایپرن باندھا تاکہ اپنی بڑی بہن حرا کی نگرانی میں امی ابو کو خستہ سنہری پراٹھے بنا کر حیران کر دے! حرا نے پیڑے بیل کر گول پراٹھے بنائے جبکہ زین لوہے کے توے کے پاس چپٹا چمچ لیے احتیاط سے کھڑا تھا۔ جلدی پکانے کے شوق میں بے صبرے زین نے پوچھے بغیر چولہے کی آنچ بہت تیز کر دی! کچھ ہی لمحوں میں دھواں اٹھا اور پہلے دو پراٹھے ایک طرف سے گہرے جل گئے! اداس ہو کر زین نے پراٹھے کچرے کے ڈبے کی طرف بڑھائے اور آہ بھری، \"حرا، یہ خراب پراٹھے پھینک دیتے ہیں!\" حرا نے پیار سے اس کا ہاتھ روکا اور مسکرا کر بولی، \"اچھا گندم کا رزق کبھی ضائع نہیں کرتے، ہم اسے صاف بچا سکتے ہیں!\" پہلے حرا نے آنچ ہلکی کی تاکہ باقی پراٹھے آرام سے سنہری پکیں۔ پھر صاف چھری سے دونوں پراٹھوں کی پتلی سیاہ پرت ہٹا کر بیچ کے خستہ حصوں کو تکون ٹکڑوں میں کاٹا اور لہسن مکھن لگا کر کرکرے بسکٹ جیسے ٹوسٹ بنا دیے! سب نے ناشتے میں مزے سے کھایا اور بالکل رزق ضائع نہ ہوا۔",
+          "moral": "صبر سے کھانا اچھا پکتا ہے، اور سمجھداری سے رزق ضائع ہونے سے بچایا جا سکتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-239-RMU",
+          "dir": "ltr",
+          "title": "Jale Hue Parathe Bachane Ka Mansooba",
+          "story": "Itwar ki roshan subah nau saala Zain ne bada neela apron baandha taake apni badi behan Hira ki nigrani mein Ammi Abbu ko khasta sunehri parathe bana kar hairan kar de! Hira ne pede bail kar gol parathe banaye jabke Zain lohe ke tawe ke paas chapta chamach liye ehtiyat se khada tha. Jaldi pakane ke shauq mein be-sabre Zain ne pooche baghair choolhe ki aanch bohot tez kar di! Kuch hi lamhon mein dhuan utha aur pehle do parathe ek taraf se gehre jal gaye! Udaas ho kar Zain ne parathe kachre ke dabbe ki taraf badhaye aur aah bhari, \"Hira, yeh kharab parathe phenk dete hain!\" Hira ne pyar se uska haath roka aur muskura kar boli, \"Acha gandum ka rizq kabhi zaya nahi karte, hum ise saaf bacha sakte hain!\" Pehle Hira ne aanch halki ki taake baqi parathe aaram se sunehri pakein. Phir saaf chhuri se dono parathon ki patli siyah parat hata kar beech ke khasta hisson ko tikon tukdon mein kaata aur lehsan makhan laga kar kurkure biscuit jaise toast bana diye! Sab ne nashte mein maze se khaya aur bilkul rizq zaya na hua.",
+          "moral": "Sabar se khana acha pakta hai, aur samajhdari se rizq zaya hone se bachaya ja sakta hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "burnt paratha rescue plan story",
+          "stop food waste kids tale",
+          "little chefs app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جلے پراٹھے بچانے کا منصوبہ کہانی",
+          "رزق کی قدر کرنا",
+          "jale hue parathe bachane ka mansooba kahani",
+          "bachon ki kitchen stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-240",
+      "category_code": "C-040",
+      "story_number_in_category": 6,
+      "topic": "The Vegetables' Kitchen Teamwork",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-240-EN",
+          "dir": "ltr",
+          "title": "Who Rules the Soup Pot?",
+          "story": "Inside Aunt Fatima's clean wicker kitchen basket one Thursday afternoon, four fresh vegetables began arguing loudly about who made dinner tastiest! Puffing proudly, round brown Potato boasted, \"Everyone cheers for crispy golden fries, so I am clearly the kitchen champion!\" Laughing brightly, tall orange Carrot replied, \"Sweet carrot halwa and crunchy salad sticks beat plain potatoes any day!\" Rolling slightly, shiny red Tomato called out, \"No tasty soup or curry works without my bright red splash!\" Sitting quietly beside green Pea Pods, wise White Onion smiled softly and asked, \"Friends, have you ever tasted warm soup made from just one lonely vegetable?\" Just then, eight-year-old Bilal stepped cheerfully beside Aunt Fatima to prepare a warm, healthy dinner bowl for tired Grandpa! Together, every vegetable gave its best part: Potato softened nicely to make the broth thick and smooth; Carrot added gentle sweet crunch; Spinach leaves poured in fresh green strength; and Tomato blended everything into rich sunny color! Tasting the steaming fragrant bowl together around the table, Grandpa beamed happily while the vegetables smiled silently inside their basket, realizing combining different gifts creates the best meal every single time through friendly teamwork!",
+          "moral": "Combining everyone's unique strengths through teamwork makes something far better than working alone.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-240-UR",
+          "dir": "rtl",
+          "title": "سبزیوں کی پیاری دوستی اور ٹیم ورک",
+          "story": "جمعرات کی دوپہر فاطمہ خالہ کے کچن کی صاف ٹوکری میں چار تازہ سبزیاں آپس میں بحث کرنے لگیں کہ کھانے کو سب سے لذیذ کون بناتا ہے! گول بھورے آلو نے فخر سے کہا، \"سنہری کرکرے چپس سب کو پسند ہیں، اس لیے کچن کا بادشاہ میں ہوں!\" لمبی نارنجی گاجر نے ہنس کر جواب دیا، \"میٹھا گاجر کا حلوہ اور سلاد تو سادہ آلو سے کہیں بہتر ہیں!\" چمکتا لال ٹماٹر لڑھک کر بولا، \"میرے لال رنگ کے بغیر کوئی سوپ یا سالن مزیدار نہیں بنتا!\" ہری مٹر کی پھلیوں کے پاس بیٹھی پیاز نے مسکرا کر پوچھا، \"دوستو، کیا کبھی صرف ایک اکیلی سبزی کا سوپ چکھا ہے؟\" اتنے میں آٹھ سالہ بلال فاطمہ خالہ کے ساتھ تھکے دادا جان کے لیے گرم صحت بخش کھانا پکانے آیا! سب سبزیوں نے مل کر اپنا بہترین حصہ دیا: آلو نے شوربے کو گاڑھا اور نرم کیا، گاجر نے ہلکی مٹھاس دی، پالک کے پتوں نے ہری طاقت ڈالی، اور ٹماٹر نے خوبصورت رنگ ملایا! گرم خوشبودار پیالہ پی کر دادا جان خوش ہو گئے، اور سبزیوں نے ٹوکری میں جان لیا کہ مل جل کر کام کرنے سے بہترین کھانا بنتا ہے۔",
+          "moral": "ہر کسی کی الگ خوبی کو مل جل کر استعمال کرنے سے بہترین اور مزیدار نتیجہ نکلتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-240-RMU",
+          "dir": "ltr",
+          "title": "Sabziyon Ki Pyari Dosti Aur Teamwork",
+          "story": "Jumerat ki dopehar Fatima Khala ke kitchen ki saaf tokri mein chaar taza sabziyan aapas mein behas karne lagin ke khane ko sab se lazeez kaun banata hai! Gol bhoore aalu ne fakhar se kaha, \"Sunehri kurkure chips sab ko pasand hain, isliye kitchen ka badshah main hoon!\" Lambi naranji gajar ne hans kar jawab diya, \"Meetha gajar ka halwa aur salad toh sada aalu se kahin behtar hain!\" Chamakta laal tamatar ludhak kar bola, \"Mere laal rang ke baghair koi soup ya salan mazedaar nahi banta!\" Hari matar ki phaliyon ke paas baithi pyaaz ne muskura kar poocha, \"Dosto, kya kabhi sirf ek akeli sabzi ka soup chakha hai?\" Itne mein aath saala Bilal Fatima Khala ke sath thake Dada Jaan ke liye garam sehat-bakhsh khana pakane aaya! Sab sabziyon ne mil kar apna behtareen hissa diya: aalu ne shorbe ko gaarha aur narm kiya, gajar ne halki mithaas di, palak ke patton ne hari taqat daali, aur tamatar ne khoobsurat rang milaya! Garam khushbu-dar pyala pi kar Dada Jaan khush ho gaye, aur sabziyon ne tokri mein jaan liya ke mil jul kar kaam karne se behtareen khana banta hai.",
+          "moral": "Har kisi ki alag khoobi ko mil jul kar istemal karne se behtareen aur mazedaar nateeja nikalta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "vegetables kitchen teamwork story",
+          "healthy vegetable soup kids tale",
+          "little chefs app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سبزیوں کی دوستی کہانی",
+          "مل جل کر کام کرنا",
+          "sabziyon ki dosti aur teamwork kahani",
+          "bachon ki kitchen stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-241",
+      "category_code": "C-041",
+      "story_number_in_category": 1,
+      "topic": "The Golden Cracks on the Clay Vase",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-241-EN",
+          "dir": "ltr",
+          "title": "Zoya's Blue and Gold Vase",
+          "story": "Ten-year-old Zoya spent two peaceful weeks shaping and painting a tall sky-blue clay flower vase for her school Spring Art Show. Carrying her finished vase carefully down the porch steps on Thursday evening, Zoya accidentally tripped over a loose garden pebble! Clatter! The blue clay vase tumbled onto the brick path and cracked neatly into four curved pieces! Tears welled up in Zoya's eyes because zero clay or firing time remained before Friday morning's show! Sitting calmly beside Zoya on the porch steps, her art-loving Aunt Nadia gently picked up the four clean clay shards and smiled warmly: \"Wait, Zoya, a broken mistake does not end your artwork!\" Remembering a famous traditional mending art, Aunt Nadia explained how clever potters mend cracked bowls proudly using shimmering golden seams so every healed crack shines brightly! Working patiently together under the warm kitchen lamp, they fitted all four blue clay pieces cleanly with strong clear glue, wiped smooth edges flat, and painted gleaming golden lines along every healed seam! Next morning at the Spring Art Show, visitors admired Zoya's glowing blue-and-gold vase most of all, cheering how kindness and creativity turn mistakes into beauty.",
+          "moral": "Patience and creative thinking can heal broken mistakes into something truly beautiful.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-241-UR",
+          "dir": "rtl",
+          "title": "مٹی کے گلدان پر سنہری دراڑیں",
+          "story": "دس سالہ زویا نے اسکول کی بہار والی آرٹ نمائش کے لیے دو ہفتے کی محنت سے آسمانی نیلے رنگ کا لمبا مٹی کا گلدان بنایا اور رنگا تھا۔ جمعرات کی شام تیار گلدان برآمدے کی سیڑھیوں سے نیچے لاتے ہوئے زویا کا پاؤں ایک ڈھیلے کنکر سے پھسل گیا! کھنک! نیلا گلدان اینٹوں پر گر کر چار مڑے ہوئے ٹکڑوں میں ٹوٹ گیا! زویا کی آنکھوں میں آنسو آ گئے کیونکہ جمعہ کی صبح سے پہلے نیا گلدان بنانے کی مٹی یا وقت نہیں بچا تھا! سیڑھیوں پر زویا کے پاس بیٹھ کر اس کی آرٹ کی شوقین نادیہ خالہ نے مٹی کے چاروں صاف ٹکڑے اٹھائے اور مسکرا کر بولیں، \"رکو زویا، ٹوٹ جانے سے تمہارا فن ختم نہیں ہوتا!\" ایک پرانے خوبصورت فن کا ذکر کرتے ہوئے نادیہ خالہ نے بتایا کہ ہنرمند کاریگر ٹوٹے برتنوں کو سنہری جوڑ سے سجا دیتے ہیں تاکہ ہر دراڑ چمک اٹھے! کچن کی روشن بتی کے نیچے دونوں نے مضبوط گوند سے چاروں ٹکڑے جوڑے، کنارے ہموار کیے، اور ہر جوڑ پر چمکتی سنہری لکیریں بنا دیں! اگلی صبح نمائش میں سب نے زویا کے نیلے سنہری گلدان کی سب سے زیادہ تعریف کی کہ تخلیقی سوچ غلطی کو بھی خوبصورت بنا دیتی ہے۔",
+          "moral": "صبر اور تخلیقی سوچ ٹوٹی ہوئی غلطیوں کو بھی سنوار کر نئی خوبصورتی بنا دیتی ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-241-RMU",
+          "dir": "ltr",
+          "title": "Mitti Ke Guldan Par Sunehri Dararein",
+          "story": "Das saala Zoya ne school ki bahar wali art numaish ke liye do hafte ki mehnat se aasmani neele rang ka lamba mitti ka guldan banaya aur ranga tha. Jumerat ki shaam tayar guldan baramde ki seedhiyon se neeche laate hue Zoya ka paon ek dheele kankar se phisal gaya! Khanak! Neela guldan eenton par gir kar chaar mude hue tukdon mein toot gaya! Zoya ki aankhon mein aansoo aa gaye kyunki Jummah ki subah se pehle naya guldan banane ki mitti ya waqt nahi bacha tha! Seedhiyon par Zoya ke paas baith kar uski art ki shauqeen Nadia Khala ne mitti ke chaaron saaf tukde uthaye aur muskura kar bolin, \"Ruko Zoya, toot jaane se tumhara fun khatam nahi hota!\" Ek purane khoobsurat fun ka zikar karte hue Nadia Khala ne bataya ke hunarmand karigar toote bartanon ko sunehri jod se saja dete hain taake har daraar chamak uthe! Kitchen ki roshan batti ke neeche dono ne mazboot gond se chaaron tukde jode, kinare hamwar kiye, aur har jod par chamakti sunehri lakeerein bana dein! Agli subah numaish mein sab ne Zoya ke neele sunehri guldan ki sab se zyada tareef ki ke takhleeqi soch ghalti ko bhi khoobsurat bana deti hai.",
+          "moral": "Sabar aur takhleeqi soch tooti hui ghaltiyon ko bhi sanwar kar nayi khoobsurti bana deti hai.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "golden cracks clay vase story",
+          "art creativity mending kids tale",
+          "creative app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مٹی کے گلدان پر سنہری جوڑ کہانی",
+          "تخلیقی سوچ اور فن",
+          "mitti ke guldan par sunehri dararein kahani",
+          "bachon ki art stories"
+        ]
+      }
+    }
+  ]
+}

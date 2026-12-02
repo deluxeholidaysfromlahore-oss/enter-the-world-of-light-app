@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-59",
+  "category_code": "C-047",
+  "story_codes": [
+    "CS-287",
+    "CS-288",
+    "CS-289",
+    "CS-290",
+    "CS-291"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-287",
+      "category_code": "C-047",
+      "story_number_in_category": 1,
+      "topic": "The Young Camel Guide on the Silk Road",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-287-EN",
+          "dir": "ltr",
+          "title": "Tariq and Rusty the Gentle Camel",
+          "story": "Ten-year-old Tariq helped his Uncle Bashir guide gentle pack camels carrying soft cotton cloth and dried apricots along the ancient Silk Road valley. Every morning at sunrise, brass neck bells chimed softly while soft sand cooled beneath padded camel feet. While noisy older helpers shouted impatiently and tugged ropes hard whenever big brown camel Rusty paused beside rocky streams, patient Tariq noticed Rusty only stopped when pebbles lodged under loose saddle straps or wooden water buckets rattled unevenly! One dusty afternoon before reaching the cool oasis inn, tall camel Rusty halted firmly beside a sandy ridge and refused to budge! Instead of pulling ropes angrily like everyone else, observant Tariq knelt gently, checked Rusty's soft padded saddle blanket, and found a sharp dry thorn poking cleanly beneath the left leather girth! Carefully slipping the thorn free and adjusting both balanced fruit baskets evenly, Tariq patted Rusty's warm neck softly and offered two sweet dried dates. Immediately standing tall with happy rhythmic bell chimes, Rusty led the entire peaceful caravan safely into the lantern-lit oasis courtyard before dusk, earning warm praise from Uncle Bashir for gentle observation. That night, resting Rusty chewed sweet clover calmly beside happy stars.",
+          "moral": "Patience and gentle care understand why helpers struggle, whereas anger only slows everyone down.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-287-UR",
+          "dir": "rtl",
+          "title": "شاہراہِ ریشم کا نوجوان اونٹ والا",
+          "story": "دس سالہ طارق اپنے بشیر چچا کے ساتھ قدیم شاہراہِ ریشم کی وادی میں نرم سوتی کپڑا اور خشک خوبانیاں اٹھائے ہوئے اونٹوں کے قافلے کی رہنمائی میں مدد کرتا تھا۔ ہر صبح سورج نکلتے ہی پیتل کی گھنٹیاں بجتیں اور ٹھنڈی ریت اونٹوں کے نرم پیروں تلے بچھتی جاتی۔ جب بڑا بھورا اونٹ رستی پتھریلی ندی کے پاس رکتا تو شور مچانے والے ساتھی غصے سے رسی کھینچتے، مگر صابر طارق جانتا تھا کہ رستی صرف تب رکتا ہے جب پٹی ڈھیلی ہو یا سامان ٹیڑھا ہو۔ ایک گرد آلود دوپہر نخلستان پہنچنے سے پہلے رستی ریتیلے ٹیلے پر بالکل رک گیا! غصے سے کھینچنے کے بجائے طارق نے جھک کر نرم گدی کے نیچے دیکھا تو بائیں چمڑے کی پٹی میں ایک تیز کانٹا چبھا ہوا ملا! طارق نے کانٹا نکال کر دونوں پھلوں کی ٹوکریاں برابر کیں اور پیار سے رستی کو دو میٹھی کھجوریں کھلائیں۔ فوراً گھنٹیاں بجاتا ہوا رستی پورے قافلے کو شام سے پہلے روشن لالٹینوں والے نخلستان لے آیا، بشیر چچا نے طارق کی نرمی پر شاباش دی اور رات کو آرام کرتے ہوئے رستی نے ستاروں تلے میٹھا چارہ کھایا۔",
+          "moral": "صبر اور نرمی سے وجہ سمجھنے پر کام آسانی سے حل ہو جاتا ہے، جبکہ غصہ سب کو روک دیتا ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-287-RMU",
+          "dir": "ltr",
+          "title": "Shahrah-e-Resham Ka Naujawan Oont Wala",
+          "story": "Das saala Tariq apne Bashir Chacha ke sath qadeem Shahrah-e-Resham ki wadi mein narm sooti kapra aur khushk khubaniyan uthaye hue oonton ke qafile ki rehnumai mein madad karta tha. Har subah sooraj nikalte hi peetal ki ghantiyan bajtin aur thandi rait oonton ke narm pairon tale bichhti jaati. Jab bada bhoora oont Rusty pathreeli nadi ke paas rukta toh shor machane wale sathi ghusse se rassi kheench'te, magar sabir Tariq jaanta tha ke Rusty sirf tab rukta hai jab patti dheeli ho ya saman terha ho. Ek gard-aalood dopehar nakhlistan pohanchne se pehle Rusty raiteele teele par bilkul ruk gaya! Ghusse se kheenchne ke bajaye Tariq ne jhuk kar narm gaddi ke neeche dekha toh bayein chamre ki patti mein ek tez kaanta chubha hua mila! Tariq ne kaanta nikaal kar dono phalon ki tokriyan barabar kein aur pyar se Rusty ko do meethi khajoorein khilayin. Fauran ghantiyan bajata hua Rusty poore qafile ko shaam se pehle roshan laltenon wale nakhlistan le aaya, Bashir Chacha ne Tariq ki narmi par shabash di aur raat ko aaram karte hue Rusty ne sitaron tale meetha chara khaya.",
+          "moral": "Sabar aur narmi se wajah samajhne par kaam aasani se hal ho jata hai, jabke ghussa sab ko rok deta hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "young camel guide silk road story",
+          "caravan kindness kids tale",
+          "historical travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شاہراہ ریشم کا اونٹ والا کہانی",
+          "قافلوں کا سفر اور نرمی",
+          "shahrah e resham ka naujawan oont wala kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-288",
+      "category_code": "C-047",
+      "story_number_in_category": 2,
+      "topic": "The Merchant Who Traded Stories for Silk",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-288-EN",
+          "dir": "ltr",
+          "title": "Uncle Karim's Story Ribbon",
+          "story": "Along the bustling Silk Road marketplace of Bukhara, friendly weaver Uncle Karim sold shimmering green and gold silk scarves inside a sunny wooden stall. Most shoppers traded silver coins or bags of fragrant cloves for soft silk cloth! One brisk autumn morning, nine-year-old traveler Bilal walked quietly past with his elderly grandmother holding only a hand-carved wooden flute and a warm cloth bundle, wanting a soft green shawl to keep Grandma's shoulders warm against chilly mountain passes! Sadly, Bilal had spent their last silver coin buying warm bread and barley soup! Seeing the boy's sad eyes linger warmly over his green wool-and-silk scarf, generous Uncle Karim smiled gently instead of waving him away! \"Tell me one true, helpful tale from your distant mountain home, young traveler, and trade me a story for this warm green shawl!\" Uncle Karim offered cheerfully. Sitting on a wooden stool while curious market shoppers gathered around smiling, bright Bilal told a joyful story about how mountain villagers dug stone water channels together through winter snow! Delighted by the inspiring tale, Uncle Karim wrapped the soft warm shawl kindly around Grandma's shoulders, proving shared stories warm hearts richer than gold coins.",
+          "moral": "Generosity and good stories share warmth that shines brighter than silver or gold coins.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-288-UR",
+          "dir": "rtl",
+          "title": "ریشم کے بدلے کہانی سننے والا تاجر",
+          "story": "بخارا کے رونق بھرے شاہراہِ ریشم کے بازار میں مہربان بنکر کریم چچا لکڑی کی روشن دکان میں چمکتے ہرے اور سنہری ریشمی دوپٹے بیچتے تھے۔ زیادہ تر خریدار چاندی کے سکے یا خوشبودار لونگ کی بوریوں کے بدلے نرم ریشمی کپڑا لیتے تھے! خزاں کی ایک ٹھنڈی صبح نو سالہ مسافر بلال اپنی بزرگ دادی جان کے ساتھ گزرا، اس کے ہاتھ میں صرف لکڑی کی بانسری اور کپڑے کی گٹھری تھی، اور وہ سرد پہاڑی دروں سے بچاؤ کے لیے دادی کو ہری گرم شال دلانا چاہتا تھا! افسوس کہ بلال اپنے آخری چاندی کے سکے گرم روٹی اور جو کے سوپ پر خرچ کر چکا تھا! لڑکے کی اداس آنکھیں شال پر جمی دیکھ کر سخی کریم چچا مسکرا کر بولے، \"ننھے مسافر، اپنے دور پہاڑی گاؤں کی ایک سچی اور اچھی کہانی سناؤ اور بدلے میں یہ گرم ہری شال لے لو!\" لکڑی کے اسٹول پر بیٹھ کر بلال نے بازار کے لوگوں کو سنایا کہ گاؤں والوں نے برف میں مل کر پانی کی نہر کیسے کھودی! کہانی سن کر کریم چچا نے پیار سے دادی جان کو نرم گرم شال اوڑھا دی، کہ سچی کہانیاں سونے کے سکوں سے بھی زیادہ دل کو گرما دیتی ہیں۔",
+          "moral": "سخاوت اور اچھی کہانیاں دلوں کو جوڑتی ہیں اور سونے چاندی کے سکوں سے زیادہ قیمتی خوشی بانٹتی ہیں۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-288-RMU",
+          "dir": "ltr",
+          "title": "Resham Ke Badle Kahani Sunne Wala Tajir",
+          "story": "Bukhara ke ronaq bhare Shahrah-e-Resham ke bazaar mein meherban bunkar Kareem Chacha lakri ki roshan dukaan mein chamakte hare aur sunehri reshmi dupatte bechte the. Zyada-tar kharidar chandi ke sikke ya khushbu-dar laung ki boriyon ke badle narm reshmi kapra lete the! Khizan ki ek thandi subah nau saala musafir Bilal apni buzurg Dadi Jaan ke sath guzra, uske haath mein sirf lakri ki bansuri aur kapre ki gathri thi, aur woh sard pahadi daron se bachao ke liye Dadi ko hari garam shawl dilana chahta tha! Afsos ke Bilal apne aakhri chandi ke sikke garam roti aur jao ke soup par kharch kar chuka tha! Larke ki udaas aankhein shawl par jami dekh kar sakhi Kareem Chacha muskura kar bole, \"Nanhe musafir, apne door pahadi gaon ki ek sachi aur achi kahani sunao aur badle mein yeh garam hari shawl le lo!\" Lakri ke stool par baith kar Bilal ne bazaar ke logon ko sunaya ke gaon walon ne baraf mein mil kar paani ki nehar kaise khodi! Kahani sun kar Kareem Chacha ne pyar se Dadi Jaan ko narm garam shawl odha di, ke sachi kahaniyan sone ke sikkon se bhi zyada dil ko garma deti hain.",
+          "moral": "Sakhawat aur achi kahaniyan dilon ko jodti hain aur sone chandi ke sikkon se zyada qeemti khushi baant'ti hain.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "merchant traded stories for silk story",
+          "Bukhara Silk Road kids tale",
+          "caravan app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ریشم کے بدلے کہانی کہانی",
+          "سخاوت اور اچھی کہانیاں",
+          "resham ke badle kahani sunne wala tajir kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-289",
+      "category_code": "C-047",
+      "story_number_in_category": 3,
+      "topic": "The Blue Tile Maker of Samarkand",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-289-EN",
+          "dir": "ltr",
+          "title": "Amina's Turquoise Glaze Secret",
+          "story": "Inside ancient Samarkand's sunny courtyard workshop, ten-year-old Amina loved helping Master Potter Grandpa Yusuf paint shimmering turquoise ceramic wall tiles! Master Yusuf mixed crushed river quartz sand, clear ash, and pure copper flakes to bake ordinary dull clay bricks into gleaming ocean-blue tiles lasting centuries! All month, Grandpa Yusuf worked patiently decorating one bright school entrance arch before Friday's town festival. On Wednesday morning, however, Amina hurried carelessly carrying heavy clay slabs, accidentally bumping Grandpa's blue glaze bucket and smudging three precious baked tiles near the bottom edge! Fearing Grandpa's anger at first, honest Amina stepped straight forward instead of hiding the ruined tiles behind firewood stacks. Instead of shouting harshly, calm Grandpa Yusuf smiled warmly and praised her truthfulness! Bringing Amina softly beside the cool tile bench, Grandpa taught her a clever tile-maker's trick: turning chipped blue edges into crisp star-shaped border mosaics around the main arch! Working patiently together until twilight, Grandpa and Amina shaped neat sparkling blue-and-white stars framing the doorway, earning delighted cheers from every townsfolk smiling beneath the sunny turquoise entrance arch. Every sparkling blue star proved calm skill heals careless slips easily.",
+          "moral": "Honesty and skilled patience turn accidental damage into fresh beauty.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-289-UR",
+          "dir": "rtl",
+          "title": "سمرقند کا نیلی ٹائلیں بنانے والا",
+          "story": "قدیم سمرقند کے دھوپ بھرے کارخانے میں دس سالہ آمنہ کو ماہر کمہار دادا یوسف کے ساتھ چمکتی فیروزی نیلی ٹائلیں رنگنا بہت پسند تھا! دادا یوسف دریا کی ریت، صاف راکھ اور تانبے کے باریک ذرے ملا کر مٹی کی سادہ اینٹوں کو صدیوں تک چمکنے والی نیلی ٹائلوں میں بدل دیتے تھے! پورا مہینہ دادا یوسف جمعہ کے میلے سے پہلے ایک روشن مدرسے کا دروازہ سجاتے رہے۔ بدھ کی صبح آمنہ بھاری ٹائلیں اٹھاتے وقت جلدی میں نیلے رنگ کی بالٹی سے ٹکرا گئی اور نیچے کی تین قیمتی پکی ٹائلیں خراب ہو گئیں! پہلے تو آمنہ ڈری، مگر ٹوٹی ٹائلیں لکڑیوں کے پیچھے چھپانے کے بجائے اس نے فوراً سچ بتا دیا۔ غصے کے بجائے دادا یوسف مسکرا کر اس کی سچائی پر خوش ہوئے! انہوں نے آمنہ کو سکھایا کہ ٹوٹی نیلی ٹائلوں کے ٹکڑوں کو ستاروں کی شکل میں کاٹ کر دروازے کی سجاوٹ بنائی جا سکتی ہے! شام تک دونوں نے نیلے سفید ستاروں کا خوبصورت حاشیہ بنا دیا، شہر کے سب لوگ فیروزی محراب دیکھ کر خوش ہو گئے اور ثابت ہوا کہ سچائی اور صبر ہر غلطی سنوار دیتے ہیں۔",
+          "moral": "سچائی اور صبر بھری مہارت غیر ارادی نقصان کو بھی نئی خوبصورتی میں بدل دیتی ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-289-RMU",
+          "dir": "ltr",
+          "title": "Samarkand Ka Neeli Tilein Banane Wala",
+          "story": "Qadeem Samarkand ke dhoop bhare karkhane mein das saala Amina ko mahir kumhar Dada Yusuf ke sath chamakti firozi neeli tilein rangna bohot pasand tha! Dada Yusuf darya ki rait, saaf raakh aur taambe ke bareek zarre mila kar mitti ki sada eenton ko sadiyon tak chamakne wali neeli tilon mein badal dete the! Poora mahina Dada Yusuf Jummah ke mele se pehle ek roshan madarse ka darwaza sajate rahe. Budh ki subah Amina bhaari tilein uthate waqt jaldi mein neele rang ki balti se takra gayi aur neeche ki teen qeemti pakki tilein kharab ho gayin! Pehle toh Amina dari, magar tooti tilein lakriyon ke peeche chhupane ke bajaye usne fauran sach bata diya. Ghusse ke bajaye Dada Yusuf muskura kar uski sachai par khush hue! Unhon ne Amina ko sikhaya ke tooti neeli tilon ke tukdon ko sitaron ki shakal mein kaat kar darwaze ki sajawat banayi ja sakti hai! Shaam tak dono ne neele safed sitaron ka khoobsurat hashiya bana diya, shehar ke sab log firozi mehrab dekh kar khush ho gaye aur sabit hua ke sachai aur sabar har ghalti sanwar dete hain.",
+          "moral": "Sachai aur sabar bhari maharat ghair-iradi nuqsan ko bhi nayi khoobsurti mein badal deti hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "blue tile maker Samarkand story",
+          "pottery mosaic craft kids tale",
+          "Silk Road app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سمرقند کی نیلی ٹائلیں کہانی",
+          "سچائی اور کاریگری",
+          "samarkand ka neeli tilein banane wala kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-290",
+      "category_code": "C-047",
+      "story_number_in_category": 4,
+      "topic": "Paper-Making Secrets of the Old Town",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-290-EN",
+          "dir": "ltr",
+          "title": "Farhan's Smooth Linen Pages",
+          "story": "Long ago before printing presses reached quiet river towns, nine-year-old Farhan watched scholars carry heavy wooden chests stuffed with expensive sheepskin parchment just to copy two small storybooks! Working beside his clever paper-maker Uncle Tariq near a rushing clean millstream, eager Farhan learned an exciting new craft traveling west along the Silk Road: turning worn leftover linen rags and plant fibers into smooth, light, strong paper sheets! Soaking clean torn linen scraps inside stone water tubs until soft pulp floated like white clouds, Farhan dipped a fine bamboo screen tray carefully beneath the milky water! Lifting the tray evenly, Farhan frowned at his very first sheet because he tilted one hand too fast, leaving thick lumpy bumps on one side and thin torn holes along the corner! Smiling kindly instead of tossing ruined wet pulp away, Uncle Tariq showed Farhan how rinsing the flawed wet mesh straight back into the water tub lets every fiber get reused cleanly! Practicing slow level lifts patiently until sunset, Farhan pressed smooth dry sheets flat under heavy stones, creating crisp white writing pages for neighborhood schoolbooks cheering everyone! Soft bamboo screens and patient hands turned worn cloth scraps into lasting books.",
+          "moral": "Patience and zero-waste craft skills turn simple scraps into gifts that spread knowledge.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-290-UR",
+          "dir": "rtl",
+          "title": "پرانے قصبے میں کاغذ بنانے کا راز",
+          "story": "پرانے زمانے میں پرنٹنگ مشینیں آنے سے پہلے نو سالہ فرحان نے دیکھا کہ عالم صرف دو چھوٹی کتابیں لکھنے کے لیے مہنگے چمڑے کے بھاری صندوق اٹھاتے تھے! صاف ندی کے کنارے کاغذ ساز طارق چچا کے ساتھ کام کرتے ہوئے فرحان نے شاہراہِ ریشم پر پھیلنے والا نیا ہنر سیکھا: پرانے کپڑوں اور پودوں کے ریشوں سے ہموار، ہلکا اور مضبوط کاغذ بنانا! پتھر کے حوض میں صاف کپڑے بھگو کر سفید بادل جیسا گودا تیار کر کے فرحان نے بانس کی باریک جالی پانی میں ڈبوئی! اوپر اٹھاتے وقت ہاتھ جلدی ٹیڑھا ہونے سے کاغذ ایک طرف سے موٹا اور کونے سے پھٹا نکلا تو فرحان اداس ہو گیا! طارق چچا نے مسکرا کر سکھایا کہ خراب گیلا گودا ضائع کرنے کے بجائے جالی کو دوبارہ پانی میں دھو دینے سے سارا ریشہ پھر کام آ جاتا ہے! شام تک صبر سے برابر اٹھانے کی مشق کر کے فرحان نے بھاری پتھروں کے نیچے خشک صفحے دبائے اور محلے کے بچوں کی کتابوں کے لیے سفید کاغذ بنا کر سب کو خوش کر دیا، یوں پرانے کپڑوں سے خوبصورت کتابیں بننے لگیں۔ نرم جالی اور محنتی ہاتھوں نے کمال کر دکھایا۔",
+          "moral": "صبر اور چیزوں کو ضائع نہ کرنے کے ہنر سے معمولی کترنیں بھی علم پھیلانے والی کتابیں بن جاتی ہیں۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-290-RMU",
+          "dir": "ltr",
+          "title": "Purane Qasbe Mein Kaghaz Banane Ka Raaz",
+          "story": "Purane zamane mein printing machinein aane se pehle nau saala Farhan ne dekha ke aalim sirf do choti kitabein likhne ke liye mehnge chamre ke bhaari sandooq uthate the! Saaf nadi ke kinare kaghaz-saaz Tariq Chacha ke sath kaam karte hue Farhan ne Shahrah-e-Resham par phailne wala naya hunar seekha: purane kapron aur paudon ke reshon se hamwar, halka aur mazboot kaghaz banana! Pathar ke hauz mein saaf kapray bhigo kar safed badal jaisa gooda tayar kar ke Farhan ne baans ki bareek jaali paani mein duboyi! Upar uthate waqt haath jaldi terha hone se kaghaz ek taraf se mota aur kone se phata nikla toh Farhan udaas ho gaya! Tariq Chacha ne muskura kar sikhaya ke kharab geela gooda zaya karne ke bajaye jaali ko dobara paani mein dho dene se saara resha phir kaam aa jata hai! Shaam tak sabar se barabar uthane ki mashq kar ke Farhan ne bhaari patharon ke neeche khushk safhe dabaye aur mohalle ke bachon ki kitabon ke liye safed kaghaz bana kar sab ko khush kar diya, yun purane kapron se khoobsurat kitabein banne lagin. Narm jaali aur mehnati haathon ne kamaal kar dikhaya.",
+          "moral": "Sabar aur cheezon ko zaya na karne ke hunar se mamooli katranein bhi ilm phailane wali kitabein ban jaati hain.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "paper making secrets old town story",
+          "craft history kids tale",
+          "Silk Road app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پرانے قصبے میں کاغذ بنانا کہانی",
+          "صبر اور علم کا ہنر",
+          "purane qasbe mein kaghaz banane ka raaz kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-291",
+      "category_code": "C-047",
+      "story_number_in_category": 5,
+      "topic": "Salt and Spice Bags Across the Mountain Pass",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-291-EN",
+          "dir": "ltr",
+          "title": "Hamza's High Mountain Load",
+          "story": "Ten-year-old Hamza joined his older cousin Salman leading three sturdy wool-padded mules up a winding, chilly mountain pass carrying two precious goods: heavy white rock salt sacks from the valley mines and light fragrant bags of cinnamon and dried mint! Halfway up the steep narrow path, greedy mule driver Yasir rushed ahead loading both giant heavy salt sacks onto one mule while piling puffy spice bags onto the second mule so his faster animal could reach the inn first! Moments later, climbing slippery gravel steps beside a roaring mountain waterfall, the overloaded salt mule wobbled unevenly under heavy weight while the lightweight spice mule swayed easily in brisk wind! Seeing both mules struggle dangerously on narrow stones, calm Hamza halted the team right away and suggested re-balancing every pack fairly! Dividing one heavy salt sack evenly on each side and strapping light fragrant cinnamon pouches securely atop each balanced saddle, all three steady mules climbed calmly in step without slipping once! Reaching the warm stone village market safely before twilight, grateful merchants cheered Hamza's fair balance, proving steady teamwork beats rushing unevenly every time. Even Yasir smiled gratefully, realizing equal shares protect every traveler on mountain trails.",
+          "moral": "Balancing loads fairly keeps the whole team safe along steep mountain paths.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-291-UR",
+          "dir": "rtl",
+          "title": "پہاڑی درے کے پار نمک اور مصالحے کے تھیلے",
+          "story": "دس سالہ حمزہ اپنے بڑے کزن سلمان کے ساتھ اون کی گدی والے تین مضبوط خچروں کو بل کھاتے ٹھنڈے پہاڑی درے پر لے جا رہا تھا جن پر دو قیمتی چیزیں لدی تھیں: وادی کی کانوں سے سفید پتھر نمک کی بھاری بوریاں اور دارچینی و سوکھے پودینے کے ہلکے خوشبودار تھیلے! تنگ چڑھائی کے آدھے راستے میں لالچی ساتھی یاسر نے جلدی سرائے پہنچنے کی خاطر دونوں بھاری نمک کی بوریاں ایک ہی خچر پر لاد دیں اور دوسرے پر ہلکے مصالحے رکھ دیے! کچھ دیر بعد شور مچاتی آبشار کے پاس پھسلن والی پتھریلی سیڑھیوں پر بھاری نمک والا خچر بوجھ سے لڑکھڑانے لگا جبکہ ہلکے تھیلوں والا تیز ہوا میں ہلنے لگا! تنگ پتھروں پر خطرہ دیکھ کر پرسکون حمزہ نے قافلہ روکا اور سارا وزن برابر بانٹ دیا! ہر خچر کی دونوں طرف برابر نمک اور اوپر خوشبودار مصالحے باندھنے پر تینوں خچر پھسلے بغیر آرام سے شام سے پہلے گاؤں کے بازار پہنچ گئے۔ شکر گزار تاجروں اور یاسر نے بھی حمزہ کے انصاف کی تعریف کی کہ برابر ذمہ داری بانٹنا ہر مسافر کو پہاڑی راستے پر محفوظ رکھتا ہے۔",
+          "moral": "بوجھ اور ذمہ داری انصاف کے ساتھ برابر بانٹنے سے پورا قافلہ مشکل راستوں پر محفوظ رہتا ہے۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-291-RMU",
+          "dir": "ltr",
+          "title": "Pahadi Dare Ke Paar Namak Aur Masale Ke Thele",
+          "story": "Das saala Hamza apne bade cousin Salman ke sath oon ki gaddi wale teen mazboot khacharon ko bal khate thande pahadi dare par le ja raha tha jin par do qeemti cheezein ladi thin: wadi ki kaanon se safed pathar namak ki bhaari boriyan aur darchini aur sookhe podeene ke halke khushbu-dar thele! Tang chadhai ke aadhe raste mein lalchi sathi Yasir ne jaldi saraye pohanchne ki khatir dono bhaari namak ki boriyan ek hi khachar par laad dein aur doosre par halke masale rakh diye! Kuch der baad shor machati aabshaar ke paas phislan wali pathreeli seedhiyon par bhaari namak wala khachar bojh se ladkhadane laga jabke halke thelon wala tez hawa mein hilne laga! Tang patharon par khatra dekh kar pur-sukoon Hamza ne qafla roka aur saara wazan barabar baant diya! Har khachar ki dono taraf barabar namak aur upar khushbu-dar masale baandhne par teenon khachar phisle baghair aaram se shaam se pehle gaon ke bazaar pohanch gaye. Shukar-guzar tajiron aur Yasir ne bhi Hamza ke insaaf ki tareef ki ke barabar zimmedari baantna har musafir ko pahadi raste par mehfooz rakhta hai.",
+          "moral": "Bojh aur zimmedari insaaf ke sath barabar baantne se poora qafla mushkil raston par mehfooz rehta hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "salt spice bags mountain pass story",
+          "caravan fairness kids tale",
+          "travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پہاڑی درے پر نمک اور مصالحے کہانی",
+          "انصاف اور توازن",
+          "pahadi dare ke paar namak aur masale ke thele kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    }
+  ]
+}

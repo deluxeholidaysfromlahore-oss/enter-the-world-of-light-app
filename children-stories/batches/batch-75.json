@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-75",
+  "category_code": [
+    "C-058",
+    "C-059"
+  ],
+  "story_codes": [
+    "CS-367",
+    "CS-368",
+    "CS-369",
+    "CS-370",
+    "CS-371"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-367",
+      "category_code": "C-058",
+      "story_number_in_category": 3,
+      "topic": "Measuring the Treehouse Without a Tape",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-367-EN",
+          "dir": "ltr",
+          "title": "Salman's Handspan Treehouse Blueprint",
+          "story": "Early Saturday morning beneath the wide shady mango tree in his sunny backyard, nine-year-old Salman beamed proudly laying smooth sanded pine boards beside carpenter Uncle Naveed! Today was finally wooden treehouse floor day—until Uncle Naveed patted every canvas pocket twice and laughed sheepishly realizing his yellow steel measuring tape stayed home beside the kitchen counter! Frowning momentarily because smooth wooden planks had to fit snugly between two sturdy wide mango forks without clumsy gaps, eager Salman wondered aloud how builders measured neatly before shiny metal tapes existed! Smiling warmly, clever Uncle Naveed stretched Salman's wide right hand cleanly from thumb tip to pinky tip across a straight green bamboo pole, marking exact handspans neatly with dark carpenter pencil! Counting six crisp equal handspans along one bamboo stick to create an accurate wooden measuring rod, Salman and Uncle Naveed carefully checked the tree gap: exactly four bamboo sticks wide! Marking every wooden pine board faithfully using their trusty green bamboo stick and straight handspan marks, both builders nailed sturdy boards safely into place—gasping delightedly hours later when Father brought the lost steel tape and verified every single plank fit within half a thumb of perfection!",
+          "moral": "Everyday handspans and equal sticks can measure lengths accurately when standard tools are unavailable.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-367-UR",
+          "dir": "rtl",
+          "title": "فیتے کے بغیر درخت گھر کی پیمائش",
+          "story": "ہفتے کی صبح دھوپ والے پچھلے صحن میں گھنے سایہ دار آم کے درخت کے نیچے نو سالہ سلمان بڑھئی نوید چچا کے ساتھ ہموار لکڑی کے تختے رکھتے ہوئے خوشی سے چمک رہا تھا! آج درخت گھر کے لکڑی کے فرش کا دن تھا—جب تک نوید چچا نے اپنی جیبیں ٹٹول کر مسکراتے ہوئے نہ بتایا کہ پیلا اسٹیل کا فیتہ تو گھر کے کچن کاؤنٹر پر رہ گیا ہے! لمحے بھر کے لیے سوچتے ہوئے کیونکہ لکڑی کے تختوں کو درخت کی دو مضبوط شاخوں کے درمیان بالکل ٹھیک آنا تھا، متجسس سلمان نے پوچھا کہ پرانے زمانے میں لوگ فیتے کے بغیر پیمائش کیسے کرتے تھے؟ پیار سے مسکرا کر ہوشیار نوید چچا نے سلمان کے دائیں ہاتھ کو انگوٹھے سے چھوٹی انگلی تک پھیلا کر سیدھی ہری بانس کی چھڑی پر برابر بالشت کے نشان پینسل سے لگائے! بانس کی چھڑی پر پورے چھ برابر بالشت گن کر دونوں نے شاخوں کا فاصلہ ناپا جو ٹھیک چار بانس لمبا نکلا! اسی بانس سے ہر تختے پر نشان لگا کر انہوں نے مضبوط فرش جوڑا اور بعد میں ابو کے فیتے سے بھی پیمائش بالکل درست ثابت ہوئی!",
+          "moral": "جب پیمائش کا فیتہ پاس نہ ہو تب بھی ہاتھ کے بالشت اور برابر چھڑیوں سے بالکل درست پیمائش کی جا سکتی ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-367-RMU",
+          "dir": "ltr",
+          "title": "Feete Ke Baghair Darakht Ghar Ki Paimaish",
+          "story": "Hafte ki subah dhoop wale pichle sehan mein ghane sayadar aam ke darakht ke neeche nau saala Salman badhai Naveed Chacha ke sath hamwar lakri ke takhte rakhte hue khushi se chamak raha tha! Aaj darakht ghar ke lakri ke farsh ka din tha—jab tak Naveed Chacha ne apni jaibein tatol kar muskurate hue na bataya ke peela steel ka feetah toh ghar ke kitchen counter par reh gaya hai! Lamhe bhar ke liye sochte hue kyunki lakri ke takhton ko darakht ki do mazboot shakhon ke darmiyan bilkul theek aana tha, mutajassis Salman ne poocha ke purane zamane mein log feete ke baghair paimaish kaise karte the? Pyar se muskura kar hoshyar Naveed Chacha ne Salman ke dayein haath ko angoothe se choti ungli tak phaila kar seedhi hari baans ki chhadi par barabar balisht ke nishan pencil se lagaye! Baans ki chhadi par poore chhe barabar balisht gin kar dono ne shakhon ka faasla naapa jo theek chaar baans lamba nikla! Isi baans se har takhte par nishan laga kar unhon ne mazboot farsh joda aur baad mein Abbu ke feete se bhi paimaish bilkul durust sabit hui!",
+          "moral": "Jab paimaish ka feetah paas na ho tab bhi haath ke balisht aur barabar chhadiyon se bilkul durust paimaish ki ja sakti hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "measuring treehouse without tape story",
+          "nonstandard measurement math kids tale",
+          "kids math stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "فیتے کے بغیر درخت گھر کی پیمائش کہانی",
+          "حساب اور پیمائش کا مزہ",
+          "feete ke baghair darakht ghar ki paimaish kahani",
+          "bachon ki math stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-368",
+      "category_code": "C-058",
+      "story_number_in_category": 4,
+      "topic": "The Odd-and-Even Garden Stepping Stones",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-368-EN",
+          "dir": "ltr",
+          "title": "Hina's Numbered Lavender Garden Trail",
+          "story": "Carrying clean paintbrushes and jars of sunny yellow and bright sky-blue outdoor paint, eight-year-old Hina knelt excitedly beside Grandma along the curvy flowerbed garden walkway! Together, they were painting neat crisp numbers from one right up to sixteen across flat gray stepping stones leading toward the cool mint-tea bench! Watching playful five-year-old cousin Daniyal hop slowly from stone one onto stone two, clever Hina whispered an exciting secret garden game: every odd number that leaves one lonely marble out when pairing twins gets sunny yellow trim, while every even number that pairs evenly into cozy twos shines bright sky-blue! Immediately dipping her fine brush eagerly, observant Hina painted stone one yellow, stone two blue, stone three yellow, and stone four blue—noticing quickly how colors alternated steadily like joyful musical footsteps all the way past stone sixteen! Giggling happily testing every numbered stone using smooth white river pebbles placed in neat buddy pairs along the trail, curious Daniyal proved proudly why blue stones always matched tidy partner pebbles while every yellow stone held one cheerful extra buddy! Waiting beside stone sixteen afterward holding chilled rose-milk glasses, beaming Grandma cheered their clever colorful odd-and-even number garden trail!",
+          "moral": "Odd and even number patterns turn simple outdoor walks into fun, unforgettable math discoveries.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-368-UR",
+          "dir": "rtl",
+          "title": "طاق اور جفت اعداد والے باغ کے پتھر",
+          "story": "صاف برش اور دھوپ جیسے پیلے اور آسمانی نیلے رنگ کے ڈبے تھامے آٹھ سالہ حنا باغ کی خم دار کیاری کے پاس دادی جان کے ساتھ جوش سے بیٹھ گئی! دونوں مل کر ٹھنڈے پودینے کی چائے والے بنچ تک جانے والے ہموار سرمئی پتھروں پر ایک سے سولہ تک صاف گنتی لکھ رہی تھیں! پانچ سالہ چچازاد بھائی دانیال کو پہلے پتھر سے دوسرے پر آہستہ کودتے دیکھ کر ذہین حنا نے ایک مزے دار خفیہ کھیل سوجھا: جو طاق عدد جوڑا بنانے پر ایک اکیلا کنکر چھوڑ دے اسے دھوپ جیسا پیلا رنگ ملے گا، اور جو جفت عدد برابر جوڑوں میں بٹ جائے وہ آسمانی نیلا چمکے گا! جلدی سے باریک برش ڈبو کر ہوشیار حنا نے پتھر ایک کو پیلا، دو کو نیلا، تین کو پیلا اور چار کو نیلا رنگا—اور سولہویں پتھر تک رنگ باری باری خوبصورت تال کی طرح سجتے گئے! راستے پر سفید کنکروں کے جوڑے رکھ کر دانیال نے خوشی سے جانچا کہ ہر نیلے پتھر کے کنکر برابر جڑتے ہیں جبکہ پیلے پتھر پر ایک کنکر بچ رہتا ہے، اور آخر میں دادی جان نے ٹھنڈے گلاب کے دودھ کے گلاس پیش کر کے ان کی شاباش کی!",
+          "moral": "طاق اور جفت اعداد کی پہچان سادہ چہل قدمی کو بھی حساب کے مزے دار اور یادگار کھیل میں بدل دیتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-368-RMU",
+          "dir": "ltr",
+          "title": "Taaq Aur Juft Adaad Wale Bagh Ke Pathar",
+          "story": "Saaf brush aur dhoop jaise peele aur aasmani neele rang ke dabbe thame aath saala Hina bagh ki kham-daar kiyari ke paas Dadi Jaan ke sath josh se baith gayi! Dono mil kar thande podine ki chai wale bench tak jaane wale hamwar surmai pathron par ek se solah tak saaf ginti likh rahi thin! Paanch saala chachazaad bhai Daniyal ko pehle pathar se doosre par aahista koodte dekh kar zaheen Hina ko ek mazedaar khufiya khel soojha: jo taaq adad joda banane par ek akela kankar chhod de use dhoop jaisa peela rang milega, aur jo juft adad barabar jodon mein bat jaye woh aasmani neela chamkega! Jaldi se bareek brush dabo kar hoshyar Hina ne pathar ek ko peela, do ko neela, teen ko peela aur chaar ko neela ranga—aur solahwein pathar tak rang baari baari khoobsurat taal ki tarah sajte gaye! Raste par safed kankaron ke jode rakh kar Daniyal ne khushi se jaancha ke har neele pathar ke kankar barabar judte hain jabke peele pathar par ek kankar bach rehta hai, aur aakhir mein Dadi Jaan ne thande gulab ke doodh ke glass pesh kar ke unki shabash ki!",
+          "moral": "Taaq aur juft adaad ki pehchan sada chehal-qadmi ko bhi hisab ke mazedaar aur yaadgar khel mein badal deti hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "odd even stepping stones story",
+          "number patterns math kids tale",
+          "kids math stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "طاق اور جفت اعداد والے باغ کے پتھر کہانی",
+          "طاق اور جفت گنتی",
+          "taaq aur juft adaad wale bagh ke pathar kahani",
+          "bachon ki math stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-369",
+      "category_code": "C-058",
+      "story_number_in_category": 5,
+      "topic": "Sharing Twenty Dates Fairly Among Five",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-369-EN",
+          "dir": "ltr",
+          "title": "Farhan's Fair Five-Bowl Date Division",
+          "story": "Catching his breath beneath tall shady neem branches after a lively Friday afternoon cricket match, ten-year-old Farhan unscrewed Mother's bright clay snack jar holding twenty sweet glistening dates! Four thirsty teammates—Kamran, Raza, Bilal, and gentle younger newcomer Saad—crowded cheerfully around the smooth grassy picnic stone waiting eagerly for healthy post-game energy treats! When quick Kamran reached hastily suggesting everyone grab random handfuls straight from the jar, thoughtful Farhan paused smiling gently: hurried grabbing always gave fast hands six dates while polite shy friends ended up holding barely two! Setting five clean earthen saucers neatly inside one calm circle upon the grass instead, clever Farhan turned fair sharing into a quick team math puzzle! Counting aloud steadily together as Farhan placed one plump shiny date onto every single saucer round after round—five dates after round one, ten after round two, fifteen after round three, and twenty cleanly emptied after round four!—every single teammate beamed seeing exact division in action: twenty divided fairly among five equals four delicious dates each! Enjoying crisp water and four sweet dates apiece without one tiny complaint, all five friends thanked Farhan warmly for fair counting!",
+          "moral": "Equal division ensures every friend gets a fair share without hurt feelings or arguments.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-369-UR",
+          "dir": "rtl",
+          "title": "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم",
+          "story": "جمعہ کی سہ پہر پرجوش کرکٹ میچ کے بعد گھنے سایہ دار نیم کے درخت کے نیچے سانس لیتے ہوئے دس سالہ فرحان نے امی کا مٹی کا برتن کھولا جس میں بیس میٹھی چمکدار کھجوریں رکھی تھیں! اس کے چار پیاسے ساتھی—کامران، رضا، بلال اور شرمیلا نیا دوست سعد—کھیل کے بعد توانائی بخش ناشتے کے انتظار میں گھاس کے پتھر کے گرد جمع ہو گئے! جب تیز کامران نے کہا کہ سب جلدی جلدی اپنی مٹھی بھر لیں تو سمجھدار فرحان نرمی سے مسکرایا: جلدبازی میں تیز ہاتھ چھ کھجوریں لے لیتے اور شرمیلے دوست کو بمشکل دو ملتیں! اس کے بجائے گھاس پر دائرے میں پانچ صاف مٹی کی پلیٹیں رکھ کر فرحان نے برابر تقسیم کا مزے دار حساب لگایا! سب نے مل کر گنتی کی جب فرحان نے باری باری ہر پلیٹ میں ایک ایک کھجور رکھی—پہلے چکر میں پانچ، دوسرے میں دس، تیسرے میں پندرہ اور چوتھے چکر میں پورے بیس ختم! ہر دوست نے خوش ہو کر دیکھا کہ بیس کو پانچ میں برابر بانٹنے سے ہر ایک کو ٹھیک چار کھجوریں ملیں، اور ٹھنڈے پانی کے ساتھ چار چار کھجوریں کھا کر سب نے فرحان کا دل سے شکریہ ادا کیا!",
+          "moral": "برابر تقسیم اس بات کو یقینی بناتی ہے کہ ہر دوست کو بغیر کسی جھگڑے یا رنجش کے پورا اور منصفانہ حصہ ملے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-369-RMU",
+          "dir": "ltr",
+          "title": "Paanch Doston Mein Bees Khajooron Ki Barabar Taqseem",
+          "story": "Jummah ki seh-pehar pur-josh cricket match ke baad ghane sayadar neem ke darakht ke neeche saans lete hue das saala Farhan ne Ammi ka matti ka bartan khola jismein bees meethi chamakdar khajoorein rakhi thin! Uske chaar pyase sathi—Kamran, Raza, Bilal aur sharmeela naya dost Saad—khel ke baad tawanai-bakhsh nashte ke intezar mein ghaas ke pathar ke gird jama ho gaye! Jab tez Kamran ne kaha ke sab jaldi jaldi apni mutthi bhar lein toh samajhdar Farhan narmi se muskuraya: jald-baazi mein tez haath chhe khajoorein le lete aur sharmeele dost ko ba-mushkil do miltin! Uske bajaye ghaas par daire mein paanch saaf matti ki platein rakh kar Farhan ne barabar taqseem ka mazedaar hisab lagaya! Sab ne mil kar ginti ki jab Farhan ne baari baari har plate mein ek ek khajoor rakhi—pehle chakkar mein paanch, doosre mein das, teesre mein pandrah aur chauthe chakkar mein poore bees khatam! Har dost ne khush ho kar dekha ke bees ko paanch mein barabar baantne se har ek ko theek chaar khajoorein milin, aur thande paani ke sath chaar chaar khajoorein kha kar sab ne Farhan ka dil se shukriya ada kiya!",
+          "moral": "Barabar taqseem is baat ko yaqeeni banati hai ke har dost ko baghair kisi jhagde ya ranjish ke poora aur munsifana hissa mile.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "sharing twenty dates division story",
+          "equal sharing math kids tale",
+          "kids math stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم کہانی",
+          "تقسیم اور انصاف کا حساب",
+          "paanch doston mein bees khajooron ki barabar taqseem kahani",
+          "bachon ki math stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-370",
+      "category_code": "C-058",
+      "story_number_in_category": 6,
+      "topic": "The Symmetry Butterfly Wings",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-370-EN",
+          "dir": "ltr",
+          "title": "Sana's Folded Mirror Butterfly Wing",
+          "story": "Spreading bright poster paints neatly across the dining table for Friday Science and Art Exhibition, nine-year-old Sana sighed softly glaring at her fourth spoiled butterfly cutout! Every single time careful Sana painted bright orange polka dots along the butterfly's left paper wing, the right wing turned out oddly crooked—one big spot sat too high while tiny blue stripes tilted sideways completely! Watching little sister crumple yet another uneven cutout sadly, observant twelve-year-old brother Omar smiled holding one clean white art sheet and asked politely if Sana wanted to learn nature's favorite secret mirror trick called symmetry! Creasing the fresh paper neatly straight down the exact center line like a tiny book spine, Omar unfolded the sheet cleanly and let Sana paint bright golden swirls, tiny turquoise spots, and curved black rims along just ONE side of the fold! Pressing both clean paper halves gently together with warm flat palms before peeling them smoothly apart two seconds later, amazed Sana gasped seeing both butterfly wings bloom identically spot for spot! Placing her balanced folded butterfly proudly beside flower models at school next morning, glowing Sana shared symmetry magic with every smiling classmate!",
+          "moral": "Mirror symmetry balances both matching halves cleanly, turning tricky designs into harmonious natural beauty.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-370-UR",
+          "dir": "rtl",
+          "title": "ہم آہنگ پروں والی تتلی",
+          "story": "جمعہ کی سائنس اور آرٹ نمائش کے لیے کھانے کی میز پر چمکدار پوسٹر رنگ سجا کر نو سالہ ثنا نے اپنی چوتھی خراب کٹی تتلی کو دیکھ کر اداس آہ بھری! ہر بار جب ثنا تتلی کے بائیں کاغذی پر پر نارنجی نقطے بناتی تو دایاں پر ٹیڑھا نکل آتا—ایک بڑا دائرہ اوپر چڑھ جاتا اور نیلی لکیریں ایک طرف جھک جاتیں! چھوٹی بہن کو مایوسی سے ایک اور ٹیڑھا کاغذ موڑتے دیکھ کر ذہین بارہ سالہ بھائی عمر نے صاف سفید شیٹ اٹھائی اور مسکرا کر پوچھا کہ کیا ثنا قدرت کا پسندیدہ آئینے جیسا راز یعنی ہم آہنگی سیکھنا چاہے گی؟ تازہ کاغذ کو عین درمیان سے کتاب کی طرح برابر تہہ کر کے عمر نے اسے کھولا اور ثنا سے کہا کہ صرف تہہ کے ایک طرف سنہری لکیریں، فیروزی نقطے اور سیاہ کنارے بنائے! پھر دونوں صاف حصوں کو گرم ہتھیلی سے نرمی سے دبا کر دو سیکنڈ بعد کھولنے پر حیران ثنا خوشی سے بول اٹھی کیونکہ تتلی کے دونوں پر نقطہ بہ نقطہ بالکل یکساں کھل اٹھے! اگلی صبح اسکول کی میز پر پھولوں کے ماڈلوں کے ساتھ اپنی تہہ والی متوازن تتلی فخر سے سجا کر ثنا نے سب ہم جماعتوں کو ہم آہنگی کا جادو سکھایا!",
+          "moral": "آئینے جیسی ہم آہنگی دونوں حصوں کو بالکل برابر اور متوازن بنا کر مشکل نقش و نگار کو خوبصورتی میں بدل دیتی ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-370-RMU",
+          "dir": "ltr",
+          "title": "Hum-Aahang Paron Wali Titli",
+          "story": "Jummah ki Science aur Art numaish ke liye khane ki mez par chamakdar poster rang saja kar nau saala Sana ne apni chauthi kharab kati titli ko dekh kar udaas aah bhari! Har baar jab Sana titli ke bayein kaghazi par par narangi nuqte banati toh dayaan par tedha nikal aata—ek bada daira upar charh jaata aur neeli lakeerein ek taraf jhuk jatin! Choti behan ko mayusi se ek aur tedha kaghaz modte dekh kar zaheen barah saala bhai Omar ne saaf safed sheet uthayi aur muskura kar poocha ke kya Sana qudrat ka pasandeeda aaine jaisa raaz yaani hum-aahangi seekhna chahegi? Taza kaghaz ko ain darmiyan se kitab ki tarah barabar teh kar ke Omar ne use khola aur Sana se kaha ke sirf teh ke ek taraf sunehri lakeerein, ferozi nuqte aur siyah kinare banaye! Phir dono saaf hisson ko garam hatheli se narmi se daba kar do second baad kholne par hairan Sana khushi se bol uthi kyunki titli ke dono par nuqta ba nuqta bilkul yaksan khil uthe! Agli subah school ki mez par phoolon ke modelon ke sath apni teh wali mutawazan titli fakhar se saja kar Sana ne sab hum-jamaaton ko hum-aahangi ka jadoo sikhaya!",
+          "moral": "Aaine jaisi hum-aahangi dono hisson ko bilkul barabar aur mutawazan bana kar mushkil naqsh-o-nigar ko khoobsurti mein badal deti hai.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "symmetry butterfly wings story",
+          "mirror shapes geometry kids tale",
+          "kids math stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہم آہنگ پروں والی تتلی کہانی",
+          "ہم آہنگی اور اشکال",
+          "hum aahang paron wali titli kahani",
+          "bachon ki math stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-371",
+      "category_code": "C-059",
+      "story_number_in_category": 1,
+      "topic": "Why Monsoon Clouds Bring Cool Breeze",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-371-EN",
+          "dir": "ltr",
+          "title": "Tariq's July Sea-Wind Cloud Watch",
+          "story": "Sitting happily upon red clay rooftop tiles on a warm July afternoon in Multan, seven-year-old Tariq fanned his sweaty face beside Geography teacher Auntie Nighat watching tall slate-gray rainclouds march steadily across sunny skies! Minutes earlier, stifling courtyard heat sat completely still over quiet brick rooftops—yet right as towering gray rainclouds drifted nearer, sudden crisp cool breezes swept softly across neem leaves making joyful hanging wind chimes dance cheerfully! Blinking amazed as refreshing breeze cooled his warm cheeks long before fat raindrops even touched brick parapets, curious Tariq asked Auntie Nighat where cool cloud wind hid during hot sunny mornings! Smiling kindly while tracing gentle circular arrows inside Tariq's sketchpad, Auntie Nighat explained simply how scorching summer sunshine warms inland soil faster than deep ocean waters, pulling moist sea-wind clouds northward like giant invisible kites! Once heavy chilled raindrops begin forming high inside cool dark cloud tops, falling cool air rushes gently downward ahead of rain sheets—pushing lingering hot dust away cleanly! Laughing thankfully minutes later breathing sweet fresh rain-soaked earth scent rising off damp bricks, fascinated Tariq cheered welcome monsoon breezes cooling summer gardens everywhere!",
+          "moral": "Warm rising land air pulls moist sea clouds inward, gifting scorching towns refreshing cool monsoon winds and rain.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-371-UR",
+          "dir": "rtl",
+          "title": "مون سون کے بادل ٹھنڈی ہوا کیوں لاتے ہیں",
+          "story": "جولائی کی گرم سہ پہر ملتان کی سرخ مٹی کی چھت پر بیٹھے سات سالہ طارق پسینے سے بھرا چہرہ جھل رہا تھا جب جغرافیہ کی استانی نگہت پھوپھی کے ساتھ اس نے دھوپ بھرے آسمان پر سرمئی بادلوں کو آتے دیکھا! چند لمحے پہلے صحن میں سخت حبس اور خاموشی تھی—مگر جیسے ہی بلند سرمئی بادل قریب آئے، اچانک تیز ٹھنڈی ہوا کے جھونکوں نے نیم کے پتوں اور چھت کی گھنٹیوں کو خوشی سے جھلا دیا! بارش کا ایک قطرہ گرنے سے پہلے ہی چہرے پر ٹھنڈک محسوس کر کے حیران طارق نے نگہت پھوپھی سے پوچھا کہ یہ ٹھنڈی ہوا صبح کی دھوپ میں کہاں چھپی رہتی ہے؟ کاپی پر تیر کے نشان بناتے ہوئے نگہت پھوپھی نے آسان انداز میں سمجھایا کہ گرمیوں کی تیز دھوپ زمین کو سمندر سے زیادہ تیزی سے گرم کرتی ہے، جو سمندر سے نمی بھرے بادلوں کو کھینچ لاتی ہے! جب اونچے ٹھنڈے بادلوں میں بھاری قطرے بنتے ہیں تو ٹھنڈی ہوا بارش سے آگے نیچے دوڑ کر گرم ہوا کو ہٹا دیتی ہے، اور طارق نے مٹی کی خوشبو میں سانس لے کر شکر ادا کیا!",
+          "moral": "گرم زمین کی اوپر اٹھتی ہوا سمندری بادلوں کو کھینچ کر تپتے شہروں کو ٹھنڈی مون سون ہوا اور رحمت کی بارش بخشتی ہے۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-371-RMU",
+          "dir": "ltr",
+          "title": "Monsoon Ke Badal Thandi Hawa Kyun Laate Hain",
+          "story": "July ki garam seh-pehar Multan ki surkh matti ki chhat par baithe saat saala Tariq paseene se bhara chehra jhal raha tha jab Geography ki ustani Nighat Phuphi ke sath usne dhoop bhare aasman par surmai badalon ko aate dekha! Chand lamhe pehle sehan mein sakht habs aur khamoshi thi—magar jaise hi buland surmai badal qareeb aaye, achanak tez thandi hawa ke jhonkon ne neem ke patton aur chhat ki ghantiyon ko khushi se jhula diya! Barish ka ek qatra girne se pehle hi chehre par thandak mehsoos kar ke hairan Tariq ne Nighat Phuphi se poocha ke yeh thandi hawa subah ki dhoop mein kahan chhupi rehti hai? Copy par teer ke nishan banate hue Nighat Phuphi ne aasan andaz mein samjhaya ke garmiyon ki tez dhoop zameen ko samandar se zyada tezi se garam karti hai, jo samandar se nami bhare badalon ko kheench laati hai! Jab oonche thande badalon mein bhaari qatre bante hain toh thandi hawa barish se aage neeche daud kar garam hawa ko hata deti hai, aur Tariq ne matti ki khushbu mein saans le kar shukar ada kiya!",
+          "moral": "Garam zameen ki upar uthti hawa samandari badalon ko kheench kar tapte shehron ko thandi monsoon hawa aur rehmat ki barish bakhshti hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "monsoon clouds cool breeze story",
+          "weather science sky kids tale",
+          "seasons kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مون سون کے بادل ٹھنڈی ہوا کہانی",
+          "موسم اور بارش کی سائنس",
+          "monsoon ke badal thandi hawa kyun laate hain kahani",
+          "bachon ki weather stories"
+        ]
+      }
+    }
+  ]
+}

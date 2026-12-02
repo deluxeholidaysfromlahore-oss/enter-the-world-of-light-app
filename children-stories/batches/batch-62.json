@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-62",
+  "category_code": "C-049",
+  "story_codes": [
+    "CS-302",
+    "CS-303",
+    "CS-304",
+    "CS-305",
+    "CS-306"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-302",
+      "category_code": "C-049",
+      "story_number_in_category": 1,
+      "topic": "The Grateful Little Pigeon on the Rooftop",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-302-EN",
+          "dir": "ltr",
+          "title": "Pippa's Thankful Morning Seeds",
+          "story": "High upon Grandma's sunny brick rooftop lived a cheerful little gray-and-white pigeon named Pippa. Every warm morning, Pippa fluttered down happily to peck three small scoops of dry millet seeds and sip cool clean water from an earthen clay saucer, always feeling content and thankful! Meanwhile, noisy garden myna Kuku perched on the iron clothesline nearby, grumbling loudly every sunrise because she wanted fancy sweet chopped mangoes and almond cake crumbs instead of plain ordinary grain! \"How can you coo so joyfully over simple brown millet?\" grumpy Kuku squawked one breezy Tuesday. Smiling gently, Pippa answered softly that every single dry grain and cool drop was a precious blessing worth thanking the Creator for! Later that afternoon, a sudden gusty windstorm swept across town, scattering fruit baskets and covering courtyard lawns under thick fallen neem leaves! While hungry Kuku searched wildly in vain for sweet cake, kind Grandma set a sheltered bowl of crisp dry millet tucked safely inside the brick stair corner. Sharing half her warm sheltered seeds generously with shivering Kuku, grateful Pippa cooed peacefully, showing thankful hearts always find bright joy even in simple daily blessings.",
+          "moral": "Thankful hearts find joy in simple daily blessings and gladly share them with others.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-302-UR",
+          "dir": "rtl",
+          "title": "چھت پر شکر گزار ننھا کبوتر",
+          "story": "دادی جان کی دھوپ بھری اینٹوں والی چھت پر پِپا نام کا ایک خوش مزاج بھورا سفید ننھا کبوتر رہتا تھا۔ ہر روشن صبح پِپا خوشی سے نیچے اترتا، باجرے کے تین پیارے دانے چگتا اور مٹی کی پیالی سے ٹھنڈا صاف پانی پیتا، اور ہمیشہ مطمئن اور شکر گزار رہتا! ادھر پاس ہی کپڑوں والے تار پر بیٹھی شور مچانے والی مینا کوکو ہر صبح شکایت کرتی رہتی کیونکہ اسے سادہ دانے کے بجائے میٹھے آم کے ٹکڑے اور بادام والے کیک کا چورا چاہیے تھا! منگل کو کوکو نے چڑ کر پوچھا، \"تم سادہ باجرے پر اتنی خوشی سے کیسے بولتے ہو؟\" پِپا نے مسکرا کر نرمی سے جواب دیا کہ باجرے کا ہر دانہ اور ٹھنڈا قطرہ اللہ کی قیمتی نعمت ہے جس پر شکر ادا کرنا چاہیے! دوپہر کو اچانک تیز آندھی آ گئی جس سے پھلوں کی ٹوکریاں بکھر گئیں اور صحن نیم کے سوکھے پتوں سے بھر گیا! جب بھوکی کوکو کیک ڈھونڈتے ہوئے تھک گئی، دادی جان نے سیڑھیوں کے محفوظ کونے میں باجرے کا پیالہ رکھ دیا۔ پِپا نے اپنے آدھے دانے کوکو کے ساتھ بانٹ کر دکھایا کہ شکر گزار دل ہر چھوٹی نعمت میں خوشی پاتے ہیں۔",
+          "moral": "شکر گزار دل روزمرہ کی سادہ نعمتوں میں بھی خوشی پاتے ہیں اور دوسروں کے ساتھ پیار سے بانٹتے ہیں۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-302-RMU",
+          "dir": "ltr",
+          "title": "Chhat Par Shukar-Guzar Nanha Kabootar",
+          "story": "Dadi Jaan ki dhoop bhari eenton wali chhat par Pippa naam ka ek khush-mizaj bhoora safed nanha kabootar rehta tha. Har roshan subah Pippa khushi se neeche utarta, bajre ke teen pyare daane chugta aur mitti ki pyali se thanda saaf paani peeta, aur hamesha mutmain aur shukar-guzar rehta! Idhar paas hi kapron wale taar par baithi shor machane wali maina Kuku har subah shikayat karti rehti kyunki use sada daane ke bajaye meethe aam ke tukde aur badam wale cake ka choora chahiye tha! Mangal ko Kuku ne chid kar poocha, \"Tum sada bajre par itni khushi se kaise bolte ho?\" Pippa ne muskura kar narmi se jawab diya ke bajre ka har daana aur thanda qatra Allah ki qeemti nemat hai jis par shukar ada karna chahiye! Dopehar ko achanak tez aandhi aa gayi jisse phalon ki tokriyan bikhar gayin aur sehan neem ke sookhe patton se bhar gaya! Jab bhooki Kuku cake dhoondte hue thak gayi, Dadi Jaan ne seedhiyon ke mehfooz kone mein bajre ka pyala rakh diya. Pippa ne apne aadhe daane Kuku ke sath baant kar dikhaya ke shukar-guzar dil har choti nemat mein khushi paate hain.",
+          "moral": "Shukar-guzar dil rozmarra ki sada nematon mein bhi khushi paate hain aur doosron ke sath pyar se baant'te hain.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "grateful little pigeon rooftop story",
+          "thankfulness kids tale",
+          "gratitude app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چھت پر شکر گزار کبوتر کہانی",
+          "شکرگزاری اور قناعت",
+          "chhat par shukar guzar nanha kabootar kahani",
+          "bachon ki gratitude stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-303",
+      "category_code": "C-049",
+      "story_number_in_category": 2,
+      "topic": "Counting Blessings on a Rainy Day",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-303-EN",
+          "dir": "ltr",
+          "title": "Tariq's Two Rainy Columns",
+          "story": "On a gray rainy Saturday morning, nine-year-old Tariq pressed his chin sadly against the cool living-room window, staring unhappily at steady silver raindrops splashing across the flooded street. Because soggy mud puddles canceled his big morning neighborhood cricket match, grumpy Tariq sighed loudly, \"Heavy rain always ruins whole weekends and steals every fun plan!\" Hearing her grandson groan beside the glass pane, wise Grandma Fatima brought out a crisp yellow notebook and drew two neat columns: \"Plans Rain Paused\" and \"Blessings Rain Brought!\" Sitting calmly beside her with a blue pen, curious Tariq started listing small blessings right around him! First, sturdy roof tiles kept their family cozy and dry. Second, warm crispy potato samosas smelled delicious frying inside Mother's clean kitchen. Third, cool fresh rain washed dusty neem trees sparkling green and watered thirsty village wheat crops! Fourth, quiet hours indoors gave him time to fold colorful paper boats with seven-year-old sister Zoya! Reading his full blessings list smiling warmly, grateful Tariq cheered right up, floating bright paper boats happily inside a rainwater porch tub while thanking Allah for refreshing gentle rain across the sunny green garden.",
+          "moral": "Counting our blessings turns gloomy rainy disappointments into bright grateful smiles.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-303-UR",
+          "dir": "rtl",
+          "title": "بارش کے دن نعمتیں گننا",
+          "story": "ہفتے کی بارش بھری صبح نو سالہ طارق کمرے کی ٹھنڈی کھڑکی سے اداس ہو کر باہر گلی میں گرتے چاندی جیسے بارش کے قطروں کو دیکھ رہا تھا۔ کیچڑ کی وجہ سے صبح والا کرکٹ میچ منسوخ ہونے پر ناراض طارق نے آہ بھری، \"تیز بارش ہمیشہ پوری چھٹی خراب کر دیتی ہے اور سارا مزہ ختم ہو جاتا ہے!\" شیشے کے پاس پوتے کی اداسی دیکھ کر عقلمند دادی فاطمہ پیلی کاپی لے کر آئیں اور دو صاف خانے بنائے: \"بارش سے رکے کام\" اور \"بارش سے ملی نعمتیں!\" نیلا قلم لے کر پاس بیٹھے طارق نے نعمتیں گننا شروع کیں! پہلی، مضبوط چھت نے سب کو خشک اور محفوظ رکھا۔ دوسری، امی کے کچن میں آلو کے گرم خستہ سموسے تلنے کی خوشبو آ رہی تھی۔ تیسری، ٹھنڈی بارش نے نیم کے درخت دھو کر چمکا دیے اور گاؤں کی پیاسی گندم کی فصل کو سیراب کیا! چوتھی، اندر رہنے سے سات سالہ بہن زویا کے ساتھ کاغذ کی کشتیاں بنانے کا وقت مل گیا! اپنی فہرست پڑھ کر طارق خوشی سے مسکرایا اور برآمدے میں پانی کے ٹب میں کشتیاں چلاتے ہوئے شکر ادا کرنے لگا۔",
+          "moral": "ملنے والی نعمتیں گننے سے مایوسی ختم ہو جاتی ہے اور دل خوشی اور شکر سے بھر جاتا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-303-RMU",
+          "dir": "ltr",
+          "title": "Barish Ke Din Nematein Ginna",
+          "story": "Hafte ki barish bhari subah nau saala Tariq kamre ki thandi khidki se udaas ho kar bahar gali mein girte chandi jaise barish ke qatron ko dekh raha tha. Keechad ki wajah se subah wala cricket match mansookh hone par naraz Tariq ne aah bhari, \"Tez barish hamesha poori chhutti kharab kar deti hai aur saara maza khatam ho jata hai!\" Sheeshe ke paas pote ki udasi dekh kar aqalmand Dadi Fatima peeli copy le kar aayin aur do saaf khane banaye: \"Barish Se Ruke Kaam\" aur \"Barish Se Mili Nematein!\" Neela qalam le kar paas baithe Tariq ne nematein ginna shuru kein! Pehli, mazboot chhat ne sab ko khushk aur mehfooz rakha. Doosri, Ammi ke kitchen mein aalu ke garam khasta samose talne ki khushbu aa rahi thi. Teesri, thandi barish ne neem ke darakht dho kar chamka diye aur gaon ki pyasi gandum ki fasal ko sairab kiya! Chauthi, andar rehne se saat saala behan Zoya ke sath kaghaz ki kashtiyan banane ka waqt mil gaya! Apni fehrist parh kar Tariq khushi se muskuraya aur baramde mein paani ke tub mein kashtiyan chalate hue shukar ada karne laga.",
+          "moral": "Milne wali nematein ginne se mayusi khatam ho jaati hai aur dil khushi aur shukar se bhar jata hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "counting blessings rainy day story",
+          "gratitude list kids tale",
+          "contentment app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بارش کے دن نعمتیں گننا کہانی",
+          "شکرگزاری کا سبق",
+          "barish ke din nematein ginna kahani",
+          "bachon ki gratitude stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-304",
+      "category_code": "C-049",
+      "story_number_in_category": 3,
+      "topic": "Waiting Patiently for the Sweet Dates",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-304-EN",
+          "dir": "ltr",
+          "title": "Bilal's Two-Week Orchard Calendar",
+          "story": "Inside Uncle Bashir's sunny village orchard towered a tall feathery date palm tree hanging heavy with bright clusters of hard green dates! Eight-year-old Bilal loved soft honey-brown dates so much that every afternoon he craned his neck impatiently upward asking, \"Uncle Bashir, why must we wait so long before eating those fruit bunches?\" Smiling gently while pruning mint borders, Uncle Bashir explained kindly that hard unripe green dates taste terribly dry and chalky until warm summer sunshine turns them golden-amber and juicy inside! One Tuesday afternoon while Uncle Bashir checked distant canal water, impatient Bilal spotted one low breeze-dropped green date lying beside the trunk! Wiping it fast on his shirt, Bilal took one big eager bite, and gasped puckering both cheeks tightly! The hard unripe fruit tasted sour, bitter, and gritty like dry chalk! Chasing the bitter taste with cool water, sheepish Bilal asked Uncle Bashir for a two-week paper calendar to cross off patient sunny days. Helping water orchard flowers cheerfully until harvest Friday, Bilal smiled joyfully biting plump, golden, honey-sweet dates, tasting how sweet patient waiting truly feels when the right season arrives at last.",
+          "moral": "Patience brings the sweetest rewards when we wait calmly for the right time.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-304-UR",
+          "dir": "rtl",
+          "title": "میٹھی کھجوروں کا صبر سے انتظار",
+          "story": "بشیر چچا کے گاؤں والے دھوپ بھرے باغ میں کھجور کا ایک اونچا درخت تھا جس پر کچی ہری کھجوروں کے گچھے لٹک رہے تھے! آٹھ سالہ بلال کو نرم شہد جیسی بھوری کھجوریں اتنی پسند تھیں کہ ہر دوپہر وہ بے صبری سے اوپر دیکھ کر پوچھتا، \"بشیر چچا، یہ کھانے کے لیے اتنا انتظار کیوں کرنا پڑتا ہے؟\" پودینے کی کیاری سنوارتے ہوئے بشیر چچا نے مسکرا کر سمجھایا کہ سخت کچی ہری کھجوریں گرمیوں کی تیز دھوپ میں پکنے تک بالکل کسیلی اور کھردری ہوتی ہیں! منگل کی دوپہر جب چچا نہر کا پانی دیکھنے گئے، بے صبرے بلال کو تنے کے پاس ہوا سے گری ایک ہری کھجور نظر آ گئی! قمیض سے پونچھ کر بلال نے شوق سے بڑا ٹکڑا کاٹا اور منہ سکیڑ کر فوراً تھوک دیا! کچی کھجور چاک جیسی سخت اور کڑوی تھی! ٹھنڈا پانی پی کر شرمندہ بلال نے دو ہفتوں کا کاغذی کیلنڈر مانگا تاکہ صبر سے دن گن سکے۔ باغ کے پودوں کو پانی دیتے ہوئے جمعہ آنے پر بلال نے نرم سنہری میٹھی کھجوریں کھائیں اور جانا کہ صبر کا پھل ہمیشہ سب سے میٹھا ہوتا ہے۔",
+          "moral": "صحیح وقت آنے تک صبر اور آرام سے انتظار کرنے کا پھل ہمیشہ سب سے میٹھا ہوتا ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-304-RMU",
+          "dir": "ltr",
+          "title": "Meethi Khajooron Ka Sabar Se Intezar",
+          "story": "Bashir Chacha ke gaon wale dhoop bhare bagh mein khajoor ka ek ooncha darakht tha jis par kachi hari khajooron ke guchhe latak rahe the! Aath saala Bilal ko narm shehad jaisi bhoori khajoorein itni pasand thin ke har dopehar woh be-sabri se upar dekh kar poochta, \"Bashir Chacha, yeh khane ke liye itna intezar kyun karna padta hai?\" Podeene ki kyari sanwarte hue Bashir Chacha ne muskura kar samjhaya ke sakht kachi hari khajoorein garmiyon ki tez dhoop mein pakne tak bilkul kaseeli aur khurdari hoti hain! Mangal ki dopehar jab Chacha nehar ka paani dekhne gaye, be-sabre Bilal ko tane ke paas hawa se giri ek hari khajoor nazar aa gayi! Qameez se ponchh kar Bilal ne shauq se bada tukda kaata aur munh siked kar fauran thook diya! Kachi khajoor chalk jaisi sakht aur kadwi thi! Thanda paani pi kar sharminda Bilal ne do hafton ka kaghazi calendar maanga taake sabar se din gin sake. Bagh ke paudon ko paani dete hue Jummah aane par Bilal ne narm sunehri meethi khajoorein khayin aur jaana ke sabar ka phal hamesha sab se meetha hota hai.",
+          "moral": "Sahi waqt aane tak sabar aur aaram se intezar karne ka phal hamesha sab se meetha hota hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "waiting patiently sweet dates story",
+          "date palm orchard kids tale",
+          "patience app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "میٹھی کھجوروں کا انتظار کہانی",
+          "صبر کا میٹھا پھل",
+          "meethi khajooron ka sabar se intezar kahani",
+          "bachon ki gratitude stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-305",
+      "category_code": "C-049",
+      "story_number_in_category": 4,
+      "topic": "Happy with What We Have",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-305-EN",
+          "dir": "ltr",
+          "title": "Amina's Dependable Green Bicycle",
+          "story": "Ten-year-old Amina loved pedaling her sturdy plain green steel bicycle smoothly along quiet Rose Lane every afternoon! On Thursday morning, however, classmate Rima rode into the school gate on a sparkling new bright pink bicycle decorated with glittery handlebar ribbons and a musical horn! Watching noisy kids crowd around Rima's flashy pink wheels, Amina glanced down at her simple plain green bike and frowned unhappily all afternoon! Walking home beside Amina later, caring Father asked gently why her favorite bicycle suddenly looked dull to her. Minutes later along the bumpy grassy park trail, Rima hit a loose gravel patch and groaned softly when a plastic horn cover cracked and glitter ribbons tangled around her narrow wheel! Meanwhile, Amina's strong green bicycle glided effortlessly over gravel, carried both girls' heavy school water flasks inside its iron basket, and stayed completely steady! Helping untangle Rima's ribbon kindly and letting Rima ride turns calmly around the loop, content Amina smiled warmly, appreciating how dependable and sturdy her own green bicycle truly was without wanting shiny extras or flashy ribbons just to feel joyful every sunny afternoon riding beside kind friends.",
+          "moral": "Being happy with what you have brings peace and helps us value dependable blessings.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-305-UR",
+          "dir": "rtl",
+          "title": "جو ہمارے پاس ہے اس پر خوش رہنا",
+          "story": "دس سالہ آمنہ کو ہر دوپہر پرسکون روز لین پر اپنی مضبوط سادہ ہری لوہے والی سائیکل چلانا بہت پسند تھا! مگر جمعرات کی صبح ہم جماعت ریما چمکتے ربن اور میوزک ہارن والی نئی گلابی سائیکل پر اسکول آئی! سب بچوں کو ریما کی چمکدار سائیکل کے گرد دیکھ کر آمنہ اپنی سادہ ہری سائیکل دیکھ کر پوری دوپہر اداس رہی! بعد میں گھر جاتے ہوئے مہربان ابو نے نرمی سے پوچھا کہ اس کی پیاری سائیکل اچانک بری کیوں لگنے لگی۔ کچھ دیر بعد باغ کی کچی کنکر والی پگڈنڈی پر ریما کی سائیکل کا پلاسٹک ہارن چٹخ گیا اور چمکتے ربن پتلے پہیے میں الجھ گئے! ادھر آمنہ کی مضبوط ہری سائیکل کنکروں پر آرام سے گزری، لوہے کی ٹوکری میں دونوں کی بھاری پانی کی بوتلیں اٹھائیں اور بالکل محفوظ رہی! آمنہ نے پیار سے ریما کے ربن سلجھائے اور اپنی مضبوط ہری سائیکل پر باری دی۔ قناعت کے ساتھ مسکراتے ہوئے آمنہ نے جانا کہ اس کی اپنی سادہ اور مضبوط ہری سائیکل دکھاوے کے بغیر بھی دوستوں کے ساتھ ہر دھوپ والی دوپہر خوشی سے چلانے کے لیے سب سے بہترین ہے۔",
+          "moral": "جو نعمت ہمارے پاس ہے اس پر خوش رہنے اور قناعت کرنے سے دل کو سکون اور اصلی خوشی ملتی ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-305-RMU",
+          "dir": "ltr",
+          "title": "Jo Hamare Paas Hai Us Par Khush Rehna",
+          "story": "Das saala Amina ko har dopehar pur-sukoon Rose Lane par apni mazboot sada hari lohe wali cycle chalana bohot pasand tha! Magar Jumerat ki subah hum-jamaat Rima chamakte ribbon aur music horn wali nayi gulabi cycle par school aayi! Sab bachon ko Rima ki chamakdar cycle ke gird dekh kar Amina apni sada hari cycle dekh kar poori dopehar udaas rahi! Baad mein ghar jaate hue meherban Abbu ne narmi se poocha ke uski pyari cycle achanak buri kyun lagne lagi. Kuch der baad bagh ki kachi kankar wali pagdandi par Rima ki cycle ka plastic horn chatakh gaya aur chamakte ribbon patle pahiye mein ulajh gaye! Idhar Amina ki mazboot hari cycle kankaron par aaram se guzri, lohe ki tokri mein dono ki bhaari paani ki botlein uthayin aur bilkul mehfooz rahi! Amina ne pyar se Rima ke ribbon suljhaye aur apni mazboot hari cycle par baari di. Qana'at ke sath muskurate hue Amina ne jaana ke uski apni sada aur mazboot hari cycle dikhawe ke baghair bhi doston ke sath har dhoop wali dopehar khushi se chalane ke liye sab se behtareen hai.",
+          "moral": "Jo nemat hamare paas hai us par khush rehne aur qana'at karne se dil ko sukoon aur asli khushi milti hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "happy with what we have story",
+          "contentment green bicycle kids tale",
+          "gratitude app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جو ہمارے پاس ہے اس پر خوش رہنا کہانی",
+          "قناعت اور شکر",
+          "jo hamare paas hai us par khush rehna kahani",
+          "bachon ki gratitude stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-306",
+      "category_code": "C-049",
+      "story_number_in_category": 5,
+      "topic": "Saying Alhamdulillah for Small Joys",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-306-EN",
+          "dir": "ltr",
+          "title": "Hamza's Daily Alhamdulillah Jar",
+          "story": "Nine-year-old Hamza used to think only giant surprises like winning shiny gold cricket cups or visiting snow-capped mountains deserved a big happy thank-you! Every ordinary weekday morning, small peaceful moments, waking rested under warm blankets, eating crisp buttered paratha, finding both school shoes lined neatly beside the doorway, and catching the yellow school bus smoothly, passed quietly without Hamza noticing once! On Wednesday evening, Mother placed a clean clear glass jar labeled \"Our Daily Alhamdulillah Jar\" beside bright paper strips on the dining table. \"Before bedtime each evening, write one tiny ordinary joy that made you smile today!\" Mother beamed warmly. Scratching his head at first, Hamza wrote about cool evening breeze blowing after long afternoon lessons, while seven-year-old Sara wrote happily about Grandpa mending her favorite ribbon! Next day, Hamza noticed sweet chilled watermelon slices, kind smiles from friends, and sturdy healthy legs carrying him home! By Friday night, their glass jar glowed full of bright folded strips! Reading each note aloud together, Hamza smiled gratefully, saying Alhamdulillah warmly for the countless small hidden blessings brightening every ordinary day around their loving family home. Counting them brought true peace.",
+          "moral": "Saying Alhamdulillah for small everyday joys fills ordinary days with peace and happiness.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-306-UR",
+          "dir": "rtl",
+          "title": "چھوٹی خوشیوں پر الحمدللہ کہنا",
+          "story": "نو سالہ حمزہ سمجھتا تھا کہ صرف بڑی چیزیں جیسے کرکٹ کا سنہرا کپ جیتنا یا برفیلے پہاڑوں کی سیر ہی بڑے شکریے کے لائق ہیں! اسکول کے عام دنوں کے پرسکون لمحے جیسے گرم لحاف میں اچھی نیند، مکھن لگا خستہ پراٹھا، دروازے کے پاس جوڑے جوتے اور وقت پر پیلی بس مل جانا، حمزہ کے دھیان دیے بغیر خاموشی سے گزر جاتے! بدھ کی شام امی نے کھانے کی میز پر رنگین کاغذ کی پٹیوں کے ساتھ شیشے کا صاف مرتبان رکھا جس پر لکھا تھا: \"روزانہ الحمدللہ مرتبان!\" امی نے مسکرا کر کہا، \"ہر رات سونے سے پہلے آج کی ایک چھوٹی خوشی لکھ کر اندر ڈال دو!\" پہلے دن حمزہ نے دوپہر کے بعد چلنے والی ٹھنڈی ہوا لکھی، جبکہ سات سالہ سارہ نے دادا جان کے ہاتھوں ربن ٹھیک ہونے کی بات لکھی! اگلے دن حمزہ کو ٹھنڈا میٹھا تربوز، دوستوں کی پیاری مسکراہٹ اور گھر لانے والی صحت مند ٹانگیں یاد آئیں! جمعہ کی رات شیشے کا پورا مرتبان رنگین پرچیوں سے بھر گیا، اور سب نے ہر چھوٹی نعمت پر دل سے الحمدللہ کہا، جس سے پورے گھر میں خوشی اور سکون پھیل گیا۔",
+          "moral": "روزمرہ کی چھوٹی چھوٹی خوشیوں پر دل سے الحمدللہ کہنے سے عام دن بھی سکون اور خوشی سے بھر جاتے ہیں۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-306-RMU",
+          "dir": "ltr",
+          "title": "Choti Khushiyon Par Alhamdulillah Kehna",
+          "story": "Nau saala Hamza samajhta tha ke sirf badi cheezein jaise cricket ka sunehra cup jeetna ya barfeele pahadon ki sair hi bade shukriye ke laiq hain! School ke aam dinon ke pur-sukoon lamhe jaise garam lihaaf mein achi neend, makhan laga khasta paratha, darwaze ke paas jode joote aur waqt par peeli bus mil jaana, Hamza ke dhyan diye baghair khamoshi se guzar jaate! Budh ki shaam Ammi ne khane ki mez par rangeen kaghaz ki pattiyon ke sath sheeshe ka saaf martaban rakha jis par likha tha: \"Rozana Alhamdulillah Martaban!\" Ammi ne muskura kar kaha, \"Har raat sone se pehle aaj ki ek choti khushi likh kar andar daal do!\" Pehle din Hamza ne dopehar ke baad chalne wali thandi hawa likhi, jabke saat saala Sara ne Dada Jaan ke haathon ribbon theek hone ki baat likhi! Agle din Hamza ko thanda meetha tarbooz, doston ki pyari muskurahat aur ghar laane wali sehat-mand taangein yaad aayin! Jummah ki raat sheeshe ka poora martaban rangeen parchiyon se bhar gaya, aur sab ne har choti nemat par dil se Alhamdulillah kaha, jisse poore ghar mein khushi aur sukoon phail gaya.",
+          "moral": "Rozmarra ki choti choti khushiyon par dil se Alhamdulillah kehne se aam din bhi sukoon aur khushi se bhar jaate hain.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "saying alhamdulillah small joys story",
+          "daily gratitude jar kids tale",
+          "contentment app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چھوٹی خوشیوں پر الحمدللہ کہنا کہانی",
+          "روزمرہ کی شکرگزاری",
+          "choti khushiyon par alhamdulillah kehna kahani",
+          "bachon ki gratitude stories"
+        ]
+      }
+    }
+  ]
+}

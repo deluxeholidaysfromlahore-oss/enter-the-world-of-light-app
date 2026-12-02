@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-73",
+  "category_code": [
+    "C-056",
+    "C-057"
+  ],
+  "story_codes": [
+    "CS-357",
+    "CS-358",
+    "CS-359",
+    "CS-360",
+    "CS-361"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-357",
+      "category_code": "C-056",
+      "story_number_in_category": 8,
+      "topic": "Gentle Words That Heal Hearts",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-357-EN",
+          "dir": "ltr",
+          "title": "Adeel's Encouraging Park Bench Words",
+          "story": "On breezy Saturday afternoon inside Jasmine Park, nine-year-old Adeel noticed quiet classmate Saad sitting alone beside a stone bench holding a slightly crooked homemade blue tissue paper glider! Moments earlier, two loud older boys had laughed teasingly at Saad's taped bamboo wings, saying crooked crafts never soar smoothly in open skies! Feeling hot stinging sadness inside his chest, discouraged Saad folded his shoulders low and nearly crumpled his careful paper airplane right into the trash bin! Stepping gently beside the bench instead of joining noisy laughter, thoughtful Adeel remembered Grandma's warm wisdom: harsh teasing bruises feelings fast, whereas kind gentle words mend discouraged hearts like warm sunshine! Smiling warmly at the neat colored stars Saad had glued carefully along the wingtips, encouraging Adeel spoke gently, \"Look how bright your wing balance looks, Saad—one tiny strip of clear tape near the tail will make this blue bird glide gracefully!\" Lighting up hopefully right away, grateful Saad adjusted the tail strip beside Adeel and launched their mended glider high above sunny grass! Soaring steadily across cool evening wind together, both boys discovered kind encouraging words heal hurt feelings faster than anything else!",
+          "moral": "Choosing gentle, encouraging words heals hurt feelings and gives friends courage to keep trying.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-357-UR",
+          "dir": "rtl",
+          "title": "دل جوڑ دینے والے میٹھے الفاظ",
+          "story": "ہفتے کی ہوا دار دوپہر یاسمین پارک میں نو سالہ عدیل نے خاموش ہم جماعت سعد کو پتھر کے بنچ کے پاس اکیلا بیٹھا دیکھا جس کے ہاتھ میں گھر کا بنا ہوا ہلکا سا ٹیڑھا نیلا کاغذی گلائیڈر تھا! چند لمحے پہلے دو شرارتی بڑے لڑکوں نے سعد کے بانس والے پروں کا مذاق اڑاتے ہوئے کہا تھا کہ ٹیڑھے کھلونے کھلے آسمان میں کبھی سیدھے نہیں اڑتے! دل میں گہری اداسی محسوس کرتے ہوئے مایوس سعد نے کندھے جھکا لیے اور اپنا محنت سے بنایا ہوا جہاز کوڑے دان میں پھینکنے ہی والا تھا! شور مچانے والی ہنسی میں شامل ہونے کے بجائے مہربان عدیل نرمی سے بنچ کے پاس آ کر بیٹھا، کیونکہ اسے دادی جان کی پیاری بات یاد آ گئی: کڑوا مذاق دل توڑ دیتا ہے، جبکہ میٹھے اور حوصلہ افزا الفاظ ٹوٹے دلوں کو دھوپ کی طرح جوڑ دیتے ہیں! سعد کے لگائے رنگین ستاروں کی تعریف کرتے ہوئے عدیل نے پیار سے کہا، \"سعد، تمہارے پروں کا رنگ بہت خوبصورت ہے—دم پر بس ایک چھوٹی سی ٹیپ لگانے سے یہ نیلا جہاز شاندار اڑے گا!\" خوش ہو کر سعد نے عدیل کے ساتھ دم درست کی اور جہاز کو اونچا اڑایا، اور دونوں نے جانا کہ میٹھے الفاظ اداس دلوں کو خوش کر دیتے ہیں!",
+          "moral": "نرم اور حوصلہ افزا الفاظ کا انتخاب ٹوٹے ہوئے دلوں کو جوڑ دیتا ہے اور دوستوں کو آگے بڑھنے کی ہمت دیتا ہے۔",
+          "word_count": 212
+        },
+        "rmu": {
+          "lang_code": "CS-357-RMU",
+          "dir": "ltr",
+          "title": "Dil Jod Dene Wale Meethe Alfaaz",
+          "story": "Hafte ki hawa-daar dopehar Jasmine Park mein nau saala Adeel ne khamosh hum-jamaat Saad ko pathar ke bench ke paas akela baitha dekha jiske haath mein ghar ka bana hua halka sa tedha neela kaghazi glider tha! Chand lamhe pehle do shararti bade larkon ne Saad ke baans wale paron ka mazaq udate hue kaha tha ke tedhe khilone khule aasman mein kabhi seedhe nahi udte! Dil mein gehri udasi mehsoos karte hue mayoos Saad ne kandhe jhuka liye aur apna mehnat se banaya hua jahaz koore-daan mein phenkne hi wala tha! Shor machane wali hansi mein shamil hone ke bajaye meherban Adeel narmi se bench ke paas aa kar baitha, kyunki use Dadi Jaan ki pyari baat yaad aa gayi: kadwa mazaq dil tod deta hai, jabke meethay aur hausla-afza alfaaz toote dilon ko dhoop ki tarah jod dete hain! Saad ke lagaye rangeen sitaron ki tareef karte hue Adeel ne pyar se kaha, \"Saad, tumhare paron ka rang bohat khoobsurat hai—dum par bas ek choti si tape lagane se yeh neela jahaz shandar udega!\" Khush ho kar Saad ne Adeel ke sath dum durust ki aur jahaz ko ooncha udaya, aur dono ne jaana ke meethay alfaaz udaas dilon ko khush kar dete hain!",
+          "moral": "Narm aur hausla-afza alfaaz ka intikhab toote hue dilon ko jod deta hai aur doston ko aage badhne ki himmat deta hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "gentle words heal hearts story",
+          "encouraging friends kindness tale",
+          "good character akhlaq app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دل جوڑ دینے والے میٹھے الفاظ کہانی",
+          "حوصلہ افزائی اور نرم گفتاری",
+          "dil jod dene wale meethe alfaaz kahani",
+          "bachon ki akhlaq stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-358",
+      "category_code": "C-057",
+      "story_number_in_category": 1,
+      "topic": "The Salt Lamp of Khewra Mines",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-358-EN",
+          "dir": "ltr",
+          "title": "Laiba's Pink Crystal Khewra Lamp",
+          "story": "Stepping off the cheerful yellow miniature train deep inside famous Khewra Salt Mines during crisp winter school holidays, ten-year-old Laiba gasped softly in pure wonder! Towering smooth pink, peach, and snow-white crystal rock-salt walls shimmered warmly around cool underground tunnels carved carefully beneath grassy Punjab hills! Walking steadily beside caring Father and knowledgeable tour guide Uncle Rafiq, curious Laiba touched one sparkling rose-pink salt pillar gently—and grinned amazed tasting pure salty crystals right off her fingertip! Soon, smiling Uncle Rafiq guided visitors across a quiet mirror-like underground salt pool into a glowing carved hall filled with illuminated salt bridges, tiny arched mosque models, and delicate lattice windows shining softly like golden amber lanterns! Explaining patiently how skilled Pakistani mine artisans shape natural rock-salt blocks cleanly into calming bedside lamps without harming delicate caves, Uncle Rafiq showed children how warm glowing crystal light helps dark bedrooms feel cozy and peaceful before sleep! Saving part of her winter allowance carefully at the wooden souvenir stall outside, thoughtful Laiba chose one smooth rosy-orange salt lamp wrapped safely inside sturdy cardboard—returning home joyfully to plug that glowing Pakistani treasure softly beside beloved Grandma's warm reading chair!",
+          "moral": "Appreciating Pakistan's natural salt mines and local artisans' craft teaches pride in our homeland and thoughtful giving.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-358-UR",
+          "dir": "rtl",
+          "title": "کھیوڑہ کی کان کا نمک والا چراغ",
+          "story": "سردیوں کی اسکول کی چھٹیوں میں مشہور کھیوڑہ نمک کی کان کے اندر پیلی چھوٹی ریل گاڑی سے اتر کر دس سالہ لائبہ خالص حیرت سے مسکرا اٹھی! پنجاب کی سرسبز پہاڑیوں کے نیچے بنی ٹھنڈی سرنگوں میں گلابی، آڑو جیسے اور برف کی طرح سفید چٹانی نمک کی ہموار چمکدار دیواریں جگمگا رہی تھیں! مہربان ابو اور ماہر گائیڈ رفیق چچا کے ساتھ چلتے ہوئے متجسس لائبہ نے گلابی نمک کے ایک ستون کو نرمی سے چھوا—اور انگلی پر خالص نمکین ذائقہ چکھ کر حیران رہ گئی! جلد ہی مسکراتے رفیق چچا مہمانوں کو آئینے جیسے صاف زیر زمین نمکین تالاب کے پاس ایک روشن تراشے ہوئے ہال میں لے گئے جہاں روشنی والے نمک کے پل، ننھی محرابیں اور جالی دار کھڑکیاں سنہری لالٹینوں کی طرح نرم روشنی بکھیر رہی تھیں! انہوں نے صبر سے سمجھایا کہ پاکستانی کاریگر غاروں کو نقصان پہنچائے بغیر قدرتی نمک کے ٹکڑوں کو پرسکون چراغوں میں ڈھالتے ہیں جو رات کو کمرے کو آرام دہ بناتے ہیں! باہر لکڑی کی دکان سے اپنی بچت سے لائبہ نے گتے کے ڈبے میں بند گلابی نارنجی چراغ خریدا اور دادی جان کی کرسی کے پاس روشن کر دیا!",
+          "moral": "پاکستان کی قدرتی معدنیات اور مقامی کاریگروں کے ہنر کی قدر کرنا وطن سے محبت اور خوبصورت تحفہ دینا سکھاتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-358-RMU",
+          "dir": "ltr",
+          "title": "Khewra Ki Kaan Ka Namak Wala Chiragh",
+          "story": "Sardiyon ki school ki chhuttiyon mein mashhoor Khewra namak ki kaan ke andar peeli choti rail-gari se utar kar das saala Laiba khalis hairat se muskura uthi! Punjab ki sarsabz pahadiyon ke neeche bani thandi surangon mein gulabi, aadu jaise aur baraf ki tarah safed chatani namak ki hamwar chamakdar deewarein jagmaga rahi thin! Meherban Abbu aur mahir guide Rafiq Chacha ke sath chalte hue mutajassis Laiba ne gulabi namak ke ek sutoon ko narmi se chhua—aur ungli par khalis namkeen zaiqa chakh kar hairan reh gayi! Jald hi muskurate Rafiq Chacha mehmaanon ko aaine jaise saaf zair-e-zameen namkeen talab ke paas ek roshan tarashe hue hall mein le gaye jahan roshni wale namak ke pul, nanhi mehraabein aur jaali-daar khidkiyan sunehri laltainon ki tarah narm roshni bikher rahi thin! Unhon ne sabar se samjhaya ke Pakistani karigar gharon ko nuqsan pohanchaye baghair qudrati namak ke tukron ko pur-sukoon chiraghon mein dhalte hain jo raat ko kamre ko aaram-deh banate hain! Bahar lakri ki dukaan se apni bachat se Laiba ne gatte ke dabbe mein band gulabi narangi chiragh khareeda aur Dadi Jaan ki kursi ke paas roshan kar diya!",
+          "moral": "Pakistan ki qudrati madaniyat aur muqami karigaron ke hunar ki qadar karna watan se mohabbat aur khoobsurat tohfa dena sikhata hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "salt lamp khewra mines story",
+          "pakistan natural wonders kids tale",
+          "pakistan geography kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کھیوڑہ کی کان کا نمک والا چراغ کہانی",
+          "پاکستان کے قدرتی عجائبات",
+          "khewra ki kaan ka namak wala chiragh kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-359",
+      "category_code": "C-057",
+      "story_number_in_category": 2,
+      "topic": "Snow Leopards and Peaks of Hunza",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-359-EN",
+          "dir": "ltr",
+          "title": "Sarmad's Quiet Hunza Binoculars Watch",
+          "story": "Standing breathless atop a sunny stone terrace in green Hunza Valley, nine-year-old Sarmad gazed upward in awe at the towering silver-white triangle of snowy Rakaposhi glowing sharply against crisp sapphire morning skies! Beside him, twelve-year-old mountain cousin Shahzaib handed Sarmad steady black binoculars pointing politely toward high rocky ridges dusted freshly with powdery snow! Peering carefully through clear glass lenses, excited Sarmad spotted two swift wild mountain ibex leaping gracefully along steep cliffs—while Shahzaib pointed down beside the icy trail at neat round paw prints pressed lightly inside clean morning frost! Whispering softly as though protecting a shy mountain neighbor, Shahzaib explained kindly how rare snow leopards—known warmly across northern valleys as silent spirits of snowy peaks—roam high rocky ridges peacefully far above blooming apricot orchards! Learning how village families build sturdy protective stone corrals for mountain goats instead of harming endangered cats, observant Sarmad felt proud seeing mountain communities and wild snow leopards sharing snowy Karakoram heights safely together! Packing every empty juice box and fruit wrapper neatly back inside his backpack afterward, city boy Sarmad promised warmly to keep Hunza's peaks spotless and peaceful for wildlife forever!",
+          "moral": "Protecting mountain habitats and respecting shy wildlife lets communities and snow leopards live peacefully together.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-359-UR",
+          "dir": "rtl",
+          "title": "ہنزہ کی برفیلی چوٹیاں اور برفانی چیتا",
+          "story": "سرسبز وادی ہنزہ میں دھوپ والی پتھریلی چھت پر کھڑے ہو کر نو سالہ سرمد نے صبح کے صاف نیلے آسمان کے سامنے چمکتی ہوئی برفیلی راکاپوشی کی بلند چاندی جیسی مثلث چوٹی کو حیرت سے دیکھا! پاس کھڑے بارہ سالہ پہاڑی کزن شہزیب نے سرمد کو کالی دوربین تھمائی اور تازہ نرم برف سے ڈھکی بلند چٹانی چوٹیوں کی طرف ادب سے اشارہ کیا! صاف شیشوں سے غور سے دیکھ کر پرجوش سرمد نے اونچی ڈھلوان چٹانوں پر دو پھرتیلے پہاڑی بکرے چھلانگیں لگاتے دیکھے—جبکہ شہزیب نے برفیلے راستے کے کنارے صبح کی صاف پالا برف میں گول پنجوں کے پیارے نشان دکھائے! شرمیلے پڑوسی کی حفاظت کرتے ہوئے آہستہ سرگوشی میں شہزیب نے پیار سے بتایا کہ نایاب برفانی چیتے کھلتے خوبانی کے باغات سے بہت اوپر خاموش برفیلی چوٹیوں پر امن سے گھومتے ہیں! یہ جان کر کہ گاؤں کے خاندان نایاب بلیوں کو نقصان پہنچانے کے بجائے اپنی پہاڑی بکریوں کے لیے مضبوط پتھریلے باڑے بناتے ہیں، سرمد کو فخر محسوس ہوا! جوس کا ہر خالی ڈبہ اور چھلکا واپس اپنے بستے میں رکھ کر سرمد نے ہنزہ کی چوٹیوں کو ہمیشہ صاف رکھنے کا وعدہ کیا!",
+          "moral": "پہاڑی ماحول کی حفاظت اور نایاب جنگلی حیات کا احترام انسانوں اور برفانی چیتوں کو امن سے ساتھ رہنے دیتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-359-RMU",
+          "dir": "ltr",
+          "title": "Hunza Ki Barfeeli Chotiyan Aur Barfani Cheeta",
+          "story": "Sarsabz Wadi-e-Hunza mein dhoop wali pathreeli chhat par khade ho kar nau saala Sarmad ne subah ke saaf neele aasman ke saamne chamakti hui barfeeli Rakaposhi ki buland chandi jaisi musallas choti ko hairat se dekha! Paas khade barah saala pahadi cousin Shahzaib ne Sarmad ko kaali doorbeen thamayi aur taza narm baraf se dhaki buland chatani chotiyon ki taraf adab se ishara kiya! Saaf sheeshon se ghaur se dekh kar pur-josh Sarmad ne oonchi dhalwan chatanon par do phurteele pahadi bakre chhalangein lagate dekhe—jabke Shahzaib ne barfeele raste ke kinare subah ki saaf pala baraf mein gol panjon ke pyare nishan dikhaye! Sharmeele padosi ki hifazat karte hue aahista sargoshi mein Shahzaib ne pyar se bataya ke nayab barfani cheete khilte khubani ke baghaat se bohat upar khamosh barfeeli chotiyon par aman se ghoomte hain! Yeh jaan kar ke gaon ke khandan nayab billiyon ko nuqsan pohanchane ke bajaye apni pahadi bakriyon ke liye mazboot pathreele baade banate hain, Sarmad ko fakhar mehsoos hua! Juice ka har khaali dabba aur chhilka wapas apne baste mein rakh kar Sarmad ne Hunza ki chotiyon ko hamesha saaf rakhne ka wada kiya!",
+          "moral": "Pahadi mahol ki hifazat aur nayab jangli hayat ka ehtiram insanon aur barfani cheeton ko aman se sath rehne deta hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "snow leopards peaks hunza story",
+          "pakistan northern mountains kids tale",
+          "wildlife protection kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہنزہ کی برفیلی چوٹیاں برفانی چیتا کہانی",
+          "جنگلی حیات کا تحفظ",
+          "hunza ki barfeeli chotiyan aur barfani cheeta kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-360",
+      "category_code": "C-057",
+      "story_number_in_category": 3,
+      "topic": "Boat Ride Down the Indus River",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-360-EN",
+          "dir": "ltr",
+          "title": "Saira's Gentle Indus Boat Journey",
+          "story": "Wearing bright orange safety life jackets clipped snugly over their crisp cotton kurtas, ten-year-old Saira and seven-year-old brother Bilal climbed carefully aboard Uncle Qasim's painted wooden riverboat gliding smoothly along the wide shimmering Indus River! Cool afternoon breezes brushed their faces while rhythmic wooden oars dipped quietly across sparkling amber-brown river ripples stretching wide from bank to sandy golden bank! Sitting steadily beside Grandpa Karim toward the shaded canvas bow, curious Saira watched tall green river reeds rustle softly as colorful blue kingfishers skimmed cleanly above cool rushing water! Suddenly pointing calmly toward three smooth silver-gray arches breaking the glassy surface yards ahead, smiling Uncle Qasim whispered joyfully, \"Look quietly children—rare Indus river dolphins saying hello to us!\" Holding breath with wide delighted eyes as those gentle blind dolphins arched smoothly and splashed softly below, careful Saira tucked her crumpled sweet biscuit wrapper tightly inside her own zippered pocket instead of dropping anything near water! Listening peacefully as Grandpa explained how Pakistan's mighty lifeblood river nourishes green wheat fields from snowy northern mountains all the way down to warm southern seas, thrilled Saira vowed faithfully to protect clean flowing rivers!",
+          "moral": "Keeping our great rivers clean protects rare river dolphins, fertile farms, and precious drinking water for everyone.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-360-UR",
+          "dir": "rtl",
+          "title": "دریائے سندھ میں کشتی کا سفر",
+          "story": "اپنے صاف سوتی کپڑوں کے اوپر روشن نارنجی حفاظتی جیکٹیں پہن کر دس سالہ سائرہ اور سات سالہ بھائی بلال احتیاط سے قاسم چچا کی رنگین لکڑی کی کشتی میں سوار ہوئے جو چوڑے چمکتے دریائے سندھ پر آہستہ بہہ رہی تھی! دوپہر کی ٹھنڈی ہوا ان کے چہروں کو چھو رہی تھی جبکہ لکڑی کے چپو ریتیلے کناروں کے درمیان پانی کی پرسکون لہروں میں تال سے اتر رہے تھے! سایہ دار اگلے حصے میں دادا کریم کے پاس بیٹھ کر متجسس سائرہ نے کنارے پر ہلتی ہری سرکنڈوں اور ٹھنڈے پانی کے اوپر اڑتے رنگین نیلے پرندوں کو غور سے دیکھا! اچانک چند گز آگے شیشے جیسے پانی میں تین چمکتے سرمئی ابھار دکھا کر مسکراتے قاسم چچا نے خوشی سے سرگوشی کی، \"خاموشی سے دیکھو بچو—دریائے سندھ کی نایاب ڈولفن ہمیں سلام کر رہی ہیں!\" خوشی سے سانس روک کر پیاری ڈولفن کو تیرتے دیکھتے ہوئے ہوشیار سائرہ نے بسکٹ کا خالی کاغذ پانی میں پھینکنے کے بجائے فوراً اپنی زپ والی جیب میں محفوظ رکھ لیا! دادا جان سے یہ سن کر کہ یہ عظیم دریا پہاڑوں سے سمندر تک گندم کے کھیتوں کو سیراب کرتا ہے، سائرہ نے دریاؤں کو صاف رکھنے کا عہد کیا!",
+          "moral": "اپنے عظیم دریاؤں کو صاف رکھنا نایاب ڈولفن، سرسبز کھیتوں اور سب کے لیے قیمتی پانی کی حفاظت کرتا ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-360-RMU",
+          "dir": "ltr",
+          "title": "Darya-e-Sindh Mein Kashti Ka Safar",
+          "story": "Apne saaf sooti kapron ke upar roshan narangi hifazati jacketein pehan kar das saala Saira aur saat saala bhai Bilal ehtiyat se Qasim Chacha ki rangeen lakri ki kashti mein sawar hue jo chaude chamakte Darya-e-Sindh par aahista beh rahi thi! Dopehar ki thandi hawa unke chehron ko chhoo rahi thi jabke lakri ke chappu retele kinaron ke darmiyan paani ki pur-sukoon lehron mein taal se utar rahe the! Sayadar agle hisse mein Dada Karim ke paas baith kar mutajassis Saira ne kinare par hilti hari sarkandon aur thande paani ke upar udte rangeen neele parindon ko ghaur se dekha! Achanak chand gaz aage sheeshe jaise paani mein teen chamakte surmai ubhaar dikha kar muskurate Qasim Chacha ne khushi se sargoshi ki, \"Khamoshi se dekho bacho—Darya-e-Sindh ki nayab dolphin humein salam kar rahi hain!\" Khushi se saans rok kar pyari dolphin ko tairte dekhte hue hoshyar Saira ne biscuit ka khaali kaghaz paani mein phenkne ke bajaye fauran apni zip wali jaib mein mehfooz rakh liya! Dada Jaan se yeh sun kar ke yeh azeem darya pahadon se samandar tak gandum ke kheton ko sairaab karta hai, Saira ne daryaon ko saaf rakhne ka ehad kiya!",
+          "moral": "Apne azeem daryaon ko saaf rakhna nayab dolphin, sarsabz kheton aur sab ke liye qeemti paani ki hifazat karta hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "boat ride indus river story",
+          "indus dolphin river care kids tale",
+          "pakistan geography kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دریائے سندھ میں کشتی کا سفر کہانی",
+          "دریاؤں کی صفائی اور ڈولفن",
+          "darya e sindh mein kashti ka safar kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-361",
+      "category_code": "C-057",
+      "story_number_in_category": 4,
+      "topic": "Colorful Trucks of the Karakoram Road",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-361-EN",
+          "dir": "ltr",
+          "title": "Fahad's Rolling Art Gallery Journey",
+          "story": "Pressing his nose happily against the cool car glass window as Uncle Tariq steered steadily up the winding Karakoram Highway, eight-year-old Fahad played his favorite bright mountain counting game! Every few steep rocky bends towering high above sparkling blue river gorges, magnificent Pakistani cargo trucks rumbled patiently past dressed cleanly like rolling painted palaces! Bright yellow side panels bloomed joyfully with smiling pink garden roses, emerald peacocks, snow-topped mountain crests, jingling silver chains hanging beneath shiny chrome bumpers, and cheerful wise rhymes painted neatly across tall wooden backboards! Curious why skilled mountain truck artists spent long careful weeks painting tiny colorful flowers across heavy steel doors, eager Fahad asked Uncle Tariq as they stopped smoothly beside a wooden roadside chai stall! Smiling warmly over steaming green cardamom tea, kindly truck driver Uncle Sher Dil stepped down politely, explaining proudly to Fahad that joyful colors remind long-distance drivers of sunny gardens back home while carrying fresh crisp apples, warm wool blankets, and schoolbooks safely across icy mountain passes! Waving warmly as Uncle Sher Dil's sparkling floral truck rumbled gently onward toward Gilgit, inspired Fahad sketched colorful roses inside his travel notebook admiring hardworking drivers everywhere!",
+          "moral": "Pakistani truck art celebrates cheerful beauty and honors hardworking drivers connecting snowy valleys with warm kindness.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-361-UR",
+          "dir": "rtl",
+          "title": "شاہراہ قراقرم کے رنگین ٹرک",
+          "story": "جب طارق چچا بل کھاتی شاہراہ قراقرم پر گاڑی اوپر لے جا رہے تھے تو آٹھ سالہ فہد ٹھنڈے شیشے سے باہر دیکھتے ہوئے اپنا پسندیدہ پہاڑی گنتی کا کھیل کھیل رہا تھا! چمکتے نیلے دریا کی گہری وادیوں کے اوپر ہر چٹانی موڑ پر شاندار پاکستانی سامان بردار ٹرک چلتے پھرتے رنگین محلوں کی طرح گزر رہے تھے! پیلے تختوں پر کھلتے گلابی گلاب، ہرے مور، برفیلی پہاڑی چوٹیاں، چمکتے بمپروں کے نیچے جھومتی چاندی جیسی زنجیریں اور لکڑی کے تختوں کے پیچھے پیارے شعر سجے تھے! سڑک کنارے لکڑی کے چائے کے اسٹال پر رک کر متجسس فہد نے پوچھا کہ پہاڑی ٹرکوں کے لوہے کے دروازوں پر ہنرمند مصور اتنے ہفتوں کی محنت سے پھول کیوں بناتے ہیں؟ گرم الائچی کی چائے کے پاس کھڑے مہربان ڈرائیور شیر دل چچا نے مسکرا کر فخر سے بتایا کہ یہ خوش رنگ نقش دور دراز کے ڈرائیوروں کو گھر کے دھوپ بھرے باغوں کی یاد دلاتے ہیں جب وہ برفیلے دروں سے تازہ سیب، گرم اونی کمبل اور اسکول کی کتابیں پہنچاتے ہیں! گلگت کی طرف جاتے ٹرک کو ہاتھ ہلا کر فہد نے ڈائری میں پھول بنائے اور محنتی ڈرائیوروں کا دل سے احترام کیا!",
+          "moral": "پاکستانی ٹرک آرٹ خوشی اور خوبصورتی پھیلاتا ہے اور برفیلے راستوں پر خدمت کرنے والے محنتی ڈرائیوروں کو خراج پیش کرتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-361-RMU",
+          "dir": "ltr",
+          "title": "Shahrah-e-Karakoram Ke Rangeen Truck",
+          "story": "Jab Tariq Chacha bal khaati Shahrah-e-Karakoram par gari upar le ja rahe the toh aath saala Fahad thande sheeshe se bahar dekhte hue apna pasandeeda pahadi ginti ka khel khel raha tha! Chamakte neele darya ki gehri wadiyon ke upar har chatani mod par shandar Pakistani saman-bardaar truck chalte phirte rangeen mehalon ki tarah guzar rahe the! Peele takhton par khilte gulabi gulab, hare mor, barfeeli pahadi chotiyan, chamakte bumperon ke neeche jhoomti chandi jaisi zanjeerein aur lakri ke takhton ke peeche pyare shair saje the! Sadak kinare lakri ke chai ke stall par ruk kar mutajassis Fahad ne poocha ke pahadi truckon ke lohe ke darwazon par hunarmand musawwir itne hafton ki mehnat se phool kyun banate hain? Garam elaichi ki chai ke paas khade meherban driver Sher Dil Chacha ne muskura kar fakhar se bataya ke yeh khush-rang naqsh door-daraaz ke driveron ko ghar ke dhoop bhare baghon ki yaad dilate hain jab woh barfeele darron se taze seb, garam ooni kambal aur school ki kitabein pohanchate hain! Gilgit ki taraf jaate truck ko haath hila kar Fahad ne diary mein phool banaye aur mehnati driveron ka dil se ehtiram kiya!",
+          "moral": "Pakistani truck art khushi aur khoobsurti phailata hai aur barfeele raston par khidmat karne wale mehnati driveron ko khiraj pesh karta hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "colorful trucks karakoram road story",
+          "pakistani truck art kids tale",
+          "pakistan wonders app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شاہراہ قراقرم کے رنگین ٹرک کہانی",
+          "پاکستانی ٹرک آرٹ اور محنت",
+          "shahrah e karakoram ke rangeen truck kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    }
+  ]
+}

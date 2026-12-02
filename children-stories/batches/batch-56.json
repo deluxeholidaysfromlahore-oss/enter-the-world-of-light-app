@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-56",
+  "category_code": "C-045",
+  "story_codes": [
+    "CS-272",
+    "CS-273",
+    "CS-274",
+    "CS-275",
+    "CS-276"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-272",
+      "category_code": "C-045",
+      "story_number_in_category": 2,
+      "topic": "The Spider's Rainproof Silver Web",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-272-EN",
+          "dir": "ltr",
+          "title": "Saba's Silver Rainproof Web",
+          "story": "High under the wooden corner of Grandma's garden porch lived a tidy little silver spider named Saba. Every bright morning, Saba loved weaving delicate silky webs between two potted jasmine branches to catch pesky garden mosquitoes safely away from sleeping sparrows! Lately, however, warm afternoon breezes and sudden summer drizzles kept tearing her fragile loose threads straight down onto the damp bricks! Sitting sadly upon a wide green leaf after losing two webs in one week, discouraged Saba sighed softly, \"Why do my webs rip so easily?\" Hopping calmly onto the wooden railing nearby, friendly old garden cricket Koko smiled gently and pointed toward the dry roof rafters overhead. \"Look closely, Saba! You spun fast, loose threads across windy open leaves where heavy raindrops pool!\" Taking calm patient breaths instead of rushing, Saba climbed up beneath the sheltered wooden eave and anchored four strong thick outer lines tightly at a gentle slant! Spinning neat even circles inward step by step, Saba finished right before evening showers tapped the roof. Smiling proudly as silver drops slid cleanly down her slanted silky threads, Saba watched her sturdy web sparkle safely like moonlight pearls.",
+          "moral": "Careful planning and smart shelter keep hard work safe through stormy weather.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-272-UR",
+          "dir": "rtl",
+          "title": "مکڑی کا بارش سے محفوظ چاندی جیسا جالا",
+          "story": "دادی جان کے باغیچے کے لکڑی والے برآمدے کے کونے میں صبا نام کی ایک صفائی پسند ننھی چاندی جیسی مکڑی رہتی تھی۔ ہر روشن صبح صبا کو چنبیلی کے دو گملوں کی شاخوں کے درمیان باریک ریشمی جالا بننا بہت پسند تھا تاکہ مچھروں کو روک کر سوتی چڑیوں کو آرام ملے! مگر کچھ دنوں سے دوپہر کی گرم ہوا اور اچانک آنے والی بارش اس کے ڈھیلے نازک دھاگے توڑ کر گیلی اینٹوں پر گرا دیتی! ایک ہفتے میں دو جالے ٹوٹنے پر چوڑے ہرے پتے پر اداس بیٹھی صبا نے آہ بھری، \"میرے جالے اتنی جلدی کیوں پھٹ جاتے ہیں؟\" پاس ہی لکڑی کے جنگلے پر آتے ہوئے مہربان بوڑھے جھینگر کوکو نے مسکرا کر اوپر چھت کی خشک لکڑی کی طرف اشارہ کیا۔ اس نے نرمی سے کہا، \"صبا غور سے دیکھو! تم نے تیز ہوا والے کھلے پتوں پر جلدی میں ڈھیلے دھاگے بنے جہاں بارش کے بھاری قطرے جمع ہو جاتے ہیں!\" صبا نے صبر سے محفوظ چھت کے نیچے چار مضبوط موٹے دھاگے ترچھے انداز میں کس کر باندھے! قدم بہ قدم برابر گول دائرے بنتے ہوئے شام کی بارش سے پہلے جالا پورا ہو گیا، اور بارش کے قطرے پھسل کر نیچے گر گئے جبکہ جالا موتیوں کی طرح چمکتا رہا۔",
+          "moral": "توجہ سے منصوبہ بندی اور محفوظ جگہ کا انتخاب محنت کو مشکل موسم میں بھی سلامت رکھتا ہے۔",
+          "word_count": 209
+        },
+        "rmu": {
+          "lang_code": "CS-272-RMU",
+          "dir": "ltr",
+          "title": "Makdi Ka Barish Se Mehfooz Chandi Jaisa Jaala",
+          "story": "Dadi Jaan ke bagheeche ke lakri wale baramde ke kone mein Saba naam ki ek safai pasand nanhi chandi jaisi makdi rehti thi. Har roshan subah Saba ko chambeli ke do gamlon ki shaakhon ke darmiyan bareek reshmi jaala bunna bohot pasand tha taake machharon ko rok kar soti chidiyon ko aaram mile! Magar kuch dinon se dopehar ki garam hawa aur achanak aane wali barish uske dheele nazuk dhaage tod kar geeli eenton par gira deti! Ek hafte mein do jaale tootne par chaude hare patte par udaas baithi Saba ne aah bhari, \"Mere jaale itni jaldi kyun phat jaate hain?\" Paas hi lakri ke jangle par aate hue meherban boorhe jheengar Koko ne muskura kar upar chhat ki khushk lakri ki taraf ishara kiya. Usne narmi se kaha, \"Saba ghaur se dekho! Tum ne tez hawa wale khule patton par jaldi mein dheele dhaage bune jahan barish ke bhaari qatre jama ho jaate hain!\" Saba ne sabar se mehfooz chhat ke neeche chaar mazboot mote dhaage tirche andaz mein kas kar baandhe! Qadam ba qadam barabar gol daire bunte hue shaam ki barish se pehle jaala poora ho gaya, aur barish ke qatre phisal kar neeche gir gaye jabke jaala motiyon ki tarah chamakta raha.",
+          "moral": "Tawajjo se mansooba-bandi aur mehfooz jagah ka intikhab mehnat ko mushkil mausam mein bhi salamat rakhta hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "spider rainproof silver web story",
+          "patience nature kids tale",
+          "backyard wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مکڑی کا بارش سے محفوظ جالا کہانی",
+          "صبر اور عقلمندی",
+          "makdi ka barish se mehfooz jaala kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-273",
+      "category_code": "C-045",
+      "story_number_in_category": 3,
+      "topic": "The Migrating Stork's Long Journey",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-273-EN",
+          "dir": "ltr",
+          "title": "Safi and the Sky V-Team",
+          "story": "When chilly autumn breezes began turning northern lake reeds pale yellow, young white stork Safi packed strong energy inside his wide wings for his very first long southern flight! Rising excitedly into bright morning clouds beside forty graceful storks, eager Safi flapped extra fast trying to race far ahead of the entire flock! Within twenty windy minutes over tall mountain ridges, heavy headwinds pushed hard against Safi's chest, leaving his wings aching and breathless while the steady flock glided calmly behind! Dropping gently back toward the group, exhausted Safi panted softly, \"How do older storks fly so far without growing tired?\" Smiling warmly while gliding smoothly beside him, wise Aunt Safa pointed toward the flock's neat V-shaped line in the sky. \"Look closely, Safi! The front bird cuts through heavy air first, lifting gentle upward wind currents that carry birds behind smoothly!\" Aunt Safa explained that whenever the front leader grows tired, it glides peacefully to the back while a fresh friend takes the tip! Joining the steady V-team joyfully, Safi took fair short turns leading and glided smoothly over distant valleys until reaching sunny warm southern marshes.",
+          "moral": "Sharing turns and flying as a team makes long, hard journeys easy for everyone.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-273-UR",
+          "dir": "rtl",
+          "title": "سفید بگلے کا لمبا فضائی سفر",
+          "story": "جب خزاں کی ٹھنڈی ہواؤں نے شمالی جھیل کے پودوں کو ہلکا پیلا کرنا شروع کیا، تو نوجوان سفید بگلے صافی نے جنوب کی طرف اپنے پہلے لمبے سفر کے لیے مضبوط پروں میں طاقت بھری! صبح کے روشن بادلوں میں چالیس خوبصورت بگلوں کے ساتھ اڑتے ہوئے شوقین صافی نے پورے جھنڈ سے آگے نکلنے کے لیے تیزی سے پر مارے! اونچی پہاڑی چوٹیوں کے اوپر بیس منٹ میں ہی تیز ہوا اس کے سینے سے ٹکرانے لگی جس سے اس کے پر تھک گئے اور سانس پھولنے لگا، جبکہ باقی جھنڈ پیچھے آرام سے تیر رہا تھا! تھک کر گروہ میں واپس آتے ہوئے صافی نے پوچھا، \"بڑے بگلے تھکے بغیر اتنی دور کیسے اڑتے ہیں؟\" پاس اڑتی عقلمند خالہ صفا نے مسکرا کر آسمان میں تیر نما قطار کی طرف اشارہ کیا، \"دھیان سے دیکھو صافی! سب سے آگے والا پرندہ تیز ہوا کاٹتا ہے، جس سے اوپر اٹھتی نرم ہوا پیچھے والوں کو آسانی سے آگے لے جاتی ہے!\" انہوں نے بتایا کہ جب آگے والا ساتھی تھک جاتا ہے تو آرام سے پیچھے آ جاتا ہے اور تازہ دم دوست آگے لگ جاتا ہے! صافی بھی باری باری آگے لگتا رہا اور خوشی سے دھوپ والے گرم جھیل کنارے پہنچ گیا۔",
+          "moral": "مل جل کر اور باری باری ذمہ داری بانٹ کر سفر کرنے سے لمبے اور مشکل راستے بھی آسان ہو جاتے ہیں۔",
+          "word_count": 206
+        },
+        "rmu": {
+          "lang_code": "CS-273-RMU",
+          "dir": "ltr",
+          "title": "Safed Bagle Ka Lamba Fazai Safar",
+          "story": "Jab khizan ki thandi hawaon ne shumali jheel ke paudon ko halka peela karna shuru kiya, toh naujawan safed bagle Safi ne junoob ki taraf apne pehle lambe safar ke liye mazboot paron mein taqat bhari! Subah ke roshan badalon mein chalis khoobsurat baglon ke sath udte hue shauqeen Safi ne poore jhund se aage nikalne ke liye tezi se par maare! Oonchi pahadi chotiyon ke upar bees minute mein hi tez hawa uske seene se takrane lagi jisse uske par thak gaye aur saans phoolne laga, jabke baqi jhund peeche aaram se tair raha tha! Thak kar giroh mein wapas aate hue Safi ne poocha, \"Bade bagle thake baghair itni door kaise udte hain?\" Paas udti aqalmand Khala Safa ne muskura kar aasman mein teer numa qatar ki taraf ishara kiya, \"Dhyan se dekho Safi! Sab se aage wala parinda tez hawa kaat'ta hai, jisse upar uthti narm hawa peeche walon ko aasani se aage le jaati hai!\" Unhon ne bataya ke jab aage wala sathi thak jata hai toh aaram se peeche aa jata hai aur taza-dam dost aage lag jata hai! Safi bhi baari baari aage lagta raha aur khushi se dhoop wale garam jheel kinare pohanch gaya.",
+          "moral": "Mil jul kar aur baari baari zimmedari baant kar safar karne se lambe aur mushkil raste bhi aasan ho jaate hain.",
+          "word_count": 201
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "migrating stork long journey story",
+          "bird teamwork flight kids tale",
+          "wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سفید بگلے کا سفر کہانی",
+          "ٹیم ورک اور تعاون",
+          "safed bagle ka lamba fazai safar kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-274",
+      "category_code": "C-045",
+      "story_number_in_category": 4,
+      "topic": "The Firefly Who Lit the Garden Path",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-274-EN",
+          "dir": "ltr",
+          "title": "Luma's Little Amber Lantern",
+          "story": "Deep among Grandpa Bashir's sweet jasmine bushes lived tiny firefly Luma, who carried a soft warm amber glow upon her tail every twilight! Unlike bright porch streetlamps shining across wide lawns, Luma felt shy thinking her little flicker looked far too small to help anyone! On a cloudy Friday evening right after sunset, a sudden street power dip switched off the sunny porch lamp, turning the garden brick path shadowy dark! Down beside the mossy fountain steps, three baby hedgehogs blinked nervously, afraid to step forward toward their cozy rosebush burrow past deep rain puddles and sharp dry rose thorns! Seeing the frightened little hedgehogs freeze beside the wet stone edge, brave Luma stopped hiding her tiny glow behind leaves right away. Flickering brightly up above the brick curb, Luma called eight friendly firefly neighbors over to join her gentle glow! Hovering evenly in two sparkling golden rows just above the safe dry brick path, the cheerful fireflies formed twinkling tiny garden runway lamps! Guided warmly step by safe step past puddles and thorns, every tiny hedgehog reached home smiling gratefully, cheering Luma for sharing her gentle small light generously.",
+          "moral": "Even a small gentle light shines brightly when friends share it together to help others.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-274-UR",
+          "dir": "rtl",
+          "title": "باغ کا راستہ روشن کرنے والا جگنو",
+          "story": "دادا بشیر کی میٹھی چنبیلی کی جھاڑیوں میں لوما نام کا ایک ننھا جگنو رہتا تھا جس کی دم پر ہر شام سنہری مدھم روشنی چمکتی تھی! برآمدے کے تیز بلب کے مقابلے میں لوما شرما کر سوچتا کہ اس کی ننھی روشنی کسی کی مدد کرنے کے لیے بہت کم ہے! بادلوں والی جمعہ کی شام سورج ڈوبنے کے فوراً بعد گلی کی بجلی بند ہونے سے برآمدے کی بتی بجھ گئی اور باغ کے اینٹوں والے راستے پر اندھیرا چھا گیا! فوارے کی سیڑھیوں کے پاس خارپشت کے تین ننھے بچے گھبرا کر رک گئے کیونکہ گہری بارش کے گڑھوں اور سوکھے گلاب کے کانٹوں سے بچ کر بل تک جانا مشکل تھا! ڈرے ہوئے بچوں کو دیکھ کر بہادر لوما نے پتوں کے پیچھے چھپنا چھوڑ دیا۔ اینٹوں والے راستے کے اوپر چمکتے ہوئے لوما نے اپنے آٹھ جگنو دوستوں کو بھی مدد کے لیے بلا لیا! سب جگنو خشک راستے کے اوپر دو چمکتی سنہری قطاروں میں برابر اڑنے لگے اور باغ میں ننھے چراغ بن گئے! قدم بہ قدم گڑھوں اور کانٹوں سے بچ کر بحفاظت گھر پہنچ کر سب بچوں نے چھوٹی روشنی بانٹنے پر لوما کا شکریہ ادا کیا۔",
+          "moral": "چھوٹی سی روشنی بھی اگر مل جل کر دوسروں کی مدد کے لیے بانٹی جائے تو بڑا اندھیرا دور کر دیتی ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-274-RMU",
+          "dir": "ltr",
+          "title": "Bagh Ka Rasta Roshan Karne Wala Jugnu",
+          "story": "Dada Bashir ki meethi chambeli ki jhadiyon mein Luma naam ka ek nanha jugnu rehta tha jiski dum par har shaam sunehri madham roshni chamakti thi! Baramde ke tez bulb ke muqable mein Luma sharma kar sochta ke uski nanhi roshni kisi ki madad karne ke liye bohot kam hai! Badalon wali Jummah ki shaam sooraj doobne ke fauran baad gali ki bijli band hone se baramde ki batti bujh gayi aur bagh ke eenton wale raste par andhera chha gaya! Faware ki seedhiyon ke paas khar-pusht ke teen nanhe bache ghabra kar ruk gaye kyunki gehri barish ke gadhon aur sookhe gulab ke kaanton se bach kar bil tak jana mushkil tha! Dare hue bachon ko dekh kar bahadur Luma ne patton ke peeche chhupna chhod diya. Eenton wale raste ke upar chamakte hue Luma ne apne aath jugnu doston ko bhi madad ke liye bula liya! Sab jugnu khushk raste ke upar do chamakti sunehri qataron mein barabar udne lage aur bagh mein nanhe charagh ban gaye! Qadam ba qadam gadhon aur kaanton se bach kar ba-hifazat ghar pohanch kar sab bachon ne choti roshni baantne par Luma ka shukriya ada kiya.",
+          "moral": "Choti si roshni bhi agar mil jul kar doosron ki madad ke liye baanti jaye toh bada andhera door kar deti hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "firefly lit garden path story",
+          "sharing small light kids tale",
+          "wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "راستہ روشن کرنے والا جگنو کہانی",
+          "مل کر مدد کرنا",
+          "bagh ka rasta roshan karne wala jugnu kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-275",
+      "category_code": "C-045",
+      "story_number_in_category": 5,
+      "topic": "The Ladybug's Polka-Dot Teamwork",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-275-EN",
+          "dir": "ltr",
+          "title": "Rani's Polka-Dot Garden Team",
+          "story": "Inside Aunt Nadia's sunny backyard vegetable patch lived cheerful red ladybug Rani, proudly wearing seven shiny black polka dots upon her shell! Every morning, hungry Rani helped Aunt Nadia naturally by gobbling up tiny green plant-eating bugs hiding underneath fresh tomato leaves. On Tuesday sunrise, however, Rani fluttered onto the tallest tomato row and gasped loudly as hundreds of greedy green pests had crowded over twelve leafy bushes overnight! Determined to guard the garden all by herself, eager Rani zipped wildly from stem to stem all morning, yet by noon her tired little wings drooped heavily while ten bushes still swarmed with pesky bugs! Sitting quietly atop a yellow blossom, sensible Rani realized one tiny beetle alone couldn't rescue the entire tomato patch before sunset! Spreading her shiny wings cheerfully, Rani flew across the rose hedge calling five friendly garden ladybugs, two bright orange beetles with ten dots and three sunny red beetles with five dots, to team up together! Lining up cleanly along separate green branches side by side, the happy Polka-Dot Cleanup Team ate peacefully until every single tomato leaf stood spotless, bright, and completely safe!",
+          "moral": "Asking friends to work side by side solves big jobs faster than tiring yourself alone.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-275-UR",
+          "dir": "rtl",
+          "title": "نقطوں والی بھونریوں کا ٹیم ورک",
+          "story": "نادیہ خالہ کے دھوپ بھرے سبزیوں والے باغ میں رانی نام کی ایک خوش مزاج لال بھونری رہتی تھی جس کے چمکتے خول پر سات کالے نقطے بنے تھے! ہر صبح بھوکی رانی ٹماٹر کے تازہ پتوں کے نیچے چھپے نقصان دہ ہرے کیڑوں کو کھا کر قدرتی طور پر پودوں کی حفاظت کرتی تھی۔ منگل کی صبح رانی سب سے اونچی ٹماٹر کی قطار پر اتری تو حیران رہ گئی کیونکہ رات بھر میں بارہ پودوں پر سینکڑوں ہرے کیڑے جمع ہو گئے تھے! اکیلے ہی پورا باغ بچانے کی کوشش میں رانی پوری صبح ایک ٹہنی سے دوسری پر اڑتی رہی، مگر دوپہر تک اس کے ننھے پر تھک کر جھک گئے اور دس پودے اب بھی کیڑوں سے بھرے تھے! پیلے پھول پر بیٹھ کر سمجھدار رانی نے جانا کہ وہ اکیلی شام سے پہلے پورا باغ نہیں بچا سکے گی! رانی نے گلاب کی جھاڑیوں سے پانچ دوست بھونریوں کو مدد کے لیے بلایا — دو نارنجی دس نقطوں والی اور تین لال پانچ نقطوں والی! سب نے الگ الگ شاخوں پر مل کر کام کیا اور شام تک ٹماٹر کے سارے پتے بالکل صاف اور محفوظ ہو گئے۔",
+          "moral": "اکیلے تھک جانے کے بجائے دوستوں کے ساتھ مل جل کر کام کرنے سے بڑے کام بھی آسانی سے پورے ہو جاتے ہیں۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-275-RMU",
+          "dir": "ltr",
+          "title": "Nuqton Wali Bhonriyon Ka Teamwork",
+          "story": "Nadia Khala ke dhoop bhare sabziyon wale bagh mein Rani naam ki ek khush-mizaj laal bhonri rehti thi jiske chamakte khol par saat kaale nuqte bane the! Har subah bhooki Rani tamatar ke taza patton ke neeche chhupe nuqsan-deh hare keedon ko kha kar qudrati taur par paudon ki hifazat karti thi. Mangal ki subah Rani sab se oonchi tamatar ki qatar par utri toh hairan reh gayi kyunki raat bhar mein barah paudon par sainkdon hare keede jama ho gaye the! Akele hi poora bagh bachane ki koshish mein Rani poori subah ek tehni se doosri par udti rahi, magar dopehar tak uske nanhe par thak kar jhuk gaye aur das paude ab bhi keedon se bhare the! Peele phool par baith kar samajhdar Rani ne jaana ke woh akeli shaam se pehle poora bagh nahi bacha sake gi! Rani ne gulab ki jhadiyon se paanch dost bhonriyon ko madad ke liye bulaya — do naranji das nuqton wali aur teen laal paanch nuqton wali! Sab ne alag alag shaakhon par mil kar kaam kiya aur shaam tak tamatar ke saare patte bilkul saaf aur mehfooz ho gaye.",
+          "moral": "Akele thak jaane ke bajaye doston ke sath mil jul kar kaam karne se bade kaam bhi aasani se poore ho jaate hain.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "ladybug polka dot teamwork story",
+          "garden helpers kids tale",
+          "backyard wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بھونریوں کا ٹیم ورک کہانی",
+          "مل جل کر کام کرنا",
+          "nuqton wali bhonriyon ka teamwork kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-276",
+      "category_code": "C-045",
+      "story_number_in_category": 6,
+      "topic": "The Caterpillar's Patient Cocoon",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-276-EN",
+          "dir": "ltr",
+          "title": "Bilu's Quiet Lemon Twig",
+          "story": "Upon a leafy green lemon tree inside Aunt Nadia's sunny courtyard crawled a plump little caterpillar named Bilu. Every morning, Bilu munched crisp tender green leaves cheerfully, yet paused often watching colorful orange and blue butterflies glide high above blooming roses! \"Oh, how I wish I could fly swiftly right now instead of crawling slowly along twigs!\" Bilu sighed wistfully. Every leaf felt slow beneath tiny feet. Soon, sleepy autumn arrived, and Bilu spun himself a smooth pale-green cozy cocoon snugly beneath a sheltered lemon branch to rest and change! After resting calmly inside for several days, impatient Bilu wiggled eagerly wanting to pop straight outside right away before his quiet rest finished! Tapping gently outside the branch, friendly little garden sparrow Chini chirped softly: \"Wait patiently, Bilu! Hurrying out too early leaves new wings wrinkled and weak, while quiet rest lets bright colors dry firm and strong!\" Trusting wise Chini's gentle advice, calm Bilu curled peacefully back inside and waited patiently until one sunny Friday morning. Slowly slipping free cleanly, Bilu stretched wide shimmering blue-and-gold wings in warm sunlight and soared joyfully across the garden flowers toward his friends!",
+          "moral": "Patience and quiet growth give us strength when the right moment arrives.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-276-UR",
+          "dir": "rtl",
+          "title": "ننھی سنڈی کا صبر بھرا خول",
+          "story": "نادیہ خالہ کے دھوپ بھرے صحن میں لیموں کے ہرے بھرے درخت پر بلو نام کی ایک گول مٹول ننھی سنڈی رینگتی رہتی تھی۔ ہر صبح بلو تازہ نرم پتے شوق سے کھاتی، مگر گلابوں کے اوپر اڑتی رنگین نیلی اور نارنجی تتلیوں کو دیکھ کر رک جاتی! بلو آہ بھر کر کہتی، \"کاش میں بھی ٹہنیوں پر آہستہ رینگنے کے بجائے ابھی تیزی سے اڑ سکتی! ننھے پاؤں کے نیچے ہر پتا بہت سست لگتا ہے۔\" جلد ہی خزاں آئی اور بلو نے لیموں کی محفوظ شاخ کے نیچے آرام کرنے کے لیے اپنے گرد ہلکا ہرا ریشمی خول بن لیا! کچھ دن آرام کرنے کے بعد بے صبری بلو وقت سے پہلے ہی باہر نکلنے کے لیے مچلنے لگی! شاخ کے باہر بیٹھی دوست چڑیا چینی نے پیار سے چہچہا کر سمجھایا، \"بلو، صبر سے انتظار کرو! جلدی نکلنے سے نئے پر کمزور رہ جائیں گے، جبکہ پورا آرام انہیں مضبوط اور خوبصورت بناتا ہے!\" چینی کی نصیحت مان کر بلو پرسکون ہو کر لیٹ گئی، اور جمعہ کی روشن صبح چمکتے نیلے سنہرے پر پھیلا کر خوشی سے اپنے دوستوں کی طرف پھولوں پر اڑنے لگی۔",
+          "moral": "صبر اور صحیح وقت کا انتظار ہمیں مضبوط اور خوبصورت بناتا ہے تاکہ ہم اونچی پرواز کر سکیں۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-276-RMU",
+          "dir": "ltr",
+          "title": "Nanhi Sundi Ka Sabar Bhara Khol",
+          "story": "Nadia Khala ke dhoop bhare sehan mein leemu ke hare bhare darakht par Bilu naam ki ek gol matol nanhi sundi rengti rehti thi. Har subah Bilu taza narm patte shauq se khati, magar gulabon ke upar udti rangeen neeli aur naranji titliyon ko dekh kar ruk jaati! Bilu aah bhar kar kehti, \"Kaash main bhi tehniyon par aahista rengne ke bajaye abhi tezi se ud sakti! Nanhe paon ke neeche har patta bohot sust lagta hai.\" Jald hi khizan aayi aur Bilu ne leemu ki mehfooz shaakh ke neeche aaram karne ke liye apne gird halka hara reshmi khol bun liya! Kuch din aaram karne ke baad be-sabri Bilu waqt se pehle hi bahar nikalne ke liye machalne lagi! Shaakh ke bahar baithi dost chidiya Chini ne pyar se chehchaha kar samjhaya, \"Bilu, sabar se intezar karo! Jaldi nikalne se naye par kamzor reh jayein ge, jabke poora aaram unhein mazboot aur khoobsurat banata hai!\" Chini ki naseehat maan kar Bilu pur-sukoon ho kar lait gayi, aur Jummah ki roshan subah chamakte neele sunehre par phaila kar khushi se apne doston ki taraf phoolon par udne lagi.",
+          "moral": "Sabar aur sahi waqt ka intezar humein mazboot aur khoobsurat banata hai taake hum oonchi parwaz kar sakein.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "caterpillar patient cocoon story",
+          "butterfly patience kids tale",
+          "wildlife app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھی سنڈی کا خول کہانی",
+          "صبر اور تتلی کی پرواز",
+          "nanhi sundi ka sabar bhara khol kahani",
+          "bachon ki wildlife stories"
+        ]
+      }
+    }
+  ]
+}

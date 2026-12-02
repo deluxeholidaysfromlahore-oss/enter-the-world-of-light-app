@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-74",
+  "category_code": [
+    "C-057",
+    "C-058"
+  ],
+  "story_codes": [
+    "CS-362",
+    "CS-363",
+    "CS-364",
+    "CS-365",
+    "CS-366"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-362",
+      "category_code": "C-057",
+      "story_number_in_category": 5,
+      "topic": "Juniper Forests of Ziarat Valley",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-362-EN",
+          "dir": "ltr",
+          "title": "Mahnoor's Ancient Ziarat Walk",
+          "story": "Stepping softly along cool pine-needle trails inside peaceful Ziarat Valley in scenic Balochistan, ten-year-old Mahnoor smelled crisp sweet cedar air and admired thick twisted brown tree trunks reaching gently toward bright white mountain clouds! Walking beside kindly Forest Ranger Uncle Gulzar and eager younger brother Rayyan, curious Mahnoor placed her tiny hand carefully against rough ancient bark asking politely how many summers those giant quiet trees had stood peacefully there! Smiling warmly, Uncle Gulzar explained gently that Ziarat's wild juniper forests hold some of Earth's oldest living trees—growing patiently inch by tiny inch over two thousand calm years! Moments later, energetic Rayyan reached quickly toward a low green juniper branch hoping to snap fresh twigs for roasting afternoon picnic sweet corn over camp coals! Gently catching Rayyan's wrist just in time, watchful Mahnoor remembered Uncle Gulzar's important forest promise immediately: never cut or break living juniper branches, because even one small snapped limb took quiet decades to grow! Collecting dry fallen twigs neatly off the rocky path instead while pouring leftover drinking water softly beside thirsty young saplings, both children left Ziarat's living ancient elders completely unharmed and thriving proudly!",
+          "moral": "Respecting slow-growing ancient juniper forests by using only fallen twigs protects precious natural heritage for centuries.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-362-UR",
+          "dir": "rtl",
+          "title": "وادی زیارت کے صنوبر کے جنگلات",
+          "story": "بلوچستان کی خوبصورت پرسکون وادی زیارت میں ٹھنڈے پگڈنڈی راستوں پر آہستہ چلتے ہوئے دس سالہ ماہ نور نے دیودار کی تازہ میٹھی خوشبو سونگھی اور سفید پہاڑی بادلوں کی طرف جھکے موٹے بل کھاتے بھورے تنوں کو حیرت سے دیکھا! مہربان جنگلات کے محافظ گلزار چچا اور پرجوش چھوٹے بھائی ریان کے ساتھ چلتے ہوئے متجسس ماہ نور نے پرانی کھردری چھال پر ہاتھ رکھ کر ادب سے پوچھا کہ یہ عظیم درخت کتنے برس پرانے ہیں؟ مسکراتے ہوئے گلزار چچا نے نرمی سے بتایا کہ زیارت کے جنگلی صنوبر کے درخت دنیا کے قدیم ترین زندہ درختوں میں شامل ہیں جو دو ہزار پرسکون برسوں میں انچ بہ انچ آہستہ بڑھے ہیں! چند لمحوں بعد چست ریان نے پکنک پر کوئلوں میں میٹھا بھٹہ بھوننے کے لیے نیچی ہری شاخ توڑنے کو ہاتھ بڑھایا! فوراً ریان کی کلائی نرمی سے روک کر ہوشیار ماہ نور نے گلزار چچا کا وعدہ یاد دلایا کہ زندہ صنوبر کی ٹہنی کبھی نہ توڑیں کیونکہ چھوٹی شاخ بھی دہائیوں میں بڑھتی ہے! دونوں بچوں نے گری ہوئی سوکھی لکڑیاں چنیں اور بچا پانی ننھے پودوں کو دے کر قدیم درختوں کی حفاظت کی!",
+          "moral": "آہستہ بڑھنے والے قدیم صنوبر کے جنگلات کا احترام کر کے صرف گری ہوئی سوکھی ٹہنیاں استعمال کرنا قیمتی قدرتی ورثے کی حفاظت ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-362-RMU",
+          "dir": "ltr",
+          "title": "Wadi-e-Ziarat Ke Sanobar Ke Janglaat",
+          "story": "Balochistan ki khoobsurat pur-sukoon Wadi-e-Ziarat mein thande pagdandi raston par aahista chalte hue das saala Mahnoor ne deodar ki taza meethi khushbu soonghi aur safed pahadi badalon ki taraf jhuke mote bal khaate bhoore tanon ko hairat se dekha! Meherban janglaat ke muhafiz Gulzar Chacha aur pur-josh chote bhai Rayyan ke sath chalte hue mutajassis Mahnoor ne purani khurdari chhaal par haath rakh kar adab se poocha ke yeh azeem darakht kitne baras purane hain? Muskurate hue Gulzar Chacha ne narmi se bataya ke Ziarat ke jangli sanobar ke darakht duniya ke qadeem-tareen zinda darakhton mein shamil hain jo do hazaar pur-sukoon barson mein inch ba inch aahista badhe hain! Chand lamhon baad chust Rayyan ne picnic par koilon mein meetha bhutta bhoonne ke liye neechi hari shakh todne ko haath badhaya! Fauran Rayyan ki kalayi narmi se rok kar hoshyar Mahnoor ne Gulzar Chacha ka wada yaad dilaya ke zinda sanobar ki tehni kabhi na todein kyunki choti shakh bhi dahaiyon mein badhti hai! Dono bachon ne giri hui sookhi lakriyan chunin aur bacha paani nanhe paudon ko de kar qadeem darakhton ki hifazat ki!",
+          "moral": "Aahista badhne wale qadeem sanobar ke janglaat ka ehtiram kar ke sirf giri hui sookhi tehniyan istemal karna qeemti qudrati wirse ki hifazat hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "juniper forests ziarat valley story",
+          "balochistan ancient trees kids tale",
+          "pakistan nature app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "وادی زیارت کے صنوبر کے جنگلات کہانی",
+          "قدیم درختوں کی حفاظت",
+          "wadi e ziarat ke sanobar ke janglaat kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-363",
+      "category_code": "C-057",
+      "story_number_in_category": 6,
+      "topic": "Mangrove Trees by the Karachi Sea",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-363-EN",
+          "dir": "ltr",
+          "title": "Hamza's Coastal Sea-Root Guardians",
+          "story": "Wearing tall muddy rubber boots during his Grade Four field trip beside Karachi's sparkling blue coastal creek, nine-year-old Hamza stared amazed at leafy clusters of glossy green mangrove trees standing calmly right inside salty ocean water! Leaning safely over the sturdy wooden boardwalk beside Science Teacher Miss Rubina, curious Hamza asked loudly how strong salty waves did not wither green roots completely! Smiling brightly, Miss Rubina pointed downward beneath clear shallow ripples where tangled stilt-like wooden roots rose gracefully like busy underwater arches! Tiny silver baby fish darted swiftly through shaded roots while small spotted fiddler crabs waved sideways playfully along wet tidal mudbanks—sheltered safely inside nature's bustling coastal nursery! Explaining clearly how mangrove belts guard Karachi's sandy shores gently against fierce crashing ocean storms while cleaning coastal sea air naturally, Miss Rubina handed every thrilled student one sturdy green mangrove seedling inside neat damp mud cups! Rolling up his crisp cotton sleeves cheerfully, eager Hamza knelt carefully beside classmates and pressed two young seedlings safely into soft wet creek mud—grinning proudly knowing Pakistan's green coastal guardians shelter crabs, baby fish, and seaside neighborhoods together!",
+          "moral": "Planting and protecting coastal mangrove trees shelters sea life, stops shoreline erosion, and defends seaside towns from storms.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-363-UR",
+          "dir": "rtl",
+          "title": "کراچی کے سمندر کنارے تمر کے درخت",
+          "story": "چوتھی جماعت کے تعلیمی دورے پر کراچی کے چمکتے نیلے ساحلی نالے کے پاس لمبے ربڑ کے بوٹ پہنے نو سالہ حمزہ حیرت سے تمر کے ہرے بھرے چمکدار درختوں کو دیکھ رہا تھا جو نمکین سمندری پانی کے اندر آرام سے کھڑے تھے! سائنس کی استانی روبینہ مس کے ساتھ لکڑی کے مضبوط پُل پر جھک کر متجسس حمزہ نے زور سے پوچھا کہ تیز کھاری لہریں ان کی ہری جڑوں کو بالکل کیوں نہیں سکھاتیں؟ مسکرا کر روبینہ مس نے صاف پانی کے نیچے الجھی ہوئی خوبصورت محرابی جڑوں کی طرف اشارہ کیا! ان سایہ دار جڑوں کے درمیان ننھی چاندی جیسی مچھلیاں تیزی سے تیر رہی تھیں اور چھوٹے دھبے دار کیکڑے گیلی مٹی پر محفوظ دوڑ رہے تھے! انہوں نے واضح سمجھایا کہ تمر کے جنگلات کراچی کے ریتیلے ساحلوں کو طوفانی لہروں سے بچاتے ہیں اور سمندری ہوا قدرتی طور پر صاف رکھتے ہیں! پھر ہر پرجوش طالب علم کو گیلے مٹی کے پیالے میں تمر کا ایک مضبوط ہرا پودا ملا، اور آستینیں چڑھا کر حمزہ نے ساتھیوں کے ساتھ نرم گیلی مٹی میں دو نئے پودے لگا کر سمندری حیات کی حفاظت میں حصہ ڈالا!",
+          "moral": "ساحل پر تمر کے درخت لگانا اور بچانا سمندری مخلوق کو پناہ دیتا ہے، کٹاؤ روکتا ہے اور شہروں کو طوفان سے بچاتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-363-RMU",
+          "dir": "ltr",
+          "title": "Karachi Ke Samandar Kinare Tamar Ke Darakht",
+          "story": "Chauthi jamaat ke taleemi daure par Karachi ke chamakte neele sahili naale ke paas lambe rubber ke boot pehne nau saala Hamza hairat se tamar ke hare-bhare chamakdar darakhton ko dekh raha tha jo namkeen samandari paani ke andar aaram se khade the! Science ki ustani Rubina Miss ke sath lakri ke mazboot pul par jhuk kar mutajassis Hamza ne zor se poocha ke tez khaari lehrein unki hari jadon ko bilkul kyun nahi sukhatin? Muskura kar Rubina Miss ne saaf paani ke neeche uljhi hui khoobsurat mehrabi jadon ki taraf ishara kiya! Un sayadar jadon ke darmiyan nanhi chandi jaisi machliyan tezi se tair rahi thin aur chote dhabbe-daar kekre geeli matti par mehfooz daud rahe the! Unhon ne wazeh samjhaya ke tamar ke janglaat Karachi ke retele sahilon ko toofani lehron se bachate hain aur samandari hawa qudrati taur par saaf rakhte hain! Phir har pur-josh talib-ilm ko geele matti ke pyale mein tamar ka ek mazboot hara pauda mila, aur aasteenein charha kar Hamza ne sathiyon ke sath narm geeli matti mein do naye paude laga kar samandari hayat ki hifazat mein hissa daala!",
+          "moral": "Sahil par tamar ke darakht lagana aur bachana samandari makhlooq ko panah deta hai, katao rokta hai aur shehron ko toofan se bachata hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "mangrove trees karachi sea story",
+          "coastal nature protection kids tale",
+          "pakistan geography kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کراچی کے سمندر کنارے تمر کے درخت کہانی",
+          "ساحلی جنگلات کی حفاظت",
+          "karachi ke samandar kinare tamar ke darakht kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-364",
+      "category_code": "C-057",
+      "story_number_in_category": 7,
+      "topic": "The Cool Springs of Swat Valley",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-364-EN",
+          "dir": "ltr",
+          "title": "Zainab's Crystal Swat Spring Picnic",
+          "story": "Following a winding pebble trail beneath blooming white pear blossoms in lush emerald Swat Valley, eight-year-old Zainab heard playful clear mountain water singing joyfully over smooth gray river stones! Reaching the icy crystal spring bubbling cleanly between mossy green boulders, excited Zainab slipped off her dusty sandals gently and dipped tired toes into cool water sparkling bright like liquid glass! Laughing happily beside older cousins Tariq and Sana, observant Zainab noticed how crystal-clear stream water fed nearby sweet apple orchards and filled smiling villagers' clean earthen pitchers downstream! Finishing warm home-packed chicken sandwiches beside a flat shaded rock afterward, thoughtful Zainab spotted two empty plastic juice bottles left near the fern edge by earlier hurried picnickers! Before anyone else even stood up from the picnic mat, careful Zainab picked up both stray bottles cleanly inside a reusable cloth bag, explaining gently to little cousin Sana that tossing even tiny scraps into sweet mountain springs spoils precious clean water for wild birds, tall trees, and families below! Carrying every used paper napkin cleanly back toward the village waste bin afterward, Zainab beamed warmly leaving Swat's sparkling springs pure and musical!",
+          "moral": "Keeping mountain springs free of litter protects sweet drinking water, green orchards, and natural beauty for everyone.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-364-UR",
+          "dir": "rtl",
+          "title": "وادی سوات کے ٹھنڈے چشمے",
+          "story": "سرسبز وادی سوات میں ناشپاتی کے سفید کھلے پھولوں کے نیچے کنکریوں والے بل کھاتے راستے پر چلتے ہوئے آٹھ سالہ زینب نے ہموار سرمئی پتھروں پر گاتے ہوئے شفاف پہاڑی پانی کی مدھر آواز سنی! کائی والی ہری چٹانوں کے درمیان ابلتے ہوئے برف جیسے ٹھنڈے چشمے پر پہنچ کر پرجوش زینب نے گرد آلود چپلیں اتاریں اور شیشے جیسے چمکتے پانی میں اپنے تھکے پاؤں ڈال دیے! بڑے کزن طارق اور ثنا کے ساتھ ہنستے ہوئے ہوشیار زینب نے دیکھا کہ یہی شفاف پانی نیچے میٹھے سیب کے باغات کو سیراب کرتا اور مسکراتے گاؤں والوں کے صاف مٹکے بھرتا ہے! چٹان پر گھر کے بنے گرم سینڈوچ کھانے کے بعد زینب نے جھاڑیوں کے کنارے پہلے آئے جلدباز مسافروں کی چھوڑی ہوئی دو خالی پلاسٹک کی بوتلیں دیکھیں! چٹائی سے کسی کے اٹھنے سے پہلے ہی احتیاط سے دونوں بوتلیں کپڑے کے تھیلے میں ڈال کر زینب نے چھوٹی ثنا کو پیار سے سمجھایا کہ پہاڑی چشموں میں ذرا سا کچرا بھی پرندوں، درختوں اور نیچے بسنے والے خاندانوں کا میٹھا پانی خراب کر دیتا ہے، اور سب نے سوات کا چشمہ صاف رکھا!",
+          "moral": "پہاڑی چشموں کو کوڑے سے صاف رکھنا میٹھے پینے کے پانی، باغات اور قدرتی خوبصورتی کو سب کے لیے محفوظ رکھتا ہے۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-364-RMU",
+          "dir": "ltr",
+          "title": "Wadi-e-Swat Ke Thande Chashme",
+          "story": "Sarsabz Wadi-e-Swat mein nashpati ke safed khule phoolon ke neeche kankariyon wale bal khaate raste par chalte hue aath saala Zainab ne hamwar surmai pathron par gaate hue shaffaf pahadi paani ki madhur aawaz suni! Kaai wali hari chatanon ke darmiyan ubalte hue baraf jaise thande chashme par pohanch kar pur-josh Zainab ne gard-alood chappalein utarin aur sheeshe jaise chamakte paani mein apne thake paon daal diye! Bade cousin Tariq aur Sana ke sath hanste hue hoshyar Zainab ne dekha ke yahi shaffaf paani neeche meethay seb ke baghaat ko sairaab karta aur muskurate gaon walon ke saaf matke bharta hai! Chatan par ghar ke bane garam sandwich khane ke baad Zainab ne jhaadiyon ke kinare pehle aaye jald-baaz musafiron ki chhodi hui do khaali plastic ki botalein dekhin! Chatai se kisi ke uthne se pehle hi ehtiyat se dono botalein kapre ke thaile mein daal kar Zainab ne choti Sana ko pyar se samjhaya ke pahadi chashmon mein zara sa kachra bhi parindon, darakhton aur neeche basne wale khandanon ka meetha paani kharab kar deta hai, aur sab ne Swat ka chashma saaf rakha!",
+          "moral": "Pahadi chashmon ko koore se saaf rakhna meethay peene ke paani, baghaat aur qudrati khoobsurti ko sab ke liye mehfooz rakhna hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cool springs swat valley story",
+          "clean mountain water kids tale",
+          "pakistan geography kids app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "وادی سوات کے ٹھنڈے چشمے کہانی",
+          "چشموں کی صفائی اور حفاظت",
+          "wadi e swat ke thande chashme kahani",
+          "bachon ki pakistan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-365",
+      "category_code": "C-058",
+      "story_number_in_category": 1,
+      "topic": "The Missing Slice of Triangle Pie",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-365-EN",
+          "dir": "ltr",
+          "title": "Amina's Golden Six-Slice Pie Puzzle",
+          "story": "Pulling a steaming round golden cinnamon apple pie neatly from the warm kitchen oven on Sunday afternoon, smiling Father handed nine-year-old Amina a fun geometric puzzle before slicing sweet dessert! Using a clean wooden pastry ruler, Father carefully cut the flat round circle pie right across the exact center into six identical crisp triangle slices—each shaped neatly like a pointed sixty-degree pizza wedge! Stepping back indoors after washing muddy garden hands two quiet minutes later, hungry little brother Zayd gasped loudly pointing straight toward the cooling rack: only four triangular wedges stayed sitting inside the round brass pie pan! Raising one eyebrow playfully, Father winked asking clever Amina how many missing triangles had vanished—and what neat math fraction stayed left behind! Counting empty triangular spaces calmly in her mind—six whole slices minus four remaining wedges equals two missing slices!—bright Amina grinned answering swiftly: two-sixths went neatly onto Grandma's tea tray next door while four-sixths stayed ready for family dinner! Laughing proudly while slicing those remaining wedges into neat smaller triangles so nobody missed sweet crunchy cinnamon crust, Father showed Amina how colorful shape geometry and everyday fractions solve yummy kitchen puzzles fairly every single day!",
+          "moral": "Understanding shapes and simple fractions turns everyday sharing into fun, fair problem-solving.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-365-UR",
+          "dir": "rtl",
+          "title": "تکون پائی کا گمشدہ ٹکڑا",
+          "story": "اتوار کی دوپہر گرم اوون سے بھاپ اڑاتی سنہری دارچینی سیب کی گول پائی نکال کر مسکراتے ہوئے ابو نے نو سالہ آمنہ کو میٹھا تقسیم کرنے سے پہلے جیومیٹری اور حساب کا ایک مزے دار معمہ دیا! لکڑی کی صاف پٹی سے ابو نے گول پائی کو عین بیچ سے چھ بالکل برابر تکونی ٹکڑوں میں کاٹا جن کی شکل پیزا کے نوکدار ٹکڑوں جیسی تھی! دو خاموش منٹ بعد باغ سے مٹی لگے ہاتھ دھو کر اندر آئے بھوکے چھوٹے بھائی زید نے حیرت سے پیتل کے برتن کی طرف اشارہ کیا: وہاں صرف چار تکون ٹکڑے باقی بچے تھے! مسکرا کر ابو نے آنکھ کے اشارے سے ہوشیار آمنہ سے پوچھا کہ کتنے تکون غائب ہوئے اور کتنا حصہ باقی بچا ہے؟ ذہن میں فوراً خالی جگہوں کا حساب لگا کر—کل چھ ٹکڑوں میں سے چار باقی یعنی دو ٹکڑے کم!—ذہین آمنہ نے چہک کر جواب دیا کہ دو بٹا چھ حصہ دادی جان کی چائے کی ٹرے پر چلا گیا اور چار بٹا چھ گھر والوں کے لیے باقی ہے! باقی ٹکڑوں کو برابر بانٹتے ہوئے آمنہ نے جانا کہ اشکال اور کسور روزمرہ بانٹنے کو آسان بنا دیتی ہیں!",
+          "moral": "اشکال اور سادہ حساب کی سمجھ روزمرہ کی چیزیں برابر اور مزے سے بانٹنے میں مدد دیتی ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-365-RMU",
+          "dir": "ltr",
+          "title": "Tikon Pie Ka Gumshuda Tukda",
+          "story": "Itwar ki dopehar garam oven se bhaap udati sunehri darchini seb ki gol pie nikaal kar muskurate hue Abbu ne nau saala Amina ko meetha taqseem karne se pehle geometry aur hisab ka ek mazedaar muamma diya! Lakri ki saaf patti se Abbu ne gol pie ko ain beech se chhe bilkul barabar tikoni tukron mein kaata jinki shakal pizza ke nok-daar tukron jaisi thi! Do khamosh minute baad bagh se matti lage haath dho kar andar aaye bhooke chote bhai Zayd ne hairat se peetal ke bartan ki taraf ishara kiya: wahan sirf chaar tikon tukre baqi bache the! Muskura kar Abbu ne aankh ke ishare se hoshyar Amina se poocha ke kitne tikon ghaib hue aur kitna hissa baqi bacha hai? Zehan mein fauran khaali jagahon ka hisab laga kar—kul chhe tukron mein se chaar baqi yaani do tukre kam!—zaheen Amina ne chehak kar jawab diya ke do bata chhe hissa Dadi Jaan ki chai ki tray par chala gaya aur chaar bata chhe ghar walon ke liye baqi hai! Baqi tukron ko barabar baant'te hue Amina ne jaana ke ashkal aur kasoor rozmarra baantne ko aasan bana deti hain!",
+          "moral": "Ashkal aur sada hisab ki samajh rozmarra ki cheezein barabar aur maze se baantne mein madad deti hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "missing slice triangle pie story",
+          "fractions shapes math puzzle kids tale",
+          "kids math stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "تکون پائی کا گمشدہ ٹکڑا کہانی",
+          "اشکال اور حساب کے مزے",
+          "tikon pie ka gumshuda tukda kahani",
+          "bachon ki math stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-366",
+      "category_code": "C-058",
+      "story_number_in_category": 2,
+      "topic": "Counting Stars in Tens and Twos",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-366-EN",
+          "dir": "ltr",
+          "title": "Bilal's Night Sky Skip-Counting Map",
+          "story": "Lying flat upon soft embroidered bed pillows under glow-in-the-dark silver paper stickers taped neatly across his dark blue bedroom ceiling, seven-year-old Bilal frowned losing count for the fourth frustrated time! Every night when Bilal tried counting shiny twinkling stickers slowly one by one—\"twenty-three, twenty-four, oops wait, did I already point at that corner star earlier?\"—his tired index finger wandered hopelessly across the dark ceiling! Hearing little disappointed groans beside the hallway doorway, clever eleven-year-old sister Hira stepped softly inside holding one slim wooden flashlight pointer and a smart math idea! Explaining playfully how clever sky-watchers group crowded stars neatly inside imaginary squares instead of chasing single dots endlessly, Hira shone her calm light beam carefully across neat bright clusters of ten shining stars first—\"ten, twenty, thirty, forty!\"—before pairing leftover glowing twins neatly in swift pairs of twos: \"forty-two, forty-four, forty-six stars total!\" Astonished watching sixty slow seconds shrink down cleanly to ten crisp seconds without losing one single silver star, thrilled Bilal clapped loudly practicing skip-counting across stacked books, marble jars, and colored pencils all next morning—learning joyful tens-and-twos patterns conquer huge counting puzzles effortlessly!",
+          "moral": "Grouping items into tens and twos makes counting large numbers fast, neat, and error-free.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-366-UR",
+          "dir": "rtl",
+          "title": "دس اور دو کے جوڑوں میں ستارے گننا",
+          "story": "اپنے گہرے نیلے کمرے کی چھت پر چپکے چمکدار چاندی جیسے کاغذی ستاروں کے نیچے نرم کڑھائی والے تکیوں پر لیٹے سات سالہ بلال کی گنتی چوتھی بار پھر بھول گئی اور وہ جھنجھلا گیا! ہر رات جب بلال ایک ایک کر کے چمکتے ستارے گننے کی کوشش کرتا—\"تئیس، چوبیس، ارے رکو، کیا میں کونے والا ستارہ پہلے گن چکا ہوں؟\"—تو اس کی تھکی ہوئی انگلی چھت پر الجھ جاتی تھی! دروازے سے چھوٹے بھائی کی مایوس آواز سن کر عقلمند گیارہ سالہ بہن حرا پتلی ٹارچ اور حساب کی شاندار ترکیب لے کر اندر آئی! حرا نے مزے سے سمجھایا کہ ہوشیار ستارہ شناس ایک ایک نقطہ گننے کے بجائے دس دس ستاروں کے چمکتے گروپ بناتے ہیں: \"دس، بیس، تیس، چالیس!\" اور پھر بچے ہوئے ستاروں کو دو دو کے جوڑوں میں تیزی سے گنتے ہیں: \"بیالیس، چوالیس، کل چھیالیس ستارے!\" ساٹھ سیکنڈ کا کام بغیر غلطی کے صرف دس سیکنڈ میں مکمل ہوتے دیکھ کر خوش بلال نے تالیاں بجائیں اور اگلی صبح کتابیں، رنگین پینسلیں اور بنٹے بھی دس اور دو کے جوڑوں میں گن کر جانا کہ یہ طریقہ بڑی گنتی کی پہیلیاں فوراً حل کر دیتا ہے!",
+          "moral": "چیزوں کو دس اور دو کے گروپوں میں گننے سے بڑی گنتی تیز، صاف اور بغیر غلطی کے مکمل ہو جاتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-366-RMU",
+          "dir": "ltr",
+          "title": "Das Aur Do Ke Jodon Mein Sitare Ginna",
+          "story": "Apne gehre neele kamre ki chhat par chipke chamakdar chandi jaise kaghazi sitaron ke neeche narm kadhai wale takiyon par lete saat saala Bilal ki ginti chauthi baar phir bhool gayi aur woh jhunjhla gaya! Har raat jab Bilal ek ek kar ke chamakte sitare ginne ki koshish karta—\"Teis, chaubis, are ruko, kya main kone wala sitara pehle gin chuka hoon?\"—toh uski thaki hui ungli chhat par ulajh jaati thi! Darwaze se chote bhai ki mayoos aawaz sun kar aqalmand gyarah saala behan Hira patli torch aur hisab ki shandar tarkeeb le kar andar aayi! Hira ne maze se samjhaya ke hoshyar sitara-shanaas ek ek nuqta ginne ke bajaye das das sitaron ke chamakte group banate hain: \"Das, bees, tees, chalis!\" aur phir bache hue sitaron ko do do ke jodon mein tezi se ginte hain: \"Beyalis, chawalis, kul cheyalis sitare!\" Saath second ka kaam baghair ghalti ke sirf das second mein mukammal hote dekh kar khush Bilal ne taliyan bajayin aur agli subah kitabein, rangeen pencilein aur bante bhi das aur do ke jodon mein gin kar jaana ke yeh tareeqa badi ginti ki paheliyan fauran hal kar deta hai!",
+          "moral": "Cheezon ko das aur do ke groupon mein ginne se badi ginti tez, saaf aur baghair ghalti ke mukammal ho jaati hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "counting stars tens twos story",
+          "skip counting math puzzle kids tale",
+          "kids math stories app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دس اور دو کے جوڑوں میں ستارے گننا کہانی",
+          "گنتی کا آسان طریقہ",
+          "das aur do ke jodon mein sitare ginna kahani",
+          "bachon ki math stories"
+        ]
+      }
+    }
+  ]
+}

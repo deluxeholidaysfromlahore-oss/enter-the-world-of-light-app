@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-69",
+  "category_code": "C-054",
+  "story_codes": [
+    "CS-337",
+    "CS-338",
+    "CS-339",
+    "CS-340",
+    "CS-341"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-337",
+      "category_code": "C-054",
+      "story_number_in_category": 3,
+      "topic": "The Three Equal Baskets of Bakra Eid",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-337-EN",
+          "dir": "ltr",
+          "title": "Aariz's Three Balanced Holiday Baskets",
+          "story": "Inside Grandmother's clean shady kitchen on Bakra Eid morning, nine-year-old Aariz and eight-year-old sister Mariam watched Father place three wide woven bamboo baskets—painted green, yellow, and sky-blue—neatly side by side beside a gleaming brass kitchen balance scale! Confused at first, curious Mariam tilted her head asking politely why their large family did not simply keep one giant steel tray for themselves and pass along just one tiny leftover corner bag! Smiling warmly, Father handed Aariz colorful paper labels marked clearly for three equal groups: one green basket for needy households across the lane, one yellow basket for kind neighbors and visiting relatives, and one blue basket for their own sunny dining mat! Helping weigh tidy sealed kitchen packets evenly across every tray, careful Aariz saw the brass needle hover steadily at zero when all three baskets balanced identically! Even better, thoughtful Mariam slipped bright hand-drawn greeting stars inside the green and yellow baskets before Father lifted them outside! Watching neighbors smile brightly while carrying balanced shares happily toward hungry households, both children learned joyfully that fair equal sharing turns holiday blessings into warm kindness for an entire neighborhood!",
+          "moral": "Dividing Bakra Eid shares into three equal, respectful portions honors fairness and spreads joy to everyone.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-337-UR",
+          "dir": "rtl",
+          "title": "بقرہ عید کی تین برابر ٹوکریاں",
+          "story": "بقرہ عید کی صبح دادی جان کے صاف سایہ دار کچن میں نو سالہ عارض اور آٹھ سالہ بہن مریم نے دیکھا کہ ابو نے بانس کی تین کھلی ٹوکریاں—جن پر ہرا، پیلا اور آسمانی نیلا رنگ تھا—چمکتی پیتل کی ترازو کے پاس برابر رکھیں! حیران ہو کر مریم نے سر جھکا کر پیار سے پوچھا کہ ان کے بڑے خاندان کے لیے صرف ایک بڑی اسٹیل کی ٹرے رکھ کر بچا ہوا چھوٹا سا تھیلا بانٹ دینا کافی کیوں نہیں؟ مسکراتے ہوئے ابو نے عارض کو تین رنگین کاغذی پرچیاں دیں جن پر تین برابر حصوں کا نام لکھا تھا: ایک ہری ٹوکری گلی کے ضرورت مند گھروں کے لیے، ایک پیلی ٹوکری مہربان پڑوسیوں اور رشتہ داروں کے لیے، اور ایک نیلی ٹوکری ان کے اپنے دسترخوان کے لیے! صاف بند پیکٹ وزن کرتے ہوئے عارض نے دیکھا کہ ترازو کی سوئی بالکل صفر پر برابر ٹھہری! مزید پیار سے مریم نے ہری اور پیلی ٹوکری میں ہاتھ سے بنے ستاروں والے کارڈ بھی رکھے! جب ابو نے برابر حصے باہر پہنچائے تو دونوں بچوں نے خوشی سے جانا کہ منصفانہ تقسیم پورے محلے میں محبت پھیلا دیتی ہے!",
+          "moral": "بقرہ عید کے حصے برابر اور احترام سے بانٹنا انصاف سکھاتا ہے اور سب کو خوشی دیتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-337-RMU",
+          "dir": "ltr",
+          "title": "Bakra Eid Ki Teen Barabar Tokriyan",
+          "story": "Bakra Eid ki subah Dadi Jaan ke saaf sayadar kitchen mein nau saala Aariz aur aath saala behan Mariam ne dekha ke Abbu ne baans ki teen khuli tokriyan—jin par hara, peela aur aasmani neela rang tha—chamakti peetal ki tarazu ke paas barabar rakhin! Hairan ho kar Mariam ne sar jhuka kar pyar se poocha ke unke bade khandan ke liye sirf ek badi steel ki tray rakh kar bacha hua chota sa thaila baant dena kafi kyun nahi? Muskurate hue Abbu ne Aariz ko teen rangeen kaghazi parchiyan dein jin par teen barabar hisson ka naam likha tha: ek hari tokri gali ke zaroorat-mand gharon ke liye, ek peeli tokri meherban padosiyon aur rishtedaron ke liye, aur ek neeli tokri unke apne dastarkhwan ke liye! Saaf band packet wazan karte hue Aariz ne dekha ke tarazu ki sui bilkul sifar par barabar thehri! Mazeed pyar se Mariam ne hari aur peeli tokri mein haath se bane sitaron wale card bhi rakhe! Jab Abbu ne barabar hisse bahar pohanchaye toh dono bachon ne khushi se jaana ke munsifana taqseem poore mohalle mein mohabbat phaila deti hai!",
+          "moral": "Bakra Eid ke hisse barabar aur ehtiram se baantna insaf sikhata hai aur sab ko khushi deta hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "three equal baskets bakra eid story",
+          "fair sharing eid kids tale",
+          "bakra eid app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بقرہ عید کی تین برابر ٹوکریاں کہانی",
+          "بقرہ عید کی منصفانہ تقسیم",
+          "bakra eid ki teen barabar tokriyan kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-338",
+      "category_code": "C-054",
+      "story_number_in_category": 4,
+      "topic": "Delivering Warm Meat Parcels Before Noon",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-338-EN",
+          "dir": "ltr",
+          "title": "Fawad's Swift Morning Delivery Walk",
+          "story": "At ten o'clock sharp on sunny Bakra Eid morning, Mother tied neat cream cloth ribbons around twelve clean insulated kitchen food parcels while ten-year-old Fawad lined them carefully inside two shaded blue coolers! Looking out toward the bright June sky, Father smiled encouragingly at Fawad: delivering food shares swiftly before fierce afternoon heat arrives keeps every parcel fresh and ensures needy kitchens cook warm holiday meals right on time! Slipping on his comfortable canvas sneakers cheerfully, energetic Fawad carried the lighter insulated basket beside Father down Elm Street! First, they knocked gently at elderly Auntie Sakina's wooden gate, handing over a cool clean parcel with warm \"Eid Mubarak!\" wishes that made her tired eyes crinkle brightly! Next, they hurried smoothly to smiling gatekeeper Uncle Ramzan beside the corner park bench, who beamed gratefully tucking the tidy parcel safely inside his lunch bag! Visiting four hardworking neighborhood cottages and two shy elderly widows within forty lively minutes, Fawad wiped his warm forehead proudly as the noon clock chimed—happy that brisk timely kindness let every family start cooking delicious lunch together without waiting hungry in afternoon heat!",
+          "moral": "Delivering shared holiday parcels promptly before midday heat keeps gifts fresh and helps families cook on time.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-338-UR",
+          "dir": "rtl",
+          "title": "دوپہر سے پہلے حصے تقسیم کرنا",
+          "story": "بقرہ عید کی دھوپ بھری صبح ٹھیک دس بجے امی نے بارہ صاف ڈھکے ہوئے کھانے کے پیکٹوں پر کریم رنگ کے ربن باندھے جبکہ دس سالہ فواد نے انہیں احتیاط سے دو سایہ دار نیلے کولروں میں سجایا! چمکتے آسمان کی طرف دیکھ کر ابو نے فواد کی ہمت بڑھائی کہ دوپہر کی تیز گرمی شروع ہونے سے پہلے حصے جلدی پہنچانے سے ہر پیکٹ تازہ رہتا ہے اور ضرورت مند گھروں میں عید کا کھانا وقت پر پک جاتا ہے! آرام دہ کینوس کے جوتے پہن کر چست فواد ہلکی ٹوکری تھامے ابو کے ساتھ ایلم اسٹریٹ کی طرف چل پڑا! سب سے پہلے انہوں نے بزرگ سکینہ خالہ کا لکڑی کا دروازہ نرمی سے کھٹکھٹایا اور مسکراتے ہوئے \"عید مبارک!\" کہہ کر صاف پیکٹ دیا جس سے ان کی آنکھیں خوشی سے چمک اٹھیں! اس کے بعد وہ کونے کے پارک بینچ پر بیٹھے چوکیدار رمضان چچا اور محلے کے چھ مزید مستحق گھروں تک صرف چالیس منٹ میں پہنچ گئے! دوپہر کی گھنٹی بجنے پر فواد نے فخر سے ماتھا پونچھا کہ بروقت محنت سے ہر گھر وقت پر مزیدار کھانا پکا سکے گا!",
+          "moral": "دوپہر کی دھوپ سے پہلے حصے جلدی اور محبت سے پہنچانے سے تحفے تازہ رہتے ہیں اور سب کو آسانی ملتی ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-338-RMU",
+          "dir": "ltr",
+          "title": "Dopehar Se Pehle Hisse Taqseem Karna",
+          "story": "Bakra Eid ki dhoop bhari subah theek das baje Ammi ne barah saaf dhake hue khane ke packeton par cream rang ke ribbon baandhe jabke das saala Fawad ne unhein ehtiyat se do sayadar neele cooleron mein sajaya! Chamakte aasman ki taraf dekh kar Abbu ne Fawad ki himmat badhayi ke dopehar ki tez garmi shuru hone se pehle hisse jaldi pohanchane se har packet taza rehta hai aur zaroorat-mand gharon mein Eid ka khana waqt par pak jata hai! Aaram-deh canvas ke joote pehan kar chust Fawad halki tokri thame Abbu ke sath Elm Street ki taraf chal pada! Sab se pehle unhon ne buzurg Sakina Khala ka lakri ka darwaza narmi se khatkhataya aur muskurate hue \"Eid Mubarak!\" keh kar saaf packet diya jisse unki aankhein khushi se chamak uthin! Iske baad woh kone ke park bench par baithe chowkidar Ramzan Chacha aur mohalle ke chhe mazeed mustahiq gharon tak sirf chalis minute mein pohanch gaye! Dopehar ki ghanti bajne par Fawad ne fakhar se matha ponchha ke bar-waqt mehnat se har ghar waqt par mazedaar khana paka sakega!",
+          "moral": "Dopehar ki dhoop se pehle hisse jaldi aur mohabbat se pohanchane se tohfe taze rehte hain aur sab ko aasani milti hai.",
+          "word_count": 181
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "delivering meat parcels before noon story",
+          "timely bakra eid sharing kids tale",
+          "bakra eid app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دوپہر سے پہلے حصے تقسیم کرنا کہانی",
+          "بروقت ہمدردی اور مدد",
+          "dopehar se pehle hisse taqseem karna kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-339",
+      "category_code": "C-054",
+      "story_number_in_category": 5,
+      "topic": "Clean Streets After Bakra Eid",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-339-EN",
+          "dir": "ltr",
+          "title": "Zoya and Bilal's Sparkling Brick Lane",
+          "story": "Late on Bakra Eid afternoon, nine-year-old Zoya and eight-year-old neighbor Bilal stepped outside their brick porch holding fresh badminton rackets, hoping to enjoy cool evening games along Rose Lane! Stopping near the sunny garden gate, however, both friends noticed dusty straw wisps, damp hay crumbs, and scattered dry neem leaves left across the brick curb after morning crowds rushed past! Grumbling slightly, little Bilal wondered aloud why street sweepers had not scrubbed every corner spotlessly already! Pausing calmly with a cheerful idea, practical Zoya reminded Bilal how sweeping our own front lane quickly shows true respect for neighbors, elders, and hardworking sanitation helpers resting on holiday afternoon! Running inside for thick rubber garden gloves, two crisp straw brooms, and one large green garbage bag, Zoya and Bilal teamed up briskly along the stone gutter! Soon three friendly street kids joined in laughing cheerfully—sweeping scattered straw neatly inside sealed bags, placing them inside the covered municipal bin, and splashing buckets of fresh soapy water cleanly across warm bricks until every tile shone bright! Walking smoothly past toward evening prayer afterward, smiling Grandpa Bashir praised their sparkling clean street warmly!",
+          "moral": "Cleaning our own street promptly after celebrations protects neighborhood health and respects neighbors and workers.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-339-UR",
+          "dir": "rtl",
+          "title": "بقرہ عید کے بعد صاف ستھری گلیاں",
+          "story": "بقرہ عید کی ڈھلتی دوپہر نو سالہ زویا اور آٹھ سالہ پڑوسی بلال اپنے اینٹوں والے برآمدے سے بیڈمنٹن کے نئے ریکٹ لے کر باہر نکلے تاکہ شام کی ٹھنڈک میں کھیل سکیں! باغ کے دروازے کے پاس رک کر دونوں دوستوں نے دیکھا کہ صبح کی مصروفیت کے بعد اینٹوں کے کنارے پر خشک تنکے، بھوسے کے ذرات اور نیم کے سوکھے پتے بکھرے پڑے تھے! ہلکی سی شکایت کرتے ہوئے بلال نے پوچھا کہ صفائی والے کارکنوں نے ابھی تک گلی کا ہر کونا کیوں نہیں دھویا؟ مسکراتے ہوئے سمجھدار زویا نے بلال کو پیار سے یاد دلایا کہ تہوار کے بعد اپنی گلی خود صاف کرنا پڑوسیوں، بزرگوں اور چھٹی پر آرام کرتے محنتی صفائی والوں کے سچے احترام کی نشانی ہے! دونوں نے اندر جا کر ربڑ کے مضبوط دستانے، دو نئے جھاڑو اور بڑا ہرا کوڑا بیگ لا کر پتھر کی نالی کے ساتھ جلدی صفائی شروع کی! جلد ہی گلی کے تین اور بچے ہنستے ہوئے شامل ہو گئے—سب نے تنکے سمیٹ کر ڈھکے بلدیاتی کوڑے دان میں ڈالے اور صابن والے تازہ پانی کی بالٹیوں سے اینٹیں چمکا دیں، جس پر شام کی نماز کو گزرتے دادا بشیر نے ان کی خوب تعریف کی!",
+          "moral": "تہوار کے بعد اپنی گلی فوراً صاف رکھنا محلے کی صحت اور دوسروں کے احترام کا بہترین ثبوت ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-339-RMU",
+          "dir": "ltr",
+          "title": "Bakra Eid Ke Baad Saaf Suthri Galiyan",
+          "story": "Bakra Eid ki dhalti dopehar nau saala Zoya aur aath saala padosi Bilal apne eenton wale baramde se badminton ke naye racket le kar bahar nikle taake shaam ki thandak mein khel sakein! Bagh ke darwaze ke paas ruk kar dono doston ne dekha ke subah ki masroofiyat ke baad eenton ke kinare par khushk tinke, bhoose ke zarraat aur neem ke sookhe patte bikhre pare the! Halki si shikayat karte hue Bilal ne poocha ke safai wale karkunon ne abhi tak gali ka har kona kyun nahi dhoya? Muskurate hue samajhdar Zoya ne Bilal ko pyar se yaad dilaya ke tehwar ke baad apni gali khud saaf karna padosiyon, buzurgoon aur chhutti par aaram karte mehnati safai walon ke sache ehtiram ki nishani hai! Dono ne andar ja kar rubber ke mazboot dastane, do naye jharu aur bada hara koora bag la kar pathar ki naali ke sath jaldi safai shuru ki! Jald hi gali ke teen aur bache hanste hue shamil ho gaye—sab ne tinke samet kar dhake baldiyati koore-daan mein daale aur sabun wale taze paani ki baltiyon se eentein chamka dein, jis par shaam ki namaz ko guzarte Dada Bashir ne unki khoob tareef ki!",
+          "moral": "Tehwar ke baad apni gali fauran saaf rakhna mohalle ki sehat aur doosron ke ehtiram ka behtareen saboot hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "clean streets bakra eid story",
+          "neighborhood cleanup kids tale",
+          "bakra eid hygiene app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بقرہ عید کے بعد صاف گلیاں کہانی",
+          "محلے کی صفائی اور تعاون",
+          "bakra eid ke baad saaf suthri galiyan kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-340",
+      "category_code": "C-054",
+      "story_number_in_category": 6,
+      "topic": "Inviting Grandma for Bakra Eid Lunch",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-340-EN",
+          "dir": "ltr",
+          "title": "Sana's Cozy Cushion Chair for Dadi",
+          "story": "Early on Bakra Eid afternoon, fragrant steam from crispy spiced kebabs, golden cardamom rice pulao, and fresh cucumber mint raita drifted warmly through eight-year-old Sana's cheerful home! Remembering how beloved Grandma lived quietly down the street with her aching knees, thoughtful Sana asked Mother eagerly if they could invite Grandma early before heavy afternoon heat made walking tiring! Smiling happily, Father drove his cool blue car gently to Grandma's doorstep while excited Sana stayed home preparing the prettiest welcome seat! Tucking two soft embroidered cushions neatly behind Grandma's favorite cane armchair near the cool breeze of the spinning ceiling fan, careful Sana placed a clean glass of chilled sweet mango lassi beside a small floral napkin! The moment Grandma stepped slowly inside leaning lightly on Father's arm, joyful Sana and six-year-old brother Hamza rushed gently forward without jostling her knees, helping her settle comfortably on the shaded sofa! Serving Grandma's warm steaming plate very first around the cheerful dining mat and listening happily to her funny childhood Eid memories afterward, Sana beamed warmly realizing loving care makes elders feel truly treasured at every holiday table!",
+          "moral": "Inviting elders early and preparing comfortable care shows deep respect and makes family feasts joyful.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-340-UR",
+          "dir": "rtl",
+          "title": "دادی جان کو بقرہ عید کے کھانے پر بلانا",
+          "story": "بقرہ عید کی دوپہر آٹھ سالہ ثنا کے گھر سے خوشبودار کباب، سنہرے الائچی والے پلاؤ اور کھیرے پودینے کے رائتے کی پیاری خوشبو پھیل رہی تھی! گلی کے آخر میں گھٹنوں کے درد کے ساتھ رہنے والی پیاری دادی جان کا خیال آنے پر ثنا نے امی سے شوق سے پوچھا کہ کیا ہم دادی جان کو دوپہر کی تیز گرمی سے پہلے کھانے پر بلا لیں؟ ابو خوشی سے اپنی ٹھنڈی نیلی گاڑی لے کر دادی جان کو لینے گئے جبکہ ثنا نے گھر میں خوبصورت آرام دہ نشست تیار کی! پنکھے کی ٹھنڈی ہوا کے نیچے دادی جان کی پسندیدہ بید کی کرسی پر دو نرم کڑھائی والے تکیے سجا کر ثنا نے پاس ہی میٹھی آم کی لسی اور صاف رومال رکھ دیا! جیسے ہی دادی جان ابو کا ہاتھ تھامے اندر آئیں، ثنا اور چھ سالہ بھائی حمزہ دھیرے سے آگے بڑھے اور انہیں آرام سے بٹھایا! دسترخوان پر سب سے پہلے دادی جان کی پلیٹ پیش کرنے اور بعد میں ان کی پیاری پرانی یادیں سننے پر ثنا نے جانا کہ بزرگوں کا خیال رکھنا تہوار کو خاص بنا دیتا ہے!",
+          "moral": "بزرگوں کو محبت سے بلانا اور ان کے آرام کا خیال رکھنا سچے احترام اور خاندانی خوشی کی علامت ہے۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-340-RMU",
+          "dir": "ltr",
+          "title": "Dadi Jaan Ko Bakra Eid Ke Khane Par Bulana",
+          "story": "Bakra Eid ki dopehar aath saala Sana ke ghar se khushbudaar kabab, sunehre elaichi wale pulao aur kheere podeene ke raite ki pyari khushbu phail rahi thi! Gali ke aakhir mein ghutnon ke dard ke sath rehne wali pyari Dadi Jaan ka khayal aane par Sana ne Ammi se shauq se poocha ke kya hum Dadi Jaan ko dopehar ki tez garmi se pehle khane par bula lein? Abbu khushi se apni thandi neeli gari le kar Dadi Jaan ko lene gaye jabke Sana ne ghar mein khoobsurat aaram-deh nishast tayar ki! Pankhe ki thandi hawa ke neeche Dadi Jaan ki pasandeeda baid ki kursi par do narm kadhai wale takiye saja kar Sana ne paas hi meethi aam ki lassi aur saaf roomal rakh diya! Jaise hi Dadi Jaan Abbu ka haath thame andar aayin, Sana aur chhe saala bhai Hamza dheere se aage badhe aur unhein aaram se bithaya! Dastarkhwan par sab se pehle Dadi Jaan ki plate pesh karne aur baad mein unki pyari purani yaadein sunne par Sana ne jaana ke buzurgoon ka khayal rakhna tehwar ko khaas bana deta hai!",
+          "moral": "Buzurgoon ko mohabbat se bulana aur unke aaram ka khayal rakhna sache ehtiram aur khandani khushi ki alamat hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "inviting grandma bakra eid lunch story",
+          "respecting elders holiday kids tale",
+          "bakra eid family app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادی جان کو کھانے پر بلانا کہانی",
+          "بزرگوں کا احترام اور پیار",
+          "dadi jaan ko bakra eid ke khane par bulana kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-341",
+      "category_code": "C-054",
+      "story_number_in_category": 7,
+      "topic": "Making Lemon Drink for the Helpers",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-341-EN",
+          "dir": "ltr",
+          "title": "Danyal's Cool Mint Lemonade Jug",
+          "story": "Outside the sunny courtyard wall on bright Bakra Eid noon, ten-year-old Danyal heard tired street helpers sweeping tidy bags neatly into carts under blazing golden sunshine! Seeing sweat beads shining on Uncle Salim's forehead as he paused briefly beneath a narrow neem branch, caring Danyal hurried straight into Mother's cool kitchen with a bright caring idea! Together with seven-year-old sister Maham, cheerful Danyal sliced twelve juicy green lemons neatly, squeezed crisp tart juice cleanly through a metal strainer into a tall chilled steel pitcher, and stirred brown sugar, a tiny pinch of sea salt, and crushed fresh mint leaves until icy droplets sparkled outside the jug! Placing six clean steel tumblers neatly onto a wide wooden tray, Danyal and Maham stepped outside politely offering icy mint lemonade to Uncle Salim, watchman Chacha, and two smiling delivery bikers carrying heavy insulated coolers! Drinking the refreshing cool lemon drink slowly in the shade, grateful Uncle Salim smiled warmly blessing both children from his heart! Watching tired faces light up brightly again, Danyal realized joyfully that simple cold drinks offered sincerely bring huge relief under hot summer skies!",
+          "moral": "Refreshing hardworking outdoor helpers with cold drinks and kind smiles shows thoughtful gratitude.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-341-UR",
+          "dir": "rtl",
+          "title": "مددگاروں کے لیے لیموں پانی بنانا",
+          "story": "بقرہ عید کی تیز سنہری دھوپ میں صحن کی دیوار کے باہر دس سالہ دانیال نے دیکھا کہ محنتی کارکن تپتی دھوپ میں گلی کے ڈبوں میں صاف تھیلے ترتیب سے سمیٹ رہے تھے! نیم کی پتلی شاخ کے نیچے رکے سلیم چچا کے ماتھے پر پسینے کے چمکتے قطرے دیکھ کر مہربان دانیال فوراً ایک پیارے خیال کے ساتھ امی کے ٹھنڈے کچن میں دوڑا! سات سالہ بہن ماہم کے ساتھ مل کر دانیال نے بارہ رسیلے ہرے لیموں کاٹے، دھاتی چھلنی سے صاف ترش رس ٹھنڈے اسٹیل کے جگ میں نچوڑا، اور بھوری شکر، چٹکی بھر سمندری نمک اور تازہ پودینے کے کٹے پتے ملا کر برف ڈالی یہاں تک کہ جگ کے باہر ٹھنڈی بوندیں چمکنے لگیں! چوڑی لکڑی کی ٹرے پر چھ صاف اسٹیل کے گلاس رکھ کر دانیال اور ماہم باہر آئے اور ادب سے سلیم چچا، چوکیدار چچا اور بھاری کولر اٹھائے دو مسکراتے موٹر سائیکل سوار مددگاروں کو برفیلہ لیموں پانی پیش کیا! ٹھنڈے سائے میں آہستہ آہستہ مشروب پیتے ہوئے شکر گزار سلیم چچا نے دونوں بچوں کو دل سے دعائیں دیں، اور دانیال نے جانا کہ گرمی میں ٹھنڈا پانی پلانا بڑی راحت اور نیکی ہے!",
+          "moral": "دھوپ میں کام کرنے والے مددگاروں کو ٹھنڈا مشروب اور مسکراہٹ دینا سچی شکرگزاری کی علامت ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-341-RMU",
+          "dir": "ltr",
+          "title": "Madadgaron Ke Liye Leemu Paani Banana",
+          "story": "Bakra Eid ki tez sunehri dhoop mein sehan ki deewar ke bahar das saala Danyal ne dekha ke mehnati karkun tapti dhoop mein gali ke dabbon mein saaf thaile tarteeb se samet rahe the! Neem ki patli shakh ke neeche ruke Salim Chacha ke mathe par paseene ke chamakte qatre dekh kar meherban Danyal fauran ek pyare khayal ke sath Ammi ke thande kitchen mein dauda! Saat saala behan Maham ke sath mil kar Danyal ne barah raseele hare leemu kaate, dhati chhalni se saaf tursh ras thande steel ke jug mein nichoda, aur bhoori shakar, chutki bhar samundari namak aur taza podeene ke kate patte mila kar baraf daali yahan tak ke jug ke bahar thandi boondein chamakne lagin! Chaudi lakri ki tray par chhe saaf steel ke glass rakh kar Danyal aur Maham bahar aaye aur adab se Salim Chacha, chowkidar chacha aur bhari cooler uthaye do muskurate motorcycle sawar madadgaron ko barfeela leemu paani pesh kiya! Thande saye mein aahista aahista mashroob peete hue shukar-guzar Salim Chacha ne dono bachon ko dil se duayein dein, aur Danyal ne jaana ke garmi mein thanda paani pilana badi rahat aur neki hai!",
+          "moral": "Dhoop mein kaam karne wale madadgaron ko thanda mashroob aur muskurahat dena sachi shukar-guzari ki alamat hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "lemon drink helpers bakra eid story",
+          "serving cold water summer kindness tale",
+          "bakra eid app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مددگاروں کے لیے لیموں پانی کہانی",
+          "پیاسوں کو ٹھنڈا پانی پلانا",
+          "madadgaron ke liye leemu paani banana kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-58",
+  "category_code": "C-046",
+  "story_codes": [
+    "CS-282",
+    "CS-283",
+    "CS-284",
+    "CS-285",
+    "CS-286"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-282",
+      "category_code": "C-046",
+      "story_number_in_category": 4,
+      "topic": "The Night the Cavity Monsters Left",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-282-EN",
+          "dir": "ltr",
+          "title": "Zain's Two-Minute Sand Timer",
+          "story": "Eight-year-old Zain loved chewy caramel toffees and sweet warm halwa after dinner, often slipping straight into bed without brushing his teeth because the bathroom tiles felt chilly! One Friday night after falling asleep with sticky mango candy crumbs stuck beside his back teeth, Zain dreamed a funny bright dream: three tiny mischievous gray sugar bugs wearing paper hats unpacked toy shovels around his white teeth, singing loudly about building crumb castles overnight! Waking up startled in warm morning sunlight with a tiny dull tickle near one back molar, Zain walked anxiously with Mother to Dentist Aunt Fatima's clean bright clinic. Showing Zain a giant cheerful white tooth model and soft mint toothpaste, kind Aunt Fatima smiled warmly instead of scolding! She taught him the Two-Minute Circle Brushing rule: gentle soft circles morning and night, sweeping fronts, backs, and chewing tops cleanly, plus swishing plain water right after sweet snacks! Hanging a colorful little sand timer beside his bathroom mirror that evening, Zain brushed thoroughly with fresh mint foam, smiling brightly as imaginary sugar bugs packed up and vanished cleanly forever. Right before bedtime every night, Zain checked his sparkling smile proudly.",
+          "moral": "Brushing gently morning and night keeps teeth bright, strong, and free from decay.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-282-UR",
+          "dir": "rtl",
+          "title": "وہ رات جب دانتوں کے کیڑے بھاگ گئے",
+          "story": "آٹھ سالہ زین کو رات کے کھانے کے بعد میٹھی ٹافیاں اور گرم حلوہ کھانا بہت پسند تھا، مگر اکثر وہ ٹھنڈے غسل خانے سے بچنے کے لیے دانت صاف کیے بغیر ہی بستر میں گھس جاتا! جمعہ کی رات آم والی چپچپی ٹافی کے ذرات پچھلے دانتوں میں رہ گئے، تو زین نے ایک مزے دار خواب دیکھا: کاغذ کی ٹوپیاں پہنے تین شرارتی کیڑے کھلونا بیلچے لے کر اس کے سفید دانتوں کے گرد قلعے بنانے کی باتیں کر رہے تھے! صبح دھوپ میں پچھلی داڑھ میں ہلکی سی جھنجھناہٹ محسوس کر کے زین گھبرا کر امی کے ساتھ دانتوں کی ڈاکٹر فاطمہ خالہ کے صاف کلینک پہنچا۔ ڈانٹنے کے بجائے فاطمہ خالہ نے دانتوں کا بڑا سفید ماڈل دکھا کر مسکرا کر دو منٹ والا گول برش کا طریقہ سکھایا: صبح اور رات نرمی سے آگے، پیچھے اور اوپر گول برش کرنا، اور میٹھی چیز کے بعد سادہ پانی سے کلی کرنا! اس شام آئینے کے پاس دو منٹ والی ریت گھڑی لٹکا کر زین نے پودینے والے جھاگ سے دانت چمکائے، اور خیالی کیڑے اپنا سامان سمیٹ کر ہمیشہ کے لیے بھاگ گئے۔ ہر رات سونے سے پہلے زین مسکرا کر اپنے چمکتے دانت دیکھتا۔",
+          "moral": "صبح اور رات دو منٹ آرام سے دانت صاف کرنے سے دانت مضبوط اور چمکدار رہتے ہیں۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-282-RMU",
+          "dir": "ltr",
+          "title": "Woh Raat Jab Daanton Ke Keede Bhaag Gaye",
+          "story": "Aath saala Zain ko raat ke khane ke baad meethi toffeeyan aur garam halwa khana bohot pasand tha, magar aksar woh thande ghusal-khane se bachne ke liye daant saaf kiye baghair hi bistar mein ghus jata! Jummah ki raat aam wali chipchipi toffee ke zarraat pichle daanton mein reh gaye, toh Zain ne ek mazedaar khwab dekha: kaghaz ki topiyan pehne teen shararti keede khilona belche le kar uske safed daanton ke gird qile banane ki baatein kar rahe the! Subah dhoop mein pichli daarh mein halki si jhanjhanahat mehsoos kar ke Zain ghabra kar Ammi ke sath daanton ki doctor Fatima Khala ke saaf clinic pohancha. Daantne ke bajaye Fatima Khala ne daanton ka bada safed model dikha kar muskura kar do minute wala gol brush ka tareeqa sikhaya: subah aur raat narmi se aage, peeche aur upar gol brush karna, aur meethi cheez ke baad sada paani se kulli karna! Us shaam aaine ke paas do minute wali rait ghadi latka kar Zain ne podeene wale jhaag se daant chamkaye, aur khayali keede apna saman samet kar hamesha ke liye bhaag gaye. Har raat sone se pehle Zain muskura kar apne chamakte daant dekhta.",
+          "moral": "Subah aur raat do minute aaram se daant saaf karne se daant mazboot aur chamakdar rehte hain.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "night cavity monsters left story",
+          "brushing teeth kids tale",
+          "dental hygiene app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دانت صاف کرنے کی کہانی",
+          "دانتوں کی صفائی اور صحت",
+          "daanton ke keede bhaag gaye kahani",
+          "bachon ki health stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-283",
+      "category_code": "C-046",
+      "story_number_in_category": 5,
+      "topic": "Morning Stretch in the Sunny Courtyard",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-283-EN",
+          "dir": "ltr",
+          "title": "Sara's Sunflower Courtyard Stretches",
+          "story": "Nine-year-old Sara often woke up on chilly school mornings with stiff, sleepy shoulders, curling slowly under her breakfast chair and sighing that her school backpack felt heavy to lift! Meanwhile, her cheerful seventy-year-old Grandpa Kareem moved lightly around the sunny garden trimming rosebushes easily every sunrise! Curious why Grandpa stayed so lively and bendy, Sara peeked out through the kitchen window at sunrise on Wednesday morning. Stepping onto a clean cotton courtyard mat bathed in golden sunlight, Grandpa smiled warmly and began five peaceful minutes of gentle stretches: reaching tall arms toward sky clouds like a growing date tree, bending slowly toward his shoes like a bowing sunflower, and rolling shoulders smoothly like turning windmill sails! Calling Sara out onto a spare bright mat beside him, Grandpa explained calmly how morning stretching wakes up sleepy muscles, straightens tired backs, and fills young lungs with crisp morning air! Every bend and reach felt peaceful, gentle, and easy even for beginners. Practicing those fun stretches together for one whole week, Sara felt stiff morning sleepiness vanish cleanly, marching cheerfully toward school standing tall, active, and smiling brightly. Soon, her whole family joined their sunny morning routine.",
+          "moral": "Five minutes of morning stretching wakes up our bodies and fills the day with energy.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-283-UR",
+          "dir": "rtl",
+          "title": "دھوپ بھرے صحن میں صبح کی ہلکی ورزش",
+          "story": "نو سالہ سارہ اکثر ٹھنڈی صبح اسکول جانے کے وقت کندھوں میں اکڑن اور سستی محسوس کرتی، ناشتے کی کرسی پر جھکی بیٹھتی اور آہ بھرتی کہ بستہ اٹھانا بہت بھاری لگتا ہے! ادھر اس کے ستر سالہ دادا کریم ہر صبح روشن باغ میں پھرتی سے چلتے اور گلاب کی جھاڑیاں آرام سے سنوارتے! بدھ کی صبح سورج نکلتے ہی سارہ نے باورچی خانے کی کھڑکی سے باہر جھانک کر دادا جان کا راز دیکھ لیا! سنہری دھوپ میں صحن کی صاف چٹائی پر کھڑے دادا جان مسکراتے ہوئے پانچ منٹ تک ہلکی ورزش کر رہے تھے: کھجور کے درخت کی طرح بازو اوپر آسمان تک پھیلانا، سورج مکھی کی طرح آہستہ جوتوں کی طرف جھکنا، اور پون چکی کی طرح کندھے گھمانا! سارہ کو پاس والی چٹائی پر بلا کر دادا جان نے سمجھایا کہ صبح کی ورزش سوئے ہوئے پٹھوں کو جگاتی ہے، کمر سیدھی کرتی ہے اور پھیپھڑوں کو تازہ ہوا سے بھرتی ہے! یہ آسان ورزش نئے بچوں کے لیے بھی بہت پُرسکون اور آسان تھی۔ ایک ہفتے میں ہی سارہ کی سستی ختم ہو گئی اور جلد پورا خاندان صحن میں ساتھ ورزش کرنے لگا۔",
+          "moral": "صبح دھوپ میں پانچ منٹ کی ہلکی ورزش جسم کی سستی دور کر کے پورا دن تازگی اور طاقت دیتی ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-283-RMU",
+          "dir": "ltr",
+          "title": "Dhoop Bhare Sehan Mein Subah Ki Halki Warzish",
+          "story": "Nau saala Sara aksar thandi subah school jaane ke waqt kandhon mein akdan aur susti mehsoos karti, nashte ki kursi par jhuki baithti aur aah bharti ke basta uthana bohot bhaari lagta hai! Idhar uske sattar saala Dada Kareem har subah roshan bagh mein phurti se chalte aur gulab ki jhadiyan aaram se sanwarte! Budh ki subah sooraj nikalte hi Sara ne bawarchi-khane ki khidki se bahar jhaank kar Dada Jaan ka raaz dekh liya! Sunehri dhoop mein sehan ki saaf chatai par khade Dada Jaan muskurate hue paanch minute tak halki warzish kar rahe the: khajoor ke darakht ki tarah bazu upar aasman tak phailana, sooraj-mukhi ki tarah aahista jooton ki taraf jhukna, aur pan-chakki ki tarah kandhe ghumana! Sara ko paas wali chatai par bula kar Dada Jaan ne samjhaya ke subah ki warzish soye hue patthon ko jagati hai, kamar seedhi karti hai aur phephron ko taza hawa se bharti hai! Yeh aasan warzish naye bachon ke liye bhi bohot pur-sukoon aur aasan thi. Ek hafte mein hi Sara ki susti khatam ho gayi aur jald poora khandan subah sehan mein sath warzish karne laga.",
+          "moral": "Subah dhoop mein paanch minute ki halki warzish jism ki susti door kar ke poora din tazgi aur taqat deti hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "morning stretch sunny courtyard story",
+          "kids exercise routine tale",
+          "fitness health app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صبح کی ہلکی ورزش کہانی",
+          "جسم کی چستی اور طاقت",
+          "subah ki halki warzish kahani",
+          "bachon ki health stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-284",
+      "category_code": "C-046",
+      "story_number_in_category": 6,
+      "topic": "Cover Your Sneeze, Protect Your Friends",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-284-EN",
+          "dir": "ltr",
+          "title": "Bilal's Elbow Pocket Trick",
+          "story": "During mild spring weather inside Miss Nadia's busy Grade Four classroom, ten-year-old Bilal arrived with a slight tickly nose from garden pollen. Thinking little of it, Bilal sat right beside his friend Hamza during science coloring time. Suddenly, a giant nose tickle exploded out! Without lifting an arm or tissue, careless Bilal sneezed openly straight above their shared wooden pencil tray! Smiling lightly, Bilal teased, \"Relax, Hamza, sneezes only blow harmless invisible air!\" Watching gently from her desk, observant Miss Nadia picked up a clean spray bottle filled with clear plain water and held out a bright pink paper sheet. Pressing the nozzle once into the open air, she invited the surprised class to inspect dozens of tiny wet droplets scattered wide across the pink sheet and nearby desks! \"See how far one uncovered sneeze travels?\" Miss Nadia asked kindly. Instead of sneezing onto bare palms that touch shared doorknobs afterward, she taught everyone the Elbow Pocket trick, or using clean soft tissues tossed straight into covered trash bins! Immediately smiling warmly, thoughtful Bilal kept clean tissues tucked inside his pocket, guarding every classmate's health proudly all spring long.",
+          "moral": "Covering sneezes with your elbow or a tissue keeps germs from spreading to friends.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-284-UR",
+          "dir": "rtl",
+          "title": "چھینک ڈھانپو، دوستوں کو محفوظ رکھو",
+          "story": "بہار کے خوشگوار موسم میں استانی نادیہ کی چوتھی جماعت میں دس سالہ بلال کو پھولوں کی گرد سے ناک میں ہلکی سرسراہٹ محسوس ہوئی۔ اس بات کا خیال کیے بغیر بلال رنگ بھرنے والے وقت میں اپنے دوست حمزہ کے بالکل برابر بیٹھ گیا۔ اچانک زور سے چھینک آ گئی! بازو یا رومال رکھے بغیر لاپرواہ بلال نے کھلی ہوا میں مشترکہ پنسلوں والی ٹرے کے اوپر چھینک دیا! پھر مسکرا کر بولا، \"حمزہ فکر مت کرو، چھینک سے صرف ہلکی بے ضرر ہوا نکلتی ہے!\" اپنی میز سے دیکھتی ہوئی استانی نادیہ صاف پانی بھری اسپرے بوتل اور گلابی کاغذ لے کر آئیں۔ کھلی ہوا میں ایک بار پانی دبانے پر حیران بچوں نے دیکھا کہ ننھے قطرے پورے گلابی کاغذ اور پاس والی میزوں تک پھیل گئے! استانی نادیہ نے نرمی سے سمجھایا کہ خالی ہتھیلی کے بجائے ہمیشہ کہنی کے اندر منہ ڈھانپ کر چھینکیں، یا صاف ٹشو استعمال کر کے ڈھکن والے کچرے کے ڈبے میں ڈالیں، کیونکہ ہاتھوں سے دروازے اور پنسلیں چھوئی جاتی ہیں! بلال نے فوراً جیب میں صاف ٹشو رکھ لیے اور سب دوستوں کی صحت کا خیال رکھنے کا وعدہ کیا۔",
+          "moral": "چھینکتے وقت منہ پر کہنی یا صاف ٹشو رکھنے سے جراثیم نہیں پھیلتے اور سب دوست محفوظ رہتے ہیں۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-284-RMU",
+          "dir": "ltr",
+          "title": "Chheenk Dhaanpo, Doston Ko Mehfooz Rakho",
+          "story": "Bahar ke khushgawar mausam mein Ustani Nadia ki chauthi jamaat mein das saala Bilal ko phoolon ki gard se naak mein halki sarsarahat mehsoos hui. Is baat ka khayal kiye baghair Bilal rang bharne wale waqt mein apne dost Hamza ke bilkul barabar baith gaya. Achanak zor se chheenk aa gayi! Bazu ya roomal rakhe baghair laparwah Bilal ne khuli hawa mein mushtarka pencilon wali tray ke upar chheenk diya! Phir muskura kar bola, \"Hamza fikr mat karo, chheenk se sirf halki be-zarar hawa nikalti hai!\" Apni mez se dekhti hui Ustani Nadia saaf paani bhari spray botal aur gulabi kaghaz le kar aayin. Khuli hawa mein ek baar paani dabane par hairan bachon ne dekha ke nanhe qatre poore gulabi kaghaz aur paas wali mezon tak phail gaye! Ustani Nadia ne narmi se samjhaya ke khali hatheli ke bajaye hamesha kohni ke andar munh dhaanp kar chheenkein, ya saaf tissue istemal kar ke dhakkan wale kachre ke dabbe mein daalein, kyunki haathon se darwaze aur pencilein chhooi jaati hain! Bilal ne fauran jeb mein saaf tissue rakh liye aur sab doston ki sehat ka khayal rakhne ka wada kiya.",
+          "moral": "Chheenkte waqt munh par kohni ya saaf tissue rakhne se jaraseem nahi phailte aur sab dost mehfooz rehte hain.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cover your sneeze protect friends story",
+          "school hygiene kids tale",
+          "health app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "چھینک ڈھانپنے کی عادت کہانی",
+          "صحت اور صفائی کا اصول",
+          "chheenk dhaanpo doston ko mehfooz rakho kahani",
+          "bachon ki health stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-285",
+      "category_code": "C-046",
+      "story_number_in_category": 7,
+      "topic": "Resting Young Eyes from Bright Screens",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-285-EN",
+          "dir": "ltr",
+          "title": "Amina's Green Window Break",
+          "story": "Ten-year-old Amina loved reading illustrated animal storybooks and drawing colorful digital flowers on her family computer screen every afternoon after school! Lately, however, Amina leaned close to the glowing monitor for an entire hour straight without blinking often, even dimming the sunny room curtains! By Thursday evening, her tired eyes felt scratchy, dry, and slightly blurry when trying to read neat classroom wall posters! Noticing Amina rubbing her eyes sadly, caring Mother walked with her to Uncle Tariq, a gentle neighborhood eye doctor wearing round silver glasses. Testing Amina's sight calmly on his cheerful letter chart, Uncle Tariq smiled warmly, \"Your young eyes are strong, Amina, they just need cozy room lighting and regular calm rests!\" Taping a tiny green leaf sticker beside her home desk clock, Uncle Tariq taught Amina the Twenty-Twenty-Twenty Eye Rule: every twenty screen minutes, glance calmly out the window toward distant trees twenty steps away for twenty relaxed seconds, blinking gently twice! Following that easy green window break cheerfully every day, Amina kept her young eyes moist, sparkling, and comfortable for reading books and enjoying wide sunny skies. Soon, she shared this smart habit at school.",
+          "moral": "Giving your eyes regular breaks and good lighting keeps your vision bright and healthy.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-285-UR",
+          "dir": "rtl",
+          "title": "روشن اسکرین سے آنکھوں کو آرام دینا",
+          "story": "دس سالہ آمنہ کو اسکول کے بعد ہر دوپہر گھر کے کمپیوٹر پر جانوروں کی تصویری کتابیں پڑھنا اور ڈیجیٹل پھول بنانا بہت اچھا لگتا تھا! کچھ دنوں سے آمنہ کمرے کے پردے گرا کر پورا ایک گھنٹہ لگاتار پلکیں جھپکائے بغیر روشن اسکرین کے بالکل قریب بیٹھی رہتی! جمعرات کی شام تک اس کی تھکی آنکھوں میں جلن، خشکی اور ہلکا دھندلاپن آ گیا اور دیوار کے چارٹ پڑھنا مشکل لگا! امی فکر مندی سے اسے آنکھوں کے مہربان ڈاکٹر طارق چچا کے پاس لے گئیں۔ حروف والا چارٹ چیک کر کے طارق چچا مسکرا کر بولے، \"آمنہ، تمہاری آنکھیں بالکل صحت مند ہیں، انہیں بس روشن کمرے اور تھوڑے آرام کی ضرورت ہے!\" میز کی گھڑی پر ہرا اسٹیکر لگا کر انہوں نے بیس۔بیس۔بیس کا آسان اصول سکھایا: اسکرین پر ہر بیس منٹ بعد بیس سیکنڈ کے لیے کھڑکی سے باہر بیس قدم دور درختوں کو دیکھو اور دو بار آہستہ پلکیں جھپکاؤ! اس آسان عادت سے آمنہ کی آنکھوں کی تھکن بالکل غائب ہو گئی، آنکھیں تازہ رہنے لگیں اور اس نے خوشی سے اسکول میں سب دوستوں کو بھی یہ سنہرا اصول سکھا دیا۔",
+          "moral": "اسکرین استعمال کرتے وقت روشنی کا خیال رکھنے اور آنکھوں کو باقاعدہ آرام دینے سے نظر تیز اور صحت مند رہتی ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-285-RMU",
+          "dir": "ltr",
+          "title": "Roshan Screen Se Aankhon Ko Aaram Dena",
+          "story": "Das saala Amina ko school ke baad har dopehar ghar ke computer par janwaron ki tasweeri kitabein parhna aur digital phool banana bohot acha lagta tha! Kuch dinon se Amina kamre ke parde gira kar poora ek ghanta lagatar palkein jhapkaye baghair roshan screen ke bilkul qareeb baithi rehti! Jumerat ki shaam tak uski thaki aankhon mein jalan, khushki aur halka dhundlapan aa gaya aur deewar ke chart parhna mushkil laga! Ammi fikr-mandi se use aankhon ke meherban doctor Tariq Chacha ke paas le gayin. Huroof wala chart check kar ke Tariq Chacha muskura kar bole, \"Amina, tumhari aankhein bilkul sehat-mand hain, inhein bas roshan kamre aur thode aaram ki zaroorat hai!\" Mez ki ghadi par hara sticker laga kar unhon ne bees-bees-bees ka aasan usool sikhaya: screen par har bees minute baad bees second ke liye khidki se bahar bees qadam door darakhton ko dekho aur do baar aahista palkein jhapkao! Is aasan aadat se Amina ki aankhon ki thakan bilkul ghayab ho gayi, aankhein taza rehne lagin aur usne khushi se school mein sab doston ko bhi yeh sunehra usool sikha diya.",
+          "moral": "Screen istemal karte waqt roshni ka khayal rakhne aur aankhon ko baqaida aaram dene se nazar tez aur sehat-mand rehti hai.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "resting young eyes screens story",
+          "20 20 20 eye rule kids tale",
+          "health app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "آنکھوں کو آرام دینے کا اصول کہانی",
+          "نظر کی حفاظت",
+          "roshan screen se aankhon ko aaram dena kahani",
+          "bachon ki health stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-286",
+      "category_code": "C-046",
+      "story_number_in_category": 8,
+      "topic": "Clean Nails and Tidy Hands Club",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-286-EN",
+          "dir": "ltr",
+          "title": "Yasir's Green Star Friday Club",
+          "story": "On Friday morning at Pine Oak School, Miss Nadia opened her bright health notebook with a warm smile, awarding cheerful green star stickers for neat nails and tidy hands! Walking along row one, Miss Nadia beamed brightly at Maham and Sara, then paused calmly beside nine-year-old Yasir! Looking down sheepishly, Yasir quickly tucked both hands inside his jacket pockets because dark mud lines hid under rough long fingernails from yesterday's garden fort! Instead of scolding Yasir loudly before everyone, kind Miss Nadia chatted privately with him during recess holding a clean nail brush and smiling warmly. Explaining gently how long jagged nails snag wool sweaters, scratch teammates during ball games, and carry hidden dirt straight onto lunch fruit, she suggested trimming nails smoothly at home every Sunday morning! Listening happily, Yasir asked Mother to help trim and scrub his nails sparkling clean that afternoon. Next week, proud Yasir started the Clean Nails and Tidy Hands Club with three cheerful buddies, checking clean palms together before every shared snack and earning shiny green star stickers warmly from Miss Nadia every bright Friday assembly morning. Everyone cheered their neat, healthy new habit loudly.",
+          "moral": "Trimming nails neatly and keeping hands tidy keeps us clean, safe, and healthy.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-286-UR",
+          "dir": "rtl",
+          "title": "صاف ناخن اور ستھرے ہاتھ والا کلب",
+          "story": "جمعہ کی صبح پائن اوک اسکول میں استانی نادیہ مسکراتی ہوئی صحت والی کاپی لے کر آئیں، تاکہ صاف ناخن اور ستھرے ہاتھوں والے بچوں کو پیارے ہرے ستارے دیں! پہلی قطار میں ماہم اور سارہ کو ستارے دینے کے بعد استانی نادیہ نو سالہ یاسر کے پاس رک گئیں! یاسر نے شرمندہ ہو کر جلدی سے دونوں ہاتھ جیکٹ کی جیبوں میں چھپا لیے، کیونکہ کل کی مٹی میں کھیلنے سے اس کے بڑھے ناخنوں میں کالا میل بھرا تھا! سب کے سامنے ڈانٹنے کے بجائے استانی نادیہ نے تفریح میں اکیلے یاسر کو پیار سے سمجھایا کہ لمبے اور ٹیڑھے ناخنوں سے سویٹر پھنس سکتے ہیں، کھیل میں دوستوں کو خراش آ سکتی ہے اور کھانے کے ساتھ چھپا میل پیٹ میں جا سکتا ہے! اس دوپہر گھر جا کر یاسر نے امی کی مدد سے ناخن تراشے اور صاف برش سے دھو ڈالے۔ اگلے ہفتے یاسر نے تین دوستوں کے ساتھ صاف ناخن اور ستھرے ہاتھ والا کلب بنا کر ہر اتوار کو ناخن تراشنے کا پکا اصول طے کیا، اور ہر جمعہ کو ہرے ستارے حاصل کرنے پر پوری جماعت نے ان کی پیاری عادت کے لیے تالیاں بجائیں۔",
+          "moral": "باقاعدگی سے ناخن تراشنے اور ہاتھ ستھرے رکھنے سے انسان صاف، محفوظ اور صحت مند رہتا ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-286-RMU",
+          "dir": "ltr",
+          "title": "Saaf Nakhun Aur Suthre Haath Wala Club",
+          "story": "Jummah ki subah Pine Oak School mein Ustani Nadia muskurati hui sehat wali copy le kar aayin, taake saaf nakhun aur suthre haathon wale bachon ko pyare hare sitare dein! Pehli qatar mein Maham aur Sara ko sitare dene ke baad Ustani Nadia nau saala Yasir ke paas ruk gayin! Yasir ne sharminda ho kar jaldi se dono haath jacket ki jebon mein chhupa liye, kyunki kal ki mitti mein khelne se uske badhe nakhunon mein kaala mail bhara tha! Sab ke saamne daantne ke bajaye Ustani Nadia ne tafreeh mein akele Yasir ko pyar se samjhaya ke lambe aur terhe nakhunon se sweater phans sakte hain, khel mein doston ko kharash aa sakti hai aur khane ke sath chhupa mail pait mein ja sakta hai! Us dopehar ghar ja kar Yasir ne Ammi ki madad se nakhun tarashe aur saaf brush se dho daale. Agle hafte Yasir ne teen doston ke sath saaf nakhun aur suthre haath wala club bana kar har Itwar ko nakhun tarashne ka pakka usool tay kiya, aur har Jummah ko hare sitare hasil karne par poori jamaat ne unki pyari aadat ke liye taliyan bajayin.",
+          "moral": "Baqaidagi se nakhun tarashne aur haath suthre rakhne se insaan saaf, mehfooz aur sehat-mand rehta hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "clean nails tidy hands club story",
+          "grooming hygiene kids tale",
+          "health app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صاف ناخن اور ہاتھ والا کلب کہانی",
+          "صفائی اور صحت کی عادت",
+          "saaf nakhun aur suthre haath wala club kahani",
+          "bachon ki health stories"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-64",
+  "generated_at": "2026-12-02T12:38:57.803Z",
+  "story_metadata_summary": [
+    {
+      "part": "Neighbours, Elders & Community Care",
+      "category_code": "C-050",
+      "story_code": "CS-312",
+      "story_number": 5,
+      "topic": "Keeping Voices Soft Near Resting Elders",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Neighbours, Elders & Community Care",
+      "category_code": "C-050",
+      "story_code": "CS-313",
+      "story_number": 6,
+      "topic": "Welcoming the New Family on Our Street",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Time Management, Focus & Goals",
+      "category_code": "C-051",
+      "story_code": "CS-314",
+      "story_number": 1,
+      "topic": "The Boy Who Always Said \"Five Minutes More\"",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Time Management, Focus & Goals",
+      "category_code": "C-051",
+      "story_code": "CS-315",
+      "story_number": 2,
+      "topic": "One Task at a Time Wins the Day",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Time Management, Focus & Goals",
+      "category_code": "C-051",
+      "story_code": "CS-316",
+      "story_number": 3,
+      "topic": "The Morning Checklist Race",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "neighborhood respect kids tale",
+      "ادب اور احترام",
+      "helpful neighbors kids tale",
+      "محبت اور اپنائیت",
+      "waking up on time kids tale",
+      "وقت کی پابندی",
+      "focus habits kids tale",
+      "توجہ اور ترتیب کا فائدہ",
+      "school routine kids tale",
+      "وقت کی منصوبہ بندی"
+    ],
+    "long_tail_keywords": [
+      "keeping voices soft resting elders story",
+      "بزرگوں کے قریب آواز دھیمی رکھنا کہانی",
+      "aaram karte buzurgon ke qareeb aawaz dheemi rakhna kahani",
+      "welcoming new family street story",
+      "نئے پڑوسی خاندان کا استقبال کہانی",
+      "gali mein aane wale naye khandan ka istaqbal kahani",
+      "boy always said five minutes more story",
+      "پانچ منٹ اور کہنے والا لڑکا کہانی",
+      "hamesha paanch minute aur kehne wala larka kahani",
+      "one task at a time wins day story",
+      "ایک وقت میں ایک کام کہانی",
+      "ek waqt mein ek kaam jeet dilata hai kahani",
+      "morning checklist race story",
+      "صبح کی چیک لسٹ دوڑ کہانی",
+      "subah ki checklist wali daud kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-312": {
+      "EN": 194,
+      "URDU": 207,
+      "ROMAN": 203,
+      "status": "Valid"
+    },
+    "CS-313": {
+      "EN": 188,
+      "URDU": 198,
+      "ROMAN": 196,
+      "status": "Valid"
+    },
+    "CS-314": {
+      "EN": 191,
+      "URDU": 202,
+      "ROMAN": 200,
+      "status": "Valid"
+    },
+    "CS-315": {
+      "EN": 193,
+      "URDU": 191,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-316": {
+      "EN": 195,
+      "URDU": 209,
+      "ROMAN": 205,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-312": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-313": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-314": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-315": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-316": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "316 / 401",
+    "last_completed_story_code": "CS-316",
+    "next_pending_batch": "batch-65",
+    "remaining_stories": 85
+  }
+}

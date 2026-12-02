@@ -38,7 +38,7 @@ export default defineConfig(() => {
             'sw.js',
             'workbox-*.js',
           ],
-          maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: '/index.html',
           navigateFallbackDenylist: [/^\/api\//, /^\/storage\//, /^\/assets\//, /^\/\.well-known\//, /^\/live$/, /^\/app-live$/, /^\/download-app$/],
           runtimeCaching: [

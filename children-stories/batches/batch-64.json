@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-64",
+  "category_code": [
+    "C-050",
+    "C-051"
+  ],
+  "story_codes": [
+    "CS-312",
+    "CS-313",
+    "CS-314",
+    "CS-315",
+    "CS-316"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-312",
+      "category_code": "C-050",
+      "story_number_in_category": 5,
+      "topic": "Keeping Voices Soft Near Resting Elders",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-312-EN",
+          "dir": "ltr",
+          "title": "Zain's Silent Whisper Challenge",
+          "story": "Every sunny afternoon after school, ten-year-old Zain and his neighborhood friends gathered along a shady brick path to play fast glass marble games! Usually, loud cheers, clattering plastic buckets, and excited shouts echoed joyfully down the whole quiet street. On Wednesday afternoon, however, Mother stepped onto the porch and whispered softly that next-door elder Grandpa Bashir had caught a mild summer cold and needed peaceful afternoon rest behind his open wooden window shutters! Moments later, energetic friend Yasir bounced up holding two noisy tin lids to bang like victory drums whenever marbles hit the circle! Quickly signaling calm quiet with a gentle smile, thoughtful Zain explained why soft voices matter near resting elders. Turning afternoon play into an exciting \"Silent Whisper Challenge\" instead of leaving sadly, Zain laid a soft folded cotton mat across the brick path so glass marbles rolled smoothly without sharp clicks! Whispering cheers softly and clapping silently with fingertips, the boys laughed happily without waking Grandpa Bashir once! Stepping outside refreshed at five o'clock smiling warmly, grateful Grandpa shared crisp sweet melon slices, praising their kind respectful quiet afternoon play! Smiling back warmly, every boy promised to keep afternoons gentle.",
+          "moral": "Keeping voices soft near resting elders shows respect and kindness to our whole neighborhood.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-312-UR",
+          "dir": "rtl",
+          "title": "آرام کرتے بزرگوں کے قریب آواز دھیمی رکھنا",
+          "story": "اسکول کے بعد ہر روشن دوپہر دس سالہ زین اور اس کے محلے کے دوست سایہ دار اینٹوں والے راستے پر کنچوں کا تیز کھیل کھیلنے جمع ہوتے تھے! عام طور پر اونچی آوازیں، پلاسٹک کی بالٹیوں کا کھڑاک اور خوشی کے نعرے پوری خاموش گلی میں گونجتے رہتے۔ بدھ کی دوپہر امی نے برآمدے میں آ کر آہستہ سے بتایا کہ برابر والے بزرگ دادا بشیر کو گرمیوں کا ہلکا زکام ہے اور انہیں کھلی لکڑی کی کھڑکی کے پیچھے آرام کی ضرورت ہے! کچھ ہی لمحوں بعد چست دوست یاسر ٹین کے دو ڈھکن لیے آیا تاکہ جیت پر ڈھول کی طرح بجائے! نرمی سے مسکراتے ہوئے زین نے خاموش رہنے کا اشارہ کیا اور سمجھایا کہ آرام کرتے بزرگوں کے قریب آواز دھیمی رکھنا ادب ہے۔ اداس ہو کر جانے کے بجائے زین نے اس کھیل کو مزے دار خاموش مقابلہ بنا دیا اور اینٹوں پر سوتی چٹائی بچھا دی تاکہ کنچے کھٹاک کیے بغیر آرام سے لڑھکیں! دھیمی سرگوشیوں اور انگلیوں کی ہلکی تالیوں سے لڑکے خوب کھیلے اور دادا جان کی نیند خراب نہ ہوئی! پانچ بجے تازہ دم اٹھ کر دادا بشیر نے مسکراتے ہوئے میٹھے خربوزے کے ٹکڑے بانٹے، اور سب لڑکوں نے دوپہر کو پرسکون رکھنے کا وعدہ کیا۔",
+          "moral": "آرام کرتے بزرگوں اور بیماروں کے قریب آواز دھیمی رکھنا احترام اور اچھے اخلاق کی نشانی ہے۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-312-RMU",
+          "dir": "ltr",
+          "title": "Aaram Karte Buzurgon Ke Qareeb Aawaz Dheemi Rakhna",
+          "story": "School ke baad har roshan dopehar das saala Zain aur uske mohalle ke dost sayadar eenton wale raste par kanchon ka tez khel khelne jama hote the! Aam taur par oonchi aawazein, plastic ki baltiyon ka khadaak aur khushi ke naare poori khamosh gali mein goonjte rehte. Budh ki dopehar Ammi ne baramde mein aa kar aahista se bataya ke barabar wale buzurg Dada Bashir ko garmiyon ka halka zukaam hai aur unhein khuli lakri ki khidki ke peeche aaram ki zaroorat hai! Kuch hi lamhon baad chust dost Yasir tin ke do dhakkan liye aaya taake jeet par dhol ki tarah bajaye! Narmi se muskurate hue Zain ne khamosh rehne ka ishara kiya aur samjhaya ke aaram karte buzurgon ke qareeb aawaz dheemi rakhna adab hai. Udaas ho kar jaane ke bajaye Zain ne is khel ko mazedaar khamosh muqabla bana diya aur eenton par sooti chatai bichha di taake kanche khataak kiye baghair aaram se ludhkein! Dheemi sargoshiyon aur ungliyon ki halki taliyon se larke khoob khele aur Dada Jaan ki neend kharab na hui! Paanch baje taza-dam uth kar Dada Bashir ne muskurate hue meethe kharbooze ke tukde baante, aur sab larkon ne dopehar ko pur-sukoon rakhne ka wada kiya.",
+          "moral": "Aaram karte buzurgon aur bimaron ke qareeb aawaz dheemi rakhna ehtram aur ache akhlaq ki nishani hai.",
+          "word_count": 203
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "keeping voices soft resting elders story",
+          "neighborhood respect kids tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بزرگوں کے قریب آواز دھیمی رکھنا کہانی",
+          "ادب اور احترام",
+          "aaram karte buzurgon ke qareeb aawaz dheemi rakhna kahani",
+          "bachon ki community stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-313",
+      "category_code": "C-050",
+      "story_number_in_category": 6,
+      "topic": "Welcoming the New Family on Our Street",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-313-EN",
+          "dir": "ltr",
+          "title": "Sana and Hira's Welcome Map",
+          "story": "On sunny Friday morning, a bright blue moving van parked outside the quiet brick corner house across from ten-year-old Sana's veranda! Watching tired parents carry heavy wooden cupboards inside while eight-year-old daughter Maham sat shyly atop a stacked crate clutching a small stuffed rabbit, kind Sana smiled warmly with a thoughtful idea. Moving to an unfamiliar street always felt lonely until neighbors offered a friendly greeting! Hurrying inside happily, Sana asked Mother to bake warm date muffins while seven-year-old sister Hira drew a cheerful neighborhood street map marking the cleanest milk shop, shaded park swing, and yellow school bus corner! Carrying the warm cloth-covered plate and colorful hand-drawn map straight across the lane before sunset, both sisters knocked politely and smiled warmly: \"Assalam-o-Alaikum! Welcome to Cedar Street, Maham!\" Surprised and glowing with relief, Maham's tired parents thanked them gratefully, while shy Maham beamed brightly tracing her fingers along the colorful park map! Next afternoon, Maham skipped cheerfully across the lane joining Sana and Hira for garden hopscotch, feeling happily right at home among caring new friends and welcoming neighbors. Kindness makes every new street feel safe and bright.",
+          "moral": "A warm greeting and helpful kindness make new neighbors feel right at home.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-313-UR",
+          "dir": "rtl",
+          "title": "گلی میں آنے والے نئے خاندان کا استقبال",
+          "story": "جمعہ کی دھوپ بھری صبح دس سالہ ثنا کے برآمدے کے سامنے کونے والے اینٹوں کے خاموش گھر کے باہر نیلی سامان والی گاڑی آ کر رکی! تھکے والدین کو لکڑی کی بھاری الماریاں اندر لے جاتے اور آٹھ سالہ بیٹی ماہم کو کھلونا خرگوش تھامے ڈبے پر شرما کر بیٹھے دیکھ کر مہربان ثنا پیار سے مسکرائی۔ انجان گلی میں آنا تب تک تنہا لگتا ہے جب تک پڑوسی مسکرا کر استقبال نہ کریں! خوشی سے اندر جا کر ثنا نے امی سے کھجور کے نرم کیک بنوائے جبکہ سات سالہ بہن حرا نے محلے کا رنگین نقشہ بنایا جس پر صاف دودھ کی دکان، پارک کا جھولا اور اسکول بس کا کونا دکھایا گیا! شام سے پہلے کپڑے سے ڈھکی گرم پلیٹ اور نقشہ لے کر دونوں بہنوں نے دروازے پر ادب سے دستک دی: \"السلام علیکم! سیڈر گلی میں خوش آمدید، ماہم!\" حیران اور خوش ہو کر ماہم کے والدین نے دل سے شکریہ ادا کیا جبکہ ماہم پارک کا نقشہ دیکھ کر مسکرا دی! اگلی دوپہر ماہم خوشی سے ثنا اور حرا کے ساتھ باغ میں کھیلنے آ گئی، اور جانا کہ پڑوسیوں کی محبت ہر نئی گلی کو محفوظ گھر بنا دیتی ہے۔",
+          "moral": "نئے آنے والے پڑوسیوں کا مسکرا کر استقبال اور چھوٹی سی مدد انہیں اپنائیت اور خوشی دیتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-313-RMU",
+          "dir": "ltr",
+          "title": "Gali Mein Aane Wale Naye Khandan Ka Istaqbal",
+          "story": "Jummah ki dhoop bhari subah das saala Sana ke baramde ke saamne kone wale eenton ke khamosh ghar ke bahar neeli saman wali gari aa kar ruki! Thake walidain ko lakri ki bhaari almariyan andar le jaate aur aath saala beti Maham ko khilona khargosh thame dabbe par sharma kar baithe dekh kar meherban Sana pyar se muskurayi. Anjaan gali mein aana tab tak tanha lagta hai jab tak padosi muskura kar istaqbal na karein! Khushi se andar ja kar Sana ne Ammi se khajoor ke narm cake banwaye jabke saat saala behan Hira ne mohalle ka rangeen naqsha banaya jis par saaf doodh ki dukaan, park ka jhoola aur school bus ka kona dikhaya gaya! Shaam se pehle kapre se dhaki garam plate aur naqsha le kar dono behnon ne darwaze par adab se dastak di: \"Assalam-o-Alaikum! Cedar Street mein khush-aamdeed, Maham!\" Hairan aur khush ho kar Maham ke walidain ne dil se shukriya ada kiya jabke Maham park ka naqsha dekh kar muskura di! Agli dopehar Maham khushi se Sana aur Hira ke sath bagh mein khelne aa gayi, aur jaana ke padosiyon ki mohabbat har nayi gali ko mehfooz ghar bana deti hai.",
+          "moral": "Naye aane wale padosiyon ka muskura kar istaqbal aur choti si madad unhein apnaiyat aur khushi deti hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "welcoming new family street story",
+          "helpful neighbors kids tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "نئے پڑوسی خاندان کا استقبال کہانی",
+          "محبت اور اپنائیت",
+          "gali mein aane wale naye khandan ka istaqbal kahani",
+          "bachon ki community stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-314",
+      "category_code": "C-051",
+      "story_number_in_category": 1,
+      "topic": "The Boy Who Always Said \"Five Minutes More\"",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-314-EN",
+          "dir": "ltr",
+          "title": "Bilal's Corner Bus Sprint",
+          "story": "Nine-year-old Bilal had one favorite answer for almost everything at home: \"Five minutes more!\" Whenever Mother called warmly at six-thirty to wake up for school, sleepy Bilal pulled his quilt over his nose whispering, \"Just five minutes more!\" When Father reminded him to pack his sharp pencils at night, Bilal kept stacking wooden blocks saying, \"Five minutes more!\" One sunny Friday morning, those sneaky extra five-minute pauses finally piled up fast! Because Bilal hit snooze twice, raced blindly for mismatched socks, and hunted under sofa cushions for his missing glue stick, he tumbled breathless out the porch gate just as the yellow Science Museum trip bus pulled steadily down the street! Running fast alongside Father to catch the next main corner stop two blocks ahead, Bilal gasped anxiously watching the bus wait briefly at the red traffic signal! Hopping safely aboard just before the light turned green, relieved Bilal sat quietly beside his friend Hamza, realizing how small five-minute delays steal calm mornings! Starting next day, Bilal learned to rise right on the first chime, enjoying relaxed breakfasts and zero frantic sprints. Smiling back at Mother, he felt peaceful all week.",
+          "moral": "Stopping small five-minute delays keeps mornings peaceful, calm, and right on time.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-314-UR",
+          "dir": "rtl",
+          "title": "ہمیشہ \"پانچ منٹ اور\" کہنے والا لڑکا",
+          "story": "نو سالہ بلال کے پاس گھر کے ہر کام کے لیے ایک ہی پسندیدہ جواب ہوتا تھا: \"بس پانچ منٹ اور!\" جب بھی امی صبح ساڑھے چھ بجے اسکول کے لیے پیار سے جگاتیں، نیند میں بلال لحاف ناک تک کھینچ کر کہتا، \"بس پانچ منٹ اور!\" جب ابو رات کو پینسلیں بستے میں رکھنے کا کہتے، بلال لکڑی کے بلاک جوڑتے ہوئے کہتا، \"پانچ منٹ اور!\" جمعہ کی روشن صبح ان پانچ پانچ منٹ کی دیریوں نے بڑا نقصان دکھا دیا! دو بار الارم بند کرنے، بے جوڑ جرابیں ڈھونڈنے اور صوفے کے تکیوں کے نیچے گمشدہ گوند تلاش کرنے کی وجہ سے بلال ہانپتا ہوا دروازے سے نکلا ہی تھا کہ سائنس میوزیم والی پیلی بس سڑک پر آگے چل پڑی! ابو کے ساتھ دو گلیاں آگے اگلے اسٹاپ تک دوڑتے ہوئے بلال سانس روک کر بس کو لال بتی پر رکے دیکھتا رہا! بتی سبز ہونے سے ٹھیک پہلے بس میں چڑھ کر بلال دوست حمزہ کے پاس بیٹھا اور جان لیا کہ پانچ منٹ کی تاخیر صبح کا سکون چھین لیتی ہے۔ اگلے دن سے بلال پہلی گھنٹی پر ہی اٹھنے لگا اور مسکراتے ہوئے پرسکون ناشتہ کرتا، اور وقت کی قدر سے ہر صبح آسان بن گئی۔",
+          "moral": "چھوٹی چھوٹی دیریاں ختم کر کے وقت پر اٹھنے سے پورا دن پرسکون اور خوشگوار گزرتا ہے۔",
+          "word_count": 202
+        },
+        "rmu": {
+          "lang_code": "CS-314-RMU",
+          "dir": "ltr",
+          "title": "Hamesha \"Paanch Minute Aur\" Kehne Wala Larka",
+          "story": "Nau saala Bilal ke paas ghar ke har kaam ke liye ek hi pasandeeda jawab hota tha: \"Bas paanch minute aur!\" Jab bhi Ammi subah saarhe chhe baje school ke liye pyar se jagatin, neend mein Bilal lihaaf naak tak kheench kar kehta, \"Bas paanch minute aur!\" Jab Abbu raat ko pencilein baste mein rakhne ka kehte, Bilal lakri ke block jodte hue kehta, \"Paanch minute aur!\" Jummah ki roshan subah un paanch paanch minute ki deriyon ne bada nuqsan dikha diya! Do baar alarm band karne, be-jod jurabein dhoondne aur sofe ke takiyon ke neeche gumshuda gond talash karne ki wajah se Bilal haanpta hua darwaze se nikla hi tha ke Science Museum wali peeli bus sarak par aage chal padi! Abbu ke sath do galiyan aage agle stop tak daudte hue Bilal saans rok kar bus ko laal batti par ruke dekhta raha! Batti sabz hone se theek pehle bus mein chadh kar Bilal dost Hamza ke paas baitha aur jaan liya ke paanch minute ki takheer subah ka sukoon chheen leti hai. Agle din se Bilal pehli ghanti par hi uthne laga, muskurate hue pur-sukoon nashta karta, aur waqt ki qadar se har subah aasan ban gayi.",
+          "moral": "Choti choti deriyan khatam kar ke waqt par uthne se poora din pur-sukoon aur khushgawar guzarta hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "boy always said five minutes more story",
+          "waking up on time kids tale",
+          "time management app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پانچ منٹ اور کہنے والا لڑکا کہانی",
+          "وقت کی پابندی",
+          "hamesha paanch minute aur kehne wala larka kahani",
+          "bachon ki time stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-315",
+      "category_code": "C-051",
+      "story_number_in_category": 2,
+      "topic": "One Task at a Time Wins the Day",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-315-EN",
+          "dir": "ltr",
+          "title": "Amina's Three Pebble Steps",
+          "story": "On Saturday morning, ten-year-old Amina stood inside her bedroom facing three tidy weekend chores Mother asked her to finish before noon park games: folding her washed uniform neatly, watering five balcony mint pots, and writing three short thankful sentences for Science class! Eager to finish everything super fast, busy Amina tried juggling all three jobs at once! Carrying wet water jugs straight past half-folded white shirts, Amina dashed to write one sentence, rushed back to sprinkle mint leaves, tripped slightly over a shirt sleeve, and splashed muddy water droplets right onto her open notebook! Sitting tiredly beside three half-finished messes at eleven o'clock, frustrated Amina frowned deeply. Stepping into the sunny room holding dry towels, wise Grandpa Kareem smiled calmly and handed her three small colorful pebbles! \"Place one pebble beside just one task, finish it cleanly from start to end, then move to the next!\" Grandpa suggested kindly. Taking one calm breath, Amina folded every uniform neatly into her drawer first, watered all five mint pots cleanly second, and wrote crisp neat sentences third—finishing early with spotless pages and plenty of park play time! Grandpa smiled warmly at her neat, focused work.",
+          "moral": "Focusing on one task completely before starting another gets work done cleanly and fast.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-315-UR",
+          "dir": "rtl",
+          "title": "ایک وقت میں ایک کام جیت دلاتا ہے",
+          "story": "ہفتے کی صبح دس سالہ آمنہ اپنے کمرے میں کھڑی تین کام دیکھ رہی تھی جو امی نے دوپہر کے پارک کھیل سے پہلے مکمل کرنے کو دیے تھے: دھلی وردی سلیقے سے تہہ کرنا، بالکونی کے پانچ پودینے کے گملوں کو پانی دینا، اور سائنس کے تین شکرگزاری والے جملے لکھنا! سب کچھ جلدی ختم کرنے کے شوق میں آمنہ نے تینوں کام ایک ساتھ شروع کر دیے! آدھی تہہ کی قمیض کے پاس سے پانی کا جگ لے کر گزرتے ہوئے وہ ایک جملہ لکھنے دوڑی، پھر پودوں کو پانی دینے بھاگی، قمیض کی آستین میں پاؤں الجھنے سے کھلی کاپی پر پانی کے چھینٹے گر پڑے! گیارہ بجے تینوں ادھورے کاموں کے بیچ تھک کر آمنہ پریشان ہو گئی۔ خشک تولیے لیے کمرے میں آتے ہوئے عقلمند دادا کریم مسکرائے اور اسے تین چھوٹے رنگین کنکر دیے اور بولے، \"ایک کنکر ایک کام کے پاس رکھو، اسے شروع سے آخر تک پورا کرو، پھر اگلا کام شروع کرو!\" آمنہ نے پہلے کپڑے، پھر گملے اور آخر میں صاف تحریر مکمل کر کے پارک کے لیے کافی وقت بچا لیا۔ دادا جان اس کی توجہ دیکھ کر مسکرا دیے۔",
+          "moral": "ایک وقت میں ایک کام پوری توجہ سے مکمل کرنے سے ہر کام صاف، جلدی اور بہترین ہوتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-315-RMU",
+          "dir": "ltr",
+          "title": "Ek Waqt Mein Ek Kaam Jeet Dilata Hai",
+          "story": "Hafte ki subah das saala Amina apne kamre mein khadi teen kaam dekh rahi thi jo Ammi ne dopehar ke park khel se pehle mukammal karne ko diye the: dhuli wardi saleeqe se teh karna, balcony ke paanch podeene ke gamlon ko paani dena, aur science ke teen shukar-guzari wale jumle likhna! Sab kuch jaldi khatam karne ke shauq mein Amina ne teenon kaam ek sath shuru kar diye! Aadhi teh ki qameez ke paas se paani ka jug le kar guzarte hue woh ek jumla likhne daudi, phir paudon ko paani dene bhaagi, qameez ki aasteen mein paon ulajhne se khuli copy par paani ke chheente gir pade! Gyarah baje teenon adhoore kaamon ke beech thak kar Amina pareshan ho gayi. Khushk tauliye liye kamre mein aate hue aqalmand Dada Kareem muskuraye aur use teen chote rangeen kankar diye aur bole, \"Ek kankar ek kaam ke paas rakho, use shuru se aakhir tak poora karo, phir agla kaam shuru karo!\" Amina ne pehle kapray, phir gamle aur aakhir mein saaf tehreer mukammal kar ke park ke liye kafi waqt bacha liya. Dada Jaan uski tawajjo dekh kar muskura diye.",
+          "moral": "Ek waqt mein ek kaam poori tawajjo se mukammal karne se har kaam saaf, jaldi aur behtareen hota hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "one task at a time wins day story",
+          "focus habits kids tale",
+          "time management app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ایک وقت میں ایک کام کہانی",
+          "توجہ اور ترتیب کا فائدہ",
+          "ek waqt mein ek kaam jeet dilata hai kahani",
+          "bachon ki time stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-316",
+      "category_code": "C-051",
+      "story_number_in_category": 3,
+      "topic": "The Morning Checklist Race",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-316-EN",
+          "dir": "ltr",
+          "title": "Tariq's Six Wooden Clothespins",
+          "story": "Every weekday morning at seven o'clock, eight-year-old Tariq's bedroom turned into a spinning whirlwind! Searching desperately under pillows for his green tie, dropping toast crumbs while zipping his backpack halfway, and forgetting his shiny steel water bottle behind the kitchen door almost made Tariq miss the yellow school bus twice! On Sunday evening, smiling Aunt Nadia pinned a bright laminated cardboard board beside his bedroom door holding six happy wooden sliding clothespins! Written neatly beside each wooden pin sat six simple morning steps: brush teeth, dress neatly, eat breakfast, pack water flask, check homework folder, and lace sneakers cleanly! \"Let us play the Morning Checklist Race!\" Aunt Nadia beamed warmly, explaining that whenever Tariq finished one clean step calmly, he clicked its wooden clothespin down to the green \"Done!\" side before bedtime or school! Excited by the colorful sliding clips, Tariq organized his bag calmly before sleeping and breezed cleanly through all six morning pins in fifteen peaceful minutes! Stepping onto the porch early with tied laces, packed water bottle, and a cheerful grin, proud Tariq waved happily at the arriving bus with time to spare! Aunt Nadia cheered proudly from the sunny kitchen door.",
+          "moral": "A simple daily checklist turns chaotic mornings into calm, fun, proud wins.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-316-UR",
+          "dir": "rtl",
+          "title": "صبح کی چیک لسٹ والی دوڑ",
+          "story": "اسکول کے ہر دن صبح سات بجے آٹھ سالہ طارق کا کمرہ طوفان کا منظر بن جاتا! تکیوں کے نیچے ہری ٹائی ڈھونڈنا، ادھوری زپ لگاتے ہوئے توس گرانا اور باورچی خانے کے دروازے کے پیچھے اسٹیل کی پانی والی بوتل بھول جانا طارق کو دو بار پیلی بس چھوڑنے کے قریب لے آیا تھا! اتوار کی شام مسکراتی نادیہ خالہ نے اس کے کمرے کے دروازے کے پاس چھ پیاری لکڑی کی چٹکیوں والا چمکدار گتے کا بورڈ لگایا! ہر چٹکی کے پاس صبح کے چھ آسان کام لکھے تھے: دانت صاف کرنا، صاف لباس پہننا، ناشتہ کرنا، پانی کی بوتل رکھنا، ہوم ورک فولڈر دیکھنا اور جوتوں کے تسمے باندھنا! نادیہ خالہ نے پیار سے اسے صبح کی چیک لسٹ دوڑ کا کھیل بنا کر دکھایا کہ ہر کام پورا کر کے چٹکی کو ہرے \"مکمل!\" خانے کی طرف دبا دو! رنگین چٹکیوں سے خوش ہو کر طارق نے سونے سے پہلے آرام سے بستہ سمیٹا اور صبح پندرہ پرسکون منٹوں میں چھ کے چھ نشان مکمل کر لیے! بندھے تسموں، پانی کی بوتل اور خوشگوار مسکراہٹ کے ساتھ وقت سے پہلے برآمدے میں آ کر طارق نے فخر سے آتی ہوئی بس کو ہاتھ ہلایا۔ نادیہ خالہ نے دھوپ بھرے کچن کے دروازے سے شاباش دی۔",
+          "moral": "آسان روزانہ کی چیک لسٹ صبح کی افراتفری کو پرسکون اور خوشگوار جیت میں بدل دیتی ہے۔",
+          "word_count": 209
+        },
+        "rmu": {
+          "lang_code": "CS-316-RMU",
+          "dir": "ltr",
+          "title": "Subah Ki Checklist Wali Daud",
+          "story": "School ke har din subah saat baje aath saala Tariq ka kamra toofan ka manzar ban jata! Takiyon ke neeche hari tie dhoondna, adhoori zip lagate hue toast girana aur bawarchi-khane ke darwaze ke peeche steel ki paani wali botal bhool jaana Tariq ko do baar peeli bus chhodne ke qareeb le aaya tha! Itwar ki shaam muskurati Nadia Khala ne uske kamre ke darwaze ke paas chhe pyari lakri ki chutkiyon wala chamakdar gatte ka board lagaya! Har chutki ke paas subah ke chhe aasan kaam likhe the: daant saaf karna, saaf libas pehanna, nashta karna, paani ki botal rakhna, homework folder dekhna aur jooton ke tasme baandhna! Nadia Khala ne pyar se use subah ki checklist daud ka khel bana kar dikhaya ke har kaam poora kar ke chutki ko hare \"Mukammal!\" khane ki taraf daba do! Rangeen chutkiyon se khush ho kar Tariq ne sone se pehle aaram se basta sameta aur subah pandrah pur-sukoon minaton mein chhe ke chhe nishan mukammal kar liye! Bandhe tasmon, paani ki botal aur khushgawar muskurahat ke sath waqt se pehle baramde mein aa kar Tariq ne fakhar se aati hui bus ko haath hilaya. Nadia Khala ne dhoop bhare kitchen ke darwaze se shabash di.",
+          "moral": "Aasan rozana ki checklist subah ki afra-tafri ko pur-sukoon aur khushgawar jeet mein badal deti hai.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "morning checklist race story",
+          "school routine kids tale",
+          "focus goals app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "صبح کی چیک لسٹ دوڑ کہانی",
+          "وقت کی منصوبہ بندی",
+          "subah ki checklist wali daud kahani",
+          "bachon ki time stories"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-62",
+  "generated_at": "2026-12-02T12:38:57.800Z",
+  "story_metadata_summary": [
+    {
+      "part": "Gratitude, Patience & Contentment",
+      "category_code": "C-049",
+      "story_code": "CS-302",
+      "story_number": 1,
+      "topic": "The Grateful Little Pigeon on the Rooftop",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Gratitude, Patience & Contentment",
+      "category_code": "C-049",
+      "story_code": "CS-303",
+      "story_number": 2,
+      "topic": "Counting Blessings on a Rainy Day",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Gratitude, Patience & Contentment",
+      "category_code": "C-049",
+      "story_code": "CS-304",
+      "story_number": 3,
+      "topic": "Waiting Patiently for the Sweet Dates",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Gratitude, Patience & Contentment",
+      "category_code": "C-049",
+      "story_code": "CS-305",
+      "story_number": 4,
+      "topic": "Happy with What We Have",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Gratitude, Patience & Contentment",
+      "category_code": "C-049",
+      "story_code": "CS-306",
+      "story_number": 5,
+      "topic": "Saying Alhamdulillah for Small Joys",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "thankfulness kids tale",
+      "شکرگزاری اور قناعت",
+      "gratitude list kids tale",
+      "شکرگزاری کا سبق",
+      "date palm orchard kids tale",
+      "صبر کا میٹھا پھل",
+      "contentment green bicycle kids tale",
+      "قناعت اور شکر",
+      "daily gratitude jar kids tale",
+      "روزمرہ کی شکرگزاری"
+    ],
+    "long_tail_keywords": [
+      "grateful little pigeon rooftop story",
+      "چھت پر شکر گزار کبوتر کہانی",
+      "chhat par shukar guzar nanha kabootar kahani",
+      "counting blessings rainy day story",
+      "بارش کے دن نعمتیں گننا کہانی",
+      "barish ke din nematein ginna kahani",
+      "waiting patiently sweet dates story",
+      "میٹھی کھجوروں کا انتظار کہانی",
+      "meethi khajooron ka sabar se intezar kahani",
+      "happy with what we have story",
+      "جو ہمارے پاس ہے اس پر خوش رہنا کہانی",
+      "jo hamare paas hai us par khush rehna kahani",
+      "saying alhamdulillah small joys story",
+      "چھوٹی خوشیوں پر الحمدللہ کہنا کہانی",
+      "choti khushiyon par alhamdulillah kehna kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-302": {
+      "EN": 189,
+      "URDU": 197,
+      "ROMAN": 193,
+      "status": "Valid"
+    },
+    "CS-303": {
+      "EN": 188,
+      "URDU": 190,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-304": {
+      "EN": 188,
+      "URDU": 189,
+      "ROMAN": 187,
+      "status": "Valid"
+    },
+    "CS-305": {
+      "EN": 187,
+      "URDU": 188,
+      "ROMAN": 185,
+      "status": "Valid"
+    },
+    "CS-306": {
+      "EN": 190,
+      "URDU": 191,
+      "ROMAN": 189,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-302": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-303": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-304": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-305": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-306": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "306 / 401",
+    "last_completed_story_code": "CS-306",
+    "next_pending_batch": "batch-63",
+    "remaining_stories": 95
+  }
+}

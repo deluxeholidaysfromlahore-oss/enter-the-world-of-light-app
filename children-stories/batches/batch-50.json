@@ -1,0 +1,253 @@
+{
+  "batch_id": "batch-50",
+  "category_code": "C-041",
+  "story_codes": [
+    "CS-242",
+    "CS-243",
+    "CS-244",
+    "CS-245",
+    "CS-246"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-242",
+      "category_code": "C-041",
+      "story_number_in_category": 2,
+      "topic": "The Girl Who Painted with Leaves and Mud",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-242-EN",
+          "dir": "ltr",
+          "title": "Amina's Marigold and Clay Palette",
+          "story": "On Thursday afternoon, nine-year-old Amina sat eagerly at her wooden desk ready to paint a sunny village garden for Maple School's Friday Art Contest! Opening her old tin paintbox excitedly, Amina frowned seeing every watercolor cake dry and cracked down to empty metal! Because the town stationery shop had closed early for repairs, Amina felt tears pricking her eyes, thinking she had zero colors left to enter the show. Walking outside into Grandpa's bright backyard for fresh air, observant Amina spotted golden marigold petals beneath the bush, dark green spinach leaves near the tap, soft wet riverbank clay, and bright red crushed brick dust beside the garden path! Immediately, her eyes sparkled with a creative idea! Grinding soft marigold petals with water drops inside small clay saucer bowls for sunny yellow, squeezing spinach leaves for fresh green, and mixing smooth wet clay and brick dust for warm browns and reds, Amina painted a cheerful scene with soft cotton-wrapped twigs! On Friday morning, Principal Kareem, Miss Nadia, and every smiling classmate gasped happily admiring Amina's vibrant, earth-friendly garden painting, cheering loudly that true creativity always finds bright, beautiful colors hiding everywhere around nature.",
+          "moral": "Creativity finds wonderful ways to shine using simple natural treasures around us.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-242-UR",
+          "dir": "rtl",
+          "title": "پتوں اور مٹی سے تصویر بنانے والی لڑکی",
+          "story": "جمعرات کی دوپہر نو سالہ آمنہ میپل اسکول کے جمعہ والے آرٹ مقابلے کے لیے گاؤں کے باغ کی تصویر بنانے اپنی لکڑی کی میز پر بیٹھی! ٹین والا پرانا رنگوں کا ڈبہ کھولتے ہی آمنہ اداس ہو گئی کیونکہ سارے پانی والے رنگ سوکھ کر ختم ہو چکے تھے! قصبے کی کتابوں والی دکان بھی مرمت کی وجہ سے جلدی بند ہو گئی تھی، اس لیے آمنہ سوچ کر پریشان ہوئی کہ اب وہ مقابلے میں کیسے حصہ لے گی۔ تازہ ہوا کے لیے دادا جان کے روشن صحن میں باہر آتے ہی آمنہ نے جھاڑی کے نیچے گیندے کی پیلی پتیاں، نل کے پاس پالک کے گہرے ہرے پتے، نرم گیلی چکنی مٹی اور راستے کے کنارے پسی ہوئی لال اینٹ کا چورا دیکھا! فوراً اس کی آنکھوں میں ایک انوکھا خیال چمک اٹھا! مٹی کی چھوٹی پیالیوں میں پانی کے قطروں کے ساتھ گیندے کی پتیاں رگڑ کر پیلا رنگ، پالک نچوڑ کر ہرا رنگ، اور گیلی مٹی و اینٹ کے چورے سے بھورا اور لال رنگ بنا کر آمنہ نے روئی لگی ٹہنیوں سے خوبصورت تصویر بنائی! جمعہ کی صبح کریم سر، استانی نادیہ اور سب بچوں نے اس قدرتی تصویر کی خوب تعریف کی کہ تخلیقی سوچ قدرت سے رنگ ڈھونڈ لیتی ہے۔",
+          "moral": "تخلیقی سوچ رکھنے والے لوگ اپنے اردگرد موجود قدرتی چیزوں سے بھی خوبصورت رنگ بنا لیتے ہیں۔",
+          "word_count": 208
+        },
+        "rmu": {
+          "lang_code": "CS-242-RMU",
+          "dir": "ltr",
+          "title": "Patton Aur Mitti Se Tasweer Banane Wali Larki",
+          "story": "Jumerat ki dopehar nau saala Amina Maple School ke Jummah wale art muqable ke liye gaon ke bagh ki tasweer banane apni lakri ki mez par baithi! Tin wala purana rangon ka dabba kholte hi Amina udaas ho gayi kyunki saare paani wale rang sookh kar khatam ho chuke the! Qasbe ki kitabon wali dukaan bhi marammat ki wajah se jaldi band ho gayi thi, isliye Amina soch kar pareshan hui ke ab woh muqable mein kaise hissa le gi. Taza hawa ke liye Dada Jaan ke roshan sehan mein bahar aate hi Amina ne jhadi ke neeche gainde ki peeli pattiyan, nal ke paas palak ke gehre hare patte, narm geeli chikni mitti aur raste ke kinare pisi hui laal eent ka choora dekha! Fauran uski aankhon mein ek anokha khayal chamak utha! Mitti ki choti pyaliyon mein paani ke qatron ke sath gainde ki pattiyan ragad kar peela rang, palak nichod kar hara rang, aur geeli mitti aur eent ke choore se bhoora aur laal rang bana kar Amina ne rui lagi tehniyon se khoobsurat tasweer banayi! Jummah ki subah Kareem Sir, Ustani Nadia aur sab bachon ne is qudrati tasweer ki khoob tareef ki ke takhleeqi soch qudrat se rang dhoond leti hai.",
+          "moral": "Takhleeqi soch rakhne wale log apne ird-gird maujood qudrati cheezon se bhi khoobsurat rang bana lete hain.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "girl painted with leaves and mud story",
+          "natural colors art kids tale",
+          "creative app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پتوں اور مٹی سے مصوری کہانی",
+          "قدرتی رنگ اور تخلیقی سوچ",
+          "patton aur mitti se tasweer banane wali larki kahani",
+          "bachon ki art stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-243",
+      "category_code": "C-041",
+      "story_number_in_category": 3,
+      "topic": "The Shy Flute Player's First Tune",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-243-EN",
+          "dir": "ltr",
+          "title": "Salman's Tune for One Sparrow",
+          "story": "Eight-year-old Salman loved blowing gentle melodies on his smooth bamboo flute every morning while sparrows hopped happily around his grandfather's garden fence. Playing beneath shady neem leaves felt peaceful and easy because only quiet birds listened! On Saturday evening, Grandpa Kareem asked warmly, \"Salman, will you play your joyful spring tune tomorrow when Uncle Tariq and your cousins arrive for our garden lunch?\" Hearing that, shy Salman felt butterflies flutter inside his stomach! Holding his bamboo flute tightly, Salman worried nervously, \"What if everyone stares straight at me and I squeak a crooked note by mistake?\" Noticing his grandson's trembling fingers on Sunday morning, kind Grandpa smiled gently and sat beside him on the porch step. \"Don't play to impress a crowd, Salman,\" Grandpa whispered warmly. \"Just close your eyes for one calm breath, picture one cheerful garden sparrow on the fence, and share your melody like a warm gift!\" Taking a slow calm breath before lunch began, Salman closed his eyes softly, pictured his favorite little sparrow, and played a sweet, steady breeze-like tune! When he opened his eyes smiling, every clapping cousin cheered brightly for brave Salman, who beamed proudly.",
+          "moral": "Sharing your talent warmly like a gift helps overcome shyness and fear.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-243-UR",
+          "dir": "rtl",
+          "title": "شرمیلے بانسری نواز کی پہلی دھن",
+          "story": "آٹھ سالہ سلمان کو ہر صبح بانس کی بانسری پر پیاری دھنیں بجانا بہت پسند تھا، جب چڑیاں اس کے دادا جان کے باغ کے جنگلے کے گرد خوشی سے پھدکتی تھیں۔ نیم کے سایہ دار درخت کے نیچے بجانا آسان لگتا کیونکہ صرف خاموش پرندے ہی سنتے تھے! ہفتے کی شام دادا کریم نے پیار سے پوچھا، \"سلمان، کیا کل جب طارق چچا اور تمہارے کزن دوپہر کے کھانے پر آئیں گے تو تم اپنی خوشگوار دھن بجاؤ گے؟\" یہ سن کر شرمیلا سلمان گھبرا گیا! بانسری مضبوطی سے تھامے سلمان فکر کرنے لگا، \"اگر سب لوگ مجھے گھورنے لگے اور مجھ سے کوئی غلط سر نکل گیا تو کیا ہوگا؟\" اتوار کی صبح سلمان کی کانپتی انگلیاں دیکھ کر مہربان دادا جان مسکرا کر برآمدے کی سیڑھی پر اس کے پاس بیٹھے اور بولے، \"سلمان، لوگوں کو متاثر کرنے کے لیے نہیں بلکہ ایک لمحے کو آنکھیں بند کر کے جنگلے پر بیٹھی چڑیا کا تصور کرو اور پیار سے اپنا تحفہ پیش کرو!\" دوپہر کو گہرا سانس لے کر سلمان نے آنکھیں بند کیں اور میٹھی، پُرسکون دھن بجائی! آنکھیں کھولنے پر سب تالیاں بجا رہے تھے اور سلمان فخر سے مسکرا دیا۔",
+          "moral": "اپنے ہنر کو دکھاوے کے بجائے محبت کا تحفہ سمجھ کر پیش کرنے سے جھجک اور خوف ختم ہو جاتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-243-RMU",
+          "dir": "ltr",
+          "title": "Sharmeele Bansuri Nawaz Ki Pehli Dhun",
+          "story": "Aath saala Salman ko har subah baans ki bansuri par pyari dhunein bajana bohot pasand tha, jab chidiyan uske Dada Jaan ke bagh ke jangle ke gird khushi se phudakti thin. Neem ke sayadar darakht ke neeche bajana aasan lagta kyunki sirf khamosh parinde hi sunte the! Hafte ki shaam Dada Kareem ne pyar se poocha, \"Salman, kya kal jab Tariq Chacha aur tumhare cousin dopehar ke khane par aayein ge toh tum apni khushgawar dhun bajao ge?\" Yeh sun kar sharmeela Salman ghabra gaya! Bansuri mazbooti se thame Salman fikr karne laga, \"Agar sab log mujhe ghoorne lage aur mujh se koi ghalat sur nikal gaya toh kya hoga?\" Itwar ki subah Salman ki kaampti ungliyan dekh kar meherban Dada Jaan muskura kar baramde ki seedhi par uske paas baithe aur bole, \"Salman, logon ko mutasir karne ke liye nahi balke ek lamhe ko aankhein band kar ke jangle par baithi chidiya ka tasawwur karo aur pyar se apna tohfa pesh karo!\" Dopehar ko gehra saans le kar Salman ne aankhein band kein aur meethi, pur-sukoon dhun bajayi! Aankhein kholne par sab taliyan baja rahe the aur Salman fakhar se muskura diya.",
+          "moral": "Apne hunar ko dikhawe ke bajaye mohabbat ka tohfa samajh kar pesh karne se jhijhak aur khauf khatam ho jata hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "shy flute player first tune story",
+          "stage courage kids tale",
+          "music art app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "شرمیلے بانسری نواز کی دھن کہانی",
+          "جھجک دور کرنے کا طریقہ",
+          "sharmeele bansuri nawaz ki pehli dhun kahani",
+          "bachon ki art stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-244",
+      "category_code": "C-041",
+      "story_number_in_category": 4,
+      "topic": "The Neighborhood Wall Mural Project",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-244-EN",
+          "dir": "ltr",
+          "title": "The Winding River Wall",
+          "story": "Along the quiet path outside Rose Lane Park stood a tall, dull gray brick wall covered with faded chalk lines and dust stains. Ten-year-old Bilal and his creative sister Sana wanted to brighten that gloomy wall with a cheerful painted mural for everyone walking past! Getting warm permission and buckets of smooth white primer paint from neighborhood elder Uncle Bashir, Bilal invited six street friends on Saturday morning with wide paintbrushes ready! Immediately, trouble began: little Yasir wanted huge flying airplanes everywhere, Hira wanted tall sunny sunflowers, Tariq wanted swimming blue fish, and Zain insisted on cricket bats across the whole wall! Everyone argued noisily over the limited space! Thinking calmly while stirring sky-blue paint, smart Sana smiled brightly and sketched one sweeping winding river right across the middle of the long white wall! \"Look, friends!\" Sana beamed cheerfully. \"Airplanes glide cleanly across the upper blue sky, golden sunflowers bloom beside the riverbank, bright fish swim inside the river, and kids play cricket on the green meadow!\" Cheering happily together, every child painted their favorite piece harmoniously, transforming the dull old wall into Rose Lane's proudest colorful neighborhood masterpiece.",
+          "moral": "Smart shared planning turns arguing ideas into one beautiful teamwork creation.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-244-UR",
+          "dir": "rtl",
+          "title": "محلے کی دیوار پر مشترکہ رنگین تصویر",
+          "story": "روز لین باغ کے باہر خاموش راستے کے ساتھ ایک اونچی، بے رنگ سرمئی اینٹوں والی دیوار تھی جس پر پرانی چاک کی لکیریں اور دھول جمی رہتی۔ دس سالہ بلال اور اس کی تخلیقی بہن ثنا سب کے لیے اس اداس دیوار پر ایک خوشگوار رنگین منظر پینٹ کرنا چاہتے تھے! محلے کے بزرگ بشیر چچا سے اجازت اور سفید پینٹ کی بالٹیاں لے کر بلال نے ہفتے کی صبح گلی کے چھ دوستوں کو چوڑے برشوں کے ساتھ بلایا! فوراً ہی مشکل کھڑی ہو گئی: ننھا یاسر ہر جگہ بڑے ہوائی جہاز بنانا چاہتا، حرا سورج مکھی کے پھول، طارق نیلی مچھلیاں اور زین پوری دیوار پر کرکٹ کے بلے بنانا چاہتا تھا! سب محدود جگہ پر بحث کرنے لگے! آسمانی نیلا رنگ ہلاتے ہوئے ہوشیار ثنا مسکرائی اور سفید دیوار کے بیچوں بیچ ایک لمبا بل کھاتا دریا بنا دیا! ثنا خوشی سے بولی، \"دوستو دیکھو! اوپر نیلے آسمان میں ہوائی جہاز اڑیں گے، کنارے پر سورج مکھی کھلیں گے، دریا میں مچھلیاں تیریں گی اور ہرے میدان میں بچے کرکٹ کھیلیں گے!\" سب نے مل کر خوشی سے خوبصورت رنگ بھرے اور اداس دیوار محلے کی شان بن گئی۔",
+          "moral": "اچھی مشترکہ منصوبہ بندی الگ الگ خیالوں کو ملا کر ایک شاندار تخلیق بنا دیتی ہے۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-244-RMU",
+          "dir": "ltr",
+          "title": "Mohalle Ki Deewar Par Mushtarka Rangeen Tasweer",
+          "story": "Rose Lane Bagh ke bahar khamosh raste ke sath ek oonchi, be-rang surmai eenton wali deewar thi jis par purani chalk ki lakeerein aur dhool jami rehti. Das saala Bilal aur uski takhleeqi behan Sana sab ke liye is udaas deewar par ek khushgawar rangeen manzar paint karna chahte the! Mohalle ke buzurg Bashir Chacha se ijazat aur safed paint ki baltiyan le kar Bilal ne hafte ki subah gali ke chhe doston ko chaude brushon ke sath bulaya! Fauran hi mushkil khadi ho gayi: nanha Yasir har jagah bade hawai jahaaz banana chahta, Hira sooraj-mukhi ke phool, Tariq neeli machliyan aur Zain poori deewar par cricket ke ballay banana chahta tha! Sab mehdood jagah par behas karne lage! Aasmani neela rang hilate hue hoshyar Sana muskurayi aur safed deewar ke beechon beech ek lamba bal khata darya bana diya! Sana khushi se boli, \"Dosto dekho! Upar neele aasman mein hawai jahaaz udein ge, kinare par sooraj-mukhi khilein ge, darya mein machliyan tairein gi aur hare maidan mein bache cricket khelein ge!\" Sab ne mil kar khushi se khoobsurat rang bhare aur udaas deewar mohalle ki shaan ban gayi.",
+          "moral": "Achi mushtarka mansooba-bandi alag alag khayalon ko mila kar ek shandar takhleeq bana deti hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "neighborhood wall mural project story",
+          "kids art teamwork tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "محلے کی دیوار پر تصویر کہانی",
+          "مل جل کر آرٹ بنانا",
+          "mohalle ki deewar par rangeen tasweer kahani",
+          "bachon ki art stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-245",
+      "category_code": "C-041",
+      "story_number_in_category": 5,
+      "topic": "Turning Kitchen Pots into Happy Beats",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-245-EN",
+          "dir": "ltr",
+          "title": "Hamza and Hira's Rainy Kitchen Band",
+          "story": "One rainy Sunday afternoon, nine-year-old Hamza and seven-year-old Hira sat bored beside the living room window because town electricity had blinked off and they had accidentally left their board games at Grandma's house! Listening quietly to fat silver raindrops drumming steady patterns against the tin porch awning, energetic Hamza jumped up smiling brightly! \"Wait, Hira! Rain sounds just like music, let us make our own safe Rhythm Band right now!\" Asking Mother politely first for unused kitchen things that could not break, both kids brought out two overturned steel mixing bowls, one round plastic rice jar filled with dry lentils as a shaker, and two smooth wooden spoons! At first, Hira banged loudly at random while Hamza rattled the jar wildly, sounding like messy noise! Laughing softly, Mother showed them how counting \"One, two, three, four!\" steadily turns noisy banging into a joyful marching beat! Soon, Hamza tapped steady low thumps on the big bowl, Hira shook crisp lentil rhythms in time, and both siblings sang cheerful rain rhymes loudly until warm house lights flickered back on, proving music and joy live everywhere around a happy home.",
+          "moral": "Rhythm, cooperation, and imagination turn ordinary household moments into joyful music.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-245-UR",
+          "dir": "rtl",
+          "title": "باورچی خانے کے برتنوں سے خوشگوار دھنیں",
+          "story": "اتوار کی بارش والی دوپہر نو سالہ حمزہ اور سات سالہ حرا کھڑکی کے پاس بور بیٹھے تھے کیونکہ بجلی بند تھی اور ان کے بورڈ گیمز دادی جان کے گھر رہ گئے تھے! برآمدے کی ٹین والی چھت پر گرتے بارش کے قطروں کی ٹپ ٹپ تال سن کر حمزہ خوشی سے اچھل پڑا! وہ بولا، \"رکو حرا! بارش بالکل دھن جیسی لگتی ہے، چلو ابھی اپنا محفوظ میوزک بینڈ بناتے ہیں!\" پہلے امی سے اجازت لے کر دونوں بچوں نے کچن سے وہ مضبوط چیزیں لیں جو ٹوٹ نہیں سکتی تھیں: دو الٹے اسٹیل کے پیالے، سوکھی دال بھرا پلاسٹک کا گول ڈبہ اور لکڑی کے دو چمچ! شروع میں حرا نے بے ترتیبی سے پیالے بجائے اور حمزہ نے زور سے ڈبہ ہلایا تو بس شور محسوس ہوا! امی نے ہنس کر سکھایا کہ \"ایک، دو، تین، چار!\" گن کر بجانے سے شور میٹھی تال بن جاتا ہے! جلد ہی حمزہ نے بڑے پیالے پر برابر تھاپ دی اور حرا نے تال کے ساتھ دال والا ڈبہ ہلایا، اور دونوں بجلی آنے تک خوشی سے نظمیں گاتے رہے، جس سے گھر خوشیوں سے بھر گیا۔",
+          "moral": "تال، باہمی تعاون اور اچھی تخیل عام گھریلو لمحوں کو بھی خوشگوار سر اور خوشی میں بدل دیتے ہیں۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-245-RMU",
+          "dir": "ltr",
+          "title": "Bawarchi Khane Ke Bartanon Se Khushgawar Dhunein",
+          "story": "Itwar ki barish wali dopehar nau saala Hamza aur saat saala Hira khidki ke paas bore baithe the kyunki bijli band thi aur unke board games Dadi Jaan ke ghar reh gaye the! Baramde ki tin wali chhat par girte barish ke qatron ki tip-tip taal sun kar Hamza khushi se uchhal pada! Woh bola, \"Ruko Hira! Barish bilkul dhun jaisi lagti hai, chalo abhi apna mehfooz music band banate hain!\" Pehle Ammi se ijazat le kar dono bachon ne kitchen se woh mazboot cheezein lein jo toot nahi sakti thin: do ulte steel ke pyale, sookhi daal bhara plastic ka gol dabba aur lakri ke do chamach! Shuru mein Hira ne be-tarteebi se pyale bajaye aur Hamza ne zor se dabba hilaya toh bas shor mehsoos hua! Ammi ne hans kar sikhaya ke \"Ek, do, teen, chaar!\" gin kar bajane se shor meethi taal ban jata hai! Jald hi Hamza ne bade pyale par barabar thaap di aur Hira ne taal ke sath daal wala dabba hilaya, aur dono bijli aane tak khushi se nazmein gaate rahe, jisse ghar khushiyon se bhar gaya.",
+          "moral": "Taal, bahami taawun aur acha takhayyul aam gharelu lamhon ko bhi khushgawar sur aur khushi mein badal dete hain.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "turning kitchen pots happy beats story",
+          "rhythm music kids tale",
+          "creative app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "برتنوں سے خوشگوار دھنیں کہانی",
+          "تال اور تخلیقی کھیل",
+          "bawarchi khane ke bartanon se dhunein kahani",
+          "bachon ki art stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-246",
+      "category_code": "C-041",
+      "story_number_in_category": 6,
+      "topic": "The Paper Origami Garden",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-246-EN",
+          "dir": "ltr",
+          "title": "Sana's Never-Wilting Paper Bouquet",
+          "story": "Ten-year-old Sana wanted to cheer up her kind Aunt Fatima, who sat resting inside with a sprained ankle on sunny Wednesday afternoon. At first, Sana picked four pink garden roses outside, yet remembered sadly how real cut flowers wilt inside warm bedrooms after two days! Opening her school library's paper-folding craft book instead, eager Sana gathered colorful leftover gift paper squares and green construction strips to fold a Paper Origami Garden that never wilts! Folding her first yellow square quickly without creasing neatly, Sana frowned seeing a lopsided crumpled shape! Instead of tossing wrinkled paper into the trash, patient Sana smoothed each corner carefully with her wooden ruler and followed Step Three again slowly. Fold by clean fold, crisp yellow tulips, purple lotus petals, and fluttering blue butterflies opened gracefully right inside her hands! Taping thin bamboo skewers neatly to each paper stem, Sana planted her colorful origami garden inside an empty glass jam jar filled with smooth white pebbles! Walking cheerfully into Aunt Fatima's bedroom that evening, Sana grinned proudly watching her aunt's eyes light up at the permanent blooming paper bouquet resting happily beside her sunlit bedside lamp.",
+          "moral": "Patience and careful folding turn simple scraps of paper into lasting, thoughtful gifts.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-246-UR",
+          "dir": "rtl",
+          "title": "کاغذ کو تہہ کر کے بنایا گیا باغ",
+          "story": "دس سالہ ثنا بدھ کی دوپہر گھر میں ٹخنے کی موچ کی وجہ سے آرام کرنے والی اپنی مہربان فاطمہ خالہ کو خوش کرنا چاہتی تھی۔ پہلے ثنا نے باہر باغ سے گلاب توڑنے کا سوچا، مگر یاد آیا کہ اصلی توڑے ہوئے پھول کمرے میں دو دن بعد مرجھا جاتے ہیں! اسکول لائبریری کی کاغذ موڑنے والی کتاب کھول کر شوقین ثنا نے بچے ہوئے رنگین کاغذ کے چوکور ٹکڑے اور ہری پٹیاں جمع کیں تاکہ ایسا کاغذی باغ بنائے جو کبھی نہ مرجھائے! جلدی میں پہلا پیلا کاغذ موڑنے پر شکل ٹیڑھی بن گئی تو ثنا اداس ہو گئی! مڑا ہوا کاغذ پھینکنے کے بجائے صابر ثنا نے لکڑی کے پیمانے سے ہر کونا برابر سیدھا کیا اور کتاب کا تیسرا مرحلہ آہستہ سے دہرایا۔ تہہ در تہہ خوبصورت پیلے پھول، جامنی پتیاں اور نیلی تتلیاں بن گئیں! بانس کی پتلی تیلیوں سے ڈنڈیاں لگا کر ثنا نے سفید کنکروں سے بھرے شیشے کے خالی مرتبان میں وہ رنگین کاغذی باغ سجایا۔ شام کو کمرے میں آتے ہی فاطمہ خالہ کی آنکھیں چمک اٹھیں، اور انہوں نے وہ ہمیشہ کھلا رہنے والا گلدستہ اپنے بستر کے پاس والی میز پر سجا لیا۔",
+          "moral": "صبر اور توجہ سے کاغذ کے سادہ ٹکڑوں کو بھی یادگار اور دیرپا تحفے میں بدلا جا سکتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-246-RMU",
+          "dir": "ltr",
+          "title": "Kaghaz Ko Teh Kar Ke Banaya Gaya Bagh",
+          "story": "Das saala Sana Budh ki dopehar ghar mein takhne ki moch ki wajah se aaram karne wali apni meherban Fatima Khala ko khush karna chahti thi. Pehle Sana ne bahar bagh se gulab todne ka socha, magar yaad aaya ke asli tode hue phool kamre mein do din baad murjha jaate hain! School library ki kaghaz modne wali kitab khol kar shauqeen Sana ne bache hue rangeen kaghaz ke chaukor tukde aur hari pattiyan jama kein taake aisa kaghazi bagh banaye jo kabhi na murjhaye! Jaldi mein pehla peela kaghaz modne par shakal terhi ban gayi toh Sana udaas ho gayi! Muda hua kaghaz phenkne ke bajaye sabir Sana ne lakri ke paimane se har kona barabar seedha kiya aur kitab ka teesra marhala aahista se dohraya. Teh dar teh khoobsurat peele phool, jamni pattiyan aur neeli titliyan ban gayin! Baans ki patli teeliyon se dandiyan laga kar Sana ne safed kankaron se bhare sheeshe ke khali martaban mein woh rangeen kaghazi bagh sajaya. Shaam ko kamre mein aate hi Fatima Khala ki aankhein chamak uthin, aur unhon ne woh hamesha khila rehne wala guldasta apne bistar ke paas wali mez par saja liya.",
+          "moral": "Sabar aur tawajjo se kaghaz ke sada tukdon ko bhi yaadgar aur derpa tohfe mein badla ja sakta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "paper origami garden story",
+          "paper craft gift kids tale",
+          "art creativity app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "کاغذی باغ کی کہانی",
+          "صبر اور دستکاری کا تحفہ",
+          "kaghaz ko teh kar ke banaya gaya bagh kahani",
+          "bachon ki art stories"
+        ]
+      }
+    }
+  ]
+}

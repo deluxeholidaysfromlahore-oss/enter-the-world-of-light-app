@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-71",
+  "category_code": [
+    "C-055",
+    "C-056"
+  ],
+  "story_codes": [
+    "CS-347",
+    "CS-348",
+    "CS-349",
+    "CS-350",
+    "CS-351"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-347",
+      "category_code": "C-055",
+      "story_number_in_category": 5,
+      "topic": "Spreading Peace with Assalam-o-Alaikum",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-347-EN",
+          "dir": "ltr",
+          "title": "Rehan's Peaceful Greeting Chain",
+          "story": "Early on bright Friday morning, nine-year-old Rehan walked briskly down Cedar Street carrying his crisp school satchel while noticing how hurried and grumpy several busy neighbors looked before morning breakfast! Postman Uncle Raza frowned tiredly over thick bundled paper letters, fruit seller Uncle Iqbal sighed softly adjusting dusty wooden mango crates, and shy new neighbor boy Arham stared quietly at his clean white sneakers near the iron corner gate! Remembering Grandma's golden advice that speaking \"Assalam-o-Alaikum!\" first shares warm safety and peaceful friendship everywhere, cheerful Rehan decided to test a gentle greeting challenge! Stepping beside the blue street letterbox with a bright welcoming smile, polite Rehan called out warmly, \"Assalam-o-Alaikum, Uncle Raza! Wishing you a peaceful sunny Friday!\" Surprised warmly, tired Uncle Raza beamed brightly answering \"Walaikum Assalam, little neighbor!\" before whistling cheerfully down the sunlit lane! Passing the green fruit stall next, smiling Rehan greeted Uncle Iqbal first too, earning a warm kind blessing and one sweet golden apricot! Stopping gently beside shy Arham near the school gate afterward, friendly Rehan waved calmly greeting him warmly—watching worried shoulders drop immediately as Arham smiled brightly, answered politely, and walked happily side by side into class, proving one sincere peaceful greeting softens whole busy mornings!",
+          "moral": "Saying Assalam-o-Alaikum warmly first spreads peace, eases loneliness, and brightens everyone's day.",
+          "word_count": 204
+        },
+        "ur": {
+          "lang_code": "CS-347-UR",
+          "dir": "rtl",
+          "title": "السلام علیکم سے سلامتی پھیلانا",
+          "story": "جمعہ کی روشن صبح سویرے نو سالہ ریحان اپنا صاف اسکول کا بستہ اٹھائے سیڈر اسٹریٹ سے گزرتے ہوئے دیکھ رہا تھا کہ صبح کے ناشتے سے پہلے کئی مصروف پڑوسی کس قدر تھکے اور چڑچڑے لگ رہے تھے! ڈاکیے رضا چچا بھاری خطوں کے پلندے پر فکر مند تھے، پھل فروش اقبال چچا آم کی لکڑی والی پیٹیاں درست کرتے ہوئے آہ بھر رہے تھے، اور نیا پڑوسی لڑکا ارحم لوہے کے کونے والے دروازے پر خاموشی سے اپنے سفید جوتے دیکھ رہا تھا! دادی جان کی سنہری نصیحت یاد کرتے ہوئے کہ پہلے \"السلام علیکم!\" کہنا ہر جگہ محبت اور سلامتی بانٹتا ہے، خوش مزاج ریحان نے ایک پیاری آزمائش کا سوچا! نیلے لیٹر باکس کے پاس مسکراتے ہوئے باادب ریحان نے خوشدلی سے کہا، \"السلام علیکم رضا چچا! آپ کا روشن جمعہ پرامن گزرے!\" حیران اور خوش ہو کر رضا چچا نے مسکرا کر \"وعلیکم السلام ننھے پڑوسی!\" کہا اور خوشی سے گنگناتے آگے چل پڑے! پھر ہری دکان پر اقبال چچا کو پہلے سلام کرنے پر ریحان کو پیاری دعا اور میٹھی سنہری خوبانی ملی! آخر میں شرمیلے ارحم کو مسکرا کر سلام کرنے پر اس کی جھجک فوراً دور ہو گئی اور دونوں دوست خوشی سے ساتھ جماعت میں گئے!",
+          "moral": "خوشدلی سے پہلے السلام علیکم کہنا ہر طرف سلامتی پھیلاتا ہے، اداسی کم کرتا ہے اور سب کا دن روشن کرتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-347-RMU",
+          "dir": "ltr",
+          "title": "Assalam-o-Alaikum Se Salamti Phailana",
+          "story": "Jummah ki roshan subah sawere nau saala Rehan apna saaf school ka basta uthaye Cedar Street se guzarte hue dekh raha tha ke subah ke nashte se pehle kayi masroof padosi kis qadar thake aur chidchide lag rahe the! Dakiye Raza Chacha bhaari khaton ke palande par fikar-mand the, phal farosh Iqbal Chacha aam ki lakri wali petiyan durust karte hue aah bhar rahe the, aur naya padosi larka Arham lohe ke kone wale darwaze par khamoshi se apne safed joote dekh raha tha! Dadi Jaan ki sunehri naseehat yaad karte hue ke pehle \"Assalam-o-Alaikum!\" kehna har jagah mohabbat aur salamti baant'ta hai, khush-mizaj Rehan ne ek pyari aazmaish ka socha! Neele letterbox ke paas muskurate hue ba-adab Rehan ne khush-dili se kaha, \"Assalam-o-Alaikum Raza Chacha! Aap ka roshan Jummah pur-aman guzre!\" Hairan aur khush ho kar Raza Chacha ne muskura kar \"Walaikum Assalam nanhe padosi!\" kaha aur khushi se gungunate aage chal pade! Phir hari dukaan par Iqbal Chacha ko pehle salam karne par Rehan ko pyari dua aur meethi sunehri khubani mili! Aakhir mein sharmeele Arham ko muskura kar salam karne par uski jhijhak fauran door ho gayi aur dono dost khushi se sath jamaat mein gaye!",
+          "moral": "Khush-dili se pehle Assalam-o-Alaikum kehna har taraf salamti phailata hai, udasi kam karta hai aur sab ka din roshan karta hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "spreading peace assalam o alaikum story",
+          "greeting neighbors first kids tale",
+          "jummah manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "السلام علیکم سے سلامتی کہانی",
+          "سلام میں پہل کرنا",
+          "assalam o alaikum se salamti phailana kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-348",
+      "category_code": "C-055",
+      "story_number_in_category": 6,
+      "topic": "Listening Quietly During the Friday Gathering",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-348-EN",
+          "dir": "ltr",
+          "title": "Farhan's Calm Spot on the Green Carpet",
+          "story": "Every Friday afternoon inside the cool tiled neighborhood mosque, eight-year-old Farhan loved sitting beside Father atop the soft emerald-green woven carpet beneath spinning ceiling fans! Usually, noisy fidgeting kept Farhan restless—tapping his plastic wristwatch strap loudly, whispering funny school playground riddles toward younger cousin Waqas, or rustling crumpled paper candy wrappers inside his pocket while kind Imam Uncle spoke calmly from the carved wooden pulpit! Noticing how softly older brothers sat listening respectfully with still hands and calm eyes, gentle Father leaned down before the Friday talk began, whispering politely why calm silence helps every neighbor hear wise lessons about kindness, truthfulness, and clean living clearly without noisy distraction! Taking one calm breath right away, attentive Farhan folded both restless hands neatly atop his knees, tucked his shiny wristwatch silently beneath his cotton sleeve, and tilted his head attentively toward the front! Listening closely for ten peaceful minutes, thrilled Farhan actually understood every warm story Imam Uncle shared about helping tired parents and smiling kindly at lonely neighbors! Walking out beside proud Father afterward with calm ears and peaceful manners, Farhan realized quiet respectful listening turns Friday gatherings into bright treasures of wisdom!",
+          "moral": "Sitting calmly and listening quietly during Friday gatherings respects everyone around us and helps us learn wisdom.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-348-UR",
+          "dir": "rtl",
+          "title": "جمعہ کے اجتماع میں خاموشی سے سننا",
+          "story": "ہر جمعہ کی دوپہر محلے کی ٹھنڈی ٹائلوں والی مسجد میں آٹھ سالہ فرحان کو گھومتے چھت کے پنکھوں کے نیچے نرم ہرے قالین پر ابو کے ساتھ بیٹھنا بہت اچھا لگتا تھا! عام طور پر بے چینی کی وجہ سے فرحان اپنی پلاسٹک کی گھڑی کی پٹی بجاتا، چھوٹے کزن وقاص کے کان میں اسکول کے مزے دار لطیفے سرگوشی کرتا یا جیب میں مڑی تڑی ٹافی کی پنی کھڑکھڑاتا رہتا تھا جبکہ مہربان امام صاحب نقش دار لکڑی کے منبر سے پیاری باتیں بیان فرماتے تھے! بڑے بھائیوں کو سکون، خاموش ہاتھوں اور ادب سے سنتے دیکھ کر مہربان ابو نے جمعہ کے بیان سے پہلے جھک کر نرمی سے سمجھایا کہ پرسکون خاموشی سے محلے کے سب لوگ نرمی، سچائی اور صفائی کی اچھی نصیحتیں بغیر شور اور خلل کے صاف سن پاتے ہیں! فوراً ایک گہرا سانس لے کر ہوشیار فرحان نے دونوں ہاتھ گھٹنوں پر رکھے، چمکتی گھڑی آستین میں چھپائی اور توجہ سے سامنے دیکھا! دس پرسکون منٹ غور سے سننے پر فرحان کو والدین کی مدد اور تنہا پڑوسیوں سے حسن سلوک کی ہر پیاری بات سمجھ آ گئی اور باہر نکل کر اسے بے حد خوشی ہوئی!",
+          "moral": "جمعہ کے اجتماع میں سکون سے بیٹھ کر خاموشی سے سننا سب کا احترام ہے اور ہمیں حکمت کی باتیں سکھاتا ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-348-RMU",
+          "dir": "ltr",
+          "title": "Jummah Ke Ijtima Mein Khamoshi Se Sunna",
+          "story": "Har Jummah ki dopehar mohalle ki thandi tailon wali masjid mein aath saala Farhan ko ghoomte chhat ke pankhon ke neeche narm hare qaleen par Abbu ke sath baithna bohat acha lagta tha! Aam taur par be-chaini ki wajah se Farhan apni plastic ki ghari ki patti bajata, chote cousin Waqas ke kaan mein school ke mazedaar lateefe sargoshi karta ya jaib mein mudi-tudi toffee ki panni khadkhadata rehta tha jabke meherban Imam Sahab naqsh-daar lakri ke mimbar se pyari baatein bayan farmate the! Bade bhaiyon ko sukoon, khamosh haathon aur adab se sunte dekh kar meherban Abbu ne Jummah ke bayan se pehle jhuk kar narmi se samjhaya ke pur-sukoon khamoshi se mohalle ke sab log narmi, sachai aur safai ki achi naseehatein baghair shor aur khalal ke saaf sun paate hain! Fauran ek gehra saans le kar hoshyar Farhan ne dono haath ghutnon par rakhe, chamakti ghari aasteen mein chhupayi aur tawajjo se saamne dekha! Das pur-sukoon minute ghaur se sunne par Farhan ko walidain ki madad aur tanha padosiyon se husn-e-sulook ki har pyari baat samajh aa gayi aur bahar nikal kar use be-had khushi hui!",
+          "moral": "Jummah ke ijtima mein sukoon se baith kar khamoshi se sunna sab ka ehtiram hai aur humein hikmat ki baatein sikhata hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "listening quietly friday gathering story",
+          "mosque silence manners kids tale",
+          "jummah manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جمعہ کے اجتماع میں خاموشی کہانی",
+          "مسجد میں توجہ سے سننا",
+          "jummah ke ijtima mein khamoshi se sunna kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-349",
+      "category_code": "C-055",
+      "story_number_in_category": 7,
+      "topic": "Lining Up Shoes Neatly at the Masjid",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-349-EN",
+          "dir": "ltr",
+          "title": "Talha's Tidy Mosque Shoe Rack",
+          "story": "Arriving slightly early before Friday prayer beside his shady neighborhood masjid gate, ten-year-old Talha stepped carefully onto the smooth stone entryway—only to pause surprised right beside the tall wooden shoe shelves! Dozens of hurried sandals, dusty leather loafers, and colorful children's sneakers lay tumbled crookedly across the narrow walkway mat, making elderly worshippers step sideways awkwardly to avoid tripping! Seeing white-haired Uncle Bashir balance carefully on his polished wooden cane trying gently not to step over mismatched slippers, caring Talha felt a bright spark of cheerful responsibility right away! Dropping his clean water bottle gently near the brick wall corner, quick Talha stepped quietly beside the shoe rack and spent five calm focused minutes pairing scattered sandals neatly side by side, tucking dusty leather trainers straight inside empty wooden cubbies, and clearing the entire stone doorway spotless! Within moments, two smiling eight-year-old neighborhood friends noticed Talha organizing quietly and jumped in cheerfully to help straighten every bottom shelf too! Greeting clean orderly rows warmly as crowds poured smoothly inside afterward without stumbling once, grateful Uncle Bashir patted Talha's shoulder gently, reminding both boys how tiny tidy deeds silently protect every neighbor's peaceful steps!",
+          "moral": "Keeping mosque walkways clear by lining up shoes neatly helps elders walk safely and keeps shared spaces respectful.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-349-UR",
+          "dir": "rtl",
+          "title": "مسجد میں جوتے ترتیب سے رکھنا",
+          "story": "جمعہ کی نماز سے کچھ پہلے سایہ دار محلے کی مسجد کے دروازے پر پہنچ کر دس سالہ طلحہ جیسے ہی ہموار پتھر کی دہلیز پر چڑھا، لکڑی کے جوتوں والے اونچے خانوں کے پاس حیران ہو کر رک گیا! درجنوں جلدباز چپلیں، مٹی لگے چمڑے کے جوتے اور بچوں کے رنگین جوتے تنگ چٹائی پر ٹیڑھے میڑھے بکھرے پڑے تھے، جس سے بزرگ نمازیوں کو ٹھوکر سے بچنے کے لیے ایک طرف ہو کر مشکل سے گزرنا پڑ رہا تھا! سفید بالوں والے بشیر چچا کو چمکدار لکڑی کی چھڑی کے سہارے بکھری چپلوں سے بچتے دیکھ کر مہربان طلحہ کے دل میں فوراً خوشی سے ذمہ داری کا خیال جاگا! اینٹوں کی دیوار کے کونے میں پانی کی بوتل احتیاط سے رکھ کر طلحہ نے پانچ پرسکون منٹوں میں تمام بکھری چپلوں کے جوڑے بنائے، مٹی لگے جوتے خالی لکڑی کے خانوں میں سیدھے رکھے اور پورا پتھر کا راستہ بالکل صاف کر دیا! جلد ہی محلے کے دو مسکراتے آٹھ سالہ دوستوں نے نچلا خانہ درست کرنے میں مدد کی، جس پر شکر گزار بشیر چچا نے طلحہ کا کندھا تھپتھپا کر خاموش خدمت کی تعریف کی!",
+          "moral": "مسجد میں جوتے ترتیب سے رکھ کر راستہ صاف رکھنا بزرگوں کی حفاظت اور اجتماعی جگہ کے احترام کی نشانی ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-349-RMU",
+          "dir": "ltr",
+          "title": "Masjid Mein Joote Tarteeb Se Rakhna",
+          "story": "Jummah ki namaz se kuch pehle sayadar mohalle ki masjid ke darwaze par pohanch kar das saala Talha jaise hi hamwar pathar ki dehleez par charha, lakri ke jooton wale oonche khanon ke paas hairan ho kar ruk gaya! Darjanon jald-baaz chappalein, matti lage chamde ke joote aur bachon ke rangeen joote tang chatai par tedhe-medhe bikhre pare the, jisse buzurg namaziyon ko thokar se bachne ke liye ek taraf ho kar mushkil se guzarna par raha tha! Safed baalon wale Bashir Chacha ko chamakdar lakri ki chhadi ke sahare bikhri chappalon se bachte dekh kar meherban Talha ke dil mein fauran khushi se zimmedari ka khayal jaaga! Eenton ki deewar ke kone mein paani ki botal ehtiyat se rakh kar Talha ne paanch pur-sukoon minuton mein tamam bikhri chappalon ke jode banaye, matti lage joote khaali lakri ke khanon mein seedhe rakhe aur poora pathar ka rasta bilkul saaf kar diya! Jald hi mohalle ke do muskurate aath saala doston ne nichla khana durust karne mein madad ki, jis par shukar-guzar Bashir Chacha ne Talha ka kandha thapthapa kar khamosh khidmat ki tareef ki!",
+          "moral": "Masjid mein joote tarteeb se rakh kar rasta saaf rakhna buzurgoon ki hifazat aur ijtimai jagah ke ehtiram ki nishani hai.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "lining up shoes masjid story",
+          "neat mosque manners kids tale",
+          "jummah manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "مسجد میں جوتے ترتیب سے رکھنا کہانی",
+          "نظم و ضبط اور خدمت",
+          "masjid mein joote tarteeb se rakhna kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-350",
+      "category_code": "C-056",
+      "story_number_in_category": 1,
+      "topic": "Returning a Lost Wallet at the Bazaar",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-350-EN",
+          "dir": "ltr",
+          "title": "Noman's Honest Bazaar Discovery",
+          "story": "Walking cheerfully through crowded Liberty Bazaar beside Mother and classmate Haris on Saturday afternoon, nine-year-old Noman paused beside a steaming roasted sweet-corn cart—and spotted a worn brown leather wallet lying quietly underneath the wooden stool! Picking it up carefully off the dusty pavement, surprised Noman saw crisp folded banknotes, shiny metal bus tokens, and one smiling elderly man's laminated identity card tucked neatly inside the clear pocket! Nudging Noman playfully beside his sleeve, mischievous Haris whispered quickly, \"Nobody saw us pick it up—let's split two notes quietly for giant cold mango ice cream cones!\" Shaking his head firmly immediately, honest Noman replied clearly that keeping lost money—even one single lost rupee—breaks human trust and hurts whoever worked hard earning it! Holding the brown leather wallet tightly with both hands, responsible Noman walked straight alongside Mother toward the bright green market security desk! Minutes later, pale worried Uncle Majeed rushed breathless toward the wooden booth searching anxiously through his empty coat pockets! Seeing his lost wallet returned untouched with every single note, token, and card intact, joyful Uncle Majeed thanked honest Noman warmly with grateful tears—proving honest choices shine brighter than any stolen treat!",
+          "moral": "Returning lost belongings untouched protects people's trust and proves true honesty even when nobody watches.",
+          "word_count": 193
+        },
+        "ur": {
+          "lang_code": "CS-350-UR",
+          "dir": "rtl",
+          "title": "بازار میں گمشدہ بٹوا واپس لوٹانا",
+          "story": "ہفتے کی دوپہر امی اور ہم جماعت حارث کے ساتھ رونق بھرے لبرٹی بازار میں خوشی سے چلتے ہوئے نو سالہ نعمان بھاپ اڑاتے میٹھے بھٹے کے ٹھیلے کے پاس رکا—اور لکڑی کے اسٹول کے نیچے بھورے چمڑے کا پرانا بٹوا خاموشی سے پڑا دیکھا! گرد آلود فرش سے احتیاط سے اٹھا کر حیران نعمان نے دیکھا کہ اس میں تہہ کیے ہوئے کڑک نوٹ، چمکتے دھاتی بس ٹوکن اور ایک مسکراتے بزرگ کا صاف شناختی کارڈ محفوظ رکھا تھا! آستین سے کہنی مار کر شرارتی حارث نے چپکے سے سرگوشی کی، \"کسی نے ہمیں اٹھاتے نہیں دیکھا—چلو ٹھنڈی آم کی آئس کریم کے لیے دو نوٹ رکھ لیں!\" فوراً مضبوطی سے سر ہلا کر ایماندار نعمان نے صاف جواب دیا کہ کسی کی گمشدہ امانت کا ایک روپیہ بھی رکھنا انسانوں کا اعتماد توڑتا ہے اور محنت کرنے والے کو تکلیف دیتا ہے! دونوں ہاتھوں میں بٹوا مضبوطی سے تھامے ذمہ دار نعمان امی کے ساتھ بازار کے روشن ہرے حفاظتی دفتر پہنچا! چند منٹ بعد پریشان مجید چچا خالی کوٹ کی جیبیں ٹٹولتے ہانپتے ہوئے وہاں آئے اور اپنا ہر نوٹ و کارڈ صحیح سلامت پا کر خوشی کے آنسوؤں سے نعمان کا شکریہ ادا کیا!",
+          "moral": "گمشدہ چیز بغیر چھیڑے واپس لوٹانا لوگوں کے اعتماد کی حفاظت کرتا ہے اور سچی ایمانداری دکھاتا ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-350-RMU",
+          "dir": "ltr",
+          "title": "Bazaar Mein Gumshuda Batwa Wapas Lautana",
+          "story": "Hafte ki dopehar Ammi aur hum-jamaat Haris ke sath raunaq bhare Liberty Bazaar mein khushi se chalte hue nau saala Noman bhaap udate meethay bhutte ke thele ke paas ruka—aur lakri ke stool ke neeche bhoore chamde ka purana batwa khamoshi se pada dekha! Gard-alood farsh se ehtiyat se utha kar hairan Noman ne dekha ke usmein teh kiye hue karak note, chamakte dhati bus token aur ek muskurate buzurg ka saaf shanakhti card mehfooz rakha tha! Aasteen se kohni maar kar shararti Haris ne chupke se sargoshi ki, \"Kisi ne humein uthate nahi dekha—chalo thandi aam ki ice cream ke liye do note rakh lein!\" Fauran mazbooti se sar hila kar imaandar Noman ne saaf jawab diya ke kisi ki gumshuda amanat ka ek rupaya bhi rakhna insanon ka aitemad todta hai aur mehnat karne wale ko takleef deta hai! Dono haathon mein batwa mazbooti se thame zimmedar Noman Ammi ke sath bazaar ke roshan hare hifazati daftar pohancha! Chand minute baad pareshan Majeed Chacha khaali coat ki jaibein tatolte haanpte hue wahan aaye aur apna har note aur card sahi salamat paa kar khushi ke aansuon se Noman ka shukriya ada kiya!",
+          "moral": "Gumshuda cheez baghair chhede wapas lautana logon ke aitemad ki hifazat karta hai aur sachi imaandari dikhata hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "returning lost wallet bazaar story",
+          "honesty integrity kids tale",
+          "good character akhlaq app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بازار میں گمشدہ بٹوا لوٹانا کہانی",
+          "ایمانداری اور امانت داری",
+          "bazaar mein gumshuda batwa wapas lautana kahani",
+          "bachon ki akhlaq stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-351",
+      "category_code": "C-056",
+      "story_number_in_category": 2,
+      "topic": "Speaking Softly to Parents and Elders",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-351-EN",
+          "dir": "ltr",
+          "title": "Hania's Calm Polite Answer",
+          "story": "On Tuesday evening just before warm family supper, eight-year-old Hania sat absorbed happily coloring tall purple castle flags inside her thick art sketchbook when tired Ammi stepped calmly into the room carrying freshly folded white cotton laundry! Gently asking Hania to tidy scattered colorful crayons off the rug so Grandma would not trip walking slowly toward the dining table, patient Ammi waited calmly beside the open wooden doorway! Feeling annoyed at pausing halfway through drawing bright castle turrets, grumpy Hania nearly snapped back loudly right away, \"Why do you always interrupt my best art drawing?!\" Catching that sharp impatient shout right at the edge of her tongue, thoughtful Hania remembered instantly how sad Grandma always looked whenever anyone raised loud angry voices indoors! Taking one slow gentle breath and relaxing her stiff shoulders calmly, polite Hania turned around smiling warmly and answered softly, \"Yes dear Ammi, right away—thank you kindly for reminding me!\" Watching tired lines fade softly across Mother's smiling forehead as Hania gathered every stray crayon quickly inside the yellow tin box, Father stepped past praising Hania's gentle respectful voice warmly—showing how soft polite replies keep every loving home peaceful and bright!",
+          "moral": "Lowering our voice and answering parents and elders softly shows deep gratitude, respect, and good character.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-351-UR",
+          "dir": "rtl",
+          "title": "والدین اور بزرگوں سے نرمی سے بات کرنا",
+          "story": "منگل کی شام گرم خاندانی کھانے سے ذرا پہلے آٹھ سالہ ہانیہ اپنی موٹی ڈرائنگ بک میں جامنی قلعے کے جھنڈوں میں مزے سے رنگ بھرنے میں مگن تھی جب تھکی ہوئی امی تہہ کیے ہوئے صاف سفید سوتی کپڑے لے کر کمرے میں آئیں! امی نے نرمی سے ہانیہ سے کہا کہ قالین پر بکھرے رنگین موم کے رنگ جلدی سمیٹ لو تاکہ دادی جان کھانے کی میز کی طرف آتے ہوئے پھسل نہ جائیں! قلعے کے روشن میناروں کے درمیان کام رکنے پر چڑچڑی ہانیہ فوراً زور سے بولنے ہی والی تھی، \"آپ ہمیشہ میری سب سے اچھی ڈرائنگ کیوں روکتی ہیں؟!\" مگر اپنی تیز بے صبری کو عین زبان پر روک کر ہانیہ کو فوراً یاد آیا کہ گھر میں اونچی ناراض آواز سن کر دادی جان کتنی اداس ہو جاتی ہیں! ایک دھیمی گہری سانس لے کر باادب ہانیہ نے پیار سے مسکرا کر نرمی سے جواب دیا، \"جی پیاری امی جان، ابھی سمیٹتی ہوں—یاد دلانے کا بہت شکریہ!\" پیلے ٹن کے ڈبے میں تمام بکھرے رنگ رکھتے دیکھ کر امی کے ماتھے سے تھکان مٹ گئی اور ابو نے ہانیہ کے پیارے نرم لہجے کی خوب تعریف کی کہ نرم الفاظ گھر کو پرسکون بناتے ہیں!",
+          "moral": "والدین اور بزرگوں سے دھیمی اور نرم آواز میں بات کرنا سچے ادب، شکرگزاری اور اچھے اخلاق کی نشانی ہے۔",
+          "word_count": 201
+        },
+        "rmu": {
+          "lang_code": "CS-351-RMU",
+          "dir": "ltr",
+          "title": "Walidain Aur Buzurgon Se Narmi Se Baat Karna",
+          "story": "Mangal ki shaam garam khandani khane se zara pehle aath saala Hania apni moti drawing book mein jamni qile ke jhandon mein maze se rang bharne mein magan thi jab thaki hui Ammi teh kiye hue saaf safed sooti kapre le kar kamre mein aayin! Ammi ne narmi se Hania se kaha ke qaleen par bikhre rangeen mom ke rang jaldi samet lo taake Dadi Jaan khane ki mez ki taraf aate hue phisal na jayein! Qile ke roshan minaron ke darmiyan kaam rukne par chidchidi Hania fauran zor se bolne hi wali thi, \"Aap hamesha meri sab se achi drawing kyun rokti hain?!\" Magar apni tez be-sabri ko ain zuban par rok kar Hania ko fauran yaad aaya ke ghar mein oonchi naraz aawaz sun kar Dadi Jaan kitni udaas ho jaati hain! Ek dheemi gehri saans le kar ba-adab Hania ne pyar se muskura kar narmi se jawab diya, \"Ji pyari Ammi Jaan, abhi samet'ti hoon—yaad dilane ka bohat shukriya!\" Peele tin ke dabbe mein tamam bikhre rang rakhte dekh kar Ammi ke mathe se thakan mit gayi aur Abbu ne Hania ke pyare narm lehje ki khoob tareef ki ke narm alfaaz ghar ko pur-sukoon banate hain!",
+          "moral": "Walidain aur buzurgoon se dheemi aur narm aawaz mein baat karna sache adab, shukar-guzari aur ache akhlaq ki nishani hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "speaking softly parents elders story",
+          "respectful gentle voice kids tale",
+          "good character akhlaq app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "والدین اور بزرگوں سے نرمی کہانی",
+          "نرم گفتاری اور ادب",
+          "walidain aur buzurgon se narmi se baat karna kahani",
+          "bachon ki akhlaq stories"
+        ]
+      }
+    }
+  ]
+}

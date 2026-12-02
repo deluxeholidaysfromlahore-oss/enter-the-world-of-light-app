@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-67",
+  "generated_at": "2026-12-02T12:49:00.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Ramzan Mubarak Stories",
+      "category_code": "C-052",
+      "story_code": "CS-327",
+      "story_number": 8,
+      "topic": "Keeping a Calm Tongue While Fasting",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-328",
+      "story_number": 1,
+      "topic": "The Chand Raat Bangles and Mehndi",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-329",
+      "story_number": 2,
+      "topic": "Walking Together to Eidgah",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-330",
+      "story_number": 3,
+      "topic": "Grandma's Sweet Sheer Khurma Bowl",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-331",
+      "story_number": 4,
+      "topic": "Two New Kurtas for Eid Morning",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "ramzan gentle speech kids tale",
+      "صبر اور نرم گفتاری",
+      "sharing eid joy kids tale",
+      "عید کی خوشیاں بانٹنا",
+      "eid morning community walk kids tale",
+      "عید کا اتحاد اور محبت",
+      "eid dessert sharing kids tale",
+      "عید کی مٹھائی اور پڑوسی",
+      "brother kindness eid outfit kids tale",
+      "بھائی کی ہمدردی اور محبت"
+    ],
+    "long_tail_keywords": [
+      "calm tongue while fasting story",
+      "روزے میں زبان نرم رکھنا کہانی",
+      "roze mein adeel ke narm alfaaz kahani",
+      "chand raat bangles mehndi story",
+      "چاند رات کی چوڑیاں اور مہندی کہانی",
+      "chand raat ki choodiyan aur mehndi kahani",
+      "walking together to eidgah story",
+      "مل کر عیدگاہ جانا کہانی",
+      "sab ka mil kar eidgah jaana kahani",
+      "grandma sweet sheer khurma story",
+      "دادی جان کا شیر خورمہ کہانی",
+      "dadi jaan ka meetha sheer khurma kahani",
+      "two new kurtas eid morning story",
+      "عید کے دو نئے کرتے کہانی",
+      "eid ki subah ke liye do naye kurte kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-327": {
+      "EN": 196,
+      "URDU": 210,
+      "ROMAN": 206,
+      "status": "Valid"
+    },
+    "CS-328": {
+      "EN": 192,
+      "URDU": 195,
+      "ROMAN": 193,
+      "status": "Valid"
+    },
+    "CS-329": {
+      "EN": 192,
+      "URDU": 200,
+      "ROMAN": 195,
+      "status": "Valid"
+    },
+    "CS-330": {
+      "EN": 200,
+      "URDU": 200,
+      "ROMAN": 196,
+      "status": "Valid"
+    },
+    "CS-331": {
+      "EN": 200,
+      "URDU": 196,
+      "ROMAN": 195,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-327": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-328": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-329": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-330": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-331": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "331 / 401",
+    "last_completed_story_code": "CS-331",
+    "next_pending_batch": "batch-68",
+    "remaining_stories": 70
+  }
+}

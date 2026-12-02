@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-70",
+  "category_code": [
+    "C-054",
+    "C-055"
+  ],
+  "story_codes": [
+    "CS-342",
+    "CS-343",
+    "CS-344",
+    "CS-345",
+    "CS-346"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-342",
+      "category_code": "C-054",
+      "story_number_in_category": 8,
+      "topic": "Sharing Sweet Dates with Neighbors on Bakra Eid",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-342-EN",
+          "dir": "ltr",
+          "title": "Hira's Golden Almond Date Boxes",
+          "story": "As golden evening light settled peacefully across Tulip Street on Bakra Eid, nine-year-old Hira watched neighbors sharing savory dinner plates warmly across tidy porches—yet noticed something missing! Remembering kindly Uncle Thomas and Auntie Yasmin next door who always loved sweet holiday treats beside steaming cardamom evening tea, thoughtful Hira asked Ammi if they could pack small colorful boxes of plump golden dates alongside savory gifts! Smiling warmly at her thoughtful idea, Mother pulled out eight neat blue-and-gold cardboard gift boxes lined cleanly with crisp white paper lace! Sitting cheerfully beside the marble kitchen counter, careful Hira pitted soft glossy dates neatly, tucked crunchy roasted almonds gently inside each hollow center, and placed bright green pistachio halves proudly atop every glossy lid! Writing cheerful greeting cards saying \"Wishing Your Family Sweet Health and Peaceful Joy!\" with bright markers, Hira and younger brother Saad strolled happily down both sides of Tulip Street ringing neighbor doorbells politely! Tasting one sweet almond-stuffed date beside warm afternoon tea, smiling Auntie Yasmin and Uncle Thomas thanked both children warmly, proving sweet thoughtful touches complete neighborhood Bakra Eid hospitality with extra cheer!",
+          "moral": "Adding sweet thoughtful gifts to Bakra Eid visits delights neighbors and builds warm community friendship.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-342-UR",
+          "dir": "rtl",
+          "title": "بقرہ عید پر پڑوسیوں میں میٹھی کھجوریں بانٹنا",
+          "story": "بقرہ عید کی سنہری شام جب ٹیولپ اسٹریٹ پر سکون پھیلا تو نو سالہ حرا نے دیکھا کہ سب پڑوسی صاف برآمدوں میں نمکین کھانے کی پلیٹیں محبت سے بانٹ رہے ہیں—مگر اسے ایک میٹھی کمی محسوس ہوئی! ساتھ والے گھر کے مہربان تھامس انکل اور یاسمین خالہ کا خیال آنے پر، جنہیں الائچی والی گرم چائے کے ساتھ میٹھی چیزیں پسند تھیں، حرا نے امی سے پوچھا کہ کیا ہم نرم سنہری کھجوروں کے چھوٹے ڈبے بھی تیار کریں؟ امی نے خوش ہو کر سفید جالی دار کاغذ سے سجے آٹھ نیلے اور سنہرے تحفہ ڈبے نکالے! سنگمرمر کے کاؤنٹر کے پاس بیٹھ کر حرا نے نرم چمکدار کھجوروں کی گٹھلیاں نکال کر ہر کھجور میں کرارا بھنا بادام رکھا اور اوپر ہرے پستے کے ٹکڑے سجائے! رنگین مارکر سے \"آپ کے خاندان کے لیے میٹھی صحت اور پرسکون خوشی کی دعا!\" کے کارڈ لکھ کر حرا اور چھوٹا بھائی سعد گلی کے تمام گھروں کی گھنٹیاں بجاتے پہنچے! دوپہر کی چائے کے ساتھ بادام والی میٹھی کھجور چکھ کر یاسمین خالہ اور تھامس انکل نے شکریہ ادا کیا اور ثابت کیا کہ میٹھا خیال عید کی مہمان نوازی کو مکمل بنا دیتا ہے!",
+          "moral": "بقرہ عید کی ملاقاتوں میں میٹھا اور پیارا تحفہ شامل کرنے سے پڑوسی خوش ہوتے ہیں اور دوستی مضبوط ہوتی ہے۔",
+          "word_count": 195
+        },
+        "rmu": {
+          "lang_code": "CS-342-RMU",
+          "dir": "ltr",
+          "title": "Bakra Eid Par Padosiyon Mein Meethi Khajoorein Baantna",
+          "story": "Bakra Eid ki sunehri shaam jab Tulip Street par sukoon phaila toh nau saala Hira ne dekha ke sab padosi saaf baramdon mein namkeen khane ki platein mohabbat se baant rahe hain—magar use ek meethi kami mehsoos hui! Sath wale ghar ke meherban Thomas Uncle aur Yasmin Khala ka khayal aane par, jinhein elaichi wali garam chai ke sath meethi cheezein pasand thin, Hira ne Ammi se poocha ke kya hum narm sunehri khajooron ke chote dabbe bhi tayar karein? Ammi ne khush ho kar safed jaali-daar kaghaz se saje aath neele aur sunehre tohfa dabbe nikaale! Sangmarmar ke counter ke paas baith kar Hira ne narm chamakdar khajooron ki guthliyan nikaal kar har khajoor mein karara bhuna badam rakha aur upar hare piste ke tukre sajaye! Rangeen marker se \"Aap ke khandan ke liye meethi sehat aur pur-sukoon khushi ki dua!\" ke card likh kar Hira aur chota bhai Saad gali ke tamam gharon ki ghantiyan bajate pohanche! Dopehar ki chai ke sath badam wali meethi khajoor chakh kar Yasmin Khala aur Thomas Uncle ne shukriya ada kiya aur sabit kiya ke meetha khayal Eid ki mehmaan-nawazi ko mukammal bana deta hai!",
+          "moral": "Bakra Eid ki mulaqaton mein meetha aur pyara tohfa shamil karne se padosi khush hote hain aur dosti mazboot hoti hai.",
+          "word_count": 193
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "sharing sweet dates bakra eid story",
+          "neighborly hospitality kids tale",
+          "bakra eid app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بقرہ عید پر کھجوریں بانٹنا کہانی",
+          "پڑوسیوں کی میزبانی اور محبت",
+          "bakra eid par padosiyon mein meethi khajoorein baantna kahani",
+          "bachon ki bakra eid stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-343",
+      "category_code": "C-055",
+      "story_number_in_category": 1,
+      "topic": "Friday Morning Shower, Attar and Clean Clothes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-343-EN",
+          "dir": "ltr",
+          "title": "Salman's Crisp White Friday Kurta",
+          "story": "When golden Friday sunlight peeked calmly across his bookshelf, nine-year-old Salman felt tempted for two sleepy minutes to toss on yesterday's dusty gray t-shirt instead of getting ready nicely! Smiling gently beside the doorway, caring Father reminded Salman cheerfully that Friday—Jummah Mubarak—deserves our freshest cleanliness, neat hair, and brightest manners just like welcoming a special weekly guest! Feeling energized immediately, Salman hopped out cheerfully for a refreshing warm morning bath with fragrant green soap, brushed his teeth sparkling clean, and trimmed his fingernails neatly beside the basin! Slipping happily into his crisp ironed white cotton kurta laid freshly across his chair, Salman combed his damp hair cleanly to one side before walking proudly into the sunny hallway! Waiting warmly by the wooden mirror, smiling Father unscrewed a tiny crystal bottle and dabbed one gentle drop of sweet natural rose attar softly across Salman's crisp collar and neat wrists! Breathing in the soothing floral fragrance while lacing clean black shoes neatly, cheerful Salman felt bright, respectful, and joyful inside—learning how starting Jummah clean and fresh fills the whole Friday with calm dignity and warmth!",
+          "moral": "Taking a refreshing bath, wearing clean clothes, and using gentle scent honors Jummah with dignity and joy.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-343-UR",
+          "dir": "rtl",
+          "title": "جمعہ کی صبح غسل، عطر اور صاف کپڑے",
+          "story": "جمعہ کی صبح جب سنہری دھوپ کتابوں کی الماری پر پڑی تو نو سالہ سلمان کا دل دو نیند بھری منٹوں کے لیے چاہا کہ جمعہ کی تیاری کے بجائے کل والی مٹی لگی بھوری پرانی قمیض ہی پہن لے! دروازے کے پاس کھڑے مہربان ابو نے مسکرا کر پیار سے سمجھایا کہ جمعہ کا بابرکت دن ہفتے کے ایک خاص معزز مہمان کی طرح تازہ غسل، صاف ستھرے لباس اور اچھے آداب کا حق رکھتا ہے! فوراً تازہ دم ہو کر سلمان خوشی سے خوشبودار ہرے صابن اور گرم پانی سے غسل کرنے گیا، اپنے دانت چمکا کر خوب صاف کیے اور واش بیسن کے پاس ناخن سلیقے سے تراشے! کرسی پر رکھا استری شدہ صاف سفید سوتی کرتا پہن کر اور گیلے بال ایک طرف سنوار کر سلمان فخر سے روشن برآمدے میں آیا! لکڑی کے آئینے کے پاس منتظر ابو نے شیشے کی چھوٹی شیشی کھول کر سلمان کے کالر اور کلائی پر گلاب کے قدرتی میٹھے عطر کا ہلکا قطرہ لگایا! پھولوں کی پرسکون خوشبو سونگھتے اور صاف کالے جوتوں کے تسمے باندھتے ہوئے سلمان نے جانا کہ جمعہ کی پاکیزہ تیاری پورا دن روشن کر دیتی ہے!",
+          "moral": "جمعہ کی صبح غسل کرنا، صاف کپڑے پہننا اور ہلکا عطر لگانا دن کے احترام اور وقار کو بڑھاتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-343-RMU",
+          "dir": "ltr",
+          "title": "Jummah Ki Subah Ghusal, Attar Aur Saaf Kapde",
+          "story": "Jummah ki subah jab sunehri dhoop kitabon ki almari par padi toh nau saala Salman ka dil do neend bhari minuton ke liye chaha ke Jummah ki tayari ke bajaye kal wali matti lagi bhoori purani qameez hi pehan le! Darwaze ke paas khade meherban Abbu ne muskura kar pyar se samjhaya ke Jummah ka babarkat din hafte ke ek khaas muazzaz mehmaan ki tarah taza ghusal, saaf suthre libas aur ache aadaab ka haq rakhta hai! Fauran taza-dam ho kar Salman khushi se khushbudaar hare sabun aur garam paani se ghusal karne gaya, apne daant chamka kar khoob saaf kiye aur washbasin ke paas nakhun saleeqe se tarashe! Kursi par rakha istari shuda saaf safed sooti kurta pehan kar aur geele baal ek taraf sanwar kar Salman fakhar se roshan baramde mein aaya! Lakri ke aaine ke paas muntazir Abbu ne sheeshe ki choti sheeshi khol kar Salman ke collar aur kalayi par gulab ke qudrati meethay attar ka halka qatra lagaya! Phoolon ki pur-sukoon khushbu soonghte aur saaf kaale jooton ke tasme baandhte hue Salman ne jaana ke Jummah ki pakeeza tayari poora din roshan kar deti hai!",
+          "moral": "Jummah ki subah ghusal karna, saaf kapre pehnna aur halka attar lagana din ke ehtiram aur waqar ko badhata hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "friday morning shower attar story",
+          "jummah cleanliness manners kids tale",
+          "jummah mubarak app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جمعہ کی صبح غسل اور عطر کہانی",
+          "جمعہ کی تیاری اور صفائی",
+          "jummah ki subah ghusal attar aur saaf kapde kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-344",
+      "category_code": "C-055",
+      "story_number_in_category": 2,
+      "topic": "Putting the Charity Coin in the Friday Box",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-344-EN",
+          "dir": "ltr",
+          "title": "Nadia's Quiet Friday Coin Jar",
+          "story": "Every evening after finishing homework, eight-year-old Nadia dropped one shiny saved five-rupee coin from her lunch allowance neatly inside a bright green painted clay jar beside her desk! Whenever younger cousin Tariq teased playfully asking why she did not buy crispy caramel popcorn immediately every Thursday afternoon, smiling Nadia tapped the jar gently whispering, \"Wait until bright Friday morning!\" On sunny Jummah morning, Nadia carefully wrapped seven gleaming silver coins inside a neat folded green tissue so they would never rattle loudly before Father stepped toward the neighborhood mosque! Walking happily beside Father along the shaded brick steps before noon prayer, careful Nadia paused calmly beside the carved wooden charity box near the clean green entrance arch! Making sure nobody watched to praise her, humble Nadia slipped her quiet tissue-wrapped packet smoothly inside the narrow wooden slot without making a single loud metallic clink! Stepping calmly back beside Father with a warm peaceful smile, Nadia felt lighter and happier inside than eating ten bags of popcorn—realizing quiet secret charity given sincerely every Friday helps feed neighbors and repair roofs with humble silent goodness!",
+          "moral": "Giving quiet saved charity humbly without boasting brings peaceful joy and supports the whole community.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-344-UR",
+          "dir": "rtl",
+          "title": "جمعہ کے صدقہ ڈبے میں سکہ ڈالنا",
+          "story": "ہر شام اسکول کا کام مکمل کرنے کے بعد آٹھ سالہ نادیہ اپنے دوپہر کے جیب خرچ سے ایک چمکتا پانچ روپے کا سکہ میز پر رکھی ہری مٹی کی گلک میں خاموشی سے ڈال دیتی تھی! جب چھوٹا کزن طارق شرارت سے ہنستے ہوئے پوچھتا کہ وہ ہر جمعرات کی دوپہر کو فوراً کرکرے میٹھے پاپ کارن کیوں نہیں خریدتی، تو مسکراتی نادیہ پیار سے گلک تھپتھپا کر نرمی سے کہتی، \"جمعہ کی روشن صبح کا انتظار کرو!\" جمعہ کی روشن صبح نادیہ نے سات چمکتے چاندی جیسے سکے تہہ کیے ہوئے صاف ہرے ٹشو میں احتیاط سے لپیٹ لیے تاکہ مسجد کی طرف جاتے ہوئے ان کی آواز بالکل نہ کھنکے! ظہر کی نماز سے پہلے ابو کے ساتھ سایہ دار اینٹوں کی سیڑھیوں پر چلتے ہوئے نادیہ مسجد کے صاف ہرے دروازے کے پاس نقش دار لکڑی کے صدقہ ڈبے کے قریب خاموشی سے رکی! یہ دیکھ کر کہ کوئی اس کی تعریف کرنے کے لیے ادھر دیکھ تو نہیں رہا، عاجز نادیہ نے بغیر کسی دھاتی آواز کے تہہ شدہ پڑیا لکڑی کے تنگ شگاف میں سرکا دی! ابو کے پاس لوٹ کر نادیہ نے دس تھیلوں والے پاپ کارن سے زیادہ میٹھا سکون محسوس کیا کہ خاموش صدقہ پڑوسیوں کے کھانے اور مسجد کی مرمت میں مدد دیتا ہے!",
+          "moral": "دکھاوے کے بغیر خاموشی سے صدقہ دینا دل کو سچا سکون دیتا ہے اور پورے محلے کی مدد بنتا ہے۔",
+          "word_count": 214
+        },
+        "rmu": {
+          "lang_code": "CS-344-RMU",
+          "dir": "ltr",
+          "title": "Jummah Ke Sadqa Dabbe Mein Sikka Daalna",
+          "story": "Har shaam school ka kaam mukammal karne ke baad aath saala Nadia apne dopehar ke jaib kharch se ek chamakta paanch rupay ka sikka mez par rakhi hari matti ki gullak mein khamoshi se daal deti thi! Jab chota cousin Tariq shararat se hanste hue poochta ke woh har Jumeraat ki dopehar ko fauran kurkure meethay popcorn kyun nahi khareedti, toh muskurati Nadia pyar se gullak thapthapa kar narmi se kehti, \"Jummah ki roshan subah ka intezar karo!\" Jummah ki roshan subah Nadia ne saat chamakte chandi jaise sikke teh kiye hue saaf hare tissue mein ehtiyat se lapet liye taake masjid ki taraf jaate hue unki aawaz bilkul na khanke! Zohar ki namaz se pehle Abbu ke sath sayadar eenton ki seedhiyon par chalte hue Nadia masjid ke saaf hare darwaze ke paas naqsh-daar lakri ke sadqa dabbe ke qareeb khamoshi se ruki! Yeh dekh kar ke koi uski tareef karne ke liye idhar dekh toh nahi raha, aajiz Nadia ne baghair kisi dhati aawaz ke teh-shuda pudiya lakri ke tang shagaaf mein sarka di! Abbu ke paas laut kar Nadia ne das thailon wale popcorn se zyada meetha sukoon mehsoos kiya ke khamosh sadqa padosiyon ke khane aur masjid ki marammat mein madad deta hai!",
+          "moral": "Dikhawe ke baghair khamoshi se sadqa dena dil ko sacha sukoon deta hai aur poore mohalle ki madad banta hai.",
+          "word_count": 207
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "charity coin friday box story",
+          "quiet sadqa charity kids tale",
+          "jummah kindness app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جمعہ کے صدقہ ڈبے میں سکہ کہانی",
+          "خاموش صدقہ اور بچت",
+          "jummah ke sadqa dabbe mein sikka daalna kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-345",
+      "category_code": "C-055",
+      "story_number_in_category": 3,
+      "topic": "Holding Grandpa's Hand on the Walk to Jummah",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-345-EN",
+          "dir": "ltr",
+          "title": "Usman's Steady Friday Footsteps",
+          "story": "Every Friday at half past twelve, energetic ten-year-old Usman stood neatly inside his sunny hallway wearing crisp cream cotton clothes, waiting impatiently to sprint down Maple Lane with fast friends! Right as Usman reached for the brass doorknob, elderly Grandpa Kareem stepped slowly forward leaning slightly on his smooth walnut walking cane! Immediately remembering Mother's gentle reminder that elders walk carefully over uneven brick sidewalks, thoughtful Usman slowed his eager feet without sighing once! Offering his steady warm hand lovingly beside Grandpa's arm, respectful Usman matched his footsteps patiently to Grandpa's calm gentle pace under shady neem trees! Whenever small stones or narrow sunlit puddles crossed the brick path, alert Usman pointed smoothly ahead and carried Grandpa's soft green shoulder bag plus one cool water flask effortlessly! Arriving calmly at the clean mosque courtyard ten peaceful minutes later, caring Usman gently helped Grandpa sit upon a cool shaded wooden bench, placed both leather sandals neatly side by side inside the numbered wooden shoe rack, and beamed brightly as Grandpa patted his cheek warmly—showing Usman how gentle patient steps beside elders carry deeper joy than racing fast alone!",
+          "moral": "Matching our steps patiently beside elders and assisting them respectfully honors both Jummah and family love.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-345-UR",
+          "dir": "rtl",
+          "title": "جمعہ کے لیے دادا جان کا ہاتھ تھام کر چلنا",
+          "story": "ہر جمعہ ساڑھے بارہ بجے چست دس سالہ عثمان صاف کریم رنگ کے سوتی کپڑے پہنے دھوپ والے برآمدے میں کھڑا ہوتا اور تیز دوستوں کے ساتھ میپل لین کی طرف دوڑنے کے لیے بے تاب رہتا تھا! جیسے ہی عثمان نے پیتل کا دروازہ کھولنا چاہا، بزرگ دادا کریم اخروٹ کی لکڑی کی چھڑی تھامے آہستہ سے آگے بڑھے! فوراً امی کی پیاری نصیحت یاد آنے پر کہ بزرگ اونچی نیچی اینٹوں پر سنبھل کر چلتے ہیں، سمجھدار عثمان نے ایک آہ بھرے بغیر اپنے تیز قدم روک لیے! محبت سے دادا جان کا بازو تھام کر باادب عثمان نے نیم کے سائے تلے ان کی دھیمی رفتار کے مطابق قدم ملائے! راستے کے چھوٹے پتھر دکھاتے ہوئے عثمان نے دادا جان کا ہرا تھیلا اور ٹھنڈے پانی کی بوتل خود اٹھائی! دس منٹ بعد مسجد پہنچ کر عثمان نے دادا جان کو سایہ دار بنچ پر بٹھایا، ان کی چپلیں جوتوں کے خانے میں سلیقے سے رکھیں، اور دادا جان کی پیار بھری تھپکی پا کر جانا کہ بزرگوں کا سہارا بننا اکیلے دوڑنے سے کہیں زیادہ خوشی دیتا ہے!",
+          "moral": "بزرگوں کی رفتار کے ساتھ صبر سے چلنا اور ادب سے ان کی مدد کرنا جمعہ اور خاندان دونوں کا احترام ہے۔",
+          "word_count": 182
+        },
+        "rmu": {
+          "lang_code": "CS-345-RMU",
+          "dir": "ltr",
+          "title": "Jummah Ke Liye Dada Jaan Ka Haath Thaam Kar Chalna",
+          "story": "Har Jummah saadhe barah baje chust das saala Usman saaf cream rang ke sooti kapre pehne dhoop wale baramde mein khada hota aur tez doston ke sath Maple Lane ki taraf daudne ke liye be-taab rehta tha! Jaise hi Usman ne peetal ka darwaza kholna chaha, buzurg Dada Kareem apni chikni akhrot ki lakri ki chhadi thame aahista se aage badhe! Fauran Ammi ki pyari naseehat yaad aane par ke buzurg oonchi neechi eenton wale footpath par sambhal kar chalte hain, samajhdar Usman ne ek aah bhare baghair apne tez qadam rok liye! Mohabbat se Dada Jaan ka baazu thaam kar ba-adab Usman ne neem ke saye tale unki dheemi raftaar ke mutabiq qadam milaye! Eenton ke raste par aane wale chote pathar aur dhoop wale paani ke gaddhe aage se dikhate hue Usman ne Dada Jaan ka narm hara thaila aur thande paani ki botal aasani se khud uthayi! Das pur-sukoon minute baad masjid ke saaf sehan mein pohanch kar Usman ne Dada Jaan ko sayadar lakri ke bench par bithaya, unki chappalein number wale jooton ke khane mein saleeqe se rakhin, aur Dada Jaan ki pyar bhari thapki paa kar jaana ke buzurgoon ka sahara banna akele daudne se kahin zyada khushi deta hai!",
+          "moral": "Buzurgoon ki raftaar ke sath sabar se chalna aur adab se unki madad karna Jummah aur khandan dono ka ehtiram hai.",
+          "word_count": 206
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "holding grandpa hand jummah story",
+          "helping elders walk friday kids tale",
+          "jummah manners app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "جمعہ کے لیے دادا جان کا ہاتھ تھامنا کہانی",
+          "بزرگوں کا ادب اور سہارا",
+          "jummah ke liye dada jaan ka haath thaam kar chalna kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-346",
+      "category_code": "C-055",
+      "story_number_in_category": 4,
+      "topic": "Family Jummah Lunch After Prayer",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-346-EN",
+          "dir": "ltr",
+          "title": "Zainab's Warm Friday Dining Mat",
+          "story": "Minutes before Father and older brother Tariq returned smiling from Friday prayer, cheerful kitchen smells of golden yellow lentil stew, fresh toasted cumin flatbreads, and crisp chopped cucumber salad filled nine-year-old Zainab's sunny home! Instead of sitting quietly on the sofa staring at her round wristwatch waiting lazily to be served, helpful Zainab hurried straight into action beside Ammi! Spreading the crisp woven checkered cloth mat evenly across the cool tiled dining room floor, careful Zainab placed neat white ceramic plates, gleaming water glasses, and cool floral napkins neatly around every corner! The moment Father and Tariq stepped indoors greeting everyone warmly with \"Jummah Mubarak!\", everyone washed hands cleanly with lemon soap at the basin before gathering shoulder to shoulder around the welcoming mat! Helping pass warm wicker bread baskets politely first toward Grandpa and Ammi before filling her own plate moderately, thoughtful Zainab shared cheerful funny school highlights while giggling younger cousins laughed happily beside Grandfather! Clearing empty bowls swiftly alongside Tariq afterward and pouring steaming mint tea calmly for tired parents, glowing Zainab felt proud knowing family Jummah lunches unite busy weeks around warm gratitude, shared chores, and peaceful togetherness!",
+          "moral": "Preparing, sharing, and cleaning up Friday family lunch together strengthens gratitude and family harmony.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-346-UR",
+          "dir": "rtl",
+          "title": "نماز کے بعد گھر والوں کا جمعہ کا کھانا",
+          "story": "ابو اور بڑے بھائی طارق کے جمعہ کی نماز سے مسکراتے ہوئے گھر لوٹنے سے چند منٹ پہلے نو سالہ زینب کے روشن گھر میں سنہری دال، زیرے والی تازہ روٹیوں اور کھیرے کے سلاد کی مزیدار خوشبو پھیل چکی تھی! صوفے پر بیٹھ کر سستی سے گھڑی دیکھنے اور کھانے کا انتظار کرنے کے بجائے مددگار زینب فوراً امی کے ساتھ کام میں جٹ گئی! کمرے کے ٹھنڈے فرش پر صاف چار خانوں والا کپڑے کا دسترخوان بچھا کر زینب نے ہر کونے پر سفید چینی کی پلیٹیں، چمکتے پانی کے گلاس اور پھولدار رومال سلیقے سے سجائے! جیسے ہی ابو اور طارق نے اندر آ کر خوشی سے \"جمعہ مبارک!\" کہا، سب نے بیسن پر لیموں والے صابن سے ہاتھ دھوئے اور پیار سے دسترخوان کے گرد بیٹھ گئے! پہلے دادا جان اور امی کو روٹی کی گرم ٹوکری پیش کر کے زینب نے اسکول کی مزے دار باتیں بانٹیں جبکہ چھوٹے کزن دادا جان کے پاس کھلکھلا کر ہنس رہے تھے! بعد میں طارق کے ساتھ خالی پیالے سمیٹنے اور امی ابو کے لیے پودینے کی چائے لانے پر زینب نے جانا کہ جمعہ کا کھانا خاندان کو جوڑ دیتا ہے!",
+          "moral": "نماز جمعہ کے بعد مل کر دسترخوان سجانا، کھانا اور سمیٹنا خاندان میں شکرگزاری اور محبت بڑھاتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-346-RMU",
+          "dir": "ltr",
+          "title": "Namaz Ke Baad Ghar Walon Ka Jummah Ka Khana",
+          "story": "Abbu aur bade bhai Tariq ke Jummah ki namaz se muskurate hue ghar lautne se chand minute pehle nau saala Zainab ke roshan ghar mein sunehri daal, zeere wali taza rotiyon aur kheere ke salad ki mazedaar khushbu phail chuki thi! Sofe par baith kar susti se ghari dekhne aur khane ka intezar karne ke bajaye madadgar Zainab fauran Ammi ke sath kaam mein jut gayi! Kamre ke thande farsh par saaf chaar-khanon wala kapre ka dastarkhwan bichha kar Zainab ne har kone par safed cheeni ki platein, chamakte paani ke glass aur phooldar roomal saleeqe se sajaye! Jaise hi Abbu aur Tariq ne andar aa kar khushi se \"Jummah Mubarak!\" kaha, sab ne basin par leemu wale sabun se haath dhoye aur pyar se dastarkhwan ke gird baith gaye! Pehle Dada Jaan aur Ammi ko roti ki garam tokri pesh kar ke Zainab ne school ki mazedaar baatein baantin jabke chote cousin Dada Jaan ke paas khilkhila kar hans rahe the! Baad mein Tariq ke sath khaali pyale sametne aur Ammi Abbu ke liye podeene ki chai laane par Zainab ne jaana ke Jummah ka khana khandan ko jod deta hai!",
+          "moral": "Namaz-e-Jummah ke baad mil kar dastarkhwan sajana, khana aur sametna khandan mein shukar-guzari aur mohabbat badhata hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "family jummah lunch after prayer story",
+          "friday family meal togetherness kids tale",
+          "jummah family app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "نماز کے بعد جمعہ کا کھانا کہانی",
+          "خاندانی اتحاد اور دسترخوان",
+          "namaz ke baad ghar walon ka jummah ka khana kahani",
+          "bachon ki jummah stories"
+        ]
+      }
+    }
+  ]
+}

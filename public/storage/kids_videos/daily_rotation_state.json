@@ -1,53 +1,106 @@
 {
-  "currentCycle": 20,
-  "cycleTitle": "Day 20: T (Tiger) • ع (عینک) • Number 10 • Reading Smart",
-  "categoryTheme": "Day 20: Letter T, Harf Ain & Brave Predators",
+  "currentCycle": 22,
+  "cycleTitle": "Day 22: V (Violin) • ک (کتاب) • Number 2 • Storybooks",
+  "categoryTheme": "Day 22: Letter V, Harf Kaaf & Musical Tunes",
   "activeSpotlightSlugs": [
-    "short_t_tiger",
-    "short_urdu_ain",
-    "short_num_10_toes",
-    "short_color_red"
+    "short_v_violin",
+    "short_urdu_kaaf",
+    "short_num_2_birds",
+    "story_bird_part2"
   ],
   "activeItems": [
     {
-      "contentId": "KID-SHORT-COLOR-1",
-      "category": "Colors",
-      "topic": "Red Color (Laal Rang - لال رنگ)",
-      "topicSlug": "short_color_red",
+      "contentId": "KID-SHORT-NUM-2",
+      "category": "Numbers",
+      "topic": "Number 2 - Two Little Birds (3D Counting)",
+      "topicSlug": "short_num_2_birds",
       "targetAge": "2-7 years",
       "language": "en",
-      "durationSeconds": 5.5,
+      "durationSeconds": 7.4,
       "script": {
-        "hook": "Hmm... Red Color! Laal rang!",
-        "body": "Baby in crimson shirt by wooden easel thinks of red heart and red apple, then holds up bright Red color drawing!",
-        "phonics": "Red Color",
-        "outro": "Red is for Apple, Rose and Love! So bright!"
+        "hook": "Hmm... Let's count! One, Two!",
+        "body": "Adorable 3D Pixar baby mascot explores Number 2 - Two Little Birds (3D Counting)",
+        "phonics": "Number 2 - Two Little Birds (3D Counting)",
+        "outro": "Number 2! Two Sweet Birds! 🐦🐦"
       },
-      "voiceText": "Hmm... Red Color! Laal rang! Red is for Apple, Rose and Love! So bright!",
+      "voiceText": "Number 2! Can you count with me? One, Two! Two sweet singing birds! Great counting!",
       "scenes": [
         {
           "sceneNumber": 1,
-          "title": "Art Studio: Red Color Thought Bubble",
+          "title": "Thinking of Number 2 - Two Little Birds (3D Counting)",
           "visualType": "3d_pixar_thought_bubble",
-          "duration": 2.7,
-          "subtitles": "Hmm... Red Color! Laal rang!",
-          "displayWord": "RED",
-          "displayUrdu": "لال رنگ (Red)"
+          "duration": 3.6,
+          "subtitles": "Hmm... Let's count! One, Two!",
+          "displayWord": "Number 2 - Two Little Birds (3D Counting)",
+          "displayUrdu": "۲ - دو چڑیاں"
         },
         {
           "sceneNumber": 2,
-          "title": "Displaying Red Drawing",
+          "title": "Displaying Number 2 - Two Little Birds (3D Counting) Board",
           "visualType": "3d_pixar_proud_smile",
-          "duration": 2.8,
-          "subtitles": "Red is for Apple, Rose and Love! So bright! ❤️",
-          "displayWord": "RED",
-          "displayUrdu": "سرخ / لال"
+          "duration": 3.9,
+          "subtitles": "Number 2! Two Sweet Birds! 🐦🐦",
+          "displayWord": "Number 2 - Two Little Birds (3D Counting)",
+          "displayUrdu": "۲ - دو چڑیاں"
         }
       ],
       "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_color_red.mp4",
-      "audioUrl": "/storage/kids_videos/short_color_red.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_color_red_thumb.jpg",
+      "videoUrl": "/storage/kids_videos/short_num_2_birds.mp4",
+      "audioUrl": "/storage/kids_videos/short_num_2_birds.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_num_2_birds_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-11-09T14:50:00.000Z"
+      },
+      "creationDate": "2026-11-09T14:50:00.000Z",
+      "completedAt": "2026-11-09T14:50:00.000Z",
+      "youtubeSeoTitle": "Number 2 - Two Little Birds (3D Counting) | 3D Pixar Kids Phonics & Learning #Shorts",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: Number 2 - Two Little Birds (3D Counting)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
+      "topicId": "KID-SHORT-NUM-2",
+      "videoSrc": "/storage/kids_videos/short_num_2_birds.mp4",
+      "audioSrc": "/storage/kids_videos/short_num_2_birds.mp3",
+      "narrationSrc": "/storage/kids_videos/short_num_2_birds.mp3",
+      "title": "Number 2 - Two Little Birds (3D Counting)",
+      "contentType": "Numbers",
+      "verificationStatus": "verified",
+      "shortUrdu": "۲ - دو چڑیاں",
+      "urduTitle": "۲ - دو ننھی چڑیاں",
+      "urduMeaning": "دو (Two)"
+    },
+    {
+      "contentId": "KID-STORY-001-P2",
+      "category": "Kids Stories",
+      "topic": "The Kind Little Bird (Part 2 - Forest Friends Dance)",
+      "topicSlug": "story_bird_part2",
+      "targetAge": "2-8 years",
+      "language": "en",
+      "durationSeconds": 5.5,
+      "script": {
+        "hook": "All the forest friends smiled and danced together! The End.",
+        "body": "Baby points chubby finger to the storybook page smiling joyfully, with clear readable text and dancing forest friends!",
+        "phonics": "Joy & Friendship",
+        "outro": "The End! Great job little star!"
+      },
+      "voiceText": "All the forest friends smiled and danced together! The End.",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Forest Friends Dance: Happy Ending",
+          "visualType": "3d_pixar_storybook_readable_page",
+          "duration": 5.5,
+          "subtitles": "All the forest friends smiled and danced together! The End. 🌟",
+          "displayWord": "THE END",
+          "displayUrdu": "اختتام"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/story_bird_part2.mp4",
+      "audioUrl": "/storage/kids_videos/story_bird_part2.mp3",
+      "thumbnailUrl": "/storage/kids_videos/story_bird_part2_thumb.jpg",
       "copyrightAudit": {
         "status": "verified_100_percent_safe",
         "visualOriginality": "100% Proprietary AI CGI",
@@ -56,20 +109,20 @@
         "youtube2026Ready": true,
         "checkedAt": "2026-10-06T15:03:00.000Z"
       },
-      "creationDate": "2026-10-06T15:03:00.000Z",
-      "completedAt": "2026-10-06T15:03:00.000Z",
-      "youtubeSeoTitle": "Red Color ❤️ | Learn Colors for Toddlers #Shorts #ColorsForKids",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Red Color (Laal Rang - لال رنگ) (Colors)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Colors\n• Voice Narration: \"Hmm... Red Color! Laal rang! Red is for Apple, Rose and Love! So bright!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #ColorsForKids #RedColor #LearningColors #PreschoolActivities #ToddlerArt\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-SHORT-COLOR-1",
-      "videoSrc": "/storage/kids_videos/short_color_red.mp4",
-      "audioSrc": "/storage/kids_videos/short_color_red.mp3",
-      "narrationSrc": "/storage/kids_videos/short_color_red.mp3",
-      "title": "Red Color (Laal Rang - لال رنگ)",
-      "contentType": "Colors",
+      "creationDate": "2026-10-06T13:38:00.000Z",
+      "completedAt": "2026-10-06T13:38:00.000Z",
+      "youtubeSeoTitle": "The Kind Little Bird (Part 2 - Forest Friends Dance) 🐦 | Moral Bedtime Story for Kids #Shorts #KidsStories",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: The Kind Little Bird (Part 2 - Forest Friends Dance) (Kids Stories)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Kids Stories\n• Voice Narration: \"All the forest friends smiled and danced together! The End.\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #BedtimeStories #MoralStories #KidsAnimation #ShortStories #Fairytales #Storytime\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-STORY-001-P2",
+      "videoSrc": "/storage/kids_videos/story_bird_part2.mp4",
+      "audioSrc": "/storage/kids_videos/story_bird_part2.mp3",
+      "narrationSrc": "/storage/kids_videos/story_bird_part2.mp3",
+      "title": "The Kind Little Bird (Part 2 - Forest Friends Dance)",
+      "contentType": "Kids Stories",
       "verificationStatus": "verified",
-      "shortUrdu": "لال رنگ",
-      "urduTitle": "لال رنگ - خوبصورت و چمکدار رنگ",
-      "urduMeaning": "لال رنگ"
+      "shortUrdu": "جنگل کے دوست - ۲",
+      "urduTitle": "جنگل کے دوستوں کا رقص (حصہ ۲)",
+      "urduMeaning": "جنگل کے دوست"
     },
     {
       "contentId": "KID-SHORT-001-A",
@@ -194,75 +247,13 @@
       "shortUrdu": "بی - گیند",
       "urduTitle": "گیند (Ball)",
       "urduMeaning": "گیند"
-    },
-    {
-      "contentId": "KID-SHORT-003-C",
-      "category": "Alphabet",
-      "topic": "C for Cat (3D Drawing Short)",
-      "topicSlug": "short_c_cat",
-      "targetAge": "2-6 years",
-      "language": "en",
-      "durationSeconds": 5.5,
-      "script": {
-        "hook": "Hmm... C for Cat!",
-        "body": "Baby in mint-green shirt sits in cozy fairy-light teepee corner with head tilted, then holds up cute ginger cat drawing!",
-        "phonics": "C is for Cat",
-        "outro": "C for Cat! Cute furry kitty!"
-      },
-      "voiceText": "Hmm... C for Cat! C for Cat! Cute furry kitty!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Baby Thinking: C for Cat",
-          "visualType": "3d_pixar_thought_bubble",
-          "duration": 2.7,
-          "subtitles": "Hmm... C for Cat!",
-          "displayWord": "CAT",
-          "displayUrdu": "بلی (Cat)"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Proud Smile: Holding Cat Drawing",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 2.8,
-          "subtitles": "C for Cat! Cute furry kitty! 🐱",
-          "displayWord": "CAT",
-          "displayUrdu": "بلی"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_c_cat.mp4",
-      "audioUrl": "/storage/kids_videos/short_c_cat.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_c_cat_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-10-06T15:03:00.000Z"
-      },
-      "creationDate": "2026-10-06T12:42:00.000Z",
-      "completedAt": "2026-10-06T12:42:00.000Z",
-      "youtubeSeoTitle": "C for Cat (3D Drawing Short) 🍎 | Learn ABC Phonics for Kids #Shorts #Phonics #LearnABC",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: C for Cat (3D Drawing Short) (Alphabet)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Alphabet\n• Voice Narration: \"Hmm... C for Cat! C for Cat! Cute furry kitty!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #YouTubeShorts #PhonicsSong #LearnABC #AlphabetSong #ToddlerLearning #KidsAnimation #Preschool\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-SHORT-003-C",
-      "videoSrc": "/storage/kids_videos/short_c_cat.mp4",
-      "audioSrc": "/storage/kids_videos/short_c_cat.mp3",
-      "narrationSrc": "/storage/kids_videos/short_c_cat.mp3",
-      "title": "C for Cat (3D Drawing Short)",
-      "contentType": "Alphabet",
-      "verificationStatus": "verified",
-      "shortUrdu": "سی - بلی",
-      "urduTitle": "بلی (Cat)",
-      "urduMeaning": "بلی"
     }
   ],
   "archivedItemsCount": 24,
   "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-11-30T08:49:04.079Z",
-  "nextRotationDueAt": "2026-12-01T08:49:04.079Z",
-  "hoursRemaining": 22.5,
+  "lastRotatedAt": "2026-12-02T08:49:04.079Z",
+  "nextRotationDueAt": "2026-12-03T08:49:04.079Z",
+  "hoursRemaining": 21.9,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",
     "apiProject": "enter-the-world-web-app",

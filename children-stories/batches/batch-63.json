@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-63",
+  "category_code": [
+    "C-049",
+    "C-050"
+  ],
+  "story_codes": [
+    "CS-307",
+    "CS-308",
+    "CS-309",
+    "CS-310",
+    "CS-311"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-307",
+      "category_code": "C-049",
+      "story_number_in_category": 6,
+      "topic": "The Green Apple That Needed Time",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-307-EN",
+          "dir": "ltr",
+          "title": "Zoya's Late-Blooming Red Apple",
+          "story": "Nine-year-old Zoya sat gloomily beside her wooden desk in cool Swat Valley, staring unhappily at her crooked notebook math shapes while older sister Hira drew smooth neat circles effortlessly! \"Everyone else learns fast, while my drawings still look messy!\" Zoya sighed quietly, closing her blue sketchbook early. Seeing Zoya feel discouraged, kind Mother invited her for a peaceful afternoon stroll through Uncle Tariq's sunny hillside apple orchard. Walking beneath leafy green branches dotted with big rosy red apples, observant Zoya pointed upward at one firm small green apple hanging peacefully beside the ripe fruit. \"Did this green apple fail to grow, Ammi?\" Zoya asked softly. Smiling warmly, Mother explained gently that that branch budded slightly later in spring, so its fruit simply needed extra sunny days and morning water to sweeten and blush ruby red! Feeling hopeful immediately, Zoya tied a soft yellow cotton thread loosely on that twig and practiced her shapes calmly for ten minutes every day. Two sunny weeks later, Zoya beamed proudly biting her crisp sweet red apple right beside her neat, steady notebook drawings, grateful that patient steady growth works wonders for every young learner.",
+          "moral": "Everyone grows and learns at their own pace; steady patience brings sweet results.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-307-UR",
+          "dir": "rtl",
+          "title": "وہ ہرا سیب جسے وقت درکار تھا",
+          "story": "نو سالہ زویا ٹھنڈی وادی سوات میں اپنی لکڑی کی میز کے پاس اداس بیٹھی اپنی ٹیڑھی حساب کی شکلیں دیکھ رہی تھی جبکہ بڑی بہن حرا آسانی سے صاف گول دائرے بنا لیتی تھی! زویا نے آہ بھر کر نیلی کاپی بند کر دی اور بولی، \"باقی سب جلدی سیکھ جاتے ہیں، میری تصویریں اب بھی خراب بنتی ہیں!\" زویا کی مایوسی دیکھ کر مہربان امی اسے دوپہر کو طارق چچا کے دھوپ بھرے سیب کے باغ میں چہل قدمی کے لیے لے گئیں۔ بڑے لال سیبوں سے بھری ہری شاخوں کے نیچے چلتے ہوئے زویا نے پکے پھلوں کے پاس لٹکتے ایک چھوٹے سخت ہرے سیب کی طرف اشارہ کر کے پوچھا، \"امی، کیا یہ ہرا سیب بڑھنے میں ناکام رہا؟\" امی نے مسکرا کر سمجھایا کہ اس شاخ پر بہار میں کلی ذرا دیر سے کھلی تھی، اس لیے اسے میٹھا اور سرخ ہونے کے لیے بس تھوڑی اور دھوپ اور پانی چاہیے! امید پا کر زویا نے ٹہنی پر پیلا سوتی دھاگا ڈھیلا باندھا اور روز دس منٹ مشق کی۔ دو ہفتے بعد اس نے صاف تصویروں کے ساتھ میٹھا لال سیب خوشی سے کھایا کہ صبر سے ہر سیکھنے والا نکھر جاتا ہے۔",
+          "moral": "ہر کوئی اپنے وقت اور رفتار سے آگے بڑھتا ہے؛ صبر اور مسلسل مشق ہمیشہ میٹھا نتیجہ دیتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-307-RMU",
+          "dir": "ltr",
+          "title": "Woh Hara Seb Jise Waqt Darkar Tha",
+          "story": "Nau saala Zoya thandi wadi-e-Swat mein apni lakri ki mez ke paas udaas baithi apni terhi hisab ki shaklein dekh rahi thi jabke badi behan Hira aasani se saaf gol daire bana leti thi! Zoya ne aah bhar kar neeli copy band kar di aur boli, \"Baqi sab jaldi seekh jaate hain, meri tasweerein ab bhi kharab banti hain!\" Zoya ki mayusi dekh kar meherban Ammi use dopehar ko Tariq Chacha ke dhoop bhare seb ke bagh mein chahal-qadmi ke liye le gayin. Bade laal sebon se bhari hari shaakhon ke neeche chalte hue Zoya ne pakke phalon ke paas latakte ek chote sakht hare seb ki taraf ishara kar ke poocha, \"Ammi, kya yeh hara seb badhne mein nakaam raha?\" Ammi ne muskura kar samjhaya ke us shaakh par bahar mein kali zara der se khili thi, isliye use meetha aur surkh hone ke liye bas thodi aur dhoop aur paani chahiye! Umeed paa kar Zoya ne tehni par peela sooti dhaaga dheela baandha aur roz das minute mashq ki. Do hafte baad usne saaf tasweeron ke sath meetha laal seb khushi se khaya ke sabar se har seekhne wala nikhar jata hai.",
+          "moral": "Har koi apne waqt aur raftar se aage badhta hai; sabar aur musalsal mashq hamesha meetha nateeja deti hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "green apple needed time story",
+          "learning patience kids tale",
+          "growth mindset app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہرا سیب جسے وقت درکار تھا کہانی",
+          "صبر اور مسلسل مشق",
+          "hara seb jise waqt darkar tha kahani",
+          "bachon ki gratitude stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-308",
+      "category_code": "C-050",
+      "story_number_in_category": 1,
+      "topic": "Sharing Fresh Soup Next Door",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-308-EN",
+          "dir": "ltr",
+          "title": "Bilal's Warm Neighbor Bowl",
+          "story": "On a brisk January evening, chilly wind tapped gently against the living-room glass while ten-year-old Bilal helped Mother stir a steaming steel pot of golden lentil-and-carrot soup. Cozy warmth and fresh cumin aroma filled their bright kitchen happily. Just as Bilal set four deep blue bowls across the table, he glanced through the curtain toward elderly neighbor Grandma Salma's quiet brick house next door. Earlier that morning, Grandma Salma had walked carefully with her wooden cane because damp winter weather made her knee ache softly, leaving her unable to stand long beside the stove. \"Ammi, may we share one warm covered bowl with Grandma Salma right now?\" caring Bilal asked warmly. Smiling proudly at her thoughtful son, Mother ladled steaming golden soup into a neat covered thermos dish alongside two crisp sesame bread rolls! Walking carefully across the garden path together, Bilal rang the brass bell softly. Opening her wooden door wrapped in a wool shawl, Grandma Salma beamed with happy tears, thanking Bilal warmly for brightening her lonely evening. Two days later, feeling stronger, she returned the clean dish filled with crisp homemade almond biscuits and warm neighborly smiles.",
+          "moral": "Sharing warm food with elderly neighbors brings comfort, care, and lasting friendship.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-308-UR",
+          "dir": "rtl",
+          "title": "پڑوسی کو گرم سوپ بانٹنا",
+          "story": "جنوری کی ایک خنک شام ٹھنڈی ہوا کمرے کے شیشے پر دستک دے رہی تھی جبکہ دس سالہ بلال امی کے ساتھ گاجر اور دال کے سنہری سوپ کا بھاپ اڑاتا برتن ہلا رہا تھا۔ زیرے کی خوشبو پورے روشن کچن میں پھیلی ہوئی تھی۔ میز پر چار گہرے نیلے پیالے رکھتے ہوئے بلال نے پردے سے برابر والے گھر میں رہنے والی بزرگ پڑوسن دادی سلمیٰ کا خاموش گھر دیکھا۔ صبح سردی کی وجہ سے ان کے گھٹنے میں ہلکا درد تھا اور وہ چولہے کے پاس زیادہ دیر کھڑی نہیں ہو پا رہی تھیں۔ بلال نے پیار سے پوچھا، \"امی، کیا ابھی ایک گرم ڈھکا پیالہ دادی سلمیٰ کو دے آئیں؟\" امی نے خوش ہو کر تھرماس والے صاف ڈبے میں گرم سوپ اور تل والی دو خستہ روٹیاں رکھ دیں! باغیچے کے راستے سے جا کر بلال نے آہستہ گھنٹی بجائی۔ اونی شال اوڑھے دروازہ کھولتے ہی دادی سلمیٰ کی آنکھوں میں خوشی کی چمک آ گئی اور انہوں نے دعا دی۔ دو دن بعد بہتر ہو کر انہوں نے صاف برتن گھر کے بنے خستہ بادام بسکٹ اور پیاری مسکراہٹوں کے ساتھ واپس کیا۔",
+          "moral": "بیمار یا بزرگ پڑوسیوں کے ساتھ گرم کھانا بانٹنے سے محبت، راحت اور مضبوط تعلق بڑھتا ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-308-RMU",
+          "dir": "ltr",
+          "title": "Padosi Ko Garam Soup Baantna",
+          "story": "January ki ek khunak shaam thandi hawa kamre ke sheeshe par dastak de rahi thi jabke das saala Bilal Ammi ke sath gajar aur daal ke sunehri soup ka bhaap udata bartan hila raha tha. Zeere ki khushbu poore roshan kitchen mein phaili hui thi. Mez par chaar gehre neele pyale rakhte hue Bilal ne parde se barabar wale ghar mein rehne wali buzurg padosan Dadi Salma ka khamosh ghar dekha. Subah sardi ki wajah se unke ghutne mein halka dard tha aur woh choolhe ke paas zyada der khadi nahi ho paa rahi thin. Bilal ne pyar se poocha, \"Ammi, kya abhi ek garam dhaka pyala Dadi Salma ko de aayein?\" Ammi ne khush ho kar thermos wale saaf dabbe mein garam soup aur til wali do khasta rotiyan rakh dein! Bagheeche ke raste se ja kar Bilal ne aahista ghanti bajayi. Ooni shawl odhe darwaza kholte hi Dadi Salma ki aankhon mein khushi ki chamak aa gayi aur unhon ne dua di. Do din baad behtar ho kar unhon ne saaf bartan ghar ke bane khasta badam biscuit aur pyari muskurahaton ke sath wapas kiya.",
+          "moral": "Bimaar ya buzurg padosiyon ke sath garam khana baantne se mohabbat, rahat aur mazboot talluq badhta hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "sharing fresh soup next door story",
+          "caring elderly neighbors kids tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پڑوسی کو سوپ بانٹنا کہانی",
+          "بزرگوں اور پڑوسیوں کا خیال",
+          "padosi ko garam soup baantna kahani",
+          "bachon ki community stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-309",
+      "category_code": "C-050",
+      "story_number_in_category": 2,
+      "topic": "Teaching Grandpa How to Video Call",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-309-EN",
+          "dir": "ltr",
+          "title": "Amina's Three-Step Picture Card",
+          "story": "On Saturday afternoon, nine-year-old Amina walked into the sunny porch and found seventy-year-old Grandpa Kareem staring quietly at his new black smartphone resting beside his teacup. Grandpa missed Uncle Tariq and baby cousin Mina living far away in Lahore! Earlier, hurried cousin Yasir had tapped quickly across five tiny screen menus shouting \"Easy!\" leaving Grandpa completely confused and embarrassed to touch anything. Sitting gently beside Grandpa's rocking chair instead of grabbing the phone away, patient Amina smiled warmly and brought out thick white index cards and bold colored markers. Drawing three big friendly symbols clearly step by step, Amina showed Grandpa how to tap the blue chat square, find Uncle Tariq's smiling photo, and press the green camera button—letting Grandpa practice every tap calmly himself twice! Seconds later, happy chimes rang, and baby Mina waved excitedly from the bright glass screen blowing joyful kisses! Laughing proudly after pressing the red hang-up circle cleanly himself, Grandpa hugged Amina warmly, keeping her cheerful three-step card tucked safely inside his glasses case so he could call family independently whenever he missed their smiling faces. Later, Grandpa proudly dialed Aunt Fatima too!",
+          "moral": "Patience and clear visual steps help elders feel confident learning new skills.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-309-UR",
+          "dir": "rtl",
+          "title": "دادا جان کو ویڈیو کال کرنا سکھانا",
+          "story": "ہفتے کی دوپہر نو سالہ آمنہ برآمدے میں آئی تو دیکھا کہ ستر سالہ دادا کریم چائے کے کپ کے پاس رکھے اپنے نئے کالے فون کو خاموشی سے دیکھ رہے تھے۔ دادا جان کو لاہور میں رہنے والے طارق چچا اور ننھی مینا کی یاد آ رہی تھی! کچھ دیر پہلے جلدباز یاسر نے جلدی جلدی پانچ چھوٹے خانے دبا کر \"بہت آسان ہے!\" کہا تھا، جس سے دادا جان الجھن اور جھجک محسوس کرنے لگے۔ فون چھیننے کے بجائے صابر آمنہ پیار سے دادا جان کی کرسی کے پاس بیٹھی اور موٹے سفید کارڈ پر رنگین قلم سے تین بڑے نشان بنائے: نیلا ڈبہ دبانا، طارق چچا کی مسکراتی تصویر چننا، اور ہرے کیمرے والا بٹن دبانا، اور دادا جان کو خود دو بار آرام سے مشق کرائی! چند سیکنڈ میں گھنٹی بجی اور ننھی مینا اسکرین سے ہاتھ ہلا کر خوشی سے ہنسنے لگی! لال بٹن سے کال بند کر کے دادا جان نے فخر سے آمنہ کو گلے لگایا، وہ آسان کارڈ چشمے کے ڈبے میں سنبھالا، اور بعد میں خود فاطمہ پھوپھو کو بھی ویڈیو کال ملا کر سب سے خوشگوار باتیں کیں اور دل خوش کیا۔",
+          "moral": "صبر اور واضح آسان مراحل سے بزرگوں کو نئی چیزیں سکھانے سے ان کا اعتماد بڑھتا ہے اور دل خوش ہوتا ہے۔",
+          "word_count": 192
+        },
+        "rmu": {
+          "lang_code": "CS-309-RMU",
+          "dir": "ltr",
+          "title": "Dada Jaan Ko Video Call Karna Sikhana",
+          "story": "Hafte ki dopehar nau saala Amina baramde mein aayi toh dekha ke sattar saala Dada Kareem chai ke cup ke paas rakhe apne naye kaale phone ko khamoshi se dekh rahe the. Dada Jaan ko Lahore mein rehne wale Tariq Chacha aur nanhi Mina ki yaad aa rahi thi! Kuch der pehle jald-baaz Yasir ne jaldi jaldi paanch chote khane daba kar \"Bohot aasan hai!\" kaha tha, jisse Dada Jaan uljhan aur jhijhak mehsoos karne lage. Phone chheenne ke bajaye sabir Amina pyar se Dada Jaan ki kursi ke paas baithi aur mote safed card par rangeen qalam se teen bade nishan banaye: neela dabba dabana, Tariq Chacha ki muskurati tasweer chunna, aur hare camera wala button dabana, aur Dada Jaan ko khud do baar aaram se mashq karayi! Chand second mein ghanti baji aur nanhi Mina screen se haath hila kar khushi se hansne lagi! Laal button se call band kar ke Dada Jaan ne fakhar se Amina ko gale lagaya, woh aasan card chashme ke dabbe mein sambhala, aur baad mein khud Fatima Phuppo ko bhi video call mila kar sab se khushgawar baatein kein aur dil khush kiya.",
+          "moral": "Sabar aur wazeh aasan marahil se buzurgon ko nayi cheezein sikhane se unka aitemad badhta hai aur dil khush hota hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "teaching grandpa video call story",
+          "helping elders technology kids tale",
+          "family app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادا جان کو ویڈیو کال سکھانا کہانی",
+          "بزرگوں کے ساتھ صبر",
+          "dada jaan ko video call karna sikhana kahani",
+          "bachon ki community stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-310",
+      "category_code": "C-050",
+      "story_number_in_category": 3,
+      "topic": "Cleaning the Mohalla Park Together",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-310-EN",
+          "dir": "ltr",
+          "title": "Forty Minutes in Sunny Lane Park",
+          "story": "On Sunday morning, ten-year-old Hamza and eight-year-old Sara carried their wooden badminton rackets eagerly into Sunny Lane Mohalla Park! Stopping just past the green iron gate, both siblings frowned sadly looking around their favorite grassy playground. Empty snack wrappers, dry fallen neem twigs, and dusty paper cups littered the sandpit while thick dust coated the yellow slide. Grumbling loudly, neighbor Yasir turned back saying, \"Nobody cleaned this messy park, let us go home!\" Pausing thoughtfully, sensible Hamza smiled brightly: \"Our neighborhood park belongs to every family here—if six kids work forty minutes together, we can make it shine again!\" Calling Uncle Bashir kindly to supervise safely, Hamza, Sara, and four street friends pulled on thick cloth garden gloves right away. Even Yasir joined eagerly holding a wide burlap sack! Gathering scattered wrappers cleanly into trash bags, stacking dry twigs neatly for compost, wiping down dusty swings with damp rags, and hanging one painted \"Keep Our Park Clean\" wooden sign transformed the playground swiftly! Soon, smiling neighbors stepped outside carrying cool pitchers of lemon juice, cheering the kids joyfully while bright shuttlecocks soared cleanly across their spotless, welcoming neighborhood lawn.",
+          "moral": "Taking shared responsibility and teaming up together keeps neighborhood parks bright and welcoming.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-310-UR",
+          "dir": "rtl",
+          "title": "محلے کا پارک مل کر صاف کرنا",
+          "story": "اتوار کی صبح دس سالہ حمزہ اور آٹھ سالہ سارہ لکڑی کے بیڈمنٹن ریکٹ اٹھائے خوشی سے محلے کے پارک میں آئے! ہرے لوہے کے دروازے سے اندر قدم رکھتے ہی دونوں اداس ہو گئے۔ ریت پر خالی ریپر، نیم کی سوکھی ٹہنیاں اور کاغذی کپ بکھرے تھے، جبکہ پیلے جھولے پر دھول جمی تھی۔ پڑوسی یاسر نے جھنجھلا کر کہا، \"یہ گندا پارک کسی نے صاف نہیں کیا، چلو گھر چلتے ہیں!\" سمجھدار حمزہ نے مسکرا کر کہا، \"محلے کا یہ پارک ہم سب کا ہے—اگر چھ بچے چالیس منٹ مل کر کام کریں تو یہ پھر چمک اٹھے گا!\" بشیر چچا کی نگرانی میں حمزہ، سارہ اور گلی کے چار دوستوں نے کپڑے کے دستانے پہنے، اور یاسر بھی بڑا تھیلا تھام کر شامل ہو گیا! ریپر تھیلوں میں ڈالنے، سوکھی ٹہنیاں سمیٹنے، گیلے کپڑے سے جھولے پونچھنے اور \"پارک صاف رکھیں\" کا لکڑی والا بورڈ لگانے سے میدان چمک اٹھا! جلد ہی مسکراتے پڑوسی ٹھنڈے لیموں پانی کے جگ لے آئے، بچوں کو شاباش دی اور صاف گھاس پر سب نے خوشی سے بیڈمنٹن کھیلا اور صاف ستھرے پارک میں مل جل کر خوب مزہ کیا۔",
+          "moral": "اپنے محلے کی مشترکہ ذمہ داری اٹھانے اور مل جل کر کام کرنے سے پارک صاف اور خوشگوار رہتے ہیں۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-310-RMU",
+          "dir": "ltr",
+          "title": "Mohalle Ka Park Mil Kar Saaf Karna",
+          "story": "Itwar ki subah das saala Hamza aur aath saala Sara lakri ke badminton racket uthaye khushi se mohalle ke park mein aaye! Hare lohe ke darwaze se andar qadam rakhte hi dono udaas ho gaye. Rait par khali wrapper, neem ki sookhi tehniyan aur kaghazi cup bikhre the, jabke peele jhoole par dhool jami thi. Padosi Yasir ne jhunjhla kar kaha, \"Yeh ganda park kisi ne saaf nahi kiya, chalo ghar chalte hain!\" Samajhdar Hamza ne muskura kar kaha, \"Mohalle ka yeh park hum sab ka hai—agar chhe bache chalis minute mil kar kaam karein toh yeh phir chamak uthe ga!\" Bashir Chacha ki nigrani mein Hamza, Sara aur gali ke chaar doston ne kapre ke dastane pehne, aur Yasir bhi bada thaila thaam kar shamil ho gaya! Wrapper thailon mein daalne, sookhi tehniyan sametne, geele kapre se jhoole ponchhne aur \"Park Saaf Rakhein\" ka lakri wala board lagane se maidan chamak utha! Jald hi muskurate padosi thande leemu paani ke jug le aaye, bachon ko shabash di aur saaf ghaas par sab ne khushi se badminton khela aur saaf suthre park mein mil jul kar khoob maza kiya.",
+          "moral": "Apne mohalle ki mushtarka zimmedari uthane aur mil jul kar kaam karne se park saaf aur khushgawar rehte hain.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cleaning mohalla park together story",
+          "neighborhood teamwork kids tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "محلے کا پارک صاف کرنا کہانی",
+          "صفائی اور ٹیم ورک",
+          "mohalle ka park mil kar saaf karna kahani",
+          "bachon ki community stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-311",
+      "category_code": "C-050",
+      "story_number_in_category": 4,
+      "topic": "Water Bowls on Hot Summer Roofs",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-311-EN",
+          "dir": "ltr",
+          "title": "Tariq's Shaded Clay Bird Bowls",
+          "story": "During a scorching June afternoon in sunny Lahore, eight-year-old Tariq sat comfortably beneath a spinning porch fan sipping icy mint water. Stepping briefly onto the rooftop staircase to fetch dry towels, observant Tariq froze watching two dusty brown sparrows perched upon the warm brick parapet, drooping their wings and panting silently with tiny open beaks! Every street puddle had dried completely under hot midday sun! Remembering Grandma Fatima's gentle reminder that thirsty backyard birds share our neighborhood too, kind Tariq hurried downstairs straight to Mother and Aunt Nadia! Together that evening, they soaked four wide, shallow clay water bowls cleanly in cool water so the porous earthenware kept drinking water naturally fresh and chilled. Next sunrise, Tariq tucked one wide clay bowl safely inside the shaded corner beneath their neem overhang and invited three friendly neighbors along the lane to set bowls upon their shaded terraces too! Every morning after rinsing the bowls spotless, Tariq smiled joyfully watching chirping doves, sparrows, and yellow butterflies refresh themselves safely, filling hot summer rooftops across the whole street with happy grateful bird songs and gentle cool splashes across sunny July afternoons!",
+          "moral": "Small acts of neighborhood kindness protect thirsty birds and bring joyful songs back home.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-311-UR",
+          "dir": "rtl",
+          "title": "گرمیوں کی چھتوں پر پانی کے پیالے",
+          "story": "جون کی تپتی دوپہر لاہور میں آٹھ سالہ طارق برآمدے کے پنکھے کے نیچے بیٹھا پودینے والا ٹھنڈا پانی پی رہا تھا۔ خشک تولیے لانے کے لیے جیسے ہی وہ چھت کی سیڑھیوں پر آیا، طارق رک گیا کیونکہ گرم اینٹوں کی منڈیر پر دو بھوری چڑیاں پر گرائے کھلی چونچ سے پیاس کے مارے ہانپ رہی تھیں! تیز دھوپ میں گلی کا سارا پانی سوکھ چکا تھا! دادی فاطمہ کی نصیحت یاد کر کے کہ پیاسے پرندے بھی ہمارے محلے کا حصہ ہیں، طارق فوراً نیچے امی اور نادیہ خالہ کے پاس آیا! شام کو سب نے مٹی کے چار چوڑے اور کم گہرے پیالے صاف پانی میں بھگوئے تاکہ ان میں پانی قدرتی طور پر ٹھنڈا رہے۔ اگلی صبح طارق نے نیم کے سائے میں ایک پیالہ رکھا اور گلی کے تین پڑوسیوں سے بھی ان کی چھتوں کے سائے میں پیالے رکھوا دیے! روز صبح پیالے دھو کر تازہ پانی بھرنے سے فاختائیں، چڑیاں اور پیلی تتلیاں خوشی سے پانی پینے لگیں اور پوری گلی کی چھتیں پرندوں کے میٹھے گیتوں سے گونج اٹھیں اور ہر کسی کے دل کو بے حد ٹھنڈک اور خوشی محسوس ہوئی۔",
+          "moral": "گرمیوں میں پرندوں کے لیے پانی رکھنے جیسی چھوٹی ہمدردی پورے محلے میں رحمت اور خوشی لاتی ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-311-RMU",
+          "dir": "ltr",
+          "title": "Garmiyon Ki Chhaton Par Paani Ke Pyale",
+          "story": "June ki tapti dopehar Lahore mein aath saala Tariq baramde ke pankhe ke neeche baitha podeene wala thanda paani pi raha tha. Khushk tauliye laane ke liye jaise hi woh chhat ki seedhiyon par aaya, Tariq ruk gaya kyunki garam eenton ki mundair par do bhoori chidiyan par giraye khuli chonch se pyas ke maare haanp rahi thin! Tez dhoop mein gali ka saara paani sookh chuka tha! Dadi Fatima ki naseehat yaad kar ke ke pyase parinde bhi hamare mohalle ka hissa hain, Tariq fauran neeche Ammi aur Nadia Khala ke paas aaya! Shaam ko sab ne mitti ke chaar chaude aur kam gehre pyale saaf paani mein bhigoye taake unmein paani qudrati taur par thanda rahe. Agli subah Tariq ne neem ke saye mein ek pyala rakha aur gali ke teen padosiyon se bhi unki chhaton ke saye mein pyale rakhwa diye! Roz subah pyale dho kar taza paani bharne se fakhtayein, chidiyan aur peeli titliyan khushi se paani peene lagin aur poori gali ki chhatein parindon ke meethe geeton se goonj uthin aur har kisi ke dil ko be-had thandak aur khushi mehsoos hui.",
+          "moral": "Garmiyon mein parindon ke liye paani rakhne jaisi choti hamdardi poore mohalle mein rehmat aur khushi laati hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "water bowls hot summer roofs story",
+          "thirsty birds kindness kids tale",
+          "community app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "گرمیوں کی چھتوں پر پانی کے پیالے کہانی",
+          "پرندوں سے ہمدردی",
+          "garmiyon ki chhaton par paani ke pyale kahani",
+          "bachon ki community stories"
+        ]
+      }
+    }
+  ]
+}

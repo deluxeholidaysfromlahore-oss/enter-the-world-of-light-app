@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-51",
+  "category_code": [
+    "C-041",
+    "C-042"
+  ],
+  "story_codes": [
+    "CS-247",
+    "CS-248",
+    "CS-249",
+    "CS-250",
+    "CS-251"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-247",
+      "category_code": "C-041",
+      "story_number_in_category": 7,
+      "topic": "Learning Neat Calligraphy with Grandma",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-247-EN",
+          "dir": "ltr",
+          "title": "Tariq's Reed Pen Greeting Card",
+          "story": "Nine-year-old Tariq loved drawing colorful space rockets, yet his handwritten greeting cards always looked messy, slanted, and cramped! On Thursday afternoon, Tariq rushed across a folded white card in thirty seconds to wish his cousin Bilal happy birthday, squeezing huge crooked letters right off the bottom edge! Looking closely at his smudged marker page, Tariq sighed loudly, wanting to crumple the card into the round metal corner bin. Sitting calmly beside the sunny kitchen window, Grandma Fatima smiled warmly and set down a smooth bamboo reed pen, an ink bottle, and a sheet of neat ruled practice paper. \"Beautiful calligraphy is not about racing quickly, Tariq,\" Grandma explained gently. \"Slow breathing and steady calm fingers give every letter clear room to shine!\" Dipping the bamboo pen carefully, Tariq practiced slow downward strokes line by line. Suddenly, one heavy ink drop splattered onto his corner margin! Before Tariq frowned, smiling Grandma gently brushed two green strokes around the dot, turning the smudge into a charming tiny berry leaf! Encouraged immediately, patient Tariq wrote his cleanest, neatest card ever, beaming proudly when Bilal framed it beside his sunny bedroom study desk.",
+          "moral": "Patience, calm focus, and gentle practice turn messy writing into graceful art.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-247-UR",
+          "dir": "rtl",
+          "title": "دادی جان کے ساتھ خوشخطی سیکھنا",
+          "story": "نو سالہ طارق کو خلائی راکٹ کی رنگین تصویریں بنانا بہت پسند تھا، مگر اس کے ہاتھ سے لکھے مبارکبادی کارڈ ہمیشہ بے ترتیب، ترچھے اور تنگ لگتے تھے! جمعرات کی دوپہر طارق نے اپنے کزن بلال کو سالگرہ کی مبارکباد دینے کے لیے تیس سیکنڈ میں سفید کارڈ پر جلدی جلدی لکھا، اور بڑے ٹیڑھے حروف نیچے کنارے سے باہر نکل گئے! گندے نشان دیکھ کر طارق نے آہ بھری اور کارڈ کچرے کے گول ڈبے میں پھینکنے لگا۔ روشن کچن کی کھڑکی کے پاس بیٹھی دادی فاطمہ مسکرائیں اور انہوں نے بانس کا ہموار قلم، سیاہی کی دوات اور لکیروں والا صاف کاغذ میز پر رکھا۔ دادی جان نے نرمی سے کہا، \"طارق، خوشخطی دوڑ لگانے کا نام نہیں ہے! آرام سے سانس اور ٹھہراؤ کے ساتھ چلنے والی انگلیاں ہر حرف کو نکھار دیتی ہیں!\" قلم احتیاط سے ڈبو کر طارق نے سطر بہ سطر آہستہ مشق کی۔ اچانک سیاہی کا ایک بڑا قطرہ کونے میں گر گیا! اس سے پہلے کہ طارق اداس ہوتا، دادی جان نے اس نقطے کے گرد دو ہری پتیاں بنا کر اسے خوبصورت پھول بنا دیا! حوصلہ پا کر صابر طارق نے اپنا سب سے صاف کارڈ لکھا، جسے بلال نے خوشی سے اپنی میز کے پاس سجا لیا۔",
+          "moral": "صبر، ٹھہراؤ اور آرام سے کی گئی مشق بے ترتیب لکھائی کو بھی خوبصورت خوشخطی بنا دیتی ہے۔",
+          "word_count": 208
+        },
+        "rmu": {
+          "lang_code": "CS-247-RMU",
+          "dir": "ltr",
+          "title": "Dadi Jaan Ke Sath Khush-Khati Seekhna",
+          "story": "Nau saala Tariq ko khalai rocket ki rangeen tasweerein banana bohot pasand tha, magar uske haath se likhe mubarakbadi card hamesha be-tarteeb, tirche aur tang lagte the! Jumerat ki dopehar Tariq ne apne cousin Bilal ko saalgirah ki mubarakbad dene ke liye tees second mein safed card par jaldi jaldi likha, aur bade terhe huroof neeche kinare se bahar nikal gaye! Gande nishan dekh kar Tariq ne aah bhari aur card kachre ke gol dabbe mein phenkne laga. Roshan kitchen ki khidki ke paas baithi Dadi Fatima muskurayin aur unhon ne baans ka hamwar qalam, syahi ki dawat aur lakeeron wala saaf kaghaz mez par rakha. Dadi Jaan ne narmi se kaha, \"Tariq, khush-khati daud lagane ka naam nahi hai! Aaram se saans aur thehrao ke sath chalne wali ungliyan har harf ko nikhar deti hain!\" Qalam ehtiyat se dubo kar Tariq ne satar ba satar aahista mashq ki. Achanak syahi ka ek bada qatra kone mein gir gaya! Isse pehle ke Tariq udaas hota, Dadi Jaan ne us nuqte ke gird do hari pattiyan bana kar use khoobsurat phool bana diya! Hausla paa kar sabir Tariq ne apna sab se saaf card likha, jise Bilal ne khushi se apni mez ke paas saja liya.",
+          "moral": "Sabar, thehrao aur aaram se ki gayi mashq be-tarteeb likhai ko bhi khoobsurat khush-khati bana deti hai.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "learning neat calligraphy grandma story",
+          "patience handwriting kids tale",
+          "art app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دادی جان کے ساتھ خوشخطی کہانی",
+          "صبر اور خوبصورت لکھائی",
+          "dadi jaan ke sath khush khati seekhna kahani",
+          "bachon ki art stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-248",
+      "category_code": "C-041",
+      "story_number_in_category": 8,
+      "topic": "The Cardboard Puppet Theater",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-248-EN",
+          "dir": "ltr",
+          "title": "Hira and Zain's Box Stage",
+          "story": "During school summer break, eight-year-old cousins Hira and Zain wanted to host an exciting afternoon story play for five younger neighborhood kids! Sitting on the porch steps, Zain sighed sadly, \"We have zero painted wooden stages, velvet curtains, or shiny store puppets!\" Walking past the tidy storeroom door, observant Hira suddenly beamed brightly seeing a tall, empty brown cardboard appliance box! Immediately asking Uncle Kareem kindly for help with sturdy craft scissors, both cousins cut out a neat rectangular stage window across the front panel. Next, Hira draped a bright red cotton scarf across a smooth bamboo stick to make real opening stage curtains, while Zain sketched smiling garden sparrows and cheerful green tortoises on thick card paper taped tightly to wooden ice-cream sticks! Placing a small table lamp softly behind the cardboard box as a warm sunset spotlight, Hira and Zain knelt quietly out of sight and performed a funny original story about sharing sweet strawberries! Watching the lively shadow puppets dance cleanly across the glowing cardboard window, every little neighbor clapped excitedly, proving bright imagination turns simple empty boxes into unforgettable magic and joyful backyard theater shows.",
+          "moral": "Bright imagination and teamwork turn ordinary boxes into wonderful creative stages.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-248-UR",
+          "dir": "rtl",
+          "title": "گتے کا پیارا کٹھ پتلی تھیٹر",
+          "story": "گرمیوں کی چھٹیوں میں آٹھ سالہ کزن حرا اور زین محلے کے پانچ چھوٹے بچوں کے لیے کہانی والا مزے دار تماشا پیش کرنا چاہتے تھے! برآمدے کی سیڑھی پر بیٹھے زین نے اداسی سے کہا، \"ہمارے پاس نہ لکڑی کا اسٹیج ہے، نہ مخملی پردے اور نہ ہی دکان والی کٹھ پتلیاں!\" اسٹور کے صاف دروازے کے پاس سے گزرتے ہوئے حرا نے گتے کا ایک بڑا خالی ڈبہ دیکھا تو خوشی سے مسکرا دی! فوراً کریم چچا کی مدد سے مضبوط قینچی لے کر دونوں نے ڈبے کے سامنے والی طرف ایک چوکور اسٹیج کی کھڑکی کاٹ لی۔ پھر حرا نے لال سوتی دوپٹہ بانس کی لکڑی پر لٹکا کر اسٹیج کے پردے بنائے، جبکہ زین نے موٹے گتے پر مسکراتی چڑیاں اور ہرے کچھوے بنا کر آئس کریم کی لکڑی والی تیلیوں پر چپکا دیے! ڈبے کے پیچھے چھوٹا میز والا لیمپ روشن کر کے دونوں نیچے چھپ گئے اور میٹھے پھل بانٹنے کی مزے دار کہانی سنائی! روشن کھڑکی میں ناچتے کھلونوں کو دیکھ کر سارے بچوں نے خوشی سے تالیاں بجائیں کہ تخیل خالی ڈبوں کو بھی جادوئی اسٹیج بنا دیتا ہے، اور زین اور حرا نے سب کا شکریہ ادا کیا۔",
+          "moral": "اچھی تخیل اور مل جل کر کام کرنے سے عام خالی ڈبے بھی شاندار تخلیقی اسٹیج بن جاتے ہیں۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-248-RMU",
+          "dir": "ltr",
+          "title": "Gatte Ka Pyara Kath-Putli Theater",
+          "story": "Garmiyon ki chhuttiyon mein aath saala cousin Hira aur Zain mohalle ke paanch chote bachon ke liye kahani wala mazedaar tamasha pesh karna chahte the! Baramde ki seedhi par baithe Zain ne udasi se kaha, \"Hamare paas na lakri ka stage hai, na makhmali parde aur na hi dukaan wali kath-putliyan!\" Store ke saaf darwaze ke paas se guzarte hue Hira ne gatte ka ek bada khali dabba dekha toh khushi se muskura di! Fauran Kareem Chacha ki madad se mazboot qainchi le kar dono ne dabbe ke saamne wali taraf ek chaukor stage ki khidki kaat li. Phir Hira ne laal sooti dupatta baans ki lakri par latka kar stage ke parde banaye, jabke Zain ne mote gatte par muskurati chidiyan aur hare kachhue bana kar ice-cream ki lakri wali teeliyon par chipka diye! Dabbe ke peeche chota mez wala lamp roshan kar ke dono neeche chhup gaye aur meethe phal baantne ki mazedaar kahani sunayi! Roshan khidki mein naachte khilonon ko dekh kar saare bachon ne khushi se taliyan bajayin ke takhayyul khali dabbon ko bhi jadui stage bana deta hai. Zain aur Hira ne sab ka shukriya ada kiya.",
+          "moral": "Achi takhayyul aur mil jul kar kaam karne se aam khali dabbay bhi shandar takhleeqi stage ban jaate hain.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cardboard puppet theater story",
+          "creative DIY kids tale",
+          "art dreams app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "گتے کا کٹھ پتلی تھیٹر کہانی",
+          "تخیل اور دستکاری",
+          "gatte ka kath putli theater kahani",
+          "bachon ki art stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-249",
+      "category_code": "C-042",
+      "story_number_in_category": 1,
+      "topic": "The Sandwich Step-by-Step Bug",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-249-EN",
+          "dir": "ltr",
+          "title": "Sana's Robot Sandwich Instructions",
+          "story": "Ten-year-old Bilal loved showing his seven-year-old sister Sana how computer programs think! Sitting at the sunny kitchen table before lunch, Bilal grinned warmly and asked, \"Want to play Robot Programmer while making cucumber cheese sandwiches?\" Eagerly nodding yes, Sana agreed to give exact voice instructions while Bilal moved strictly like a metal robot obeying every spoken step literally! \"Step one: put butter onto bread!\" Sana ordered cheerfully. Staring straight ahead smoothly like a robot, Bilal picked up the entire unopened plastic bread bag and balanced the sealed glass butter jar flat on top of the wrapper! Giggling loudly, Sana realized she forgot important clear tiny steps! Starting again carefully, Sana spoke slowly: \"Step one: open the plastic bread bag and place two slices flat on the plate!\" Next, she told Robot Bilal to scoop soft butter, yet forgot which end of the butter knife to use, making Bilal tap the blunt wooden handle playfully! Laughing together, Sana fixed every single missed instruction step by step in neat exact order, creating two delicious sandwiches and learning how clean algorithms squash funny bugs every time while smiling proudly over lunch.",
+          "moral": "Clear step-by-step thinking helps computers and people avoid silly mistakes.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-249-UR",
+          "dir": "rtl",
+          "title": "سینڈوچ بنانے والی مرحلہ وار غلطی",
+          "story": "دس سالہ بلال کو اپنی سات سالہ بہن ثنا کو یہ سکھانا بہت پسند تھا کہ کمپیوٹر پروگرام کیسے سوچتے ہیں! دوپہر کے کھانے سے پہلے کچن کی میز پر بیٹھے بلال نے مسکرا کر پوچھا، \"کیا کھیرے پنیر والے سینڈوچ بناتے ہوئے روبوٹ پروگرامر والا کھیل کھیلیں؟\" ثنا خوشی سے مان گئی کہ وہ بالکل صحیح ہدایات بولے گی اور بلال دھاتی روبوٹ کی طرح ہر حکم پر چلے گا! ثنا نے خوشی سے کہا، \"پہلا قدم: روٹی پر مکھن لگاؤ!\" بلال نے روبوٹ بن کر پورا بند ڈبل روٹی والا پلاسٹک تھیلا اٹھایا اور بند شیشے والی مکھن کی بوتل تھیلے کے اوپر رکھ دی! ہنستے ہوئے ثنا کو احساس ہوا کہ اس نے چھوٹے ضروری قدم چھوڑ دیے تھے! دوبارہ احتیاط سے ثنا نے آہستہ کہا، \"پہلا قدم: پلاسٹک کا تھیلا کھولو اور پلیٹ میں دو ٹکڑے سیدھے رکھو!\" پھر اس نے مکھن لگانے کو کہا مگر چھری کا سرا بتانا بھول گئی تو بلال نے لکڑی کا دستہ چلا دیا! دونوں نے ہنس کر ہر چھوٹی غلطی قدم بہ قدم درست کی، اور دو مزیدار سینڈوچ تیار کر کے سیکھا کہ صاف ترتیب ہر گڑبڑ دور کر دیتی ہے۔",
+          "moral": "واضح اور قدم بہ قدم سوچنے سے کمپیوٹر اور انسان دونوں کی غلطیاں ختم ہو جاتی ہیں۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-249-RMU",
+          "dir": "ltr",
+          "title": "Sandwich Banane Wali Marhalawar Ghalti",
+          "story": "Das saala Bilal ko apni saat saala behan Sana ko yeh sikhana bohot pasand tha ke computer program kaise sochte hain! Dopehar ke khane se pehle kitchen ki mez par baithe Bilal ne muskura kar poocha, \"Kya kheere paneer wale sandwich banate hue robot programmer wala khel khelein?\" Sana khushi se maan gayi ke woh bilkul sahi hidayat bole gi aur Bilal dhaati robot ki tarah har hukam par chale ga! Sana ne khushi se kaha, \"Pehla qadam: roti par makhan lagao!\" Bilal ne robot ban kar poora band double-roti wala plastic thaila uthaya aur band sheeshe wali makhan ki botal thaile ke upar rakh di! Hanste hue Sana ko ehsaas hua ke usne chote zaroori qadam chhod diye the! Dobara ehtiyat se Sana ne aahista kaha, \"Pehla qadam: plastic ka thaila kholo aur plate mein do tukde seedhe rakho!\" Phir usne makhan lagane ko kaha magar chhuri ka sira batana bhool gayi toh Bilal ne lakri ka dasta chala diya! Dono ne hans kar har choti ghalti qadam ba qadam durust ki, aur do mazedaar sandwich tayar kar ke seekha ke saaf tarteeb har gadbad door kar deti hai.",
+          "moral": "Wazeh aur qadam ba qadam sochne se computer aur insaan dono ki ghaltiyan khatam ho jaati hain.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "sandwich step by step bug story",
+          "coding algorithms kids tale",
+          "logic app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "سینڈوچ بنانے والا کوڈنگ کھیل کہانی",
+          "ترتیب اور منطق",
+          "sandwich banane wali ghalti coding kahani",
+          "bachon ki coding stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-250",
+      "category_code": "C-042",
+      "story_number_in_category": 2,
+      "topic": "Debugging the Garden Sprinkler",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-250-EN",
+          "dir": "ltr",
+          "title": "Hamza's Three-Step Sprinkler Check",
+          "story": "On a warm Sunday morning, nine-year-old Hamza stepped outdoors to water Grandpa Bashir's rose garden using the spinning brass lawn sprinkler! Turning the main wall tap wide open, Hamza frowned immediately, only tiny weak drops dribbled sadly onto the dry bricks while distant rosebushes stayed thirsty! Grabbing a big metal wrench eagerly, impatient Hamza shouted, \"Let us unscrew the entire sprinkler pipe right now!\" Smiling calmly, Uncle Tariq gently stopped Hamza's hand and shared a smart coding trick called debugging: \"Never tear everything apart blindly; check one step in order from start to finish!\" Starting calmly at Step One, they unhooked the garden hose at the wall tap, strong clear water rushed cleanly out, proving the main pipe worked fine! Walking slowly along the green rubber hose for Step Two, sharp-eyed Hamza spotted a heavy terracotta flower pot pinching the middle hose flat! Lifting the pot smoothly improved the flow, yet the sprinkler still sputtered softly! Checking Step Three at the brass sprinkler cap, Hamza pulled out two tiny dry neem twigs blocking the spray holes, and cool sparkling water arched joyfully across the bright blooming roses across Grandpa's sunny lawn!",
+          "moral": "Checking one step in order finds and fixes hidden problems cleanly.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-250-UR",
+          "dir": "rtl",
+          "title": "باغ کے فوارے کی خرابی ڈھونڈنا",
+          "story": "اتوار کی گرم صبح نو سالہ حمزہ دادا بشیر کے گلاب کے باغ کو گھومنے والے پیتل کے فوارے سے پانی دینے باہر نکلا! دیوار والا نل پورا کھولتے ہی حمزہ حیران رہ گیا، کیونکہ فوارے سے صرف ہلکے کمزور قطرے ٹپک رہے تھے اور دور لگے گلاب کے پودے پیاسے تھے! جلدی میں لوہے کا بڑا رینچ اٹھا کر بے صبرے حمزہ نے کہا، \"ابھی پورا پائپ کھول دیتے ہیں!\" طارق چچا نے مسکرا کر پیار سے حمزہ کا ہاتھ روکا اور کوڈنگ کا ایک زبردست اصول بتایا جسے خرابیاں ڈھونڈنا کہتے ہیں: \"کبھی سب کچھ ایک دم مت کھولو، شروع سے آخر تک ایک ایک مرحلہ چیک کرو!\" پہلے مرحلے میں انہوں نے دیوار کے نل پر پائپ الگ کیا تو صاف تیز پانی نکلا، یعنی نل بالکل ٹھیک تھا! دوسرے مرحلے میں ہرے ربڑ کے پائپ کے ساتھ چلتے ہوئے حمزہ نے دیکھا کہ درمیان میں مٹی کا ایک بھاری گملہ پائپ کو دبا رہا تھا! گملہ ہٹانے سے پانی بڑھا مگر فوارہ پھر بھی رک رک کر چلا! تیسرے مرحلے میں فوارے کے منہ سے نیم کی دو سوکھی تنکیاں نکالتے ہی ٹھنڈا چمکتا پانی گلاب کے پودوں پر خوشی سے برسنے لگا!",
+          "moral": "شروع سے آخر تک ایک ایک مرحلہ ترتیب سے جانچنے پر چھپی ہوئی خرابی آسانی سے مل جاتی ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-250-RMU",
+          "dir": "ltr",
+          "title": "Bagh Ke Faware Ki Kharabi Dhoondna",
+          "story": "Itwar ki garam subah nau saala Hamza Dada Bashir ke gulab ke bagh ko ghoomne wale peetal ke faware se paani dene bahar nikla! Deewar wala nal poora kholte hi Hamza hairan reh gaya, kyunki faware se sirf halke kamzor qatre tapak rahe the aur door lage gulab ke paude pyase the! Jaldi mein lohe ka bada wrench utha kar be-sabre Hamza ne kaha, \"Abhi poora pipe khol dete hain!\" Tariq Chacha ne muskura kar pyar se Hamza ka haath roka aur coding ka ek zabardast usool bataya jise kharabiyan dhoondna kehte hain: \"Kabhi sab kuch ek dum mat kholo, shuru se aakhir tak ek ek marhala check karo!\" Pehle marhale mein unhon ne deewar ke nal par pipe alag kiya toh saaf tez paani nikla, yani nal bilkul theek tha! Doosre marhale mein hare rabar ke pipe ke sath chalte hue Hamza ne dekha ke darmiyan mein mitti ka ek bhaari gamla pipe ko daba raha tha! Gamla hatane se paani badha magar fawara phir bhi ruk ruk kar chala! Teesre marhale mein faware ke munh se neem ki do sookhi tinkiyan nikaalte hi thanda chamakta paani gulab ke paudon par khushi se barasne laga!",
+          "moral": "Shuru se aakhir tak ek ek marhala tarteeb se jaanchne par chhupi hui kharabi aasani se mil jaati hai.",
+          "word_count": 196
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "debugging garden sprinkler story",
+          "step by step problem solving kids tale",
+          "coding app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "فوارے کی خرابی ڈھونڈنا کہانی",
+          "ترتیب سے مسئلہ حل کرنا",
+          "bagh ke faware ki kharabi dhoondna kahani",
+          "bachon ki coding stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-251",
+      "category_code": "C-042",
+      "story_number_in_category": 3,
+      "topic": "The Secret Bracelet of Binary Beads",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-251-EN",
+          "dir": "ltr",
+          "title": "Amina's Blue and White Code",
+          "story": "During Friday Science Club at Crescent School, Miss Nadia dumped two shiny bowls of craft beads onto the long green table, one filled with snowy white beads and the other with sky-blue beads! \"Today,\" Miss Nadia smiled warmly, \"you will learn how computers spell words using only two tiny switches: zero and one!\" Ten-year-old Amina raised an eyebrow curiously, wondering how just two simple colors could possibly spell entire names! Handing out a clear paper chart, Miss Nadia showed how five beads represent alphabet letters cleanly: white beads stand for zero, while blue beads stand for one! Picking letter 'A' as number one (four white beads plus one blue bead), excited Amina and her friend Sara carefully threaded cotton string bracelets spelling out their own first initials in secret binary patterns! When noisy classmate Yasir peeked across the table guessing randomly at Amina's blue-and-white bracelet, he couldn't crack a single letter! Smiling kindly, Amina taught Yasir the simple binary bead counting trick step by step! Soon, Yasir threaded his own neat bracelet proudly, discovering big smart machines are really built from tiny, clear rules that anyone can learn.",
+          "moral": "Even complex computer codes start from simple yes-or-no, zero-and-one patterns.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-251-UR",
+          "dir": "rtl",
+          "title": "بائنری موتیوں والا خفیہ کڑا",
+          "story": "جمعہ کو کریسنٹ اسکول کے سائنس کلب میں استانی نادیہ نے لمبی ہری میز پر موتیوں کے دو چمکدار پیالے رکھے، ایک برف جیسے سفید موتیوں سے بھرا اور دوسرا آسمانی نیلے موتیوں سے! استانی نادیہ نے مسکرا کر کہا، \"آج آپ سیکھیں گے کہ کمپیوٹر صرف دو چھوٹے اشاروں یعنی صفر اور ایک کی مدد سے پورے الفاظ کیسے لکھتے ہیں!\" دس سالہ آمنہ نے حیرت سے پوچھا کہ بھلا صرف دو رنگوں سے نام کیسے لکھے جا سکتے ہیں! استانی نادیہ نے کاغذ کا چارٹ دکھا کر سمجھایا کہ پانچ موتیوں سے حروف بنتے ہیں: سفید موتی کا مطلب صفر اور نیلے موتی کا مطلب ایک ہے! پہلے حرف کے لیے چار سفید اور ایک نیلا موتی چن کر آمنہ اور اس کی دوست سارہ نے سوتی دھاگے میں اپنے نام کے پہلے حروف والے خفیہ کڑے پرو لیے! جب شرارتی یاسر نے آمنہ کا نیلا سفید کڑا دیکھ کر اندازے لگائے، تو وہ ایک حرف بھی نہ بوجھ سکا! آمنہ نے پیار سے یاسر کو قدم بہ قدم بائنری گنتی سکھائی، جس کے بعد یاسر نے بھی خوشی سے اپنا پیارا کڑا بنایا اور جانا کہ بڑی مشینیں بھی سادہ اصولوں سے بنتی ہیں۔",
+          "moral": "بڑے سے بڑے کمپیوٹر کوڈ بھی صفر اور ایک جیسے آسان اور واضح اصولوں سے مل کر بنتے ہیں۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-251-RMU",
+          "dir": "ltr",
+          "title": "Binary Motiyon Wala Khufiya Kada",
+          "story": "Jummah ko Crescent School ke Science Club mein Ustani Nadia ne lambi hari mez par motiyon ke do chamakdar pyale rakhe, ek baraf jaise safed motiyon se bhara aur doosra aasmani neele motiyon se! Ustani Nadia ne muskura kar kaha, \"Aaj aap seekhein ge ke computer sirf do chote isharon yani sifar aur ek ki madad se poore alfaaz kaise likhte hain!\" Das saala Amina ne hairat se poocha ke bhala sirf do rangon se naam kaise likhe ja sakte hain! Ustani Nadia ne kaghaz ka chart dikha kar samjhaya ke paanch motiyon se huroof bante hain: safed moti ka matlab sifar aur neele moti ka matlab ek hai! Pehle harf ke liye chaar safed aur ek neela moti chun kar Amina aur uski dost Sara ne sooti dhaage mein apne naam ke pehle huroof wale khufiya kade piro liye! Jab shararti Yasir ne Amina ka neela safed kada dekh kar andaze lagaye, toh woh ek harf bhi na boojh saka! Amina ne pyar se Yasir ko qadam ba qadam binary ginti sikhayi, jiske baad Yasir ne bhi khushi se apna pyara kada banaya aur jaana ke badi machinein bhi sada usoolon se banti hain.",
+          "moral": "Bade se bade computer code bhi sifar aur ek jaise aasan aur wazeh usoolon se mil kar bante hain.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "secret bracelet binary beads story",
+          "kids coding zero one tale",
+          "STEM app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "بائنری موتیوں والا کڑا کہانی",
+          "کمپیوٹر کی آسان زبان",
+          "binary motiyon wala khufiya kada kahani",
+          "bachon ki coding stories"
+        ]
+      }
+    }
+  ]
+}

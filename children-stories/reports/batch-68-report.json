@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-68",
+  "generated_at": "2026-12-02T12:49:01.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-332",
+      "story_number": 5,
+      "topic": "Salams and Hugs Across Town",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-333",
+      "story_number": 6,
+      "topic": "The Special Gift Bought with Eidi",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_code": "C-053",
+      "story_code": "CS-334",
+      "story_number": 7,
+      "topic": "Inviting Little Tariq to Eid Lunch",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-335",
+      "story_number": 1,
+      "topic": "Taking Care of Whitey the Eid Goat",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Bakra Eid Celebrations & Kindness",
+      "category_code": "C-054",
+      "story_code": "CS-336",
+      "story_number": 2,
+      "topic": "Saying Goodbye Gently to Our Eid Goat",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "visiting relatives eid kids tale",
+      "رشتہ داروں سے ملاقات",
+      "spending eidi thoughtfully kids tale",
+      "دادی جان کے لیے تحفہ",
+      "welcoming neighbors eid feast kids tale",
+      "پڑوسیوں کی مہمان نوازی",
+      "animal kindness bakra eid kids tale",
+      "جانوروں سے رحم دلی",
+      "bakra eid sharing gratitude kids tale",
+      "شکرگزاری اور ہمدردی"
+    ],
+    "long_tail_keywords": [
+      "salams hugs across town eid story",
+      "پورے شہر میں سلام اور گلے ملنا کہانی",
+      "poore shehar mein salam aur gale milna kahani",
+      "special gift bought with eidi story",
+      "عیدی سے خاص تحفہ کہانی",
+      "eidi se khareeda gaya khaas tohfa kahani",
+      "inviting little tariq eid lunch story",
+      "ننھے طارق کو عید پر بلانا کہانی",
+      "nanhe tariq ko eid ke khane par bulana kahani",
+      "taking care whitey eid goat story",
+      "عید کے سفید بکرے کی دیکھ بھال کہانی",
+      "eid ke safed bakre ki dekh bhaal kahani",
+      "saying goodbye gently eid goat story",
+      "بقرہ عید کے بکرے کو الوداع کہنا کہانی",
+      "apne bakre ko pyar se alwida kehna kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-332": {
+      "EN": 202,
+      "URDU": 200,
+      "ROMAN": 197,
+      "status": "Valid"
+    },
+    "CS-333": {
+      "EN": 196,
+      "URDU": 192,
+      "ROMAN": 191,
+      "status": "Valid"
+    },
+    "CS-334": {
+      "EN": 197,
+      "URDU": 189,
+      "ROMAN": 188,
+      "status": "Valid"
+    },
+    "CS-335": {
+      "EN": 197,
+      "URDU": 203,
+      "ROMAN": 195,
+      "status": "Valid"
+    },
+    "CS-336": {
+      "EN": 194,
+      "URDU": 189,
+      "ROMAN": 184,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-332": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-333": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-334": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-335": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-336": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "336 / 401",
+    "last_completed_story_code": "CS-336",
+    "next_pending_batch": "batch-69",
+    "remaining_stories": 65
+  }
+}

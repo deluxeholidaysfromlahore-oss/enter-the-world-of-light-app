@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-73",
+  "generated_at": "2026-12-02T13:26:35.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Everyday Good Character & Akhlaq",
+      "category_code": "C-056",
+      "story_code": "CS-357",
+      "story_number": 8,
+      "topic": "Gentle Words That Heal Hearts",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-358",
+      "story_number": 1,
+      "topic": "The Salt Lamp of Khewra Mines",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-359",
+      "story_number": 2,
+      "topic": "Snow Leopards and Peaks of Hunza",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-360",
+      "story_number": 3,
+      "topic": "Boat Ride Down the Indus River",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Pakistani Mountains, Rivers & Wonders",
+      "category_code": "C-057",
+      "story_code": "CS-361",
+      "story_number": 4,
+      "topic": "Colorful Trucks of the Karakoram Road",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "gentle words heal hearts kids tale",
+      "دل جوڑ دینے والے میٹھے الفاظ",
+      "khewra salt mines kids adventure",
+      "کھیوڑہ کی کان کا نمک والا چراغ",
+      "snow leopards hunza valley kids story",
+      "ہنزہ کی برفیلی چوٹیاں اور برفانی چیتا",
+      "indus river boat ride kids story",
+      "دریائے سندھ میں کشتی کا سفر",
+      "pakistani truck art karakoram story",
+      "شاہراہ قراقرم کے رنگین ٹرک"
+    ],
+    "long_tail_keywords": [
+      "gentle words heal hearts story",
+      "دل جوڑ دینے والے میٹھے الفاظ کہانی",
+      "dil jod dene wale meethe alfaaz kahani",
+      "salt lamp khewra mines story",
+      "کھیوڑہ کی کان کا نمک والا چراغ کہانی",
+      "khewra ki kaan ka namak wala chiragh kahani",
+      "snow leopards peaks hunza story",
+      "ہنزہ کی برفیلی چوٹیاں برفانی چیتا کہانی",
+      "hunza ki barfeeli chotiyan aur barfani cheeta kahani",
+      "boat ride indus river story",
+      "دریائے سندھ میں کشتی کا سفر کہانی",
+      "darya e sindh mein kashti ka safar kahani",
+      "colorful trucks karakoram road story",
+      "شاہراہ قراقرم کے رنگین ٹرک کہانی",
+      "shahrah e karakoram ke rangeen truck kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-357": {
+      "EN": 190,
+      "URDU": 212,
+      "ROMAN": 206,
+      "status": "Valid"
+    },
+    "CS-358": {
+      "EN": 192,
+      "URDU": 194,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-359": {
+      "EN": 189,
+      "URDU": 191,
+      "ROMAN": 190,
+      "status": "Valid"
+    },
+    "CS-360": {
+      "EN": 190,
+      "URDU": 200,
+      "ROMAN": 196,
+      "status": "Valid"
+    },
+    "CS-361": {
+      "EN": 194,
+      "URDU": 197,
+      "ROMAN": 193,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-357": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-358": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-359": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-360": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-361": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "361 / 401",
+    "last_completed_story_code": "CS-361",
+    "next_pending_batch": "batch-74",
+    "remaining_stories": 40
+  }
+}

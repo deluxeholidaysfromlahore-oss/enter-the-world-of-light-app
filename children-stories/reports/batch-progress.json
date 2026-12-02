@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30T02:49:00-08:00",
+  "updatedAt": "2026-12-02T05:35:00-08:00",
   "summary": {
     "totalCategories": 63,
-    "completedCategoriesCount": 39,
-    "remainingCategoriesCount": 24,
+    "completedCategoriesCount": 59,
+    "remainingCategoriesCount": 4,
     "totalExpectedStories": 401,
-    "importedStoriesCount": 236,
-    "remainingStoriesCount": 165,
+    "importedStoriesCount": 376,
+    "remainingStoriesCount": 25,
     "totalExpectedLanguageVersions": 1203,
-    "importedLanguageVersionsCount": 708,
-    "remainingLanguageVersionsCount": 495,
-    "copyrightSafeCount": 236,
-    "nextExpectedBatch": "batch-49"
+    "importedLanguageVersionsCount": 1128,
+    "remainingLanguageVersionsCount": 75,
+    "copyrightSafeCount": 376,
+    "nextExpectedBatch": "batch-77"
   },
   "completedBatches": [
     {
@@ -570,6 +570,362 @@
         "CS-235",
         "CS-236"
       ]
+    },
+    {
+      "batch_id": "batch-49",
+      "category_code": [
+        "C-040",
+        "C-041"
+      ],
+      "story_codes": [
+        "CS-237",
+        "CS-238",
+        "CS-239",
+        "CS-240",
+        "CS-241"
+      ]
+    },
+    {
+      "batch_id": "batch-50",
+      "category_code": "C-041",
+      "story_codes": [
+        "CS-242",
+        "CS-243",
+        "CS-244",
+        "CS-245",
+        "CS-246"
+      ]
+    },
+    {
+      "batch_id": "batch-51",
+      "category_code": [
+        "C-041",
+        "C-042"
+      ],
+      "story_codes": [
+        "CS-247",
+        "CS-248",
+        "CS-249",
+        "CS-250",
+        "CS-251"
+      ]
+    },
+    {
+      "batch_id": "batch-52",
+      "category_code": "C-042",
+      "story_codes": [
+        "CS-252",
+        "CS-253",
+        "CS-254",
+        "CS-255",
+        "CS-256"
+      ]
+    },
+    {
+      "batch_id": "batch-53",
+      "category_code": "C-043",
+      "story_codes": [
+        "CS-257",
+        "CS-258",
+        "CS-259",
+        "CS-260",
+        "CS-261"
+      ]
+    },
+    {
+      "batch_id": "batch-54",
+      "category_code": [
+        "C-043",
+        "C-044"
+      ],
+      "story_codes": [
+        "CS-262",
+        "CS-263",
+        "CS-264",
+        "CS-265",
+        "CS-266"
+      ]
+    },
+    {
+      "batch_id": "batch-55",
+      "category_code": [
+        "C-044",
+        "C-045"
+      ],
+      "story_codes": [
+        "CS-267",
+        "CS-268",
+        "CS-269",
+        "CS-270",
+        "CS-271"
+      ]
+    },
+    {
+      "batch_id": "batch-56",
+      "category_code": "C-045",
+      "story_codes": [
+        "CS-272",
+        "CS-273",
+        "CS-274",
+        "CS-275",
+        "CS-276"
+      ]
+    },
+    {
+      "batch_id": "batch-57",
+      "category_code": [
+        "C-045",
+        "C-046"
+      ],
+      "story_codes": [
+        "CS-277",
+        "CS-278",
+        "CS-279",
+        "CS-280",
+        "CS-281"
+      ]
+    },
+    {
+      "batch_id": "batch-58",
+      "category_code": "C-046",
+      "story_codes": [
+        "CS-282",
+        "CS-283",
+        "CS-284",
+        "CS-285",
+        "CS-286"
+      ]
+    },
+    {
+      "batch_id": "batch-59",
+      "category_code": "C-047",
+      "story_codes": [
+        "CS-287",
+        "CS-288",
+        "CS-289",
+        "CS-290",
+        "CS-291"
+      ]
+    },
+    {
+      "batch_id": "batch-60",
+      "category_code": [
+        "C-047",
+        "C-048"
+      ],
+      "story_codes": [
+        "CS-292",
+        "CS-293",
+        "CS-294",
+        "CS-295",
+        "CS-296"
+      ]
+    },
+    {
+      "batch_id": "batch-61",
+      "category_code": "C-048",
+      "story_codes": [
+        "CS-297",
+        "CS-298",
+        "CS-299",
+        "CS-300",
+        "CS-301"
+      ]
+    },
+    {
+      "batch_id": "batch-62",
+      "category_code": "C-049",
+      "story_codes": [
+        "CS-302",
+        "CS-303",
+        "CS-304",
+        "CS-305",
+        "CS-306"
+      ]
+    },
+    {
+      "batch_id": "batch-63",
+      "category_code": [
+        "C-049",
+        "C-050"
+      ],
+      "story_codes": [
+        "CS-307",
+        "CS-308",
+        "CS-309",
+        "CS-310",
+        "CS-311"
+      ]
+    },
+    {
+      "batch_id": "batch-64",
+      "category_code": [
+        "C-050",
+        "C-051"
+      ],
+      "story_codes": [
+        "CS-312",
+        "CS-313",
+        "CS-314",
+        "CS-315",
+        "CS-316"
+      ]
+    },
+    {
+      "batch_id": "batch-65",
+      "category_code": [
+        "C-051",
+        "C-052"
+      ],
+      "story_codes": [
+        "CS-317",
+        "CS-318",
+        "CS-319",
+        "CS-320",
+        "CS-321"
+      ]
+    },
+    {
+      "batch_id": "batch-66",
+      "category_code": "C-052",
+      "story_codes": [
+        "CS-322",
+        "CS-323",
+        "CS-324",
+        "CS-325",
+        "CS-326"
+      ]
+    },
+    {
+      "batch_id": "batch-67",
+      "category_code": [
+        "C-052",
+        "C-053"
+      ],
+      "story_codes": [
+        "CS-327",
+        "CS-328",
+        "CS-329",
+        "CS-330",
+        "CS-331"
+      ]
+    },
+    {
+      "batch_id": "batch-68",
+      "category_code": [
+        "C-053",
+        "C-054"
+      ],
+      "story_codes": [
+        "CS-332",
+        "CS-333",
+        "CS-334",
+        "CS-335",
+        "CS-336"
+      ]
+    },
+    {
+      "batch_id": "batch-69",
+      "category_code": "C-054",
+      "story_codes": [
+        "CS-337",
+        "CS-338",
+        "CS-339",
+        "CS-340",
+        "CS-341"
+      ]
+    },
+    {
+      "batch_id": "batch-70",
+      "category_code": [
+        "C-054",
+        "C-055"
+      ],
+      "story_codes": [
+        "CS-342",
+        "CS-343",
+        "CS-344",
+        "CS-345",
+        "CS-346"
+      ]
+    },
+    {
+      "batch_id": "batch-71",
+      "category_code": [
+        "C-055",
+        "C-056"
+      ],
+      "story_codes": [
+        "CS-347",
+        "CS-348",
+        "CS-349",
+        "CS-350",
+        "CS-351"
+      ]
+    },
+    {
+      "batch_id": "batch-72",
+      "category_code": "C-056",
+      "story_codes": [
+        "CS-352",
+        "CS-353",
+        "CS-354",
+        "CS-355",
+        "CS-356"
+      ]
+    },
+    {
+      "batch_id": "batch-73",
+      "category_code": [
+        "C-056",
+        "C-057"
+      ],
+      "story_codes": [
+        "CS-357",
+        "CS-358",
+        "CS-359",
+        "CS-360",
+        "CS-361"
+      ]
+    },
+    {
+      "batch_id": "batch-74",
+      "category_code": [
+        "C-057",
+        "C-058"
+      ],
+      "story_codes": [
+        "CS-362",
+        "CS-363",
+        "CS-364",
+        "CS-365",
+        "CS-366"
+      ]
+    },
+    {
+      "batch_id": "batch-75",
+      "category_code": [
+        "C-058",
+        "C-059"
+      ],
+      "story_codes": [
+        "CS-367",
+        "CS-368",
+        "CS-369",
+        "CS-370",
+        "CS-371"
+      ]
+    },
+    {
+      "batch_id": "batch-76",
+      "category_code": "C-059",
+      "story_codes": [
+        "CS-372",
+        "CS-373",
+        "CS-374",
+        "CS-375",
+        "CS-376"
+      ]
     }
   ],
   "completedCategories": [
@@ -611,9 +967,7 @@
     "C-036",
     "C-037",
     "C-038",
-    "C-039"
-  ],
-  "remainingCategories": [
+    "C-039",
     "C-040",
     "C-041",
     "C-042",
@@ -633,7 +987,9 @@
     "C-056",
     "C-057",
     "C-058",
-    "C-059",
+    "C-059"
+  ],
+  "remainingCategories": [
     "C-060",
     "C-061",
     "C-062",

@@ -1,0 +1,256 @@
+{
+  "batch_id": "batch-60",
+  "category_code": [
+    "C-047",
+    "C-048"
+  ],
+  "story_codes": [
+    "CS-292",
+    "CS-293",
+    "CS-294",
+    "CS-295",
+    "CS-296"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-292",
+      "category_code": "C-047",
+      "story_number_in_category": 6,
+      "topic": "The Caravan Lanterns in the Cold Night",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-292-EN",
+          "dir": "ltr",
+          "title": "Bilal's Wind-Proof Brass Lanterns",
+          "story": "Ten-year-old Bilal traveled beside Uncle Kareem's wool-carrying caravan across a chilly desert ridge one crisp autumn afternoon. Suddenly, dark purple clouds rolled low over the hills, and biting evening wind began blowing hard across the dusty pass! Worse yet, hasty helper Yasir had lit three uncovered wooden oil torches without shields, and one sharp gust snapped all three bright flames completely out! Freezing inside the rising gloom, worried drivers halted their pack mules beside steep rocky ledges, afraid to step blindly ahead. Staying calm, observant Bilal remembered Grandma Fatima's smart veranda lantern trick from home! Quickly unpacking four brass camp lanterns tucked safely inside wool saddlebags, Bilal slid clear glass chimneys snugly around every cotton wick and latched the metal vents tight! Hanging one steady green lantern high upon the lead camel's pole and strapping three warm amber lanterns cleanly along the caravan tail, Bilal kept every flame shielded calmly from rushing wind. Lit clearly across every stony curve ahead, the steady caravan arrived safely at the warm stone inn courtyard before midnight, sharing hot soup while cheering Bilal's calm cleverness and steady protected lanterns across the dark cold pass.",
+          "moral": "Careful preparation keeps your guiding light steady even in harsh, windy nights.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-292-UR",
+          "dir": "rtl",
+          "title": "سرد رات میں قافلے کی روشن لالٹینیں",
+          "story": "خزاں کی ایک ٹھنڈی دوپہر دس سالہ بلال اپنے کریم چچا کے اون لے جانے والے قافلے کے ساتھ صحرائی پہاڑی راستے پر سفر کر رہا تھا۔ اچانک پہاڑیوں پر گہرے بادل چھا گئے اور شام کی تیز ٹھنڈی ہوا درے میں چلنے لگی! ادھر جلدباز ساتھی یاسر نے ڈھکن کے بغیر لکڑی کی تین مشعلیں جلائی تھیں، جنہیں ہوا کے ایک تیز جھونکے نے فوراً بجھا دیا! بڑھتے اندھیرے میں ڈر کر سامان والے خچروں کے رکھوالے پتھریلی چٹانوں کے پاس رک گئے۔ پُرسکون بلال کو گھر میں دادی فاطمہ کی برآمدے والی لالٹین کا طریقہ یاد آ گیا! بلال نے فوراً اون والے تھیلوں سے پیتل کی چار سفری لالٹینیں نکالیں، ہر روئی کی بتی کے گرد صاف شیشے کی چمنی لگائی اور ڈھکن مضبوطی سے بند کر دیے! ایک روشن ہری لالٹین آگے والے اونٹ کے ڈنڈے پر لٹکا کر اور تین پیلی لالٹینیں قافلے کے پیچھے باندھ کر بلال نے تمام شعلوں کو تیز ہوا سے محفوظ کر دیا۔ پتھریلے موڑوں پر صاف روشنی پھیل گئی اور پورا قافلہ آدھی رات سے پہلے پتھر کی گرم سرائے میں بحفاظت پہنچ گیا، جہاں سب نے گرم سوپ پیتے ہوئے بلال کی سمجھداری کی خوب تعریف کی۔",
+          "moral": "اچھی تیاری اور حفاظتی انتظام سرد اور تیز ہواؤں والی راتوں میں بھی روشنی کو سلامت رکھتا ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-292-RMU",
+          "dir": "ltr",
+          "title": "Sard Raat Mein Qafile Ki Roshan Laltenein",
+          "story": "Khizan ki ek thandi dopehar das saala Bilal apne Kareem Chacha ke oon le jaane wale qafile ke sath sehrai pahadi raste par safar kar raha tha. Achanak pahadiyon par gehre badal chha gaye aur shaam ki tez thandi hawa dare mein chalne lagi! Idhar jald-baaz sathi Yasir ne dhakkan ke baghair lakri ki teen mashalein jalayi thin, jinhein hawa ke ek tez jhonke ne fauran bujha diya! Badhte andhere mein dar kar saman wale khacharon ke rakhwale pathreeli chattanon ke paas ruk gaye. Pur-sukoon Bilal ko ghar mein Dadi Fatima ki baramde wali lalten ka tareeqa yaad aa gaya! Bilal ne fauran oon wale thelon se peetal ki chaar safri laltenein nikaalin, har rui ki batti ke gird saaf sheeshe ki chimney lagayi aur dhakkan mazbooti se band kar diye! Ek roshan hari lalten aage wale oont ke dande par latka kar aur teen peeli laltenein qafile ke peeche baandh kar Bilal ne tamaam sholon ko tez hawa se mehfooz kar diya. Pathreele modon par saaf roshni phail gayi aur poora qafla aadhi raat se pehle pathar ki garam saraye mein ba-hifazat pohanch gaya, jahan sab ne garam soup peete hue Bilal ki samajhdari ki khoob tareef ki.",
+          "moral": "Achi tayari aur hifazati intezam sard aur tez hawaon wali raaton mein bhi roshni ko salamat rakhta hai.",
+          "word_count": 199
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "caravan lanterns cold night story",
+          "Silk Road preparation kids tale",
+          "travel app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "قافلے کی روشن لالٹینیں کہانی",
+          "احتیاط اور تیاری",
+          "sard raat mein qafile ki roshan laltenein kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-293",
+      "category_code": "C-047",
+      "story_number_in_category": 7,
+      "topic": "Honest Weights in the Old Market",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-293-EN",
+          "dir": "ltr",
+          "title": "Uncle Bashir's Fair Brass Scale",
+          "story": "In the bustling spice market of old Kashgar, nine-year-old Sana helped her kind father Uncle Bashir weigh sweet dried figs and crisp almonds on a shiny brass balance scale! Across the busy stone lane, loud merchant Kamran thought himself clever by secretly pressing a hidden lump of heavy gray clay beneath his copper scale pan! Whenever hurried travelers bought almonds there, that sneaky lump tipped his scale early, leaving their cloth pouches lighter while Kamran pocketed full silver coins! Watching from across the lane on Wednesday morning, honest Sana frowned and asked her father quietly why shoppers still crowded cheerfully around their simple stall instead of noisy Kamran's! Smiling gently, Uncle Bashir held up one gleaming certified iron weight, let every buyer watch both hanging brass pans settle completely level, and tossed two bonus sweet figs into old Grandma's cloth sack! Word spread warmly across every caravan camp that Uncle Bashir's scale never cheated a single coin! Soon, lonely Kamran stood beside empty baskets feeling deeply ashamed, peeled away his dishonest clay lump cleanly, and earned back warm market trust through honest weights and fair smiles for every neighbor.",
+          "moral": "Honest dealings earn lasting respect and steady friendship, while cheating drives everyone away.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-293-UR",
+          "dir": "rtl",
+          "title": "پرانے بازار میں دیانتدارانہ ناپ تول",
+          "story": "قدیم کاشغر کے مصالحوں والے بازار میں نو سالہ ثنا اپنے مہربان والد بشیر چچا کے ساتھ پیتل کے چمکتے ترازو پر میٹھی خشک انجیر اور بادام تولنے میں مدد کرتی تھی! پتھر کی گلی کے پار تیز بولنے والا تاجر کامران خود کو بہت ہوشیار سمجھتا تھا کیونکہ اس نے چپکے سے تانبے کے پلڑے کے نیچے بھاری مٹی کا ڈھیلا چپکا رکھا تھا! جب بھی مسافر وہاں سے بادام خریدتے، وہ چھپا ڈھیلا ترازو جلدی جھکا دیتا جس سے تھیلی میں وزن کم آتا مگر کامران پورے چاندی کے سکے رکھ لیتا! بدھ کی صبح گلی کے پار سے دیکھ کر ایماندار ثنا نے والد سے پوچھا کہ گاہک شور مچانے والے کامران کے بجائے ان کی سادہ دکان پر خوشی سے کیوں آتے ہیں! بشیر چچا نے مسکرا کر لوہے کا صاف باٹ دکھایا، سب کے سامنے دونوں پلڑے برابر تولے اور دادی جان کے تھیلے میں دو میٹھی انجیر پیار سے اور ڈال دیں! جلد ہی ہر قافلے میں ان کی ایمانداری کی شہرت پھیل گئی، اور خالی ٹوکریوں کے پاس کھڑے کامران نے شرمندہ ہو کر مٹی کا ڈھیلا اتار دیا اور پورے انصاف سے تول کر دکان کا بھروسہ واپس جیت لیا۔",
+          "moral": "ایمانداری اور پورا تول ہمیشہ لوگوں کا بھروسہ اور عزت جیتتا ہے، جبکہ بے ایمانی نقصان دیتی ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-293-RMU",
+          "dir": "ltr",
+          "title": "Purane Bazaar Mein Diyanat-Darana Naap Tol",
+          "story": "Qadeem Kashgar ke masalon wale bazaar mein nau saala Sana apne meherban walid Bashir Chacha ke sath peetal ke chamakte tarazu par meethi khushk anjeer aur badam tolne mein madad karti thi! Pathar ki gali ke paar tez bolne wala tajir Kamran khud ko bohot hoshyar samajhta tha kyunki usne chupke se taambe ke palde ke neeche bhaari mitti ka dhela chipka rakha tha! Jab bhi musafir wahan se badam khareedte, woh chhupa dhela tarazu jaldi jhuka deta jisse thaili mein wazan kam aata magar Kamran poore chandi ke sikke rakh leta! Budh ki subah gali ke paar se dekh kar imaandar Sana ne walid se poocha ke gahak shor machane wale Kamran ke bajaye unki sada dukaan par khushi se kyun aate hain! Bashir Chacha ne muskura kar lohe ka saaf baat dikhaya, sab ke saamne dono palde barabar tole aur Dadi Jaan ke thaile mein do meethi anjeer pyar se aur daal dein! Jald hi har qafile mein unki imaandari ki shohrat phail gayi, aur khali tokriyon ke paas khade Kamran ne sharminda ho kar mitti ka dhela utar diya aur poore insaaf se tol kar dukaan ka bharosa wapas jeet liya.",
+          "moral": "Imaandari aur poora tol hamesha logon ka bharosa aur izzat jeet'ta hai, jabke be-imaani nuqsan deti hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "honest weights old market story",
+          "truthfulness kids tale",
+          "Silk Road app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "دیانتدارانہ ناپ تول کہانی",
+          "ایمانداری کی برکت",
+          "purane bazaar mein diyanatdarana naap tol kahani",
+          "bachon ki caravan stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-294",
+      "category_code": "C-048",
+      "story_number_in_category": 1,
+      "topic": "Backwards-Day at Maple School",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-294-EN",
+          "dir": "ltr",
+          "title": "Zain's Upside-Down Juice Mix-Up",
+          "story": "Every spring, Maple School hosted silly Backwards-Day so students could giggle safely while learning! On Friday morning, Miss Nadia greeted Grade Four holding a coffee mug upside down cheerfully, saying \"Good afternoon, goodbye!\" while wearing her bright green cardigan backward! Immediately, nine-year-old Zain and his cousin Hira chuckled happily wearing bright sneakers on opposite feet and walking carefully backward across the classroom rug! Soon, playful Zain tried making every single class task upside-down! During Math quiz time, Zain cheerfully flipped numbers backward so twenty-four became forty-two! At snack break, cheeky Zain tipped his apple juice box before sliding an empty paper cup underneath—splash! Sticky yellow juice soaked straight across Zain's clean red sneakers! Seeing grumpy Zain mop his soggy sneakers while the whole class snickered softly, smiling Miss Nadia tossed him a dry towel gently. \"Playful Backwards-Day brings giggles only when we keep math, safety, and good sense right-side up!\" Miss Nadia winked warmly. Laughing at his own sticky splash, Zain flipped his sneakers right, fixed his numbers neatly, and led hilarious backwards-spelling riddles that kept everyone cheering joyfully all afternoon with bright smiles beside the sunny chalkboard.",
+          "moral": "Silly fun stays wonderful as long as we keep safety and good sense right-side up.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-294-UR",
+          "dir": "rtl",
+          "title": "میپل اسکول میں مزے دار الٹا دن",
+          "story": "میپل اسکول میں ہر بہار میں مزے دار الٹا دن منایا جاتا تھا تاکہ بچے ہنسیں بھی اور سیکھیں بھی! جمعہ کی صبح استانی نادیہ نے ہرا سویٹر الٹا پہن کر اور الٹا کپ پکڑ کر مسکراتے ہوئے کہا، \"دوپہر بخیر، خدا حافظ!\" فوراً نو سالہ زین اور اس کی کزن حرا الٹے جوتے پہن کر اور قالین پر آہستہ پیچھے کی طرف چل کر خوب ہنسے! شرارتی زین نے ہر کام الٹا کرنے کی ٹھان لی! حساب کے ٹیسٹ میں زین نے ہنس کر چوبیس کو بیالیس الٹا لکھ دیا! کھانے کے وقفے میں شرارتی زین نے نیچے خالی کپ رکھے بغیر سیب کے جوس کا ڈبہ الٹا دیا — چھپاک! میٹھا پیلا جوس زین کے صاف لال جوتوں پر گر گیا! زین کو بھیگے جوتے صاف کرتے دیکھ کر استانی نادیہ نے ہنس کر صاف تولیہ دیا اور بولیں، \"الٹا دن تب ہی مزے دار لگتا ہے جب حساب، حفاظت اور سمجھداری سیدھی رکھی جائے!\" زین نے ہنس کر جوتے سیدھے کیے، نمبر درست کیے اور چمکتے تختے کے پاس الٹے ہجوں کی پہیلیاں پوچھ کر پوری کلاس کو دوپہر بھر خوش رکھا۔",
+          "moral": "ہنسی مذاق تب ہی مزے کا رہتا ہے جب ہم حفاظت اور سمجھداری کو سیدھا رکھیں۔",
+          "word_count": 185
+        },
+        "rmu": {
+          "lang_code": "CS-294-RMU",
+          "dir": "ltr",
+          "title": "Maple School Mein Mazedaar Ulta Din",
+          "story": "Maple School mein har bahar mein mazedaar Ulta Din manaya jata tha taake bache hansein bhi aur seekhein bhi! Jummah ki subah Ustani Nadia ne hara sweater ulta pehan kar aur ulta cup pakad kar muskurate hue kaha, \"Dopehar bakhair, Khuda Hafiz!\" Fauran nau saala Zain aur uski cousin Hira ulte joote pehan kar aur qaleen par aahista peeche ki taraf chal kar khoob hanse! Shararti Zain ne har kaam ulta karne ki thaan li! Hisab ke test mein Zain ne hans kar chaubis ko bayalis ulta likh diya! Khane ke waqfe mein shararti Zain ne neeche khali cup rakhe baghair seb ke juice ka dabba ulat diya — chhapak! Meetha peela juice Zain ke saaf laal jooton par gir gaya! Zain ko bheege joote saaf karte dekh kar Ustani Nadia ne hans kar saaf tauliya diya aur bolin, \"Ulta Din tab hi mazedaar lagta hai jab hisab, hifazat aur samajhdari seedhi rakhi jaye!\" Zain ne hans kar joote seedhe kiye, number durust kiye aur chamakte takhte ke paas ulte hijon ki paheliyan pooch kar poori class ko dopehar bhar khush rakha.",
+          "moral": "Hansi mazaaq tab hi maze ka rehta hai jab hum hifazat aur samajhdari ko seedha rakhein.",
+          "word_count": 182
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "backwards day Maple School story",
+          "funny school mix up kids tale",
+          "comedy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "میپل اسکول میں الٹا دن کہانی",
+          "مزاحیہ اور سمجھداری کا سبق",
+          "maple school mein ulta din kahani",
+          "bachon ki funny stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-295",
+      "category_code": "C-048",
+      "story_number_in_category": 2,
+      "topic": "The Runaway Wind Umbrella",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-295-EN",
+          "dir": "ltr",
+          "title": "Sami's Rainbow Wind Ride",
+          "story": "One gusty monsoon morning, eight-year-old Sami borrowed Uncle Bashir's giant rainbow-striped umbrella to fetch six fresh brown eggs from the corner bakery! Wearing bright yellow rain boots, Sami popped the huge wide umbrella open right outside the wooden garden gate. Suddenly—whoosh! A playful swirl of morning wind dived straight underneath the big curved canopy, lifting Sami's boots right onto his tiptoes like an excited kite! Refusing to drop Uncle Bashir's favorite umbrella, Sami tugged backward laughing wildly as the runaway umbrella dragged him sliding smoothly past two spinning weathervanes, one startled tabby cat leaping onto a brick mailbox, and three bouncing cardboard crates outside the fruit stall! Finally reaching the bakery veranda, cheerful baker Uncle Kareem grabbed the curved wooden handle cleanly and folded the flapping rainbow cloth down into a neat tidy bundle! Catching his breath beside the warm bread counter while neighbors chuckled warmly, Sami nervously unzipped his padded cloth backpack—and cheered loudly! Resting neatly inside soft cotton napkins, all six brown eggs sat completely uncracked! Holding the closed umbrella snugly under his arm afterward, giggling Sami walked safely home into sunny kitchen hugs carrying warm fresh bread rolls too.",
+          "moral": "Keeping calm and protecting fragile things turns bumpy surprises into funny happy endings.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-295-UR",
+          "dir": "rtl",
+          "title": "تیز ہوا میں بھاگتی ہوئی چھتری",
+          "story": "برسات کی تیز ہوا والی صبح آٹھ سالہ سمیع کونے والی بیکری سے چھ تازہ بھورے انڈے لانے کے لیے بشیر چچا کی دھنک رنگوں والی بڑی چھتری لے کر نکلا! چمکتے پیلے برساتی بوٹ پہنے سمیع نے باغ کے دروازے کے باہر بڑی چھتری کھولی۔ اچانک — زوں! صبح کی شرارتی ہوا کا تیز جھونکا بڑی چھتری کے اندر گھس گیا اور پتنگ کی طرح سمیع کو پنجوں کے بل اوپر اٹھا کر گلی میں دوڑانے لگا! سمیع کا کوٹ بھی ہوا میں جھنڈے کی طرح لہرانے لگا! چچا کی چھتری نہ چھوڑتے ہوئے سمیع ہنستا ہوا پیچھے کھینچتا رہا اور بھاگتی چھتری اسے پھلوں کی دکان کے باہر رکھے گتے کے تین خالی ڈبوں اور اینٹوں پر کودتی بلی کے پاس سے گزار کر بیکری کے برآمدے تک لے گئی! وہاں مہربان کریم چچا نے چھتری کا دستہ مضبوطی سے پکڑ کر بند کر دیا! پڑوسیوں کی ہنسی کے بیچ سمیع نے گھبراتے ہوئے اپنا کپڑے کا بستہ کھولا — اور خوشی سے نعرہ لگایا! نرم سوتی رومال میں رکھے چھ کے چھ انڈے بالکل سلامت تھے! سمیع نے بند چھتری بغل میں دبائی اور تازہ روٹی لے کر ہنستا ہوا گھر لوٹ آیا، جہاں امی نے مسکرا کر پیار سے گلے لگایا۔",
+          "moral": "اچانک آنے والی مزاحیہ مشکل میں گھبرانے کے بجائے ہمت رکھنے سے سب کچھ محفوظ رہتا ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-295-RMU",
+          "dir": "ltr",
+          "title": "Tez Hawa Mein Bhaagti Hui Chhatri",
+          "story": "Barsat ki tez hawa wali subah aath saala Sami kone wali bakery se chhe taza bhoore ande laane ke liye Bashir Chacha ki dhanak rangon wali badi chhatri le kar nikla! Chamakte peele barsati boot pehne Sami ne bagh ke darwaze ke bahar badi chhatri kholi. Achanak — zoon! Subah ki shararti hawa ka tez jhonka badi chhatri ke andar ghus gaya aur patang ki tarah Sami ko panjon ke bal upar utha kar gali mein daudane laga! Sami ka coat bhi hawa mein jhande ki tarah lehrane laga! Chacha ki chhatri na chhodte hue Sami hansta hua peeche kheenchta raha aur bhaagti chhatri use phalon ki dukaan ke bahar rakhe gatte ke teen khali dabbon aur eenton par koodti billi ke paas se guzar kar bakery ke baramde tak le gayi! Wahan meherban Kareem Chacha ne chhatri ka dasta mazbooti se pakad kar band kar diya! Padosiyon ki hansi ke beech Sami ne ghabrate hue apna kapre ka basta khola — aur khushi se naara lagaya! Narm sooti roomal mein rakhe chhe ke chhe ande bilkul salamat the! Sami ne band chhatri baghal mein dabayi aur taza roti le kar hansta hua ghar laut aaya, jahan Ammi ne muskura kar pyar se gale lagaya.",
+          "moral": "Achanak aane wali mazahiya mushkil mein ghabrane ke bajaye himmat rakhne se sab kuch mehfooz rehta hai.",
+          "word_count": 205
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "runaway wind umbrella story",
+          "funny monsoon kids tale",
+          "comedy app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ہوا میں بھاگتی چھتری کہانی",
+          "مزاحیہ برسات کی کہانی",
+          "tez hawa mein bhaagti hui chhatri kahani",
+          "bachon ki funny stories"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-296",
+      "category_code": "C-048",
+      "story_number_in_category": 3,
+      "topic": "The Great Pajama Day Mix-Up",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-296-EN",
+          "dir": "ltr",
+          "title": "Tariq's Tuesday Star Pajamas",
+          "story": "Ten-year-old Tariq had waited two whole weeks for Green Oak School's cozy Pajama Reading Day, when students wore soft sleeping clothes and read favorite books on beanbags! Checking his wall calendar hurriedly before bedtime, careless Tariq circled Tuesday instead of Thursday with a big red crayon! Next morning, cheerful Tariq hopped off the school bus wearing fuzzy blue star pajamas, fluffy brown bear slippers, and hugging a giant soft pillow! Stepping straight inside the sunny hallway, Tariq froze wide-eyed like a statue! Every single classmate wore crisp white shirts, dark ties, and shiny black leather shoes! Blushing bright cherry red while two younger kids pointed giggling softly, embarrassed Tariq quickly stepped behind the tall umbrella stand wishing he could vanish! Noticing Tariq's funny mix-up immediately, kind Miss Nadia walked over smiling warmly instead of teasing! Checking the lost-and-found cupboard and sports locker, Miss Nadia found a clean spare gray school sweater while best friend Hamza cheerfully lent Tariq tidy white spare gym sneakers! Laughing together kindly over the calendar blunder, Tariq smiled relieved, double-checking every school notice carefully before Thursday's real Pajama Day arrived and enjoying cozy reading beanbags happily!",
+          "moral": "Always double-check dates carefully, and stay kind when friends make funny mistakes.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-296-UR",
+          "dir": "rtl",
+          "title": "پاجامہ دن کی بڑی مزاحیہ گڑبڑ",
+          "story": "دس سالہ طارق نے گرین اوک اسکول کے پاجامہ مطالعہ والے دن کا دو ہفتوں سے انتظار کیا تھا، جب بچے نرم سونے والے کپڑوں میں گدوں پر بیٹھ کر پسندیدہ کتابیں پڑھتے تھے! سونے سے پہلے دیوار کا کیلنڈر دیکھتے ہوئے لاپرواہ طارق نے جمعرات کے بجائے منگل پر لال نشان لگا دیا! اگلی صبح خوش طارق ستاروں والا نرم نیلا پاجامہ، بھورے ریچھ والی چپل اور بڑا نرم تکیہ لیے اسکول بس سے اترا! روشن برآمدے میں قدم رکھتے ہی طارق بت کی طرح حیران رہ گیا! ہر ایک ساتھی صاف سفید قمیض، ٹائی اور چمکدار کالے جوتے پہنے کھڑا تھا! شرمندہ طارق چھتریوں والے اسٹینڈ کے پیچھے چھپنے لگا جبکہ دو چھوٹے بچے مسکرا کر دیکھ رہے تھے! استانی نادیہ نے مذاق اڑانے کے بجائے فوراً مسکرا کر مدد کی اور صاف فالتو سرمئی سویٹر دیا، جبکہ دوست حمزہ نے کھیل والی الماری سے صاف سفید جوتے دے دیے! سب نے مل کر ہنستے ہوئے کیلنڈر کی غلطی درست کی، اور طارق نے جمعرات کے اصلی پاجامہ دن سے پہلے ہر اعلان غور سے دیکھنے کا عہد کیا اور کتابیں پڑھنے کا خوب مزہ لیا!",
+          "moral": "تاریخیں ہمیشہ غور سے چیک کرنی چاہئیں، اور دوست سے مزاحیہ غلطی ہو جائے تو مذاق اڑانے کے بجائے مدد کرنی چاہیے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-296-RMU",
+          "dir": "ltr",
+          "title": "Pajama Din Ki Badi Mazahiya Gadbad",
+          "story": "Das saala Tariq ne Green Oak School ke Pajama Mutale wale din ka do hafton se intezar kiya tha, jab bache narm sone wale kapron mein gaddon par baith kar pasandeeda kitabein parhte the! Sone se pehle deewar ka calendar dekhte hue laparwah Tariq ne Jumerat ke bajaye Mangal par laal nishan laga diya! Agli subah khush Tariq sitaron wala narm neela pajama, bhoore reechh wali chappal aur bada narm takiya liye school bus se utara! Roshan baramde mein qadam rakhte hi Tariq but ki tarah hairan reh gaya! Har ek sathi saaf safed qameez, tie aur chamakdar kaale joote pehne khada tha! Sharminda Tariq chhatriyon wale stand ke peeche chhupne laga jabke do chote bache muskura kar dekh rahe the! Ustani Nadia ne mazaaq urane ke bajaye fauran muskura kar madad ki aur saaf faltu surmai sweater diya, jabke dost Hamza ne khel wali almari se saaf safed joote de diye! Sab ne mil kar hanste hue calendar ki ghalti durust ki, aur Tariq ne Jumerat ke asli Pajama Din se pehle har ailan ghaur se dekhne ka ehad kiya aur kitabein parhne ka khoob maza liya!",
+          "moral": "Tarekhein hamesha ghaur se check karni chahiyein, aur dost se mazahiya ghalti ho jaye toh mazaaq urane ke bajaye madad karni chahiye.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "great pajama day mix up story",
+          "school calendar mistake kids tale",
+          "funny app",
+          "ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "پاجامہ دن کی گڑبڑ کہانی",
+          "دوست کی مدد اور مزاح",
+          "pajama din ki badi mazahiya gadbad kahani",
+          "bachon ki funny stories"
+        ]
+      }
+    }
+  ]
+}
