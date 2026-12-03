@@ -55,6 +55,7 @@ import { KidsAudioButton } from '../kids/KidsAudioButton';
 import { FooterSocialLinks } from '../common/FooterSocialLinks';
 import { User as FirebaseUser } from 'firebase/auth';
 const KidsVideoLessonsSection = lazy(() => import('../kids/KidsVideoLessonsSection').then((m) => ({ default: m.KidsVideoLessonsSection })));
+const ChildrenStoriesLibrary = lazy(() => import('../stories/ChildrenStoriesLibrary').then((m) => ({ default: m.ChildrenStoriesLibrary })));
 
 interface KidsModeScreenProps {
   onExit: () => void;
@@ -185,8 +186,8 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
     return map;
   });
 
-  // Story length filter: 'all' | '3min' | '5min' | '10min'
-  const [storyLengthFilter, setStoryLengthFilter] = useState<'all' | '3min' | '5min' | '10min'>('all');
+  // Story length filter: 'all' | '3min' | '5min' | '10min' | 'library'
+  const [storyLengthFilter, setStoryLengthFilter] = useState<'all' | '3min' | '5min' | '10min' | 'library'>('all');
 
   const handleEarnStar = () => {
     setStarsCollected((prev) => {
@@ -697,6 +698,7 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                     { id: '3min', label: '3-Min Quick (مختصر)', icon: '⚡' },
                     { id: '5min', label: '5-Min Bedtime (سوتے وقت)', icon: '🌙' },
                     { id: '10min', label: '10-Min Adventure (ایڈونچر)', icon: '🏔️' },
+                    { id: 'library', label: 'Read More Stories (مزید کہانیاں)', icon: '📖' },
                   ].map((f) => (
                     <button
                       key={f.id}
@@ -704,7 +706,7 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                         setStoryLengthFilter(f.id as any);
                         kidsAudio.playPopSound();
                       }}
-                      className={`px-3 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 shrink-0 border transition-all ${
+                      className={`px-3 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 shrink-0 border transition-all cursor-pointer ${
                         storyLengthFilter === f.id
                           ? 'bg-sky-600 text-white border-sky-700 shadow-sm'
                           : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200'
@@ -716,6 +718,41 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                   ))}
                 </div>
 
+                {storyLengthFilter === 'library' ? (
+                  <Suspense
+                    fallback={
+                      <div className="bg-white rounded-3xl p-8 border-2 border-slate-200/80 text-center space-y-2 shadow-sm">
+                        <div className="text-3xl animate-bounce">📖</div>
+                        <p className="text-sm font-black text-slate-800">
+                          Loading Stories Library...
+                        </p>
+                        <p className="text-xs font-urdu text-slate-500">
+                          مزید کہانیاں لوڈ ہو رہی ہیں...
+                        </p>
+                      </div>
+                    }
+                  >
+                    <ChildrenStoriesLibrary
+                      embeddedInKidsMode
+                      isAdmin={Boolean(isAdmin)}
+                      ownerEmail={currentUser?.email || undefined}
+                      favorites={storyFavorites}
+                      onFavorite={(item) => {
+                        kidsAudio.playPopSound();
+                        const isNow = kidsStorage.toggleFavorite({
+                          contentId: item.id,
+                          title: item.title,
+                          titleUrdu: item.titleUrdu || item.title,
+                          category: item.category,
+                          type: 'story',
+                          emoji: '📖',
+                        });
+                        setStoryFavorites((prev) => ({ ...prev, [item.id]: isNow }));
+                      }}
+                      onStoryReadReward={handleEarnStar}
+                    />
+                  </Suspense>
+                ) : (
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   {KIDS_STORIES_DATA.filter((st) => {
                     if (storyLengthFilter === 'all') return true;
@@ -821,6 +858,7 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                     );
                   })}
                 </div>
+                )}
               </div>
             )}
 

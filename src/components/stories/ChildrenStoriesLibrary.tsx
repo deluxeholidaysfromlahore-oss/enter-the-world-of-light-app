@@ -47,6 +47,8 @@ interface ChildrenStoriesLibraryProps {
   initialCategoryCode?: string | null;
   initialStoryCode?: string | null;
   onRouteChange?: (categoryCode: string | null, storyCode: string | null) => void;
+  embeddedInKidsMode?: boolean;
+  onStoryReadReward?: () => void;
 }
 
 const LANGUAGE_OPTIONS: Array<{
@@ -67,6 +69,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   initialCategoryCode = null,
   initialStoryCode = null,
   onRouteChange,
+  embeddedInKidsMode = false,
+  onStoryReadReward,
 }) => {
   // Navigation state: Category Grid (C-001..C-063) -> Category Headings -> Story Detail (CS-001..CS-401)
   const resolvedInitialStory = initialStoryCode
@@ -293,6 +297,9 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     );
     if (result.isRead) {
       setLiveScrollProgress(100);
+      if (result.xpAwarded > 0) {
+        onStoryReadReward?.();
+      }
       setCelebrateMsg(
         result.xpAwarded > 0
           ? `Story completed! +${result.xpAwarded} XP earned`
@@ -371,6 +378,10 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   };
 
   const pushStoryHistoryUrl = (categoryCode: string | null, storyCode: string | null) => {
+    if (embeddedInKidsMode) {
+      onRouteChange?.(categoryCode, storyCode);
+      return;
+    }
     try {
       const targetUrl = storyCode
         ? `/stories/${storyCode}`
