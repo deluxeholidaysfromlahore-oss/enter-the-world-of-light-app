@@ -31,12 +31,22 @@ import {
   readingProgressService,
   ReadingProgressItem,
 } from '../../services/readingProgressService';
+import {
+  buildStorySearchIndex,
+  expandStorySearchQuery,
+  matchesStoryExpandedSearch,
+  scoreCategoryExpandedSearch,
+  scoreStoryExpandedSearch,
+} from '../../utils/storySearch';
 
 interface ChildrenStoriesLibraryProps {
   onFavorite?: (item: ContentItem) => void;
   favorites?: Record<string, boolean>;
   isAdmin?: boolean;
   ownerEmail?: string;
+  initialCategoryCode?: string | null;
+  initialStoryCode?: string | null;
+  onRouteChange?: (categoryCode: string | null, storyCode: string | null) => void;
 }
 
 const LANGUAGE_OPTIONS: Array<{
@@ -54,17 +64,36 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   favorites = {},
   isAdmin = false,
   ownerEmail,
+  initialCategoryCode = null,
+  initialStoryCode = null,
+  onRouteChange,
 }) => {
   // Navigation state: Category Grid (C-001..C-063) -> Category Headings -> Story Detail (CS-001..CS-401)
-  const [selectedCategoryCode, setSelectedCategoryCode] = useState<string | null>(null);
-  const [selectedStoryCode, setSelectedStoryCode] = useState<string | null>(null);
+  const resolvedInitialStory = initialStoryCode
+    ? CHILDREN_STORIES_MASTER.find(
+        (s) => s.story_code.toUpperCase() === initialStoryCode.toUpperCase()
+      ) || null
+    : null;
+  const resolvedInitialCategory = resolvedInitialStory
+    ? resolvedInitialStory.category_code
+    : initialCategoryCode
+    ? CHILDREN_STORY_CATEGORIES.find(
+        (c) => c.category_code.toUpperCase() === initialCategoryCode.toUpperCase()
+      )?.category_code || null
+    : null;
+
+  const [selectedCategoryCode, setSelectedCategoryCode] = useState<string | null>(
+    resolvedInitialCategory
+  );
+  const [selectedStoryCode, setSelectedStoryCode] = useState<string | null>(
+    resolvedInitialStory?.story_code || null
+  );
 
   // Selected reading/browsing language (en | ur | rmu)
   const [selectedLanguage, setSelectedLanguage] = useState<StoryLanguageCode>('en');
 
-  // Search & Age Group filters
+  // Search filter
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedAgeGroup, setSelectedAgeGroup] = useState<string>('ALL');
 
   // Reader UI controls
   const [fontSize, setFontSize] = useState<'normal' | 'large' | 'huge'>('normal');
@@ -121,13 +150,53 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     };
   }, [isAdmin, ownerHeaders]);
 
-  const ageGroupOptions = useMemo(() => {
-    const groups = new Set<string>();
-    CHILDREN_STORIES_MASTER.forEach((s) => {
-      if (s.age_group) groups.add(s.age_group);
-    });
-    return ['ALL', ...Array.from(groups).sort()];
-  }, []);
+  // Sync external deep-link route changes (e.g. popstate / search modal / tab reset)
+  useEffect(() => {
+    if (initialStoryCode) {
+      const found = CHILDREN_STORIES_MASTER.find(
+        (s) => s.story_code.toUpperCase() === initialStoryCode.toUpperCase()
+      );
+      if (found) {
+        setSelectedCategoryCode(found.category_code);
+        setSelectedStoryCode(found.story_code);
+        return;
+      }
+    }
+    if (initialCategoryCode) {
+      const foundCat = CHILDREN_STORY_CATEGORIES.find(
+        (c) => c.category_code.toUpperCase() === initialCategoryCode.toUpperCase()
+      );
+      if (foundCat) {
+        setSelectedCategoryCode(foundCat.category_code);
+        setSelectedStoryCode(null);
+        return;
+      }
+    }
+    if (initialStoryCode === null && initialCategoryCode === null) {
+      setSelectedCategoryCode(null);
+      setSelectedStoryCode(null);
+    }
+  }, [initialCategoryCode, initialStoryCode]);
+
+  const indexedStories = useMemo(
+    () => CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s)),
+    []
+  );
+
+  const indexedByCategory = useMemo(() => {
+    const map = new Map<string, typeof indexedStories>();
+    for (const item of indexedStories) {
+      const arr = map.get(item.story.category_code) || [];
+      arr.push(item);
+      map.set(item.story.category_code, arr);
+    }
+    return map;
+  }, [indexedStories]);
+
+  const expandedSearch = useMemo(
+    () => expandStorySearchQuery(searchQuery),
+    [searchQuery]
+  );
 
   const selectedCategory: StoryCategoryRecord | null = useMemo(() => {
     if (!selectedCategoryCode) return null;
@@ -140,25 +209,12 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
 
   const categoryStories: StoryRecord[] = useMemo(() => {
     if (!selectedCategoryCode) return [];
-    return CHILDREN_STORIES_MASTER.filter((s) => {
-      if (s.category_code !== selectedCategoryCode) return false;
-      if (selectedAgeGroup !== 'ALL' && s.age_group !== selectedAgeGroup) {
-        return false;
-      }
-      if (searchQuery.trim()) {
-        const q = searchQuery.trim().toLowerCase();
-        return (
-          s.story_code.toLowerCase().includes(q) ||
-          s.languages.en.title.toLowerCase().includes(q) ||
-          s.languages.ur.title.toLowerCase().includes(q) ||
-          s.languages.rmu.title.toLowerCase().includes(q) ||
-          s.seo_keywords.en.some((k) => k.toLowerCase().includes(q)) ||
-          s.seo_keywords.ur_rmu.some((k) => k.toLowerCase().includes(q))
-        );
-      }
-      return true;
-    }).sort((a, b) => a.story_number_in_category - b.story_number_in_category);
-  }, [selectedCategoryCode, selectedAgeGroup, searchQuery]);
+    const list = indexedByCategory.get(selectedCategoryCode) || [];
+    return list
+      .filter((indexed) => matchesStoryExpandedSearch(indexed, expandedSearch))
+      .map((indexed) => indexed.story)
+      .sort((a, b) => a.story_number_in_category - b.story_number_in_category);
+  }, [selectedCategoryCode, indexedByCategory, expandedSearch]);
 
   const selectedStory: StoryRecord | null = useMemo(() => {
     if (!selectedStoryCode) return null;
@@ -177,7 +233,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     descriptionUrdu: story.languages.ur.story || story.languages.ur.title,
     author: 'Children Story Library',
     readTime: `${story.reading_time_minutes} min read`,
-    tags: [story.category_name, `Ages ${story.age_group}`, story.story_code],
+    tags: [story.category_name, story.story_code],
     gradient: 'from-sky-600 to-indigo-800',
     contentBody: story.languages.en.story,
     contentBodyUrdu: story.languages.ur.story,
@@ -259,54 +315,44 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     };
   }, [selectedStory]);
 
-  // Filtered categories & quick-matched headings when searching
+  // Filtered categories & quick-matched headings when searching (with semantic synonym clusters & relevance ranking)
   const filteredCategories = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    return CHILDREN_STORY_CATEGORIES.filter((cat) => {
-      const catStories = CHILDREN_STORIES_MASTER.filter(
-        (s) =>
-          s.category_code === cat.category_code &&
-          (selectedAgeGroup === 'ALL' || s.age_group === selectedAgeGroup)
-      );
-      if (catStories.length === 0) return false;
-      if (!q) return true;
+    if (!expandedSearch.normalizedQuery) {
+      return CHILDREN_STORY_CATEGORIES.filter((cat) => {
+        const catIndexed = indexedByCategory.get(cat.category_code) || [];
+        return catIndexed.length > 0;
+      });
+    }
+    return CHILDREN_STORY_CATEGORIES
+      .map((cat) => {
+        const catIndexed = indexedByCategory.get(cat.category_code) || [];
+        if (catIndexed.length === 0) return null;
+        const score = scoreCategoryExpandedSearch(cat, catIndexed, expandedSearch);
+        return score > 0 ? { cat, score } : null;
+      })
+      .filter((entry): entry is { cat: StoryCategoryRecord; score: number } => Boolean(entry))
+      .sort((a, b) => b.score - a.score || a.cat.category_order - b.cat.category_order)
+      .map((entry) => entry.cat);
+  }, [indexedByCategory, expandedSearch]);
 
-      const catMatch =
-        cat.category_name.toLowerCase().includes(q) ||
-        cat.category_name_ur.toLowerCase().includes(q) ||
-        cat.category_name_rmu.toLowerCase().includes(q) ||
-        cat.category_code.toLowerCase().includes(q);
-      if (catMatch) return true;
+  const allMatchedStoriesFromSearch = useMemo(() => {
+    if (!expandedSearch.normalizedQuery || expandedSearch.normalizedQuery.length < 2) {
+      return [];
+    }
+    return indexedStories
+      .map((indexed) => ({
+        story: indexed.story,
+        score: scoreStoryExpandedSearch(indexed, expandedSearch),
+      }))
+      .filter((entry) => entry.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .map((entry) => entry.story);
+  }, [indexedStories, expandedSearch]);
 
-      return catStories.some(
-        (s) =>
-          s.languages.en.title.toLowerCase().includes(q) ||
-          s.languages.ur.title.toLowerCase().includes(q) ||
-          s.languages.rmu.title.toLowerCase().includes(q) ||
-          s.story_code.toLowerCase().includes(q) ||
-          s.seo_keywords.en.some((k) => k.toLowerCase().includes(q)) ||
-          s.seo_keywords.ur_rmu.some((k) => k.toLowerCase().includes(q))
-      );
-    });
-  }, [searchQuery, selectedAgeGroup]);
-
-  const matchedStoriesFromSearch = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    if (!q || q.length < 2) return [];
-    return CHILDREN_STORIES_MASTER.filter((s) => {
-      if (selectedAgeGroup !== 'ALL' && s.age_group !== selectedAgeGroup) {
-        return false;
-      }
-      return (
-        s.languages.en.title.toLowerCase().includes(q) ||
-        s.languages.ur.title.toLowerCase().includes(q) ||
-        s.languages.rmu.title.toLowerCase().includes(q) ||
-        s.story_code.toLowerCase().includes(q) ||
-        s.seo_keywords.en.some((k) => k.toLowerCase().includes(q)) ||
-        s.seo_keywords.ur_rmu.some((k) => k.toLowerCase().includes(q))
-      );
-    }).slice(0, 12);
-  }, [searchQuery, selectedAgeGroup]);
+  const matchedStoriesFromSearch = useMemo(
+    () => allMatchedStoriesFromSearch.slice(0, 24),
+    [allMatchedStoriesFromSearch]
+  );
 
   // Helpers for displaying category name & description in selected language
   const getCategoryTitle = (cat: StoryCategoryRecord, lang: StoryLanguageCode) => {
@@ -324,15 +370,31 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     return cat.category_description;
   };
 
+  const pushStoryHistoryUrl = (categoryCode: string | null, storyCode: string | null) => {
+    try {
+      const targetUrl = storyCode
+        ? `/stories/${storyCode}`
+        : categoryCode
+        ? `/stories/category/${categoryCode}`
+        : '/stories';
+      if (window.location.pathname !== targetUrl) {
+        window.history.pushState(null, '', targetUrl);
+      }
+    } catch {}
+    onRouteChange?.(categoryCode, storyCode);
+  };
+
   const handleOpenCategory = (categoryCode: string) => {
     setSelectedCategoryCode(categoryCode);
     setSelectedStoryCode(null);
+    pushStoryHistoryUrl(categoryCode, null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleOpenStory = (story: StoryRecord) => {
     setSelectedCategoryCode(story.category_code);
     setSelectedStoryCode(story.story_code);
+    pushStoryHistoryUrl(story.category_code, story.story_code);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -340,11 +402,13 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     setSelectedCategoryCode(null);
     setSelectedStoryCode(null);
     setScanFeedback(null);
+    pushStoryHistoryUrl(null, null);
   };
 
   const handleBackToHeadings = () => {
     setSelectedStoryCode(null);
     setScanFeedback(null);
+    pushStoryHistoryUrl(selectedCategoryCode, null);
   };
 
   const handleCopyStory = (story: StoryRecord) => {
@@ -568,8 +632,6 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 {selectedStory.story_code}
               </span>
               <span aria-hidden="true">·</span>
-              <span>Ages {selectedStory.age_group}</span>
-              <span aria-hidden="true">·</span>
               <span>{selectedStory.reading_time_minutes} min read</span>
             </div>
           </div>
@@ -707,7 +769,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
           >
             <p className="text-xs font-mono font-semibold text-slate-400 mb-2" dir="ltr">
               {selectedStory.category_code} · {selectedStory.story_code} ·{' '}
-              {langContent.lang_code} · AGES {selectedStory.age_group}
+              {langContent.lang_code}
             </p>
 
             <h1
@@ -1059,8 +1121,6 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                     <span aria-hidden="true">·</span>
                     <span>{langBlock.lang_code}</span>
                     <span aria-hidden="true">·</span>
-                    <span>Ages {story.age_group}</span>
-                    <span aria-hidden="true">·</span>
                     <span>{hasBody ? 'Ready to Read' : 'Pending Story JSON'}</span>
 
                     {isRead && (
@@ -1168,7 +1228,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
         </div>
       )}
 
-      {/* Search, Age Group Filter & Language Switcher Toolbar */}
+      {/* Search & Language Switcher Toolbar */}
       <div className="bg-white rounded-2xl border border-slate-200/90 p-4 space-y-3">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div className="relative flex-1">
@@ -1177,29 +1237,12 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search C-001..C-063, CS-001..CS-401, headings, or keywords..."
+              placeholder="Search animal, pakistan, science, ramzan, dosti, C-001..C-063, CS-001..CS-401..."
               className="w-full pl-10 pr-4 py-2.5 min-h-[42px] bg-slate-50 border border-slate-200 rounded-xl text-sm text-slate-900 placeholder:text-slate-400 focus:outline-hidden focus:ring-2 focus:ring-sky-500"
             />
           </div>
 
           <div className="flex flex-wrap items-center justify-between sm:justify-end gap-2.5">
-            {/* Age Group Filter */}
-            <div className="flex items-center gap-1.5 bg-slate-100 rounded-xl p-1 border border-slate-200/70">
-              {ageGroupOptions.map((age) => (
-                <button
-                  key={age}
-                  onClick={() => setSelectedAgeGroup(age)}
-                  className={`px-3 py-1.5 min-h-[36px] rounded-lg text-xs font-bold whitespace-nowrap cursor-pointer transition-colors ${
-                    selectedAgeGroup === age
-                      ? 'bg-white text-slate-900 shadow-2xs'
-                      : 'text-slate-600 hover:text-slate-900'
-                  }`}
-                >
-                  {age === 'ALL' ? 'All Ages' : `Ages ${age}`}
-                </button>
-              ))}
-            </div>
-
             {renderLanguageBar(true)}
           </div>
         </div>
@@ -1209,10 +1252,17 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             {filteredCategories.length} Categories (C-001–C-063) ·{' '}
             {CHILDREN_STORIES_MASTER.length} Stories (CS-001–CS-401)
           </span>
-          <span>
-            Reading Progress: {totalReadStories} / {CHILDREN_STORIES_MASTER.length}{' '}
-            Read
-          </span>
+          {expandedSearch.matchedClusters.length > 0 ? (
+            <span className="text-sky-700 font-semibold">
+              Smart Topic Match:{' '}
+              {expandedSearch.matchedClusters.map((c) => c.label_en).join(' · ')}
+            </span>
+          ) : (
+            <span>
+              Reading Progress: {totalReadStories} / {CHILDREN_STORIES_MASTER.length}{' '}
+              Read
+            </span>
+          )}
         </div>
       </div>
 
@@ -1220,7 +1270,11 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       {matchedStoriesFromSearch.length > 0 && (
         <div className="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 space-y-3">
           <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-            Matching Story Headings ({matchedStoriesFromSearch.length})
+            Matching Story Headings ({allMatchedStoriesFromSearch.length}
+            {allMatchedStoriesFromSearch.length > matchedStoriesFromSearch.length
+              ? ` · showing top ${matchedStoriesFromSearch.length}`
+              : ''}
+            )
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
             {matchedStoriesFromSearch.map((story) => {
@@ -1263,7 +1317,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             No matching categories found
           </p>
           <p className="text-sm text-slate-500">
-            Try clearing your search query or age filter to browse all{' '}
+            Try clearing your search query to browse all{' '}
             {CHILDREN_STORY_CATEGORIES.length} story categories.
           </p>
         </div>

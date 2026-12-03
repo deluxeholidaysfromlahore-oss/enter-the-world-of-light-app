@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-06",
   "category_code": "C-004",
-  "story_codes": ["CS-026", "CS-027", "CS-028", "CS-029", "CS-030"],
+  "story_codes": [
+    "CS-026",
+    "CS-027",
+    "CS-028",
+    "CS-029",
+    "CS-030"
+  ],
   "stories": [
     {
       "story_code": "CS-026",
@@ -37,8 +43,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["Akbar Birbal new story for kids", "clever mystery stories for children", "kids story app", "short moral stories"],
-        "ur_rmu": ["اکبر بیربل نئی کہانی", "عقلمندی کی کہانیاں", "akbar birbal missing ring kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "Akbar Birbal new story for kids",
+          "clever mystery stories for children",
+          "kids story app",
+          "short moral stories",
+          "the missing ring akbar-birbal story",
+          "birbal and the white flour jar kids story",
+          "clever & funny stories",
+          "smart thinking and calm observation moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-026 kids story"
+        ],
+        "ur_rmu": [
+          "اکبر بیربل نئی کہانی",
+          "عقلمندی کی کہانیاں",
+          "akbar birbal missing ring kahani",
+          "bachon ki asaan kahaniyan",
+          "بیربل اور سفید آٹے کا ڈبہ",
+          "بیربل اور سفید آٹے کا ڈبہ کہانی",
+          "سمجھداری اور مزاحیہ کہانیاں",
+          "birbal aur safed aate ka dabba",
+          "birbal aur safed aate ka dabba kahani",
+          "samajhdari aur mazahiya kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -75,8 +106,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["Sheikh Chilli funny story for kids", "daydreaming moral story", "funny Urdu English stories app", "kids reading"],
-        "ur_rmu": ["شیخ چلی کی نئی کہانی", "ہنسی مذاق کی کہانیاں", "sheikh chilli funny kahani", "bachon ki mazahiya kahaniyan"]
+        "en": [
+          "Sheikh Chilli funny story for kids",
+          "daydreaming moral story",
+          "funny Urdu English stories app",
+          "kids reading",
+          "sheikh chillis daydream story",
+          "sheikh chillis tomato garden kids story",
+          "clever & funny stories",
+          "eco-friendly nature protection kids story",
+          "do your real work first moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-027 kids story"
+        ],
+        "ur_rmu": [
+          "شیخ چلی کی نئی کہانی",
+          "ہنسی مذاق کی کہانیاں",
+          "sheikh chilli funny kahani",
+          "bachon ki mazahiya kahaniyan",
+          "شیخ چلی اور ٹماٹر کے پودے",
+          "شیخ چلی اور ٹماٹر کے پودے کہانی",
+          "سمجھداری اور مزاحیہ کہانیاں",
+          "sheikh chilli aur tamatar ke paude",
+          "sheikh chilli aur tamatar ke paude kahani",
+          "samajhdari aur mazahiya kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +171,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["two silly goats new story", "funny animal moral stories", "taking turns story for kids", "children story app"],
-        "ur_rmu": ["دو ضدی بکریاں نئی کہانی", "ضد چھوڑنے کی کہانی", "do ziddi bakriyan kahani", "bachon ki funny stories in urdu"]
+        "en": [
+          "two silly goats new story",
+          "funny animal moral stories",
+          "taking turns story for kids",
+          "children story app",
+          "the two silly goats story",
+          "the stuck barn door kids story",
+          "clever & funny stories",
+          "goat kids story",
+          "eco-friendly nature protection kids story",
+          "drop stubbornness and take turns moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-028 kids story"
+        ],
+        "ur_rmu": [
+          "دو ضدی بکریاں نئی کہانی",
+          "ضد چھوڑنے کی کہانی",
+          "do ziddi bakriyan kahani",
+          "bachon ki funny stories in urdu",
+          "لکڑی کے دروازے میں پھنسی بکریاں",
+          "لکڑی کے دروازے میں پھنسی بکریاں کہانی",
+          "سمجھداری اور مزاحیہ کہانیاں",
+          "lakri ke darwaze mein phansi bakriyan",
+          "lakri ke darwaze mein phansi bakriyan kahani",
+          "samajhdari aur mazahiya kahaniyan",
+          "بکری کی کہانی",
+          "bakri ki kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -151,8 +237,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["clever fox and crow new story", "mirror trick animal tale", "kids funny moral stories app", "short stories"],
-        "ur_rmu": ["چالاک لومڑی اور کوا نئی کہانی", "لالچ اور چالاکی", "chalak lomri aur kauwa kahani", "bachon ki dilchasp kahaniyan"]
+        "en": [
+          "clever fox and crow new story",
+          "mirror trick animal tale",
+          "kids funny moral stories app",
+          "short stories",
+          "the clever fox and the crow story",
+          "zarinas magic mirror trick kids story",
+          "clever & funny stories",
+          "clever fox story for kids",
+          "clever crow story",
+          "greed and clever tricks can moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-029 kids story"
+        ],
+        "ur_rmu": [
+          "چالاک لومڑی اور کوا نئی کہانی",
+          "لالچ اور چالاکی",
+          "chalak lomri aur kauwa kahani",
+          "bachon ki dilchasp kahaniyan",
+          "زرینہ کے آئینے کی چالاکی",
+          "زرینہ کے آئینے کی چالاکی کہانی",
+          "سمجھداری اور مزاحیہ کہانیاں",
+          "zarina ke aaine ki chalaki",
+          "zarina ke aaine ki chalaki kahani",
+          "samajhdari aur mazahiya kahaniyan",
+          "چالاک لومڑی کی کہانی",
+          "lomdi ki kahani",
+          "کوے کی کہانی"
+        ]
       }
     },
     {
@@ -189,8 +303,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["talking parrot funny story", "kids comedy story app", "practice makes perfect story", "ages 6 to 10 reading"],
-        "ur_rmu": ["بھلکڑ طوطے کی کہانی", "بچوں کی مزاحیہ کہانیاں", "bhulakkad tota kahani", "mazedar bachon ki kahaniyan"]
+        "en": [
+          "talking parrot funny story",
+          "kids comedy story app",
+          "practice makes perfect story",
+          "ages 6 to 10 reading",
+          "the parrot who forgot his words story",
+          "mintos funny kitchen speech kids story",
+          "clever & funny stories",
+          "talking parrot bird story",
+          "little chefs cooking kids story",
+          "careful practice and listening closely moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-030 kids story"
+        ],
+        "ur_rmu": [
+          "بھلکڑ طوطے کی کہانی",
+          "بچوں کی مزاحیہ کہانیاں",
+          "bhulakkad tota kahani",
+          "mazedar bachon ki kahaniyan",
+          "منٹو طوطے کی مزے دار باتیں",
+          "منٹو طوطے کی مزے دار باتیں کہانی",
+          "سمجھداری اور مزاحیہ کہانیاں",
+          "minto tote ki mazedaar baatein",
+          "minto tote ki mazedaar baatein kahani",
+          "samajhdari aur mazahiya kahaniyan",
+          "طوطے کی کہانی",
+          "tota ki kahani",
+          "ننھے باورچی اور پکوان کی کہانی"
+        ]
       }
     }
   ]

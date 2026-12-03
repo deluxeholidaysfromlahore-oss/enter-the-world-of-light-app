@@ -1,0 +1,335 @@
+{
+  "batch_id": "batch-78",
+  "category_code": [
+    "C-060",
+    "C-061"
+  ],
+  "story_codes": [
+    "CS-382",
+    "CS-383",
+    "CS-384",
+    "CS-385",
+    "CS-386"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-382",
+      "category_code": "C-060",
+      "story_number_in_category": 6,
+      "topic": "Helping a Younger Kid Cross Safely",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-382-EN",
+          "dir": "ltr",
+          "title": "Taimoor's Calm Zebra-Crossing Duty",
+          "story": "Wearing his bright orange school safety sash proudly beside the sunlit school gate right after the afternoon bell rang, ten-year-old student prefect Taimoor kept sharp, caring eyes upon the painted white zebra crossing! Busy yellow vans, honking rickshaws, and parents' bicycles rolled briskly down the avenue while cheerful older students waited calmly behind the yellow curb line! Suddenly noticing six-year-old kindergartner Zayd standing frozen beside the tall iron gatepost hugging an oversized green dinosaur backpack—with quivering lips watching passing cars speed past—kind Taimoor stepped calmly up beside the little boy! Squatting politely down to Zayd's eye level instead of rushing him hastily across asphalt, reassuring Taimoor noticed Zayd's older sister waited across the street waving patiently! Teaching Zayd gently never to dash blindly even when waving family stands nearby, careful Taimoor held little Zayd's hand snugly waiting patiently until traffic warden Uncle Bashir blew his crisp silver whistle and held up the bright red stop paddle! Checking left, checking right, and checking left one more careful time together as every vehicle braked smoothly behind white stripes, both boys walked steadily across to smiling sister's arms—proving real helpers protect younger friends patiently!",
+          "moral": "True leaders look after younger children patiently, waiting for traffic stops and checking both ways before crossing safely.",
+          "word_count": 191
+        },
+        "ur": {
+          "lang_code": "CS-382-UR",
+          "dir": "rtl",
+          "title": "چھوٹے بچے کو حفاظت سے سڑک پار کرانا",
+          "story": "دوپہر کی چھٹی کی گھنٹی بجنے کے فوراً بعد دھوپ والے اسکول گیٹ کے پاس روشن نارنجی حفاظتی پٹی پہنے دس سالہ طالب علم رہنما تیمور سفید زیبرا کراسنگ پر چوکس اور مہربان نظر رکھے ہوئے تھا! مصروف پیلی وینیں، رکشے اور والدین کی سائیکلیں سڑک پر گزر رہی تھیں جبکہ بڑے طلبہ پیلی لکیر کے پیچھے صبر سے کھڑے تھے! اچانک چھ سالہ ننھے زید کو لوہے کے ستون کے پاس سبز بستہ گلے لگائے سہمے کھڑے دیکھ کر—جو سڑک پار کھڑی اپنی بڑی بہن کو دیکھ کر ہچکچا رہا تھا—مہربان تیمور فوراً اس کے پاس آیا! جلدی مچانے کے بجائے اس کے برابر جھک کر نرمی سے تیمور نے سکھایا کہ سامنے گھر والا بلاتا بھی ہو تب بھی کبھی دوڑ کر سڑک پار نہ کریں! تیمور نے ننھے زید کا ہاتھ مضبوطی سے تھام کر انتظار کیا جب تک ٹریفک وارڈن بشیر چچا نے سیٹی بجا کر سرخ رکنے والا نشان نہ اٹھایا! پھر بائیں، دائیں اور دوبارہ بائیں دیکھ کر دونوں اطمینان سے سڑک پار کر کے مسکراتی بہن کے پاس پہنچے اور ثابت کیا کہ سچے رہنما چھوٹوں کی حفاظت کرتے ہیں!",
+          "moral": "سچے رہنما چھوٹے بچوں کی محبت اور صبر سے دیکھ بھال کرتے ہیں اور سڑک پار کرنے سے پہلے گاڑیاں رکنے کا انتظار کرتے ہیں۔",
+          "word_count": 187
+        },
+        "rmu": {
+          "lang_code": "CS-382-RMU",
+          "dir": "ltr",
+          "title": "Chote Bache Ko Hifazat Se Sadak Paar Karana",
+          "story": "Dopehar ki chhutti ki ghanti bajne ke fauran baad dhoop wale school gate ke paas roshan narangi hifazati patti pehne das saala talib-ilm rehnuma Taimoor safed zebra crossing par chaukas aur meherban nazar rakhe hue tha! Masroof peeli vanein, rikshe aur walidain ki cyclein sadak par guzar rahi thin jabke bade talaba peeli lakeer ke peeche sabar se khade the! Achanak chhe saala nanhe Zayd ko lohe ke sutoon ke paas sabz basta gale lagaye sehme khade dekh kar—jo sadak paar khadi apni badi behan ko dekh kar hichkicha raha tha—meherban Taimoor fauran uske paas aaya! Jaldi machane ke bajaye uske barabar jhuk kar narmi se Taimoor ne sikhaya ke saamne ghar wala bulata bhi ho tab bhi kabhi daud kar sadak paar na karein! Taimoor ne nanhe Zayd ka haath mazbooti se thaam kar intezar kiya jab tak traffic warden Bashir Chacha ne seeti baja kar surkh rukne wala nishan na uthaya! Phir bayein, dayein aur dobara bayein dekh kar dono itminan se sadak paar kar ke muskurati behan ke paas pohanche aur sabit kiya ke sache rehnuma choton ki hifazat karte hain!",
+          "moral": "Sache rehnuma chote bachon ki mohabbat aur sabar se dekh-bhaal karte hain aur sadak paar karne se pehle gadiyan rukne ka intezar karte hain.",
+          "word_count": 184
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "helping younger kid cross safely story",
+          "road safety leadership kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "helping a younger kid cross safely story",
+          "taimoors calm zebra-crossing duty kids story",
+          "confidence, leadership & teamwork",
+          "dinosaur adventure story for kids",
+          "true leaders look after younger moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-382 kids story"
+        ],
+        "ur_rmu": [
+          "چھوٹے بچے کو حفاظت سے سڑک پار کرانا کہانی",
+          "سڑک پار کرنے کی حفاظت",
+          "chote bache ko hifazat se sadak paar karana kahani",
+          "bachon ki leadership stories",
+          "چھوٹے بچے کو حفاظت سے سڑک پار کرانا",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "chote bache ko hifazat se sadak paar karana",
+          "khud-aitmadi, qayadat aur teamwork",
+          "ڈائنوسار کی کہانی",
+          "dinosaur ki kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-383",
+      "category_code": "C-060",
+      "story_number_in_category": 7,
+      "topic": "Turning Stage Fright into Calm Focus",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-383-EN",
+          "dir": "ltr",
+          "title": "Sana's Smiling Front-Row Anchor Light",
+          "story": "Waiting quietly backstage behind heavy velvet burgundy curtains right before her Urdu nature poem recitation at the annual parents' evening, nine-year-old Sana felt both hands suddenly grow icy cold! Peeking timidly around the thick curtain edge at two hundred glowing faces filling dark auditorium rows, anxious Sana worried desperately her carefully memorized verses about blooming mountain spring flowers might scatter clean out of mind! Seeing her young shoulders stiffen nervously beside warm stage lights, calm Drama teacher Sir Kamran knelt gently beside her, whispering his favorite actor secret: never stare nervously across huge scary crowds—pick just ONE warm friendly face, breathe slowly through your nose, and share your poem softly like telling a cozy story to that single loved person! Stepping steadily out under warm golden stage spotlights seconds later as her name echoed warmly across the hall, determined Sana searched gently along row one until she spotted beloved Grandma beaming proudly in a crisp white dupatta! Locking calm smiling eyes straight toward Grandma's warm nod and pouring gentle feeling into every rhythmic Urdu couplet, focused Sana recited flawlessly from start to finish—earning thunderous applause proving calm focus melts stage fright completely!",
+          "moral": "Breathing steadily and focusing gently on one friendly face transforms nervous stage fright into calm, joyful confidence.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-383-UR",
+          "dir": "rtl",
+          "title": "اسٹیج کے ڈر کو پُرسکون توجہ میں بدلنا",
+          "story": "سالانہ والدین شام کی تقریب میں اپنی اردو قدرتی نظم پڑھنے سے عین پہلے بھاری مخملی پردوں کے پیچھے خاموش انتظار کرتی نو سالہ ثنا کے دونوں ہاتھ اچانک برف کی طرح ٹھنڈے پڑ گئے! پردے کے کنارے سے تاریک ہال کی قطاروں میں بیٹھے دو سو روشن چہروں کو ڈرتے ہوئے دیکھ کر پریشان ثنا کو خوف آیا کہ کہیں پہاڑی بہار کے کھلتے پھولوں والی محنت سے یاد کی ہوئی نظم ذہن سے نکل نہ جائے! اسٹیج کی گرم بتیوں کے پاس اس کے تناؤ بھرے کندھے دیکھ کر ڈرامہ ٹیچر کامران سر نے نرمی سے جھک کر اپنا پسندیدہ اداکاری راز سکھایا: کبھی پورے ہجوم کی گھبراہٹ نہ لو—بس ایک پیارے مسکراتے چہرے کو چنو، ناک سے آہستہ سانس لو اور اپنی نظم یوں سناؤ جیسے اسی ایک عزیز شخص کو پیاری کہانی سنا رہی ہو! چند لمحے بعد سنہری روشنی میں قدم رکھ کر ثنا نے پہلی قطار میں سفید دوپٹے میں مسکراتی دادی جان کو ڈھونڈا، اور ان کی محبت بھری آنکھوں میں دیکھ کر ہر شعر روانی سے سنایا—ثابت کرتے ہوئے کہ پُرسکون توجہ اسٹیج کے ڈر کو مکمل ختم کر دیتی ہے!",
+          "moral": "آہستہ سانس لینا اور کسی ایک مہربان چہرے پر توجہ جمانا اسٹیج کے خوف کو پُرسکون اور خوشگوار اعتماد میں بدل دیتا ہے۔",
+          "word_count": 189
+        },
+        "rmu": {
+          "lang_code": "CS-383-RMU",
+          "dir": "ltr",
+          "title": "Stage Ke Dar Ko Pur-Sukoon Tawajjo Mein Badalna",
+          "story": "Salana walidain shaam ki taqreeb mein apni Urdu qudrati nazam padhne se ain pehle bhaari makhmali pardon ke peeche khamosh intezar karti nau saala Sana ke dono haath achanak baraf ki tarah thande pad gaye! Parde ke kinare se tareek hall ki qataron mein baithe do sau roshan chehron ko darte hue dekh kar pareshan Sana ko khauf aaya ke kahin pahadi bahar ke khilte phoolon wali mehnat se yaad ki hui nazam zehan se nikal na jaye! Stage ki garam battiyon ke paas uske tanao bhare kandhe dekh kar drama teacher Kamran Sir ne narmi se jhuk kar apna pasandeeda adakari raaz sikhaya: kabhi poore hujoom ki ghabrahat na lo—bas ek pyare muskurate chehre ko chuno, naak se aahista saans lo aur apni nazam yun sunao jaise isi ek azeez shakhs ko pyari kahani suna rahi ho! Chand lamhe baad sunehri roshni mein qadam rakh kar Sana ne pehli qatar mein safed dupatte mein muskurati Dadi Jaan ko dhoonda, aur unki mohabbat bhari aankhon mein dekh kar har shair rawani se sunaya—sabit karte hue ke pur-sukoon tawajjo stage ke dar ko mukammal khatam kar deti hai!",
+          "moral": "Aahista saans lena aur kisi ek meherban chehre par tawajjo jamana stage ke khauf ko pur-sukoon aur khushgawar aitmad mein badal deta hai.",
+          "word_count": 187
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "turning stage fright calm focus story",
+          "public speaking courage kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "turning stage fright into calm focus story",
+          "sanas smiling front-row anchor light kids story",
+          "confidence, leadership & teamwork",
+          "breathing steadily and focusing gently moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-383 kids story"
+        ],
+        "ur_rmu": [
+          "اسٹیج کے ڈر کو پرسکون توجہ میں بدلنا کہانی",
+          "اسٹیج پر اعتماد",
+          "stage ke dar ko pur sukoon tawajjo mein badalna kahani",
+          "bachon ki leadership stories",
+          "اسٹیج کے ڈر کو پُرسکون توجہ میں بدلنا",
+          "اسٹیج کے ڈر کو پُرسکون توجہ میں بدلنا کہانی",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "stage ke dar ko pur-sukoon tawajjo mein badalna",
+          "stage ke dar ko pur-sukoon tawajjo mein badalna kahani",
+          "khud-aitmadi, qayadat aur teamwork",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-384",
+      "category_code": "C-061",
+      "story_number_in_category": 1,
+      "topic": "The Dusty Book That No One Borrowed",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-384-EN",
+          "dir": "ltr",
+          "title": "Hamza's Forgotten Star-Compass Library Treasure",
+          "story": "Every bright Tuesday library period, cheerful students raced immediately toward shiny plastic-wrapped comic racks standing right beside sunny glass windows—leaving low shadowy wooden bottom shelves completely forgotten week after week! Stopping patiently to tie his loose blue sneaker lace beside the quiet back aisle, observant eight-year-old Hamza spotted one thick dark-navy cloth book resting flat behind two tall dictionaries! Wearing zero flashy cartoon stickers across its plain faded cloth spine and coated softly in fine gray dust, the quiet volume looked utterly neglected—and opening its crisp paper stamp card inside showed zero borrowed dates in three entire years! Gently wiping its dark cloth cover clean with a soft tissue and opening thick ivory pages curiously, amazed Hamza gasped softly at breathtaking hand-drawn gold constellations, spinning brass star-compass wheels, and clear explorer tales explaining how ancient travelers navigated vast starry deserts cleanly without digital screens! Borrowing that forgotten star book enthusiastically under smiling librarian Miss Mehwish's stamping ink, captivated Hamza shared stunning night-sky sketches during reading circle next afternoon—inspiring five excited classmates to sign the once-empty borrow card right away, proving plain dusty covers often hide dazzling adventures inside!",
+          "moral": "Never judge quiet books by dusty plain covers; curious readers often find dazzling treasures hiding on overlooked bottom shelves.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-384-UR",
+          "dir": "rtl",
+          "title": "دھول بھری کتاب جو کسی نے نہ لی",
+          "story": "منگل کو لائبریری کے ہر روشن پیریڈ میں خوش باش بچے فوراً دھوپ والی کھڑکی کے پاس رکھے چمکدار پلاسٹک میں لپٹے رنگین کامکس کے خانوں کی طرف دوڑتے تھے—جس سے ہفتوں تک نیچے لکڑی کے سایہ دار خانے بالکل بھلا دیے جاتے! پچھلی خاموش قطار کے پاس رک کر اپنے نیلے جوتے کا تسمہ باندھتے ہوئے متجسس آٹھ سالہ حمزہ نے دو بڑی لغتوں کے پیچھے گہرے نیلے کپڑے کی جلد والی ایک موٹی کتاب رکھی دیکھی! اس کی سادہ پرانی پشت پر کوئی چمکدار اسٹیکر نہ تھا اور اس پر ہلکی سرمئی دھول جمی تھی، جبکہ اندر لگے سفید کارڈ پر تین پورے برسوں سے کسی کے ادھار لینے کی ایک بھی تاریخ درج نہ تھی! نرم ٹشو سے گرد صاف کر کے موٹے صفحے پلٹتے ہی حمزہ حیرت سے مسکرا اٹھا، کیونکہ اندر ہاتھ سے بنے ستاروں کے سنہرے نقشے، گھومتے پیتل کے قطب نما اور قدیم مسافروں کی دلچسپ کہانیاں تھیں کہ وہ بغیر اسکرین کے صحرا کیسے پار کرتے تھے! مہربان لائبریرین مہوش مس سے کتاب لے کر اگلے دن کلاس میں نقشے دکھاتے ہی پانچ مزید دوستوں نے شوق سے کارڈ سائن کر لیا!",
+          "moral": "کبھی کتاب کو اس کی پرانی یا دھول بھری جلد سے مت پرکھیں؛ متجسس قارئین کو اکثر نظرانداز خانوں میں انمول خزانے مل جاتے ہیں۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-384-RMU",
+          "dir": "ltr",
+          "title": "Dhool Bhari Kitab Jo Kisi Ne Na Li",
+          "story": "Mangal ko library ke har roshan period mein khush-baash bache fauran dhoop wali khidki ke paas rakhe chamakdar plastic mein lipte rangeen comics ke khanon ki taraf daudte the—jisse hafton tak neeche lakri ke sayadar khane bilkul bhula diye jaate! Pichli khamosh qatar ke paas ruk kar apne neele joote ka tasma bandhte hue mutajassis aath saala Hamza ne do badi lughaton ke peeche gehre neele kapre ki jild wali ek moti kitab rakhi dekhi! Uski sada purani pusht par koi chamakdar sticker na tha aur us par halki surmai dhool jami thi, jabke andar lage safed card par teen poore barson se kisi ke udhar lene ki ek bhi tareekh darj na thi! Narm tissue se gard saaf kar ke mote safhe palatte hi Hamza hairat se muskura utha, kyunki andar haath se bane sitaron ke sunehre naqshe, ghoomte peetal ke qutub-numa aur qadeem musafiron ki dilchasp kahaniyan thin ke woh baghair screen ke sehra kaise paar karte the! Meherban librarian Mehwish Miss se kitab le kar agle din class mein naqshe dikhate hi paanch mazeed doston ne shauq se card sign kar liya!",
+          "moral": "Kabhi kitab ko uski purani ya dhool bhari jild se mat parkhein; mutajassis qarieen ko aksar nazar-andaz khanon mein anmol khazane mil jaate hain.",
+          "word_count": 185
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "dusty book no one borrowed story",
+          "library reading treasure kids tale",
+          "books libraries reading app",
+          "ages 6 to 10",
+          "the dusty book that no one borrowed story",
+          "hamzas forgotten star-compass library treasure kids story",
+          "books, libraries & reading adventures",
+          "eco-friendly nature protection kids story",
+          "never judge quiet books by moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-384 kids story"
+        ],
+        "ur_rmu": [
+          "دھول بھری کتاب جو کسی نے نہ لی کہانی",
+          "لائبریری اور مطالعے کا شوق",
+          "dhool bhari kitab jo kisi ne na li kahani",
+          "bachon ki reading stories",
+          "دھول بھری کتاب جو کسی نے نہ لی",
+          "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+          "dhool bhari kitab jo kisi ne na li",
+          "kitabein, libraries aur mutale ki duniya",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-385",
+      "category_code": "C-061",
+      "story_number_in_category": 2,
+      "topic": "Building a Little Free Book Box on Our Lane",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-385-EN",
+          "dir": "ltr",
+          "title": "Mahnoor's Turquoise Street Book Cupboard",
+          "story": "Noticing a dusty tall stack of outgrown picture books resting untouched inside her bedroom closet while neighbor kids wished eagerly for fresh evening stories, nine-year-old Mahnoor smiled warmly hatching a joyful street project with twelve-year-old brother Adeel! Finding a sturdy unused wooden cedar mango-crate smoothly tucked beside their garage shelf, both siblings asked carpenter Grandpa Kareem kindly to fit a sloped rainproof roof and clear front glass latch onto their recycled book box! Painting exterior wooden planks cheerful sky-turquoise trimmed neatly with tiny painted white daisies, Mahnoor lettered a bright welcoming sign neatly across the wooden roof: \"Jasmine Lane Free Book Box—Take a Story, Share a Story!\" Securing their neat little library cupboard safely upon the shaded brick corner pillar outside with Father's sturdy screws, Mahnoor and Adeel arranged twelve colorful Urdu and English storybooks standing neatly inside! Next afternoon walking home cheerfully from school, thrilled Mahnoor gasped discovering three beloved animal tales borrowed cleanly—and four brand-new space puzzle books placed kindly inside by smiling neighbors across the lane! Sharing stories freely transformed quiet Jasmine Lane swiftly into a thriving, friendly reading neighborhood!",
+          "moral": "Sharing outgrown books through a neighborhood book box turns quiet streets into warm, generous reading communities.",
+          "word_count": 183
+        },
+        "ur": {
+          "lang_code": "CS-385-UR",
+          "dir": "rtl",
+          "title": "گلی میں مفت کتابوں کا چھوٹا ڈبہ بنانا",
+          "story": "اپنے کمرے کی الماری میں پرانی تصویری کتابوں کا اونچا ڈھیر بے کار پڑا دیکھ کر جبکہ محلے کے بچے شام کو نئی کہانیوں کی خواہش رکھتے تھے، نو سالہ ماہ نور نے بارہ سالہ بھائی عدیل کے ساتھ ایک خوشگوار منصوبہ سوچا! گیراج کے شیلف کے پاس دیودار کی لکڑی کا ایک مضبوط خالی ڈبہ ملنے پر دونوں بہن بھائیوں نے دادا کریم سے پیار سے گزارش کی کہ اس پر بارش سے بچاؤ والی ڈھلوان چھت اور شیشے کی کنڈی والا چھوٹا دروازہ لگا دیں! باہر کے تختوں پر خوشگوار آسمانی فیروزی رنگ اور ننھے سفید پھول بنا کر ماہ نور نے لکڑی کی چھت پر صاف حروف میں خوش آمدید کی تختی لکھی: \"یاسمین گلی مفت کتاب خانہ—ایک کہانی لیں، ایک کہانی بانٹیں!\" ابو کے مضبوط پیچوں سے باہر اینٹ کے سایہ دار ستون پر ڈبہ لگا کر دونوں نے اس میں اردو اور انگریزی کی بارہ رنگین کہانیاں سجا دیں! اگلی دوپہر اسکول سے واپسی پر ماہ نور نے خوشی سے دیکھا کہ جانوروں کی تین کتابیں کوئی بچہ لے گیا تھا اور ہمسایوں نے خلائی پہیلیوں کی چار نئی کتابیں رکھ کر گلی کو کتاب دوست بنا دیا تھا!",
+          "moral": "پڑھی ہوئی کتابوں کو محلے کے مشترکہ ڈبے میں بانٹنا خاموش گلیوں کو کتاب دوست اور مہربان بستی میں بدل دیتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-385-RMU",
+          "dir": "ltr",
+          "title": "Gali Mein Muft Kitabon Ka Chota Dabba Banana",
+          "story": "Apne kamre ki almari mein purani tasweeri kitabon ka ooncha dher be-kaar pada dekh kar jabke mohalle ke bache shaam ko nayi kahaniyon ki khwahish rakhte the, nau saala Mahnoor ne barah saala bhai Adeel ke sath ek khushgawar mansooba socha! Garage ke shelf ke paas deodar ki lakri ka ek mazboot khaali dabba milne par dono behan bhaiyon ne Dada Karim se pyar se guzarish ki ke us par barish se bachao wali dhalwan chhat aur sheeshe ki kundi wala chota darwaza laga dein! Bahar ke takhton par khushgawar aasmani ferozi rang aur nanhe safed phool bana kar Mahnoor ne lakri ki chhat par saaf haroof mein khush-aamdeed ki takhti likhi: \"Jasmine Gali Muft Kitab Khana—Ek Kahani Lein, Ek Kahani Baantein!\" Abbu ke mazboot pechon se bahar eent ke sayadar sutoon par dabba laga kar dono ne usmein Urdu aur Angrezi ki barah rangeen kahaniyan saja din! Agli dopehar school se wapsi par Mahnoor ne khushi se dekha ke janwaron ki teen kitabein koi bacha le gaya tha aur hamsayon ne khalai paheliyon ki chaar nayi kitabein rakh kar gali ko kitab-dost bana diya tha!",
+          "moral": "Padhi hui kitabon ko mohalle ke mushtaraka dabbe mein baantna khamosh galiyon ko kitab-dost aur meherban basti mein badal deta hai.",
+          "word_count": 186
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "little free book box lane story",
+          "community sharing library kids tale",
+          "books libraries reading app",
+          "ages 6 to 10",
+          "building a little free book box on our lane story",
+          "mahnoors turquoise street book cupboard kids story",
+          "books, libraries & reading adventures",
+          "space science robot story for kids",
+          "eco-friendly nature protection kids story",
+          "sharing outgrown books through a moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-385 kids story"
+        ],
+        "ur_rmu": [
+          "گلی میں مفت کتابوں کا ڈبہ بنانا کہانی",
+          "محلے کی چھوٹی لائبریری",
+          "gali mein muft kitabon ka chota dabba banana kahani",
+          "bachon ki reading stories",
+          "گلی میں مفت کتابوں کا چھوٹا ڈبہ بنانا",
+          "گلی میں مفت کتابوں کا چھوٹا ڈبہ بنانا کہانی",
+          "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+          "gali mein muft kitabon ka chota dabba banana",
+          "kitabein, libraries aur mutale ki duniya",
+          "خلا، روبوٹ اور سائنس کی کہانی",
+          "space aur robot kahani",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-386",
+      "category_code": "C-061",
+      "story_number_in_category": 3,
+      "topic": "The Bookmark Made of Pressed Flowers",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-386-EN",
+          "dir": "ltr",
+          "title": "Neha's Garden-Petal Reading Ribbons",
+          "story": "Opening a newly borrowed adventure storybook inside her bright sunlit reading corner on Saturday afternoon, eight-year-old Neha sighed sadly noticing bent triangular corners folded firmly down across six crisp white paper pages! Earlier hurried school readers had creased delicate corners heavily instead of tucking clean flat page-markers—leaving lasting ugly wrinkles along gentle paper edges! Wanting every classmate to protect shared school books lovingly instead of folding corners, creative Neha stepped softly outside beside Grandma's sunny courtyard clay flowerpots carrying a small woven bamboo basket! Collecting only freshly fallen bright orange marigold petals, purple bougainvillea blossoms, and tiny fragrant white jasmine blooms gently off cool damp bricks without plucking living stems, patient Neha laid flat colorful petals neatly between soft absorbent blotting sheets tucked inside one heavy dictionary! Five calm days later lifting the heavy dictionary cover excitedly, delighted Neha lifted paper-thin vibrant pressed flowers gliding smoothly onto crisp white cardstock strips! Sealing each colorful floral strip neatly with clear tape and tying bright braided silk tassels gently at the top, cheerful Neha gifted bright pressed-flower bookmarks to every smiling classmate—keeping borrowed pages crisp, flat, and blooming cleanly!",
+          "moral": "Using thoughtful handmade bookmarks protects crisp library pages and turns gentle book care into lasting garden beauty.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-386-UR",
+          "dir": "rtl",
+          "title": "دبائے ہوئے پھولوں کا بُک مارک",
+          "story": "ہفتے کی دوپہر اپنے روشن دھوپ بھرے مطالعے کے کونے میں ادھار لی گئی کہانیوں کی کتاب کھولتے ہی آٹھ سالہ نیہا نے چھ صاف سفید صفحوں کے کونے مڑے ہوئے دیکھ کر اداسی سے آہ بھری! پچھلے جلدباز طلبہ نے صفحہ محفوظ رکھنے والے پتے کے بجائے کاغذ کے نازک کونے سختی سے موڑ دیے تھے—جس سے کتاب کے کناروں پر گہری شکنیں پڑ گئی تھیں! سب ہم جماعتوں کو اسکول کی مشترکہ کتابوں کی محبت سے حفاظت سکھانے کے لیے تخلیقی نیہا بانس کی چھوٹی ٹوکری لے کر دادی جان کے دھوپ والے مٹی کے گملوں کے پاس صحن میں گئی! زندہ پودوں کو توڑے بغیر صرف اینٹوں پر گرے ہوئے تازہ نارنجی گیندے، جامنی پھول اور خوشبودار سفید چنبیلی کی پتیاں چن کر صابر نیہا نے انہیں جاذب کاغذ کے درمیان رکھ کر ایک بھاری لغت کے نیچے دبا دیا! پانچ پرسکون دن بعد لغت کھول کر نیہا نے کاغذ جتنی پتلی رنگین پتیاں سفید کارڈ کی پٹیوں پر سجائیں، اوپر صاف ٹیپ اور بٹا ہوا ریشمی دھاگہ باندھ کر ہر مسکراتے ہم جماعت کو تحفے میں دیں تاکہ ہر کتاب صاف رہے!",
+          "moral": "ہاتھ سے بنے خوبصورت بُک مارک استعمال کرنا لائبریری کے صفحوں کو محفوظ رکھتا ہے اور کتابوں سے محبت بڑھاتا ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-386-RMU",
+          "dir": "ltr",
+          "title": "Dabaye Hue Phoolon Ka Bookmark",
+          "story": "Hafte ki dopehar apne roshan dhoop bhare mutale ke kone mein udhar li gayi kahaniyon ki kitab kholte hi aath saala Neha ne chhe saaf safed safhon ke kone mude hue dekh kar udasi se aah bhari! Pichle jald-baaz talaba ne safha mehfooz rakhne wale patte ke bajaye kaghaz ke nazuk kone sakhti se mod diye the—jisse kitab ke kinaron par gehri shikanien pad gayi thin! Sab hum-jamaaton ko school ki mushtaraka kitabon ki mohabbat se hifazat sikhane ke liye takhleeqi Neha baans ki choti tokri le kar Dadi Jaan ke dhoop wale matti ke gamlon ke paas sehan mein gayi! Zinda paudon ko tode baghair sirf eenton par gire hue taza narangi gainde, jamni phool aur khushbudaar safed chambeli ki pattiyan chun kar sabir Neha ne unhein jazib kaghaz ke darmiyan rakh kar ek bhaari lughat ke neeche daba diya! Paanch pur-sukoon din baad lughat khol kar Neha ne kaghaz jitni patli rangeen pattiyan safed card ki pattiyon par sajayin, upar saaf tape aur bata hua reshmi dhaga bandh kar har muskurate hum-jamaat ko tohfe mein dein taake har kitab saaf rahe!",
+          "moral": "Haath se bane khoobsurat bookmark istemal karna library ke safhon ko mehfooz rakhta hai aur kitabon se mohabbat badhata hai.",
+          "word_count": 183
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "bookmark made pressed flowers story",
+          "gentle book care craft kids tale",
+          "books libraries reading app",
+          "ages 6 to 10",
+          "the bookmark made of pressed flowers story",
+          "nehas garden-petal reading ribbons kids story",
+          "books, libraries & reading adventures",
+          "using thoughtful handmade bookmarks protects moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-386 kids story"
+        ],
+        "ur_rmu": [
+          "دبائے ہوئے پھولوں کا بک مارک کہانی",
+          "کتابوں کی حفاظت اور فن",
+          "dabaye hue phoolon ka bookmark kahani",
+          "bachon ki reading stories",
+          "دبائے ہوئے پھولوں کا بُک مارک",
+          "دبائے ہوئے پھولوں کا بُک مارک کہانی",
+          "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+          "dabaye hue phoolon ka bookmark",
+          "kitabein, libraries aur mutale ki duniya",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    }
+  ]
+}

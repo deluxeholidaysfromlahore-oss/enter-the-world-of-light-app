@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-05",
   "category_code": "C-003",
-  "story_codes": ["CS-021", "CS-022", "CS-023", "CS-024", "CS-025"],
+  "story_codes": [
+    "CS-021",
+    "CS-022",
+    "CS-023",
+    "CS-024",
+    "CS-025"
+  ],
   "stories": [
     {
       "story_code": "CS-021",
@@ -37,8 +43,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["little cloud bedtime story", "gentle sleep stories for kids", "3 minute bedtime tales app", "children story app"],
-        "ur_rmu": ["ننھے بادل کی کہانی", "سونے کے وقت کی کہانیاں", "nanha badal kahani", "bachon ki bedtime stories in urdu"]
+        "en": [
+          "little cloud bedtime story",
+          "gentle sleep stories for kids",
+          "3 minute bedtime tales app",
+          "children story app",
+          "the little cloud who wanted to rain story",
+          "milos rooftop rain kids story",
+          "bedtime stories",
+          "eco-friendly nature protection kids story",
+          "even the smallest kindness can moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-021 kids story"
+        ],
+        "ur_rmu": [
+          "ننھے بادل کی کہانی",
+          "سونے کے وقت کی کہانیاں",
+          "nanha badal kahani",
+          "bachon ki bedtime stories in urdu",
+          "میلو کی چھت والی بارش",
+          "میلو کی چھت والی بارش کہانی",
+          "سونے کے وقت کی پیاری کہانیاں",
+          "milo ki chhat wali barish",
+          "milo ki chhat wali barish kahani",
+          "sone ke waqt ki pyari kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -75,8 +108,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["sleepy little star story", "sleep on time kids story", "bedtime reading app", "ages 6 to 10 sleep tales"],
-        "ur_rmu": ["سونے والا ستارہ کہانی", "وقت پر سونے کی عادت", "sone wala sitara kahani", "bachon ki raat ki kahaniyan"]
+        "en": [
+          "sleepy little star story",
+          "sleep on time kids story",
+          "bedtime reading app",
+          "ages 6 to 10 sleep tales",
+          "the sleepy little star story",
+          "zinis cloud bed kids story",
+          "bedtime stories",
+          "sleeping on time gives you moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-022 kids story"
+        ],
+        "ur_rmu": [
+          "سونے والا ستارہ کہانی",
+          "وقت پر سونے کی عادت",
+          "sone wala sitara kahani",
+          "bachon ki raat ki kahaniyan",
+          "زنی کا نرم بادل والا بستر",
+          "زنی کا نرم بادل والا بستر کہانی",
+          "سونے کے وقت کی پیاری کہانیاں",
+          "zini ka narm badal wala bistar",
+          "zini ka narm badal wala bistar kahani",
+          "sone ke waqt ki pyari kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -113,8 +171,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["moon lullaby story for kids", "calm bedtime story in English", "fear of new room story", "kids story app"],
-        "ur_rmu": ["چاند کی لوری کہانی", "نیند کی پیاری کہانی", "chand ki lori kahani", "bachon ke liye sukoon wali kahaniyan"]
+        "en": [
+          "moon lullaby story for kids",
+          "calm bedtime story in English",
+          "fear of new room story",
+          "kids story app",
+          "the moons lullaby story",
+          "ayans silver night song kids story",
+          "bedtime stories",
+          "space science robot story for kids",
+          "eco-friendly nature protection kids story",
+          "gratitude and calm thoughts bring moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-023 kids story"
+        ],
+        "ur_rmu": [
+          "چاند کی لوری کہانی",
+          "نیند کی پیاری کہانی",
+          "chand ki lori kahani",
+          "bachon ke liye sukoon wali kahaniyan",
+          "ایان کے کمرے میں چاند کا گیت",
+          "ایان کے کمرے میں چاند کا گیت کہانی",
+          "سونے کے وقت کی پیاری کہانیاں",
+          "ayan ke kamre mein chand ka geet",
+          "ayan ke kamre mein chand ka geet kahani",
+          "sone ke waqt ki pyari kahaniyan",
+          "خلا، روبوٹ اور سائنس کی کہانی",
+          "space aur robot kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -151,8 +237,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["whispering trees bedtime story", "love nature story for kids", "eco friendly kids story app", "short bedtime stories"],
-        "ur_rmu": ["باتیں کرنے والے درخت کہانی", "قدرت سے محبت کی کہانی", "baatein karne wale darakht kahani", "bachon ki urdu stories"]
+        "en": [
+          "whispering trees bedtime story",
+          "love nature story for kids",
+          "eco friendly kids story app",
+          "short bedtime stories",
+          "the whispering trees story",
+          "hiba and the backyard trees kids story",
+          "bedtime stories",
+          "insects butterflies fireflies kids story",
+          "eco-friendly nature protection kids story",
+          "trees silently care for everyone moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-024 kids story"
+        ],
+        "ur_rmu": [
+          "باتیں کرنے والے درخت کہانی",
+          "قدرت سے محبت کی کہانی",
+          "baatein karne wale darakht kahani",
+          "bachon ki urdu stories",
+          "حبا اور آنگن کے درخت",
+          "حبا اور آنگن کے درخت کہانی",
+          "سونے کے وقت کی پیاری کہانیاں",
+          "hiba aur aangan ke darakht",
+          "hiba aur aangan ke darakht kahani",
+          "sone ke waqt ki pyari kahaniyan",
+          "تتلی، جگنو اور چیونٹی کی کہانی",
+          "titli aur jugnu kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -189,8 +303,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["dream catcher bear bedtime story", "sweet dreams story for kids", "peaceful sleep stories app", "kids story library"],
-        "ur_rmu": ["خوابوں والا بھالو کہانی", "میٹھے خوابوں کی کہانی", "khwabon wala bhalu kahani", "bachon ke liye sone ki kahaniyan"]
+        "en": [
+          "dream catcher bear bedtime story",
+          "sweet dreams story for kids",
+          "peaceful sleep stories app",
+          "kids story library",
+          "the dream catcher bear story",
+          "bobos golden dream ring kids story",
+          "bedtime stories",
+          "hedgehog and squirrel wildlife story",
+          "eco-friendly nature protection kids story",
+          "kind words and comforting stories moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-025 kids story"
+        ],
+        "ur_rmu": [
+          "خوابوں والا بھالو کہانی",
+          "میٹھے خوابوں کی کہانی",
+          "khwabon wala bhalu kahani",
+          "bachon ke liye sone ki kahaniyan",
+          "بوبو کا سنہرا خوابوں والا گھیرا",
+          "بوبو کا سنہرا خوابوں والا گھیرا کہانی",
+          "سونے کے وقت کی پیاری کہانیاں",
+          "bobo ka sunehra khwabon wala ghera",
+          "bobo ka sunehra khwabon wala ghera kahani",
+          "sone ke waqt ki pyari kahaniyan",
+          "گلہری اور خارپشت کی کہانی",
+          "gulehri aur kharpusht kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     }
   ]

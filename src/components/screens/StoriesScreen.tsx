@@ -13,6 +13,9 @@ interface StoriesScreenProps {
   favorites?: Record<string, boolean>;
   isAdmin?: boolean;
   ownerEmail?: string;
+  initialCategoryCode?: string | null;
+  initialStoryCode?: string | null;
+  onStoryRouteChange?: (categoryCode: string | null, storyCode: string | null) => void;
 }
 
 export const StoriesScreen: React.FC<StoriesScreenProps> = ({
@@ -21,9 +24,18 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
   favorites = {},
   isAdmin = false,
   ownerEmail,
+  initialCategoryCode = null,
+  initialStoryCode = null,
+  onStoryRouteChange,
 }) => {
   const [activeTab, setActiveTab] = useState<'library' | 'directory' | 'feed'>('library');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
+
+  React.useEffect(() => {
+    if (initialCategoryCode || initialStoryCode) {
+      setActiveTab('library');
+    }
+  }, [initialCategoryCode, initialStoryCode]);
 
   const categories = [
     'All',
@@ -104,6 +116,9 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
           favorites={favorites}
           isAdmin={isAdmin}
           ownerEmail={ownerEmail}
+          initialCategoryCode={initialCategoryCode}
+          initialStoryCode={initialStoryCode}
+          onRouteChange={onStoryRouteChange}
         />
       ) : activeTab === 'directory' ? (
         /* REUSABLE CATEGORY DIRECTORY COMPONENT FOR STORIES */

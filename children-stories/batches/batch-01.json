@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-01",
   "category_code": "C-001",
-  "story_codes": ["CS-001", "CS-002", "CS-003", "CS-004", "CS-005"],
+  "story_codes": [
+    "CS-001",
+    "CS-002",
+    "CS-003",
+    "CS-004",
+    "CS-005"
+  ],
   "stories": [
     {
       "story_code": "CS-001",
@@ -37,8 +43,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["honest woodcutter story for kids", "moral stories for children", "kids story app", "bedtime moral stories"],
-        "ur_rmu": ["ایماندار لکڑہارے کی کہانی", "بچوں کی کہانیاں", "imaandar lakarhara kahani", "bachon ki sabaq aamoz kahaniyan"]
+        "en": [
+          "honest woodcutter story for kids",
+          "moral stories for children",
+          "kids story app",
+          "bedtime moral stories",
+          "the honest woodcutter story",
+          "the honest woodcutters choice kids story",
+          "moral stories",
+          "true honesty brings respect and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-001 kids story"
+        ],
+        "ur_rmu": [
+          "ایماندار لکڑہارے کی کہانی",
+          "بچوں کی کہانیاں",
+          "imaandar lakarhara kahani",
+          "bachon ki sabaq aamoz kahaniyan",
+          "ایماندار لکڑہارے کا فیصلہ",
+          "ایماندار لکڑہارے کا فیصلہ کہانی",
+          "سبق آموز کہانیاں",
+          "imaandar lakarhare ka faisla",
+          "imaandar lakarhare ka faisla kahani",
+          "sabaq aamoz kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -75,8 +106,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["don't lie moral story", "boy who cried wolf kids story", "short English stories for kids", "children story app"],
-        "ur_rmu": ["جھوٹ بولنے کا نقصان کہانی", "اردو کہانیاں بچوں کے لیے", "jhoot bolne ka nuqsan kahani", "roman urdu kids stories"]
+        "en": [
+          "don't lie moral story",
+          "boy who cried wolf kids story",
+          "short English stories for kids",
+          "children story app",
+          "the boy who cried wolf story",
+          "the garden bell joke kids story",
+          "moral stories",
+          "eco-friendly nature protection kids story",
+          "never tell lies for fun moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-002 kids story"
+        ],
+        "ur_rmu": [
+          "جھوٹ بولنے کا نقصان کہانی",
+          "اردو کہانیاں بچوں کے لیے",
+          "jhoot bolne ka nuqsan kahani",
+          "roman urdu kids stories",
+          "باغ کی گھنٹی کا جھوٹا مذاق",
+          "باغ کی گھنٹی کا جھوٹا مذاق کہانی",
+          "سبق آموز کہانیاں",
+          "bagh ki ghanti ka jhoota mazaaq",
+          "bagh ki ghanti ka jhoota mazaaq kahani",
+          "sabaq aamoz kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +171,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["golden egg story for kids", "greed is bad moral story", "kids reading app", "3 minute bedtime stories"],
-        "ur_rmu": ["سونے کا انڈا مرغی کہانی", "لالچ بری بلا ہے", "sone ka anda murghi story in urdu", "laalach buri bala hai kahani"]
+        "en": [
+          "golden egg story for kids",
+          "greed is bad moral story",
+          "kids reading app",
+          "3 minute bedtime stories",
+          "the hen that laid the golden eggs story",
+          "sunehri and the greedy boy kids story",
+          "moral stories",
+          "birds sparrow pigeon story",
+          "space science robot story for kids",
+          "be thankful for what you moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-003 kids story"
+        ],
+        "ur_rmu": [
+          "سونے کا انڈا مرغی کہانی",
+          "لالچ بری بلا ہے",
+          "sone ka anda murghi story in urdu",
+          "laalach buri bala hai kahani",
+          "سنہری اور لالچی جاوید",
+          "سنہری اور لالچی جاوید کہانی",
+          "سبق آموز کہانیاں",
+          "sunehri aur laalchi javed",
+          "sunehri aur laalchi javed kahani",
+          "sabaq aamoz kahaniyan",
+          "چڑیا اور کبوتر کی کہانی",
+          "chidiya aur parinde kahani",
+          "خلا، روبوٹ اور سائنس کی کہانی"
+        ]
       }
     },
     {
@@ -151,8 +237,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["unity is strength story for kids", "bundle of sticks moral story", "teamwork stories for children", "kids story library app"],
-        "ur_rmu": ["اتفاق میں برکت کہانی", "مل جل کر رہنے کی کہانی", "ittefaq mein barkat kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "unity is strength story for kids",
+          "bundle of sticks moral story",
+          "teamwork stories for children",
+          "kids story library app",
+          "the bundle of sticks story",
+          "the light stand on the hill kids story",
+          "moral stories",
+          "when we stay united and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-004 kids story"
+        ],
+        "ur_rmu": [
+          "اتفاق میں برکت کہانی",
+          "مل جل کر رہنے کی کہانی",
+          "ittefaq mein barkat kahani",
+          "bachon ki asaan kahaniyan",
+          "پہاڑی پر روشنی کا مینار",
+          "پہاڑی پر روشنی کا مینار کہانی",
+          "سبق آموز کہانیاں",
+          "pahadi par roshni ka meenar",
+          "pahadi par roshni ka meenar kahani",
+          "sabaq aamoz kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -189,8 +300,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["magic seed story for kids", "patience moral story", "short stories for ages 6 to 10", "kids learning stories app"],
-        "ur_rmu": ["جادوئی بیج کی کہانی", "صبر اور محنت کا پھل", "jadui beej kahani", "sabar ka phal meetha story in urdu"]
+        "en": [
+          "magic seed story for kids",
+          "patience moral story",
+          "short stories for ages 6 to 10",
+          "kids learning stories app",
+          "the magic seed story",
+          "razas special melon seed kids story",
+          "moral stories",
+          "goat kids story",
+          "eco-friendly nature protection kids story",
+          "patience steady effort and sharing moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-005 kids story"
+        ],
+        "ur_rmu": [
+          "جادوئی بیج کی کہانی",
+          "صبر اور محنت کا پھل",
+          "jadui beej kahani",
+          "sabar ka phal meetha story in urdu",
+          "رضا کا خاص خربوزے کا بیج",
+          "رضا کا خاص خربوزے کا بیج کہانی",
+          "سبق آموز کہانیاں",
+          "raza ka khaas kharbooze ka beej",
+          "raza ka khaas kharbooze ka beej kahani",
+          "sabaq aamoz kahaniyan",
+          "بکری کی کہانی",
+          "bakri ki kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     }
   ]

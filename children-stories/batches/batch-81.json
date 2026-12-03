@@ -1,0 +1,339 @@
+{
+  "batch_id": "batch-81",
+  "category_code": "C-063",
+  "story_codes": [
+    "CS-397",
+    "CS-398",
+    "CS-399",
+    "CS-400",
+    "CS-401"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-397",
+      "category_code": "C-063",
+      "story_number_in_category": 2,
+      "topic": "Rescue of the Trapped Street Kitten",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-397-EN",
+          "dir": "ltr",
+          "title": "Hamza's Careful Lane Rescue",
+          "story": "Walking calmly home from afternoon mosque classes beside shady brick courtyard walls, nine-year-old Hamza paused suddenly hearing soft frightened mewing echoing from behind heavy clay flowerpots! Peeking carefully down the narrow gap between stacked terracotta planters and a latched iron side gate, gentle Hamza spotted one tiny gray-striped street kitten wedged tightly inside! Wanting immediately to squeeze his own small arm inward and tug the trembling kitten straight out by its soft front paws, thoughtful Hamza stopped fast remembering Father's golden animal rescue rule: scared trapped animals can bite or bruise fragile bones when pulled blindly by excited hands! Stepping smoothly back so the frightened kitten felt calm breathing space, clever Hamza ran straight home to fetch dependable Uncle Nadeem! Returning swiftly carrying thick padded work gloves, one small warm fleece blanket, and a shallow saucer of clean lukewarm drinking water, caring Uncle Nadeem slowly slid two heavy outer clay pots aside one calm inch at a time! Once the tight stone gap opened safely wide, relieved Hamza crouched quietly speaking in soft soothing whispers until the freed gray kitten hopped straight onto the warm blanket—trotting gratefully moments later back toward its watchful mother cat waiting beside the sunny garden wall!",
+          "moral": "Staying calm, fetching an adult, and widening tight spaces gently rescues trapped street animals without hurting fragile limbs.",
+          "word_count": 201
+        },
+        "ur": {
+          "lang_code": "CS-397-UR",
+          "dir": "rtl",
+          "title": "گلی میں پھنسے بلی کے بچے کا بچاؤ",
+          "story": "سہ پہر کو مسجد کی کلاس سے سایہ دار اینٹوں والی گلی میں لوٹتے ہوئے نو سالہ حمزہ مٹی کے بھاری گملوں کے پیچھے سے آتی ڈری ہوئی ہلکی سی میاؤں سن کر رک گیا! اوپر نیچے رکھے گملوں اور بند لوہے کے دروازے کے درمیان تنگ جگہ میں جھانک کر مہربان حمزہ نے دیکھا کہ گلی کی بلی کا ایک ننھا سرمئی دھاری دار بچہ اندر پھنسا ہوا ہے! پہلے حمزہ نے سوچا کہ فوراً ہاتھ ڈال کر کانپتے بچے کو اگلے پنجوں سے کھینچ لے، مگر سمجھدار حمزہ ابو کا سنہرا اصول یاد کر کے رک گیا کہ گھبرائے ہوئے پھنسے جانوروں کو اندھا دھند کھینچنے سے ان کی نازک ہڈیوں کو چوٹ لگ سکتی ہے! بچے کو کھلی سانس لینے کے لیے پیچھے ہٹ کر حمزہ فوراً گھر دوڑا اور ندیم چچا کو بلا لایا! موٹے دستانے، گرم کمبل اور صاف نیم گرم پانی کی پیالی لے کر آئے ندیم چچا نے نرمی سے بھاری گملے ایک ایک انچ سرکائے! جگہ کھلتے ہی حمزہ نے دھیمی آواز میں پیار سے پکارا تو آزاد بچہ کمبل پر آیا اور جلد ہی دھوپ والی دیوار کے پاس منتظر اپنی ماں کے پاس خوشی سے دوڑ گیا!",
+          "moral": "گھبرائے بغیر کسی بڑے کو بلانا اور تنگ جگہ کو آہستہ سے کھولنا گلی میں پھنسے بے زبان جانوروں کو چوٹ پہنچائے بغیر محفوظ بچا لیتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-397-RMU",
+          "dir": "ltr",
+          "title": "Gali Mein Phanse Billi Ke Bache Ka Bachao",
+          "story": "Seh-pahar ko masjid ki class se sayadar eenton wali gali mein laut-te hue nau saala Hamza matti ke bhaari gamlon ke peeche se aati dari hui halki si meow sun kar ruk gaya! Oopar neeche rakhe gamlon aur band lohe ke darwaze ke darmiyan tang jagah mein jhaank kar meherban Hamza ne dekha ke gali ki billi ka ek nanha surmai dhari-daar bacha andar phansa hua hai! Pehle Hamza ne socha ke fauran haath daal kar kaampte bache ko agle panjon se kheench le, magar samajhdar Hamza Abbu ka sunehri usool yaad kar ke ruk gaya ke ghabraye hue phanse janwaron ko andha-dhund kheenchne se unki nazuk haddiyon ko chot lag sakti hai! Bache ko khuli saans lene ke liye peeche hat kar Hamza fauran ghar dauda aur Nadeem Chacha ko bula laya! Mote dastane, garam kambal aur saaf neem-garam paani ki pyali le kar aaye Nadeem Chacha ne narmi se bhaari gamle ek ek inch sarkaye! Jagah khulte hi Hamza ne dheemi aawaz mein pyar se pukara toh aazad bacha kambal par aaya aur jald hi dhoop wali deewar ke paas muntazir apni maa ke paas khushi se daud gaya!",
+          "moral": "Ghabraye baghair kisi bade ko bulana aur tang jagah ko aahista se kholna gali mein phanse be-zuban janwaron ko chot pahunchaye baghair mehfooz bacha leta hai.",
+          "word_count": 191
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "rescue trapped street kitten story",
+          "kindness stray animals kids tale",
+          "animal rescue wildlife app",
+          "ages 6 to 10",
+          "rescue of the trapped street kitten story",
+          "hamzas careful lane rescue kids story",
+          "animal rescue & wildlife protection",
+          "cat and kitten pet story",
+          "space science robot story for kids",
+          "eco-friendly nature protection kids story",
+          "staying calm fetching an adult moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "گلی میں پھنسے بلی کے بچے کا بچاؤ کہانی",
+          "جانوروں پر رحم اور مدد",
+          "gali mein phanse billi ke bache ka bachao kahani",
+          "bachon ki animal rescue stories",
+          "گلی میں پھنسے بلی کے بچے کا بچاؤ",
+          "جانوروں کی حفاظت اور دیکھ بھال",
+          "gali mein phanse billi ke bache ka bachao",
+          "janwaron ki hifazat aur dekh-bhaal",
+          "بلی اور بلی کے بچے کی کہانی",
+          "billi ki kahani",
+          "خلا، روبوٹ اور سائنس کی کہانی",
+          "space aur robot kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-398",
+      "category_code": "C-063",
+      "story_number_in_category": 3,
+      "topic": "Keeping Plastic Bags Out of Grazing Fields",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-398-EN",
+          "dir": "ltr",
+          "title": "Zoya's Green Pasture Clean-Up Team",
+          "story": "Walking cheerfully along the breezy canal embankment beside Grandpa Anwar on crisp Saturday morning, ten-year-old Zoya smiled watching gentle white goats and spotted brown cows munching fresh green clover across open village pastures! Suddenly spotting bright blue and yellow thin plastic shopping bags fluttering clumsily inside low thorny bushes right beside grazing grass, observant Zoya frowned deeply! Explaining softly why stray plastic litter harms peaceful farm animals terribly, Grandpa Anwar pointed toward a curious young goat sniffing one crinkly salty-smelling bread wrapper blown off the roadside! Unlike green leaves that digest cleanly inside animal bellies, thin plastic bags tangle inside throats or stomachs, making gentle grazing creatures dangerously sick! Feeling determined right away to protect every peaceful animal across the meadow, energetic Zoya dashed back home gathering reusable sturdy jute sacks, garden gloves, and bamboo pickup tongs alongside younger cousins Daniyal and Mahnoor! Spreading cleanly across the grassy pasture border together for thirty joyful minutes before afternoon heat rose, the smiling team collected forty-six scattered plastic bags neatly into covered village recycling drums! Pausing afterward beneath shady mango trees watching healthy goats nibble spotless clover peacefully, proud Zoya promised to carry cloth shopping totes everywhere!",
+          "moral": "Keeping plastic bags out of green fields protects grazing cows and goats from swallowing harmful litter disguised by food smells.",
+          "word_count": 195
+        },
+        "ur": {
+          "lang_code": "CS-398-UR",
+          "dir": "rtl",
+          "title": "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا",
+          "story": "ہفتے کی تازہ صبح دادا انور کے ساتھ نہر کے کنارے خوشگوار ہوا میں چہل قدمی کرتے ہوئے دس سالہ زویا کھلی چراگاہوں میں تازہ ہری گھاس چرتی سفید بکریوں اور بھوری گائیوں کو دیکھ کر مسکرائی! اچانک گھاس کے پاس کانٹے دار جھاڑیوں میں اڑتی ہوئی نیلی اور پیلی پتلی پلاسٹک کی تھیلیاں دیکھ کر ذہین زویا کے ماتھے پر شکنیں آ گئیں! دادا انور نے نرمی سے سمجھایا کہ سڑک سے اڑ کر آنے والا پلاسٹک کا کچرا بے زبان مویشیوں کے لیے کتنا خطرناک ہے، اور ایک ننھی بکری کی طرف اشارہ کیا جو نمکین روٹی کے خوشبودار پلاسٹک لفافے کو سونگھ رہی تھی! ہری پتیوں کے برعکس پلاسٹک جانوروں کے پیٹ میں ہضم نہیں ہوتا بلکہ گلے یا معدے میں الجھ کر معصوم چرنے والے جانوروں کو شدید بیمار کر دیتا ہے! چراگاہ کی حفاظت کا عزم کرتے ہی زویا گھر دوڑی اور چھوٹے کزن دانیال اور ماہ نور کے ساتھ مضبوط جوٹ کے تھیلے، باغ کے دستانے اور لکڑی کے چمٹے لے آئی! تیس منٹ کی محنت میں ٹیم نے چھیالیس پلاسٹک کی تھیلیاں چن کر بند کوڑے دان میں ڈالیں اور ہر جگہ کپڑے کا تھیلا لے جانے کا وعدہ کیا!",
+          "moral": "چراگاہوں کو پلاسٹک کی تھیلیوں سے پاک رکھنا معصوم گائیوں اور بکریوں کو کھانے کی خوشبو والے نقصان دہ کچرے سے محفوظ رکھتا ہے۔",
+          "word_count": 197
+        },
+        "rmu": {
+          "lang_code": "CS-398-RMU",
+          "dir": "ltr",
+          "title": "Charagahon Se Plastic Ki Thailiyan Door Rakhna",
+          "story": "Hafte ki taza subah Dada Anwar ke sath nehar ke kinare khushgawar hawa mein chehal-qadmi karte hue das saala Zoya khuli charagahon mein taza hari ghaas charti safed bakriyon aur bhoori gaiyon ko dekh kar muskurayi! Achanak ghaas ke paas kante-daar jhadiyon mein udti hui neeli aur peeli patli plastic ki thailiyan dekh kar zaheen Zoya ke mathe par shikanien aa gayin! Dada Anwar ne narmi se samjhaya ke sadak se ud kar aane wala plastic ka kachra be-zuban maweshiyon ke liye kitna khatarnak hai, aur ek nanhi bakri ki taraf ishara kiya jo namkeen roti ke khushbu-daar plastic lifafe ko soongh rahi thi! Hari pattiyon ke baraks plastic janwaron ke pait mein hazam nahi hota balke gale ya maide mein ulajh kar masoom charne wale janwaron ko shadeed bimar kar deta hai! Charagah ki hifazat ka azm karte hi Zoya ghar daudi aur chote cousin Daniyal aur Mahnoor ke sath mazboot jute ke thaile, bagh ke dastane aur lakri ke chimte le aayi! Tees minute ki mehnat mein team ne chhiyalis plastic ki thailiyan chun kar band koode-daan mein dalein aur har jagah kapre ka thaila le jaane ka wada kiya!",
+          "moral": "Charagahon ko plastic ki thailiyon se paak rakhna masoom gaiyon aur bakriyon ko khane ki khushbu wale nuqsan-deh kachre se mehfooz rakhta hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "keeping plastic bags grazing fields story",
+          "protecting farm animals litter kids tale",
+          "animal rescue wildlife app",
+          "ages 6 to 10",
+          "keeping plastic bags out of grazing fields story",
+          "zoyas green pasture clean-up team kids story",
+          "animal rescue & wildlife protection",
+          "goat kids story",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "keeping plastic bags out of moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا کہانی",
+          "ماحول اور مویشیوں کی حفاظت",
+          "charagahon se plastic ki thailiyan door rakhna kahani",
+          "bachon ki animal rescue stories",
+          "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا",
+          "جانوروں کی حفاظت اور دیکھ بھال",
+          "charagahon se plastic ki thailiyan door rakhna",
+          "janwaron ki hifazat aur dekh-bhaal",
+          "بکری کی کہانی",
+          "bakri ki kahani",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-399",
+      "category_code": "C-063",
+      "story_number_in_category": 4,
+      "topic": "Building a Cozy Winter Box for Stray Cats",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-399-EN",
+          "dir": "ltr",
+          "title": "Umer's Cozy Porch Shelter Box",
+          "story": "Buttoning his warm wool jacket outside right after crisp November evening breeze swept briskly down silent street corners, eight-year-old Umer noticed two shy stray cats shivering quietly beside chilly brick stairs! Feeling sad watching small street cats curl tightly against frosty concrete without dry shelter, caring Umer asked older sister Mariam how they could craft one truly warm outdoor winter box safely! Smiling kindly while pulling one sturdy thick plastic storage tub from the dry storeroom beside clean dry straw and two folded outgrown fleece pullovers, wise Mariam explained one clever winter secret: soggy thin cardboard boxes collapse fast under damp morning dew, and damp cotton towels hold icy moisture! Instead, Mariam helped Umer cut one neat cat-sized doorway cleanly near one upper corner of the waterproof tub so wind and rain stayed completely outside! Placing dry insulating straw along the bottom floor first, tucking warm dry fleece securely atop it, and sliding their cozy shelter snugly beneath the dry sheltered courtyard porch stairs away from drafts, both helpers smiled proudly! Peeking out cheerfully next chilly sunrise, thrilled Umer spotted two cozy cats purring soundly inside warm dry blankets!",
+          "moral": "Building a dry, wind-shielded shelter box lined with insulating straw and fleece keeps stray winter animals safely warm overnight.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-399-UR",
+          "dir": "rtl",
+          "title": "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر",
+          "story": "نومبر کی ٹھنڈی شام جب سنسان گلی کے کونوں پر تیز ہوا چلنے لگی تو اپنی گرم اونی جیکٹ کے بٹن بند کرتے ہوئے آٹھ سالہ عمر نے دیکھا کہ گلی کی دو شرمیلی بلیاں ٹھنڈی اینٹوں کی سیڑھیوں کے پاس خاموشی سے کانپ رہی ہیں! یخ بستہ فرش پر بغیر خشک پناہ کے سمٹی چھوٹی بلیوں کو دیکھ کر اداس عمر نے بڑی بہن مریم سے پوچھا کہ وہ ان کے لیے باہر سردیوں کا محفوظ آرام دہ گھر کیسے بنا سکتے ہیں! خشک اسٹور روم سے ایک مضبوط موٹا پلاسٹک کا ڈبہ، خشک بھوسہ اور دو چھوٹے پرانے اونی سویٹر نکالتے ہوئے عقلمند مریم نے سردیوں کا ایک اہم راز بتایا: پتلا گتے کا ڈبہ شبنم سے فوراً گیلا ہو کر بیٹھ جاتا ہے اور سوتی تولیے نمی پکڑ کر برف جیسے ٹھنڈے ہو جاتے ہیں! اس کے بجائے مریم نے ڈبے کے اوپری کونے میں بلی کے سائز کا چھوٹا دروازہ کاٹا تاکہ ٹھنڈی ہوا اور بارش اندر نہ آ سکے! نیچے خشک بھوسہ اور اوپر گرم اونی کپڑا بچھا کر دونوں نے ڈبے کو برآمدے کی خشک سیڑھیوں کے نیچے رکھا اور اگلی صبح دونوں بلیوں کو آرام سے سوتا دیکھ کر خوش ہو گئے!",
+          "moral": "گلی کے بے گھر جانوروں کے لیے نمی سے پاک، ہوا سے محفوظ اور گرم بھوسے و اونی کپڑے والا گھر بنانا انہیں سرد راتوں میں محفوظ رکھتا ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-399-RMU",
+          "dir": "ltr",
+          "title": "Gali Ki Billiyon Ke Liye Sardiyon Ka Aaram-Deh Ghar",
+          "story": "November ki thandi shaam jab sunsaan gali ke konon par tez hawa chalne lagi toh apni garam ooni jacket ke button band karte hue aath saala Umer ne dekha ke gali ki do sharmili billiyan thandi eenton ki seedhiyon ke paas khamoshi se kaamp rahi hain! Yakh-basta farsh par baghair khushk panah ke simti choti billiyon ko dekh kar udaas Umer ne badi behan Mariam se poocha ke woh unke liye bahar sardiyon ka mehfooz aaram-deh ghar kaise bana sakte hain! Khushk storeroom se ek mazboot mota plastic ka dabba, khushk bhoosa aur do chote purane ooni sweater nikaalte hue aqalmand Mariam ne sardiyon ka ek ahem raaz bataya: patla gatte ka dabba shabnam se fauran geela ho kar baith jata hai aur sooti tauliye nami pakad kar baraf jaise thande ho jaate hain! Iske bajaye Mariam ne dabbe ke oopari kone mein billi ke size ka chota darwaza kaata taake thandi hawa aur barish andar na aa sake! Neeche khushk bhoosa aur oopar garam ooni kapra bichha kar dono ne dabbe ko baramde ki khushk seedhiyon ke neeche rakha aur agli subah dono billiyon ko aaram se sota dekh kar khush ho gaye!",
+          "moral": "Gali ke be-ghar janwaron ke liye nami se paak, hawa se mehfooz aur garam bhoose wa ooni kapre wala ghar banana unhein sard raaton mein mehfooz rakhta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "cozy winter box stray cats story",
+          "winter animal shelter care kids tale",
+          "animal rescue wildlife app",
+          "ages 6 to 10",
+          "building a cozy winter box for stray cats story",
+          "umers cozy porch shelter box kids story",
+          "animal rescue & wildlife protection",
+          "cat and kitten pet story",
+          "Muslim inventors kids biography story",
+          "Islamic Golden Age science story",
+          "eco-friendly nature protection kids story",
+          "building a dry wind-shielded shelter moral",
+          "children stories ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر کہانی",
+          "سردیوں میں جانوروں کی پناہ گاہ",
+          "gali ki billiyon ke liye sardiyon ka aaram deh ghar kahani",
+          "bachon ki animal rescue stories",
+          "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر",
+          "جانوروں کی حفاظت اور دیکھ بھال",
+          "gali ki billiyon ke liye sardiyon ka aaram-deh ghar",
+          "gali ki billiyon ke liye sardiyon ka aaram-deh ghar kahani",
+          "janwaron ki hifazat aur dekh-bhaal",
+          "بلی اور بلی کے بچے کی کہانی",
+          "billi ki kahani",
+          "مسلم سائنسدان اور موجد کہانی",
+          "muslim inventors urdu story"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-400",
+      "category_code": "C-063",
+      "story_number_in_category": 5,
+      "topic": "Returning the Baby Hedgehog to the Bushes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-400-EN",
+          "dir": "ltr",
+          "title": "Taha's Prickly Garden Hedge Guest",
+          "story": "Sweeping dry golden mango leaves neatly off their sunny backyard brick path early Sunday morning, nine-year-old Taha froze excitedly spotting a tiny spiky ball tucked snugly beneath an upturned clay flower saucer! Peeking gently downward without touching sharp tiny quills, amazed Taha recognized one frightened baby hedgehog blinking tiny dark eyes softly! Feeling tempted immediately to keep the adorable prickly creature inside a cardboard box bedroom house with carrot slices, thoughtful Taha called wise Auntie Nadia from the veranda first! Crouching softly beside Taha with a gentle encouraging smile, Auntie Nadia explained why wild baby hedgehogs cannot live happily inside children's toy boxes: hedgehogs are nocturnal wildlife helpers who feast on garden beetles and snails at twilight and stay safely hidden near their mother's leafy hedge nest! Slipping on sturdy leather garden gloves calmly, Auntie Nadia helped Taha slide one wide flat wooden dustpan smoothly underneath the curled baby hedgehog without poking or frightening it! Carrying the quiet little guest gently across cool grass toward thick shady jasmine hedges along the back fence where soft motherly rustling echoed, beaming Taha watched the baby hedgehog uncurl smoothly—scampering happily home beneath protective green bushes!",
+          "moral": "Returning wild creatures gently to shady natural bushes lets them grow safely with their families while keeping gardens healthy.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-400-UR",
+          "dir": "rtl",
+          "title": "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا",
+          "story": "اتوار کی صبح باغیچے کی دھوپ والی اینٹوں کی پگڈنڈی سے آم کے سوکھے سنہری پتے سمیٹتے ہوئے نو سالہ طہٰ الٹی رکھی مٹی کی طشتری کے نیچے کانٹوں والی ایک ننھی گیند دیکھ کر حیرت سے رک گیا! تیز کانٹوں کو چھوئے بغیر جھانک کر طہٰ نے پہچان لیا کہ یہ ایک ڈرا ہوا ننھا خارپشت ہے جو اپنی چھوٹی کالی آنکھیں جھپک رہا تھا! پیارے خارپشت کو گاجر کے ٹکڑوں کے ساتھ گتے کے ڈبے میں پالتو رکھنے کا خیال دل میں آتے ہی سمجھدار طہٰ نے پہلے برآمدے سے عقلمند نادیہ خالہ کو بلایا! مسکراتے ہوئے خالہ نے سمجھایا کہ جنگلی خارپشت بچوں کے کھلونا ڈبوں میں خوش نہیں رہ سکتے کیونکہ وہ رات کو باغ کے کیڑے کھا کر پودوں کی مدد کرتے ہیں اور گھنی جھاڑیوں میں اپنی ماں کے گھونسلے کے پاس محفوظ رہتے ہیں! باغ کے مضبوط چمڑے کے دستانے پہن کر خالہ نے لکڑی کے چوڑے دستے سے ننھے خارپشت کو آرام سے اٹھایا اور طہٰ کے ساتھ پچھلی باڑ کی گھنی چنبیلی جھاڑیوں کے پاس لے گئیں جہاں سے ماں کی ہلکی سرسراہٹ آ رہی تھی! جھاڑیوں میں اترتے ہی ننھا خارپشت خوشی سے اپنے محفوظ قدرتی گھر میں دوڑ گیا!",
+          "moral": "جنگلی مخلوق کو نرمی سے ان کی قدرتی جھاڑیوں میں واپس چھوڑنا انہیں خاندان کے ساتھ محفوظ بڑھنے اور باغ کو صحت مند رکھنے میں مدد دیتا ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-400-RMU",
+          "dir": "ltr",
+          "title": "Nanhe Kharpusht Ko Jhadiyon Mein Wapas Chhodna",
+          "story": "Itwar ki subah baghiche ki dhoop wali eenton ki pagdandi se aam ke sookhe sunehri patte samet-te hue nau saala Taha ulti rakhi matti ki tashtari ke neeche kanton wali ek nanhi gaind dekh kar hairat se ruk gaya! Tez kanton ko chhuye baghair jhaank kar Taha ne pehchan liya ke yeh ek dara hua nanha kharpusht hai jo apni choti kaali aankhein jhapak raha tha! Pyare kharpusht ko gajar ke tukron ke sath gatte ke dabbe mein paaltu rakhne ka khayal dil mein aate hi samajhdar Taha ne pehle baramde se aqalmand Nadia Khala ko bulaya! Muskurate hue Khala ne samjhaya ke jangli kharpusht bachon ke khilona dabbon mein khush nahi reh sakte kyunki woh raat ko bagh ke keede kha kar paudon ki madad karte hain aur ghani jhadiyon mein apni maa ke ghonsle ke paas mehfooz rehte hain! Bagh ke mazboot chamre ke dastane pehan kar Khala ne lakri ke chaude daste se nanhe kharpusht ko aaram se uthaya aur Taha ke sath pichhli baad ki ghani chambeli jhadiyon ke paas le gayin jahan se maa ki halki sarsarahat aa rahi thi! Jhadiyon mein utarte hi nanha kharpusht khushi se apne mehfooz qudrati ghar mein daud gaya!",
+          "moral": "Jangli makhlooq ko narmi se unki qudrati jhadiyon mein wapas chhodna unhein khandan ke sath mehfooz badhne aur bagh ko sehatmand rakhne mein madad deta hai.",
+          "word_count": 200
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "returning baby hedgehog bushes story",
+          "wildlife habitat respect kids tale",
+          "animal rescue wildlife app",
+          "ages 6 to 10",
+          "returning the baby hedgehog to the bushes story",
+          "tahas prickly garden hedge guest kids story",
+          "animal rescue & wildlife protection",
+          "hedgehog and squirrel wildlife story",
+          "returning wild creatures gently to moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-400 kids story"
+        ],
+        "ur_rmu": [
+          "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا کہانی",
+          "جنگلی حیات کا احترام اور حفاظت",
+          "nanhe kharpusht ko jhadiyon mein wapas chhodna kahani",
+          "bachon ki animal rescue stories",
+          "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا",
+          "جانوروں کی حفاظت اور دیکھ بھال",
+          "nanhe kharpusht ko jhadiyon mein wapas chhodna",
+          "janwaron ki hifazat aur dekh-bhaal",
+          "گلہری اور خارپشت کی کہانی",
+          "gulehri aur kharpusht kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-401",
+      "category_code": "C-063",
+      "story_number_in_category": 6,
+      "topic": "Learning to Be Gentle with Quiet Pets",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-401-EN",
+          "dir": "ltr",
+          "title": "Areeba's Soft-Whisper Rabbit Garden",
+          "story": "Skipping joyfully into Auntie Rubina's sunlit garden patio on Friday afternoon, seven-year-old Areeba could hardly wait to play beside two fluffy white courtyard rabbits and one quiet blue-feathered budgie! Eager to show how much she loved soft furry creatures, bouncy Areeba hurried straight toward the clover enclosure clapping hands loudly and reaching right in hoping to lift one floppy-eared bunny fast into a big hug! Instantly darting deep inside their hollow wooden tunnel trembling with rapid pink noses, both shy rabbits hid completely out of sight while the quiet budgie fluttered anxiously onto its highest perch! Feeling surprised and slightly teary seeing frightened pets run away from hugs, sweet Areeba paused beside Auntie Rubina on a low garden bench! Explaining softly that quiet gentle animals listen closely with sensitive ears, caring Auntie Rubina taught Areeba three magic kindness steps: sit peacefully still on green lawn mats, whisper warm greetings calmly, and rest crisp fresh coriander sprigs across an open flat palm without chasing or grabbing! Sitting quietly like a gentle statue minutes later, delighted Areeba beamed softly—feeling tiny velvet noses nibble fresh green leaves right off her calm fingertips!",
+          "moral": "Moving slowly, speaking softly, and letting quiet pets come at their own gentle pace builds joyful trust without fear.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-401-UR",
+          "dir": "rtl",
+          "title": "خاموش پالتو جانوروں سے نرمی سے پیش آنا",
+          "story": "جمعہ کی سہ پہر روبینہ خالہ کے دھوپ والے خوبصورت صحن میں خوشی سے دوڑتے ہوئے داخل ہوتے ہی سات سالہ اریبہ دو سفید روئی جیسے خرگوشوں اور ایک خاموش نیلے طوطے کے پاس کھیلنے کے لیے بے تاب تھی! پیار جتانے کی جلدی میں پرجوش اریبہ زور سے تالیاں بجاتے ہوئے باڑے کے قریب پہنچی اور ایک خرگوش کو جلدی سے گود میں اٹھانے کے لیے ہاتھ اندر بڑھایا! خوف سے دونوں شرمیلے خرگوش فوراً لکڑی کی سرنگ کے اندر چھپ گئے اور خاموش طوطا بھی گھبرا کر سب سے اونچی لکڑی پر جا بیٹھا! جانوروں کو خود سے دور بھاگتا دیکھ کر حیران اور اداس اریبہ باغ کی بنچ پر روبینہ خالہ کے پاس بیٹھ گئی! خالہ نے نرمی سے سمجھایا کہ خاموش اور نازک پالتو جانوروں کے کان بہت حساس ہوتے ہیں، اور اسے تین پیاری باتیں سکھائیں: ہری گھاس پر پرسکون بیٹھنا، آہستہ سے پیار بھری سرگوشی کرنا، اور پکڑنے یا بھاگنے کے بجائے کھلی ہتھیلی پر تازہ دھنیے کے پتے پیش کرنا! چند منٹ خاموش بیٹھنے کے بعد جب ننھی مخملی ناکوں نے اریبہ کی ہتھیلی سے دھنیا کھایا تو وہ خوشی سے کھلکھلا اٹھی!",
+          "moral": "آہستہ چلنا، دھیمی آواز میں بولنا اور خاموش پالتو جانوروں کو اپنی مرضی سے قریب آنے دینا ڈر کے بغیر پیار بھرا اعتماد پیدا کرتا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-401-RMU",
+          "dir": "ltr",
+          "title": "Khamosh Paaltu Janwaron Se Narmi Se Pesh Aana",
+          "story": "Jummah ki seh-pahar Rubina Khala ke dhoop wale khoobsurat sehan mein khushi se daudte hue dakhil hote hi saat saala Areeba do safed rooi jaise khargoshon aur ek khamosh neele tote ke paas khelne ke liye be-taab thi! Pyar jatane ki jaldi mein pur-josh Areeba zor se taliyan bajate hue baade ke qareeb pahunchi aur ek khargosh ko jaldi se god mein uthane ke liye haath andar badhaya! Khauf se dono sharmile khargosh fauran lakri ki surang ke andar chhup gaye aur khamosh tota bhi ghabra kar sab se oonchi lakri par ja baitha! Janwaron ko khud se door bhaagta dekh kar hairan aur udaas Areeba bagh ki bench par Rubina Khala ke paas baith gayi! Khala ne narmi se samjhaya ke khamosh aur nazuk paaltu janwaron ke kaan bohat hassas hote hain, aur use teen pyari baatein sikhayin: hari ghaas par pur-sukoon baithna, aahista se pyar bhari sargoshi karna, aur pakadne ya bhaagne ke bajaye khuli hatheli par taza dhaniye ke patte pesh karna! Chand minute khamosh baithne ke baad jab nanhi makhmali naakon ne Areeba ki hatheli se dhaniya khaya toh woh khushi se khilkhila uthi!",
+          "moral": "Aahista chalna, dheemi aawaz mein bolna aur khamosh paaltu janwaron ko apni marzi se qareeb aane dena dar ke baghair pyar bhara aitmad paida karta hai.",
+          "word_count": 188
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "learning gentle quiet pets story",
+          "patience kindness animals kids tale",
+          "animal rescue wildlife app",
+          "ages 6 to 10",
+          "learning to be gentle with quiet pets story",
+          "areebas soft-whisper rabbit garden kids story",
+          "animal rescue & wildlife protection",
+          "rabbit bunny story",
+          "moving slowly speaking softly and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-401 kids story"
+        ],
+        "ur_rmu": [
+          "خاموش پالتو جانوروں سے نرمی سے پیش آنا کہانی",
+          "پالتو جانوروں سے محبت اور نرمی",
+          "khamosh paaltu janwaron se narmi se pesh aana kahani",
+          "bachon ki animal rescue stories",
+          "خاموش پالتو جانوروں سے نرمی سے پیش آنا",
+          "جانوروں کی حفاظت اور دیکھ بھال",
+          "khamosh paaltu janwaron se narmi se pesh aana",
+          "janwaron ki hifazat aur dekh-bhaal",
+          "خرگوش کی کہانی",
+          "khargosh ki kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    }
+  ]
+}

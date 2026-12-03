@@ -105,12 +105,35 @@ export async function fetchPageMetadata(slug: string): Promise<PageSeoMetadata> 
   return data.metadata;
 }
 
+export async function fetchResolvedPageMetadata(pathname: string): Promise<PageSeoMetadata | null> {
+  try {
+    const res = await fetch(`/api/seo/resolve?path=${encodeURIComponent(pathname)}`);
+    if (!res.ok) return null;
+    const data = await res.json();
+    return data.metadata || null;
+  } catch {
+    return null;
+  }
+}
+
 // -----------------------------------------------------------------------------
 // Dynamic Client-Side Document Head SEO Manager (DOM Synchronization)
 // -----------------------------------------------------------------------------
-export async function applyClientHeadSEO(slug: string): Promise<void> {
+export async function applyClientHeadSEO(
+  slug: string,
+  options?: { storyCode?: string | null; categoryCode?: string | null }
+): Promise<void> {
   try {
-    const meta = await fetchPageMetadata(slug);
+    let meta: PageSeoMetadata | null = null;
+    if (slug === 'stories' && (options?.storyCode || options?.categoryCode)) {
+      const targetPath = options.storyCode
+        ? `/stories/${options.storyCode}`
+        : `/stories/category/${options.categoryCode}`;
+      meta = await fetchResolvedPageMetadata(targetPath);
+    }
+    if (!meta) {
+      meta = await fetchPageMetadata(slug);
+    }
     if (!meta) return;
 
     // 1. Update Title
@@ -118,14 +141,22 @@ export async function applyClientHeadSEO(slug: string): Promise<void> {
       document.title = meta.title;
     }
 
-    // 2. Update Meta Description
-    let descTag = document.querySelector('meta[name="description"]');
-    if (!descTag) {
-      descTag = document.createElement('meta');
-      descTag.setAttribute('name', 'description');
-      document.head.appendChild(descTag);
+    const setNamedMeta = (name: string, content: string) => {
+      if (!content) return;
+      let tag = document.querySelector(`meta[name="${name}"]`);
+      if (!tag) {
+        tag = document.createElement('meta');
+        tag.setAttribute('name', name);
+        document.head.appendChild(tag);
+      }
+      tag.setAttribute('content', content);
+    };
+
+    // 2. Update Meta Description & Keywords
+    setNamedMeta('description', meta.metaDescription);
+    if (Array.isArray(meta.keywords) && meta.keywords.length > 0) {
+      setNamedMeta('keywords', meta.keywords.join(', '));
     }
-    descTag.setAttribute('content', meta.metaDescription);
 
     // 3. Update Canonical Link
     let canonicalTag = document.querySelector('link[rel="canonical"]');
@@ -136,8 +167,9 @@ export async function applyClientHeadSEO(slug: string): Promise<void> {
     }
     canonicalTag.setAttribute('href', meta.canonicalUrl);
 
-    // 4. Update OpenGraph Tags
-    const setMetaTag = (property: string, content: string) => {
+    // 4. Update OpenGraph & Twitter Tags
+    const setMetaProperty = (property: string, content: string) => {
+      if (!content) return;
       let tag = document.querySelector(`meta[property="${property}"]`);
       if (!tag) {
         tag = document.createElement('meta');
@@ -147,10 +179,18 @@ export async function applyClientHeadSEO(slug: string): Promise<void> {
       tag.setAttribute('content', content);
     };
 
-    setMetaTag('og:title', meta.ogTitle || meta.title);
-    setMetaTag('og:description', meta.ogDescription || meta.metaDescription);
-    setMetaTag('og:url', meta.canonicalUrl);
-    setMetaTag('og:type', meta.ogType || 'website');
+    setMetaProperty('og:title', meta.ogTitle || meta.title);
+    setMetaProperty('og:description', meta.ogDescription || meta.metaDescription);
+    setMetaProperty('og:url', meta.canonicalUrl);
+    setMetaProperty('og:type', meta.ogType || 'website');
+    if (meta.ogImage) {
+      setMetaProperty('og:image', meta.ogImage);
+    }
+
+    setNamedMeta('twitter:card', meta.twitterCard || 'summary_large_image');
+    setNamedMeta('twitter:title', meta.ogTitle || meta.title);
+    setNamedMeta('twitter:description', meta.ogDescription || meta.metaDescription);
+    setNamedMeta('twitter:url', meta.canonicalUrl);
 
     // 5. Update Schema.org JSON-LD structured data
     let jsonLdScript = document.querySelector('script#seo-structured-data');

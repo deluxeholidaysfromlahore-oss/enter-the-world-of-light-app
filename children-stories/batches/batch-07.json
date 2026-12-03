@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-07",
   "category_code": "C-005",
-  "story_codes": ["CS-031", "CS-032", "CS-033", "CS-034", "CS-035"],
+  "story_codes": [
+    "CS-031",
+    "CS-032",
+    "CS-033",
+    "CS-034",
+    "CS-035"
+  ],
   "stories": [
     {
       "story_code": "CS-031",
@@ -37,8 +43,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["clean room story for kids", "good habits moral stories", "kids reading app", "ages 6 to 10 stories"],
-        "ur_rmu": ["صاف ستھرا کمرہ کہانی", "بچوں کی اچھی عادتیں", "saaf suthra kamra kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "clean room story for kids",
+          "good habits moral stories",
+          "kids reading app",
+          "ages 6 to 10 stories",
+          "zains tidy room story",
+          "the missing gold pencils kids story",
+          "good habits & manners",
+          "keeping your room clean saves moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-031 kids story"
+        ],
+        "ur_rmu": [
+          "صاف ستھرا کمرہ کہانی",
+          "بچوں کی اچھی عادتیں",
+          "saaf suthra kamra kahani",
+          "bachon ki asaan kahaniyan",
+          "کھوئی ہوئی سنہری پنسلیں",
+          "کھوئی ہوئی سنہری پنسلیں کہانی",
+          "اچھی عادات اور ادب",
+          "khoyi hui sunehri pencilein",
+          "khoyi hui sunehri pencilein kahani",
+          "achi aadaat aur adab",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -75,8 +106,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["magic words sorry thank you story", "good manners for children", "kids story app", "polite habits story"],
-        "ur_rmu": ["جادوئی الفاظ شکریہ معافی", "اچھے اخلاق کی کہانی", "jadui alfaaz maafi shukriya kahani", "bachon ke adab ki kahaniyan"]
+        "en": [
+          "magic words sorry thank you story",
+          "good manners for children",
+          "kids story app",
+          "polite habits story",
+          "the magic words sorry thank you story",
+          "the broken clay birdhouse kids story",
+          "good habits & manners",
+          "insects butterflies fireflies kids story",
+          "saying sorry and thank you moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-032 kids story"
+        ],
+        "ur_rmu": [
+          "جادوئی الفاظ شکریہ معافی",
+          "اچھے اخلاق کی کہانی",
+          "jadui alfaaz maafi shukriya kahani",
+          "bachon ke adab ki kahaniyan",
+          "پرندوں کا ٹوٹا ہوا مٹی کا گھر",
+          "پرندوں کا ٹوٹا ہوا مٹی کا گھر کہانی",
+          "اچھی عادات اور ادب",
+          "parindon ka toota hua mitti ka ghar",
+          "parindon ka toota hua mitti ka ghar kahani",
+          "achi aadaat aur adab",
+          "تتلی، جگنو اور چیونٹی کی کہانی",
+          "titli aur jugnu kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +171,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["sharing toys story for kids", "friendship moral tale", "kids bedtime reading app", "good manners story"],
-        "ur_rmu": ["مینا کے کھلونے بانٹنے کی کہانی", "دوستی اور مل کر کھیلنا", "mina ke khilone kahani", "bachon ki dosti wali kahaniyan"]
+        "en": [
+          "sharing toys story for kids",
+          "friendship moral tale",
+          "kids bedtime reading app",
+          "good manners story",
+          "mina shares her toys story",
+          "the wooden train track kids story",
+          "good habits & manners",
+          "sharing toys turns lonely play moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-033 kids story"
+        ],
+        "ur_rmu": [
+          "مینا کے کھلونے بانٹنے کی کہانی",
+          "دوستی اور مل کر کھیلنا",
+          "mina ke khilone kahani",
+          "bachon ki dosti wali kahaniyan",
+          "لکڑی کی پیاری ریل گاڑی",
+          "لکڑی کی پیاری ریل گاڑی کہانی",
+          "اچھی عادات اور ادب",
+          "lakri ki pyari rail-gari",
+          "lakri ki pyari rail-gari kahani",
+          "achi aadaat aur adab",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -151,8 +234,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["junk food vs healthy food story", "kids nutrition moral story", "healthy eating app for children", "bedtime stories"],
-        "ur_rmu": ["صحت مند کھانے کی کہانی", "سبزیوں کی طاقت", "sehatmand ghiza kahani", "bachon ke liye achi aadaat ki kahaniyan"]
+        "en": [
+          "junk food vs healthy food story",
+          "kids nutrition moral story",
+          "healthy eating app for children",
+          "bedtime stories",
+          "the junk food monster story",
+          "the sleepy kite festival kids story",
+          "good habits & manners",
+          "healthy home food gives real moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-034 kids story"
+        ],
+        "ur_rmu": [
+          "صحت مند کھانے کی کہانی",
+          "سبزیوں کی طاقت",
+          "sehatmand ghiza kahani",
+          "bachon ke liye achi aadaat ki kahaniyan",
+          "پتنگ بازی اور سستی کا بھوت",
+          "پتنگ بازی اور سستی کا بھوت کہانی",
+          "اچھی عادات اور ادب",
+          "patang baazi aur susti ka bhoot",
+          "patang baazi aur susti ka bhoot kahani",
+          "achi aadaat aur adab",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -189,8 +297,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["grandpa glasses story", "respect elders moral story for kids", "family values kids app", "2 minute stories"],
-        "ur_rmu": ["دادا جان کا چشمہ کہانی", "بڑوں کی عزت کی کہانی", "dada jaan ka chashma kahani", "badon ka adab story in urdu"]
+        "en": [
+          "grandpa glasses story",
+          "respect elders moral story for kids",
+          "family values kids app",
+          "2 minute stories",
+          "grandpas glasses story",
+          "the morning walk rescue kids story",
+          "good habits & manners",
+          "cat and kitten pet story",
+          "little chefs cooking kids story",
+          "respecting and caring for elders moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-035 kids story"
+        ],
+        "ur_rmu": [
+          "دادا جان کا چشمہ کہانی",
+          "بڑوں کی عزت کی کہانی",
+          "dada jaan ka chashma kahani",
+          "badon ka adab story in urdu",
+          "صبح کی سیر اور دادا جان کا چشمہ",
+          "صبح کی سیر اور دادا جان کا چشمہ کہانی",
+          "اچھی عادات اور ادب",
+          "subah ki sair aur dada jaan ka chashma",
+          "subah ki sair aur dada jaan ka chashma kahani",
+          "achi aadaat aur adab",
+          "بلی اور بلی کے بچے کی کہانی",
+          "billi ki kahani",
+          "ننھے باورچی اور پکوان کی کہانی"
+        ]
       }
     }
   ]

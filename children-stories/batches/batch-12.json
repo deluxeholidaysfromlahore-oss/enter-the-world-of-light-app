@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-12",
   "category_code": "C-010",
-  "story_codes": ["CS-056", "CS-057", "CS-058", "CS-059", "CS-060"],
+  "story_codes": [
+    "CS-056",
+    "CS-057",
+    "CS-058",
+    "CS-059",
+    "CS-060"
+  ],
   "stories": [
     {
       "story_code": "CS-056",
@@ -37,8 +43,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["museum mystery story for kids", "detective stories for children", "kids adventure app", "ages 6 to 10"],
-        "ur_rmu": ["عجائب گھر کا راز کہانی", "بچوں کی جاسوسی کہانیاں", "museum mystery kahani", "bachon ki dilchasp kahaniyan"]
+        "en": [
+          "museum mystery story for kids",
+          "detective stories for children",
+          "kids adventure app",
+          "ages 6 to 10",
+          "the mystery of the museum story",
+          "the missing silver watch kids story",
+          "mystery & adventure stories",
+          "cat and kitten pet story",
+          "calm observation and smart thinking moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-056 kids story"
+        ],
+        "ur_rmu": [
+          "عجائب گھر کا راز کہانی",
+          "بچوں کی جاسوسی کہانیاں",
+          "museum mystery kahani",
+          "bachon ki dilchasp kahaniyan",
+          "گمشدہ چاندی کی گھڑی",
+          "گمشدہ چاندی کی گھڑی کہانی",
+          "راز اور مزے دار ایڈونچر",
+          "gumshuda chandi ki ghadi",
+          "gumshuda chandi ki ghadi kahani",
+          "raaz aur mazedaar adventures",
+          "بلی اور بلی کے بچے کی کہانی",
+          "billi ki kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -75,8 +108,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["old treasure map kids story", "backyard adventure story", "kids mystery app", "bedtime stories"],
-        "ur_rmu": ["پرانا نقشہ اور خزانہ کہانی", "بچوں کی مہم جوئی کی کہانیاں", "purana naqsha kahani", "bachon ki adventure stories"]
+        "en": [
+          "old treasure map kids story",
+          "backyard adventure story",
+          "kids mystery app",
+          "bedtime stories",
+          "the old map story",
+          "the orchard tin map kids story",
+          "mystery & adventure stories",
+          "fun math puzzles story for kids",
+          "eco-friendly nature protection kids story",
+          "curiosity and teamwork lead to moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-057 kids story"
+        ],
+        "ur_rmu": [
+          "پرانا نقشہ اور خزانہ کہانی",
+          "بچوں کی مہم جوئی کی کہانیاں",
+          "purana naqsha kahani",
+          "bachon ki adventure stories",
+          "باغ کا پرانا نقشہ",
+          "باغ کا پرانا نقشہ کہانی",
+          "راز اور مزے دار ایڈونچر",
+          "baagh ka purana naqsha",
+          "baagh ka purana naqsha kahani",
+          "raaz aur mazedaar adventures",
+          "حساب، گنتی اور ریاضی کی کہانی",
+          "hisab aur ginti kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -113,8 +174,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["secret tunnel kids adventure", "safe school mystery story", "children story app", "ages 6 to 10 reading"],
-        "ur_rmu": ["خفیہ سرنگ کا راز کہانی", "بہادری اور ہوشیاری", "khufiya surang kahani", "bachon ki pur-asrar kahaniyan"]
+        "en": [
+          "secret tunnel kids adventure",
+          "safe school mystery story",
+          "children story app",
+          "ages 6 to 10 reading",
+          "the secret tunnel story",
+          "the library book passage kids story",
+          "mystery & adventure stories",
+          "smart safety and curiosity turn moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-058 kids story"
+        ],
+        "ur_rmu": [
+          "خفیہ سرنگ کا راز کہانی",
+          "بہادری اور ہوشیاری",
+          "khufiya surang kahani",
+          "bachon ki pur-asrar kahaniyan",
+          "کتابوں والی خفیہ سرنگ",
+          "کتابوں والی خفیہ سرنگ کہانی",
+          "راز اور مزے دار ایڈونچر",
+          "kitabon wali khufiya surang",
+          "kitabon wali khufiya surang kahani",
+          "raaz aur mazedaar adventures",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -151,8 +237,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["midnight adventure story for kids", "overcoming fear at night", "kids mystery app", "bedtime reading"],
-        "ur_rmu": ["آدھی رات کا ایڈونچر کہانی", "رات کے ڈر پر قابو پانا", "aadhi raat ka adventure kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "midnight adventure story for kids",
+          "overcoming fear at night",
+          "kids mystery app",
+          "bedtime reading",
+          "the midnight adventure story",
+          "the tap-tap visitor kids story",
+          "mystery & adventure stories",
+          "friendly puppy dog story",
+          "hedgehog and squirrel wildlife story",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "checking strange noises calmly with moral",
+          "children stories ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "آدھی رات کا ایڈونچر کہانی",
+          "رات کے ڈر پر قابو پانا",
+          "aadhi raat ka adventure kahani",
+          "bachon ki asaan kahaniyan",
+          "آدھی رات کی کھٹ کھٹ",
+          "آدھی رات کی کھٹ کھٹ کہانی",
+          "راز اور مزے دار ایڈونچر",
+          "aadhi raat ki khat khat",
+          "aadhi raat ki khat khat kahani",
+          "raaz aur mazedaar adventures",
+          "پالتو پلے کی کہانی",
+          "puppy story in urdu",
+          "گلہری اور خارپشت کی کہانی"
+        ]
       }
     },
     {
@@ -189,8 +303,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["missing library book story", "honesty and responsibility kids tale", "school mystery stories app", "ages 6 to 10"],
-        "ur_rmu": ["لائبریری کی گمشدہ کتاب کہانی", "سچائی اور ذمہ داری", "library ki gumshuda kitab kahani", "bachon ki school stories"]
+        "en": [
+          "missing library book story",
+          "honesty and responsibility kids tale",
+          "school mystery stories app",
+          "ages 6 to 10",
+          "the missing library book story",
+          "the missing space book kids story",
+          "mystery & adventure stories",
+          "space science robot story for kids",
+          "eco-friendly nature protection kids story",
+          "speaking the truth calmly helps moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-060 kids story"
+        ],
+        "ur_rmu": [
+          "لائبریری کی گمشدہ کتاب کہانی",
+          "سچائی اور ذمہ داری",
+          "library ki gumshuda kitab kahani",
+          "bachon ki school stories",
+          "لائبریری کی گمشدہ کتاب",
+          "راز اور مزے دار ایڈونچر",
+          "library ki gumshuda kitab",
+          "raaz aur mazedaar adventures",
+          "خلا، روبوٹ اور سائنس کی کہانی",
+          "space aur robot kahani",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     }
   ]

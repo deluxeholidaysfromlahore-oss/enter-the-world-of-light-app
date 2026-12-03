@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-13",
   "category_code": "C-011",
-  "story_codes": ["CS-061", "CS-062", "CS-063", "CS-064", "CS-065"],
+  "story_codes": [
+    "CS-061",
+    "CS-062",
+    "CS-063",
+    "CS-064",
+    "CS-065"
+  ],
   "stories": [
     {
       "story_code": "CS-061",
@@ -37,8 +43,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["little scientist story for kids", "science experiment kids tale", "kids learning app", "ages 6 to 10"],
-        "ur_rmu": ["ننھا سائنسدان کہانی", "بچوں کی سائنسی کہانیاں", "nanha scientist kahani", "bachon ke liye asaan science kahani"]
+        "en": [
+          "little scientist story for kids",
+          "science experiment kids tale",
+          "kids learning app",
+          "ages 6 to 10",
+          "the little scientist story",
+          "zains floating egg test kids story",
+          "science & discovery stories",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "curiosity and testing new ideas moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-061 kids story"
+        ],
+        "ur_rmu": [
+          "ننھا سائنسدان کہانی",
+          "بچوں کی سائنسی کہانیاں",
+          "nanha scientist kahani",
+          "bachon ke liye asaan science kahani",
+          "زین کا تیرتا ہوا انڈا",
+          "زین کا تیرتا ہوا انڈا کہانی",
+          "سائنس اور دریافت کی کہانیاں",
+          "zain ka tairta hua anda",
+          "zain ka tairta hua anda kahani",
+          "science aur daryaft ki kahaniyan",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -75,8 +109,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["robot kindness story for kids", "caring robot kids tale", "STEM moral stories app", "bedtime reading"],
-        "ur_rmu": ["مہربان روبوٹ کی کہانی", "بچوں کی سائنسی کہانی", "meherban robot kahani", "bachon ki dilchasp stories"]
+        "en": [
+          "robot kindness story for kids",
+          "caring robot kids tale",
+          "STEM moral stories app",
+          "bedtime reading",
+          "the robot who learned kindness story",
+          "bipus gentle helping hand kids story",
+          "science & discovery stories",
+          "space science robot story for kids",
+          "fun math puzzles story for kids",
+          "little chefs cooking kids story",
+          "true kindness means noticing someones moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "مہربان روبوٹ کی کہانی",
+          "بچوں کی سائنسی کہانی",
+          "meherban robot kahani",
+          "bachon ki dilchasp stories",
+          "بیپو کا مہربان ہاتھ",
+          "بیپو کا مہربان ہاتھ کہانی",
+          "سائنس اور دریافت کی کہانیاں",
+          "bipu ka meherban haath",
+          "bipu ka meherban haath kahani",
+          "science aur daryaft ki kahaniyan",
+          "خلا، روبوٹ اور سائنس کی کہانی",
+          "space aur robot kahani",
+          "حساب، گنتی اور ریاضی کی کہانی"
+        ]
       }
     },
     {
@@ -113,8 +175,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["secret of rainbow science story", "light and water kids experiment", "children story app", "ages 6 to 10"],
-        "ur_rmu": ["قوس قزح کا راز کہانی", "سائنس اور قدرت کی کہانی", "qaus e qazah ka raaz kahani", "bachon ki science stories"]
+        "en": [
+          "secret of rainbow science story",
+          "light and water kids experiment",
+          "children story app",
+          "ages 6 to 10",
+          "the secret of the rainbow story",
+          "the sunny kitchen rainbow kids story",
+          "science & discovery stories",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "science helps us discover the moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-063 kids story"
+        ],
+        "ur_rmu": [
+          "قوس قزح کا راز کہانی",
+          "سائنس اور قدرت کی کہانی",
+          "qaus e qazah ka raaz kahani",
+          "bachon ki science stories",
+          "کمرے میں قوسِ قزح",
+          "کمرے میں قوسِ قزح کہانی",
+          "سائنس اور دریافت کی کہانیاں",
+          "kamre mein qaus-e-qazah",
+          "kamre mein qaus-e-qazah kahani",
+          "science aur daryaft ki kahaniyan",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -151,8 +241,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["human body story for kids", "learn about heart and lungs tale", "kids science reading app", "ages 6 to 10"],
-        "ur_rmu": ["انسانی جسم کا سفر کہانی", "صحت اور سائنس کی کہانی", "insani jism ka safar kahani", "bachon ki maloomati stories"]
+        "en": [
+          "human body story for kids",
+          "learn about heart and lungs tale",
+          "kids science reading app",
+          "ages 6 to 10",
+          "the journey inside the human body story",
+          "razas tiny drop adventure kids story",
+          "science & discovery stories",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "learning how our body works moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-064 kids story"
+        ],
+        "ur_rmu": [
+          "انسانی جسم کا سفر کہانی",
+          "صحت اور سائنس کی کہانی",
+          "insani jism ka safar kahani",
+          "bachon ki maloomati stories",
+          "رضا کا انسانی جسم کا سفر",
+          "رضا کا انسانی جسم کا سفر کہانی",
+          "سائنس اور دریافت کی کہانیاں",
+          "raza ka insani jism ka safar",
+          "raza ka insani jism ka safar kahani",
+          "science aur daryaft ki kahaniyan",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -189,8 +307,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["girl who loved stars story", "astronomy kids story", "DIY science craft story app", "ages 6 to 10"],
-        "ur_rmu": ["ستاروں سے محبت کرنے والی بچی کہانی", "خلا اور ستاروں کی کہانی", "sitaron se mohabbat karne wali bachi kahani", "bachon ki science kahaniyan"]
+        "en": [
+          "girl who loved stars story",
+          "astronomy kids story",
+          "DIY science craft story app",
+          "ages 6 to 10",
+          "the girl who loved stars story",
+          "maryams cardboard star tube kids story",
+          "science & discovery stories",
+          "space science robot story for kids",
+          "big dreams begin with curious moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-065 kids story"
+        ],
+        "ur_rmu": [
+          "ستاروں سے محبت کرنے والی بچی کہانی",
+          "خلا اور ستاروں کی کہانی",
+          "sitaron se mohabbat karne wali bachi kahani",
+          "bachon ki science kahaniyan",
+          "مریم کی گتے والی دوربین",
+          "مریم کی گتے والی دوربین کہانی",
+          "سائنس اور دریافت کی کہانیاں",
+          "maryam ki gatte wali doorbeen",
+          "maryam ki gatte wali doorbeen kahani",
+          "science aur daryaft ki kahaniyan",
+          "خلا، روبوٹ اور سائنس کی کہانی",
+          "space aur robot kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     }
   ]

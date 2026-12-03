@@ -20,6 +20,7 @@ const CHANGE_LOGS_FILE = path.join(SEO_STORAGE_DIR, 'seo_change_logs.json');
 const GSC_FILE = path.join(SEO_STORAGE_DIR, 'gsc_insights.json');
 const TRIADS_FILE = path.join(SEO_STORAGE_DIR, 'cross_promotion_matrix.json');
 const CONFIG_FILE = path.join(SEO_STORAGE_DIR, 'seo_config.json');
+const STORIES_ROOT_DIR = path.resolve(__dirname, '../children-stories');
 
 // Ensure directory exists
 if (!fs.existsSync(SEO_STORAGE_DIR)) {
@@ -687,6 +688,9 @@ export function getSeoAuditSummary(): SeoAuditSummary {
       cfg.schedulerIntervalHours * 60 * 60 * 1000
   ).toISOString();
 
+  const storyCatalog = getStoriesSeoCatalog();
+  const totalSitemapUrls = 11 + storyCatalog.categories.length + storyCatalog.stories.length;
+
   return {
     healthScore: Math.min(99, Math.max(65, healthScore)),
     totalKeywords: keywords.length,
@@ -704,7 +708,7 @@ export function getSeoAuditSummary(): SeoAuditSummary {
     nextScheduledCycleAt: nextRun,
     autoSchedulerEnabled: cfg.autoSchedulerEnabled,
     schedulerIntervalHours: cfg.schedulerIntervalHours,
-    sitemapIndexedUrls: 18,
+    sitemapIndexedUrls: totalSitemapUrls,
     robotsTxtStatus: 'active',
   };
 }
@@ -1098,25 +1102,639 @@ export function getPageSeoMetadata(slug: string, originUrl: string): PageSeoMeta
 }
 
 // -----------------------------------------------------------------------------
-// Dynamic XML Sitemap Generator
+// Children Stories (401 Stories | 63 Categories | Synonym Clusters) SEO Loader
+// -----------------------------------------------------------------------------
+interface SeoCategoryEntry {
+  category_code: string;
+  category_order: number;
+  category_name_en: string;
+  category_name_ur: string;
+  category_name_rmu: string;
+  expected_story_count: number;
+  story_code_range: string;
+  seo_title_en?: string;
+  seo_title_ur?: string;
+  seo_title_rmu?: string;
+  seo_description_en?: string;
+  seo_description_ur?: string;
+  seo_description_rmu?: string;
+  seo_keywords?: { en?: string[]; ur?: string[]; rmu?: string[] };
+}
+
+interface SeoStoryEntry {
+  story_code: string;
+  category_code: string;
+  story_number_in_category: number;
+  topic: string;
+  age_group?: string;
+  reading_time_minutes?: number;
+  languages: {
+    en: { title: string; story: string; moral: string; word_count: number };
+    ur: { title: string; story: string; moral: string; word_count: number };
+    rmu: { title: string; story: string; moral: string; word_count: number };
+  };
+  seo_keywords?: { en?: string[]; ur_rmu?: string[] };
+}
+
+interface SeoSynonymClusterEntry {
+  id: string;
+  triggers: string[];
+  synonyms: string[];
+  related_categories?: string[];
+}
+
+interface StoriesSeoCatalogCache {
+  loadedAt: number;
+  categories: SeoCategoryEntry[];
+  categoryMap: Map<string, SeoCategoryEntry>;
+  stories: SeoStoryEntry[];
+  storyMap: Map<string, SeoStoryEntry>;
+  storiesByCategory: Map<string, SeoStoryEntry[]>;
+  clusters: SeoSynonymClusterEntry[];
+}
+
+let cachedCatalog: StoriesSeoCatalogCache | null = null;
+const CATALOG_TTL_MS = 60_000;
+
+export function getStoriesSeoCatalog(): StoriesSeoCatalogCache {
+  if (cachedCatalog && Date.now() - cachedCatalog.loadedAt < CATALOG_TTL_MS) {
+    return cachedCatalog;
+  }
+
+  const categories: SeoCategoryEntry[] = [];
+  const categoryMap = new Map<string, SeoCategoryEntry>();
+  const stories: SeoStoryEntry[] = [];
+  const storyMap = new Map<string, SeoStoryEntry>();
+  const storiesByCategory = new Map<string, SeoStoryEntry[]>();
+  const clusters: SeoSynonymClusterEntry[] = [];
+
+  try {
+    const catPath = path.join(STORIES_ROOT_DIR, 'categories', 'categories.json');
+    if (fs.existsSync(catPath)) {
+      const parsed = JSON.parse(fs.readFileSync(catPath, 'utf-8'));
+      for (const c of parsed.categories || []) {
+        if (c?.category_code) {
+          categories.push(c);
+          categoryMap.set(c.category_code, c);
+        }
+      }
+    }
+  } catch (err) {
+    console.error('[SEO Engine] Failed reading categories.json:', err);
+  }
+
+  try {
+    const batchesDir = path.join(STORIES_ROOT_DIR, 'batches');
+    if (fs.existsSync(batchesDir)) {
+      const batchFiles = fs
+        .readdirSync(batchesDir)
+        .filter((f) => /^batch-.*\.json$/i.test(f))
+        .sort();
+      for (const f of batchFiles) {
+        const parsed = JSON.parse(fs.readFileSync(path.join(batchesDir, f), 'utf-8'));
+        for (const st of parsed.stories || []) {
+          if (st?.story_code) {
+            stories.push(st);
+            storyMap.set(st.story_code, st);
+            const list = storiesByCategory.get(st.category_code) || [];
+            list.push(st);
+            storiesByCategory.set(st.category_code, list);
+          }
+        }
+      }
+    }
+  } catch (err) {
+    console.error('[SEO Engine] Failed reading batch files:', err);
+  }
+
+  try {
+    const synPath = path.join(STORIES_ROOT_DIR, 'seo', 'search-synonyms.json');
+    if (fs.existsSync(synPath)) {
+      const parsed = JSON.parse(fs.readFileSync(synPath, 'utf-8'));
+      for (const cl of parsed.clusters || []) {
+        clusters.push(cl);
+      }
+    }
+  } catch (err) {
+    console.error('[SEO Engine] Failed reading search-synonyms.json:', err);
+  }
+
+  cachedCatalog = {
+    loadedAt: Date.now(),
+    categories,
+    categoryMap,
+    stories,
+    storyMap,
+    storiesByCategory,
+    clusters,
+  };
+  return cachedCatalog;
+}
+
+function escapeHtmlAttr(val: string): string {
+  return String(val || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function escapeHtmlText(val: string): string {
+  return String(val || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function safeJsonLdStringify(obj: unknown): string {
+  return JSON.stringify(obj).replace(/</g, '\\u003c');
+}
+
+function mergeUniqueKeywords(list: string[], max = 24): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const item of list) {
+    const cleaned = String(item || '').replace(/\s+/g, ' ').trim();
+    if (!cleaned) continue;
+    const key = cleaned.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(cleaned);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+function collectClusterTermsForCategory(
+  catalog: StoriesSeoCatalogCache,
+  categoryCode: string
+): string[] {
+  const out: string[] = [];
+  for (const cl of catalog.clusters) {
+    if (cl.related_categories?.includes(categoryCode)) {
+      out.push(...cl.triggers.slice(0, 6), ...cl.synonyms.slice(0, 10));
+    }
+  }
+  return out;
+}
+
+export function resolveDynamicRouteSeo(
+  reqPath: string,
+  originUrl: string
+): { metadata: PageSeoMetadata; noscriptHtml: string } {
+  const base = originUrl.replace(/\/$/, '');
+  const cleanPath = (reqPath || '/').split('?')[0].replace(/\/+$/, '') || '/';
+  const segments = cleanPath.split('/').filter(Boolean);
+  const catalog = getStoriesSeoCatalog();
+
+  // 1. Story Deep Link: /stories/CS-001 .. /stories/CS-401
+  if (segments[0]?.toLowerCase() === 'stories' && segments[1]) {
+    const storyMatch = /^CS-\d{3}$/i.exec(segments[1]);
+    if (storyMatch) {
+      const storyCode = storyMatch[0].toUpperCase();
+      const story = catalog.storyMap.get(storyCode);
+      if (story) {
+        const category = catalog.categoryMap.get(story.category_code);
+        const catEn = category?.category_name_en || story.category_code;
+        const catUr = category?.category_name_ur || '';
+        const catRmu = category?.category_name_rmu || '';
+        const clusterTerms = collectClusterTermsForCategory(catalog, story.category_code);
+        const canonicalUrl = `${base}/stories/${story.story_code}`;
+
+        const keywords = mergeUniqueKeywords(
+          [
+            ...(story.seo_keywords?.en || []),
+            ...(story.seo_keywords?.ur_rmu || []),
+            ...(category?.seo_keywords?.en || []).slice(0, 6),
+            ...(category?.seo_keywords?.ur || []).slice(0, 4),
+            ...(category?.seo_keywords?.rmu || []).slice(0, 4),
+            ...clusterTerms.slice(0, 8),
+          ],
+          28
+        );
+
+        const title = `${story.languages.en.title} (${story.story_code}) | ${story.languages.ur.title} — ${catEn} | Enter the World of Light`;
+        const metaDescription = `Read "${story.languages.en.title}" (${story.languages.ur.title} / ${story.languages.rmu.title}) in English, Urdu & Roman Urdu. Moral: ${story.languages.en.moral} Category: ${catEn}. Ideal for ages 6-10.`;
+
+        const jsonLd = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': ['Article', 'CreativeWork'],
+              '@id': `${canonicalUrl}#story`,
+              headline: story.languages.en.title,
+              alternativeHeadline: `${story.languages.ur.title} — ${story.languages.rmu.title}`,
+              name: `${story.languages.en.title} | ${story.languages.ur.title}`,
+              description: metaDescription,
+              url: canonicalUrl,
+              mainEntityOfPage: canonicalUrl,
+              inLanguage: ['en', 'ur', 'ur-Latn'],
+              keywords: keywords.join(', '),
+              educationalUse: 'Bilingual Reading, Moral Education, Character Building',
+              educationalAlignment: {
+                '@type': 'AlignmentObject',
+                alignmentType: 'educationalSubject',
+                targetName: catEn,
+              },
+              typicalAgeRange: '6-10',
+              timeRequired: `PT${story.reading_time_minutes || 3}M`,
+              isAccessibleForFree: true,
+              isPartOf: {
+                '@type': 'CollectionPage',
+                name: catEn,
+                url: `${base}/stories/category/${story.category_code}`,
+              },
+              author: {
+                '@type': 'Organization',
+                name: 'Enter the World of Light & Laughter',
+                url: base,
+              },
+              publisher: {
+                '@type': 'Organization',
+                name: 'Enter the World of Light & Laughter',
+                url: base,
+                logo: {
+                  '@type': 'ImageObject',
+                  url: `${base}/app-logo.png`,
+                },
+              },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: `${base}/` },
+                { '@type': 'ListItem', position: 2, name: 'Children Stories', item: `${base}/stories` },
+                { '@type': 'ListItem', position: 3, name: catEn, item: `${base}/stories/category/${story.category_code}` },
+                { '@type': 'ListItem', position: 4, name: story.languages.en.title, item: canonicalUrl },
+              ],
+            },
+          ],
+        };
+
+        const metadata: PageSeoMetadata = {
+          slug: `story-${story.story_code}`,
+          title,
+          metaDescription,
+          canonicalUrl,
+          keywords,
+          ogTitle: `${story.languages.en.title} | ${story.languages.ur.title}`,
+          ogDescription: `Moral: ${story.languages.en.moral} — Read in English, Urdu & Roman Urdu (${catEn}).`,
+          ogImage: `${base}/app-logo.png`,
+          ogType: 'article',
+          twitterCard: 'summary_large_image',
+          structuredDataJsonLd: jsonLd,
+          h1: `${story.languages.en.title} — ${story.languages.ur.title}`,
+          subheadings: [story.languages.rmu.title, catEn, catUr, catRmu].filter(Boolean),
+          internalLinks: [
+            { label: `All Stories in ${catEn}`, href: `/stories/category/${story.category_code}` },
+            { label: 'All 63 Story Categories', href: '/stories' },
+          ],
+          crossPromotionLinks: {
+            youtube: { title: 'Enter the World of Light on YouTube', url: 'https://www.youtube.com/@EntertheWorldofLight' },
+            blogger: { title: 'Official Bilingual Learning Blog', url: 'https://worldoflightofficial.blogspot.com' },
+          },
+        };
+
+        const noscriptHtml = `<noscript><main id="seo-noscript-story" style="max-width:840px;margin:24px auto;padding:16px;font-family:sans-serif;line-height:1.6;">
+  <nav aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/stories">Stories Library (401 Stories)</a> &rsaquo; <a href="/stories/category/${escapeHtmlAttr(story.category_code)}">${escapeHtmlText(catEn)}</a></nav>
+  <h1>${escapeHtmlText(story.languages.en.title)} (${escapeHtmlText(story.story_code)})</h1>
+  <h2 lang="ur" dir="rtl">${escapeHtmlText(story.languages.ur.title)}</h2>
+  <h3>${escapeHtmlText(story.languages.rmu.title)}</h3>
+  <p><strong>Category:</strong> ${escapeHtmlText(catEn)} | ${escapeHtmlText(catUr)} | ${escapeHtmlText(catRmu)}</p>
+  <p><strong>Moral (EN):</strong> ${escapeHtmlText(story.languages.en.moral)}</p>
+  <p lang="ur" dir="rtl"><strong>سبق (UR):</strong> ${escapeHtmlText(story.languages.ur.moral)}</p>
+  <p><strong>Sabaq (Roman Urdu):</strong> ${escapeHtmlText(story.languages.rmu.moral)}</p>
+  <p>${escapeHtmlText(story.languages.en.story.slice(0, 420))}...</p>
+  <p><strong>Keywords:</strong> ${escapeHtmlText(keywords.slice(0, 15).join(', '))}</p>
+</main></noscript>`;
+
+        return { metadata, noscriptHtml };
+      }
+    }
+
+    // 2. Category Deep Link: /stories/category/C-001 .. /stories/category/C-063 (or /stories/C-xxx)
+    const rawCatSeg = segments[1]?.toLowerCase() === 'category' ? segments[2] : segments[1];
+    const catMatch = rawCatSeg ? /^C-\d{3}$/i.exec(rawCatSeg) : null;
+    if (catMatch) {
+      const catCode = catMatch[0].toUpperCase();
+      const cat = catalog.categoryMap.get(catCode);
+      if (cat) {
+        const catStories = (catalog.storiesByCategory.get(catCode) || []).sort(
+          (a, b) => a.story_number_in_category - b.story_number_in_category
+        );
+        const clusterTerms = collectClusterTermsForCategory(catalog, catCode);
+        const canonicalUrl = `${base}/stories/category/${catCode}`;
+        const keywords = mergeUniqueKeywords(
+          [
+            ...(cat.seo_keywords?.en || []),
+            ...(cat.seo_keywords?.ur || []),
+            ...(cat.seo_keywords?.rmu || []),
+            ...clusterTerms.slice(0, 10),
+          ],
+          30
+        );
+
+        const title = `${cat.seo_title_en || `${cat.category_name_en} (${cat.expected_story_count} Stories)`} | ${cat.category_name_ur}`;
+        const metaDescription =
+          cat.seo_description_en ||
+          `Explore ${cat.expected_story_count} original bilingual ${cat.category_name_en} (${cat.story_code_range}) in English, Urdu & Roman Urdu.`;
+
+        const jsonLd = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'CollectionPage',
+              '@id': `${canonicalUrl}#collection`,
+              name: `${cat.category_name_en} | ${cat.category_name_ur}`,
+              description: metaDescription,
+              url: canonicalUrl,
+              inLanguage: ['en', 'ur', 'ur-Latn'],
+              keywords: keywords.join(', '),
+              mainEntity: {
+                '@type': 'ItemList',
+                numberOfItems: catStories.length,
+                itemListElement: catStories.map((st, idx) => ({
+                  '@type': 'ListItem',
+                  position: idx + 1,
+                  name: `${st.languages.en.title} (${st.languages.ur.title})`,
+                  url: `${base}/stories/${st.story_code}`,
+                })),
+              },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: `${base}/` },
+                { '@type': 'ListItem', position: 2, name: 'Children Stories', item: `${base}/stories` },
+                { '@type': 'ListItem', position: 3, name: cat.category_name_en, item: canonicalUrl },
+              ],
+            },
+          ],
+        };
+
+        const metadata: PageSeoMetadata = {
+          slug: `category-${catCode}`,
+          title,
+          metaDescription,
+          canonicalUrl,
+          keywords,
+          ogTitle: `${cat.category_name_en} | ${cat.category_name_ur}`,
+          ogDescription: metaDescription,
+          ogImage: `${base}/app-logo.png`,
+          ogType: 'website',
+          twitterCard: 'summary_large_image',
+          structuredDataJsonLd: jsonLd,
+          h1: `${cat.category_name_en} — ${cat.category_name_ur}`,
+          subheadings: [cat.category_name_rmu, `${catStories.length} Original Bilingual Stories`],
+          internalLinks: catStories.map((st) => ({
+            label: st.languages.en.title,
+            href: `/stories/${st.story_code}`,
+          })),
+          crossPromotionLinks: {
+            youtube: { title: 'Enter the World of Light on YouTube', url: 'https://www.youtube.com/@EntertheWorldofLight' },
+            blogger: { title: 'Official Bilingual Learning Blog', url: 'https://worldoflightofficial.blogspot.com' },
+          },
+        };
+
+        const storyLinksHtml = catStories
+          .map(
+            (st) =>
+              `<li><a href="/stories/${escapeHtmlAttr(st.story_code)}">${escapeHtmlText(st.languages.en.title)} (${escapeHtmlText(st.languages.ur.title)})</a> — Moral: ${escapeHtmlText(st.languages.en.moral)}</li>`
+          )
+          .join('');
+
+        const noscriptHtml = `<noscript><main id="seo-noscript-category" style="max-width:840px;margin:24px auto;padding:16px;font-family:sans-serif;line-height:1.6;">
+  <nav aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/stories">All 63 Categories</a></nav>
+  <h1>${escapeHtmlText(cat.category_name_en)} (${escapeHtmlText(cat.category_code)})</h1>
+  <h2 lang="ur" dir="rtl">${escapeHtmlText(cat.category_name_ur)}</h2>
+  <p>${escapeHtmlText(metaDescription)}</p>
+  <ul>${storyLinksHtml}</ul>
+  <p><strong>Keywords:</strong> ${escapeHtmlText(keywords.slice(0, 16).join(', '))}</p>
+</main></noscript>`;
+
+        return { metadata, noscriptHtml };
+      }
+    }
+  }
+
+  // 3. Stories Hub: /stories
+  if (segments[0]?.toLowerCase() === 'stories') {
+    const canonicalUrl = `${base}/stories`;
+    const keywords = mergeUniqueKeywords(
+      [
+        'kids stories in urdu',
+        'bachon ki kahaniyan',
+        'urdu moral stories',
+        'bedtime stories for kids',
+        'islamic kids stories',
+        'roman urdu stories',
+        'pakistani children stories',
+        'science coding stories for kids',
+        '401 original children stories',
+        'بچوں کی اردو کہانیاں',
+        'سبق آموز کہانیاں',
+      ],
+      25
+    );
+    const title = '401 Children Stories in English, Urdu & Roman Urdu (63 Categories) | Enter the World of Light';
+    const metaDescription = `Explore all ${catalog.stories.length} original bilingual stories across ${catalog.categories.length} categories in English, Urdu, and Roman Urdu — moral tales, animals, science, coding, Islam, Ramzan, Eid, and Pakistani heritage.`;
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Children Stories Library (401 Stories across 63 Categories)',
+      description: metaDescription,
+      url: canonicalUrl,
+      inLanguage: ['en', 'ur', 'ur-Latn'],
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: catalog.categories.length,
+        itemListElement: catalog.categories.map((c, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: `${c.category_name_en} (${c.category_name_ur})`,
+          url: `${base}/stories/category/${c.category_code}`,
+        })),
+      },
+    };
+    const metadata: PageSeoMetadata = {
+      slug: 'stories',
+      title,
+      metaDescription,
+      canonicalUrl,
+      keywords,
+      ogTitle: title,
+      ogDescription: metaDescription,
+      ogImage: `${base}/app-logo.png`,
+      ogType: 'website',
+      twitterCard: 'summary_large_image',
+      structuredDataJsonLd: jsonLd,
+      h1: 'Children Stories & Tales (401 Original Bilingual Stories)',
+      subheadings: ['63 Curated Story Categories', 'English, Urdu & Roman Urdu'],
+      internalLinks: catalog.categories.slice(0, 12).map((c) => ({
+        label: c.category_name_en,
+        href: `/stories/category/${c.category_code}`,
+      })),
+      crossPromotionLinks: {
+        youtube: { title: 'Enter the World of Light on YouTube', url: 'https://www.youtube.com/@EntertheWorldofLight' },
+        blogger: { title: 'Official Bilingual Learning Blog', url: 'https://worldoflightofficial.blogspot.com' },
+      },
+    };
+    const catLinksHtml = catalog.categories
+      .map(
+        (c) =>
+          `<li><a href="/stories/category/${escapeHtmlAttr(c.category_code)}">${escapeHtmlText(c.category_code)}: ${escapeHtmlText(c.category_name_en)} (${escapeHtmlText(c.category_name_ur)}) — ${c.expected_story_count} Stories</a></li>`
+      )
+      .join('');
+    const noscriptHtml = `<noscript><main id="seo-noscript-stories-hub" style="max-width:840px;margin:24px auto;padding:16px;font-family:sans-serif;line-height:1.6;">
+  <h1>${escapeHtmlText(metadata.h1)}</h1>
+  <p>${escapeHtmlText(metaDescription)}</p>
+  <ul>${catLinksHtml}</ul>
+</main></noscript>`;
+    return { metadata, noscriptHtml };
+  }
+
+  // 4. Standard Pages (/ , /kids , /learn , /poetry , etc.)
+  const slug = segments[0]?.toLowerCase() || 'home';
+  const metadata = getPageSeoMetadata(slug, originUrl);
+  const noscriptHtml = `<noscript><main id="seo-noscript-page" style="max-width:840px;margin:24px auto;padding:16px;font-family:sans-serif;line-height:1.6;">
+  <h1>${escapeHtmlText(metadata.h1)}</h1>
+  <p>${escapeHtmlText(metadata.metaDescription)}</p>
+  <p><a href="/stories">Explore 401 Children Stories across 63 Categories (EN / Urdu / Roman Urdu)</a></p>
+</main></noscript>`;
+  return { metadata, noscriptHtml };
+}
+
+export function injectSeoIntoHtml(
+  rawHtml: string,
+  reqPath: string,
+  originUrl: string
+): string {
+  const { metadata, noscriptHtml } = resolveDynamicRouteSeo(reqPath, originUrl);
+  const safeTitle = escapeHtmlText(metadata.title);
+  const safeTitleAttr = escapeHtmlAttr(metadata.title);
+  const safeDescAttr = escapeHtmlAttr(metadata.metaDescription);
+  const safeKeywordsAttr = escapeHtmlAttr((metadata.keywords || []).join(', '));
+  const safeCanonical = escapeHtmlAttr(metadata.canonicalUrl);
+  const safeOgTitle = escapeHtmlAttr(metadata.ogTitle || metadata.title);
+  const safeOgDesc = escapeHtmlAttr(metadata.ogDescription || metadata.metaDescription);
+  const safeOgImage = escapeHtmlAttr(metadata.ogImage || `${originUrl.replace(/\/$/, '')}/app-logo.png`);
+  const safeOgType = escapeHtmlAttr(metadata.ogType || 'website');
+  const safeJsonLd = safeJsonLdStringify(metadata.structuredDataJsonLd);
+
+  let html = rawHtml;
+  html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${safeTitle}</title>`);
+  html = html.replace(
+    /<meta\s+name="title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="title" content="${safeTitleAttr}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="description"[\s\S]*?\/?>/i,
+    `<meta name="description" content="${safeDescAttr}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="keywords"[\s\S]*?\/?>/i,
+    `<meta name="keywords" content="${safeKeywordsAttr}" />`
+  );
+  html = html.replace(
+    /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i,
+    `<link rel="canonical" href="${safeCanonical}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:type" content="${safeOgType}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:url" content="${safeCanonical}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:title" content="${safeOgTitle}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:description"[\s\S]*?\/?>/i,
+    `<meta property="og:description" content="${safeOgDesc}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:image" content="${safeOgImage}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:url"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:url" content="${safeCanonical}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:title" content="${safeOgTitle}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:description"[\s\S]*?\/?>/i,
+    `<meta name="twitter:description" content="${safeOgDesc}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:image" content="${safeOgImage}" />`
+  );
+
+  if (/<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/i.test(html)) {
+    html = html.replace(
+      /<script[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/i,
+      `<script id="seo-structured-data" type="application/ld+json">${safeJsonLd}</script>`
+    );
+  } else {
+    html = html.replace(
+      /<\/head>/i,
+      `  <script id="seo-structured-data" type="application/ld+json">${safeJsonLd}</script>\n  </head>`
+    );
+  }
+
+  if (noscriptHtml) {
+    html = html.replace(/<\/body>/i, `  ${noscriptHtml}\n  </body>`);
+  }
+
+  return html;
+}
+
+// -----------------------------------------------------------------------------
+// Dynamic XML Sitemap Generator (Home + Tabs + 63 Categories + 401 Stories)
 // -----------------------------------------------------------------------------
 export function generateSitemapXml(originUrl: string): string {
   const base = originUrl.replace(/\/$/, '');
   const now = new Date().toISOString().split('T')[0];
+  const catalog = getStoriesSeoCatalog();
 
-  const routes = [
+  const routes: Array<{ loc: string; priority: string; changefreq: string }> = [
     { loc: `${base}/`, priority: '1.0', changefreq: 'daily' },
+    { loc: `${base}/stories`, priority: '0.95', changefreq: 'daily' },
     { loc: `${base}/kids`, priority: '0.95', changefreq: 'daily' },
     { loc: `${base}/learn`, priority: '0.9', changefreq: 'weekly' },
     { loc: `${base}/play`, priority: '0.85', changefreq: 'weekly' },
     { loc: `${base}/practice`, priority: '0.8', changefreq: 'weekly' },
     { loc: `${base}/poetry`, priority: '0.9', changefreq: 'daily' },
-    { loc: `${base}/stories`, priority: '0.9', changefreq: 'daily' },
     { loc: `${base}/videos`, priority: '0.85', changefreq: 'daily' },
     { loc: `${base}/shorts`, priority: '0.85', changefreq: 'daily' },
     { loc: `${base}/daily`, priority: '0.8', changefreq: 'daily' },
     { loc: `${base}/explore`, priority: '0.8', changefreq: 'weekly' },
   ];
+
+  // All 63 Categories: /stories/category/C-001 .. C-063
+  for (const cat of catalog.categories) {
+    routes.push({
+      loc: `${base}/stories/category/${cat.category_code}`,
+      priority: '0.85',
+      changefreq: 'weekly',
+    });
+  }
+
+  // All 401 Stories: /stories/CS-001 .. CS-401
+  for (const st of catalog.stories) {
+    routes.push({
+      loc: `${base}/stories/${st.story_code}`,
+      priority: '0.8',
+      changefreq: 'monthly',
+    });
+  }
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -1125,7 +1743,7 @@ export function generateSitemapXml(originUrl: string): string {
 
   for (const r of routes) {
     xml += `  <url>
-    <loc>${r.loc}</loc>
+    <loc>${escapeHtmlText(r.loc)}</loc>
     <lastmod>${now}</lastmod>
     <changefreq>${r.changefreq}</changefreq>
     <priority>${r.priority}</priority>
@@ -1153,6 +1771,8 @@ Allow: /play
 Allow: /practice
 Allow: /poetry
 Allow: /stories
+Allow: /stories/
+Allow: /stories/category/
 Allow: /videos
 Allow: /shorts
 Allow: /daily

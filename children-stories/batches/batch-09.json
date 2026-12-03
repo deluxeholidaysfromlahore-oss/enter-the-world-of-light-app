@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-09",
   "category_code": "C-007",
-  "story_codes": ["CS-041", "CS-042", "CS-043", "CS-044", "CS-045"],
+  "story_codes": [
+    "CS-041",
+    "CS-042",
+    "CS-043",
+    "CS-044",
+    "CS-045"
+  ],
   "stories": [
     {
       "story_code": "CS-041",
@@ -37,8 +43,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["new student school story", "making friends at school kids tale", "kids story app", "ages 6 to 10 reading"],
-        "ur_rmu": ["نئے طالب علم کی کہانی", "اسکول میں دوستی کی کہانی", "naya talib-e-ilm kahani", "bachon ki school stories in urdu"]
+        "en": [
+          "new student school story",
+          "making friends at school kids tale",
+          "kids story app",
+          "ages 6 to 10 reading",
+          "the new student story",
+          "the painted boat chart kids story",
+          "school life stories",
+          "a warm welcome turns a moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-041 kids story"
+        ],
+        "ur_rmu": [
+          "نئے طالب علم کی کہانی",
+          "اسکول میں دوستی کی کہانی",
+          "naya talib-e-ilm kahani",
+          "bachon ki school stories in urdu",
+          "کشتیوں والی خوبصورت تصویر",
+          "کشتیوں والی خوبصورت تصویر کہانی",
+          "اسکول کی کہانیاں",
+          "kashtiyon wali khoobsurat tasweer",
+          "kashtiyon wali khoobsurat tasweer kahani",
+          "school ki kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -75,8 +106,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["lost homework story for kids", "honesty at school moral tale", "children story app", "short school stories"],
-        "ur_rmu": ["گمشدہ ہوم ورک کی کہانی", "سچ بولنے کی عادت", "gumshuda homework kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "lost homework story for kids",
+          "honesty at school moral tale",
+          "children story app",
+          "short school stories",
+          "the lost homework story",
+          "the green math folder kids story",
+          "school life stories",
+          "fun math puzzles story for kids",
+          "speaking the truth and staying moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-042 kids story"
+        ],
+        "ur_rmu": [
+          "گمشدہ ہوم ورک کی کہانی",
+          "سچ بولنے کی عادت",
+          "gumshuda homework kahani",
+          "bachon ki asaan kahaniyan",
+          "حساب کی ہری کاپی",
+          "حساب کی ہری کاپی کہانی",
+          "اسکول کی کہانیاں",
+          "hisaab ki hari copy",
+          "hisaab ki hari copy kahani",
+          "school ki kahaniyan",
+          "حساب، گنتی اور ریاضی کی کہانی",
+          "hisab aur ginti kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +171,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["empty lunchbox sharing story", "school friendship kids tale", "kids story library app", "bedtime reading"],
-        "ur_rmu": ["خالی لنچ باکس کی کہانی", "کھانا بانٹنے کی عادت", "khali lunchbox kahani", "bachon ki dosti ki kahaniyan"]
+        "en": [
+          "empty lunchbox sharing story",
+          "school friendship kids tale",
+          "kids story library app",
+          "bedtime reading",
+          "the empty lunchbox story",
+          "the neem tree picnic kids story",
+          "school life stories",
+          "eco-friendly nature protection kids story",
+          "thoughtful sharing helps friends feel moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-043 kids story"
+        ],
+        "ur_rmu": [
+          "خالی لنچ باکس کی کہانی",
+          "کھانا بانٹنے کی عادت",
+          "khali lunchbox kahani",
+          "bachon ki dosti ki kahaniyan",
+          "نیم کے درخت تلے پکنک",
+          "نیم کے درخت تلے پکنک کہانی",
+          "اسکول کی کہانیاں",
+          "neem ke darakht tale picnic",
+          "neem ke darakht tale picnic kahani",
+          "school ki kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -151,8 +236,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["science fair mystery kids story", "teamwork school story", "educational stories for 6 to 10 years", "kids app"],
-        "ur_rmu": ["سائنس میلے کا راز کہانی", "مل کر کام کرنے کی کہانی", "science fair kahani", "bachon ki maloomati kahaniyan"]
+        "en": [
+          "science fair mystery kids story",
+          "teamwork school story",
+          "educational stories for 6 to 10 years",
+          "kids app",
+          "the science fair mystery story",
+          "the missing volcano fizz kids story",
+          "school life stories",
+          "eco-friendly nature protection kids story",
+          "calm teamwork and careful checking moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-044 kids story"
+        ],
+        "ur_rmu": [
+          "سائنس میلے کا راز کہانی",
+          "مل کر کام کرنے کی کہانی",
+          "science fair kahani",
+          "bachon ki maloomati kahaniyan",
+          "سائنس میلے کا غائب جھاگ",
+          "سائنس میلے کا غائب جھاگ کہانی",
+          "اسکول کی کہانیاں",
+          "science mele ka ghayab jhaag",
+          "science mele ka ghayab jhaag kahani",
+          "school ki kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -189,8 +301,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["class monitor honesty story", "fair leadership story for kids", "school moral stories app", "children reading"],
-        "ur_rmu": ["کلاس مانیٹر کی کہانی", "انصاف اور ذمہ داری", "class monitor ka imtihan kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "class monitor honesty story",
+          "fair leadership story for kids",
+          "school moral stories app",
+          "children reading",
+          "the class monitor story",
+          "hamza and the library books kids story",
+          "school life stories",
+          "true leadership means being fair moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-045 kids story"
+        ],
+        "ur_rmu": [
+          "کلاس مانیٹر کی کہانی",
+          "انصاف اور ذمہ داری",
+          "class monitor ka imtihan kahani",
+          "bachon ki asaan kahaniyan",
+          "حمزہ اور کلاس کی کتابیں",
+          "حمزہ اور کلاس کی کتابیں کہانی",
+          "اسکول کی کہانیاں",
+          "hamza aur class ki kitabein",
+          "hamza aur class ki kitabein kahani",
+          "school ki kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     }
   ]

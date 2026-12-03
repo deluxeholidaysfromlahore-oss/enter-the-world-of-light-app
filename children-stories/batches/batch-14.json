@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-14",
   "category_code": "C-012",
-  "story_codes": ["CS-066", "CS-067", "CS-068", "CS-069", "CS-070"],
+  "story_codes": [
+    "CS-066",
+    "CS-067",
+    "CS-068",
+    "CS-069",
+    "CS-070"
+  ],
   "stories": [
     {
       "story_code": "CS-066",
@@ -37,8 +43,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["little hero of Pakistan story", "14 August kids story", "patriotic children app", "ages 6 to 10"],
-        "ur_rmu": ["پاکستان کا ننھا ہیرو کہانی", "14 اگست بچوں کی کہانی", "pakistan ka nanha hero kahani", "bachon ki watan wali kahaniyan"]
+        "en": [
+          "little hero of Pakistan story",
+          "14 August kids story",
+          "patriotic children app",
+          "ages 6 to 10",
+          "the little hero of pakistan story",
+          "hamzas 14th august duty kids story",
+          "pakistan & cultural stories",
+          "Pakistani heritage kids story",
+          "Pakistan geography culture story",
+          "loving your country means keeping moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-066 kids story"
+        ],
+        "ur_rmu": [
+          "پاکستان کا ننھا ہیرو کہانی",
+          "14 اگست بچوں کی کہانی",
+          "pakistan ka nanha hero kahani",
+          "bachon ki watan wali kahaniyan",
+          "پاکستان کا ننھا ہیرو",
+          "پاکستانی اور ثقافتی کہانیاں",
+          "pakistan ka nanha hero",
+          "pakistani aur saqafati kahaniyan",
+          "پاکستان کی ثقافتی کہانی",
+          "pakistani bachon ki kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -75,8 +108,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["first day in village story", "Pakistan village life for kids", "cultural stories app", "bedtime reading"],
-        "ur_rmu": ["گاؤں میں پہلا دن کہانی", "دیہاتی زندگی اور سادگی", "gaon mein pehla din kahani", "bachon ki pakistani kahaniyan"]
+        "en": [
+          "first day in village story",
+          "Pakistan village life for kids",
+          "cultural stories app",
+          "bedtime reading",
+          "the first day in a village story",
+          "bilals mustard field morning kids story",
+          "pakistan & cultural stories",
+          "Pakistani heritage kids story",
+          "Pakistan geography culture story",
+          "eco-friendly nature protection kids story",
+          "simple village life brings fresh moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "گاؤں میں پہلا دن کہانی",
+          "دیہاتی زندگی اور سادگی",
+          "gaon mein pehla din kahani",
+          "bachon ki pakistani kahaniyan",
+          "گاؤں میں پہلا دن",
+          "پاکستانی اور ثقافتی کہانیاں",
+          "gaon mein pehla din",
+          "pakistani aur saqafati kahaniyan",
+          "پاکستان کی ثقافتی کہانی",
+          "pakistani bachon ki kahani",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +174,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["three kites teamwork story", "Pakistan spring kids tale", "friendship story app", "ages 6 to 10"],
-        "ur_rmu": ["تین پتنگوں کی کہانی", "دوستی اور مل کر کام کرنا", "teen patangon ki kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "three kites teamwork story",
+          "Pakistan spring kids tale",
+          "friendship story app",
+          "ages 6 to 10",
+          "the story of three kites story",
+          "the multan school kite contest kids story",
+          "pakistan & cultural stories",
+          "Pakistani heritage kids story",
+          "Pakistan geography culture story",
+          "friendship and teamwork help everyone moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-068 kids story"
+        ],
+        "ur_rmu": [
+          "تین پتنگوں کی کہانی",
+          "دوستی اور مل کر کام کرنا",
+          "teen patangon ki kahani",
+          "bachon ki asaan kahaniyan",
+          "تین پتنگوں کی کہانی کہانی",
+          "پاکستانی اور ثقافتی کہانیاں",
+          "teen patangon ki kahani kahani",
+          "pakistani aur saqafati kahaniyan",
+          "پاکستان کی ثقافتی کہانی",
+          "pakistani bachon ki kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -151,8 +239,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["treasure of Taxila kids story", "Pakistan history story for children", "educational kids app", "heritage tale"],
-        "ur_rmu": ["ٹیکسلا کا خزانہ کہانی", "پاکستان کی تاریخی کہانی", "taxila ka khazana kahani", "bachon ki tareekhi kahaniyan"]
+        "en": [
+          "treasure of Taxila kids story",
+          "Pakistan history story for children",
+          "educational kids app",
+          "heritage tale",
+          "the treasure of taxila story",
+          "aminas ancient clay carts kids story",
+          "pakistan & cultural stories",
+          "Pakistani heritage kids story",
+          "Pakistan geography culture story",
+          "historical heritage is our priceless moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-069 kids story"
+        ],
+        "ur_rmu": [
+          "ٹیکسلا کا خزانہ کہانی",
+          "پاکستان کی تاریخی کہانی",
+          "taxila ka khazana kahani",
+          "bachon ki tareekhi kahaniyan",
+          "ٹیکسلا کا قیمتی خزانہ",
+          "ٹیکسلا کا قیمتی خزانہ کہانی",
+          "پاکستانی اور ثقافتی کہانیاں",
+          "taxila ka qeemti khazana",
+          "taxila ka qeemti khazana kahani",
+          "pakistani aur saqafati kahaniyan",
+          "پاکستان کی ثقافتی کہانی",
+          "pakistani bachon ki kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -189,8 +305,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["plant trees story for kids", "clean and green Pakistan story", "children nature app", "ages 6 to 10"],
-        "ur_rmu": ["پاکستان کا ننھا مالی کہانی", "صفائی اور شجرکاری", "pakistan ka nanha maali kahani", "bachon ki urdu stories"]
+        "en": [
+          "plant trees story for kids",
+          "clean and green Pakistan story",
+          "children nature app",
+          "ages 6 to 10",
+          "the little gardener of pakistan story",
+          "islamabads green street team kids story",
+          "pakistan & cultural stories",
+          "Pakistani heritage kids story",
+          "Pakistan geography culture story",
+          "eco-friendly nature protection kids story",
+          "cleaning our streets and planting moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "پاکستان کا ننھا مالی کہانی",
+          "صفائی اور شجرکاری",
+          "pakistan ka nanha maali kahani",
+          "bachon ki urdu stories",
+          "پاکستان کا ننھا مالی",
+          "پاکستانی اور ثقافتی کہانیاں",
+          "pakistan ka nanha maali",
+          "pakistani aur saqafati kahaniyan",
+          "پاکستان کی ثقافتی کہانی",
+          "pakistani bachon ki kahani",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     }
   ]

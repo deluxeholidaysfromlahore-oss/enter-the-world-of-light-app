@@ -1,0 +1,341 @@
+{
+  "batch_id": "batch-80",
+  "category_code": [
+    "C-062",
+    "C-063"
+  ],
+  "story_codes": [
+    "CS-392",
+    "CS-393",
+    "CS-394",
+    "CS-395",
+    "CS-396"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-392",
+      "category_code": "C-062",
+      "story_number_in_category": 3,
+      "topic": "Knowing Parents' Phone Number by Heart",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-392-EN",
+          "dir": "ltr",
+          "title": "Zain's Musical Four-Beat Phone Chant",
+          "story": "Walking briskly through Saturday morning grocery aisles beside smiling Father and older brother Tariq, seven-year-old Zain giggled tapping a cheerful clapping rhythm onto his empty juice carton! Earlier that week, caring Mother had taught little Zain a clever three-part musical rhyme turning all eleven digits of Father's phone number into one catchy unforgettable melody! Whenever Zain waited calmly beside wooden fruit scales, he practiced singing his neat four-digit prefix, three middle numbers, and four ending beats softly under his breath! Minutes later outside the sunny flower entrance, Grandfather's old button phone suddenly flickered dark with zero battery charge just as Uncle Tariq parked two busy blocks away looking for the right pickup lane! Smiling warmly toward dependable uniform security guard Uncle Rasheed holding a bright green landline handset inside the wooden gatehouse booth, calm Zain raised two neat fingers proudly asking permission to help! Stepping up cleanly without panic or tears, confident seven-year-old Zain recited every single digit of Father's phone number clearly word for word from memory! Hearing Father's relieved cheerful voice answer inside five quick rings minutes later, beaming Grandfather praised Zain's smart memorized phone number habit proudly!",
+          "moral": "Memorizing parents' phone numbers clearly by heart gives children calm safety confidence whenever unexpected battery troubles happen.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-392-UR",
+          "dir": "rtl",
+          "title": "والدین کا فون نمبر زبانی یاد رکھنا",
+          "story": "ہفتے کی صبح مسکراتے ابو اور بڑے بھائی طارق کے ساتھ سبزی و پھل منڈی کے راستے پر چلتے ہوئے سات سالہ زین جوس کے خالی ڈبے پر تالیوں کی خوشگوار تال بجا کر ہنس رہا تھا! اسی ہفتے مہربان امی نے ننھے زین کو ایک ذہین تین حصوں والا گیت سکھایا تھا جس میں ابو کے فون نمبر کے تمام گیارہ ہندسے خوبصورت تال میں یاد ہو گئے تھے! جب بھی زین پھلوں کے ترازو کے پاس انتظار کرتا تو پہلے چار ہندسے، درمیانی تین ہندسے اور آخری چار ہندسے دھیما گنگنا کر دہراتا تھا! چند منٹ بعد پھولوں والے گیٹ کے باہر دادا جان کا پرانا بٹنوں والا فون بیٹری ختم ہونے سے اچانک بند ہو گیا جبکہ طارق دو مصروف گلیاں آگے گاڑی لیے صحیح راستہ ڈھونڈ رہے تھے! گیٹ کی چوکی میں سبز لینڈ لائن فون تھامے کھڑے مہربان چوکیدار رشید چچا کے پاس جا کر پرسکون زین نے بغیر گھبراہٹ یا آنسوؤں کے اعتماد سے اجازت مانگی اور ابو کے فون نمبر کا ہر ایک ہندسہ زبانی بالکل درست سنایا! چند ہی گھنٹیوں میں ابو کی خوش آواز سن کر دادا جان نے زین کی ذہین عادت کی خوب تعریف کی!",
+          "moral": "والدین کا فون نمبر زبانی یاد رکھنا اچانک فون بند ہونے یا ہنگامی صورت میں بچوں کو پُرسکون تحفظ اور اعتماد دیتا ہے۔",
+          "word_count": 196
+        },
+        "rmu": {
+          "lang_code": "CS-392-RMU",
+          "dir": "ltr",
+          "title": "Walidain Ka Phone Number Zubani Yaad Rakhna",
+          "story": "Hafte ki subah muskurate Abbu aur bade bhai Tariq ke sath sabzi aur phal mandi ke raste par chalte hue saat saala Zain juice ke khaali dabbe par taliyon ki khushgawar taal baja kar hans raha tha! Isi hafte meherban Ammi ne nanhe Zain ko ek zaheen teen hisson wala geet sikhaya tha jismein Abbu ke phone number ke tamaam gyarah hindse khoobsurat taal mein yaad ho gaye the! Jab bhi Zain phalon ke tarazu ke paas intezar karta toh pehle chaar hindse, darmiyani teen hindse aur aakhri chaar hindse dheema gunguna kar dohrata tha! Chand minute baad phoolon wale gate ke bahar Dada Jaan ka purana buttonon wala phone battery khatam hone se achanak band ho gaya jabke Tariq do masroof galiyan aage gari liye sahi rasta dhoond rahe the! Gate ki chauki mein sabz landline phone thaame khade meherban chaukidar Rasheed Chacha ke paas ja kar pur-sukoon Zain ne baghair ghabrahat ya aansuon ke aitmad se ijazat mangi aur Abbu ke phone number ka har ek hindsa zubani bilkul durust sunaya! Chand hi ghantiyon mein Abbu ki khush aawaz sun kar Dada Jaan ne Zain ki zaheen aadat ki khoob tareef ki!",
+          "moral": "Walidain ka phone number zubani yaad rakhna achanak phone band hone ya hangami soorat mein bachon ko pur-sukoon tahaffuz aur aitmad deta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "knowing parents phone number heart story",
+          "emergency preparedness kids tale",
+          "safe habits smart rules app",
+          "ages 6 to 10",
+          "knowing parents phone number by heart story",
+          "zains musical four-beat phone chant kids story",
+          "safe habits & everyday smart rules",
+          "fun math puzzles story for kids",
+          "memorizing parents phone numbers clearly moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-392 kids story"
+        ],
+        "ur_rmu": [
+          "والدین کا فون نمبر زبانی یاد رکھنا کہانی",
+          "فون نمبر یاد رکھنے کی حفاظت",
+          "walidain ka phone number zubani yaad rakhna kahani",
+          "bachon ki safety stories",
+          "والدین کا فون نمبر زبانی یاد رکھنا",
+          "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+          "walidain ka phone number zubani yaad rakhna",
+          "hifazati tadabeer aur rozmarra hoshyari",
+          "حساب، گنتی اور ریاضی کی کہانی",
+          "hisab aur ginti kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-393",
+      "category_code": "C-062",
+      "story_number_in_category": 4,
+      "topic": "Safe Hands Around Hot Pots and Stoves",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-393-EN",
+          "dir": "ltr",
+          "title": "Sana's Safe One-Step Kitchen Rule",
+          "story": "Tying a neat striped cotton apron excitedly behind her waist on sunny Sunday afternoon, nine-year-old Sana loved helping cheerful Father cook golden yellow lentil soup and crisp cucumber salad! Mixing cool fresh yogurt and chopped garden mint leaves safely beside the cool marble counter corner, helpful Sana suddenly noticed bubbles rising softly beneath a shiny steel saucepan on the gas stove! Reaching out hastily bare-handed hoping to lift the steaming glass lid cleanly just like grownups do, eager Sana stopped fast hearing Father's calm steady kitchen voice: \"Invisible white steam burns faster than bright orange flames, Sana!\" Stepping smoothly back behind the yellow floor tile line marking the stove safety zone, attentive Sana nodded carefully and watched Father gently demonstrate three smart kitchen habits: always turn long pot handles safely inward away from walking elbows, keep bare hands strictly behind cool tile lines whenever hot steam rises, and always wear thick padded cotton oven mitts only with an adult right beside hot burners! Practicing safe cool salad chopping cleanly while Father handled simmering lids smoothly afterward, thoughtful Sana served steaming golden soup at dinner with completely happy, burn-free hands!",
+          "moral": "Turning pot handles inward and keeping safe distance from steam and hot stoves protects young kitchen helpers from burns.",
+          "word_count": 189
+        },
+        "ur": {
+          "lang_code": "CS-393-UR",
+          "dir": "rtl",
+          "title": "گرم برتنوں اور چولہے سے ہاتھ محفوظ رکھنا",
+          "story": "اتوار کی روشن دوپہر کمر کے گرد خوشی سے دھاری دار سوتی ایپرن باندھ کر نو سالہ ثنا کو مسکراتے ابو کے ساتھ سنہری پیلی دال کا سوپ اور کھیرے کا کرکرا سلاد بنانے میں مدد کرنا بہت پسند تھا! ٹھنڈے سنگ مرمر کے کاؤنٹر پر تازہ دہی اور باغ کا کٹا ہوا پودینہ محفوظ طریقے سے ملاتے ہوئے مددگار ثنا نے اچانک گیس چولہے پر چمکتے اسٹیل کے برتن سے بلبلے اٹھتے دیکھے! بڑوں کی طرح بھاپ اڑاتا شیشے کا ڈھکن ننگے ہاتھ سے اٹھانے کو آگے بڑھی شوقین ثنا ابو کی پرسکون آواز سن کر فوراً رک گئی: \"نظر نہ آنے والی بھاپ روشن شعلوں سے بھی زیادہ تیز جلاتی ہے، ثنا!\" چولہے کے حفاظتی زون والی پیلی ٹائل کی لکیر کے پیچھے قدم ہٹا کر توجہ سے سنتی ثنا نے سر ہلایا اور ابو سے کچن کے تین ہوشیار اصول سیکھے: برتن کے لمبے دستے ہمیشہ اندر موڑ کر رکھیں، بھاپ اٹھتے وقت ننگے ہاتھ لکیر سے دور رکھیں اور گرم برتن صرف بڑوں کی موجودگی میں موٹے سوتی دستانوں سے اٹھائیں! بعد میں محفوظ ٹھنڈا سلاد کاٹتے ہوئے ثنا نے گرم سوپ اپنے بالکل محفوظ ہاتھوں کے ساتھ پیش کیا!",
+          "moral": "برتنوں کے دستے اندر موڑنا اور بھاپ و گرم چولہے سے محفوظ فاصلہ رکھنا باورچی خانے میں مدد کرنے والے بچوں کو جلنے سے بچاتا ہے۔",
+          "word_count": 194
+        },
+        "rmu": {
+          "lang_code": "CS-393-RMU",
+          "dir": "ltr",
+          "title": "Garam Bartanon Aur Choolhe Se Haath Mehfooz Rakhna",
+          "story": "Itwar ki roshan dopehar kamar ke gird khushi se dhari-daar sooti apron bandh kar nau saala Sana ko muskurate Abbu ke sath sunehri peeli daal ka soup aur kheere ka kurkura salad banane mein madad karna bohat pasand tha! Thande sang-e-marmar ke counter par taza dahi aur bagh ka kata hua podina mehfooz tareeqe se milate hue madadgar Sana ne achanak gas choolhe par chamakte steel ke bartan se bulbule uthte dekhe! Badon ki tarah bhaap udata sheeshe ka dhakkan nange haath se uthane ko aage badhi shauqeen Sana Abbu ki pur-sukoon aawaz sun kar fauran ruk gayi: \"Nazar na aane wali bhaap roshan sholon se bhi zyada tez jalati hai, Sana!\" Choolhe ke hifazati zone wali peeli tile ki lakeer ke peeche qadam hata kar tawajjo se sunti Sana ne sar hilaya aur Abbu se kitchen ke teen hoshyar usool seekhe: bartan ke lambe daste hamesha andar mod kar rakhein, bhaap uthte waqt nange haath lakeer se door rakhein aur garam bartan sirf badon ki maujoodgi mein mote sooti dastanon se uthayein! Baad mein mehfooz thanda salad kaatte hue Sana ne garam soup apne bilkul mehfooz haathon ke sath pesh kiya!",
+          "moral": "Bartanon ke daste andar modna aur bhaap wa garam choolhe se mehfooz faasla rakhna kitchen mein madad karne wale bachon ko jalne se bachata hai.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "safe hands hot pots stoves story",
+          "kitchen burn prevention kids tale",
+          "safe habits smart rules app",
+          "ages 6 to 10",
+          "safe hands around hot pots and stoves story",
+          "sanas safe one-step kitchen rule kids story",
+          "safe habits & everyday smart rules",
+          "little chefs cooking kids story",
+          "turning pot handles inward and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-393 kids story"
+        ],
+        "ur_rmu": [
+          "گرم برتنوں چولہے سے ہاتھ محفوظ رکھنا کہانی",
+          "کچن میں حفاظت کے اصول",
+          "garam bartanon aur choolhe se haath mehfooz rakhna kahani",
+          "bachon ki safety stories",
+          "گرم برتنوں اور چولہے سے ہاتھ محفوظ رکھنا",
+          "گرم برتنوں اور چولہے سے ہاتھ محفوظ رکھنا کہانی",
+          "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+          "garam bartanon aur choolhe se haath mehfooz rakhna",
+          "hifazati tadabeer aur rozmarra hoshyari",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-394",
+      "category_code": "C-062",
+      "story_number_in_category": 5,
+      "topic": "What Goes Inside the First-Aid Tin",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-394-EN",
+          "dir": "ltr",
+          "title": "Adeel's Ready-for-Anything Travel Tin",
+          "story": "Packing warm wool jackets and sturdy hiking sneakers neatly onto the hallway bench before their cool Murree autumn weekend trip, ten-year-old Adeel reached up and pulled down the white metal box painted proudly with one bright red first-aid cross! Opening its latched metal lid curiously beside Uncle Tariq, observant Adeel frowned finding two dried glue sticks, crumpled old park ticket stubs, and three empty plaster envelopes cluttering the plastic tray! Chuckling warmly while sliding a crisp printed checklist across the wooden table, thoughtful Uncle Tariq invited Adeel to rebuild a proper travel-ready medical kit together before leaving! First clearing out stray toys and torn wrappers cleanly, Adeel sorted fresh supplies neatly into tidy rows: soft sterile gauze pads for scraped knees, gentle antiseptic cleaning wipes, colorful assorted adhesive bandages, smooth paper medical tape, blunt-tip bandage scissors, a small clean saline rinse bottle, and one laminated card showing emergency family numbers! Checking every expiry date carefully alongside Uncle Tariq so nothing dried out or failed outdoors, proud Adeel snapped the latched white metal lid tightly shut—confident one tidy first-aid tin keeps every hiking scrape calm, clean, and protected!",
+          "moral": "Stocking a clean, clutter-free first-aid tin with fresh bandages and wipes prepares families calmly for minor outdoor scrapes.",
+          "word_count": 187
+        },
+        "ur": {
+          "lang_code": "CS-394-UR",
+          "dir": "rtl",
+          "title": "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے",
+          "story": "مری کے ٹھنڈے خزاں کے ہفتہ وار سفر سے پہلے ہال کی بنچ پر گرم اونی جیکٹیں اور مضبوط جوتے ترتیب سے رکھتے ہوئے دس سالہ عدیل نے چمکدار سرخ نشان والا سفید دھاتی ابتدائی طبی امداد کا ڈبہ اوپر سے نیچے اتارا! طارق چچا کے پاس ڈھکن کھولتے ہی عدیل حیرانی سے ماتھے پر شکنیں ڈال کر دیکھنے لگا کیونکہ اندر دو سوکھی گوند کی ڈبیاں، پارک کے پرانے ٹکٹ اور پٹیوں کے تین خالی لفافے بکھرے پڑے تھے! مسکرا کر لکڑی کی میز پر ایک صاف چھپی ہوئی فہرست رکھتے ہوئے سمجھدار طارق چچا نے عدیل کو روانگی سے پہلے ڈبہ دوبارہ منظم کرنے کی دعوت دی! سب سے پہلے فالتو کھلونے اور پھٹے کاغذ باہر نکال کر عدیل نے ضروری تازہ چیزیں صفائی سے قطار میں سجائیں: چھلے گھٹنوں کے لیے نرم جراثیم سے پاک گوز پیڈ، صاف کرنے والے وائپس، مختلف رنگین چپکنے والی پٹیاں، کاغذی میڈیکل ٹیپ، گول سرے والی حفاظتی قینچی، صاف پانی کی چھوٹی بوتل اور خاندانی ہنگامی رابطہ نمبروں کا کارڈ! ہر چیز کی تاریخِ استعمال دھیان سے جانچ کر ڈبہ مضبوطی سے بند کرتے ہوئے عدیل نے جانا کہ تیار طبی ڈبہ ہر سفر کو پرسکون اور محفوظ بناتا ہے!",
+          "moral": "ابتدائی طبی امداد کے ڈبے کو فالتو چیزوں سے پاک کر کے تازہ پٹیوں اور دوائیوں سے تیار رکھنا سفر کی چوٹوں میں فوری مدد دیتا ہے۔",
+          "word_count": 199
+        },
+        "rmu": {
+          "lang_code": "CS-394-RMU",
+          "dir": "ltr",
+          "title": "First-Aid Ke Dabbe Mein Kya Hota Hai",
+          "story": "Murree ke thande khizan ke hafta-war safar se pehle hall ki bench par garam ooni jacketein aur mazboot joote tarteeb se rakhte hue das saala Adeel ne chamakdar surkh nishan wala safed dhati first-aid ka dabba oopar se neeche utaara! Tariq Chacha ke paas dhakkan kholte hi Adeel hairani se mathe par shikanien daal kar dekhne laga kyunki andar do sookhi gond ki dabbiyan, park ke purane ticket aur pattiyon ke teen khaali lifafe bikhre pade the! Muskura kar lakri ki mez par ek saaf chhapi hui fehrist rakhte hue samajhdar Tariq Chacha ne Adeel ko rawangi se pehle dabba dobara munazzam karne ki dawat di! Sab se pehle faltu khilone aur phate kaghaz bahar nikaal kar Adeel ne zaroori taza cheezein safai se qatar mein sajayin: chhile ghutnon ke liye narm jaraseem se paak gauze pad, saaf karne wale wipes, mukhtalif rangeen chipakne wali pattiyan, kaghazi medical tape, gol sire wali hifazati qainchi, saaf paani ki choti botal aur khandani hangami rabta numberon ka card! Har cheez ki tareekh-e-istemal dhyan se jaanch kar dabba mazbooti se band karte hue Adeel ne jaana ke tayyar tibbi dabba har safar ko pur-sukoon aur mehfooz banata hai!",
+          "moral": "First-aid ke dabbe ko faltu cheezon se paak kar ke taza pattiyon aur dawaiyon se tayyar rakhna safar ki choton mein fauri madad deta hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "what goes inside first aid tin story",
+          "safety kit checklist kids tale",
+          "safe habits smart rules app",
+          "ages 6 to 10",
+          "what goes inside the first-aid tin story",
+          "adeels ready-for-anything travel tin kids story",
+          "safe habits & everyday smart rules",
+          "Pakistani heritage kids story",
+          "Pakistan geography culture story",
+          "fun math puzzles story for kids",
+          "eco-friendly nature protection kids story",
+          "stocking a clean clutter-free first-aid moral",
+          "children stories ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے کہانی",
+          "فرسٹ ایڈ باکس کی تیاری",
+          "first aid ke dabbe mein kya hota hai kahani",
+          "bachon ki safety stories",
+          "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے",
+          "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+          "first-aid ke dabbe mein kya hota hai",
+          "first-aid ke dabbe mein kya hota hai kahani",
+          "hifazati tadabeer aur rozmarra hoshyari",
+          "پاکستان کی ثقافتی کہانی",
+          "pakistani bachon ki kahani",
+          "حساب، گنتی اور ریاضی کی کہانی",
+          "hisab aur ginti kahani"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-395",
+      "category_code": "C-062",
+      "story_number_in_category": 6,
+      "topic": "Wearing Reflector Strips on Evening Bikes",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-395-EN",
+          "dir": "ltr",
+          "title": "Kamran's Bright Evening Wheel Stripes",
+          "story": "Walking out beside his gray bicycle after evening library homework club right as cool dusk settled quietly across shady Maple Avenue, ten-year-old Kamran squinted into soft purple twilight! Wearing a dark navy cotton sweater atop plain matte-gray steel frames, Kamran suddenly realized something crucial when kind neighbor Uncle Salim switched on his car headlights down the quiet block! Even slow careful drivers struggle spotting dark unlit bicycles cleanly against dusk tree shadows until approaching headlights sweep close! Returning home briskly before sunset the very next evening, thoughtful Kamran spread bright silver-orange reflective sticker tape and shiny wheel spoke-clips neatly across Father's wooden workbench! Showing younger cousin Bilal clearly how tiny glass-bead reflector strips bounce approaching headlight beams cleanly right back toward drivers' eyes like twin bright golden fireflies, eager Kamran pressed silver strips squarely along front handlebars, rear metal fenders, spinning wheel spokes, and smooth helmet sides! Testing their glowing bikes calmly down shaded driveways while Father flashed gentle torchlight forward from fifty paces away, both thrilled young cyclists beamed seeing bright glowing stripes shine visibly from afar—turning dusk cycling completely safe!",
+          "moral": "Adding reflective strips to evening bicycles and helmets bounces headlights brightly back, making riders clearly visible at dusk.",
+          "word_count": 182
+        },
+        "ur": {
+          "lang_code": "CS-395-UR",
+          "dir": "rtl",
+          "title": "شام کی سائیکل پر چمکدار پٹیاں لگانا",
+          "story": "شام کے وقت لائبریری کے ہوم ورک کلب کے بعد جب ٹھنڈا جھٹپٹا سایہ دار سڑک پر خاموشی سے پھیل رہا تھا، دس سالہ کامران نے اپنی سرمئی سائیکل کے پاس کھڑے ہو کر گہرے ہوتے سرمئی اندھیرے کو غور سے دیکھا! گہرے نیلے سوتی سویٹر اور سادہ دھندلے لوہے کے فریم کے ساتھ کامران نے اچانک ایک اہم بات محسوس کی جب مہربان پڑوسی سلیم چچا نے گلی کے سرے پر اپنی گاڑی کی روشنیاں جلائیں! شام کے درختوں کے سائے میں آہستہ چلنے والے محتاط ڈرائیوروں کو بھی بغیر روشنی والی گہری سائیکل قریب آنے تک صاف نظر نہیں آتی! اگلی شام سورج ڈھلنے سے پہلے ہی گھر لوٹ کر ہوشیار کامران نے ابو کی لکڑی کی میز پر چمکدار چاندی اور نارنجی انعکاسی اسٹیکر پٹیاں اور پہیوں کے کلپ سلیقے سے پھیلا دیے! چھوٹے کزن بلال کو سمجھاتے ہوئے کہ یہ پٹیاں گاڑی کی روشنی کو جگنو کی طرح واپس پلٹا کر ڈرائیور کی آنکھوں تک پہنچاتی ہیں، کامران نے ہینڈل، پچھلے مڈگارڈ، گھومتی تیلیوں اور ہیلمٹ کے کناروں پر پٹیاں چپکائیں! ابو نے پچاس قدم دور سے ٹارچ جلائی تو دونوں سائیکلیں دور سے چمک اٹھیں اور شام کی سواری بالکل محفوظ ہو گئی!",
+          "moral": "شام کی سائیکل اور ہیلمٹ پر چمکدار انعکاسی پٹیاں لگانا گاڑیوں کی روشنی پلٹا کر سوار کو دور سے نمایاں اور محفوظ بنا دیتا ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-395-RMU",
+          "dir": "ltr",
+          "title": "Shaam Ki Cycle Par Chamakdar Pattiyan Lagana",
+          "story": "Shaam ke waqt library ke homework club ke baad jab thanda jhutputa sayadar sadak par khamoshi se phail raha tha, das saala Kamran ne apni surmai cycle ke paas khade ho kar gehre hote andhere ko ghaur se dekha! Gehre neele sooti sweater aur sada dhundle lohe ke frame ke sath Kamran ne achanak ek ahem baat mehsoos ki jab meherban padosi Salim Chacha ne gali ke sire par apni gari ki roshniyan jalayin! Shaam ke darakhton ke saye mein aahista chalne wale mohtat driveron ko bhi baghair roshni wali gehri cycle qareeb aane tak saaf nazar nahi aati! Agli shaam suraj dhalne se pehle hi ghar laut kar hoshyar Kamran ne Abbu ki lakri ki mez par chamakdar chandi aur narangi inekasi sticker pattiyan aur pahiyon ke clip saleeqe se phaila diye! Chote cousin Bilal ko samjhate hue ke yeh pattiyan gari ki roshni ko jugnu ki tarah wapas palta kar driver ki aankhon tak pahunchati hain, Kamran ne handle, pichhle mudguard, ghoomti teeliyon aur helmet ke kinaron par pattiyan chipkayin! Abbu ne pachas qadam door se torch jalayi toh dono cyclein door se chamak uthin aur shaam ki sawari bilkul mehfooz ho gayi!",
+          "moral": "Shaam ki cycle aur helmet par chamakdar inekasi pattiyan lagana gariyon ki roshni palta kar sawar ko door se numayan aur mehfooz bana deta hai.",
+          "word_count": 195
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "wearing reflector strips evening bikes story",
+          "bicycle visibility safety kids tale",
+          "safe habits smart rules app",
+          "ages 6 to 10",
+          "wearing reflector strips on evening bikes story",
+          "kamrans bright evening wheel stripes kids story",
+          "safe habits & everyday smart rules",
+          "eco-friendly nature protection kids story",
+          "adding reflective strips to evening moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-395 kids story"
+        ],
+        "ur_rmu": [
+          "شام کی سائیکل پر چمکدار پٹیاں لگانا کہانی",
+          "شام کی سائیکل اور حفاظتی روشنیاں",
+          "shaam ki cycle par chamakdar pattiyan lagana kahani",
+          "bachon ki safety stories",
+          "شام کی سائیکل پر چمکدار پٹیاں لگانا",
+          "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+          "shaam ki cycle par chamakdar pattiyan lagana",
+          "hifazati tadabeer aur rozmarra hoshyari",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-396",
+      "category_code": "C-063",
+      "story_number_in_category": 1,
+      "topic": "The Injured Sparrow in the Courtyard",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-396-EN",
+          "dir": "ltr",
+          "title": "Fatima's Gentle Jasmine-Box Sparrow",
+          "story": "Stepping softly onto cool brick tiles beside blooming courtyard jasmine pots right after a gusty afternoon windstorm, eight-year-old Fatima heard faint frightened cheeps beneath green leaves! Peeking carefully behind fallen flower stems, gentle Fatima spotted one tiny brown house sparrow fluttering helplessly with a slightly bruised left wing! Resisting any urge to scoop or squeeze the frightened wild bird hastily with bare palms, thoughtful Fatima ran indoors straight to caring Mother! Explaining softly that scared wild birds need calm quiet shade rather than noisy crowding, Mother helped Fatima poke tiny air holes cleanly into one clean cardboard shoebox lined softly with warm cotton cloth! Using soft garden gloves kindly, Mother lifted the trembling little bird calmly inside its shaded quiet shelter—setting one shallow clay saucer filled with clean drinking water and crushed millet grains peacefully inside out of prowling alley cats' reach! Watching silently beside the window for two patient restful days as her little guest drank softly and rested its bruised wing, thrilled Fatima smiled warmly lifting the box lid outside on morning three—watching the healed sparrow soar joyfully back toward leafy neem branches!",
+          "moral": "Gentle quiet shelter, clean water, and patience help injured courtyard birds recover safely and return happily to open skies.",
+          "word_count": 185
+        },
+        "ur": {
+          "lang_code": "CS-396-UR",
+          "dir": "rtl",
+          "title": "صحن میں زخمی ننھی چڑیا",
+          "story": "دوپہر کی تیز آندھی کے فوراً بعد صحن میں کھلتے چنبیلی کے گملوں کے پاس ٹھنڈی اینٹوں پر قدم رکھتے ہی آٹھ سالہ فاطمہ کو ہری پتیوں کے نیچے سے ڈری ہوئی ہلکی سی چوں چوں سنائی دی! گرے ہوئے تنکوں اور پتیوں کے پیچھے غور سے جھانک کر مہربان فاطمہ نے ایک ننھی بھوری چڑیا دیکھی جس کا بایاں پر ہلکا سا زخمی ہو گیا تھا! گھبرائے ہوئے جنگلی پرندے کو ننگے ہاتھوں سے جلدی پکڑنے یا دبانے کے بجائے سمجھدار فاطمہ فوراً پیاری امی کو بلانے اندر دوڑی! امی نے نرمی سے سمجھایا کہ ڈرے ہوئے پرندوں کو شور کے بجائے پُرسکون سائے کی ضرورت ہوتی ہے، اور پھر امی نے جوتے کے صاف گتے کے ڈبے میں ہوا کے چھوٹے سوراخ کر کے اندر گرم سوتی کپڑا بچھایا! باغ کے نرم دستانے پہن کر امی نے کانپتے ننھے پرندے کو احتیاط سے ڈبے میں رکھا، اور پاس مٹی کے چھوٹے پیالے میں صاف پینے کا پانی اور کچلا ہوا باجرہ رکھ کر گلی کی بلیوں کی پہنچ سے دور کر دیا! دو دن کھڑکی کے پاس سے صبر کے ساتھ دیکھ بھال کرنے کے بعد تیسری صبح ڈبہ باہر کھولتے ہی صحت مند چڑیا خوشی سے نیم کی ہری شاخوں کی طرف اڑ گئی!",
+          "moral": "نرم پُرسکون پناہ، صاف پانی اور صبر زخمی پرندوں کو صحت مند ہو کر دوبارہ کھلے آسمان میں اڑنے میں مدد دیتے ہیں۔",
+          "word_count": 207
+        },
+        "rmu": {
+          "lang_code": "CS-396-RMU",
+          "dir": "ltr",
+          "title": "Sehan Mein Zakhmi Nanhi Chidiya",
+          "story": "Dopehar ki tez aandhi ke fauran baad sehan mein khilte chambeli ke gamlon ke paas thandi eenton par qadam rakhte hi aath saala Fatima ko hari pattiyon ke neeche se dari hui halki si choon choon sunayi di! Gire hue tinkon aur pattiyon ke peeche ghaur se jhaank kar meherban Fatima ne ek nanhi bhoori chidiya dekhi jiska bayaan par halka sa zakhmi ho gaya tha! Ghabraye hue jangli parinde ko nange haathon se jaldi pakadne ya dabane ke bajaye samajhdar Fatima fauran pyari Ammi ko bulane andar daudi! Ammi ne narmi se samjhaya ke dare hue parindon ko shor ke bajaye pur-sukoon saye ki zaroorat hoti hai, aur phir Ammi ne joote ke saaf gatte ke dabbe mein hawa ke chote surakh kar ke andar garam sooti kapra bichhaya! Bagh ke narm dastane pehan kar Ammi ne kaampte nanhe parinde ko ehtiyat se dabbe mein rakha, aur paas matti ke chote pyale mein saaf peene ka paani aur kuchla hua bajra rakh kar gali ki billiyon ki pahunch se door kar diya! Do din khidki ke paas se sabar ke sath dekh-bhaal karne ke baad teesri subah dabba bahar kholte hi sehatmand chidiya khushi se neem ki hari shakhon ki taraf ud gayi!",
+          "moral": "Narm pur-sukoon panah, saaf paani aur sabar zakhmi parindon ko sehatmand ho kar dobara khule aasman mein udne mein madad dete hain.",
+          "word_count": 204
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "injured sparrow courtyard rescue story",
+          "kindness birds wildlife kids tale",
+          "animal rescue wildlife app",
+          "ages 6 to 10",
+          "the injured sparrow in the courtyard story",
+          "fatimas gentle jasmine-box sparrow kids story",
+          "animal rescue & wildlife protection",
+          "birds sparrow pigeon story",
+          "eco-friendly nature protection kids story",
+          "gentle quiet shelter clean water moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-396 kids story"
+        ],
+        "ur_rmu": [
+          "صحن میں زخمی ننھی چڑیا کہانی",
+          "پرندوں کی دیکھ بھال اور رحم",
+          "sehan mein zakhmi nanhi chidiya kahani",
+          "bachon ki animal rescue stories",
+          "صحن میں زخمی ننھی چڑیا",
+          "جانوروں کی حفاظت اور دیکھ بھال",
+          "sehan mein zakhmi nanhi chidiya",
+          "janwaron ki hifazat aur dekh-bhaal",
+          "چڑیا اور کبوتر کی کہانی",
+          "chidiya aur parinde kahani",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
+      }
+    }
+  ]
+}

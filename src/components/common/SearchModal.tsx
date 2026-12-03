@@ -8,12 +8,19 @@ import {
   VIDEOS_ITEMS,
   SHORTS_ITEMS,
 } from '../../data/mockData';
+import { CHILDREN_STORIES_MASTER } from '../../data/childrenStoriesData';
+import {
+  buildStorySearchIndex,
+  expandStorySearchQuery,
+  scoreStoryExpandedSearch,
+} from '../../utils/storySearch';
 
 interface SearchModalProps {
   isOpen: boolean;
   onClose: () => void;
   onSelectContent: (item: ContentItem) => void;
   onNavigate: (screen: ScreenType) => void;
+  onSelectStoryCode?: (storyCode: string) => void;
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({
@@ -21,6 +28,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   onClose,
   onSelectContent,
   onNavigate,
+  onSelectStoryCode,
 }) => {
   const [query, setQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('all');
@@ -34,6 +42,41 @@ export const SearchModal: React.FC<SearchModalProps> = ({
       ...SHORTS_ITEMS,
     ];
   }, []);
+
+  const indexedLibraryStories = useMemo(
+    () => CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s)),
+    []
+  );
+
+  const expandedSearch = useMemo(() => expandStorySearchQuery(query), [query]);
+
+  const matchedLibraryStories = useMemo(() => {
+    if (activeCategory !== 'all' && activeCategory !== 'Kids Stories') return [];
+    const q = expandedSearch.normalizedQuery;
+    if (!q) return [];
+    return indexedLibraryStories
+      .map((item) => ({ item, score: scoreStoryExpandedSearch(item, expandedSearch) }))
+      .filter((entry) => entry.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 6)
+      .map(({ item }) => ({
+        storyCode: item.story.story_code,
+        item: {
+          id: item.story.story_code,
+          title: item.story.languages.en.title,
+          titleUrdu: item.story.languages.ur.title,
+          category: 'Kids Stories',
+          subcategory: item.story.category_name,
+          description: item.story.languages.en.story || item.story.topic,
+          descriptionUrdu: item.story.languages.ur.story,
+          readTime: `${item.story.reading_time_minutes} min read`,
+          tags: [item.story.category_name, item.story.story_code],
+          gradient: 'from-sky-600 to-indigo-800',
+          contentBody: item.story.languages.en.story,
+          contentBodyUrdu: item.story.languages.ur.story,
+        } satisfies ContentItem,
+      }));
+  }, [activeCategory, indexedLibraryStories, expandedSearch]);
 
   const filteredItems = useMemo(() => {
     const q = query.toLowerCase().trim();
@@ -50,10 +93,16 @@ export const SearchModal: React.FC<SearchModalProps> = ({
         (item.titleUrdu && item.titleUrdu.includes(q)) ||
         item.description.toLowerCase().includes(q) ||
         item.tags.some((t) => t.toLowerCase().includes(q)) ||
-        (item.author && item.author.toLowerCase().includes(q))
+        (item.author && item.author.toLowerCase().includes(q)) ||
+        expandedSearch.expandedTerms.some(
+          (t) =>
+            t.length >= 4 &&
+            (item.title.toLowerCase().includes(t) ||
+              item.description.toLowerCase().includes(t))
+        )
       );
     });
-  }, [allItems, query, activeCategory]);
+  }, [allItems, query, activeCategory, expandedSearch]);
 
   if (!isOpen) return null;
 
@@ -112,54 +161,94 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 
         {/* Results List */}
         <div className="max-h-[60vh] overflow-y-auto p-4 sm:p-5 space-y-2">
-          {filteredItems.length === 0 ? (
+          {filteredItems.length === 0 && matchedLibraryStories.length === 0 ? (
             <div className="py-14 text-center text-slate-400 space-y-2">
               <Sparkles className="w-10 h-10 mx-auto text-slate-300" />
               <p className="text-base font-bold text-slate-700">No results matching "{query}"</p>
               <p className="text-xs sm:text-sm text-slate-500">
-                Try searching for "Iqbal", "Solar System", "Spelling", or "Moral Story"
+                Try searching for "animal", "pakistan", "science", "ramzan", "Iqbal", or "Moral Story"
               </p>
             </div>
           ) : (
-            filteredItems.slice(0, 8).map((item) => (
-              <div
-                key={item.id}
-                onClick={() => {
-                  onSelectContent(item);
-                  onClose();
-                }}
-                className="group flex items-center justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-200/80 cursor-pointer transition-all"
-              >
-                <div className="flex items-center gap-3.5 min-w-0">
-                  <div
-                    className={`w-11 h-11 rounded-xl bg-gradient-to-tr ${
-                      item.gradient || 'from-sky-500 to-indigo-600'
-                    } flex items-center justify-center text-white shrink-0 shadow-xs`}
-                  >
-                    <BookOpen className="w-5 h-5 text-white/90" />
-                  </div>
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-2">
-                      <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-sky-600 truncate">
-                        {item.title}
-                      </h4>
-                      {item.titleUrdu && (
-                        <span className="font-urdu text-sm text-slate-500 shrink-0">
-                          {item.titleUrdu}
-                        </span>
-                      )}
+            <>
+              {matchedLibraryStories.map(({ storyCode, item }) => (
+                <div
+                  key={storyCode}
+                  onClick={() => {
+                    if (onSelectStoryCode) {
+                      onSelectStoryCode(storyCode);
+                    } else {
+                      onSelectContent(item);
+                    }
+                    onClose();
+                  }}
+                  className="group flex items-center justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-200/80 cursor-pointer transition-all"
+                >
+                  <div className="flex items-center gap-3.5 min-w-0">
+                    <div className="w-11 h-11 rounded-xl bg-gradient-to-tr from-sky-600 to-indigo-800 flex items-center justify-center text-white shrink-0 shadow-xs">
+                      <BookOpen className="w-5 h-5 text-white/90" />
                     </div>
-                    <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 mt-0.5">
-                      <span className="font-semibold text-sky-700">{item.category}</span>
-                      <span aria-hidden="true" className="text-slate-300">·</span>
-                      <span>{item.duration || item.readTime || 'Lesson'}</span>
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2">
+                        <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-sky-600 truncate">
+                          {item.title}
+                        </h4>
+                        {item.titleUrdu && (
+                          <span className="font-urdu text-sm text-slate-500 shrink-0">
+                            {item.titleUrdu}
+                          </span>
+                        )}
+                      </div>
+                      <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 mt-0.5">
+                        <span className="font-mono font-bold text-sky-700">{storyCode}</span>
+                        <span aria-hidden="true" className="text-slate-300">·</span>
+                        <span>{item.subcategory || item.category}</span>
+                      </div>
                     </div>
                   </div>
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-sky-600 group-hover:translate-x-1 transition-all shrink-0 ml-3" />
                 </div>
+              ))}
+              {filteredItems.slice(0, 8).map((item) => (
+                <div
+                  key={item.id}
+                  onClick={() => {
+                    onSelectContent(item);
+                    onClose();
+                  }}
+                  className="group flex items-center justify-between p-3.5 rounded-2xl hover:bg-slate-50 border border-transparent hover:border-slate-200/80 cursor-pointer transition-all"
+                >
+                  <div className="flex items-center gap-3.5 min-w-0">
+                    <div
+                      className={`w-11 h-11 rounded-xl bg-gradient-to-tr ${
+                        item.gradient || 'from-sky-500 to-indigo-600'
+                      } flex items-center justify-center text-white shrink-0 shadow-xs`}
+                    >
+                      <BookOpen className="w-5 h-5 text-white/90" />
+                    </div>
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2">
+                        <h4 className="text-sm sm:text-base font-bold text-slate-900 group-hover:text-sky-600 truncate">
+                          {item.title}
+                        </h4>
+                        {item.titleUrdu && (
+                          <span className="font-urdu text-sm text-slate-500 shrink-0">
+                            {item.titleUrdu}
+                          </span>
+                        )}
+                      </div>
+                      <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 mt-0.5">
+                        <span className="font-semibold text-sky-700">{item.category}</span>
+                        <span aria-hidden="true" className="text-slate-300">·</span>
+                        <span>{item.duration || item.readTime || 'Lesson'}</span>
+                      </div>
+                    </div>
+                  </div>
 
-                <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-sky-600 group-hover:translate-x-1 transition-all shrink-0 ml-3" />
-              </div>
-            ))
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-sky-600 group-hover:translate-x-1 transition-all shrink-0 ml-3" />
+                </div>
+              ))}
+            </>
           )}
         </div>
 

@@ -57,6 +57,17 @@ export interface StoryCategoryRecord {
   folder_slug: string;
   expected_story_count: number;
   story_count: number;
+  seo_title_en?: string;
+  seo_title_ur?: string;
+  seo_title_rmu?: string;
+  seo_description_en?: string;
+  seo_description_ur?: string;
+  seo_description_rmu?: string;
+  seo_keywords?: {
+    en: string[];
+    ur: string[];
+    rmu: string[];
+  };
 }
 
 export interface StoryValidationResult {

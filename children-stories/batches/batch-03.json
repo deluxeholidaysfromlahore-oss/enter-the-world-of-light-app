@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-03",
   "category_code": "C-002",
-  "story_codes": ["CS-011", "CS-012", "CS-013", "CS-014", "CS-015"],
+  "story_codes": [
+    "CS-011",
+    "CS-012",
+    "CS-013",
+    "CS-014",
+    "CS-015"
+  ],
   "stories": [
     {
       "story_code": "CS-011",
@@ -37,8 +43,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["thirsty crow new story for kids", "clever crow animal story", "kids bedtime story app", "short moral stories"],
-        "ur_rmu": ["پیاسا کوا نئی کہانی", "جانوروں کی آسان کہانیاں", "pyasa kauwa new story in urdu", "bachon ki dilchasp kahaniyan"]
+        "en": [
+          "thirsty crow new story for kids",
+          "clever crow animal story",
+          "kids bedtime story app",
+          "short moral stories",
+          "the thirsty crow story",
+          "kikus smart leaf cup kids story",
+          "animal stories",
+          "clever crow story",
+          "birds sparrow pigeon story",
+          "eco-friendly nature protection kids story",
+          "smart thinking and patience can moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "پیاسا کوا نئی کہانی",
+          "جانوروں کی آسان کہانیاں",
+          "pyasa kauwa new story in urdu",
+          "bachon ki dilchasp kahaniyan",
+          "کیکو کا چمچ والا پتا",
+          "کیکو کا چمچ والا پتا کہانی",
+          "جنگل اور جانوروں کی کہانیاں",
+          "kiku ka chamach wala patta",
+          "kiku ka chamach wala patta kahani",
+          "jungle aur janwaron ki kahaniyan",
+          "کوے کی کہانی",
+          "kauwa ki kahani",
+          "چڑیا اور کبوتر کی کہانی"
+        ]
       }
     },
     {
@@ -75,8 +109,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["hare and tortoise new story", "patience animal tale for kids", "kids story library app", "English Urdu stories"],
-        "ur_rmu": ["خرگوش اور کچھوا نئی کہانی", "صبر اور محنت کی کہانی", "khargosh aur kachhua story", "bachon ki sabak aamoz kahaniyan"]
+        "en": [
+          "hare and tortoise new story",
+          "patience animal tale for kids",
+          "kids story library app",
+          "English Urdu stories",
+          "the hare and the tortoise story",
+          "the berry hill climb kids story",
+          "animal stories",
+          "rabbit bunny story",
+          "tortoise and turtle story",
+          "eco-friendly nature protection kids story",
+          "steady effort and patience always moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "خرگوش اور کچھوا نئی کہانی",
+          "صبر اور محنت کی کہانی",
+          "khargosh aur kachhua story",
+          "bachon ki sabak aamoz kahaniyan",
+          "پہاڑی کی چڑھائی",
+          "پہاڑی کی چڑھائی کہانی",
+          "جنگل اور جانوروں کی کہانیاں",
+          "pahadi ki chadhai",
+          "pahadi ki chadhai kahani",
+          "jungle aur janwaron ki kahaniyan",
+          "خرگوش کی کہانی",
+          "khargosh ki kahani",
+          "کچھوے کی کہانی"
+        ]
       }
     },
     {
@@ -113,8 +175,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["clever rabbit and lion story", "smart animal stories for kids", "6 to 10 years reading app", "bedtime animal tales"],
-        "ur_rmu": ["چالاک خرگوش اور شیر کہانی", "عقل سے کام لینے کی کہانی", "chalak khargosh aur sher story", "roman urdu animal stories"]
+        "en": [
+          "clever rabbit and lion story",
+          "smart animal stories for kids",
+          "6 to 10 years reading app",
+          "bedtime animal tales",
+          "the clever rabbit and the lion story",
+          "pikus shadow-fruit box kids story",
+          "animal stories",
+          "lion story for kids",
+          "rabbit bunny story",
+          "quick clever thinking can beat moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-013 kids story"
+        ],
+        "ur_rmu": [
+          "چالاک خرگوش اور شیر کہانی",
+          "عقل سے کام لینے کی کہانی",
+          "chalak khargosh aur sher story",
+          "roman urdu animal stories",
+          "پیکو کا سائے والا پھل",
+          "پیکو کا سائے والا پھل کہانی",
+          "جنگل اور جانوروں کی کہانیاں",
+          "piku ka saye wala phal",
+          "piku ka saye wala phal kahani",
+          "jungle aur janwaron ki kahaniyan",
+          "شیر کی کہانی",
+          "sher ki kahani",
+          "خرگوش کی کہانی"
+        ]
       }
     },
     {
@@ -151,8 +241,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["ant and elephant story for kids", "helping friends animal tale", "kids moral stories app", "teamwork for children"],
-        "ur_rmu": ["چیونٹی اور ہاتھی کی کہانی", "دوستی اور مدد کی کہانی", "cheenti aur haathi kahani", "bachon ki pyari kahaniyan"]
+        "en": [
+          "ant and elephant story for kids",
+          "helping friends animal tale",
+          "kids moral stories app",
+          "teamwork for children",
+          "the ant and the elephant story",
+          "golus shiny brass bell kids story",
+          "animal stories",
+          "elephant kids story",
+          "insects butterflies fireflies kids story",
+          "no friend is too small moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-014 kids story"
+        ],
+        "ur_rmu": [
+          "چیونٹی اور ہاتھی کی کہانی",
+          "دوستی اور مدد کی کہانی",
+          "cheenti aur haathi kahani",
+          "bachon ki pyari kahaniyan",
+          "گولو کی چمکدار گھنٹی",
+          "گولو کی چمکدار گھنٹی کہانی",
+          "جنگل اور جانوروں کی کہانیاں",
+          "golu ki chamakdar ghanti",
+          "golu ki chamakdar ghanti kahani",
+          "jungle aur janwaron ki kahaniyan",
+          "ہاتھی کی کہانی",
+          "hathi ki kahani",
+          "تتلی، جگنو اور چیونٹی کی کہانی"
+        ]
       }
     },
     {
@@ -189,8 +307,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["monkey and crocodile new story", "calm thinking kids story", "jungle animal adventures app", "stories for kids"],
-        "ur_rmu": ["بندر اور مگرمچھ نئی کہانی", "مصیبت میں سمجھداری", "bandar aur magarmach kahani", "bachon ki jungle stories"]
+        "en": [
+          "monkey and crocodile new story",
+          "calm thinking kids story",
+          "jungle animal adventures app",
+          "stories for kids",
+          "the monkey and the crocodile story",
+          "chikus wooden flute rescue kids story",
+          "animal stories",
+          "monkey animal story",
+          "eco-friendly nature protection kids story",
+          "staying calm during trouble helps moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-015 kids story"
+        ],
+        "ur_rmu": [
+          "بندر اور مگرمچھ نئی کہانی",
+          "مصیبت میں سمجھداری",
+          "bandar aur magarmach kahani",
+          "bachon ki jungle stories",
+          "چیکو کی لکڑی کی بانسری",
+          "چیکو کی لکڑی کی بانسری کہانی",
+          "جنگل اور جانوروں کی کہانیاں",
+          "chiku ki lakri ki bansuri",
+          "chiku ki lakri ki bansuri kahani",
+          "jungle aur janwaron ki kahaniyan",
+          "بندر کی کہانی",
+          "bandar ki kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     }
   ]

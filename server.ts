@@ -24,6 +24,8 @@ import {
   generateRobotsTxt,
   getSeoConfig,
   saveSeoConfig,
+  resolveDynamicRouteSeo,
+  injectSeoIntoHtml,
 } from "./server/seoEngine.ts";
 import {
   getPromotionRecords,
@@ -2456,16 +2458,22 @@ app.get("/api/app/mobile-package", (req, res) => {
 // AUTO SEO + KEYWORD DISCOVERY + CROSS-PROMOTION SYSTEM (2026 Engine)
 // =============================================================================
 
+function resolvePublicSeoOrigin(req: express.Request): string {
+  const envUrl = (process.env.PUBLIC_APP_URL || process.env.APP_URL || "").trim();
+  if (envUrl) return envUrl.replace(/\/$/, "");
+  return resolveRequestBaseUrl(req);
+}
+
 // 1. Dynamic Robots.txt Handler (Googlebot, Bingbot, Applebot)
 app.get("/robots.txt", (req, res) => {
-  const origin = `${req.protocol}://${req.get("host")}`;
+  const origin = resolvePublicSeoOrigin(req);
   res.type("text/plain");
   res.send(generateRobotsTxt(origin));
 });
 
-// 2. Dynamic XML Sitemap Handler
+// 2. Dynamic XML Sitemap Handler (Home + Tabs + 63 Categories + 401 Stories)
 app.get("/sitemap.xml", (req, res) => {
-  const origin = `${req.protocol}://${req.get("host")}`;
+  const origin = resolvePublicSeoOrigin(req);
   res.type("application/xml");
   res.send(generateSitemapXml(origin));
 });
@@ -2714,11 +2722,23 @@ app.get("/api/seo/change-history", (_req, res) => {
 app.get("/api/seo/page-metadata/:slug", (req, res) => {
   try {
     const { slug } = req.params;
-    const origin = `${req.protocol}://${req.get("host")}`;
+    const origin = resolvePublicSeoOrigin(req);
     const meta = getPageSeoMetadata(slug, origin);
     res.json({ success: true, metadata: meta });
   } catch (err: any) {
     res.status(500).json({ error: err?.message || "Failed to generate page metadata" });
+  }
+});
+
+// 11b. Route-Level SEO Resolver (/stories, /stories/category/C-037, /stories/CS-210)
+app.get("/api/seo/resolve", (req, res) => {
+  try {
+    const rawPath = typeof req.query.path === "string" ? req.query.path : "/";
+    const origin = resolvePublicSeoOrigin(req);
+    const resolved = resolveDynamicRouteSeo(rawPath, origin);
+    res.json({ success: true, metadata: resolved.metadata });
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed to resolve route SEO metadata" });
   }
 });
 
@@ -2856,13 +2876,48 @@ export { ErrorOverlay, createHotContext, injectQuery, removeStyle, updateStyle }
       });
     }
 
+    app.get("*", async (req, res, next) => {
+      const reqPath = req.path;
+      if (
+        req.method !== "GET" ||
+        reqPath.startsWith("/api/") ||
+        reqPath.startsWith("/@") ||
+        reqPath.startsWith("/src/") ||
+        reqPath.startsWith("/node_modules/") ||
+        reqPath.startsWith("/assets/") ||
+        reqPath.startsWith("/storage/") ||
+        reqPath.startsWith("/children-stories/") ||
+        /\.[a-z0-9]{1,8}$/i.test(reqPath)
+      ) {
+        return next();
+      }
+      try {
+        const indexPath = path.resolve(__dirname, "index.html");
+        const rawTemplate = fs.readFileSync(indexPath, "utf-8");
+        const transformed = await vite.transformIndexHtml(req.originalUrl, rawTemplate);
+        const origin = resolvePublicSeoOrigin(req);
+        const seoHtml = injectSeoIntoHtml(transformed, reqPath, origin);
+        res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).send(seoHtml);
+      } catch (err) {
+        next(err);
+      }
+    });
+
     app.use(vite.middlewares);
   } else {
     const distPath = path.resolve(__dirname, "dist");
-    app.use(express.static(distPath));
+    const distIndexPath = path.resolve(distPath, "index.html");
+    app.use(express.static(distPath, { index: false }));
     app.use(express.static(path.resolve(__dirname, "public"), { maxAge: '1h' }));
-    app.get("*", (_req, res) => {
-      res.sendFile(path.resolve(distPath, "index.html"));
+    app.get("*", (req, res) => {
+      try {
+        const rawHtml = fs.readFileSync(distIndexPath, "utf-8");
+        const origin = resolvePublicSeoOrigin(req);
+        const seoHtml = injectSeoIntoHtml(rawHtml, req.path, origin);
+        res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).send(seoHtml);
+      } catch {
+        res.sendFile(distIndexPath);
+      }
     });
   }
 

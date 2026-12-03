@@ -1,0 +1,3659 @@
+{
+  "generated_at": "2026-12-03T12:38:42.380Z",
+  "total_batches": 81,
+  "total_categories": 63,
+  "total_stories": 401,
+  "batches": [
+    {
+      "batch_id": "batch-01",
+      "category_codes": [
+        "C-001"
+      ],
+      "story_codes": [
+        "CS-001",
+        "CS-002",
+        "CS-003",
+        "CS-004",
+        "CS-005"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the honest woodcutter story",
+          "ایماندار لکڑہارے کا فیصلہ",
+          "the boy who cried wolf story",
+          "باغ کی گھنٹی کا جھوٹا مذاق",
+          "the hen that laid the golden eggs story",
+          "سنہری اور لالچی جاوید",
+          "the bundle of sticks story",
+          "پہاڑی پر روشنی کا مینار",
+          "the magic seed story",
+          "رضا کا خاص خربوزے کا بیج"
+        ],
+        "long_tail_keywords": [
+          "the honest woodcutter kids moral story",
+          "ایماندار لکڑہارے کا فیصلہ کہانی",
+          "imaandar lakarhare ka faisla kahani",
+          "the boy who cried wolf kids moral story",
+          "باغ کی گھنٹی کا جھوٹا مذاق کہانی",
+          "bagh ki ghanti ka jhoota mazaaq kahani",
+          "the hen that laid the golden eggs kids moral story",
+          "سنہری اور لالچی جاوید کہانی",
+          "sunehri aur laalchi javed kahani",
+          "the bundle of sticks kids moral story",
+          "پہاڑی پر روشنی کا مینار کہانی",
+          "pahadi par roshni ka meenar kahani",
+          "the magic seed kids moral story",
+          "رضا کا خاص خربوزے کا بیج کہانی",
+          "raza ka khaas kharbooze ka beej kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-02",
+      "category_codes": [
+        "C-001"
+      ],
+      "story_codes": [
+        "CS-006",
+        "CS-007",
+        "CS-008",
+        "CS-009",
+        "CS-010"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the lion and the mouse story",
+          "بابر اور گمشدہ راستہ",
+          "the ant and the grasshopper story",
+          "نور کی بارش والی چھت",
+          "the fox and the grapes story",
+          "رومی اور جزیرے کے انگور",
+          "the little red hen story",
+          "لالی کا آم کے درخت والا جھولا",
+          "the emperors new clothes story",
+          "بادشاہ کا خالی فریم"
+        ],
+        "long_tail_keywords": [
+          "the lion and the mouse kids moral story",
+          "بابر اور گمشدہ راستہ کہانی",
+          "babar aur gumshuda rasta kahani",
+          "the ant and the grasshopper kids moral story",
+          "نور کی بارش والی چھت کہانی",
+          "noor ki barish wali chhat kahani",
+          "the fox and the grapes kids moral story",
+          "رومی اور جزیرے کے انگور کہانی",
+          "romi aur jazeere ke angoor kahani",
+          "the little red hen kids moral story",
+          "لالی کا آم کے درخت والا جھولا کہانی",
+          "lali ka aam ke darakht wala jhoola kahani",
+          "the emperors new clothes kids moral story",
+          "بادشاہ کا خالی فریم کہانی",
+          "badshah ka khali frame kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-03",
+      "category_codes": [
+        "C-002"
+      ],
+      "story_codes": [
+        "CS-011",
+        "CS-012",
+        "CS-013",
+        "CS-014",
+        "CS-015"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the thirsty crow story",
+          "کیکو کا چمچ والا پتا",
+          "the hare and the tortoise story",
+          "پہاڑی کی چڑھائی",
+          "the clever rabbit and the lion story",
+          "پیکو کا سائے والا پھل",
+          "the ant and the elephant story",
+          "گولو کی چمکدار گھنٹی",
+          "the monkey and the crocodile story",
+          "چیکو کی لکڑی کی بانسری"
+        ],
+        "long_tail_keywords": [
+          "the thirsty crow kids moral story",
+          "کیکو کا چمچ والا پتا کہانی",
+          "kiku ka chamach wala patta kahani",
+          "the hare and the tortoise kids moral story",
+          "پہاڑی کی چڑھائی کہانی",
+          "pahadi ki chadhai kahani",
+          "the clever rabbit and the lion kids moral story",
+          "پیکو کا سائے والا پھل کہانی",
+          "piku ka saye wala phal kahani",
+          "the ant and the elephant kids moral story",
+          "گولو کی چمکدار گھنٹی کہانی",
+          "golu ki chamakdar ghanti kahani",
+          "the monkey and the crocodile kids moral story",
+          "چیکو کی لکڑی کی بانسری کہانی",
+          "chiku ki lakri ki bansuri kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-04",
+      "category_codes": [
+        "C-002"
+      ],
+      "story_codes": [
+        "CS-016",
+        "CS-017",
+        "CS-018",
+        "CS-019",
+        "CS-020"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the ant and the dove story",
+          "تنی اور مہربان سفید کبوتری",
+          "the fox and the stork story",
+          "فیروز اور اونچی چٹان کی دعوت",
+          "the dog and the bone story",
+          "شیرا اور بڑا لال ڈبہ",
+          "the town mouse and the country mouse story",
+          "منی کی شور والی رات",
+          "the frog and the ox story",
+          "ٹڈا اور بھاری خربوزہ"
+        ],
+        "long_tail_keywords": [
+          "the ant and the dove kids moral story",
+          "تنی اور مہربان سفید کبوتری کہانی",
+          "tini aur meherban safed kabootari kahani",
+          "the fox and the stork kids moral story",
+          "فیروز اور اونچی چٹان کی دعوت کہانی",
+          "feroz aur oonchi chattan ki dawat kahani",
+          "the dog and the bone kids moral story",
+          "شیرا اور بڑا لال ڈبہ کہانی",
+          "shera aur bada laal dabba kahani",
+          "the town mouse and the country mouse kids moral story",
+          "منی کی شور والی رات کہانی",
+          "muni ki shor wali raat kahani",
+          "the frog and the ox kids moral story",
+          "ٹڈا اور بھاری خربوزہ کہانی",
+          "tidda aur bhaari kharbooza kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-05",
+      "category_codes": [
+        "C-003"
+      ],
+      "story_codes": [
+        "CS-021",
+        "CS-022",
+        "CS-023",
+        "CS-024",
+        "CS-025"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little cloud who wanted to rain story",
+          "میلو کی چھت والی بارش",
+          "the sleepy little star story",
+          "زنی کا نرم بادل والا بستر",
+          "the moons lullaby story",
+          "ایان کے کمرے میں چاند کا گیت",
+          "the whispering trees story",
+          "حبا اور آنگن کے درخت",
+          "the dream catcher bear story",
+          "بوبو کا سنہرا خوابوں والا گھیرا"
+        ],
+        "long_tail_keywords": [
+          "the little cloud who wanted to rain kids moral story",
+          "میلو کی چھت والی بارش کہانی",
+          "milo ki chhat wali barish kahani",
+          "the sleepy little star kids moral story",
+          "زنی کا نرم بادل والا بستر کہانی",
+          "zini ka narm badal wala bistar kahani",
+          "the moons lullaby kids moral story",
+          "ایان کے کمرے میں چاند کا گیت کہانی",
+          "ayan ke kamre mein chand ka geet kahani",
+          "the whispering trees kids moral story",
+          "حبا اور آنگن کے درخت کہانی",
+          "hiba aur aangan ke darakht kahani",
+          "the dream catcher bear kids moral story",
+          "بوبو کا سنہرا خوابوں والا گھیرا کہانی",
+          "bobo ka sunehra khwabon wala ghera kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-06",
+      "category_codes": [
+        "C-004"
+      ],
+      "story_codes": [
+        "CS-026",
+        "CS-027",
+        "CS-028",
+        "CS-029",
+        "CS-030"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the missing ring akbar-birbal story",
+          "بیربل اور سفید آٹے کا ڈبہ",
+          "sheikh chillis daydream story",
+          "شیخ چلی اور ٹماٹر کے پودے",
+          "the two silly goats story",
+          "لکڑی کے دروازے میں پھنسی بکریاں",
+          "the clever fox and the crow story",
+          "زرینہ کے آئینے کی چالاکی",
+          "the parrot who forgot his words story",
+          "منٹو طوطے کی مزے دار باتیں"
+        ],
+        "long_tail_keywords": [
+          "the missing ring akbar-birbal kids moral story",
+          "بیربل اور سفید آٹے کا ڈبہ کہانی",
+          "birbal aur safed aate ka dabba kahani",
+          "sheikh chillis daydream kids moral story",
+          "شیخ چلی اور ٹماٹر کے پودے کہانی",
+          "sheikh chilli aur tamatar ke paude kahani",
+          "the two silly goats kids moral story",
+          "لکڑی کے دروازے میں پھنسی بکریاں کہانی",
+          "lakri ke darwaze mein phansi bakriyan kahani",
+          "the clever fox and the crow kids moral story",
+          "زرینہ کے آئینے کی چالاکی کہانی",
+          "zarina ke aaine ki chalaki kahani",
+          "the parrot who forgot his words kids moral story",
+          "منٹو طوطے کی مزے دار باتیں کہانی",
+          "minto tote ki mazedaar baatein kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-07",
+      "category_codes": [
+        "C-005"
+      ],
+      "story_codes": [
+        "CS-031",
+        "CS-032",
+        "CS-033",
+        "CS-034",
+        "CS-035"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "zains tidy room story",
+          "کھوئی ہوئی سنہری پنسلیں",
+          "the magic words sorry thank you story",
+          "پرندوں کا ٹوٹا ہوا مٹی کا گھر",
+          "mina shares her toys story",
+          "لکڑی کی پیاری ریل گاڑی",
+          "the junk food monster story",
+          "پتنگ بازی اور سستی کا بھوت",
+          "grandpas glasses story",
+          "صبح کی سیر اور دادا جان کا چشمہ"
+        ],
+        "long_tail_keywords": [
+          "zains tidy room kids moral story",
+          "کھوئی ہوئی سنہری پنسلیں کہانی",
+          "khoyi hui sunehri pencilein kahani",
+          "the magic words sorry thank you kids moral story",
+          "پرندوں کا ٹوٹا ہوا مٹی کا گھر کہانی",
+          "parindon ka toota hua mitti ka ghar kahani",
+          "mina shares her toys kids moral story",
+          "لکڑی کی پیاری ریل گاڑی کہانی",
+          "lakri ki pyari rail-gari kahani",
+          "the junk food monster kids moral story",
+          "پتنگ بازی اور سستی کا بھوت کہانی",
+          "patang baazi aur susti ka bhoot kahani",
+          "grandpas glasses kids moral story",
+          "صبح کی سیر اور دادا جان کا چشمہ کہانی",
+          "subah ki sair aur dada jaan ka chashma kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-08",
+      "category_codes": [
+        "C-006"
+      ],
+      "story_codes": [
+        "CS-036",
+        "CS-037",
+        "CS-038",
+        "CS-039",
+        "CS-040"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the journey of a water drop story",
+          "بوند کا پہاڑی سفر",
+          "the lost puppy story",
+          "پہاڑی پل کے اس پار",
+          "the hidden garden story",
+          "چھپا ہوا باغیچہ",
+          "the brave little butterfly story",
+          "نیلو کی پہاڑی اڑان",
+          "the paper boats adventure story",
+          "زارا کی پیلی کشتی"
+        ],
+        "long_tail_keywords": [
+          "the journey of a water drop kids moral story",
+          "بوند کا پہاڑی سفر کہانی",
+          "boond ka pahadi safar kahani",
+          "the lost puppy kids moral story",
+          "پہاڑی پل کے اس پار کہانی",
+          "pahadi pul ke us paar kahani",
+          "the hidden garden kids moral story",
+          "چھپا ہوا باغیچہ کہانی",
+          "chhupa hua bagheecha kahani",
+          "the brave little butterfly kids moral story",
+          "نیلو کی پہاڑی اڑان کہانی",
+          "neelu ki pahadi udaan kahani",
+          "the paper boats adventure kids moral story",
+          "زارا کی پیلی کشتی کہانی",
+          "zara ki peeli kashti kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-09",
+      "category_codes": [
+        "C-007"
+      ],
+      "story_codes": [
+        "CS-041",
+        "CS-042",
+        "CS-043",
+        "CS-044",
+        "CS-045"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the new student story",
+          "کشتیوں والی خوبصورت تصویر",
+          "the lost homework story",
+          "حساب کی ہری کاپی",
+          "the empty lunchbox story",
+          "نیم کے درخت تلے پکنک",
+          "the science fair mystery story",
+          "سائنس میلے کا غائب جھاگ",
+          "the class monitor story",
+          "حمزہ اور کلاس کی کتابیں"
+        ],
+        "long_tail_keywords": [
+          "the new student kids moral story",
+          "کشتیوں والی خوبصورت تصویر کہانی",
+          "kashtiyon wali khoobsurat tasweer kahani",
+          "the lost homework kids moral story",
+          "حساب کی ہری کاپی کہانی",
+          "hisaab ki hari copy kahani",
+          "the empty lunchbox kids moral story",
+          "نیم کے درخت تلے پکنک کہانی",
+          "neem ke darakht tale picnic kahani",
+          "the science fair mystery kids moral story",
+          "سائنس میلے کا غائب جھاگ کہانی",
+          "science mele ka ghayab jhaag kahani",
+          "the class monitor kids moral story",
+          "حمزہ اور کلاس کی کتابیں کہانی",
+          "hamza aur class ki kitabein kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-10",
+      "category_codes": [
+        "C-008"
+      ],
+      "story_codes": [
+        "CS-046",
+        "CS-047",
+        "CS-048",
+        "CS-049",
+        "CS-050"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "bilals first fast story",
+          "بلال کا پہلا روزہ",
+          "the three eidi boxes story",
+          "عیدی کے تین ڈبے",
+          "the little boys charity story",
+          "ریان کا ننھا صدقہ",
+          "the honest shopkeeper story",
+          "آپس میں جڑے دو نوٹ",
+          "the promise keeper story",
+          "عثمان کا چار بجے کا وعدہ"
+        ],
+        "long_tail_keywords": [
+          "bilals first fast kids moral story",
+          "بلال کا پہلا روزہ کہانی",
+          "bilal ka pehla roza kahani",
+          "the three eidi boxes kids moral story",
+          "عیدی کے تین ڈبے کہانی",
+          "eidi ke teen dabbay kahani",
+          "the little boys charity kids moral story",
+          "ریان کا ننھا صدقہ کہانی",
+          "rayyan ka nanha sadqa kahani",
+          "the honest shopkeeper kids moral story",
+          "آپس میں جڑے دو نوٹ کہانی",
+          "aapas mein jude do note kahani",
+          "the promise keeper kids moral story",
+          "عثمان کا چار بجے کا وعدہ کہانی",
+          "usman ka chaar baje ka wada kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-11",
+      "category_codes": [
+        "C-009"
+      ],
+      "story_codes": [
+        "CS-051",
+        "CS-052",
+        "CS-053",
+        "CS-054",
+        "CS-055"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "grandmothers old diary story",
+          "دادی اماں کی نیلی ڈائری",
+          "a gift for mother story",
+          "امی کے لیے پودینے کی چائے",
+          "the lonely grandfather story",
+          "دادا جان کا کیرم بورڈ",
+          "the broken toy story",
+          "لکڑی کا ٹوٹا ہوا جہاز",
+          "the birthday surprise story",
+          "ثنا کی چھت والی سالگرہ"
+        ],
+        "long_tail_keywords": [
+          "grandmothers old diary kids moral story",
+          "دادی اماں کی نیلی ڈائری کہانی",
+          "dadi amma ki neeli diary kahani",
+          "a gift for mother kids moral story",
+          "امی کے لیے پودینے کی چائے کہانی",
+          "ammi ke liye podeene ki chai kahani",
+          "the lonely grandfather kids moral story",
+          "دادا جان کا کیرم بورڈ کہانی",
+          "dada jaan ka carrom board kahani",
+          "the broken toy kids moral story",
+          "لکڑی کا ٹوٹا ہوا جہاز کہانی",
+          "lakri ka toota hua jahaaz kahani",
+          "the birthday surprise kids moral story",
+          "ثنا کی چھت والی سالگرہ کہانی",
+          "sana ki chhat wali saalgirah kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-12",
+      "category_codes": [
+        "C-010"
+      ],
+      "story_codes": [
+        "CS-056",
+        "CS-057",
+        "CS-058",
+        "CS-059",
+        "CS-060"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the mystery of the museum story",
+          "گمشدہ چاندی کی گھڑی",
+          "the old map story",
+          "باغ کا پرانا نقشہ",
+          "the secret tunnel story",
+          "کتابوں والی خفیہ سرنگ",
+          "the midnight adventure story",
+          "آدھی رات کی کھٹ کھٹ",
+          "the missing library book story",
+          "لائبریری کی گمشدہ کتاب"
+        ],
+        "long_tail_keywords": [
+          "the mystery of the museum kids moral story",
+          "گمشدہ چاندی کی گھڑی کہانی",
+          "gumshuda chandi ki ghadi kahani",
+          "the old map kids moral story",
+          "باغ کا پرانا نقشہ کہانی",
+          "baagh ka purana naqsha kahani",
+          "the secret tunnel kids moral story",
+          "کتابوں والی خفیہ سرنگ کہانی",
+          "kitabon wali khufiya surang kahani",
+          "the midnight adventure kids moral story",
+          "آدھی رات کی کھٹ کھٹ کہانی",
+          "aadhi raat ki khat khat kahani",
+          "the missing library book kids moral story",
+          "لائبریری کی گمشدہ کتاب کہانی",
+          "library ki gumshuda kitab kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-13",
+      "category_codes": [
+        "C-011"
+      ],
+      "story_codes": [
+        "CS-061",
+        "CS-062",
+        "CS-063",
+        "CS-064",
+        "CS-065"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little scientist story",
+          "زین کا تیرتا ہوا انڈا",
+          "the robot who learned kindness story",
+          "بیپو کا مہربان ہاتھ",
+          "the secret of the rainbow story",
+          "کمرے میں قوسِ قزح",
+          "the journey inside the human body story",
+          "رضا کا انسانی جسم کا سفر",
+          "the girl who loved stars story",
+          "مریم کی گتے والی دوربین"
+        ],
+        "long_tail_keywords": [
+          "the little scientist kids moral story",
+          "زین کا تیرتا ہوا انڈا کہانی",
+          "zain ka tairta hua anda kahani",
+          "the robot who learned kindness kids moral story",
+          "بیپو کا مہربان ہاتھ کہانی",
+          "bipu ka meherban haath kahani",
+          "the secret of the rainbow kids moral story",
+          "کمرے میں قوسِ قزح کہانی",
+          "kamre mein qaus-e-qazah kahani",
+          "the journey inside the human body kids moral story",
+          "رضا کا انسانی جسم کا سفر کہانی",
+          "raza ka insani jism ka safar kahani",
+          "the girl who loved stars kids moral story",
+          "مریم کی گتے والی دوربین کہانی",
+          "maryam ki gatte wali doorbeen kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-14",
+      "category_codes": [
+        "C-012"
+      ],
+      "story_codes": [
+        "CS-066",
+        "CS-067",
+        "CS-068",
+        "CS-069",
+        "CS-070"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little hero of pakistan story",
+          "پاکستان کا ننھا ہیرو",
+          "the first day in a village story",
+          "گاؤں میں پہلا دن",
+          "the story of three kites story",
+          "تین پتنگوں کی کہانی",
+          "the treasure of taxila story",
+          "ٹیکسلا کا قیمتی خزانہ",
+          "the little gardener of pakistan story",
+          "پاکستان کا ننھا مالی"
+        ],
+        "long_tail_keywords": [
+          "the little hero of pakistan kids moral story",
+          "پاکستان کا ننھا ہیرو کہانی",
+          "pakistan ka nanha hero kahani",
+          "the first day in a village kids moral story",
+          "گاؤں میں پہلا دن کہانی",
+          "gaon mein pehla din kahani",
+          "the story of three kites kids moral story",
+          "تین پتنگوں کی کہانی کہانی",
+          "teen patangon ki kahani kahani",
+          "the treasure of taxila kids moral story",
+          "ٹیکسلا کا قیمتی خزانہ کہانی",
+          "taxila ka qeemti khazana kahani",
+          "the little gardener of pakistan kids moral story",
+          "پاکستان کا ننھا مالی کہانی",
+          "pakistan ka nanha maali kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-15",
+      "category_codes": [
+        "C-013"
+      ],
+      "story_codes": [
+        "CS-071",
+        "CS-072",
+        "CS-073",
+        "CS-074",
+        "CS-075"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "cinderella story",
+          "شاہی میلے میں نادیہ کی نیکی",
+          "snow white and the seven dwarfs story",
+          "گُل اور سات ننھے کھلونے بنانے والے",
+          "rapunzel story",
+          "زارا اور رسی والی سیڑھی",
+          "sleeping beauty story",
+          "ماہ نور اور نیند والی وادی",
+          "the frog prince story",
+          "فریحہ اور تالاب کا وعدہ"
+        ],
+        "long_tail_keywords": [
+          "cinderella kids moral story",
+          "شاہی میلے میں نادیہ کی نیکی کہانی",
+          "shahi mele mein nadia ki neki kahani",
+          "snow white and the seven dwarfs kids moral story",
+          "گُل اور سات ننھے کھلونے بنانے والے کہانی",
+          "gul aur saat nanhe khilone banane wale kahani",
+          "rapunzel kids moral story",
+          "زارا اور رسی والی سیڑھی کہانی",
+          "zara aur rassi wali seedhi kahani",
+          "sleeping beauty kids moral story",
+          "ماہ نور اور نیند والی وادی کہانی",
+          "mahnoor aur neend wali wadi kahani",
+          "the frog prince kids moral story",
+          "فریحہ اور تالاب کا وعدہ کہانی",
+          "fariha aur talaab ka wada kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-16",
+      "category_codes": [
+        "C-014"
+      ],
+      "story_codes": [
+        "CS-076",
+        "CS-077",
+        "CS-078",
+        "CS-079",
+        "CS-080"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the dragon who wanted a friend story",
+          "پیپی اور گرم تندور",
+          "the unicorn and the missing rainbow story",
+          "لومی اور سات رنگوں کی پٹیاں",
+          "the fairy who lost her wings story",
+          "رمی کا اونچے درخت پر چڑھنا",
+          "the wizards lost wand story",
+          "بابا نور کا ہوشیار مددگار",
+          "the giant who was afraid of heights story",
+          "گوگا اور اونچی پہاڑی کا بچاؤ"
+        ],
+        "long_tail_keywords": [
+          "the dragon who wanted a friend kids moral story",
+          "پیپی اور گرم تندور کہانی",
+          "pipi aur garam tandoor kahani",
+          "the unicorn and the missing rainbow kids moral story",
+          "لومی اور سات رنگوں کی پٹیاں کہانی",
+          "lumi aur saat rangon ki pattiyan kahani",
+          "the fairy who lost her wings kids moral story",
+          "رمی کا اونچے درخت پر چڑھنا کہانی",
+          "rimi ka oonche darakht par chadhna kahani",
+          "the wizards lost wand kids moral story",
+          "بابا نور کا ہوشیار مددگار کہانی",
+          "baba noor ka hoshyar madadgar kahani",
+          "the giant who was afraid of heights kids moral story",
+          "گوگا اور اونچی پہاڑی کا بچاؤ کہانی",
+          "goga aur oonchi pahadi ka bachao kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-17",
+      "category_codes": [
+        "C-015"
+      ],
+      "story_codes": [
+        "CS-081",
+        "CS-082",
+        "CS-083",
+        "CS-084",
+        "CS-085"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the dolphins rescue mission story",
+          "زورا کا سمندری بچاؤ مشن",
+          "the little mermaids pearl story",
+          "نیلم اور کھویا ہوا گلابی موتی",
+          "the octopus who painted the sea story",
+          "اوٹو کے رنگوں بھرا سمندری میلہ",
+          "the secret of coral castle story",
+          "مونگوں کے محل کا سریلا راز",
+          "the baby whales first journey story",
+          "والی وہیل کا پہلا سمندری سفر"
+        ],
+        "long_tail_keywords": [
+          "the dolphins rescue mission kids moral story",
+          "زورا کا سمندری بچاؤ مشن کہانی",
+          "zora ka samandari bachao mission kahani",
+          "the little mermaids pearl kids moral story",
+          "نیلم اور کھویا ہوا گلابی موتی کہانی",
+          "neelam aur khoya hua gulabi moti kahani",
+          "the octopus who painted the sea kids moral story",
+          "اوٹو کے رنگوں بھرا سمندری میلہ کہانی",
+          "otto ke rangon bhara samandari mela kahani",
+          "the secret of coral castle kids moral story",
+          "مونگوں کے محل کا سریلا راز کہانی",
+          "moongon ke mahal ka sureela raaz kahani",
+          "the baby whales first journey kids moral story",
+          "والی وہیل کا پہلا سمندری سفر کہانی",
+          "wally whale ka pehla samandari safar kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-18",
+      "category_codes": [
+        "C-016"
+      ],
+      "story_codes": [
+        "CS-086",
+        "CS-087",
+        "CS-088",
+        "CS-089",
+        "CS-090"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the pirate who shared his treasure story",
+          "کپتان سمیع کا خزانے والا صندوق",
+          "the map hidden in a seashell story",
+          "سیپی میں چھپا پرانا نقشہ",
+          "captain star and the lost compass story",
+          "کپتان ستارہ اور کھویا ہوا قطب نما",
+          "the island of singing parrots story",
+          "گاتے ہوئے طوطوں کا جزیرہ",
+          "the ship that followed the stars story",
+          "ستاروں کے پیچھے چلنے والا جہاز"
+        ],
+        "long_tail_keywords": [
+          "the pirate who shared his treasure kids moral story",
+          "کپتان سمیع کا خزانے والا صندوق کہانی",
+          "kaptan sami ka khazane wala sandooq kahani",
+          "the map hidden in a seashell kids moral story",
+          "سیپی میں چھپا پرانا نقشہ کہانی",
+          "seepi mein chhupa purana naqsha kahani",
+          "captain star and the lost compass kids moral story",
+          "کپتان ستارہ اور کھویا ہوا قطب نما کہانی",
+          "kaptan sitara aur khoya hua qutub numa kahani",
+          "the island of singing parrots kids moral story",
+          "گاتے ہوئے طوطوں کا جزیرہ کہانی",
+          "gaate hue toton ka jazeera kahani",
+          "the ship that followed the stars kids moral story",
+          "ستاروں کے پیچھے چلنے والا جہاز کہانی",
+          "sitaron ke peeche chalne wala jahaaz kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-19",
+      "category_codes": [
+        "C-017"
+      ],
+      "story_codes": [
+        "CS-091",
+        "CS-092",
+        "CS-093",
+        "CS-094",
+        "CS-095"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the baby t-rex who loved flowers story",
+          "رکی کے گلابی پھول",
+          "the mystery of the dinosaur egg story",
+          "گرم ریت میں چھپا انڈا",
+          "the dinosaur who was afraid of roaring story",
+          "برونو کی مددگار آواز",
+          "a picnic in dinosaur valley story",
+          "ڈائنوسار وادی میں پکنک",
+          "the last dinosaurs new friend story",
+          "آخری ڈائنوسار کا نیا دوست"
+        ],
+        "long_tail_keywords": [
+          "the baby t-rex who loved flowers kids moral story",
+          "رکی کے گلابی پھول کہانی",
+          "riki ke gulabi phool kahani",
+          "the mystery of the dinosaur egg kids moral story",
+          "گرم ریت میں چھپا انڈا کہانی",
+          "garam rait mein chhupa anda kahani",
+          "the dinosaur who was afraid of roaring kids moral story",
+          "برونو کی مددگار آواز کہانی",
+          "bruno ki madadgar aawaz kahani",
+          "a picnic in dinosaur valley kids moral story",
+          "ڈائنوسار وادی میں پکنک کہانی",
+          "dinosaur wadi mein picnic kahani",
+          "the last dinosaurs new friend kids moral story",
+          "آخری ڈائنوسار کا نیا دوست کہانی",
+          "aakhri dinosaur ka naya dost kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-20",
+      "category_codes": [
+        "C-018"
+      ],
+      "story_codes": [
+        "CS-096",
+        "CS-097",
+        "CS-098",
+        "CS-099",
+        "CS-100"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the night the toys came alive story",
+          "جس رات کھلونے جاگ اٹھے",
+          "the little toy soldiers big journey story",
+          "ننھے کھلونا سپاہی کا بڑا سفر",
+          "the teddy bear who lost his button story",
+          "بھالو کا پیلا بٹن",
+          "the doll who wanted to dance story",
+          "ناچنے کی شوقین گڑیا",
+          "the clock that forgot to tick story",
+          "ٹک ٹاک بھولنے والی گھڑی"
+        ],
+        "long_tail_keywords": [
+          "the night the toys came alive kids moral story",
+          "جس رات کھلونے جاگ اٹھے کہانی",
+          "jis raat khilone jaag uthe kahani",
+          "the little toy soldiers big journey kids moral story",
+          "ننھے کھلونا سپاہی کا بڑا سفر کہانی",
+          "nanhe khilona sipahi ka bada safar kahani",
+          "the teddy bear who lost his button kids moral story",
+          "بھالو کا پیلا بٹن کہانی",
+          "bhalu ka peela button kahani",
+          "the doll who wanted to dance kids moral story",
+          "ناچنے کی شوقین گڑیا کہانی",
+          "naachne ki shauqeen guriya kahani",
+          "the clock that forgot to tick kids moral story",
+          "ٹک ٹاک بھولنے والی گھڑی کہانی",
+          "tik-tok bhoolne wali ghadi kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-21",
+      "category_codes": [
+        "C-019"
+      ],
+      "story_codes": [
+        "CS-101",
+        "CS-102",
+        "CS-103",
+        "CS-104",
+        "CS-105"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little trains first journey story",
+          "چھوٹو کا پہاڑی گاؤں والا سفر",
+          "the racing car that learned patience story",
+          "تیزی اور پیلے نشان والا موڑ",
+          "the flying bicycle story",
+          "زویا کی اڑتی ہوئی سائیکل",
+          "the bus that took the wrong road story",
+          "غلط راستے پر مڑنے والی بس",
+          "the tractor that saved the farm story",
+          "کھیت بچانے والا ٹریکٹر"
+        ],
+        "long_tail_keywords": [
+          "the little trains first journey kids moral story",
+          "چھوٹو کا پہاڑی گاؤں والا سفر کہانی",
+          "chotu ka pahadi gaon wala safar kahani",
+          "the racing car that learned patience kids moral story",
+          "تیزی اور پیلے نشان والا موڑ کہانی",
+          "tezi aur peele nishan wala mod kahani",
+          "the flying bicycle kids moral story",
+          "زویا کی اڑتی ہوئی سائیکل کہانی",
+          "zoya ki udti hui cycle kahani",
+          "the bus that took the wrong road kids moral story",
+          "غلط راستے پر مڑنے والی بس کہانی",
+          "ghalat raste par mudne wali bus kahani",
+          "the tractor that saved the farm kids moral story",
+          "کھیت بچانے والا ٹریکٹر کہانی",
+          "khet bachane wala tractor kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-22",
+      "category_codes": [
+        "C-020"
+      ],
+      "story_codes": [
+        "CS-106",
+        "CS-107",
+        "CS-108",
+        "CS-109",
+        "CS-110"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little cricketers big match story",
+          "عدیل کا آخری گیند والا چوکا",
+          "the football teams first victory story",
+          "فٹ بال ٹیم کی پہلی جیت",
+          "the girl who learned to skate story",
+          "ثنا کے گلابی اسکیٹ",
+          "the chessboard mystery story",
+          "شطرنج کے بورڈ کا راز",
+          "the race where everyone was a winner story",
+          "وہ دوڑ جہاں سب جیت گئے"
+        ],
+        "long_tail_keywords": [
+          "the little cricketers big match kids moral story",
+          "عدیل کا آخری گیند والا چوکا کہانی",
+          "adeel ka aakhri gend wala chauka kahani",
+          "the football teams first victory kids moral story",
+          "فٹ بال ٹیم کی پہلی جیت کہانی",
+          "football team ki pehli jeet kahani",
+          "the girl who learned to skate kids moral story",
+          "ثنا کے گلابی اسکیٹ کہانی",
+          "sana ke gulabi skate kahani",
+          "the chessboard mystery kids moral story",
+          "شطرنج کے بورڈ کا راز کہانی",
+          "shatranj ke board ka raaz kahani",
+          "the race where everyone was a winner kids moral story",
+          "وہ دوڑ جہاں سب جیت گئے کہانی",
+          "woh daud jahan sab jeet gaye kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-23",
+      "category_codes": [
+        "C-021"
+      ],
+      "story_codes": [
+        "CS-111",
+        "CS-112",
+        "CS-113",
+        "CS-114",
+        "CS-115"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the boy who was afraid of the dark story",
+          "بلال اور سایوں کا کھیل",
+          "the little worry monster story",
+          "حرا اور فکر کا شیشے والا ڈبہ",
+          "the day i learned to say no story",
+          "جس دن میں نے \"نہیں\" کہنا سیکھا",
+          "the girl who turned her mistakes into magic story",
+          "غلطیوں کو جادو میں بدلنے والی بچی",
+          "the boy who found his brave voice story",
+          "سمیع کی بہادر آواز"
+        ],
+        "long_tail_keywords": [
+          "the boy who was afraid of the dark kids moral story",
+          "بلال اور سایوں کا کھیل کہانی",
+          "bilal aur sayon ka khel kahani",
+          "the little worry monster kids moral story",
+          "حرا اور فکر کا شیشے والا ڈبہ کہانی",
+          "hira aur fikr ka sheeshe wala dabba kahani",
+          "the day i learned to say no kids moral story",
+          "جس دن میں نے \"نہیں\" کہنا سیکھا کہانی",
+          "jis din maine \"nahi\" kehna seekha kahani",
+          "the girl who turned her mistakes into magic kids moral story",
+          "غلطیوں کو جادو میں بدلنے والی بچی کہانی",
+          "ghaltiyon ko jadoo mein badalne wali bachi kahani",
+          "the boy who found his brave voice kids moral story",
+          "سمیع کی بہادر آواز کہانی",
+          "sami ki bahadur aawaz kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-24",
+      "category_codes": [
+        "C-022"
+      ],
+      "story_codes": [
+        "CS-116",
+        "CS-117",
+        "CS-118",
+        "CS-119",
+        "CS-120"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the eid moons little secret story",
+          "زویا کی چھت پر عید کا چاند",
+          "the lantern festival surprise story",
+          "روشنیوں کے تہوار کا سرپرائز",
+          "the snowmans warm heart story",
+          "برفی کا گرم لال مفلر",
+          "the spring flower festival story",
+          "بہار کے پھولوں کا تہوار",
+          "the diwali lights in the little village story",
+          "ننھے گاؤں کی دیوالی کی روشنیاں"
+        ],
+        "long_tail_keywords": [
+          "the eid moons little secret kids moral story",
+          "زویا کی چھت پر عید کا چاند کہانی",
+          "zoya ki chhat par eid ka chand kahani",
+          "the lantern festival surprise kids moral story",
+          "روشنیوں کے تہوار کا سرپرائز کہانی",
+          "roshniyon ke tehwar ka surprise kahani",
+          "the snowmans warm heart kids moral story",
+          "برفی کا گرم لال مفلر کہانی",
+          "barfi ka garam laal muffler kahani",
+          "the spring flower festival kids moral story",
+          "بہار کے پھولوں کا تہوار کہانی",
+          "bahar ke phoolon ka tehwar kahani",
+          "the diwali lights in the little village kids moral story",
+          "ننھے گاؤں کی دیوالی کی روشنیاں کہانی",
+          "nanhe gaon ki diwali ki roshniyan kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-25",
+      "category_codes": [
+        "C-023"
+      ],
+      "story_codes": [
+        "CS-121",
+        "CS-122",
+        "CS-123",
+        "CS-124",
+        "CS-125"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "stone soup story",
+          "زین کا پہاڑی پتھروں کا شوربہ",
+          "the three billy goats gruff story",
+          "تین ہوشیار بکرے بھائی",
+          "the elves and the shoemaker story",
+          "بونے اور جوتے بنانے والا",
+          "the empty pot story",
+          "آمنہ کا خالی گملا",
+          "the magic paintbrush story",
+          "ثنا کا جادوئی برش"
+        ],
+        "long_tail_keywords": [
+          "stone soup kids moral story",
+          "زین کا پہاڑی پتھروں کا شوربہ کہانی",
+          "zain ka pahadi patharon ka shorba kahani",
+          "the three billy goats gruff kids moral story",
+          "تین ہوشیار بکرے بھائی کہانی",
+          "teen hoshyar bakre bhai kahani",
+          "the elves and the shoemaker kids moral story",
+          "بونے اور جوتے بنانے والا کہانی",
+          "baune aur joote banane wala kahani",
+          "the empty pot kids moral story",
+          "آمنہ کا خالی گملا کہانی",
+          "amina ka khali gamla kahani",
+          "the magic paintbrush kids moral story",
+          "ثنا کا جادوئی برش کہانی",
+          "sana ka jadui brush kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-26",
+      "category_codes": [
+        "C-024"
+      ],
+      "story_codes": [
+        "CS-126",
+        "CS-127",
+        "CS-128",
+        "CS-129",
+        "CS-130"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little firefighter story",
+          "ننھا فائر فائٹر دانیال",
+          "the postman and the mystery parcel story",
+          "ڈاکیہ اور پراسرار پارسل",
+          "the young bakers first big order story",
+          "ننھی نانبائی کا پہلا بڑا آرڈر",
+          "the little doctors big promise story",
+          "ننھی ڈاکٹر حرا کا وعدہ",
+          "a day with an astronaut story",
+          "خلا باز کے ساتھ ایک دن"
+        ],
+        "long_tail_keywords": [
+          "the little firefighter kids moral story",
+          "ننھا فائر فائٹر دانیال کہانی",
+          "nanha firefighter daniyal kahani",
+          "the postman and the mystery parcel kids moral story",
+          "ڈاکیہ اور پراسرار پارسل کہانی",
+          "dakiya aur pur-asrar parcel kahani",
+          "the young bakers first big order kids moral story",
+          "ننھی نانبائی کا پہلا بڑا آرڈر کہانی",
+          "nanhi nanbai ka pehla bada order kahani",
+          "the little doctors big promise kids moral story",
+          "ننھی ڈاکٹر حرا کا وعدہ کہانی",
+          "nanhi doctor hira ka wada kahani",
+          "a day with an astronaut kids moral story",
+          "خلا باز کے ساتھ ایک دن کہانی",
+          "khala-baaz ke sath ek din kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-27",
+      "category_codes": [
+        "C-025"
+      ],
+      "story_codes": [
+        "CS-131",
+        "CS-132",
+        "CS-133",
+        "CS-134",
+        "CS-135"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the postcard that traveled the world story",
+          "دنیا گھومنے والا پوسٹ کارڈ",
+          "the little explorer in the snowy mountains story",
+          "برفیلے پہاڑوں میں ننھا مسافر",
+          "the passport full of stamps story",
+          "مہروں سے بھرا پاسپورٹ",
+          "the train across the desert story",
+          "صحرا سے گزرنے والی ریل گاڑی",
+          "the journey to the floating city story",
+          "ہوا میں تیرتے شہر کا سفر"
+        ],
+        "long_tail_keywords": [
+          "the postcard that traveled the world kids moral story",
+          "دنیا گھومنے والا پوسٹ کارڈ کہانی",
+          "duniya ghoomne wala postcard kahani",
+          "the little explorer in the snowy mountains kids moral story",
+          "برفیلے پہاڑوں میں ننھا مسافر کہانی",
+          "barfeele pahadon mein nanha musafir kahani",
+          "the passport full of stamps kids moral story",
+          "مہروں سے بھرا پاسپورٹ کہانی",
+          "mohron se bhara passport kahani",
+          "the train across the desert kids moral story",
+          "صحرا سے گزرنے والی ریل گاڑی کہانی",
+          "sehra se guzarne wali rail-gari kahani",
+          "the journey to the floating city kids moral story",
+          "ہوا میں تیرتے شہر کا سفر کہانی",
+          "hawa mein tairte shehar ka safar kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-28",
+      "category_codes": [
+        "C-026"
+      ],
+      "story_codes": [
+        "CS-136",
+        "CS-137",
+        "CS-138",
+        "CS-139",
+        "CS-140"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the boy with the power of light story",
+          "روشنی کی طاقت رکھنے والا بچہ",
+          "the girl who could talk to animals story",
+          "جانوروں سے بات کرنے والی بچی",
+          "captain courage and the city of fear story",
+          "کپتان ہمت اور خوف کا شہر",
+          "the invisible superhero story",
+          "غائب رہنے والا سپر ہیرو",
+          "the superhero who lost his powers story",
+          "اپنی طاقتیں کھونے والا سپر ہیرو"
+        ],
+        "long_tail_keywords": [
+          "the boy with the power of light kids moral story",
+          "روشنی کی طاقت رکھنے والا بچہ کہانی",
+          "roshni ki taqat rakhne wala bacha kahani",
+          "the girl who could talk to animals kids moral story",
+          "جانوروں سے بات کرنے والی بچی کہانی",
+          "janwaron se baat karne wali bachi kahani",
+          "captain courage and the city of fear kids moral story",
+          "کپتان ہمت اور خوف کا شہر کہانی",
+          "kaptan himmat aur khauf ka shehar kahani",
+          "the invisible superhero kids moral story",
+          "غائب رہنے والا سپر ہیرو کہانی",
+          "ghayab rehne wala superhero kahani",
+          "the superhero who lost his powers kids moral story",
+          "اپنی طاقتیں کھونے والا سپر ہیرو کہانی",
+          "apni taqatein khone wala superhero kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-29",
+      "category_codes": [
+        "C-026",
+        "C-027"
+      ],
+      "story_codes": [
+        "CS-141",
+        "CS-142",
+        "CS-143",
+        "CS-144",
+        "CS-145"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the little heroes of tomorrow story",
+          "مستقبل کے ننھے ہیروز",
+          "the secret identity of super sam story",
+          "سپر سیم کی اصلی پہچان",
+          "the school of hidden magic story",
+          "چھپا ہوا جادو کا اسکول",
+          "the first day of a young wizard story",
+          "ننھے جادوگر کا پہلا دن",
+          "the classroom that changed every day story",
+          "روز بدلنے والا کمرہ"
+        ],
+        "long_tail_keywords": [
+          "the little heroes of tomorrow kids moral story",
+          "مستقبل کے ننھے ہیروز کہانی",
+          "mustaqbil ke nanhe heroes kahani",
+          "the secret identity of super sam kids moral story",
+          "سپر سیم کی اصلی پہچان کہانی",
+          "super sam ki asal pehchan kahani",
+          "the school of hidden magic kids moral story",
+          "چھپا ہوا جادو کا اسکول کہانی",
+          "chhupa hua jadoo ka school kahani",
+          "the first day of a young wizard kids moral story",
+          "ننھے جادوگر کا پہلا دن کہانی",
+          "nanhe jadugar ka pehla din kahani",
+          "the classroom that changed every day kids moral story",
+          "روز بدلنے والا کمرہ کہانی",
+          "roz badalne wala kamra kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-30",
+      "category_codes": [
+        "C-027",
+        "C-028"
+      ],
+      "story_codes": [
+        "CS-146",
+        "CS-147",
+        "CS-148",
+        "CS-149",
+        "CS-150"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the magical homework book story",
+          "جادوئی ہوم ورک والی کاپی",
+          "the potion that went wrong story",
+          "غلط بن جانے والا جادوئی شربت",
+          "the secret room of spells story",
+          "جادو کے الفاظ کا خفیہ کمرہ",
+          "the little witchs big examination story",
+          "ننھی جادوگرنی کا بڑا امتحان",
+          "my best friend from planet zog story",
+          "سیارہ زوگ سے میرا بہترین دوست"
+        ],
+        "long_tail_keywords": [
+          "the magical homework book kids moral story",
+          "جادوئی ہوم ورک والی کاپی کہانی",
+          "jadui homework wali copy kahani",
+          "the potion that went wrong kids moral story",
+          "غلط بن جانے والا جادوئی شربت کہانی",
+          "ghalat ban jane wala jadui sharbat kahani",
+          "the secret room of spells kids moral story",
+          "جادو کے الفاظ کا خفیہ کمرہ کہانی",
+          "jadoo ke alfaaz ka khufiya kamra kahani",
+          "the little witchs big examination kids moral story",
+          "ننھی جادوگرنی کا بڑا امتحان کہانی",
+          "nanhi jadugarni ka bada imtihan kahani",
+          "my best friend from planet zog kids moral story",
+          "سیارہ زوگ سے میرا بہترین دوست کہانی",
+          "sayyara zog se mera behtareen dost kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-31",
+      "category_codes": [
+        "C-028"
+      ],
+      "story_codes": [
+        "CS-151",
+        "CS-152",
+        "CS-153",
+        "CS-154",
+        "CS-155"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the alien who loved earth food story",
+          "بلوپ اور دادی جان کا باورچی خانہ",
+          "the secret planet of rainbow stars story",
+          "رنگ برنگے ستاروں کا خفیہ سیارہ",
+          "the lost astronauts message story",
+          "گمشدہ خلا باز کا پیغام",
+          "the galaxy of talking planets story",
+          "باتیں کرنے والے سیاروں کی کہکشاں",
+          "the little aliens first day on earth story",
+          "ننھے ایلین کا زمین پر پہلا دن"
+        ],
+        "long_tail_keywords": [
+          "the alien who loved earth food kids moral story",
+          "بلوپ اور دادی جان کا باورچی خانہ کہانی",
+          "bloop aur dadi jaan ka bawarchi khana kahani",
+          "the secret planet of rainbow stars kids moral story",
+          "رنگ برنگے ستاروں کا خفیہ سیارہ کہانی",
+          "rang birange sitaron ka khufiya sayyara kahani",
+          "the lost astronauts message kids moral story",
+          "گمشدہ خلا باز کا پیغام کہانی",
+          "gumshuda khala-baaz ka paigham kahani",
+          "the galaxy of talking planets kids moral story",
+          "باتیں کرنے والے سیاروں کی کہکشاں کہانی",
+          "baatein karne wale sayyaron ki kehkashan kahani",
+          "the little aliens first day on earth kids moral story",
+          "ننھے ایلین کا زمین پر پہلا دن کہانی",
+          "nanhe alien ka zameen par pehla din kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-32",
+      "category_codes": [
+        "C-028",
+        "C-029"
+      ],
+      "story_codes": [
+        "CS-156",
+        "CS-157",
+        "CS-158",
+        "CS-159",
+        "CS-160"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the mystery of the missing moon story",
+          "گمشدہ چاند کا راز",
+          "the cat who became a detective story",
+          "جاسوس بننے والی بلی",
+          "the kitten and the magic bell story",
+          "بلی کا بچہ اور جادوئی گھنٹی",
+          "the puppy who wanted a birthday party story",
+          "موتی پلے کی سالگرہ والی دعوت",
+          "the parrots secret message story",
+          "طوطے کا خفیہ پیغام"
+        ],
+        "long_tail_keywords": [
+          "the mystery of the missing moon kids moral story",
+          "گمشدہ چاند کا راز کہانی",
+          "gumshuda chand ka raaz kahani",
+          "the cat who became a detective kids moral story",
+          "جاسوس بننے والی بلی کہانی",
+          "jasoos banne wali billi kahani",
+          "the kitten and the magic bell kids moral story",
+          "بلی کا بچہ اور جادوئی گھنٹی کہانی",
+          "billi ka bacha aur jadui ghanti kahani",
+          "the puppy who wanted a birthday party kids moral story",
+          "موتی پلے کی سالگرہ والی دعوت کہانی",
+          "moti pille ki saalgirah wali dawat kahani",
+          "the parrots secret message kids moral story",
+          "طوطے کا خفیہ پیغام کہانی",
+          "tote ka khufiya paigham kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-33",
+      "category_codes": [
+        "C-029",
+        "C-030"
+      ],
+      "story_codes": [
+        "CS-161",
+        "CS-162",
+        "CS-163",
+        "CS-164",
+        "CS-165"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the hamsters great escape story",
+          "بسکٹ کا بڑا فرار",
+          "the cat who hated rain story",
+          "بارش سے ڈرنے والی بلی",
+          "the pet parade surprise story",
+          "جانوروں کی پریڈ کا سرپرائز",
+          "the kingdom beneath the blue sea story",
+          "نیلے سمندر کے نیچے کی سلطنت",
+          "the princess of the coral palace story",
+          "مونگوں کے محل کی شہزادی"
+        ],
+        "long_tail_keywords": [
+          "the hamsters great escape kids moral story",
+          "بسکٹ کا بڑا فرار کہانی",
+          "biscuit ka bada faraar kahani",
+          "the cat who hated rain kids moral story",
+          "بارش سے ڈرنے والی بلی کہانی",
+          "barish se darne wali billi kahani",
+          "the pet parade surprise kids moral story",
+          "جانوروں کی پریڈ کا سرپرائز کہانی",
+          "janwaron ki parade ka surprise kahani",
+          "the kingdom beneath the blue sea kids moral story",
+          "نیلے سمندر کے نیچے کی سلطنت کہانی",
+          "neele samandar ke neeche ki saltanat kahani",
+          "the princess of the coral palace kids moral story",
+          "مونگوں کے محل کی شہزادی کہانی",
+          "moongon ke mahal ki shehzadi kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-34",
+      "category_codes": [
+        "C-030"
+      ],
+      "story_codes": [
+        "CS-166",
+        "CS-167",
+        "CS-168",
+        "CS-169",
+        "CS-170"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the secret door of the ocean story",
+          "سمندر کا خفیہ دروازہ",
+          "the mermaid and the crystal crown story",
+          "جل پری اور شیشے کا تاج",
+          "the underwater school of fish story",
+          "مچھلیوں کا سمندری اسکول",
+          "the battle of the bubble kingdom story",
+          "بلبلوں کی سلطنت کا مقابلہ",
+          "the golden city lost in the ocean story",
+          "سمندر میں گمشدہ سنہری شہر"
+        ],
+        "long_tail_keywords": [
+          "the secret door of the ocean kids moral story",
+          "سمندر کا خفیہ دروازہ کہانی",
+          "samandar ka khufiya darwaza kahani",
+          "the mermaid and the crystal crown kids moral story",
+          "جل پری اور شیشے کا تاج کہانی",
+          "jal pari aur sheeshe ka taaj kahani",
+          "the underwater school of fish kids moral story",
+          "مچھلیوں کا سمندری اسکول کہانی",
+          "machliyon ka samandari school kahani",
+          "the battle of the bubble kingdom kids moral story",
+          "بلبلوں کی سلطنت کا مقابلہ کہانی",
+          "bulbulon ki saltanat ka muqabla kahani",
+          "the golden city lost in the ocean kids moral story",
+          "سمندر میں گمشدہ سنہری شہر کہانی",
+          "samandar mein gumshuda sunehri shehar kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-35",
+      "category_codes": [
+        "C-031"
+      ],
+      "story_codes": [
+        "CS-171",
+        "CS-172",
+        "CS-173",
+        "CS-174",
+        "CS-175"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the king of the jungles missing crown story",
+          "جنگل کے بادشاہ کا گمشدہ تاج",
+          "the secret council of jungle animals story",
+          "جنگل کے جانوروں کی خفیہ مجلس",
+          "the jungle without trees story",
+          "درختوں کے بغیر جنگل",
+          "the little tiger who wanted to fly story",
+          "اڑنے کا خواب دیکھنے والا ننھا ٹائیگر",
+          "the mystery of the golden waterfall story",
+          "سنہرے آبشار کا راز"
+        ],
+        "long_tail_keywords": [
+          "the king of the jungles missing crown kids moral story",
+          "جنگل کے بادشاہ کا گمشدہ تاج کہانی",
+          "jungle ke badshah ka gumshuda taaj kahani",
+          "the secret council of jungle animals kids moral story",
+          "جنگل کے جانوروں کی خفیہ مجلس کہانی",
+          "jungle ke janwaron ki khufiya majlis kahani",
+          "the jungle without trees kids moral story",
+          "درختوں کے بغیر جنگل کہانی",
+          "darakhton ke baghair jungle kahani",
+          "the little tiger who wanted to fly kids moral story",
+          "اڑنے کا خواب دیکھنے والا ننھا ٹائیگر کہانی",
+          "udne ka khwab dekhne wala nanha tiger kahani",
+          "the mystery of the golden waterfall kids moral story",
+          "سنہرے آبشار کا راز کہانی",
+          "sunehre aabshaar ka raaz kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-36",
+      "category_codes": [
+        "C-031",
+        "C-032"
+      ],
+      "story_codes": [
+        "CS-176",
+        "CS-177",
+        "CS-178",
+        "CS-179",
+        "CS-180"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the jungle olympics story",
+          "جنگل کے اولمپکس",
+          "the day the animals changed their roles story",
+          "جس دن جانوروں نے اپنے کام بدلے",
+          "the magic clock that could stop time story",
+          "وقت روکنے والی جادوئی گھڑی",
+          "a journey to the age of dinosaurs story",
+          "ڈائنوسار کے زمانے کا سفر",
+          "the boy who visited ancient egypt story",
+          "قدیم مصر گھومنے والا بچہ"
+        ],
+        "long_tail_keywords": [
+          "the jungle olympics kids moral story",
+          "جنگل کے اولمپکس کہانی",
+          "jungle ke olympics kahani",
+          "the day the animals changed their roles kids moral story",
+          "جس دن جانوروں نے اپنے کام بدلے کہانی",
+          "jis din janwaron ne apne kaam badle kahani",
+          "the magic clock that could stop time kids moral story",
+          "وقت روکنے والی جادوئی گھڑی کہانی",
+          "waqt rokne wali jadui ghadi kahani",
+          "a journey to the age of dinosaurs kids moral story",
+          "ڈائنوسار کے زمانے کا سفر کہانی",
+          "dinosaur ke zamane ka safar kahani",
+          "the boy who visited ancient egypt kids moral story",
+          "قدیم مصر گھومنے والا بچہ کہانی",
+          "qadeem misr ghoomne wala bacha kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-37",
+      "category_codes": [
+        "C-032",
+        "C-033"
+      ],
+      "story_codes": [
+        "CS-181",
+        "CS-182",
+        "CS-183",
+        "CS-184",
+        "CS-185"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the time machine in grandpas garage story",
+          "دادا جان کے گیراج کی ٹائم مشین",
+          "the girl who met her future self story",
+          "اپنے مستقبل سے ملنے والی بچی",
+          "a day in the time of kings and queens story",
+          "بادشاہوں اور ملکاؤں کے زمانے میں ایک دن",
+          "the mysterious door to the future story",
+          "مستقبل کا پراسرار دروازہ",
+          "the machine that could read minds story",
+          "دماغ پڑھنے والی مشین"
+        ],
+        "long_tail_keywords": [
+          "the time machine in grandpas garage kids moral story",
+          "دادا جان کے گیراج کی ٹائم مشین کہانی",
+          "dada jaan ke garage ki time machine kahani",
+          "the girl who met her future self kids moral story",
+          "اپنے مستقبل سے ملنے والی بچی کہانی",
+          "apne mustaqbil se milne wali bachi kahani",
+          "a day in the time of kings and queens kids moral story",
+          "بادشاہوں اور ملکاؤں کے زمانے میں ایک دن کہانی",
+          "badshahon aur malikaon ke zamane mein ek din kahani",
+          "the mysterious door to the future kids moral story",
+          "مستقبل کا پراسرار دروازہ کہانی",
+          "mustaqbil ka pur-asrar darwaza kahani",
+          "the machine that could read minds kids moral story",
+          "دماغ پڑھنے والی مشین کہانی",
+          "dimagh parhne wali machine kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-38",
+      "category_codes": [
+        "C-033"
+      ],
+      "story_codes": [
+        "CS-186",
+        "CS-187",
+        "CS-188",
+        "CS-189",
+        "CS-190"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the 3d printer of amazing things story",
+          "حیرت انگیز چیزیں بنانے والا تھری ڈی پرنٹر",
+          "the city run by robots story",
+          "روبوٹس کے ذریعے چلنے والا شہر",
+          "the garbage-eating machine story",
+          "کچرا کھانے والی مشین",
+          "the house that could think story",
+          "سوچنے سمجھنے والا گھر",
+          "the flying school bus of 2050 story",
+          "۲۰۵۰ کی اڑتی ہوئی اسکول بس"
+        ],
+        "long_tail_keywords": [
+          "the 3d printer of amazing things kids moral story",
+          "حیرت انگیز چیزیں بنانے والا تھری ڈی پرنٹر کہانی",
+          "hairat-angez cheezein banane wala 3d printer kahani",
+          "the city run by robots kids moral story",
+          "روبوٹس کے ذریعے چلنے والا شہر کہانی",
+          "robots ke zariye chalne wala shehar kahani",
+          "the garbage-eating machine kids moral story",
+          "کچرا کھانے والی مشین کہانی",
+          "kachra khane wali machine kahani",
+          "the house that could think kids moral story",
+          "سوچنے سمجھنے والا گھر کہانی",
+          "sochne samajhne wala ghar kahani",
+          "the flying school bus of 2050 kids moral story",
+          "۲۰۵۰ کی اڑتی ہوئی اسکول بس کہانی",
+          "2050 ki udti hui school bus kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-39",
+      "category_codes": [
+        "C-033"
+      ],
+      "story_codes": [
+        "CS-191"
+      ],
+      "story_count": 1,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the inventors secret laboratory story",
+          "ایجاد کرنے والے کی خفیہ تجربہ گاہ"
+        ],
+        "long_tail_keywords": [
+          "the inventors secret laboratory kids moral story",
+          "ایجاد کرنے والے کی خفیہ تجربہ گاہ کہانی",
+          "ijad karne wale ki khufiya laboratory kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-40",
+      "category_codes": [
+        "C-034"
+      ],
+      "story_codes": [
+        "CS-192",
+        "CS-193",
+        "CS-194",
+        "CS-195",
+        "CS-196"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the three clay jars save spend share story",
+          "تین مٹی کے مرتبان: بچت، خرچ اور مدد",
+          "wants vs needs at the village fair story",
+          "گاؤں کے میلے میں ضرورت اور شوق کا فرق",
+          "the mango lemonade stall plan story",
+          "آم اور لیموں کے شربت کا اسٹال",
+          "the patience money box story",
+          "صبر کا پیارا بچت والا ڈبہ",
+          "the saved coin that helped a friend story",
+          "دوست کے کام آنے والا بچت کا سکہ"
+        ],
+        "long_tail_keywords": [
+          "the three clay jars save spend share kids moral story",
+          "تین مٹی کے مرتبان: بچت، خرچ اور مدد کہانی",
+          "mitti ke teen martaban: bachat, kharch aur madad kahani",
+          "wants vs needs at the village fair kids moral story",
+          "گاؤں کے میلے میں ضرورت اور شوق کا فرق کہانی",
+          "gaon ke mele mein zaroorat aur shauq ka farq kahani",
+          "the mango lemonade stall plan kids moral story",
+          "آم اور لیموں کے شربت کا اسٹال کہانی",
+          "aam aur leemu ke sharbat ka stall kahani",
+          "the patience money box kids moral story",
+          "صبر کا پیارا بچت والا ڈبہ کہانی",
+          "sabar ka pyara bachat wala dabba kahani",
+          "the saved coin that helped a friend kids moral story",
+          "دوست کے کام آنے والا بچت کا سکہ کہانی",
+          "dost ke kaam aane wala bachat ka sikka kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-41",
+      "category_codes": [
+        "C-034",
+        "C-035"
+      ],
+      "story_codes": [
+        "CS-197",
+        "CS-198",
+        "CS-199",
+        "CS-200",
+        "CS-201"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "earning pocket money through small chores story",
+          "فرحان کا ہفتہ وار کام کا چارٹ",
+          "the boy who forgot to look up story",
+          "اوپر دیکھنا بھول جانے والا بچہ",
+          "the secret password treasure lock story",
+          "خفیہ پاس ورڈ والا محفوظ تالا",
+          "think before you tap the link story",
+          "لنک دبانے سے پہلے سوچو",
+          "kind words behind the screen story",
+          "اسکرین کے پیچھے پیارے الفاظ"
+        ],
+        "long_tail_keywords": [
+          "earning pocket money through small chores kids moral story",
+          "فرحان کا ہفتہ وار کام کا چارٹ کہانی",
+          "farhan ka haftawar kaam ka chart kahani",
+          "the boy who forgot to look up kids moral story",
+          "اوپر دیکھنا بھول جانے والا بچہ کہانی",
+          "upar dekhna bhool jaane wala bacha kahani",
+          "the secret password treasure lock kids moral story",
+          "خفیہ پاس ورڈ والا محفوظ تالا کہانی",
+          "khufiya password wala mehfooz taala kahani",
+          "think before you tap the link kids moral story",
+          "لنک دبانے سے پہلے سوچو کہانی",
+          "link dabane se pehle socho kahani",
+          "kind words behind the screen kids moral story",
+          "اسکرین کے پیچھے پیارے الفاظ کہانی",
+          "screen ke peeche pyare alfaaz kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-42",
+      "category_codes": [
+        "C-035",
+        "C-036"
+      ],
+      "story_codes": [
+        "CS-202",
+        "CS-203",
+        "CS-204",
+        "CS-205",
+        "CS-206"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the offline backyard adventure day story",
+          "انٹرنیٹ کے بغیر باغ کی مہم",
+          "checking truth before sharing news story",
+          "خبر بھیجنے سے پہلے سچائی کی جانچ",
+          "the plastic bottle greenhouse story",
+          "پلاسٹک کی بوتلوں والا سبز پودا گھر",
+          "the dripping tap squad story",
+          "ٹپکتے نل بچانے والی ٹولی",
+          "the zero-waste school picnic story",
+          "بغیر کچرے والی اسکول پکنک"
+        ],
+        "long_tail_keywords": [
+          "the offline backyard adventure day kids moral story",
+          "انٹرنیٹ کے بغیر باغ کی مہم کہانی",
+          "internet ke baghair bagh ki muhim kahani",
+          "checking truth before sharing news kids moral story",
+          "خبر بھیجنے سے پہلے سچائی کی جانچ کہانی",
+          "khabar bhejne se pehle sachai ki jaanch kahani",
+          "the plastic bottle greenhouse kids moral story",
+          "پلاسٹک کی بوتلوں والا سبز پودا گھر کہانی",
+          "plastic ki botlon wala sabz pauda ghar kahani",
+          "the dripping tap squad kids moral story",
+          "ٹپکتے نل بچانے والی ٹولی کہانی",
+          "tapakte nal bachane wali toli kahani",
+          "the zero-waste school picnic kids moral story",
+          "بغیر کچرے والی اسکول پکنک کہانی",
+          "baghair kachre wali school picnic kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-43",
+      "category_codes": [
+        "C-036",
+        "C-037"
+      ],
+      "story_codes": [
+        "CS-207",
+        "CS-208",
+        "CS-209",
+        "CS-210",
+        "CS-211"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "saving the riverbank turtles story",
+          "دریا کنارے کچھوؤں کو بچانا",
+          "the old toy repair workshop story",
+          "پرانے کھلونوں کی مرمت والی دکان",
+          "turning kitchen peels into garden soil story",
+          "باورچی خانے کے چھلکوں سے باغ کی مٹی بنانا",
+          "ibn al-haytham and the dark camera room story",
+          "ابن الہیثم اور اندھیرے کیمرہ کمرے کی ایجاد",
+          "fatima al-fihris dream library story",
+          "فاطمہ الفہری کا خوابوں والا کتب خانہ"
+        ],
+        "long_tail_keywords": [
+          "saving the riverbank turtles kids moral story",
+          "دریا کنارے کچھوؤں کو بچانا کہانی",
+          "darya kinare kachhuon ko bachana kahani",
+          "the old toy repair workshop kids moral story",
+          "پرانے کھلونوں کی مرمت والی دکان کہانی",
+          "purane khilonon ki marammat wali dukaan kahani",
+          "turning kitchen peels into garden soil kids moral story",
+          "باورچی خانے کے چھلکوں سے باغ کی مٹی بنانا کہانی",
+          "bawarchi khane ke chhilkon se bagh ki mitti banana kahani",
+          "ibn al-haytham and the dark camera room kids moral story",
+          "ابن الہیثم اور اندھیرے کیمرہ کمرے کی ایجاد کہانی",
+          "ibn al-haytham aur andhere camera kamre ki ijad kahani",
+          "fatima al-fihris dream library kids moral story",
+          "فاطمہ الفہری کا خوابوں والا کتب خانہ کہانی",
+          "fatima al-fihri ka khwabon wala kutub-khana kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-44",
+      "category_codes": [
+        "C-037"
+      ],
+      "story_codes": [
+        "CS-212",
+        "CS-213",
+        "CS-214",
+        "CS-215",
+        "CS-216"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "al-jazaris clever water clock story",
+          "الجزری کی ہوشیار پانی والی گھڑی",
+          "mariam and the star-finding wheel story",
+          "مریم اور ستارے تلاش کرنے والا پہیہ",
+          "al-biruni measures a tall mountain story",
+          "البیرونی نے اونچا پہاڑ ناپا",
+          "abbas ibn firnas and the glider wings story",
+          "عباس ابن فرناس اور اڑنے والے پر",
+          "jabirs clean science notebook story",
+          "جابر کی صاف ستھری سائنس کاپی"
+        ],
+        "long_tail_keywords": [
+          "al-jazaris clever water clock kids moral story",
+          "الجزری کی ہوشیار پانی والی گھڑی کہانی",
+          "al-jazari ki hoshyar paani wali ghadi kahani",
+          "mariam and the star-finding wheel kids moral story",
+          "مریم اور ستارے تلاش کرنے والا پہیہ کہانی",
+          "mariam aur sitare talash karne wala pahiya kahani",
+          "al-biruni measures a tall mountain kids moral story",
+          "البیرونی نے اونچا پہاڑ ناپا کہانی",
+          "al-biruni ne ooncha pahaar naapa kahani",
+          "abbas ibn firnas and the glider wings kids moral story",
+          "عباس ابن فرناس اور اڑنے والے پر کہانی",
+          "abbas ibn firnas aur udne wale par kahani",
+          "jabirs clean science notebook kids moral story",
+          "جابر کی صاف ستھری سائنس کاپی کہانی",
+          "jabir ki saaf suthri science copy kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-45",
+      "category_codes": [
+        "C-038"
+      ],
+      "story_codes": [
+        "CS-217",
+        "CS-218",
+        "CS-219",
+        "CS-220",
+        "CS-221"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "giving up the fair ticket for a friend story",
+          "دوست کے لیے میلے کا ٹکٹ قربان کرنا",
+          "standing together in tough times story",
+          "مشکل وقت میں ساتھ کھڑا سچا دوست",
+          "best friends beyond fancy things story",
+          "امیری اور غریبی سے بالاتر دوستی",
+          "the quiet gift without showing off story",
+          "خودداری کا خیال اور خاموش ہمدردی",
+          "victory of forgiveness over pride story",
+          "انا پر معافی اور دوستی کی جیت"
+        ],
+        "long_tail_keywords": [
+          "giving up the fair ticket for a friend kids moral story",
+          "دوست کے لیے میلے کا ٹکٹ قربان کرنا کہانی",
+          "dost ke liye mele ka ticket qurban karna kahani",
+          "standing together in tough times kids moral story",
+          "مشکل وقت میں ساتھ کھڑا سچا دوست کہانی",
+          "mushkil waqt mein sath khada sacha dost kahani",
+          "best friends beyond fancy things kids moral story",
+          "امیری اور غریبی سے بالاتر دوستی کہانی",
+          "ameeri aur ghareebi se balatar dosti kahani",
+          "the quiet gift without showing off kids moral story",
+          "خودداری کا خیال اور خاموش ہمدردی کہانی",
+          "khuddari ka khayal aur khamosh hamdardi kahani",
+          "victory of forgiveness over pride kids moral story",
+          "انا پر معافی اور دوستی کی جیت کہانی",
+          "ana par maafi aur dosti ki jeet kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-46",
+      "category_codes": [
+        "C-038"
+      ],
+      "story_codes": [
+        "CS-222",
+        "CS-223",
+        "CS-224",
+        "CS-225",
+        "CS-226"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "notes and warm soup for a sick friend story",
+          "بیمار دوست کے لیے نوٹس اور گرم سوپ",
+          "listening to a worried classmate story",
+          "پریشان ہم جماعت کی بات سننا",
+          "being a pillar of strength for tariq story",
+          "معذور دوست طارق کا مضبوط سہارا",
+          "real helpful actions vs show-off words story",
+          "دکھاوے کی باتوں بمقابلہ سچی مدد",
+          "helping the lost newcomer next door story",
+          "نئے اجنبی پڑوسی کی مدد اور دوستی"
+        ],
+        "long_tail_keywords": [
+          "notes and warm soup for a sick friend kids moral story",
+          "بیمار دوست کے لیے نوٹس اور گرم سوپ کہانی",
+          "bimaar dost ke liye notes aur garam soup kahani",
+          "listening to a worried classmate kids moral story",
+          "پریشان ہم جماعت کی بات سننا کہانی",
+          "pareshan hum-jamaat ki baat sunna kahani",
+          "being a pillar of strength for tariq kids moral story",
+          "معذور دوست طارق کا مضبوط سہارا کہانی",
+          "mazoor dost tariq ka mazboot sahara kahani",
+          "real helpful actions vs show-off words kids moral story",
+          "دکھاوے کی باتوں بمقابلہ سچی مدد کہانی",
+          "dikhawe ki baton bamukabla sachi madad kahani",
+          "helping the lost newcomer next door kids moral story",
+          "نئے اجنبی پڑوسی کی مدد اور دوستی کہانی",
+          "naye ajnabi padosi ki madad aur dosti kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-47",
+      "category_codes": [
+        "C-038",
+        "C-039"
+      ],
+      "story_codes": [
+        "CS-227",
+        "CS-228",
+        "CS-229",
+        "CS-230",
+        "CS-231"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the empty seat at the lunch table story",
+          "کھانے کی میز پر خالی جگہ",
+          "why teasing never feels funny story",
+          "چھیڑ چھاڑ کبھی مزے کی نہیں ہوتی",
+          "the case of the vanished mangoes story",
+          "غائب ہونے والے آموں کا معمہ",
+          "the dry mittens in the snow clue story",
+          "برف میں خشک دستانوں کا سراغ",
+          "the green paint on the sneakers story",
+          "جوتوں پر ہرے رنگ کا نشان"
+        ],
+        "long_tail_keywords": [
+          "the empty seat at the lunch table kids moral story",
+          "کھانے کی میز پر خالی جگہ کہانی",
+          "khane ki mez par khali jagah kahani",
+          "why teasing never feels funny kids moral story",
+          "چھیڑ چھاڑ کبھی مزے کی نہیں ہوتی کہانی",
+          "chhed chhad kabhi maze ki nahi hoti kahani",
+          "the case of the vanished mangoes kids moral story",
+          "غائب ہونے والے آموں کا معمہ کہانی",
+          "ghayab hone wale aamon ka muamma kahani",
+          "the dry mittens in the snow clue kids moral story",
+          "برف میں خشک دستانوں کا سراغ کہانی",
+          "baraf mein khushk dastanon ka suraagh kahani",
+          "the green paint on the sneakers kids moral story",
+          "جوتوں پر ہرے رنگ کا نشان کہانی",
+          "jooton par hare rang ka nishan kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-48",
+      "category_codes": [
+        "C-039",
+        "C-040"
+      ],
+      "story_codes": [
+        "CS-232",
+        "CS-233",
+        "CS-234",
+        "CS-235",
+        "CS-236"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the secret code on the chalkboard story",
+          "بلیک بورڈ پر لکھا خفیہ کوڈ",
+          "the missing school trophy key story",
+          "اسکول کی ٹرافی والی گمشدہ چابی",
+          "the setting sun direction clue story",
+          "ڈوبتے سورج سے سمت کا سراغ",
+          "the great biryani spice mix-up story",
+          "بریانی کے مصالحے والی گڑبڑ",
+          "grandmas secret mango jam recipe story",
+          "دادی جان کے آم کے جام کی خاص ترکیب"
+        ],
+        "long_tail_keywords": [
+          "the secret code on the chalkboard kids moral story",
+          "بلیک بورڈ پر لکھا خفیہ کوڈ کہانی",
+          "blackboard par likha khufiya code kahani",
+          "the missing school trophy key kids moral story",
+          "اسکول کی ٹرافی والی گمشدہ چابی کہانی",
+          "school ki trophy wali gumshuda chabi kahani",
+          "the setting sun direction clue kids moral story",
+          "ڈوبتے سورج سے سمت کا سراغ کہانی",
+          "doobte sooraj se simt ka suraagh kahani",
+          "the great biryani spice mix-up kids moral story",
+          "بریانی کے مصالحے والی گڑبڑ کہانی",
+          "biryani ke masale wali gadbad kahani",
+          "grandmas secret mango jam recipe kids moral story",
+          "دادی جان کے آم کے جام کی خاص ترکیب کہانی",
+          "dadi jaan ke aam ke jam ki khaas tarkeeb kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-49",
+      "category_codes": [
+        "C-040",
+        "C-041"
+      ],
+      "story_codes": [
+        "CS-237",
+        "CS-238",
+        "CS-239",
+        "CS-240",
+        "CS-241"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "baking bread without measuring cups story",
+          "ناپنے والے کپ کے بغیر روٹی پکانا",
+          "the rainbow fruit chaat contest story",
+          "رنگین فروٹ چاٹ کا مقابلہ",
+          "the burnt paratha rescue plan story",
+          "جلے ہوئے پراٹھے بچانے کا منصوبہ",
+          "the vegetables kitchen teamwork story",
+          "سبزیوں کی پیاری دوستی اور ٹیم ورک",
+          "the golden cracks on the clay vase story",
+          "مٹی کے گلدان پر سنہری دراڑیں"
+        ],
+        "long_tail_keywords": [
+          "baking bread without measuring cups kids moral story",
+          "ناپنے والے کپ کے بغیر روٹی پکانا کہانی",
+          "naapne wale cup ke baghair roti pakana kahani",
+          "the rainbow fruit chaat contest kids moral story",
+          "رنگین فروٹ چاٹ کا مقابلہ کہانی",
+          "rangeen fruit chaat ka muqabla kahani",
+          "the burnt paratha rescue plan kids moral story",
+          "جلے ہوئے پراٹھے بچانے کا منصوبہ کہانی",
+          "jale hue parathe bachane ka mansooba kahani",
+          "the vegetables kitchen teamwork kids moral story",
+          "سبزیوں کی پیاری دوستی اور ٹیم ورک کہانی",
+          "sabziyon ki pyari dosti aur teamwork kahani",
+          "the golden cracks on the clay vase kids moral story",
+          "مٹی کے گلدان پر سنہری دراڑیں کہانی",
+          "mitti ke guldan par sunehri dararein kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-50",
+      "category_codes": [
+        "C-041"
+      ],
+      "story_codes": [
+        "CS-242",
+        "CS-243",
+        "CS-244",
+        "CS-245",
+        "CS-246"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the girl who painted with leaves and mud story",
+          "پتوں اور مٹی سے تصویر بنانے والی لڑکی",
+          "the shy flute players first tune story",
+          "شرمیلے بانسری نواز کی پہلی دھن",
+          "the neighborhood wall mural project story",
+          "محلے کی دیوار پر مشترکہ رنگین تصویر",
+          "turning kitchen pots into happy beats story",
+          "باورچی خانے کے برتنوں سے خوشگوار دھنیں",
+          "the paper origami garden story",
+          "کاغذ کو تہہ کر کے بنایا گیا باغ"
+        ],
+        "long_tail_keywords": [
+          "the girl who painted with leaves and mud kids moral story",
+          "پتوں اور مٹی سے تصویر بنانے والی لڑکی کہانی",
+          "patton aur mitti se tasweer banane wali larki kahani",
+          "the shy flute players first tune kids moral story",
+          "شرمیلے بانسری نواز کی پہلی دھن کہانی",
+          "sharmeele bansuri nawaz ki pehli dhun kahani",
+          "the neighborhood wall mural project kids moral story",
+          "محلے کی دیوار پر مشترکہ رنگین تصویر کہانی",
+          "mohalle ki deewar par mushtarka rangeen tasweer kahani",
+          "turning kitchen pots into happy beats kids moral story",
+          "باورچی خانے کے برتنوں سے خوشگوار دھنیں کہانی",
+          "bawarchi khane ke bartanon se khushgawar dhunein kahani",
+          "the paper origami garden kids moral story",
+          "کاغذ کو تہہ کر کے بنایا گیا باغ کہانی",
+          "kaghaz ko teh kar ke banaya gaya bagh kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-51",
+      "category_codes": [
+        "C-041",
+        "C-042"
+      ],
+      "story_codes": [
+        "CS-247",
+        "CS-248",
+        "CS-249",
+        "CS-250",
+        "CS-251"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "learning neat calligraphy with grandma story",
+          "دادی جان کے ساتھ خوشخطی سیکھنا",
+          "the cardboard puppet theater story",
+          "گتے کا پیارا کٹھ پتلی تھیٹر",
+          "the sandwich step-by-step bug story",
+          "سینڈوچ بنانے والی مرحلہ وار غلطی",
+          "debugging the garden sprinkler story",
+          "باغ کے فوارے کی خرابی ڈھونڈنا",
+          "the secret bracelet of binary beads story",
+          "بائنری موتیوں والا خفیہ کڑا"
+        ],
+        "long_tail_keywords": [
+          "learning neat calligraphy with grandma kids moral story",
+          "دادی جان کے ساتھ خوشخطی سیکھنا کہانی",
+          "dadi jaan ke sath khush-khati seekhna kahani",
+          "the cardboard puppet theater kids moral story",
+          "گتے کا پیارا کٹھ پتلی تھیٹر کہانی",
+          "gatte ka pyara kath-putli theater kahani",
+          "the sandwich step-by-step bug kids moral story",
+          "سینڈوچ بنانے والی مرحلہ وار غلطی کہانی",
+          "sandwich banane wali marhalawar ghalti kahani",
+          "debugging the garden sprinkler kids moral story",
+          "باغ کے فوارے کی خرابی ڈھونڈنا کہانی",
+          "bagh ke faware ki kharabi dhoondna kahani",
+          "the secret bracelet of binary beads kids moral story",
+          "بائنری موتیوں والا خفیہ کڑا کہانی",
+          "binary motiyon wala khufiya kada kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-52",
+      "category_codes": [
+        "C-042"
+      ],
+      "story_codes": [
+        "CS-252",
+        "CS-253",
+        "CS-254",
+        "CS-255",
+        "CS-256"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "teaching the classroom helper program story",
+          "کلاس روم کے مددگار پروگرام کو سکھانا",
+          "the pattern puzzle relay race story",
+          "ترتیب والی پہیلیوں کی ریلے دوڑ",
+          "quick thinking during the power outage story",
+          "بجلی جانے پر حاضر دماغی",
+          "the clever answer that saved the picnic story",
+          "وہ ہوشیار جواب جس نے پکنک بچا لی",
+          "opening the locked gate in three tries story",
+          "تین کوششوں میں بند دروازہ کھولنا"
+        ],
+        "long_tail_keywords": [
+          "teaching the classroom helper program kids moral story",
+          "کلاس روم کے مددگار پروگرام کو سکھانا کہانی",
+          "classroom ke madadgar program ko sikhana kahani",
+          "the pattern puzzle relay race kids moral story",
+          "ترتیب والی پہیلیوں کی ریلے دوڑ کہانی",
+          "tarteeb wali paheliyon ki relay daud kahani",
+          "quick thinking during the power outage kids moral story",
+          "بجلی جانے پر حاضر دماغی کہانی",
+          "bijli jaane par hazir dimaghi kahani",
+          "the clever answer that saved the picnic kids moral story",
+          "وہ ہوشیار جواب جس نے پکنک بچا لی کہانی",
+          "woh hoshyar jawab jis ne picnic bacha li kahani",
+          "opening the locked gate in three tries kids moral story",
+          "تین کوششوں میں بند دروازہ کھولنا کہانی",
+          "teen koshishon mein band darwaza kholna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-53",
+      "category_codes": [
+        "C-043"
+      ],
+      "story_codes": [
+        "CS-257",
+        "CS-258",
+        "CS-259",
+        "CS-260",
+        "CS-261"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the first night under a canvas tent story",
+          "خیمے میں پہلی رات",
+          "harvesting honey on uncles farm story",
+          "چچا کے فارم پر شہد اتارنا",
+          "the lost rooster of green barn farm story",
+          "گرین بارن فارم کا کھویا ہوا مرغا",
+          "compass and trail markers in the hills story",
+          "پہاڑوں میں قطب نما اور راستے کے نشان",
+          "planting corn rows with grandpa story",
+          "دادا جان کے ساتھ مکئی کی قطاریں لگانا"
+        ],
+        "long_tail_keywords": [
+          "the first night under a canvas tent kids moral story",
+          "خیمے میں پہلی رات کہانی",
+          "khaime mein pehli raat kahani",
+          "harvesting honey on uncles farm kids moral story",
+          "چچا کے فارم پر شہد اتارنا کہانی",
+          "chacha ke farm par shehad utarna kahani",
+          "the lost rooster of green barn farm kids moral story",
+          "گرین بارن فارم کا کھویا ہوا مرغا کہانی",
+          "green barn farm ka khoya hua murgha kahani",
+          "compass and trail markers in the hills kids moral story",
+          "پہاڑوں میں قطب نما اور راستے کے نشان کہانی",
+          "pahadon mein qutub numa aur raste ke nishan kahani",
+          "planting corn rows with grandpa kids moral story",
+          "دادا جان کے ساتھ مکئی کی قطاریں لگانا کہانی",
+          "dada jaan ke sath makai ki qatarein lagana kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-54",
+      "category_codes": [
+        "C-043",
+        "C-044"
+      ],
+      "story_codes": [
+        "CS-262",
+        "CS-263",
+        "CS-264",
+        "CS-265",
+        "CS-266"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "morning breeze by the tube-well story",
+          "ٹیوب ویل کے پاس صبح کی ٹھنڈی ہوا",
+          "the chalk line down the bedroom story",
+          "کمرے کے بیچ چاک کی لکیر",
+          "big sisters rainy day rescue story",
+          "بارش والے دن بڑی بہن کی مدد",
+          "the day the twins switched notebooks story",
+          "جس دن جڑواں بھائیوں کی کاپیاں بدل گئیں",
+          "my little brothers brilliant idea story",
+          "چھوٹے بھائی کا شاندار خیال"
+        ],
+        "long_tail_keywords": [
+          "morning breeze by the tube-well kids moral story",
+          "ٹیوب ویل کے پاس صبح کی ٹھنڈی ہوا کہانی",
+          "tube-well ke paas subah ki thandi hawa kahani",
+          "the chalk line down the bedroom kids moral story",
+          "کمرے کے بیچ چاک کی لکیر کہانی",
+          "kamre ke beech chalk ki lakeer kahani",
+          "big sisters rainy day rescue kids moral story",
+          "بارش والے دن بڑی بہن کی مدد کہانی",
+          "barish wale din badi behan ki madad kahani",
+          "the day the twins switched notebooks kids moral story",
+          "جس دن جڑواں بھائیوں کی کاپیاں بدل گئیں کہانی",
+          "jis din judwan bhaiyon ki copiyan badal gayin kahani",
+          "my little brothers brilliant idea kids moral story",
+          "چھوٹے بھائی کا شاندار خیال کہانی",
+          "chote bhai ka shandar khayal kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-55",
+      "category_codes": [
+        "C-044",
+        "C-045"
+      ],
+      "story_codes": [
+        "CS-267",
+        "CS-268",
+        "CS-269",
+        "CS-270",
+        "CS-271"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the shared red bicycle promise story",
+          "مشترکہ لال سائیکل کا وعدہ",
+          "welcoming baby sister home story",
+          "ننھی بہن کا گھر میں خوشگوار استقبال",
+          "teamwork to fix moms broken teacup story",
+          "امی کا ٹوٹا ہوا چائے کا کپ جوڑنا",
+          "secret midnight torch reading together story",
+          "لحاف میں خفیہ ٹارچ کے ساتھ پڑھنا",
+          "the honeybee who lost her scent trail story",
+          "خوشبو کا راستہ بھول جانے والی شہد کی مکھی"
+        ],
+        "long_tail_keywords": [
+          "the shared red bicycle promise kids moral story",
+          "مشترکہ لال سائیکل کا وعدہ کہانی",
+          "mushtarka laal cycle ka wada kahani",
+          "welcoming baby sister home kids moral story",
+          "ننھی بہن کا گھر میں خوشگوار استقبال کہانی",
+          "nanhi behan ka ghar mein khushgawar istaqbal kahani",
+          "teamwork to fix moms broken teacup kids moral story",
+          "امی کا ٹوٹا ہوا چائے کا کپ جوڑنا کہانی",
+          "ammi ka toota hua chai ka cup jodna kahani",
+          "secret midnight torch reading together kids moral story",
+          "لحاف میں خفیہ ٹارچ کے ساتھ پڑھنا کہانی",
+          "lihaaf mein khufiya torch ke sath parhna kahani",
+          "the honeybee who lost her scent trail kids moral story",
+          "خوشبو کا راستہ بھول جانے والی شہد کی مکھی کہانی",
+          "khushbu ka rasta bhool jaane wali shehad ki makhi kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-56",
+      "category_codes": [
+        "C-045"
+      ],
+      "story_codes": [
+        "CS-272",
+        "CS-273",
+        "CS-274",
+        "CS-275",
+        "CS-276"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "the spiders rainproof silver web story",
+          "مکڑی کا بارش سے محفوظ چاندی جیسا جالا",
+          "the migrating storks long journey story",
+          "سفید بگلے کا لمبا فضائی سفر",
+          "the firefly who lit the garden path story",
+          "باغ کا راستہ روشن کرنے والا جگنو",
+          "the ladybugs polka-dot teamwork story",
+          "نقطوں والی بھونریوں کا ٹیم ورک",
+          "the caterpillars patient cocoon story",
+          "ننھی سنڈی کا صبر بھرا خول"
+        ],
+        "long_tail_keywords": [
+          "the spiders rainproof silver web kids moral story",
+          "مکڑی کا بارش سے محفوظ چاندی جیسا جالا کہانی",
+          "makdi ka barish se mehfooz chandi jaisa jaala kahani",
+          "the migrating storks long journey kids moral story",
+          "سفید بگلے کا لمبا فضائی سفر کہانی",
+          "safed bagle ka lamba fazai safar kahani",
+          "the firefly who lit the garden path kids moral story",
+          "باغ کا راستہ روشن کرنے والا جگنو کہانی",
+          "bagh ka rasta roshan karne wala jugnu kahani",
+          "the ladybugs polka-dot teamwork kids moral story",
+          "نقطوں والی بھونریوں کا ٹیم ورک کہانی",
+          "nuqton wali bhonriyon ka teamwork kahani",
+          "the caterpillars patient cocoon kids moral story",
+          "ننھی سنڈی کا صبر بھرا خول کہانی",
+          "nanhi sundi ka sabar bhara khol kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-57",
+      "category_codes": [
+        "C-045",
+        "C-046"
+      ],
+      "story_codes": [
+        "CS-277",
+        "CS-278",
+        "CS-279",
+        "CS-280",
+        "CS-281"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "building a cozy birdhouse on the neem tree story",
+          "نیم کے درخت پر پرندوں کا آرام دہ گھر",
+          "how ants build underground cities story",
+          "چیونٹیاں زیرِ زمین شہر کیسے بناتی ہیں",
+          "the invisible soap germ shield story",
+          "صابن کا نادیدہ جراثیم سے بچانے والا غلاف",
+          "why the brain loves eight hours of sleep story",
+          "دماغ آٹھ گھنٹے کی نیند کو کیوں پسند کرتا ہے",
+          "the thirsty runners water break story",
+          "پیاسے دوڑنے والے کا پانی کا وقفہ"
+        ],
+        "long_tail_keywords": [
+          "building a cozy birdhouse on the neem tree kids moral story",
+          "نیم کے درخت پر پرندوں کا آرام دہ گھر کہانی",
+          "neem ke darakht par parindon ka aaram-deh ghar kahani",
+          "how ants build underground cities kids moral story",
+          "چیونٹیاں زیرِ زمین شہر کیسے بناتی ہیں کہانی",
+          "chiyuntiyan zer-e-zameen shehar kaise banati hain kahani",
+          "the invisible soap germ shield kids moral story",
+          "صابن کا نادیدہ جراثیم سے بچانے والا غلاف کہانی",
+          "saban ka nadeeda jaraseem se bachane wala ghilaf kahani",
+          "why the brain loves eight hours of sleep kids moral story",
+          "دماغ آٹھ گھنٹے کی نیند کو کیوں پسند کرتا ہے کہانی",
+          "dimagh aath ghante ki neend ko kyun pasand karta hai kahani",
+          "the thirsty runners water break kids moral story",
+          "پیاسے دوڑنے والے کا پانی کا وقفہ کہانی",
+          "pyase daudne wale ka paani ka waqfa kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-58",
+      "category_codes": [
+        "C-046"
+      ],
+      "story_codes": [
+        "CS-282",
+        "CS-283",
+        "CS-284",
+        "CS-285",
+        "CS-286"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "brushing teeth kids tale",
+          "دانتوں کی صفائی اور صحت",
+          "kids exercise routine tale",
+          "جسم کی چستی اور طاقت",
+          "school hygiene kids tale",
+          "صحت اور صفائی کا اصول",
+          "20 20 20 eye rule kids tale",
+          "نظر کی حفاظت",
+          "grooming hygiene kids tale",
+          "صفائی اور صحت کی عادت"
+        ],
+        "long_tail_keywords": [
+          "night cavity monsters left story",
+          "دانت صاف کرنے کی کہانی",
+          "daanton ke keede bhaag gaye kahani",
+          "morning stretch sunny courtyard story",
+          "صبح کی ہلکی ورزش کہانی",
+          "subah ki halki warzish kahani",
+          "cover your sneeze protect friends story",
+          "چھینک ڈھانپنے کی عادت کہانی",
+          "chheenk dhaanpo doston ko mehfooz rakho kahani",
+          "resting young eyes screens story",
+          "آنکھوں کو آرام دینے کا اصول کہانی",
+          "roshan screen se aankhon ko aaram dena kahani",
+          "clean nails tidy hands club story",
+          "صاف ناخن اور ہاتھ والا کلب کہانی",
+          "saaf nakhun aur suthre haath wala club kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-59",
+      "category_codes": [
+        "C-047"
+      ],
+      "story_codes": [
+        "CS-287",
+        "CS-288",
+        "CS-289",
+        "CS-290",
+        "CS-291"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "caravan kindness kids tale",
+          "قافلوں کا سفر اور نرمی",
+          "Bukhara Silk Road kids tale",
+          "سخاوت اور اچھی کہانیاں",
+          "pottery mosaic craft kids tale",
+          "سچائی اور کاریگری",
+          "craft history kids tale",
+          "صبر اور علم کا ہنر",
+          "caravan fairness kids tale",
+          "انصاف اور توازن"
+        ],
+        "long_tail_keywords": [
+          "young camel guide silk road story",
+          "شاہراہ ریشم کا اونٹ والا کہانی",
+          "shahrah e resham ka naujawan oont wala kahani",
+          "merchant traded stories for silk story",
+          "ریشم کے بدلے کہانی کہانی",
+          "resham ke badle kahani sunne wala tajir kahani",
+          "blue tile maker Samarkand story",
+          "سمرقند کی نیلی ٹائلیں کہانی",
+          "samarkand ka neeli tilein banane wala kahani",
+          "paper making secrets old town story",
+          "پرانے قصبے میں کاغذ بنانا کہانی",
+          "purane qasbe mein kaghaz banane ka raaz kahani",
+          "salt spice bags mountain pass story",
+          "پہاڑی درے پر نمک اور مصالحے کہانی",
+          "pahadi dare ke paar namak aur masale ke thele kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-60",
+      "category_codes": [
+        "C-047",
+        "C-048"
+      ],
+      "story_codes": [
+        "CS-292",
+        "CS-293",
+        "CS-294",
+        "CS-295",
+        "CS-296"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "Silk Road preparation kids tale",
+          "احتیاط اور تیاری",
+          "truthfulness kids tale",
+          "ایمانداری کی برکت",
+          "funny school mix up kids tale",
+          "مزاحیہ اور سمجھداری کا سبق",
+          "funny monsoon kids tale",
+          "مزاحیہ برسات کی کہانی",
+          "school calendar mistake kids tale",
+          "دوست کی مدد اور مزاح"
+        ],
+        "long_tail_keywords": [
+          "caravan lanterns cold night story",
+          "قافلے کی روشن لالٹینیں کہانی",
+          "sard raat mein qafile ki roshan laltenein kahani",
+          "honest weights old market story",
+          "دیانتدارانہ ناپ تول کہانی",
+          "purane bazaar mein diyanatdarana naap tol kahani",
+          "backwards day Maple School story",
+          "میپل اسکول میں الٹا دن کہانی",
+          "maple school mein ulta din kahani",
+          "runaway wind umbrella story",
+          "ہوا میں بھاگتی چھتری کہانی",
+          "tez hawa mein bhaagti hui chhatri kahani",
+          "great pajama day mix up story",
+          "پاجامہ دن کی گڑبڑ کہانی",
+          "pajama din ki badi mazahiya gadbad kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-61",
+      "category_codes": [
+        "C-048"
+      ],
+      "story_codes": [
+        "CS-297",
+        "CS-298",
+        "CS-299",
+        "CS-300",
+        "CS-301"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "kindness tone kids tale",
+          "اچھا لہجہ اور اخلاق",
+          "funny morning routine kids tale",
+          "صبح کا سلیقہ اور مزاح",
+          "school backpack mix up kids tale",
+          "وقت اور ذمہ داری",
+          "funny kitchen mix up kids tale",
+          "کچن میں دھیان اور رزق کی بچت",
+          "funny farm animal kids tale",
+          "ہوشیاری اور مزاح"
+        ],
+        "long_tail_keywords": [
+          "talking echo empty hall story",
+          "خالی ہال میں گونجتی آواز کہانی",
+          "khali hall mein goonjti hui aawaz kahani",
+          "ten mismatched socks basket story",
+          "دس بے جوڑ جرابیں کہانی",
+          "ek tokri mein das be jod jurabein kahani",
+          "alarm clock rang noon story",
+          "دوپہر کو الارم گھڑی بجنا کہانی",
+          "jis din alarm ghadi dopehar ko baji kahani",
+          "salt instead of sugar lemonade story",
+          "چینی کے بجائے نمک والا شربت کہانی",
+          "cheeni ke bajaye namak wala leemu paani kahani",
+          "grandpa hat neighbor goat story",
+          "بکری کے سر پر دادا جان کی ٹوپی کہانی",
+          "padosi ki bakri ke sar par dada jaan ki topi kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-62",
+      "category_codes": [
+        "C-049"
+      ],
+      "story_codes": [
+        "CS-302",
+        "CS-303",
+        "CS-304",
+        "CS-305",
+        "CS-306"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "thankfulness kids tale",
+          "شکرگزاری اور قناعت",
+          "gratitude list kids tale",
+          "شکرگزاری کا سبق",
+          "date palm orchard kids tale",
+          "صبر کا میٹھا پھل",
+          "contentment green bicycle kids tale",
+          "قناعت اور شکر",
+          "daily gratitude jar kids tale",
+          "روزمرہ کی شکرگزاری"
+        ],
+        "long_tail_keywords": [
+          "grateful little pigeon rooftop story",
+          "چھت پر شکر گزار کبوتر کہانی",
+          "chhat par shukar guzar nanha kabootar kahani",
+          "counting blessings rainy day story",
+          "بارش کے دن نعمتیں گننا کہانی",
+          "barish ke din nematein ginna kahani",
+          "waiting patiently sweet dates story",
+          "میٹھی کھجوروں کا انتظار کہانی",
+          "meethi khajooron ka sabar se intezar kahani",
+          "happy with what we have story",
+          "جو ہمارے پاس ہے اس پر خوش رہنا کہانی",
+          "jo hamare paas hai us par khush rehna kahani",
+          "saying alhamdulillah small joys story",
+          "چھوٹی خوشیوں پر الحمدللہ کہنا کہانی",
+          "choti khushiyon par alhamdulillah kehna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-63",
+      "category_codes": [
+        "C-049",
+        "C-050"
+      ],
+      "story_codes": [
+        "CS-307",
+        "CS-308",
+        "CS-309",
+        "CS-310",
+        "CS-311"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "learning patience kids tale",
+          "صبر اور مسلسل مشق",
+          "caring elderly neighbors kids tale",
+          "بزرگوں اور پڑوسیوں کا خیال",
+          "helping elders technology kids tale",
+          "بزرگوں کے ساتھ صبر",
+          "neighborhood teamwork kids tale",
+          "صفائی اور ٹیم ورک",
+          "thirsty birds kindness kids tale",
+          "پرندوں سے ہمدردی"
+        ],
+        "long_tail_keywords": [
+          "green apple needed time story",
+          "ہرا سیب جسے وقت درکار تھا کہانی",
+          "hara seb jise waqt darkar tha kahani",
+          "sharing fresh soup next door story",
+          "پڑوسی کو سوپ بانٹنا کہانی",
+          "padosi ko garam soup baantna kahani",
+          "teaching grandpa video call story",
+          "دادا جان کو ویڈیو کال سکھانا کہانی",
+          "dada jaan ko video call karna sikhana kahani",
+          "cleaning mohalla park together story",
+          "محلے کا پارک صاف کرنا کہانی",
+          "mohalle ka park mil kar saaf karna kahani",
+          "water bowls hot summer roofs story",
+          "گرمیوں کی چھتوں پر پانی کے پیالے کہانی",
+          "garmiyon ki chhaton par paani ke pyale kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-64",
+      "category_codes": [
+        "C-050",
+        "C-051"
+      ],
+      "story_codes": [
+        "CS-312",
+        "CS-313",
+        "CS-314",
+        "CS-315",
+        "CS-316"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "neighborhood respect kids tale",
+          "ادب اور احترام",
+          "helpful neighbors kids tale",
+          "محبت اور اپنائیت",
+          "waking up on time kids tale",
+          "وقت کی پابندی",
+          "focus habits kids tale",
+          "توجہ اور ترتیب کا فائدہ",
+          "school routine kids tale",
+          "وقت کی منصوبہ بندی"
+        ],
+        "long_tail_keywords": [
+          "keeping voices soft resting elders story",
+          "بزرگوں کے قریب آواز دھیمی رکھنا کہانی",
+          "aaram karte buzurgon ke qareeb aawaz dheemi rakhna kahani",
+          "welcoming new family street story",
+          "نئے پڑوسی خاندان کا استقبال کہانی",
+          "gali mein aane wale naye khandan ka istaqbal kahani",
+          "boy always said five minutes more story",
+          "پانچ منٹ اور کہنے والا لڑکا کہانی",
+          "hamesha paanch minute aur kehne wala larka kahani",
+          "one task at a time wins day story",
+          "ایک وقت میں ایک کام کہانی",
+          "ek waqt mein ek kaam jeet dilata hai kahani",
+          "morning checklist race story",
+          "صبح کی چیک لسٹ دوڑ کہانی",
+          "subah ki checklist wali daud kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-65",
+      "category_codes": [
+        "C-051",
+        "C-052"
+      ],
+      "story_codes": [
+        "CS-317",
+        "CS-318",
+        "CS-319",
+        "CS-320",
+        "CS-321"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "golden hour study rule kids tale",
+          "وقت کی پابندی اور توجہ",
+          "bedtime backpack prep kids tale",
+          "رات کی تیاری اور سلیقہ",
+          "breaking projects into steps kids tale",
+          "ہدف اور مستقل مزاجی",
+          "ramzan family pre dawn table kids tale",
+          "رمضان کی خاندانی محبت",
+          "sharing food ramzan kids tale",
+          "پڑوسیوں میں افطار بانٹنا"
+        ],
+        "long_tail_keywords": [
+          "finishing homework before sunset play story",
+          "شام کے کھیل سے پہلے ہوم ورک کہانی",
+          "shaam ke khel se pehle homework kahani",
+          "saving ten minutes every morning story",
+          "ہر صبح دس منٹ بچانا کہانی",
+          "har subah das minute ki bachat kahani",
+          "tiny steps toward big goal story",
+          "بڑے مقصد کی طرف چھوٹے قدم کہانی",
+          "bade maqsad ki taraf nanhe qadam kahani",
+          "waking up for sehri grandpa story",
+          "دادا جان کے ساتھ سحری کہانی",
+          "dada jaan ke sath sehri ka waqt kahani",
+          "neighborhood iftar tray story",
+          "محلے کی افطار ٹرے کہانی",
+          "mohalle ki chamakti iftar tray kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-66",
+      "category_codes": [
+        "C-052"
+      ],
+      "story_codes": [
+        "CS-322",
+        "CS-323",
+        "CS-324",
+        "CS-325",
+        "CS-326"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "ramzan patience kids tale",
+          "افطار کی تیاری اور صبر",
+          "mosque manners kids tale",
+          "مسجد کے آداب اور احترام",
+          "ramzan traffic kindness kids tale",
+          "پیاسوں کو پانی پلانا",
+          "saving charity tin kids tale",
+          "بچت اور مدد کی عادت",
+          "sunset empathy wishes kids tale",
+          "دوسروں کی بھلائی اور ہمدردی"
+        ],
+        "long_tail_keywords": [
+          "helping mom arrange dates maghrib story",
+          "مغرب سے پہلے کھجوریں سجانا کہانی",
+          "maghrib se pehle khajoorein sajana kahani",
+          "quiet steps evening mosque story",
+          "شام کی مسجد میں پرسکون قدم کہانی",
+          "shaam ki masjid mein dheeme qadam kahani",
+          "cold water bottles before sunset story",
+          "غروب آفتاب سے پہلے ٹھنڈے پانی کی بوتلیں کہانی",
+          "ghuroob se pehle thanda paani kahani",
+          "filling ramzan kindness box story",
+          "رمضان کی نیکی کا ڈبہ بھرنا کہانی",
+          "ramzan ki neki ka dabba kahani",
+          "wishing well everyone at iftar story",
+          "افطار پر سب کے لیے نیک دعائیں کہانی",
+          "iftar par sab ke liye bhalai kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-67",
+      "category_codes": [
+        "C-052",
+        "C-053"
+      ],
+      "story_codes": [
+        "CS-327",
+        "CS-328",
+        "CS-329",
+        "CS-330",
+        "CS-331"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "ramzan gentle speech kids tale",
+          "صبر اور نرم گفتاری",
+          "sharing eid joy kids tale",
+          "عید کی خوشیاں بانٹنا",
+          "eid morning community walk kids tale",
+          "عید کا اتحاد اور محبت",
+          "eid dessert sharing kids tale",
+          "عید کی مٹھائی اور پڑوسی",
+          "brother kindness eid outfit kids tale",
+          "بھائی کی ہمدردی اور محبت"
+        ],
+        "long_tail_keywords": [
+          "calm tongue while fasting story",
+          "روزے میں زبان نرم رکھنا کہانی",
+          "roze mein adeel ke narm alfaaz kahani",
+          "chand raat bangles mehndi story",
+          "چاند رات کی چوڑیاں اور مہندی کہانی",
+          "chand raat ki choodiyan aur mehndi kahani",
+          "walking together to eidgah story",
+          "مل کر عیدگاہ جانا کہانی",
+          "sab ka mil kar eidgah jaana kahani",
+          "grandma sweet sheer khurma story",
+          "دادی جان کا شیر خورمہ کہانی",
+          "dadi jaan ka meetha sheer khurma kahani",
+          "two new kurtas eid morning story",
+          "عید کے دو نئے کرتے کہانی",
+          "eid ki subah ke liye do naye kurte kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-68",
+      "category_codes": [
+        "C-053",
+        "C-054"
+      ],
+      "story_codes": [
+        "CS-332",
+        "CS-333",
+        "CS-334",
+        "CS-335",
+        "CS-336"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "visiting relatives eid kids tale",
+          "رشتہ داروں سے ملاقات",
+          "spending eidi thoughtfully kids tale",
+          "دادی جان کے لیے تحفہ",
+          "welcoming neighbors eid feast kids tale",
+          "پڑوسیوں کی مہمان نوازی",
+          "animal kindness bakra eid kids tale",
+          "جانوروں سے رحم دلی",
+          "bakra eid sharing gratitude kids tale",
+          "شکرگزاری اور ہمدردی"
+        ],
+        "long_tail_keywords": [
+          "salams hugs across town eid story",
+          "پورے شہر میں سلام اور گلے ملنا کہانی",
+          "poore shehar mein salam aur gale milna kahani",
+          "special gift bought with eidi story",
+          "عیدی سے خاص تحفہ کہانی",
+          "eidi se khareeda gaya khaas tohfa kahani",
+          "inviting little tariq eid lunch story",
+          "ننھے طارق کو عید پر بلانا کہانی",
+          "nanhe tariq ko eid ke khane par bulana kahani",
+          "taking care whitey eid goat story",
+          "عید کے سفید بکرے کی دیکھ بھال کہانی",
+          "eid ke safed bakre ki dekh bhaal kahani",
+          "saying goodbye gently eid goat story",
+          "بقرہ عید کے بکرے کو الوداع کہنا کہانی",
+          "apne bakre ko pyar se alwida kehna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-69",
+      "category_codes": [
+        "C-054"
+      ],
+      "story_codes": [
+        "CS-337",
+        "CS-338",
+        "CS-339",
+        "CS-340",
+        "CS-341"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "fair sharing eid kids tale",
+          "بقرہ عید کی منصفانہ تقسیم",
+          "timely bakra eid sharing kids tale",
+          "بروقت ہمدردی اور مدد",
+          "neighborhood cleanup kids tale",
+          "محلے کی صفائی اور تعاون",
+          "respecting elders holiday kids tale",
+          "بزرگوں کا احترام اور پیار",
+          "serving cold water summer kindness tale",
+          "پیاسوں کو ٹھنڈا پانی پلانا"
+        ],
+        "long_tail_keywords": [
+          "three equal baskets bakra eid story",
+          "بقرہ عید کی تین برابر ٹوکریاں کہانی",
+          "bakra eid ki teen barabar tokriyan kahani",
+          "delivering meat parcels before noon story",
+          "دوپہر سے پہلے حصے تقسیم کرنا کہانی",
+          "dopehar se pehle hisse taqseem karna kahani",
+          "clean streets bakra eid story",
+          "بقرہ عید کے بعد صاف گلیاں کہانی",
+          "bakra eid ke baad saaf suthri galiyan kahani",
+          "inviting grandma bakra eid lunch story",
+          "دادی جان کو کھانے پر بلانا کہانی",
+          "dadi jaan ko bakra eid ke khane par bulana kahani",
+          "lemon drink helpers bakra eid story",
+          "مددگاروں کے لیے لیموں پانی کہانی",
+          "madadgaron ke liye leemu paani banana kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-70",
+      "category_codes": [
+        "C-054",
+        "C-055"
+      ],
+      "story_codes": [
+        "CS-342",
+        "CS-343",
+        "CS-344",
+        "CS-345",
+        "CS-346"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "neighborly hospitality kids tale",
+          "پڑوسیوں کی میزبانی اور محبت",
+          "jummah cleanliness manners kids tale",
+          "جمعہ کی تیاری اور صفائی",
+          "quiet sadqa charity kids tale",
+          "خاموش صدقہ اور بچت",
+          "helping elders walk friday kids tale",
+          "بزرگوں کا ادب اور سہارا",
+          "friday family meal togetherness kids tale",
+          "خاندانی اتحاد اور دسترخوان"
+        ],
+        "long_tail_keywords": [
+          "sharing sweet dates bakra eid story",
+          "بقرہ عید پر کھجوریں بانٹنا کہانی",
+          "bakra eid par padosiyon mein meethi khajoorein baantna kahani",
+          "friday morning shower attar story",
+          "جمعہ کی صبح غسل اور عطر کہانی",
+          "jummah ki subah ghusal attar aur saaf kapde kahani",
+          "charity coin friday box story",
+          "جمعہ کے صدقہ ڈبے میں سکہ کہانی",
+          "jummah ke sadqa dabbe mein sikka daalna kahani",
+          "holding grandpa hand jummah story",
+          "جمعہ کے لیے دادا جان کا ہاتھ تھامنا کہانی",
+          "jummah ke liye dada jaan ka haath thaam kar chalna kahani",
+          "family jummah lunch after prayer story",
+          "نماز کے بعد جمعہ کا کھانا کہانی",
+          "namaz ke baad ghar walon ka jummah ka khana kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-71",
+      "category_codes": [
+        "C-055",
+        "C-056"
+      ],
+      "story_codes": [
+        "CS-347",
+        "CS-348",
+        "CS-349",
+        "CS-350",
+        "CS-351"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "greeting neighbors first kids tale",
+          "سلام میں پہل کرنا",
+          "mosque silence manners kids tale",
+          "مسجد میں توجہ سے سننا",
+          "neat mosque manners kids tale",
+          "نظم و ضبط اور خدمت",
+          "honesty integrity kids tale",
+          "ایمانداری اور امانت داری",
+          "respectful gentle voice kids tale",
+          "نرم گفتاری اور ادب"
+        ],
+        "long_tail_keywords": [
+          "spreading peace assalam o alaikum story",
+          "السلام علیکم سے سلامتی کہانی",
+          "assalam o alaikum se salamti phailana kahani",
+          "listening quietly friday gathering story",
+          "جمعہ کے اجتماع میں خاموشی کہانی",
+          "jummah ke ijtima mein khamoshi se sunna kahani",
+          "lining up shoes masjid story",
+          "مسجد میں جوتے ترتیب سے رکھنا کہانی",
+          "masjid mein joote tarteeb se rakhna kahani",
+          "returning lost wallet bazaar story",
+          "بازار میں گمشدہ بٹوا لوٹانا کہانی",
+          "bazaar mein gumshuda batwa wapas lautana kahani",
+          "speaking softly parents elders story",
+          "والدین اور بزرگوں سے نرمی کہانی",
+          "walidain aur buzurgon se narmi se baat karna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-72",
+      "category_codes": [
+        "C-056"
+      ],
+      "story_codes": [
+        "CS-352",
+        "CS-353",
+        "CS-354",
+        "CS-355",
+        "CS-356"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "clearing road hazards kids tale",
+          "راستے کی صفائی اور نیکی",
+          "helping elderly neighbors kids tale",
+          "بزرگوں کی مدد اور خدمت",
+          "loyalty trust friendship kids tale",
+          "امانت داری اور سچی دوستی",
+          "gentle reply anger control kids tale",
+          "غصے پر قابو اور نرمی",
+          "community tree planting kids tale",
+          "درخت لگانے کی نیکی"
+        ],
+        "long_tail_keywords": [
+          "removing thorny branch path story",
+          "راستے سے کانٹے دار ٹہنی ہٹانا کہانی",
+          "raste se kaante dar tehni hatana kahani",
+          "carrying water pitchers elder story",
+          "بزرگ کے لیے بھاری مٹکا اٹھانا کہانی",
+          "buzurg ke liye bhaari matka uthana kahani",
+          "keeping friend secret safely story",
+          "دوست کا راز محفوظ رکھنا کہانی",
+          "dost ka raaz amanat se mehfooz rakhna kahani",
+          "answering harsh words kindness story",
+          "سخت بات کا جواب نرمی سے دینا کہانی",
+          "sakht baat ka jawab narmi se dena kahani",
+          "planting shade tree street story",
+          "گلی میں سایہ دار درخت لگانا کہانی",
+          "gali mein saya dar darakht lagana kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-73",
+      "category_codes": [
+        "C-056",
+        "C-057"
+      ],
+      "story_codes": [
+        "CS-357",
+        "CS-358",
+        "CS-359",
+        "CS-360",
+        "CS-361"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "gentle words heal hearts kids tale",
+          "دل جوڑ دینے والے میٹھے الفاظ",
+          "khewra salt mines kids adventure",
+          "کھیوڑہ کی کان کا نمک والا چراغ",
+          "snow leopards hunza valley kids story",
+          "ہنزہ کی برفیلی چوٹیاں اور برفانی چیتا",
+          "indus river boat ride kids story",
+          "دریائے سندھ میں کشتی کا سفر",
+          "pakistani truck art karakoram story",
+          "شاہراہ قراقرم کے رنگین ٹرک"
+        ],
+        "long_tail_keywords": [
+          "gentle words heal hearts story",
+          "دل جوڑ دینے والے میٹھے الفاظ کہانی",
+          "dil jod dene wale meethe alfaaz kahani",
+          "salt lamp khewra mines story",
+          "کھیوڑہ کی کان کا نمک والا چراغ کہانی",
+          "khewra ki kaan ka namak wala chiragh kahani",
+          "snow leopards peaks hunza story",
+          "ہنزہ کی برفیلی چوٹیاں برفانی چیتا کہانی",
+          "hunza ki barfeeli chotiyan aur barfani cheeta kahani",
+          "boat ride indus river story",
+          "دریائے سندھ میں کشتی کا سفر کہانی",
+          "darya e sindh mein kashti ka safar kahani",
+          "colorful trucks karakoram road story",
+          "شاہراہ قراقرم کے رنگین ٹرک کہانی",
+          "shahrah e karakoram ke rangeen truck kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-74",
+      "category_codes": [
+        "C-057",
+        "C-058"
+      ],
+      "story_codes": [
+        "CS-362",
+        "CS-363",
+        "CS-364",
+        "CS-365",
+        "CS-366"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "juniper forests ziarat valley kids tale",
+          "وادی زیارت کے صنوبر کے جنگلات",
+          "karachi coastal mangrove trees kids story",
+          "کراچی کے سمندر کنارے تمر کے درخت",
+          "cool mountain springs swat valley tale",
+          "وادی سوات کے ٹھنڈے چشمے",
+          "triangle fractions pie math puzzle story",
+          "تکون پائی کا گمشدہ ٹکڑا",
+          "skip counting stars tens twos kids tale",
+          "دس اور دو کے جوڑوں میں ستارے گننا"
+        ],
+        "long_tail_keywords": [
+          "juniper forests ziarat valley story",
+          "وادی زیارت کے صنوبر کے جنگلات کہانی",
+          "wadi e ziarat ke sanobar ke janglaat kahani",
+          "mangrove trees karachi sea story",
+          "کراچی کے سمندر کنارے تمر کے درخت کہانی",
+          "karachi ke samandar kinare tamar ke darakht kahani",
+          "cool springs swat valley story",
+          "وادی سوات کے ٹھنڈے چشمے کہانی",
+          "wadi e swat ke thande chashme kahani",
+          "missing slice triangle pie story",
+          "تکون پائی کا گمشدہ ٹکڑا کہانی",
+          "tikon pie ka gumshuda tukda kahani",
+          "counting stars tens twos story",
+          "دس اور دو کے جوڑوں میں ستارے گننا کہانی",
+          "das aur do ke jodon mein sitare ginna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-75",
+      "category_codes": [
+        "C-058",
+        "C-059"
+      ],
+      "story_codes": [
+        "CS-367",
+        "CS-368",
+        "CS-369",
+        "CS-370",
+        "CS-371"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "measuring treehouse handspans kids tale",
+          "فیتے کے بغیر درخت گھر کی پیمائش",
+          "odd and even garden stones kids story",
+          "طاق اور جفت اعداد والے باغ کے پتھر",
+          "sharing twenty dates equal division tale",
+          "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم",
+          "symmetry butterfly wings art math story",
+          "ہم آہنگ پروں والی تتلی",
+          "monsoon clouds cool breeze weather story",
+          "مون سون کے بادل ٹھنڈی ہوا کیوں لاتے ہیں"
+        ],
+        "long_tail_keywords": [
+          "measuring treehouse without tape story",
+          "فیتے کے بغیر درخت گھر کی پیمائش کہانی",
+          "feete ke baghair darakht ghar ki paimaish kahani",
+          "odd even stepping stones story",
+          "طاق اور جفت اعداد والے باغ کے پتھر کہانی",
+          "taaq aur juft adaad wale bagh ke pathar kahani",
+          "sharing twenty dates division story",
+          "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم کہانی",
+          "paanch doston mein bees khajooron ki barabar taqseem kahani",
+          "symmetry butterfly wings story",
+          "ہم آہنگ پروں والی تتلی کہانی",
+          "hum aahang paron wali titli kahani",
+          "monsoon clouds cool breeze story",
+          "مون سون کے بادل ٹھنڈی ہوا کہانی",
+          "monsoon ke badal thandi hawa kyun laate hain kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-76",
+      "category_codes": [
+        "C-059"
+      ],
+      "story_codes": [
+        "CS-372",
+        "CS-373",
+        "CS-374",
+        "CS-375",
+        "CS-376"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "morning dew rose petals science story",
+          "گلاب کی پتیوں پر صبح کی شبنم",
+          "winter fog morning school bus safety tale",
+          "جب دھند نے صبح کی اسکول بس چھپا دی",
+          "noon sunset shadows sun earth story",
+          "دوپہر اور شام کے سائے پکڑنا",
+          "homemade windmill measure wind speed tale",
+          "ہوا ناپنے والی ننھی پون چکی",
+          "why winter nights feel extra long story",
+          "سردیوں کی راتیں لمبی کیوں لگتی ہیں"
+        ],
+        "long_tail_keywords": [
+          "morning dew rose petals story",
+          "گلاب کی پتیوں پر صبح کی شبنم کہانی",
+          "gulab ki pattiyon par subah ki shabnam kahani",
+          "fog hid morning school bus story",
+          "جب دھند نے صبح کی اسکول بس چھپا دی کہانی",
+          "jab dhund ne subah ki school bus chhupa di kahani",
+          "catching shadows noon sunset story",
+          "دوپہر اور شام کے سائے پکڑنا کہانی",
+          "dopehar aur shaam ke saye pakadna kahani",
+          "little windmill measured breeze story",
+          "ہوا ناپنے والی ننھی پون چکی کہانی",
+          "hawa naapne wali nanhi pawan chakki kahani",
+          "why winter nights long story",
+          "سردیوں کی راتیں لمبی کیوں لگتی ہیں کہانی",
+          "sardiyon ki raatein lambi kyun lagti hain kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-77",
+      "category_codes": [
+        "C-060"
+      ],
+      "story_codes": [
+        "CS-377",
+        "CS-378",
+        "CS-379",
+        "CS-380",
+        "CS-381"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "leading school assembly confidence kids tale",
+          "بغیر خوف کے اسکول اسمبلی کی قیادت",
+          "listening to every teammate teamwork story",
+          "ہر ساتھی کا مشورہ توجہ سے سننا",
+          "trying again after bike fall resilience tale",
+          "سائیکل سے گرنے کے بعد دوبارہ کوشش",
+          "saying i dont know yet honesty kids story",
+          "ہمت سے ابھی نہیں جانتا کہنا",
+          "sharing team victory credit kids tale",
+          "ٹیم کی جیت میں سب کو شریک کرنا"
+        ],
+        "long_tail_keywords": [
+          "leading school assembly without fear story",
+          "بغیر خوف کے اسکول اسمبلی کی قیادت کہانی",
+          "baghair khauf ke school assembly ki qayadat kahani",
+          "listening every teammate idea story",
+          "ہر ساتھی کا مشورہ توجہ سے سننا کہانی",
+          "har sathi ka mashwara tawajjo se sunna kahani",
+          "trying again falling off bike story",
+          "سائیکل سے گرنے کے بعد دوبارہ کوشش کہانی",
+          "cycle se girne ke baad dobara koshish kahani",
+          "saying i dont know yet bravely story",
+          "ہمت سے ابھی نہیں جانتا کہنا کہانی",
+          "himmat se abhi nahi jaanta kehna kahani",
+          "sharing credit team wins story",
+          "ٹیم کی جیت میں سب کو شریک کرنا کہانی",
+          "team ki jeet mein sab ko shareek karna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-78",
+      "category_codes": [
+        "C-060",
+        "C-061"
+      ],
+      "story_codes": [
+        "CS-382",
+        "CS-383",
+        "CS-384",
+        "CS-385",
+        "CS-386"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "helping younger kid cross street safely tale",
+          "چھوٹے بچے کو حفاظت سے سڑک پار کرانا",
+          "turning stage fright calm focus kids story",
+          "اسٹیج کے ڈر کو پُرسکون توجہ میں بدلنا",
+          "dusty forgotten library book adventure tale",
+          "دھول بھری کتاب جو کسی نے نہ لی",
+          "little free neighborhood book box kids story",
+          "گلی میں مفت کتابوں کا چھوٹا ڈبہ بنانا",
+          "pressed flower bookmark craft book care tale",
+          "دبائے ہوئے پھولوں کا بُک مارک"
+        ],
+        "long_tail_keywords": [
+          "helping younger kid cross safely story",
+          "چھوٹے بچے کو حفاظت سے سڑک پار کرانا کہانی",
+          "chote bache ko hifazat se sadak paar karana kahani",
+          "turning stage fright calm focus story",
+          "اسٹیج کے ڈر کو پرسکون توجہ میں بدلنا کہانی",
+          "stage ke dar ko pur sukoon tawajjo mein badalna kahani",
+          "dusty book no one borrowed story",
+          "دھول بھری کتاب جو کسی نے نہ لی کہانی",
+          "dhool bhari kitab jo kisi ne na li kahani",
+          "little free book box lane story",
+          "گلی میں مفت کتابوں کا ڈبہ بنانا کہانی",
+          "gali mein muft kitabon ka chota dabba banana kahani",
+          "bookmark made pressed flowers story",
+          "دبائے ہوئے پھولوں کا بک مارک کہانی",
+          "dabaye hue phoolon ka bookmark kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-79",
+      "category_codes": [
+        "C-061",
+        "C-062"
+      ],
+      "story_codes": [
+        "CS-387",
+        "CS-388",
+        "CS-389",
+        "CS-390",
+        "CS-391"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "reading stories aloud grandpa story",
+          "دادا جان کو بلند آواز سے کہانیاں سنانا",
+          "why library books gentle hands story",
+          "لائبریری کی کتابوں کو پیار سے تھامنا",
+          "traveling world inside book story",
+          "ایک کتاب کے اندر دنیا کی سیر",
+          "look left look right crossing story",
+          "پار کرنے سے پہلے بائیں اور دائیں دیکھو",
+          "staying inside safe market boundary story",
+          "بازار میں محفوظ حدود کے اندر رہنا"
+        ],
+        "long_tail_keywords": [
+          "reading stories aloud grandpa story",
+          "دادا جان کو بلند آواز سے کہانیاں سنانا کہانی",
+          "dada jaan ko buland aawaz se kahaniyan sunana kahani",
+          "why library books gentle hands story",
+          "لائبریری کی کتابوں کو پیار سے تھامنا کہانی",
+          "library ki kitabon ko pyar se thaamna kahani",
+          "traveling world inside book story",
+          "ایک کتاب کے اندر دنیا کی سیر کہانی",
+          "ek kitab ke andar duniya ki sair kahani",
+          "look left look right crossing story",
+          "پار کرنے سے پہلے بائیں اور دائیں دیکھو کہانی",
+          "paar karne se pehle bayein aur dayein dekho kahani",
+          "staying inside safe market boundary story",
+          "بازار میں محفوظ حدود کے اندر رہنا کہانی",
+          "bazaar mein mehfooz hudood ke andar rehna kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-80",
+      "category_codes": [
+        "C-062",
+        "C-063"
+      ],
+      "story_codes": [
+        "CS-392",
+        "CS-393",
+        "CS-394",
+        "CS-395",
+        "CS-396"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "knowing parents phone number heart story",
+          "والدین کا فون نمبر زبانی یاد رکھنا",
+          "safe hands hot pots stoves story",
+          "گرم برتنوں اور چولہے سے ہاتھ محفوظ رکھنا",
+          "what goes inside first aid tin story",
+          "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے",
+          "wearing reflector strips evening bikes story",
+          "شام کی سائیکل پر چمکدار پٹیاں لگانا",
+          "injured sparrow courtyard rescue story",
+          "صحن میں زخمی ننھی چڑیا"
+        ],
+        "long_tail_keywords": [
+          "knowing parents phone number heart story",
+          "والدین کا فون نمبر زبانی یاد رکھنا کہانی",
+          "walidain ka phone number zubani yaad rakhna kahani",
+          "safe hands hot pots stoves story",
+          "گرم برتنوں چولہے سے ہاتھ محفوظ رکھنا کہانی",
+          "garam bartanon aur choolhe se haath mehfooz rakhna kahani",
+          "what goes inside first aid tin story",
+          "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے کہانی",
+          "first aid ke dabbe mein kya hota hai kahani",
+          "wearing reflector strips evening bikes story",
+          "شام کی سائیکل پر چمکدار پٹیاں لگانا کہانی",
+          "shaam ki cycle par chamakdar pattiyan lagana kahani",
+          "injured sparrow courtyard rescue story",
+          "صحن میں زخمی ننھی چڑیا کہانی",
+          "sehan mein zakhmi nanhi chidiya kahani"
+        ]
+      }
+    },
+    {
+      "batch_id": "batch-81",
+      "category_codes": [
+        "C-063"
+      ],
+      "story_codes": [
+        "CS-397",
+        "CS-398",
+        "CS-399",
+        "CS-400",
+        "CS-401"
+      ],
+      "story_count": 5,
+      "app_promotion_seo_block": {
+        "primary_keywords": [
+          "rescue trapped street kitten story",
+          "گلی میں پھنسے بلی کے بچے کا بچاؤ",
+          "keeping plastic bags grazing fields story",
+          "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا",
+          "cozy winter box stray cats story",
+          "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر",
+          "returning baby hedgehog bushes story",
+          "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا",
+          "learning gentle quiet pets story",
+          "خاموش پالتو جانوروں سے نرمی سے پیش آنا"
+        ],
+        "long_tail_keywords": [
+          "rescue trapped street kitten story",
+          "گلی میں پھنسے بلی کے بچے کا بچاؤ کہانی",
+          "gali mein phanse billi ke bache ka bachao kahani",
+          "keeping plastic bags grazing fields story",
+          "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا کہانی",
+          "charagahon se plastic ki thailiyan door rakhna kahani",
+          "cozy winter box stray cats story",
+          "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر کہانی",
+          "gali ki billiyon ke liye sardiyon ka aaram deh ghar kahani",
+          "returning baby hedgehog bushes story",
+          "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا کہانی",
+          "nanhe kharpusht ko jhadiyon mein wapas chhodna kahani",
+          "learning gentle quiet pets story",
+          "خاموش پالتو جانوروں سے نرمی سے پیش آنا کہانی",
+          "khamosh paaltu janwaron se narmi se pesh aana kahani"
+        ]
+      }
+    }
+  ]
+}

@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-11",
   "category_code": "C-009",
-  "story_codes": ["CS-051", "CS-052", "CS-053", "CS-054", "CS-055"],
+  "story_codes": [
+    "CS-051",
+    "CS-052",
+    "CS-053",
+    "CS-054",
+    "CS-055"
+  ],
   "stories": [
     {
       "story_code": "CS-051",
@@ -37,8 +43,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["grandmother old diary story", "family moral stories for kids", "grandparents love story app", "ages 6 to 10"],
-        "ur_rmu": ["دادی اماں کی پرانی ڈائری کہانی", "بزرگوں کے تجربات کی قدر", "dadi amma ki purani diary kahani", "bachon ki family stories"]
+        "en": [
+          "grandmother old diary story",
+          "family moral stories for kids",
+          "grandparents love story app",
+          "ages 6 to 10",
+          "grandmothers old diary story",
+          "dadis blue recipe notebook kids story",
+          "family & emotional stories",
+          "little chefs cooking kids story",
+          "grandparents carry treasured wisdom and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-051 kids story"
+        ],
+        "ur_rmu": [
+          "دادی اماں کی پرانی ڈائری کہانی",
+          "بزرگوں کے تجربات کی قدر",
+          "dadi amma ki purani diary kahani",
+          "bachon ki family stories",
+          "دادی اماں کی نیلی ڈائری",
+          "دادی اماں کی نیلی ڈائری کہانی",
+          "گھر اور جذبات کی کہانیاں",
+          "dadi amma ki neeli diary",
+          "dadi amma ki neeli diary kahani",
+          "ghar aur jazbaat ki kahaniyan",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -75,8 +108,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["gift for mother story for kids", "mother's love moral tale", "emotional children story app", "bedtime reading"],
-        "ur_rmu": ["امی کے لیے تحفہ کہانی", "ماں کی محبت کی کہانی", "ammi ke liye tohfa kahani", "maa ki mohabbat story in urdu"]
+        "en": [
+          "gift for mother story for kids",
+          "mother's love moral tale",
+          "emotional children story app",
+          "bedtime reading",
+          "a gift for mother story",
+          "the mint tea surprise kids story",
+          "family & emotional stories",
+          "thoughtful love means far more moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-052 kids story"
+        ],
+        "ur_rmu": [
+          "امی کے لیے تحفہ کہانی",
+          "ماں کی محبت کی کہانی",
+          "ammi ke liye tohfa kahani",
+          "maa ki mohabbat story in urdu",
+          "امی کے لیے پودینے کی چائے",
+          "امی کے لیے پودینے کی چائے کہانی",
+          "گھر اور جذبات کی کہانیاں",
+          "ammi ke liye podeene ki chai",
+          "ammi ke liye podeene ki chai kahani",
+          "ghar aur jazbaat ki kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -113,8 +171,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["lonely grandfather story for kids", "caring for elders tale", "family bonding app", "short stories 6 to 10"],
-        "ur_rmu": ["اکیلے دادا جان کی کہانی", "بزرگوں کا خیال رکھنا", "akele dada jaan kahani", "bachon ki gharelu aur khandani kahaniyan"]
+        "en": [
+          "lonely grandfather story for kids",
+          "caring for elders tale",
+          "family bonding app",
+          "short stories 6 to 10",
+          "the lonely grandfather story",
+          "dadas evening carrom board kids story",
+          "family & emotional stories",
+          "spending warm time with grandparents moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-053 kids story"
+        ],
+        "ur_rmu": [
+          "اکیلے دادا جان کی کہانی",
+          "بزرگوں کا خیال رکھنا",
+          "akele dada jaan kahani",
+          "bachon ki gharelu aur khandani kahaniyan",
+          "دادا جان کا کیرم بورڈ",
+          "دادا جان کا کیرم بورڈ کہانی",
+          "گھر اور جذبات کی کہانیاں",
+          "dada jaan ka carrom board",
+          "dada jaan ka carrom board kahani",
+          "ghar aur jazbaat ki kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -151,8 +234,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["broken toy apology story", "brothers forgiveness kids tale", "kids emotional stories app", "bedtime reading"],
-        "ur_rmu": ["ٹوٹا ہوا کھلونا کہانی", "معافی اور دوستی کی کہانی", "toota hua khilona kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "broken toy apology story",
+          "brothers forgiveness kids tale",
+          "kids emotional stories app",
+          "bedtime reading",
+          "the broken toy story",
+          "the wooden aeroplane wing kids story",
+          "family & emotional stories",
+          "eco-friendly nature protection kids story",
+          "saying sorry honestly and fixing moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-054 kids story"
+        ],
+        "ur_rmu": [
+          "ٹوٹا ہوا کھلونا کہانی",
+          "معافی اور دوستی کی کہانی",
+          "toota hua khilona kahani",
+          "bachon ki asaan kahaniyan",
+          "لکڑی کا ٹوٹا ہوا جہاز",
+          "لکڑی کا ٹوٹا ہوا جہاز کہانی",
+          "گھر اور جذبات کی کہانیاں",
+          "lakri ka toota hua jahaaz",
+          "lakri ka toota hua jahaaz kahani",
+          "ghar aur jazbaat ki kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -189,8 +299,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["birthday surprise family story", "heartwarming kids stories", "family love kids app", "ages 6 to 10 reading"],
-        "ur_rmu": ["سالگرہ کا سرپرائز کہانی", "گھر اور محبت کی کہانیاں", "birthday surprise kahani", "bachon ki family stories in urdu"]
+        "en": [
+          "birthday surprise family story",
+          "heartwarming kids stories",
+          "family love kids app",
+          "ages 6 to 10 reading",
+          "the birthday surprise story",
+          "sanas secret rooftop surprise kids story",
+          "family & emotional stories",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "family love makes every celebration moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-055 kids story"
+        ],
+        "ur_rmu": [
+          "سالگرہ کا سرپرائز کہانی",
+          "گھر اور محبت کی کہانیاں",
+          "birthday surprise kahani",
+          "bachon ki family stories in urdu",
+          "ثنا کی چھت والی سالگرہ",
+          "ثنا کی چھت والی سالگرہ کہانی",
+          "گھر اور جذبات کی کہانیاں",
+          "sana ki chhat wali saalgirah",
+          "sana ki chhat wali saalgirah kahani",
+          "ghar aur jazbaat ki kahaniyan",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     }
   ]

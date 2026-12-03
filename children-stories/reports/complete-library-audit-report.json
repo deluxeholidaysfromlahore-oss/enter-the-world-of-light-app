@@ -1,0 +1,1868 @@
+{
+  "report_title": "Complete Children Stories Library Audit Report (Parts, Phases, Batches & Categories)",
+  "generated_at": "2026-12-03T12:10:42.184Z",
+  "verification_summary": {
+    "verify_stories_status": "PASS (0 errors)",
+    "total_parts": 2,
+    "total_phases": 3,
+    "total_batches": 81,
+    "total_categories": 63,
+    "total_stories": 401,
+    "total_language_versions": 1203,
+    "word_count_range_check": "All 1,203 versions strictly within 180-220 words (0 mismatches, 0 out-of-range)",
+    "copyright_scan_summary": {
+      "total_safe_ticked": 401,
+      "trademark_or_franchise_hits": 0,
+      "internal_overlap_hits": 0,
+      "external_similarity_status": "External Similarity Check Pending"
+    },
+    "urdu_ascii_note": "Batch 40..81 (all Phase 2 stories) have 0 ASCII chars in Urdu; 1 pre-existing Phase 1 story (CS-190-UR in batch-38) contains ASCII year digits 2050."
+  },
+  "parts_and_phases_breakdown": [
+    {
+      "part": "Part 1 (Pehle Add Kiya Gaya)",
+      "phase": "Phase 1",
+      "origin": "User-Sent (Aap Ne Send Ki)",
+      "categories_range": "C-001..C-033",
+      "categories_count": 33,
+      "batches_range": "batch-01..batch-39",
+      "batches_count": 39,
+      "stories_range": "CS-001..CS-191",
+      "stories_count": 191,
+      "language_versions_count": 573
+    },
+    {
+      "part": "Part 2 (Baad Mein Add Kiya Gaya)",
+      "phase": "Phase 2 (Combined)",
+      "origin": "User-Sent (125) + AI-Generated (85)",
+      "categories_range": "C-034..C-063",
+      "categories_count": 30,
+      "batches_range": "batch-40..batch-81",
+      "batches_count": 42,
+      "stories_range": "CS-192..CS-401",
+      "stories_count": 210,
+      "language_versions_count": 630,
+      "sub_phases": [
+        {
+          "phase": "Phase 2A",
+          "origin": "User-Sent (Aap Ne Send Ki)",
+          "categories_covered": "C-034..C-050 complete + C-051 (#1-#3)",
+          "batches_range": "batch-40..batch-64",
+          "batches_count": 25,
+          "stories_range": "CS-192..CS-316",
+          "stories_count": 125,
+          "language_versions_count": 375
+        },
+        {
+          "phase": "Phase 2B",
+          "origin": "AI Autonomous (Maine Khud Banayin)",
+          "categories_covered": "C-051 (#4-#6) + C-052..C-063 complete",
+          "batches_range": "batch-65..batch-81",
+          "batches_count": 17,
+          "stories_range": "CS-317..CS-401",
+          "stories_count": 85,
+          "language_versions_count": 255
+        }
+      ]
+    }
+  ],
+  "authorship_totals": {
+    "user_sent_total_stories": 316,
+    "user_sent_breakdown": "191 (Phase 1: CS-001..CS-191, batch-01..batch-39) + 125 (Phase 2A: CS-192..CS-316, batch-40..batch-64) = 316 stories (64 batches, 948 versions)",
+    "ai_created_total_stories": 85,
+    "ai_created_breakdown": "85 (Phase 2B: CS-317..CS-401, batch-65..batch-81) = 85 stories (17 batches, 255 versions)",
+    "grand_total_stories": 401
+  },
+  "all_63_categories": [
+    {
+      "category_code": "C-001",
+      "category_order": 1,
+      "category_name_en": "Moral Stories",
+      "category_name_ur": "سبق آموز کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 10,
+      "story_range": "CS-001..CS-010",
+      "batches": [
+        "batch-01",
+        "batch-02"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-002",
+      "category_order": 2,
+      "category_name_en": "Animal Stories",
+      "category_name_ur": "جنگل اور جانوروں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 10,
+      "story_range": "CS-011..CS-020",
+      "batches": [
+        "batch-03",
+        "batch-04"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-003",
+      "category_order": 3,
+      "category_name_en": "Bedtime Stories",
+      "category_name_ur": "سونے کے وقت کی پیاری کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-021..CS-025",
+      "batches": [
+        "batch-05"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-004",
+      "category_order": 4,
+      "category_name_en": "Clever & Funny Stories",
+      "category_name_ur": "سمجھداری اور مزاحیہ کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-026..CS-030",
+      "batches": [
+        "batch-06"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-005",
+      "category_order": 5,
+      "category_name_en": "Good Habits & Manners",
+      "category_name_ur": "اچھی عادات اور ادب",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-031..CS-035",
+      "batches": [
+        "batch-07"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-006",
+      "category_order": 6,
+      "category_name_en": "Adventure & Nature Stories",
+      "category_name_ur": "ایڈونچر اور قدرت",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-036..CS-040",
+      "batches": [
+        "batch-08"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-007",
+      "category_order": 7,
+      "category_name_en": "School Life Stories",
+      "category_name_ur": "اسکول کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-041..CS-045",
+      "batches": [
+        "batch-09"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-008",
+      "category_order": 8,
+      "category_name_en": "Islamic & Spiritual Stories",
+      "category_name_ur": "اسلامی اور دینی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-046..CS-050",
+      "batches": [
+        "batch-10"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-009",
+      "category_order": 9,
+      "category_name_en": "Family & Emotional Stories",
+      "category_name_ur": "گھر اور جذبات کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-051..CS-055",
+      "batches": [
+        "batch-11"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-010",
+      "category_order": 10,
+      "category_name_en": "Mystery & Adventure Stories",
+      "category_name_ur": "راز اور مزے دار ایڈونچر",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-056..CS-060",
+      "batches": [
+        "batch-12"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-011",
+      "category_order": 11,
+      "category_name_en": "Science & Discovery Stories",
+      "category_name_ur": "سائنس اور دریافت کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-061..CS-065",
+      "batches": [
+        "batch-13"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-012",
+      "category_order": 12,
+      "category_name_en": "Pakistan & Cultural Stories",
+      "category_name_ur": "پاکستانی اور ثقافتی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-066..CS-070",
+      "batches": [
+        "batch-14"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-013",
+      "category_order": 13,
+      "category_name_en": "Fairy Tales & Princess Stories",
+      "category_name_ur": "پریوں اور شہزادیوں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-071..CS-075",
+      "batches": [
+        "batch-15"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-014",
+      "category_order": 14,
+      "category_name_en": "Magical Creatures & Fantasy",
+      "category_name_ur": "جادوئی مخلوق کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-076..CS-080",
+      "batches": [
+        "batch-16"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-015",
+      "category_order": 15,
+      "category_name_en": "Sea & Ocean Adventures",
+      "category_name_ur": "سمندر کی دنیا",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-081..CS-085",
+      "batches": [
+        "batch-17"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-016",
+      "category_order": 16,
+      "category_name_en": "Pirates & Treasure Adventures",
+      "category_name_ur": "سمندری مہمات اور خزانے کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-086..CS-090",
+      "batches": [
+        "batch-18"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-017",
+      "category_order": 17,
+      "category_name_en": "Dinosaur Stories",
+      "category_name_ur": "ڈائنوسار کی دنیا",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-091..CS-095",
+      "batches": [
+        "batch-19"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-018",
+      "category_order": 18,
+      "category_name_en": "Toys & Talking Objects",
+      "category_name_ur": "کھلونے اور بولنے والی چیزوں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-096..CS-100",
+      "batches": [
+        "batch-20"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-019",
+      "category_order": 19,
+      "category_name_en": "Cars, Trains & Machines",
+      "category_name_ur": "گاڑیوں اور مشینوں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-101..CS-105",
+      "batches": [
+        "batch-21"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-020",
+      "category_order": 20,
+      "category_name_en": "Sports & Games Stories",
+      "category_name_ur": "کھیل اور کھلاڑیوں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-106..CS-110",
+      "batches": [
+        "batch-22"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-021",
+      "category_order": 21,
+      "category_name_en": "Feelings, Confidence & Emotions",
+      "category_name_ur": "جذبات اور خود اعتمادی",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-111..CS-115",
+      "batches": [
+        "batch-23"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-022",
+      "category_order": 22,
+      "category_name_en": "Festivals & Seasons",
+      "category_name_ur": "تہوار اور موسموں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-116..CS-120",
+      "batches": [
+        "batch-24"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-023",
+      "category_order": 23,
+      "category_name_en": "World Folktales & Legends",
+      "category_name_ur": "دنیا بھر کے مشہور قصے",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-121..CS-125",
+      "batches": [
+        "batch-25"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-024",
+      "category_order": 24,
+      "category_name_en": "Jobs & Community Helpers",
+      "category_name_ur": "مختلف پیشوں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-126..CS-130",
+      "batches": [
+        "batch-26"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-025",
+      "category_order": 25,
+      "category_name_en": "Travel & Exploration",
+      "category_name_ur": "دنیا کی سیر اور دریافت",
+      "part": "Part 1 / Phase 1",
+      "story_count": 5,
+      "story_range": "CS-131..CS-135",
+      "batches": [
+        "batch-27"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-026",
+      "category_order": 26,
+      "category_name_en": "Superhero Stories",
+      "category_name_ur": "سپر ہیروز کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-136..CS-142",
+      "batches": [
+        "batch-28",
+        "batch-29"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-027",
+      "category_order": 27,
+      "category_name_en": "Magic School Stories",
+      "category_name_ur": "جادوئی اسکول کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-143..CS-149",
+      "batches": [
+        "batch-29",
+        "batch-30"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-028",
+      "category_order": 28,
+      "category_name_en": "Space & Alien Stories",
+      "category_name_ur": "خلائی دنیا اور عجیب مخلوق",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-150..CS-156",
+      "batches": [
+        "batch-30",
+        "batch-31",
+        "batch-32"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-029",
+      "category_order": 29,
+      "category_name_en": "Cat & Pet Stories",
+      "category_name_ur": "بلی اور گھریلو جانوروں کی کہانیاں",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-157..CS-163",
+      "batches": [
+        "batch-32",
+        "batch-33"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-030",
+      "category_order": 30,
+      "category_name_en": "Underwater Kingdom Stories",
+      "category_name_ur": "سمندر کے نیچے جادوئی سلطنت",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-164..CS-170",
+      "batches": [
+        "batch-33",
+        "batch-34"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-031",
+      "category_order": 31,
+      "category_name_en": "Jungle Kingdom Stories",
+      "category_name_ur": "جنگل کی جادوئی سلطنت",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-171..CS-177",
+      "batches": [
+        "batch-35",
+        "batch-36"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-032",
+      "category_order": 32,
+      "category_name_en": "Time Travel Stories",
+      "category_name_ur": "وقت کا سفر",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-178..CS-184",
+      "batches": [
+        "batch-36",
+        "batch-37"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-033",
+      "category_order": 33,
+      "category_name_en": "Inventions & Future World Stories",
+      "category_name_ur": "ایجادات اور مستقبل کی دنیا",
+      "part": "Part 1 / Phase 1",
+      "story_count": 7,
+      "story_range": "CS-185..CS-191",
+      "batches": [
+        "batch-37",
+        "batch-38",
+        "batch-39"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-034",
+      "category_order": 34,
+      "category_name_en": "Smart Money & Saving Stories",
+      "category_name_ur": "بچت اور پیسوں کی سمجھ",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-192..CS-197",
+      "batches": [
+        "batch-40",
+        "batch-41"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-035",
+      "category_order": 35,
+      "category_name_en": "Digital Safety & Screen-Smart Stories",
+      "category_name_ur": "محفوظ اسکرین اور ڈیجیٹل عادات",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-198..CS-203",
+      "batches": [
+        "batch-41",
+        "batch-42"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-036",
+      "category_order": 36,
+      "category_name_en": "Eco-Warriors & Green Planet",
+      "category_name_ur": "ماحول دوست بچے اور سبز زمین",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-204..CS-209",
+      "batches": [
+        "batch-42",
+        "batch-43"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-037",
+      "category_order": 37,
+      "category_name_en": "Muslim Inventors & Golden Age Heroes",
+      "category_name_ur": "مسلم موجد اور سنہری دور کے ہیرو",
+      "part": "Part 2 / Phase 2",
+      "story_count": 7,
+      "story_range": "CS-210..CS-216",
+      "batches": [
+        "batch-43",
+        "batch-44"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-038",
+      "category_order": 38,
+      "category_name_en": "Empathy, Sacrifice & True Friendship",
+      "category_name_ur": "ہمدردی، ایثار اور سچی دوستی",
+      "part": "Part 2 / Phase 2",
+      "story_count": 12,
+      "story_range": "CS-217..CS-228",
+      "batches": [
+        "batch-45",
+        "batch-46",
+        "batch-47"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-039",
+      "category_order": 39,
+      "category_name_en": "Young Detectives & Puzzle Mysteries",
+      "category_name_ur": "ننھے جاسوس اور پہیلیاں",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-229..CS-234",
+      "batches": [
+        "batch-47",
+        "batch-48"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-040",
+      "category_order": 40,
+      "category_name_en": "Little Chefs & Kitchen Adventures",
+      "category_name_ur": "ننھے باورچی اور کچن کے مزے",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-235..CS-240",
+      "batches": [
+        "batch-48",
+        "batch-49"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-041",
+      "category_order": 41,
+      "category_name_en": "Art, Rhythm & Creative Dreams",
+      "category_name_ur": "فن، ترتیب اور تخلیقی خواب",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-241..CS-248",
+      "batches": [
+        "batch-49",
+        "batch-50",
+        "batch-51"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-042",
+      "category_order": 42,
+      "category_name_en": "Coding, Logic & Presence of Mind",
+      "category_name_ur": "کوڈنگ، منطق اور حاضر دماغی",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-249..CS-256",
+      "batches": [
+        "batch-51",
+        "batch-52"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-043",
+      "category_order": 43,
+      "category_name_en": "Farm, Village & Camping Adventures",
+      "category_name_ur": "گاؤں، کھیت اور کیمپنگ کی مہم",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-257..CS-262",
+      "batches": [
+        "batch-53",
+        "batch-54"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-044",
+      "category_order": 44,
+      "category_name_en": "Sibling Bond & Twin Adventures",
+      "category_name_ur": "بہن بھائیوں کی محبت اور شرارتیں",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-263..CS-270",
+      "batches": [
+        "batch-54",
+        "batch-55"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-045",
+      "category_order": 45,
+      "category_name_en": "Bugs, Birds & Backyard Wildlife",
+      "category_name_ur": "کیڑے مکوڑے، پرندے اور باغ کی دنیا",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-271..CS-278",
+      "batches": [
+        "batch-55",
+        "batch-56",
+        "batch-57"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-046",
+      "category_order": 46,
+      "category_name_en": "Health, Hygiene & Strong Bodies",
+      "category_name_ur": "صحت، صفائی اور مضبوط جسم",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-279..CS-286",
+      "batches": [
+        "batch-57",
+        "batch-58"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-047",
+      "category_order": 47,
+      "category_name_en": "Caravan Travels & Silk Road Crafts",
+      "category_name_ur": "قافلوں کا سفر اور شاہراہِ ریشم",
+      "part": "Part 2 / Phase 2",
+      "story_count": 7,
+      "story_range": "CS-287..CS-293",
+      "batches": [
+        "batch-59",
+        "batch-60"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-048",
+      "category_order": 48,
+      "category_name_en": "Funny Mix-Ups & Wacky Days",
+      "category_name_ur": "مزاحیہ گڑبڑ اور عجیب و غریب دن",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-294..CS-301",
+      "batches": [
+        "batch-60",
+        "batch-61"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-049",
+      "category_order": 49,
+      "category_name_en": "Gratitude, Patience & Contentment",
+      "category_name_ur": "شکرگزاری، صبر اور قناعت",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-302..CS-307",
+      "batches": [
+        "batch-62",
+        "batch-63"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-050",
+      "category_order": 50,
+      "category_name_en": "Neighbours, Elders & Community Care",
+      "category_name_ur": "پڑوسی، بزرگ اور محلے کی خدمت",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-308..CS-313",
+      "batches": [
+        "batch-63",
+        "batch-64"
+      ],
+      "source": "User-Sent (100%)"
+    },
+    {
+      "category_code": "C-051",
+      "category_order": 51,
+      "category_name_en": "Time Management, Focus & Goals",
+      "category_name_ur": "وقت کی قدر، توجہ اور ہدف",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-314..CS-319",
+      "batches": [
+        "batch-64",
+        "batch-65"
+      ],
+      "source": "Mixed: CS-314..CS-316 User-Sent (3) + CS-317..CS-319 AI-Generated (3)"
+    },
+    {
+      "category_code": "C-052",
+      "category_order": 52,
+      "category_name_en": "Ramzan Mubarak Stories",
+      "category_name_ur": "رمضان مبارک کی کہانیاں",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-320..CS-327",
+      "batches": [
+        "batch-65",
+        "batch-66",
+        "batch-67"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-053",
+      "category_order": 53,
+      "category_name_en": "Eid-ul-Fitr & Chand Raat Stories",
+      "category_name_ur": "عید الفطر اور چاند رات کی خوشیاں",
+      "part": "Part 2 / Phase 2",
+      "story_count": 7,
+      "story_range": "CS-328..CS-334",
+      "batches": [
+        "batch-67",
+        "batch-68"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-054",
+      "category_order": 54,
+      "category_name_en": "Bakra Eid Celebrations & Kindness",
+      "category_name_ur": "بقرہ عید کی خوشیاں اور ہمدردی",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-335..CS-342",
+      "batches": [
+        "batch-68",
+        "batch-69",
+        "batch-70"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-055",
+      "category_order": 55,
+      "category_name_en": "Jummah Mubarak & Mosque Manners",
+      "category_name_ur": "جمعہ مبارک اور مسجد کے آداب",
+      "part": "Part 2 / Phase 2",
+      "story_count": 7,
+      "story_range": "CS-343..CS-349",
+      "batches": [
+        "batch-70",
+        "batch-71"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-056",
+      "category_order": 56,
+      "category_name_en": "Everyday Good Character & Akhlaq",
+      "category_name_ur": "اچھے اخلاق اور پیاری عادتیں",
+      "part": "Part 2 / Phase 2",
+      "story_count": 8,
+      "story_range": "CS-350..CS-357",
+      "batches": [
+        "batch-71",
+        "batch-72",
+        "batch-73"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-057",
+      "category_order": 57,
+      "category_name_en": "Pakistani Mountains, Rivers & Wonders",
+      "category_name_ur": "پاکستان کے پہاڑ، دریا اور عجائبات",
+      "part": "Part 2 / Phase 2",
+      "story_count": 7,
+      "story_range": "CS-358..CS-364",
+      "batches": [
+        "batch-73",
+        "batch-74"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-058",
+      "category_order": 58,
+      "category_name_en": "Numbers, Shapes & Math Puzzles",
+      "category_name_ur": "گنتی، اشکال اور حساب کے مزے",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-365..CS-370",
+      "batches": [
+        "batch-74",
+        "batch-75"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-059",
+      "category_order": 59,
+      "category_name_en": "Weather, Seasons & Sky Wonders",
+      "category_name_ur": "موسم، بادل اور آسمان کے رنگ",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-371..CS-376",
+      "batches": [
+        "batch-75",
+        "batch-76"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-060",
+      "category_order": 60,
+      "category_name_en": "Confidence, Leadership & Teamwork",
+      "category_name_ur": "خود اعتمادی، قیادت اور ٹیم ورک",
+      "part": "Part 2 / Phase 2",
+      "story_count": 7,
+      "story_range": "CS-377..CS-383",
+      "batches": [
+        "batch-77",
+        "batch-78"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-061",
+      "category_order": 61,
+      "category_name_en": "Books, Libraries & Reading Adventures",
+      "category_name_ur": "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-384..CS-389",
+      "batches": [
+        "batch-78",
+        "batch-79"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-062",
+      "category_order": 62,
+      "category_name_en": "Safe Habits & Everyday Smart Rules",
+      "category_name_ur": "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-390..CS-395",
+      "batches": [
+        "batch-79",
+        "batch-80"
+      ],
+      "source": "AI-Generated (100%)"
+    },
+    {
+      "category_code": "C-063",
+      "category_order": 63,
+      "category_name_en": "Animal Rescue & Wildlife Protection",
+      "category_name_ur": "جانوروں کی حفاظت اور دیکھ بھال",
+      "part": "Part 2 / Phase 2",
+      "story_count": 6,
+      "story_range": "CS-396..CS-401",
+      "batches": [
+        "batch-80",
+        "batch-81"
+      ],
+      "source": "AI-Generated (100%)"
+    }
+  ],
+  "all_81_batches": [
+    {
+      "batch_id": "batch-01",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-001"
+      ],
+      "story_count": 5,
+      "story_range": "CS-001..CS-005",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-02",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-001"
+      ],
+      "story_count": 5,
+      "story_range": "CS-006..CS-010",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-03",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-002"
+      ],
+      "story_count": 5,
+      "story_range": "CS-011..CS-015",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-04",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-002"
+      ],
+      "story_count": 5,
+      "story_range": "CS-016..CS-020",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-05",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-003"
+      ],
+      "story_count": 5,
+      "story_range": "CS-021..CS-025",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-06",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-004"
+      ],
+      "story_count": 5,
+      "story_range": "CS-026..CS-030",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-07",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-005"
+      ],
+      "story_count": 5,
+      "story_range": "CS-031..CS-035",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-08",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-006"
+      ],
+      "story_count": 5,
+      "story_range": "CS-036..CS-040",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-09",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-007"
+      ],
+      "story_count": 5,
+      "story_range": "CS-041..CS-045",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-10",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-008"
+      ],
+      "story_count": 5,
+      "story_range": "CS-046..CS-050",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-11",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-009"
+      ],
+      "story_count": 5,
+      "story_range": "CS-051..CS-055",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-12",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-010"
+      ],
+      "story_count": 5,
+      "story_range": "CS-056..CS-060",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-13",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-011"
+      ],
+      "story_count": 5,
+      "story_range": "CS-061..CS-065",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-14",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-012"
+      ],
+      "story_count": 5,
+      "story_range": "CS-066..CS-070",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-15",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-013"
+      ],
+      "story_count": 5,
+      "story_range": "CS-071..CS-075",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-16",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-014"
+      ],
+      "story_count": 5,
+      "story_range": "CS-076..CS-080",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-17",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-015"
+      ],
+      "story_count": 5,
+      "story_range": "CS-081..CS-085",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-18",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-016"
+      ],
+      "story_count": 5,
+      "story_range": "CS-086..CS-090",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-19",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-017"
+      ],
+      "story_count": 5,
+      "story_range": "CS-091..CS-095",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-20",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-018"
+      ],
+      "story_count": 5,
+      "story_range": "CS-096..CS-100",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-21",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-019"
+      ],
+      "story_count": 5,
+      "story_range": "CS-101..CS-105",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-22",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-020"
+      ],
+      "story_count": 5,
+      "story_range": "CS-106..CS-110",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-23",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-021"
+      ],
+      "story_count": 5,
+      "story_range": "CS-111..CS-115",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-24",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-022"
+      ],
+      "story_count": 5,
+      "story_range": "CS-116..CS-120",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-25",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-023"
+      ],
+      "story_count": 5,
+      "story_range": "CS-121..CS-125",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-26",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-024"
+      ],
+      "story_count": 5,
+      "story_range": "CS-126..CS-130",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-27",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-025"
+      ],
+      "story_count": 5,
+      "story_range": "CS-131..CS-135",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-28",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-026"
+      ],
+      "story_count": 5,
+      "story_range": "CS-136..CS-140",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-29",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-026",
+        "C-027"
+      ],
+      "story_count": 5,
+      "story_range": "CS-141..CS-145",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-30",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-027",
+        "C-028"
+      ],
+      "story_count": 5,
+      "story_range": "CS-146..CS-150",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-31",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-028"
+      ],
+      "story_count": 5,
+      "story_range": "CS-151..CS-155",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-32",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-028",
+        "C-029"
+      ],
+      "story_count": 5,
+      "story_range": "CS-156..CS-160",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-33",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-029",
+        "C-030"
+      ],
+      "story_count": 5,
+      "story_range": "CS-161..CS-165",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-34",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-030"
+      ],
+      "story_count": 5,
+      "story_range": "CS-166..CS-170",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-35",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-031"
+      ],
+      "story_count": 5,
+      "story_range": "CS-171..CS-175",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-36",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-031",
+        "C-032"
+      ],
+      "story_count": 5,
+      "story_range": "CS-176..CS-180",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-37",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-032",
+        "C-033"
+      ],
+      "story_count": 5,
+      "story_range": "CS-181..CS-185",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-38",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-033"
+      ],
+      "story_count": 5,
+      "story_range": "CS-186..CS-190",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-39",
+      "part": "Part 1 / Phase 1",
+      "phase": "Phase 1 (User-Sent)",
+      "categories": [
+        "C-033"
+      ],
+      "story_count": 1,
+      "story_range": "CS-191..CS-191",
+      "copyright_safe_count": 1
+    },
+    {
+      "batch_id": "batch-40",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-034"
+      ],
+      "story_count": 5,
+      "story_range": "CS-192..CS-196",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-41",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-034",
+        "C-035"
+      ],
+      "story_count": 5,
+      "story_range": "CS-197..CS-201",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-42",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-035",
+        "C-036"
+      ],
+      "story_count": 5,
+      "story_range": "CS-202..CS-206",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-43",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-036",
+        "C-037"
+      ],
+      "story_count": 5,
+      "story_range": "CS-207..CS-211",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-44",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-037"
+      ],
+      "story_count": 5,
+      "story_range": "CS-212..CS-216",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-45",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-038"
+      ],
+      "story_count": 5,
+      "story_range": "CS-217..CS-221",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-46",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-038"
+      ],
+      "story_count": 5,
+      "story_range": "CS-222..CS-226",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-47",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-038",
+        "C-039"
+      ],
+      "story_count": 5,
+      "story_range": "CS-227..CS-231",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-48",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-039",
+        "C-040"
+      ],
+      "story_count": 5,
+      "story_range": "CS-232..CS-236",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-49",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-040",
+        "C-041"
+      ],
+      "story_count": 5,
+      "story_range": "CS-237..CS-241",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-50",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-041"
+      ],
+      "story_count": 5,
+      "story_range": "CS-242..CS-246",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-51",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-041",
+        "C-042"
+      ],
+      "story_count": 5,
+      "story_range": "CS-247..CS-251",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-52",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-042"
+      ],
+      "story_count": 5,
+      "story_range": "CS-252..CS-256",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-53",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-043"
+      ],
+      "story_count": 5,
+      "story_range": "CS-257..CS-261",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-54",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-043",
+        "C-044"
+      ],
+      "story_count": 5,
+      "story_range": "CS-262..CS-266",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-55",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-044",
+        "C-045"
+      ],
+      "story_count": 5,
+      "story_range": "CS-267..CS-271",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-56",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-045"
+      ],
+      "story_count": 5,
+      "story_range": "CS-272..CS-276",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-57",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-045",
+        "C-046"
+      ],
+      "story_count": 5,
+      "story_range": "CS-277..CS-281",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-58",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-046"
+      ],
+      "story_count": 5,
+      "story_range": "CS-282..CS-286",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-59",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-047"
+      ],
+      "story_count": 5,
+      "story_range": "CS-287..CS-291",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-60",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-047",
+        "C-048"
+      ],
+      "story_count": 5,
+      "story_range": "CS-292..CS-296",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-61",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-048"
+      ],
+      "story_count": 5,
+      "story_range": "CS-297..CS-301",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-62",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-049"
+      ],
+      "story_count": 5,
+      "story_range": "CS-302..CS-306",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-63",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-049",
+        "C-050"
+      ],
+      "story_count": 5,
+      "story_range": "CS-307..CS-311",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-64",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2A (User-Sent)",
+      "categories": [
+        "C-050",
+        "C-051"
+      ],
+      "story_count": 5,
+      "story_range": "CS-312..CS-316",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-65",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-051",
+        "C-052"
+      ],
+      "story_count": 5,
+      "story_range": "CS-317..CS-321",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-66",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-052"
+      ],
+      "story_count": 5,
+      "story_range": "CS-322..CS-326",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-67",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-052",
+        "C-053"
+      ],
+      "story_count": 5,
+      "story_range": "CS-327..CS-331",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-68",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-053",
+        "C-054"
+      ],
+      "story_count": 5,
+      "story_range": "CS-332..CS-336",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-69",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-054"
+      ],
+      "story_count": 5,
+      "story_range": "CS-337..CS-341",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-70",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-054",
+        "C-055"
+      ],
+      "story_count": 5,
+      "story_range": "CS-342..CS-346",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-71",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-055",
+        "C-056"
+      ],
+      "story_count": 5,
+      "story_range": "CS-347..CS-351",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-72",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-056"
+      ],
+      "story_count": 5,
+      "story_range": "CS-352..CS-356",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-73",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-056",
+        "C-057"
+      ],
+      "story_count": 5,
+      "story_range": "CS-357..CS-361",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-74",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-057",
+        "C-058"
+      ],
+      "story_count": 5,
+      "story_range": "CS-362..CS-366",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-75",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-058",
+        "C-059"
+      ],
+      "story_count": 5,
+      "story_range": "CS-367..CS-371",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-76",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-059"
+      ],
+      "story_count": 5,
+      "story_range": "CS-372..CS-376",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-77",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-060"
+      ],
+      "story_count": 5,
+      "story_range": "CS-377..CS-381",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-78",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-060",
+        "C-061"
+      ],
+      "story_count": 5,
+      "story_range": "CS-382..CS-386",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-79",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-061",
+        "C-062"
+      ],
+      "story_count": 5,
+      "story_range": "CS-387..CS-391",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-80",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-062",
+        "C-063"
+      ],
+      "story_count": 5,
+      "story_range": "CS-392..CS-396",
+      "copyright_safe_count": 5
+    },
+    {
+      "batch_id": "batch-81",
+      "part": "Part 2 / Phase 2",
+      "phase": "Phase 2B (AI-Generated)",
+      "categories": [
+        "C-063"
+      ],
+      "story_count": 5,
+      "story_range": "CS-397..CS-401",
+      "copyright_safe_count": 5
+    }
+  ]
+}

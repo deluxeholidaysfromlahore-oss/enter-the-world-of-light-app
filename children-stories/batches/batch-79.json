@@ -1,0 +1,324 @@
+{
+  "batch_id": "batch-79",
+  "category_code": [
+    "C-061",
+    "C-062"
+  ],
+  "story_codes": [
+    "CS-387",
+    "CS-388",
+    "CS-389",
+    "CS-390",
+    "CS-391"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-387",
+      "category_code": "C-061",
+      "story_number_in_category": 4,
+      "topic": "Reading Stories Aloud to Grandpa",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-387-EN",
+          "dir": "ltr",
+          "title": "Rayyan's Sunset Veranda Story Hour",
+          "story": "Stepping softly onto the cool shady veranda after finishing afternoon homework, nine-year-old Rayyan noticed dear Grandpa Bashir setting down his thick reading spectacles gently beside a steaming cup of green cardamom tea! Years of joyful storytelling had slowly made tiny book print tire Grandpa's eyes after sunset! Feeling a warm spark of affection right away, cheerful Rayyan dashed inside his bedroom and returned proudly carrying two beloved adventure books tucked snugly under one arm! Pulling a small wooden stool beside Grandpa's comfortable cushioned wicker chair, eager Rayyan asked politely if Grandpa felt like listening to a live afternoon story show! Lighting up with a bright affectionate smile, Grandpa leaned back peacefully closing his tired eyes! Reading each crisp sentence aloud clearly—pausing smoothly at commas, whispering gently for sneaky mountain foxes, and chuckling warmly for clumsy travelers—thoughtful Rayyan brought every printed page alive right across the quiet courtyard! Soon little sister Sara tiptoed quietly onto the woven rug too, listening enchanted beside smiling Grandpa! Clapping softly as the final chapter closed warmly before Maghrib evening breeze cooled the garden, grateful Grandpa hugged Rayyan fondly, turning reading aloud into their happiest daily porch tradition!",
+          "moral": "Reading stories aloud with warmth rests elders' tired eyes and fills quiet evenings with shared family joy.",
+          "word_count": 192
+        },
+        "ur": {
+          "lang_code": "CS-387-UR",
+          "dir": "rtl",
+          "title": "دادا جان کو بلند آواز سے کہانیاں سنانا",
+          "story": "دوپہر کا ہوم ورک مکمل کر کے ٹھنڈے سایہ دار برآمدے میں قدم رکھتے ہوئے نو سالہ ریان نے دیکھا کہ پیارے دادا بشیر سبز الائچی والی بھاپ اڑاتی چائے کے پاس اپنی موٹی عینک آرام سے رکھ رہے ہیں! برسوں کی محبت بھری پڑھائی کے بعد اب شام ڈھلنے پر کتاب کے چھوٹے حروف دادا جان کی آنکھوں کو جلد تھکا دیتے تھے! دل میں محبت کا گرم جذبہ محسوس کرتے ہی خوش مزاج ریان فوراً اپنے کمرے میں دوڑا اور بغل میں دو پسندیدہ مہم جوئی کی کتابیں لے کر واپس آیا! دادا جان کی آرام دہ بید کی کرسی کے پاس لکڑی کا چھوٹا اسٹول کھسکا کر شوقین ریان نے ادب سے پوچھا کہ کیا دادا جان آج دوپہر کی کہانی سننا پسند کریں گے؟ محبت بھری مسکراہٹ سے چمک کر دادا جان نے تکیے سے ٹیک لگائی اور آنکھیں بند کر لیں! ریان نے ہر جملہ صاف اور بلند آواز سے پڑھا—کوموں پر رکتے ہوئے، چالاک پہاڑی لومڑی کے لیے سرگوشی کرتے اور مسافروں کے لیے ہنستے ہوئے! جلد ہی ننھی بہن سارہ بھی چپکے سے دری پر آ بیٹھی، اور دادا جان نے ریان کو گلے لگا کر اسے روز کی پیاری عادت بنا لیا!",
+          "moral": "بلند آواز اور محبت سے کہانیاں سنانا بزرگوں کی تھکی آنکھوں کو آرام دیتا ہے اور شاموں کو خاندانی خوشیوں سے بھر دیتا ہے۔",
+          "word_count": 200
+        },
+        "rmu": {
+          "lang_code": "CS-387-RMU",
+          "dir": "ltr",
+          "title": "Dada Jaan Ko Buland Aawaz Se Kahaniyan Sunana",
+          "story": "Dopehar ka homework mukammal kar ke thande sayadar baramde mein qadam rakhte hue nau saala Rayyan ne dekha ke pyare Dada Bashir sabz elaichi wali bhaap udati chai ke paas apni moti ainak aaram se rakh rahe hain! Barson ki mohabbat bhari padhai ke baad ab shaam dhalne par kitab ke chote haroof Dada Jaan ki aankhon ko jald thaka dete the! Dil mein mohabbat ka garam jazba mehsoos karte hi khush-mizaj Rayyan fauran apne kamre mein dauda aur baghal mein do pasandeeda muhim-jooi ki kitabein le kar wapas aaya! Dada Jaan ki aaram-deh baid ki kursi ke paas lakri ka chota stool khiska kar shauqeen Rayyan ne adab se poocha ke kya Dada Jaan aaj dopehar ki kahani sunna pasand karenge? Mohabbat bhari muskurahat se chamak kar Dada Jaan ne takiye se taik lagayi aur aankhein band kar lein! Rayyan ne har jumla saaf aur buland aawaz se padha—komon par rukte hue, chaalak pahadi lomdi ke liye sargoshi karte aur musafiron ke liye hanste hue! Jald hi nanhi behan Sara bhi chupke se dari par aa baithi, aur Dada Jaan ne Rayyan ko gale laga kar ise roz ki pyari aadat bana liya!",
+          "moral": "Buland aawaz aur mohabbat se kahaniyan sunana buzurgon ki thaki aankhon ko aaram deta hai aur shaamon ko khandani khushiyon se bhar deta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "reading stories aloud grandpa story",
+          "caring elders family reading kids tale",
+          "books libraries reading app",
+          "ages 6 to 10",
+          "reading stories aloud to grandpa story",
+          "rayyans sunset veranda story hour kids story",
+          "books, libraries & reading adventures",
+          "reading stories aloud with warmth moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-387 kids story"
+        ],
+        "ur_rmu": [
+          "دادا جان کو بلند آواز سے کہانیاں سنانا کہانی",
+          "بزرگوں کا احترام اور مطالعہ",
+          "dada jaan ko buland aawaz se kahaniyan sunana kahani",
+          "bachon ki reading stories",
+          "دادا جان کو بلند آواز سے کہانیاں سنانا",
+          "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+          "dada jaan ko buland aawaz se kahaniyan sunana",
+          "kitabein, libraries aur mutale ki duniya",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-388",
+      "category_code": "C-061",
+      "story_number_in_category": 5,
+      "topic": "Why Library Books Need Gentle Hands",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-388-EN",
+          "dir": "ltr",
+          "title": "Hira's Clean-Hands Wildlife Atlas Promise",
+          "story": "Hurrying happily toward the sunny wooden breakfast table on Friday morning, eight-year-old Hira propped her brand-new borrowed school Wildlife Atlas straight beside a plate of buttery warm parathas and sweet mango jam! Excited to spot painted snow leopards right away while chewing warm bites, careless Hira almost turned a glossy white paper page using jam-sticky fingers! Catching her hand softly just in time with a gentle smile, caring Auntie Farhana invited Hira to pause calmly for one quiet kitchen minute! Pointing kindly at the stamped purple library card tucked inside the front sleeve showing twelve future students waiting eagerly next month, Auntie explained gently why shared library books need clean dry gentle hands! Sticky breakfast butter leaves permanent greasy spots, bending hard covers completely backward cracks glued bindings loose, and resting heavy mugs across crisp pages wrinkles illustrations forever! Washing both hands thoroughly with soap afterward, drying them cleanly on a fresh cotton towel, laying the atlas gently flat atop her spotless study desk, and placing a crisp ribbon bookmark inside, careful Hira read delightedly—protecting wild animal pages cleanly for fifty grateful readers ahead!",
+          "moral": "Keeping hands clean, dry, and gentle protects shared library books so dozens of future readers can enjoy crisp clean pages.",
+          "word_count": 184
+        },
+        "ur": {
+          "lang_code": "CS-388-UR",
+          "dir": "rtl",
+          "title": "لائبریری کی کتابوں کو پیار سے تھامنا",
+          "story": "جمعہ کی صبح دھوپ والی لکڑی کی ناشتے کی میز کی طرف خوشی سے دوڑتے ہوئے آٹھ سالہ حرا نے اسکول سے ادھار لی گئی جنگلی حیات کی بالکل نئی کتاب گرم پراٹھوں اور میٹھے آم کے جیم کی پلیٹ کے عین برابر رکھ دی! نوالے چباتے ہوئے برفانی چیتوں کی تصویر فوراً دیکھنے کی جلدی میں لاپرواہ حرا جیم لگی انگلیوں سے سفید چمکدار صفحہ پلٹنے ہی والی تھی! عین وقت پر پیار بھری مسکراہٹ کے ساتھ اس کا ہاتھ نرمی سے روک کر مہربان فرحانہ خالہ نے حرا کو ایک منٹ رک کر سوچنے کو کہا! اگلے صفحے پر لگے جامنی لائبریری کارڈ کی طرف اشارہ کرتے ہوئے، جس پر آگے آنے والے بارہ طلبہ کی باری درج تھی، خالہ نے سمجھایا کہ مشترکہ کتابوں کو صاف اور خشک ہاتھوں کی ضرورت کیوں ہوتی ہے! مکھن اور جیم کے داغ ہمیشہ رہتے ہیں، جلد کو الٹا موڑنے سے سلائی ٹوٹ جاتی ہے اور بھاری برتن صفحوں پر شکنیں ڈال دیتے ہیں! فوراً صابن سے ہاتھ دھو کر صاف تولیے سے خشک کرتے ہوئے حرا نے کتاب اپنی صاف میز پر رکھی تاکہ آنے والے پچاس قارئین بھی اسے بالکل نیا پائیں!",
+          "moral": "ہاتھوں کو صاف، خشک اور نرم رکھنا لائبریری کی مشترکہ کتابوں کو محفوظ رکھتا ہے تاکہ درجنوں طلبہ صاف صفحے پڑھ سکیں۔",
+          "word_count": 193
+        },
+        "rmu": {
+          "lang_code": "CS-388-RMU",
+          "dir": "ltr",
+          "title": "Library Ki Kitabon Ko Pyar Se Thaamna",
+          "story": "Jummah ki subah dhoop wali lakri ki nashte ki mez ki taraf khushi se daudte hue aath saala Hira ne school se udhar li gayi jangli hayat ki bilkul nayi kitab garam parathon aur meethay aam ke jam ki plate ke ain barabar rakh di! Niwale chabate hue barfani cheeton ki tasweer fauran dekhne ki jaldi mein laparwah Hira jam lagi ungliyon se safed chamakdar safha palatne hi wali thi! Ain waqt par pyar bhari muskurahat ke sath uska haath narmi se rok kar meherban Farhana Khala ne Hira ko ek minute ruk kar sochne ko kaha! Agle safhe par lage jamni library card ki taraf ishara karte hue, jis par aage aane wale barah talaba ki baari darj thi, Khala ne samjhaya ke mushtaraka kitabon ko saaf aur khushk haathon ki zaroorat kyun hoti hai! Makhan aur jam ke daagh hamesha rehte hain, jild ko ulta modne se silayi toot jaati hai aur bhaari bartan safhon par shikanien daal dete hain! Fauran saban se haath dho kar saaf tauliye se khushk karte hue Hira ne kitab apni saaf mez par rakhi taake aane wale pachas qarieen bhi use bilkul naya payein!",
+          "moral": "Haathon ko saaf, khushk aur narm rakhna library ki mushtaraka kitabon ko mehfooz rakhta hai taake darjanon talaba saaf safhe padh sakein.",
+          "word_count": 192
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "why library books gentle hands story",
+          "clean hands book care kids tale",
+          "books libraries reading app",
+          "ages 6 to 10",
+          "why library books need gentle hands story",
+          "hiras clean-hands wildlife atlas promise kids story",
+          "books, libraries & reading adventures",
+          "little chefs cooking kids story",
+          "keeping hands clean dry and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-388 kids story"
+        ],
+        "ur_rmu": [
+          "لائبریری کی کتابوں کو پیار سے تھامنا کہانی",
+          "کتابوں کی صفائی اور دیکھ بھال",
+          "library ki kitabon ko pyar se thaamna kahani",
+          "bachon ki reading stories",
+          "لائبریری کی کتابوں کو پیار سے تھامنا",
+          "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+          "library ki kitabon ko pyar se thaamna",
+          "kitabein, libraries aur mutale ki duniya",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-389",
+      "category_code": "C-061",
+      "story_number_in_category": 6,
+      "topic": "Traveling the World Inside One Book",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-389-EN",
+          "dir": "ltr",
+          "title": "Bilal's Cozy Rainy-Day Atlas Voyage",
+          "story": "Pressing his chin gloomily against cool dining windowpanes while thick gray Saturday rainstorms tapped steadily against backyard rooftops, ten-year-old Bilal let out one long disappointed sigh! Heavy morning puddles had just canceled their long-awaited family road trip to Uncle Tariq's hillside fruit orchard! Seeing her enthusiastic young explorer slouch quietly beside his packed small travel bag, smiling Mother reached high toward the hallway oak bookshelf and handed Bilal one thick illustrated volume titled *Wonders Across Seven Lands*! Raising an eyebrow doubtfully while curling snugly onto soft maroon armchair cushions beside warm spiced tea, curious Bilal opened crisp glossy pages—and suddenly forgot raining windowpanes completely! Within twenty thrilling minutes, quiet pages carried imaginative Bilal sailing smoothly past green cedar slopes, wandering colorful Moroccan spice bazaars smelling of cinnamon bark, crossing towering stone bridges high above winding snowy valleys, and waving beside bustling colorful Japanese wooden lantern streets! Turning the final gleaming map page happily right as golden late-afternoon sunshine finally peeked cheerfully between clearing gray storm clouds outside, beaming Bilal hugged smiling Mother warmly—amazed how one single vivid book grants joyful borderless world journeys right from home!",
+          "moral": "One rich book opens endless doors across oceans and mountains, letting curious minds travel the whole world without leaving home.",
+          "word_count": 186
+        },
+        "ur": {
+          "lang_code": "CS-389-UR",
+          "dir": "rtl",
+          "title": "ایک کتاب کے اندر دنیا کی سیر",
+          "story": "ہفتے کی صبح کمرے کی ٹھنڈی کھڑکی کے شیشے پر ٹھوڑی ٹکائے دس سالہ بلال نے باہر چھتوں پر برستی تیز سرمئی بارش کو دیکھ کر اداس آہ بھری! گلیوں میں بھرے بارش کے پانی نے طارق چچا کے پہاڑی پھلوں کے باغ کا انتظار کردہ خاندانی سفر منسوخ کر دیا تھا! اپنے پرجوش چھوٹے مسافر کو بند سفری بیگ کے پاس مایوس بیٹھا دیکھ کر مسکراتی امی نے دالان کی اونچی الماری سے تصویروں والی ایک موٹی کتاب نکال کر بلال کو تھما دی جس کا عنوان تھا *سات سرزمینوں کے عجائبات*! گرم مصالحہ دار چائے کے پاس نرم مہرون کرسی پر سمٹ کر بیٹھے متجسس بلال نے جیسے ہی چمکدار صفحے پلٹے تو باہر برستی بارش کو بالکل بھول گیا! بیس دلچسپ منٹوں میں الفاظ اور تصویروں نے بلال کو سرسبز دیودار کی ڈھلوانوں، دارچینی کی خوشبو والے رنگین مراکشی بازاروں، برفیلی وادیوں کے پتھریلے پلوں اور جاپان کی لکڑی کی لالٹینوں والی گلیوں کی سیر کرا دی! آخری چمکدار نقشے کا صفحہ خوشی سے پلٹتے ہی جب باہر بادلوں کے پیچھے سے سنہری دھوپ جھانکنے لگی تو خوش بلال نے مسکراتی امی کو محبت سے گلے لگا کر شکریہ ادا کیا کہ ایک اچھی کتاب گھر بیٹھے پوری دنیا گھما دیتی ہے!",
+          "moral": "ایک خوبصورت کتاب سمندروں اور پہاڑوں کے پار بے شمار دروازے کھول کر متجسس ذہنوں کو گھر بیٹھے پوری دنیا کی سیر کرا دیتی ہے۔",
+          "word_count": 205
+        },
+        "rmu": {
+          "lang_code": "CS-389-RMU",
+          "dir": "ltr",
+          "title": "Ek Kitab Ke Andar Duniya Ki Sair",
+          "story": "Hafte ki subah kamre ki thandi khidki ke sheeshe par thodi tikaye das saala Bilal ne bahar chhaton par barasti tez surmai barish ko dekh kar udaas aah bhari! Galiyon mein bhare barish ke paani ne Tariq Chacha ke pahadi phalon ke bagh ka intezar-karda khandani safar mansookh kar diya tha! Apne pur-josh chote musafir ko band safari bag ke paas mayoos baitha dekh kar muskurati Ammi ne dalan ki oonchi almari se tasweeron wali ek moti kitab nikaal kar Bilal ko thama di jiska unwan tha *Saat Sarzameenon Ke Ajaibat*! Garam masala-daar chai ke paas narm maroon kursi par simat kar baithe mutajassis Bilal ne jaise hi chamakdar safhe palate toh bahar barasti barish ko bilkul bhool gaya! Bees dilchasp minuton mein alfaaz aur tasweeron ne Bilal ko sarsabz deodar ki dhalwanon, darchini ki khushbu wale rangeen Marakashi bazaaron, barfeeli wadiyon ke pathreele pulon aur Japan ki lakri ki laltainon wali galiyon ki sair kara di! Aakhri chamakdar naqshe ka safha khushi se palatte hi jab bahar badalon ke peeche se sunehri dhoop jhaankne lagi toh khush Bilal ne muskurati Ammi ko mohabbat se gale laga kar shukriya ada kiya ke ek achi kitab ghar baithe poori duniya ghuma deti hai!",
+          "moral": "Ek khoobsurat kitab samandaron aur pahadon ke paar be-shumar darwaze khol kar mutajassis zehnon ko ghar baithe poori duniya ki sair kara deti hai.",
+          "word_count": 202
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "traveling world inside book story",
+          "imagination reading adventure kids tale",
+          "books libraries reading app",
+          "ages 6 to 10",
+          "traveling the world inside one book story",
+          "bilals cozy rainy-day atlas voyage kids story",
+          "books, libraries & reading adventures",
+          "one rich book opens endless moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-389 kids story"
+        ],
+        "ur_rmu": [
+          "ایک کتاب کے اندر دنیا کی سیر کہانی",
+          "مطالعے اور تصور کی دنیا",
+          "ek kitab ke andar duniya ki sair kahani",
+          "bachon ki reading stories",
+          "ایک کتاب کے اندر دنیا کی سیر",
+          "کتابیں، لائبریریاں اور مطالعے کی دنیا",
+          "ek kitab ke andar duniya ki sair",
+          "kitabein, libraries aur mutale ki duniya",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-390",
+      "category_code": "C-062",
+      "story_number_in_category": 1,
+      "topic": "Look Left, Look Right Before Crossing",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-390-EN",
+          "dir": "ltr",
+          "title": "Saad's Three-Second Curb Stop Rule",
+          "story": "Playing gentle evening catch along the wide sunny brick sidewalk beside Rose Lane Park, seven-year-old Saad swung eagerly—sending his bouncy bright orange rubber ball rolling swiftly off paved stone right toward the quiet neighborhood street! Instinctively lifting one sneakered foot immediately to sprint blindly straight into asphalt after his escaping ball, hasty Saad froze suddenly hearing ten-year-old sister Amina's crisp steady voice calling clearly: \"Curb freeze first, Saad!\" Catching his breath calmly right along the raised concrete curbstone without stepping one tiny toe into asphalt, observant Saad watched an unseen silent electric scooter glide swiftly past just three paces down the lane! Heart beating fast with sudden relief while holding Amina's calm hand snugly, thoughtful Saad learned Father's golden four-beat street crossing rule by heart: stop completely at the curb edge, look left carefully, look right carefully, look left one last check—and listen closely for quiet wheels hidden behind parked cars! Seeing both asphalt lanes completely clear moments later, safe Saad walked calmly out alongside Amina to retrieve his bright orange ball—promising never to chase rolling toys onto roads blindly again!",
+          "moral": "Stopping at the curb to look left, look right, and look left again keeps young walkers safe from unseen passing traffic.",
+          "word_count": 181
+        },
+        "ur": {
+          "lang_code": "CS-390-UR",
+          "dir": "rtl",
+          "title": "پار کرنے سے پہلے بائیں اور دائیں دیکھو",
+          "story": "روز لین پارک کے پاس چوڑی دھوپ والی اینٹوں کی پگڈنڈی پر شام کو کیچ کھیلتے ہوئے سات سالہ سعد نے زور سے گیند اچھالی—جس سے اس کی اچھلتی چمکدار نارنجی ربڑ کی گیند پھسل کر خاموش محلے کی سڑک کی طرف لڑھک گئی! اپنی بھاگتی گیند پکڑنے کے لیے بغیر دیکھے فوراً پکی سڑک پر دوڑنے ہی والا جلدباز سعد دس سالہ بہن آمنہ کی صاف اور مضبوط آواز سن کر رک گیا: \"پہلے کنارے پر رکو، سعد!\" پکے فٹ پاتھ کے کنارے پر بغیر ایک قدم سڑک پر رکھے سانس لیتے ہوئے ہوشیار سعد نے دیکھا کہ چند قدم کے فاصلے سے ایک خاموش الیکٹرک اسکوٹر تیزی سے گزر گئی! دل کی تیز دھڑکن کے ساتھ سکھ کا سانس لے کر آمنہ کا ہاتھ مضبوطی سے تھامتے ہوئے سعد نے ابو کا چار قدمی سنہری اصول دل سے یاد کر لیا: کنارے پر رکو، پہلے بائیں دیکھو، پھر دائیں دیکھو، پھر دوبارہ بائیں دیکھو اور کھڑی گاڑیوں کے پیچھے سے آنے والے خاموش پہیوں کی آواز غور سے سنو! چند لمحوں بعد دونوں طرف سڑک خالی دیکھ کر محفوظ سعد آمنہ کے ساتھ آرام سے چل کر گیند لایا اور کبھی اندھا دھند سڑک پر نہ بھاگنے کا پکا وعدہ کیا!",
+          "moral": "سڑک کے کنارے رک کر بائیں، دائیں اور دوبارہ بائیں دیکھنا بچوں کو اچانک آنے والی گاڑیوں سے ہمیشہ محفوظ رکھتا ہے۔",
+          "word_count": 203
+        },
+        "rmu": {
+          "lang_code": "CS-390-RMU",
+          "dir": "ltr",
+          "title": "Paar Karne Se Pehle Bayein Aur Dayein Dekho",
+          "story": "Rose Lane Park ke paas chaudi dhoop wali eenton ki pagdandi par shaam ko catch khelte hue saat saala Saad ne zor se gaind uchhali—jisse uski uchhalti chamakdar narangi rubber ki gaind phisal kar khamosh mohalle ki sadak ki taraf ludhak gayi! Apni bhaagti gaind pakadne ke liye baghair dekhe fauran pakki sadak par daudne hi wala jald-baaz Saad das saala behan Amina ki saaf aur mazboot aawaz sun kar ruk gaya: \"Pehle kinare par ruko, Saad!\" Pakke footpath ke kinare par baghair ek qadam sadak par rakhe saans lete hue hoshyar Saad ne dekha ke chand qadam ke faasle se ek khamosh electric scooter tezi se guzar gayi! Dil ki tez dhadkan ke sath sukh ka saans le kar Amina ka haath mazbooti se thaamte hue Saad ne Abbu ka chaar-qadmi sunehri usool dil se yaad kar liya: kinare par ruko, pehle bayein dekho, phir dayein dekho, phir dobara bayein dekho aur khadi gadiyon ke peeche se aane wale khamosh pahiyon ki aawaz ghaur se suno! Chand lamhon baad dono taraf sadak khaali dekh kar mehfooz Saad Amina ke sath aaram se chal kar gaind laya aur kabhi andha-dhund sadak par na bhaagne ka pakka wada kiya!",
+          "moral": "Sadak ke kinare ruk kar bayein, dayein aur dobara bayein dekhna bachon ko achanak aane wali gadiyon se hamesha mehfooz rakhta hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "look left look right crossing story",
+          "street curb safety rules kids tale",
+          "safe habits smart rules app",
+          "ages 6 to 10",
+          "look left look right before crossing story",
+          "saads three-second curb stop rule kids story",
+          "safe habits & everyday smart rules",
+          "stopping at the curb to moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-390 kids story"
+        ],
+        "ur_rmu": [
+          "پار کرنے سے پہلے بائیں اور دائیں دیکھو کہانی",
+          "سڑک پار کرنے کے محفوظ اصول",
+          "paar karne se pehle bayein aur dayein dekho kahani",
+          "bachon ki safety stories",
+          "پار کرنے سے پہلے بائیں اور دائیں دیکھو",
+          "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+          "paar karne se pehle bayein aur dayein dekho",
+          "hifazati tadabeer aur rozmarra hoshyari",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-391",
+      "category_code": "C-062",
+      "story_number_in_category": 2,
+      "topic": "Staying Inside the Safe Market Boundary",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-391-EN",
+          "dir": "ltr",
+          "title": "Laiba's Blue-Awning Market Stay Rule",
+          "story": "Walking happily beside caring Mother down bustling Friday evening Anarkali Cloth Bazaar shimmering with colorful embroidered ribbons and warm spice lanterns, eight-year-old Laiba squeezed Mother's soft cotton purse strap snugly! Before stepping inside busy market lanes, wise Mother had pointed out one clear smart family rule: always stay squarely inside the safe shaded cloth stall boundary under the bright blue canvas awning where both could spot one another instantly! Minutes later while Mother checked shiny copper curtain rings neatly inside Uncle Rashid's shop, a cheerful street seller rolled past holding sparkling rainbow paper pinwheels glowing under golden bulbs! Nearly stepping excitedly around three crowded fabric stalls to chase the colorful pinwheel cart out into busy intersections, cautious Laiba caught herself immediately recalling Mother's calm safety rule! Staying securely beside the bright blue striped stall pillar right where Mother could spot her bright yellow headscarf effortlessly, patient Laiba smiled politely watching bright pinwheels pass calmly by! Turning joyfully minutes later after paying neatly, relieved Mother hugged Laiba proudly—praising her smart patience and gifting her one cheerful rainbow pinwheel straight from the corner stall for staying safely inside market boundaries!",
+          "moral": "Staying within agreed market sightlines keeps children safe in busy crowds and spares families scary worry.",
+          "word_count": 188
+        },
+        "ur": {
+          "lang_code": "CS-391-UR",
+          "dir": "rtl",
+          "title": "بازار میں محفوظ حدود کے اندر رہنا",
+          "story": "جمعہ کی شام رنگین کڑھائی والے ربن اور مصالحوں کی چمکتی روشنیوں سے سجے مصروف انارکلی کپڑا بازار میں مہربان امی کے ساتھ خوشی سے چلتے ہوئے آٹھ سالہ لائبہ نے امی کے سوتی پرس کی پٹی مضبوطی سے تھام رکھی تھی! مصروف گلیوں میں داخل ہونے سے پہلے عقلمند امی نے خاندان کا ایک واضح محفوظ اصول طے کیا تھا: ہمیشہ چمکدار نیلے سائبان والی کپڑے کی دکان کے اندر ہی رہنا ہے جہاں دونوں ایک دوسرے کو فوراً دیکھ سکیں! چند منٹ بعد جب امی راشد چچا کی دکان میں پردوں کے پیتل کے چھلے دیکھ رہی تھیں، ایک خوش مزاج ٹھیلے والا سنہری بلبوں تلے چمکتی قوس قزح جیسی کاغذی پھرکیاں لے کر گزرا! ہجوم میں تین دکانوں کے پیچھے دوڑ کر چوراہے تک جانے ہی والی لائبہ فوراً امی کا حفاظتی اصول یاد کر کے رک گئی! نیلے دھاری دار ستون کے پاس محفوظ کھڑے رہ کر جہاں امی اس کا چمکدار پیلا دوپٹہ آسانی سے دیکھ سکیں، صابر لائبہ نے مسکرا کر پھرکیوں کو گزرتے دیکھا! خریداری مکمل ہونے پر خوش امی نے لائبہ کو فخر سے گلے لگایا اور محفوظ حد میں رہنے پر کونے سے خود اسے ایک پیاری پھرکی دلوائی!",
+          "moral": "طے شدہ محفوظ حدود اور والدین کی نظر کے اندر رہنا بھیڑ بھاڑ والے بازار میں بچوں کو محفوظ اور خاندان کو مطمئن رکھتا ہے۔",
+          "word_count": 198
+        },
+        "rmu": {
+          "lang_code": "CS-391-RMU",
+          "dir": "ltr",
+          "title": "Bazaar Mein Mehfooz Hudood Ke Andar Rehna",
+          "story": "Jummah ki shaam rangeen kadhai wale ribbon aur masalon ki chamakti roshniyon se saje masroof Anarkali kapra bazaar mein meherban Ammi ke sath khushi se chalte hue aath saala Laiba ne Ammi ke sooti purse ki patti mazbooti se thaam rakhi thi! Masroof galiyon mein dakhil hone se pehle aqalmand Ammi ne khandan ka ek wazeh mehfooz usool tai kiya tha: hamesha chamakdar neele saibaan wali kapre ki dukaan ke andar hi rehna hai jahan dono ek doosre ko fauran dekh sakein! Chand minute baad jab Ammi Rashid Chacha ki dukaan mein pardon ke peetal ke chhalle dekh rahi thin, ek khush-mizaj thele wala sunehri bulbon tale chamakti qaus-e-qazah jaisi kaghazi phirkiyan le kar guzra! Hujoom mein teen dukaanon ke peeche daud kar chauraha tak jaane hi wali Laiba fauran Ammi ka hifazati usool yaad kar ke ruk gayi! Neele dhari-daar sutoon ke paas mehfooz khade reh kar jahan Ammi uska chamakdar peela dupatta aasani se dekh sakein, sabir Laiba ne muskura kar phirkiyon ko guzarte dekha! Khareedari mukammal hone par khush Ammi ne Laiba ko fakhr se gale lagaya aur mehfooz hadd mein rehne par kone se khud use ek pyari phirki dilwayi!",
+          "moral": "Tai-shuda mehfooz hudood aur walidain ki nazar ke andar rehna bheed-bhaad wale bazaar mein bachon ko mehfooz aur khandan ko mutmain rakhta hai.",
+          "word_count": 194
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "staying inside safe market boundary story",
+          "crowd safety rules kids tale",
+          "safe habits smart rules app",
+          "ages 6 to 10",
+          "staying inside the safe market boundary story",
+          "laibas blue-awning market stay rule kids story",
+          "safe habits & everyday smart rules",
+          "staying within agreed market sightlines moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-391 kids story"
+        ],
+        "ur_rmu": [
+          "بازار میں محفوظ حدود کے اندر رہنا کہانی",
+          "بازار میں بچوں کی حفاظت",
+          "bazaar mein mehfooz hudood ke andar rehna kahani",
+          "bachon ki safety stories",
+          "بازار میں محفوظ حدود کے اندر رہنا",
+          "حفاظتی تدابیر اور روزمرہ کی ہوشیاری",
+          "bazaar mein mehfooz hudood ke andar rehna",
+          "hifazati tadabeer aur rozmarra hoshyari",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    }
+  ]
+}

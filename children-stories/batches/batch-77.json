@@ -1,0 +1,331 @@
+{
+  "batch_id": "batch-77",
+  "category_code": "C-060",
+  "story_codes": [
+    "CS-377",
+    "CS-378",
+    "CS-379",
+    "CS-380",
+    "CS-381"
+  ],
+  "stories": [
+    {
+      "story_code": "CS-377",
+      "category_code": "C-060",
+      "story_number_in_category": 1,
+      "topic": "Leading the School Assembly Without Fear",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-377-EN",
+          "dir": "ltr",
+          "title": "Komal's Steady Morning Assembly Microphone",
+          "story": "Standing neatly beside the tall brass microphone stand at the edge of the sunny brick school courtyard on Monday morning, nine-year-old Komal felt tiny butterflies fluttering nervously inside her stomach! It was her very first turn as Grade Four class representative leading the morning school assembly in front of three hundred neatly lined students and smiling teachers! Holding crisp index cue cards tightly with damp fingers, shy Komal worried briefly that her voice might squeak or freeze completely once every head turned upward! Stepping softly beside the podium holding a warm encouraging smile, Vice Principal Miss Farhana whispered a calm reminder: leadership never means feeling zero nervousness—true steady leaders breathe calmly, stand tall, and speak clearly one sentence at a time for everyone listening! Taking three slow steady breaths looking warmly toward her cheerful classmates standing right in the front row, brave Komal lifted her chin calmly and greeted the whole courtyard with a crisp cheerful Assalam-o-Alaikum! Guiding her schoolmates smoothly through morning announcements, kindness reminders, and tidy classroom walk-ins without skipping a single word, glowing Komal stepped off the wooden stage proudly hearing warm respectful applause—discovering fearless leadership grows quickly one steady breath at a time!",
+          "moral": "Taking calm breaths and speaking clearly helps young leaders overcome nervousness and guide others with quiet confidence.",
+          "word_count": 197
+        },
+        "ur": {
+          "lang_code": "CS-377-UR",
+          "dir": "rtl",
+          "title": "بغیر خوف کے اسکول اسمبلی کی قیادت",
+          "story": "پیر کی صبح دھوپ والے پکے اسکول صحن کے کنارے اونچے پیتل کے مائیکروفون اسٹینڈ کے پاس کھڑی نو سالہ کومل کو اپنے پیٹ میں ہلکی سی گھبراہٹ محسوس ہو رہی تھی! چوتھی جماعت کی نمائندہ کے طور پر تین سو قطار میں کھڑے طلبہ اور مسکراتے اساتذہ کے سامنے صبح کی اسمبلی کی قیادت کرنے کی یہ اس کی پہلی باری تھی! پسینے والے ہاتھوں میں سفید کارڈ مضبوطی سے تھامے شرمیلی کومل کو لمحے بھر کے لیے ڈر لگا کہ کہیں سب کے دیکھنے پر اس کی آواز رک نہ جائے! حوصلہ افزا مسکراہٹ کے ساتھ اسٹیج کے قریب آ کر نائب پرنسپل فرحانہ مس نے آہستہ سرگوشی میں سمجھایا کہ قیادت کا مطلب خوف کا بالکل نہ ہونا نہیں—بلکہ سچے رہنما گہری سانس لے کر سیدھے کھڑے ہوتے ہیں اور سننے والوں کے لیے ایک ایک جملہ صاف بولتے ہیں! پہلی قطار میں کھڑے خوش اخلاق ہم جماعتوں کی طرف دیکھ کر تین گہری پرسکون سانسیں لیتے ہوئے بہادر کومل نے سر اٹھایا اور پورے صحن کو واضح السلام علیکم کہا! بغیر ایک لفظ بھولے تمام اعلانات اور نیکی کے پیغامات عمدگی سے مکمل کر کے کومل تالیوں کی گونج میں اتری اور جانا کہ اعتماد قدم بہ قدم بڑھتا ہے!",
+          "moral": "پرسکون سانس لینا اور واضح انداز میں بولنا کم عمر رہنماؤں کو گھبراہٹ پر قابو پا کر اعتماد سے قیادت سکھاتا ہے۔",
+          "word_count": 204
+        },
+        "rmu": {
+          "lang_code": "CS-377-RMU",
+          "dir": "ltr",
+          "title": "Baghair Khauf Ke School Assembly Ki Qayadat",
+          "story": "Peer ki subah dhoop wale pakke school sehan ke kinare oonche peetal ke microphone stand ke paas khadi nau saala Komal ko apne pait mein halki si ghabrahat mehsoos ho rahi thi! Chauthi jamaat ki numainda ke taur par teen sau qatar mein khade talaba aur muskurate asatiza ke saamne subah ki assembly ki qayadat karne ki yeh uski pehli baari thi! Paseene wale haathon mein safed card mazbooti se thame sharmeeli Komal ko lamhe bhar ke liye dar laga ke kahin sab ke dekhne par uski aawaz ruk na jaye! Hausla-afza muskurahat ke sath stage ke qareeb aa kar Naib Principal Farhana Miss ne aahista sargoshi mein samjhaya ke qayadat ka matlab khauf ka bilkul na hona nahi—balkay sache rehnuma gehri saans le kar seedhe khade hote hain aur sunne walon ke liye ek ek jumla saaf bolte hain! Pehli qatar mein khade khush-akhlaq hum-jamaaton ki taraf dekh kar teen gehri pur-sukoon saansein lete hue bahadur Komal ne sar uthaya aur poore sehan ko wazeh Assalam-o-Alaikum kaha! Baghair ek lafz bhoole tamaam elanaat aur neki ke paighamat umdagi se mukammal kar ke Komal taliyon ki goonj mein utri aur jaana ke aitmad qadam ba qadam badhta hai!",
+          "moral": "Pur-sukoon saans lena aur wazeh andaz mein bolna kam-umar rehnumaon ko ghabrahat par qaboo pa kar aitmad se qayadat sikhata hai.",
+          "word_count": 198
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "leading school assembly without fear story",
+          "student confidence leadership kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "leading the school assembly without fear story",
+          "komals steady morning assembly microphone kids story",
+          "confidence, leadership & teamwork",
+          "taking calm breaths and speaking moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-377 kids story"
+        ],
+        "ur_rmu": [
+          "بغیر خوف کے اسکول اسمبلی کی قیادت کہانی",
+          "خود اعتمادی اور قیادت",
+          "baghair khauf ke school assembly ki qayadat kahani",
+          "bachon ki leadership stories",
+          "بغیر خوف کے اسکول اسمبلی کی قیادت",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "baghair khauf ke school assembly ki qayadat",
+          "khud-aitmadi, qayadat aur teamwork",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-378",
+      "category_code": "C-060",
+      "story_number_in_category": 2,
+      "topic": "Listening to Every Teammate's Idea",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-378-EN",
+          "dir": "ltr",
+          "title": "Daniyal's Four-Voice Science Model",
+          "story": "Huddling eagerly around their wooden classroom workbench during Science Project Hour, ten-year-old team captain Daniyal sketched bright green garden roofs rapidly across crisp cardboard! Alongside energetic classmates Bilal and Zoya, loud excited voices tossed ideas back and forth quickly—while quiet new student Haris sat calmly near the bench corner holding one neatly folded drinking straw without speaking! Almost gluing cardboard garden grass immediately as Bilal suggested, thoughtful Daniyal noticed silent Haris lowering his small paper straw softly back inside his pencil pouch! Stopping busy hands politely with a gentle raised palm, fair captain Daniyal asked quietly if everyone had shared their best thought before gluing began! Smiling shyly when teammates turned attentively toward him, clever Haris lifted two bent plastic straws explaining brightly how angled rooftop pipes could channel rainwater smoothly down into tiny paper flowerpots without wasting a single precious drop! Gasping delightedly realizing Haris's rainwater spout transformed their simple cardboard house into a smart water-saving garden, Bilal cut neat roof slots while Zoya painted bright blue water arrows! Earning gleaming gold teamwork stars from Miss Nadia afterward, all four smiling teammates celebrated listening respectfully to every quiet voice!",
+          "moral": "True team leaders pause loud talk to listen kindly, because every teammate—even the quietest—can spark brilliant ideas.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-378-UR",
+          "dir": "rtl",
+          "title": "ہر ساتھی کا مشورہ توجہ سے سننا",
+          "story": "سائنس پروجیکٹ کے وقت لکڑی کی میز کے گرد جمع ہو کر دس سالہ ٹیم کپتان دانیال نے گتے پر تیزی سے سبز باغ والی چھتوں کا نقشہ بنایا! پرجوش ساتھیوں بلال اور زویا کے ساتھ اونچی آوازوں میں تیزی سے مشورے چل رہے تھے—جبکہ خاموش نیا طالب علم حارث میز کے کونے میں ہاتھ میں ایک مڑا ہوا پینے کا تنکا تھامے چپ چاپ بیٹھا تھا! بلال کے مشورے پر تقریباً فوراً گتے کی گھاس چپکانے ہی والے دانیال نے دیکھا کہ حارث اداسی سے اپنا تنکا واپس بستے میں رکھ رہا ہے! مصروف ہاتھوں کو نرمی سے روک کر انصاف پسند کپتان دانیال نے پیار سے پوچھا کہ کیا چپکانے سے پہلے سب نے اپنا بہترین مشورہ دے دیا ہے؟ جب سب نے توجہ سے اس کی طرف دیکھا تو شرمیلے حارث نے مسکرا کر دو مڑے ہوئے تنکے اٹھائے اور سمجھایا کہ ترچھے چھت کے پائپ بارش کا پانی ضائع کیے بغیر ننھے گملوں تک پہنچا سکتے ہیں! حارث کا شاندار خیال اپنا کر سب نے مل کر پانی بچانے والا باغیچہ مکمل کیا اور نادیہ مس سے سنہرے ٹیم ورک ستارے جیتے!",
+          "moral": "سچے ٹیم رہنما شور روک کر سب کی بات غور سے سنتے ہیں، کیونکہ خاموش ساتھی کے پاس بھی بہترین خیال ہو سکتا ہے۔",
+          "word_count": 186
+        },
+        "rmu": {
+          "lang_code": "CS-378-RMU",
+          "dir": "ltr",
+          "title": "Har Sathi Ka Mashwara Tawajjo Se Sunna",
+          "story": "Science project ke waqt lakri ki mez ke gird jama ho kar das saala team kaptan Daniyal ne gatte par tezi se sabz bagh wali chhaton ka naqsha banaya! Pur-josh sathiyon Bilal aur Zoya ke sath oonchi aawazon mein tezi se mashware chal rahe the—jabke khamosh naya talib-ilm Haris mez ke kone mein haath mein ek muda hua peene ka tinka thame chup chaap baitha tha! Bilal ke mashware par taqreeban fauran gatte ki ghaas chipkane hi wale Daniyal ne dekha ke Haris udasi se apna tinka wapas baste mein rakh raha hai! Masroof haathon ko narmi se rok kar insaf-pasand kaptan Daniyal ne pyar se poocha ke kya chipkane se pehle sab ne apna behtareen mashwara de diya hai? Jab sab ne tawajjo se uski taraf dekha toh sharmeele Haris ne muskura kar do mude hue tinke uthaye aur samjhaya ke tirchhe chhat ke pipe barish ka paani zaya kiye baghair nanhe gamlon tak pohancha sakte hain! Haris ka shandar khayal apna kar sab ne mil kar paani bachane wala bagheecha mukammal kiya aur Nadia Miss se sunehre teamwork sitare jeete!",
+          "moral": "Sache team rehnuma shor rok kar sab ki baat ghaur se sunte hain, kyunki khamosh sathi ke paas bhi behtareen khayal ho sakta hai.",
+          "word_count": 182
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "listening every teammate idea story",
+          "inclusive teamwork respect kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "listening to every teammates idea story",
+          "daniyals four-voice science model kids story",
+          "confidence, leadership & teamwork",
+          "eco-friendly nature protection kids story",
+          "true team leaders pause loud moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-378 kids story"
+        ],
+        "ur_rmu": [
+          "ہر ساتھی کا مشورہ توجہ سے سننا کہانی",
+          "ٹیم ورک اور احترام",
+          "har sathi ka mashwara tawajjo se sunna kahani",
+          "bachon ki leadership stories",
+          "ہر ساتھی کا مشورہ توجہ سے سننا",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "har sathi ka mashwara tawajjo se sunna",
+          "khud-aitmadi, qayadat aur teamwork",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-379",
+      "category_code": "C-060",
+      "story_number_in_category": 3,
+      "topic": "Trying Again After Falling Off the Bike",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-379-EN",
+          "dir": "ltr",
+          "title": "Hassan's Courageous Blue Two-Wheeler Loop",
+          "story": "Wearing a snug bright yellow safety helmet and knee pads along the soft grassy edge of Iqbal Park, eight-year-old Hassan gripped the handlebars of his navy-blue bicycle tightly! Today was the big morning Father finally unbolted the two small extra side wheels! Taking three wobbly pedal strokes forward while caring Father trotted lightly behind his seat, thrilled Hassan suddenly tilted too sharply near a clover tuft and tumbled gently sideways onto soft green lawn! Though thick soft grass protected him from serious injury, stinging dust on his elbow and surprised tears made embarrassed Hassan want to wheel his blue bike straight back into the shed! Kneeling calmly beside him wiping dust off smoothly with a clean handkerchief, gentle Father smiled reassuringly explaining that every skilled rider wobbles first before balance clicks smoothly into place! Checking his snug helmet strap, drinking one cool sip of water, and gripping handlebars calmly looking straight ahead down the path instead of staring nervously down at his front tire, determined Hassan mounted his saddle again! Pedaling smoothly past smiling Father without wobbling once around two full sunlit grassy park loops, beaming Hassan discovered steady courage turns bumpy tumbles into proud victories!",
+          "moral": "Falling once never means failure; brushing off dust, fixing your focus, and trying again builds real confidence.",
+          "word_count": 196
+        },
+        "ur": {
+          "lang_code": "CS-379-UR",
+          "dir": "rtl",
+          "title": "سائیکل سے گرنے کے بعد دوبارہ کوشش",
+          "story": "اقبال پارک کے نرم گھاس والے کنارے پر چمکدار پیلا حفاظتی ہیلمٹ اور گھٹنوں کے پیڈ پہنے آٹھ سالہ حسن نے اپنی نیلی سائیکل کے ہینڈل مضبوطی سے تھام رکھے تھے! آج وہ بڑا دن تھا جب ابو نے سائیکل کے دو چھوٹے سہارا دینے والے پہیے آخرکار کھول دیے تھے! ابو کے پیچھے ہلکا سا ساتھ دوڑنے پر خوش حسن تین ڈگمگاتے پیڈل آگے بڑھا—مگر اچانک گھاس کے گچھے کے پاس جھک کر نرم سبز لان پر ایک طرف گر پڑا! اگرچہ گھاس نے اسے چوٹ سے بچا لیا، مگر کہنی پر لگی دھول اور اچانک آنسوؤں سے شرمندہ حسن کا دل چاہا کہ سائیکل واپس کھڑی کر دے! صاف رومال سے گرد جھاڑتے ہوئے پاس گھٹنوں کے بل بیٹھ کر مہربان ابو نے مسکرا کر سمجھایا کہ توازن آنے سے پہلے ہر ماہر سوار ایک دو بار ضرور ڈگمگاتا ہے! ہیلمٹ کا تسمہ درست کر کے، ٹھنڈے پانی کا ایک گھونٹ پی کر اور اگلے ٹائر کے بجائے سیدھے آگے راستے پر نظر جما کر باہمت حسن دوبارہ بیٹھا اور مسکراتے ابو کے سامنے بغیر ڈگمگائے پورے دو دھوپ بھرے چکر مکمل کر کے فخر سے مسکرا اٹھا!",
+          "moral": "ایک بار گر جانا ناکامی نہیں؛ دھول جھاڑ کر، توجہ درست کر کے دوبارہ کوشش کرنا ہی اصل اعتماد پیدا کرتا ہے۔",
+          "word_count": 190
+        },
+        "rmu": {
+          "lang_code": "CS-379-RMU",
+          "dir": "ltr",
+          "title": "Cycle Se Girne Ke Baad Dobara Koshish",
+          "story": "Iqbal Park ke narm ghaas wale kinare par chamakdar peela hifazati helmet aur ghutnon ke pad pehne aath saala Hassan ne apni neeli cycle ke handle mazbooti se thaam rakhe the! Aaj woh bada din tha jab Abbu ne cycle ke do chote sahara dene wale pahiye aakhirkar khol diye the! Abbu ke peeche halka sa sath daudne par khush Hassan teen dagmagate pedal aage badha—magar achanak ghaas ke guchhe ke paas jhuk kar narm sabz lawn par ek taraf gir pada! Agarcha ghaas ne use chot se bacha liya, magar kohni par lagi dhool aur achanak aansuon se sharminda Hassan ka dil chaha ke cycle wapas khadi kar de! Saaf rumaal se gard jhaadte hue paas ghutnon ke bal baith kar meherban Abbu ne muskura kar samjhaya ke tawazan aane se pehle har mahir sawar ek do baar zaroor dagmagata hai! Helmet ka tasma durust kar ke, thande paani ka ek ghoont pee kar aur agle tyre ke bajaye seedhe aage raste par nazar jama kar ba-himmat Hassan dobara baitha aur muskurate Abbu ke saamne baghair dagmagaye poore do dhoop bhare chakkar mukammal kar ke fakhar se muskura utha!",
+          "moral": "Ek baar gir jaana nakami nahi; dhool jhaad kar, tawajjo durust kar ke dobara koshish karna hi asal aitmad paida karta hai.",
+          "word_count": 190
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "trying again falling off bike story",
+          "resilience perseverance kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "trying again after falling off the bike story",
+          "hassans courageous blue two-wheeler loop kids story",
+          "confidence, leadership & teamwork",
+          "eco-friendly nature protection kids story",
+          "falling once never means failure moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-379 kids story"
+        ],
+        "ur_rmu": [
+          "سائیکل سے گرنے کے بعد دوبارہ کوشش کہانی",
+          "ہمت اور دوبارہ کوشش",
+          "cycle se girne ke baad dobara koshish kahani",
+          "bachon ki leadership stories",
+          "سائیکل سے گرنے کے بعد دوبارہ کوشش",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "cycle se girne ke baad dobara koshish",
+          "khud-aitmadi, qayadat aur teamwork",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-380",
+      "category_code": "C-060",
+      "story_number_in_category": 4,
+      "topic": "Saying \"I Don't Know Yet\" Bravely",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-380-EN",
+          "dir": "ltr",
+          "title": "Rameen's Honest Firefly Discovery Question",
+          "story": "Sitting happily inside bright Thursday afternoon General Knowledge Circle at school, nine-year-old Rameen usually loved answering quick nature riddles cleanly! Today, however, smiling Science teacher Miss Saba held up a glowing lantern drawing and asked thoughtfully how tiny garden fireflies make cool golden evening light without burning their little wings! Hushed silence swept across colorful classroom desks while several classmates scratched their foreheads guessing wildly—someone whispered tiny spark batteries while another murmured hot candle wax! Turning politely toward top quiz-taker Rameen, Miss Saba waited kindly for her calm answer! Feeling warm embarrassment creeping slowly up her cheeks because she truly never read about firefly light yet, brave Rameen remembered Grandpa's golden rule: guessing foolishly teaches nothing, whereas admitting honestly opens brand-new doors! Lifting her hand respectfully with steady confidence, smiling Rameen spoke clearly, \"I do not know yet, Miss Saba—may I read our library insect book tonight and share tomorrow?\" Lighting up proudly clapping warmly alongside every classmate, Miss Saba praised Rameen's brave \"yet\"! Borrowing the colorful nature encyclopedia cleanly after school and presenting glowing cool insect light happily next morning, thrilled Rameen proved honest curiosity makes every learner unstoppable!",
+          "moral": "Saying \"I don't know yet\" shows honest courage and turns missing answers into exciting learning adventures.",
+          "word_count": 190
+        },
+        "ur": {
+          "lang_code": "CS-380-UR",
+          "dir": "rtl",
+          "title": "ہمت سے \"ابھی نہیں جانتا\" کہنا",
+          "story": "اسکول میں جمعرات کی دوپہر معلومات عامہ کے روشن حلقے میں بیٹھی نو سالہ رامین عموماً قدرتی پہیلیوں کے جواب خوشی سے جھٹ پٹ دیتی تھی! مگر آج مسکراتی سائنس ٹیچر صبا مس نے روشن لالٹین کی تصویر دکھا کر پوچھا کہ باغ کے ننھے جگنو اپنے نازک پروں کو جلائے بغیر شام کو ٹھنڈی سنہری روشنی کیسے بناتے ہیں؟ رنگین میزوں پر گہری خاموشی چھا گئی جبکہ کچھ ہم جماعت تکے لگانے لگے—کسی نے ننھی بیٹری سرگوشی کی تو کسی نے گرم موم بتی کا اندازہ لگایا! صبا مس نے توجہ سے رامین کی طرف دیکھا۔ اسے شرمندگی محسوس ہوئی کیونکہ اس نے جگنو کی روشنی کے بارے میں ابھی پڑھا نہیں تھا—مگر اسے دادا جان کی سنہری بات یاد آ گئی کہ جھوٹا اندازہ کچھ نہیں سکھاتا جبکہ سچائی نئے دروازے کھولتی ہے! اعتماد سے ہاتھ اٹھا کر رامین نے صاف کہا، \"صبا مس، میں ابھی نہیں جانتی—کیا میں آج رات لائبریری کی کتاب پڑھ کر کل بتا سکتی ہوں؟\" صبا مس نے تالیاں بجا کر اس کی ہمت کی تعریف کی، اور اگلی صبح رامین نے سب کو جگنو کی ٹھنڈی روشنی کا راز سنایا!",
+          "moral": "ہمت سے \"ابھی نہیں جانتا\" کہنا سچی بہادری ہے اور نامعلوم سوال کو سیکھنے کے نئے سفر میں بدل دیتا ہے۔",
+          "word_count": 188
+        },
+        "rmu": {
+          "lang_code": "CS-380-RMU",
+          "dir": "ltr",
+          "title": "Himmat Se \"Abhi Nahi Jaanta\" Kehna",
+          "story": "School mein Jumerat ki dopehar maloomat-e-aama ke roshan halqe mein baithi nau saala Rameen umooman qudrati paheliyon ke jawab khushi se jhat pat deti thi! Magar aaj muskurati Science teacher Saba Miss ne roshan laltain ki tasweer dikha kar poocha ke bagh ke nanhe jugnu apne nazuk paron ko jalaye baghair shaam ko thandi sunehri roshni kaise banate hain? Rangeen mezon par gehri khamoshi chha gayi jabke kuch hum-jamaat tukke lagane lage—kisi ne nanhi battery sargoshi ki toh kisi ne garam mombatti ka andaza lagaya! Saba Miss ne tawajjo se Rameen ki taraf dekha. Use sharmindagi mehsoos hui kyunki usne jugnu ki roshni ke baare mein abhi padha nahi tha—magar use Dada Jaan ki sunehri baat yaad aa gayi ke jhoota andaza kuch nahi sikhata jabke sachai naye darwaze kholti hai! Aitmad se haath utha kar Rameen ne saaf kaha, \"Saba Miss, main abhi nahi jaanti—kya main aaj raat library ki kitab padh kar kal bata sakti hoon?\" Saba Miss ne taliyan baja kar uski himmat ki tareef ki, aur agli subah Rameen ne sab ko jugnu ki thandi roshni ka raaz sunaya!",
+          "moral": "Himmat se \"abhi nahi jaanta\" kehna sachi bahaduri hai aur na-maloom sawal ko seekhne ke naye safar mein badal deta hai.",
+          "word_count": 183
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "saying i dont know yet bravely story",
+          "growth mindset honesty kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "rameens honest firefly discovery question kids story",
+          "confidence, leadership & teamwork",
+          "insects butterflies fireflies kids story",
+          "saying i dont know yet moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-380 kids story"
+        ],
+        "ur_rmu": [
+          "ہمت سے ابھی نہیں جانتا کہنا کہانی",
+          "سچائی اور سیکھنے کی ہمت",
+          "himmat se abhi nahi jaanta kehna kahani",
+          "bachon ki leadership stories",
+          "ہمت سے \"ابھی نہیں جانتا\" کہنا",
+          "ہمت سے \"ابھی نہیں جانتا\" کہنا کہانی",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "himmat se \"abhi nahi jaanta\" kehna",
+          "himmat se \"abhi nahi jaanta\" kehna kahani",
+          "khud-aitmadi, qayadat aur teamwork",
+          "تتلی، جگنو اور چیونٹی کی کہانی",
+          "titli aur jugnu kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
+      }
+    },
+    {
+      "story_code": "CS-381",
+      "category_code": "C-060",
+      "story_number_in_category": 5,
+      "topic": "Sharing Credit When the Team Wins",
+      "age_group": "6-10",
+      "reading_time_minutes": 3,
+      "languages": {
+        "en": {
+          "lang_code": "CS-381-EN",
+          "dir": "ltr",
+          "title": "Shahzaib's Four-Hand Trophy Ceremony",
+          "story": "Cheers echoed joyfully across the crowded school auditorium when Team Green won first prize in Friday's lively Spelling and Puzzle Relay Cup! As ten-year-old team captain wearing the bright emerald armband, beaming Shahzaib walked calmly forward up stage steps to shake Principal Miss Samina's hand! Holding out the sparkling silver star trophy proudly beneath warm stage lights, smiling Miss Samina announced into the microphone, \"Congratulations, Captain Shahzaib—what an amazing solo puzzle win!\" Stepping politely half a pace backward before touching the shiny handles, fair leader Shahzaib shook his head warmly and smiled calmly toward his seated teammates down in row two! Speaking clearly into the microphone so every parent and teacher heard, honest Shahzaib announced cheerfully that one captain alone never wins a relay cup! Pointing proudly toward quiet Hira who solved the toughest Urdu riddle, fast Raza who sorted wooden letter tiles neatly in thirty seconds, and calm Mariam who checked every spelling error gently under timer pressure, Shahzaib invited all three thrilled friends straight up onto the bright wooden podium! Wrapping eight smiling hands smoothly around the silver trophy base together, Team Green proved shared credit makes every victory four times brighter!",
+          "moral": "Sharing credit warmly with every helper honors real teamwork and turns one trophy into joy for the whole group.",
+          "word_count": 194
+        },
+        "ur": {
+          "lang_code": "CS-381-UR",
+          "dir": "rtl",
+          "title": "ٹیم کی جیت میں سب کو شریک کرنا",
+          "story": "جمعہ کو اسکول کے پرجوش ہجے اور پہیلی ریلے مقابلے میں جب ٹیم گرین نے پہلا انعام جیتا تو پورے ہال میں خوشی کی تالیاں گونج اٹھیں! چمکدار سبز پٹی باندھے دس سالہ ٹیم کپتان شہزیب مسکراتے ہوئے پرنسپل ثمینہ مس سے مصافحہ کرنے اسٹیج کی سیڑھیاں چڑھا! روشن بتیوں کے نیچے چاندی کی چمکتی ستارے والی ٹرافی تھامے ثمینہ مس نے مائیک میں اعلان کیا، \"مبارک ہو کپتان شہزیب، کیا شاندار ذاتی کامیابی ہے!\" چمکدار دستوں کو چھونے سے پہلے ادب سے آدھا قدم پیچھے ہٹتے ہوئے انصاف پسند رہنما شہزیب نے دوسری قطار میں بیٹھے اپنے پیارے ساتھیوں کی طرف مسکرا کر دیکھا! مائیک میں واضح آواز میں شہزیب نے والدین اور اساتذہ کے سامنے فخر سے کہا کہ اکیلا کپتان کبھی ریلے ٹرافی نہیں جیتتا! اس نے اردو کی مشکل پہیلی حل کرنے والی خاموش حرا، تیس سیکنڈ میں حروف سجانے والے تیز رضا اور گھڑی کے دباؤ میں ہر غلطی نرمی سے جانچنے والی پُرسکون مریم کو لکڑی کے اسٹیج پر بلایا، اور آٹھوں مسکراتے ہاتھوں نے مل کر ٹرافی تھام کر ثابت کیا کہ سب کو شریک کرنے سے جیت چار گنا روشن ہو جاتی ہے!",
+          "moral": "کامیابی میں ہر مددگار ساتھی کو خلوص سے شریک کرنا سچے ٹیم ورک کی عزت کرتا ہے اور سب کی خوشی بڑھا دیتا ہے۔",
+          "word_count": 191
+        },
+        "rmu": {
+          "lang_code": "CS-381-RMU",
+          "dir": "ltr",
+          "title": "Team Ki Jeet Mein Sab Ko Shareek Karna",
+          "story": "Jummah ko school ke pur-josh hijje aur paheli relay muqable mein jab Team Green ne pehla inaam jeeta toh poore hall mein khushi ki taliyan goonj uthin! Chamakdar sabz patti bandhe das saala team kaptan Shahzaib muskurate hue Principal Samina Miss se musafaha karne stage ki seedhiyan charha! Roshan battiyon ke neeche chandi ki chamakti sitare wali trophy thame Samina Miss ne mic mein elaan kiya, \"Mubarak ho kaptan Shahzaib, kya shandar zati kamyabi hai!\" Chamakdar daston ko chhoone se pehle adab se aadha qadam peeche hatte hue insaf-pasand rehnuma Shahzaib ne doosri qatar mein baithe apne pyare sathiyon ki taraf muskura kar dekha! Mic mein wazeh aawaz mein Shahzaib ne walidain aur asatiza ke saamne fakhar se kaha ke akela kaptan kabhi relay trophy nahi jeet'ta! Usne Urdu ki mushkil paheli hal karne wali khamosh Hira, tees second mein haroof sajane wale tez Raza aur ghadi ke dabao mein har ghalti narmi se jaanchne wali pur-sukoon Mariam ko lakri ke stage par bulaya, aur aathon muskurate haathon ne mil kar trophy thaam kar sabit kiya ke sab ko shareek karne se jeet chaar guna roshan ho jaati hai!",
+          "moral": "Kamyabi mein har madadgar sathi ko khuloos se shareek karna sache teamwork ki izzat karta hai aur sab ki khushi badha deta hai.",
+          "word_count": 189
+        }
+      },
+      "seo_keywords": {
+        "en": [
+          "sharing credit team wins story",
+          "humble captain teamwork kids tale",
+          "leadership teamwork kids app",
+          "ages 6 to 10",
+          "sharing credit when the team wins story",
+          "shahzaibs four-hand trophy ceremony kids story",
+          "confidence, leadership & teamwork",
+          "Muslim inventors kids biography story",
+          "Islamic Golden Age science story",
+          "sharing credit warmly with every moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-381 kids story"
+        ],
+        "ur_rmu": [
+          "ٹیم کی جیت میں سب کو شریک کرنا کہانی",
+          "مشترکہ کامیابی اور قیادت",
+          "team ki jeet mein sab ko shareek karna kahani",
+          "bachon ki leadership stories",
+          "ٹیم کی جیت میں سب کو شریک کرنا",
+          "خود اعتمادی، قیادت اور ٹیم ورک",
+          "team ki jeet mein sab ko shareek karna",
+          "khud-aitmadi, qayadat aur teamwork",
+          "مسلم سائنسدان اور موجد کہانی",
+          "muslim inventors urdu story",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
+      }
+    }
+  ]
+}

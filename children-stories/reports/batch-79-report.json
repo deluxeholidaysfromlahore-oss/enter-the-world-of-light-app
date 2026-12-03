@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-79",
+  "generated_at": "2026-12-03T11:20:00.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Books, Libraries & Reading Adventures",
+      "category_code": "C-061",
+      "story_code": "CS-387",
+      "story_number": 4,
+      "topic": "Reading Stories Aloud to Grandpa",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Books, Libraries & Reading Adventures",
+      "category_code": "C-061",
+      "story_code": "CS-388",
+      "story_number": 5,
+      "topic": "Why Library Books Need Gentle Hands",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Books, Libraries & Reading Adventures",
+      "category_code": "C-061",
+      "story_code": "CS-389",
+      "story_number": 6,
+      "topic": "Traveling the World Inside One Book",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Safe Habits & Everyday Smart Rules",
+      "category_code": "C-062",
+      "story_code": "CS-390",
+      "story_number": 1,
+      "topic": "Look Left, Look Right Before Crossing",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Safe Habits & Everyday Smart Rules",
+      "category_code": "C-062",
+      "story_code": "CS-391",
+      "story_number": 2,
+      "topic": "Staying Inside the Safe Market Boundary",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "reading stories aloud grandpa story",
+      "دادا جان کو بلند آواز سے کہانیاں سنانا",
+      "why library books gentle hands story",
+      "لائبریری کی کتابوں کو پیار سے تھامنا",
+      "traveling world inside book story",
+      "ایک کتاب کے اندر دنیا کی سیر",
+      "look left look right crossing story",
+      "پار کرنے سے پہلے بائیں اور دائیں دیکھو",
+      "staying inside safe market boundary story",
+      "بازار میں محفوظ حدود کے اندر رہنا"
+    ],
+    "long_tail_keywords": [
+      "reading stories aloud grandpa story",
+      "دادا جان کو بلند آواز سے کہانیاں سنانا کہانی",
+      "dada jaan ko buland aawaz se kahaniyan sunana kahani",
+      "why library books gentle hands story",
+      "لائبریری کی کتابوں کو پیار سے تھامنا کہانی",
+      "library ki kitabon ko pyar se thaamna kahani",
+      "traveling world inside book story",
+      "ایک کتاب کے اندر دنیا کی سیر کہانی",
+      "ek kitab ke andar duniya ki sair kahani",
+      "look left look right crossing story",
+      "پار کرنے سے پہلے بائیں اور دائیں دیکھو کہانی",
+      "paar karne se pehle bayein aur dayein dekho kahani",
+      "staying inside safe market boundary story",
+      "بازار میں محفوظ حدود کے اندر رہنا کہانی",
+      "bazaar mein mehfooz hudood ke andar rehna kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-387": {
+      "EN": 192,
+      "URDU": 200,
+      "ROMAN": 194,
+      "status": "Valid"
+    },
+    "CS-388": {
+      "EN": 184,
+      "URDU": 193,
+      "ROMAN": 192,
+      "status": "Valid"
+    },
+    "CS-389": {
+      "EN": 186,
+      "URDU": 205,
+      "ROMAN": 202,
+      "status": "Valid"
+    },
+    "CS-390": {
+      "EN": 181,
+      "URDU": 203,
+      "ROMAN": 198,
+      "status": "Valid"
+    },
+    "CS-391": {
+      "EN": 188,
+      "URDU": 198,
+      "ROMAN": 194,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-387": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-388": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-389": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-390": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-391": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "391 / 401",
+    "last_completed_story_code": "CS-391",
+    "next_pending_batch": "batch-80",
+    "remaining_stories": 10
+  }
+}

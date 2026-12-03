@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-08",
   "category_code": "C-006",
-  "story_codes": ["CS-036", "CS-037", "CS-038", "CS-039", "CS-040"],
+  "story_codes": [
+    "CS-036",
+    "CS-037",
+    "CS-038",
+    "CS-039",
+    "CS-040"
+  ],
   "stories": [
     {
       "story_code": "CS-036",
@@ -37,8 +43,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["journey of a water drop story", "save water kids story", "nature stories for ages 6 to 10", "children story app"],
-        "ur_rmu": ["پانی کے قطرے کا سفر کہانی", "پانی بچانے کی کہانی", "paani ke qatre ka safar kahani", "qudrat ki kahaniyan bachon ke liye"]
+        "en": [
+          "journey of a water drop story",
+          "save water kids story",
+          "nature stories for ages 6 to 10",
+          "children story app",
+          "the journey of a water drop story",
+          "boonds big mountain trip kids story",
+          "adventure & nature stories",
+          "eco-friendly nature protection kids story",
+          "nature shares water generously moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-036 kids story"
+        ],
+        "ur_rmu": [
+          "پانی کے قطرے کا سفر کہانی",
+          "پانی بچانے کی کہانی",
+          "paani ke qatre ka safar kahani",
+          "qudrat ki kahaniyan bachon ke liye",
+          "بوند کا پہاڑی سفر",
+          "بوند کا پہاڑی سفر کہانی",
+          "ایڈونچر اور قدرت",
+          "boond ka pahadi safar",
+          "boond ka pahadi safar kahani",
+          "adventure aur qudrat",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -75,8 +108,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["lost puppy adventure story", "rescue pet story for kids", "animal kindness app", "short stories 6 to 10"],
-        "ur_rmu": ["گمشدہ پلے کی کہانی", "جانوروں سے پیار کی کہانی", "gumshuda pilla kahani", "bachon ki adventure stories in urdu"]
+        "en": [
+          "lost puppy adventure story",
+          "rescue pet story for kids",
+          "animal kindness app",
+          "short stories 6 to 10",
+          "the lost puppy story",
+          "hero across the hill bridge kids story",
+          "adventure & nature stories",
+          "friendly puppy dog story",
+          "eco-friendly nature protection kids story",
+          "kindness and courage help lost moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-037 kids story"
+        ],
+        "ur_rmu": [
+          "گمشدہ پلے کی کہانی",
+          "جانوروں سے پیار کی کہانی",
+          "gumshuda pilla kahani",
+          "bachon ki adventure stories in urdu",
+          "پہاڑی پل کے اس پار",
+          "پہاڑی پل کے اس پار کہانی",
+          "ایڈونچر اور قدرت",
+          "pahadi pul ke us paar",
+          "pahadi pul ke us paar kahani",
+          "adventure aur qudrat",
+          "پالتو پلے کی کہانی",
+          "puppy story in urdu",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -113,8 +174,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["hidden garden story for kids", "protect plants nature tale", "clean environment kids app", "bedtime reading"],
-        "ur_rmu": ["چھپا ہوا باغ کہانی", "پودوں اور پھولوں کی حفاظت", "chhupa hua bagh kahani", "bachon ki qudrat wali kahaniyan"]
+        "en": [
+          "hidden garden story for kids",
+          "protect plants nature tale",
+          "clean environment kids app",
+          "bedtime reading",
+          "the hidden garden story",
+          "the rooftop green corner kids story",
+          "adventure & nature stories",
+          "eco-friendly nature protection kids story",
+          "keeping gardens clean and protecting moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-038 kids story"
+        ],
+        "ur_rmu": [
+          "چھپا ہوا باغ کہانی",
+          "پودوں اور پھولوں کی حفاظت",
+          "chhupa hua bagh kahani",
+          "bachon ki qudrat wali kahaniyan",
+          "چھپا ہوا باغیچہ",
+          "چھپا ہوا باغیچہ کہانی",
+          "ایڈونچر اور قدرت",
+          "chhupa hua bagheecha",
+          "chhupa hua bagheecha kahani",
+          "adventure aur qudrat",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -151,8 +239,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["brave little butterfly story", "overcome fear kids tale", "nature adventure app", "stories for ages 6 to 10"],
-        "ur_rmu": ["ننھی بہادر تتلی کی کہانی", "ڈر پر قابو پانے کی کہانی", "nanhi bahadur titli kahani", "bachon ki asaan kahaniyan"]
+        "en": [
+          "brave little butterfly story",
+          "overcome fear kids tale",
+          "nature adventure app",
+          "stories for ages 6 to 10",
+          "the brave little butterfly story",
+          "neelus flight over sunflower hill kids story",
+          "adventure & nature stories",
+          "insects butterflies fireflies kids story",
+          "true friendship gives you the moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-039 kids story"
+        ],
+        "ur_rmu": [
+          "ننھی بہادر تتلی کی کہانی",
+          "ڈر پر قابو پانے کی کہانی",
+          "nanhi bahadur titli kahani",
+          "bachon ki asaan kahaniyan",
+          "نیلو کی پہاڑی اڑان",
+          "نیلو کی پہاڑی اڑان کہانی",
+          "ایڈونچر اور قدرت",
+          "neelu ki pahadi udaan",
+          "neelu ki pahadi udaan kahani",
+          "adventure aur qudrat",
+          "تتلی، جگنو اور چیونٹی کی کہانی",
+          "titli aur jugnu kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -189,8 +304,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["paper boat adventure story", "kids nature discovery story", "rainy day kids story app", "short English Urdu stories"],
-        "ur_rmu": ["کاغذ کی کشتی کا سفر کہانی", "بارش اور کشتی کی کہانی", "kaghaz ki kashti kahani", "bachon ki dilchasp kahaniyan"]
+        "en": [
+          "paper boat adventure story",
+          "kids nature discovery story",
+          "rainy day kids story app",
+          "short English Urdu stories",
+          "the paper boats adventure story",
+          "zaras yellow sailboat kids story",
+          "adventure & nature stories",
+          "eco-friendly nature protection kids story",
+          "curiosity and caring for nature moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-040 kids story"
+        ],
+        "ur_rmu": [
+          "کاغذ کی کشتی کا سفر کہانی",
+          "بارش اور کشتی کی کہانی",
+          "kaghaz ki kashti kahani",
+          "bachon ki dilchasp kahaniyan",
+          "زارا کی پیلی کشتی",
+          "زارا کی پیلی کشتی کہانی",
+          "ایڈونچر اور قدرت",
+          "zara ki peeli kashti",
+          "zara ki peeli kashti kahani",
+          "adventure aur qudrat",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     }
   ]

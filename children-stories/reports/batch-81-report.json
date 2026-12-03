@@ -1,0 +1,171 @@
+{
+  "batch_id": "batch-81",
+  "generated_at": "2026-12-03T11:30:30.000Z",
+  "story_metadata_summary": [
+    {
+      "part": "Animal Rescue & Wildlife Protection",
+      "category_code": "C-063",
+      "story_code": "CS-397",
+      "story_number": 2,
+      "topic": "Rescue of the Trapped Street Kitten",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Animal Rescue & Wildlife Protection",
+      "category_code": "C-063",
+      "story_code": "CS-398",
+      "story_number": 3,
+      "topic": "Keeping Plastic Bags Out of Grazing Fields",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Animal Rescue & Wildlife Protection",
+      "category_code": "C-063",
+      "story_code": "CS-399",
+      "story_number": 4,
+      "topic": "Building a Cozy Winter Box for Stray Cats",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Animal Rescue & Wildlife Protection",
+      "category_code": "C-063",
+      "story_code": "CS-400",
+      "story_number": 5,
+      "topic": "Returning the Baby Hedgehog to the Bushes",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    },
+    {
+      "part": "Animal Rescue & Wildlife Protection",
+      "category_code": "C-063",
+      "story_code": "CS-401",
+      "story_number": 6,
+      "topic": "Learning to Be Gentle with Quiet Pets",
+      "age_group": "6–10 Years",
+      "reading_time": "3 Minutes"
+    }
+  ],
+  "app_promotion_seo_block": {
+    "primary_keywords": [
+      "rescue trapped street kitten story",
+      "گلی میں پھنسے بلی کے بچے کا بچاؤ",
+      "keeping plastic bags grazing fields story",
+      "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا",
+      "cozy winter box stray cats story",
+      "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر",
+      "returning baby hedgehog bushes story",
+      "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا",
+      "learning gentle quiet pets story",
+      "خاموش پالتو جانوروں سے نرمی سے پیش آنا"
+    ],
+    "long_tail_keywords": [
+      "rescue trapped street kitten story",
+      "گلی میں پھنسے بلی کے بچے کا بچاؤ کہانی",
+      "gali mein phanse billi ke bache ka bachao kahani",
+      "keeping plastic bags grazing fields story",
+      "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا کہانی",
+      "charagahon se plastic ki thailiyan door rakhna kahani",
+      "cozy winter box stray cats story",
+      "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر کہانی",
+      "gali ki billiyon ke liye sardiyon ka aaram deh ghar kahani",
+      "returning baby hedgehog bushes story",
+      "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا کہانی",
+      "nanhe kharpusht ko jhadiyon mein wapas chhodna kahani",
+      "learning gentle quiet pets story",
+      "خاموش پالتو جانوروں سے نرمی سے پیش آنا کہانی",
+      "khamosh paaltu janwaron se narmi se pesh aana kahani"
+    ]
+  },
+  "1_word_count_verification": {
+    "CS-397": {
+      "EN": 201,
+      "URDU": 197,
+      "ROMAN": 191,
+      "status": "Valid"
+    },
+    "CS-398": {
+      "EN": 195,
+      "URDU": 197,
+      "ROMAN": 192,
+      "status": "Valid"
+    },
+    "CS-399": {
+      "EN": 189,
+      "URDU": 199,
+      "ROMAN": 194,
+      "status": "Valid"
+    },
+    "CS-400": {
+      "EN": 192,
+      "URDU": 200,
+      "ROMAN": 200,
+      "status": "Valid"
+    },
+    "CS-401": {
+      "EN": 189,
+      "URDU": 190,
+      "ROMAN": 188,
+      "status": "Valid"
+    }
+  },
+  "2_translation_and_language_purity_check": {
+    "urdu_ascii_characters": 0,
+    "hindi_words_detected": 0,
+    "hindi_hits": [],
+    "one_to_one_alignment": "Verified"
+  },
+  "3_8_point_originality_review_and_copyright_check": {
+    "independently_written": "Yes",
+    "original_characters": "Yes",
+    "no_book_franchise_or_previous_story_overlap": "Yes — checked via storyCopyrightScanner.ts -> Safe ✓",
+    "original_dialogues": "Yes",
+    "no_copied_paragraphs_or_phrases": "Yes",
+    "suitable_for_ages_6_to_10": "Yes",
+    "urdu_and_roman_match_english": "Yes",
+    "same_moral_across_all_3_languages": "Yes",
+    "distinct_phrase_uniqueness": "Safe ✓",
+    "trademark_check": "Safe ✓",
+    "external_similarity_status": "External Similarity Check Pending",
+    "per_story_scan": {
+      "CS-397": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-398": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-399": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-400": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      },
+      "CS-401": {
+        "status": "Safe ✓",
+        "trademark_hits": 0,
+        "internal_overlap_matches": 0,
+        "external_similarity_status": "External Similarity Check Pending"
+      }
+    }
+  },
+  "4_completion_tracker": {
+    "total_library_progress": "401 / 401",
+    "last_completed_story_code": "CS-401",
+    "next_pending_batch": "Complete",
+    "remaining_stories": 0
+  }
+}

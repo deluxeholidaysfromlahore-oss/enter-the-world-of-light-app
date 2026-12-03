@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-15",
   "category_code": "C-013",
-  "story_codes": ["CS-071", "CS-072", "CS-073", "CS-074", "CS-075"],
+  "story_codes": [
+    "CS-071",
+    "CS-072",
+    "CS-073",
+    "CS-074",
+    "CS-075"
+  ],
   "stories": [
     {
       "story_code": "CS-071",
@@ -37,8 +43,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["Cinderella original kids story", "kindness princess story", "fairy tales app for kids", "ages 6 to 10"],
-        "ur_rmu": ["سنڈریلا نئی کہانی", "صبر اور نیکی کی کہانی", "cinderella new story in urdu", "bachon ki pariyon ki kahaniyan"]
+        "en": [
+          "Cinderella original kids story",
+          "kindness princess story",
+          "fairy tales app for kids",
+          "ages 6 to 10",
+          "cinderella story",
+          "nadias kindness at the royal fair kids story",
+          "fairy tales & princess stories",
+          "patience kindness and steady hope moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-071 kids story"
+        ],
+        "ur_rmu": [
+          "سنڈریلا نئی کہانی",
+          "صبر اور نیکی کی کہانی",
+          "cinderella new story in urdu",
+          "bachon ki pariyon ki kahaniyan",
+          "شاہی میلے میں نادیہ کی نیکی",
+          "شاہی میلے میں نادیہ کی نیکی کہانی",
+          "پریوں اور شہزادیوں کی کہانیاں",
+          "shahi mele mein nadia ki neki",
+          "shahi mele mein nadia ki neki kahani",
+          "pariyon aur shehzadiyon ki kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -75,8 +106,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["Snow White original story", "princess and seven toymakers", "fairy tales app for kids", "bedtime reading"],
-        "ur_rmu": ["سنو وائٹ نئی کہانی", "دوستی اور اچھائی کی کہانی", "snow white new story in urdu", "bachon ki shehzadi kahaniyan"]
+        "en": [
+          "Snow White original story",
+          "princess and seven toymakers",
+          "fairy tales app for kids",
+          "bedtime reading",
+          "snow white and the seven dwarfs story",
+          "gul and the seven mountain toymakers kids story",
+          "fairy tales & princess stories",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "true friendship and kindness defeat moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-072 kids story"
+        ],
+        "ur_rmu": [
+          "سنو وائٹ نئی کہانی",
+          "دوستی اور اچھائی کی کہانی",
+          "snow white new story in urdu",
+          "bachon ki shehzadi kahaniyan",
+          "گُل اور سات ننھے کھلونے بنانے والے",
+          "گُل اور سات ننھے کھلونے بنانے والے کہانی",
+          "پریوں اور شہزادیوں کی کہانیاں",
+          "gul aur saat nanhe khilone banane wale",
+          "gul aur saat nanhe khilone banane wale kahani",
+          "pariyon aur shehzadiyon ki kahaniyan",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -113,8 +172,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["Rapunzel original story for kids", "brave freedom fairy tale", "children story app", "ages 6 to 10"],
-        "ur_rmu": ["ریپنزل نئی کہانی", "ہمت اور آزادی کی کہانی", "rapunzel new story in urdu", "bachon ki fairy tales"]
+        "en": [
+          "Rapunzel original story for kids",
+          "brave freedom fairy tale",
+          "children story app",
+          "ages 6 to 10",
+          "rapunzel story",
+          "zara and the cloth ribbon ladder kids story",
+          "fairy tales & princess stories",
+          "birds sparrow pigeon story",
+          "courage smart planning and hope moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-073 kids story"
+        ],
+        "ur_rmu": [
+          "ریپنزل نئی کہانی",
+          "ہمت اور آزادی کی کہانی",
+          "rapunzel new story in urdu",
+          "bachon ki fairy tales",
+          "زارا اور رسی والی سیڑھی",
+          "زارا اور رسی والی سیڑھی کہانی",
+          "پریوں اور شہزادیوں کی کہانیاں",
+          "zara aur rassi wali seedhi",
+          "zara aur rassi wali seedhi kahani",
+          "pariyon aur shehzadiyon ki kahaniyan",
+          "چڑیا اور کبوتر کی کہانی",
+          "chidiya aur parinde kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -151,8 +237,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["Sleeping Beauty original kids story", "hope and love fairy tale", "kids bedtime app", "ages 6 to 10"],
-        "ur_rmu": ["سوتی ہوئی شہزادی نئی کہانی", "محبت اور امید کی کہانی", "sleeping beauty new story in urdu", "bachon ki pariyon ki kahani"]
+        "en": [
+          "Sleeping Beauty original kids story",
+          "hope and love fairy tale",
+          "kids bedtime app",
+          "ages 6 to 10",
+          "sleeping beauty story",
+          "mahnoor and the sleepy valley kids story",
+          "fairy tales & princess stories",
+          "love care and steady hope moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-074 kids story"
+        ],
+        "ur_rmu": [
+          "سوتی ہوئی شہزادی نئی کہانی",
+          "محبت اور امید کی کہانی",
+          "sleeping beauty new story in urdu",
+          "bachon ki pariyon ki kahani",
+          "ماہ نور اور نیند والی وادی",
+          "ماہ نور اور نیند والی وادی کہانی",
+          "پریوں اور شہزادیوں کی کہانیاں",
+          "mahnoor aur neend wali wadi",
+          "mahnoor aur neend wali wadi kahani",
+          "pariyon aur shehzadiyon ki kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -189,8 +300,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["Frog Prince original story", "keeping promises princess tale", "fairy tales app for kids", "ages 6 to 10"],
-        "ur_rmu": ["مینڈک شہزادہ نئی کہانی", "وعدے کی پابندی کی کہانی", "mendak shehzada kahani", "bachon ki pariyon ki kahaniyan"]
+        "en": [
+          "Frog Prince original story",
+          "keeping promises princess tale",
+          "fairy tales app for kids",
+          "ages 6 to 10",
+          "the frog prince story",
+          "farihas lotus pond promise kids story",
+          "fairy tales & princess stories",
+          "eco-friendly nature protection kids story",
+          "always keep your promises truthfully moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-075 kids story"
+        ],
+        "ur_rmu": [
+          "مینڈک شہزادہ نئی کہانی",
+          "وعدے کی پابندی کی کہانی",
+          "mendak shehzada kahani",
+          "bachon ki pariyon ki kahaniyan",
+          "فریحہ اور تالاب کا وعدہ",
+          "فریحہ اور تالاب کا وعدہ کہانی",
+          "پریوں اور شہزادیوں کی کہانیاں",
+          "fariha aur talaab ka wada",
+          "fariha aur talaab ka wada kahani",
+          "pariyon aur shehzadiyon ki kahaniyan",
+          "ماحول اور درخت بچانے کی کہانی",
+          "mahol dosti aur qudrat kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     }
   ]

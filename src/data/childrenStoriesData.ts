@@ -14,6 +14,17 @@ interface MasterCategoryFileItem {
   category_name_rmu: string;
   expected_story_count: number;
   story_code_range: string;
+  seo_title_en?: string;
+  seo_title_ur?: string;
+  seo_title_rmu?: string;
+  seo_description_en?: string;
+  seo_description_ur?: string;
+  seo_description_rmu?: string;
+  seo_keywords?: {
+    en: string[];
+    ur: string[];
+    rmu: string[];
+  };
 }
 
 interface TopicIndexItem {
@@ -88,6 +99,13 @@ export const CHILDREN_STORY_CATEGORIES: StoryCategoryRecord[] = rawCategories.ma
       folder_slug: meta?.folder_slug || cat.category_code.toLowerCase(),
       expected_story_count: cat.expected_story_count,
       story_count: cat.expected_story_count,
+      seo_title_en: cat.seo_title_en,
+      seo_title_ur: cat.seo_title_ur,
+      seo_title_rmu: cat.seo_title_rmu,
+      seo_description_en: cat.seo_description_en,
+      seo_description_ur: cat.seo_description_ur,
+      seo_description_rmu: cat.seo_description_rmu,
+      seo_keywords: cat.seo_keywords,
     };
   }
 );

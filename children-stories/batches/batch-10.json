@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-10",
   "category_code": "C-008",
-  "story_codes": ["CS-046", "CS-047", "CS-048", "CS-049", "CS-050"],
+  "story_codes": [
+    "CS-046",
+    "CS-047",
+    "CS-048",
+    "CS-049",
+    "CS-050"
+  ],
   "stories": [
     {
       "story_code": "CS-046",
@@ -37,8 +43,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["Bilal first fast story", "Ramzan kids story", "Islamic bedtime stories for children", "kids story app"],
-        "ur_rmu": ["بلال کا پہلا روزہ کہانی", "بچوں کی اسلامی کہانیاں", "bilal ka pehla roza kahani", "ramzan kids stories in urdu"]
+        "en": [
+          "Bilal first fast story",
+          "Ramzan kids story",
+          "Islamic bedtime stories for children",
+          "kids story app",
+          "bilals first fast story",
+          "bilals first ramzan smile kids story",
+          "islamic & spiritual stories",
+          "Ramzan Mubarak Islamic story for kids",
+          "little chefs cooking kids story",
+          "eco-friendly nature protection kids story",
+          "fasting teaches patience gratitude and moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "بلال کا پہلا روزہ کہانی",
+          "بچوں کی اسلامی کہانیاں",
+          "bilal ka pehla roza kahani",
+          "ramzan kids stories in urdu",
+          "بلال کا پہلا روزہ",
+          "اسلامی اور دینی کہانیاں",
+          "bilal ka pehla roza",
+          "islami aur deeni kahaniyan",
+          "رمضان مبارک بچوں کی کہانی",
+          "ramzan mubarak kahani",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -75,8 +109,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["Eid gift story for kids", "sharing Eidi moral tale", "Muslim kids stories app", "ages 6 to 10 reading"],
-        "ur_rmu": ["عیدی کے تین ڈبے کہانی", "عید پر خوشیاں بانٹنا", "eidi ke teen dabbay kahani", "eid kids stories in urdu"]
+        "en": [
+          "Eid gift story for kids",
+          "sharing Eidi moral tale",
+          "Muslim kids stories app",
+          "ages 6 to 10 reading",
+          "the three eidi boxes story",
+          "the best eid gift kids story",
+          "islamic & spiritual stories",
+          "Eid and Islamic festival kids story",
+          "little chefs cooking kids story",
+          "sharing happiness on eid brings moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-047 kids story"
+        ],
+        "ur_rmu": [
+          "عیدی کے تین ڈبے کہانی",
+          "عید پر خوشیاں بانٹنا",
+          "eidi ke teen dabbay kahani",
+          "eid kids stories in urdu",
+          "عیدی کے تین ڈبے",
+          "اسلامی اور دینی کہانیاں",
+          "eidi ke teen dabbay",
+          "islami aur deeni kahaniyan",
+          "عید، جمعہ اور اسلامی تہوار کی کہانی",
+          "eid aur jummah kahani",
+          "ننھے باورچی اور پکوان کی کہانی",
+          "kitchen aur bawarchi kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +175,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["charity story for Muslim kids", "Sadaqah moral story", "Islamic children stories app", "bedtime reading"],
-        "ur_rmu": ["ننھے بچے کا صدقہ کہانی", "صدقہ کی فضیلت", "nanhe bache ka sadqa kahani", "bachon ki islami kahaniyan"]
+        "en": [
+          "charity story for Muslim kids",
+          "Sadaqah moral story",
+          "Islamic children stories app",
+          "bedtime reading",
+          "the little boys charity story",
+          "rayyans quiet coin box kids story",
+          "islamic & spiritual stories",
+          "giving charity quietly for allahs moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-048 kids story"
+        ],
+        "ur_rmu": [
+          "ننھے بچے کا صدقہ کہانی",
+          "صدقہ کی فضیلت",
+          "nanhe bache ka sadqa kahani",
+          "bachon ki islami kahaniyan",
+          "ریان کا ننھا صدقہ",
+          "ریان کا ننھا صدقہ کہانی",
+          "اسلامی اور دینی کہانیاں",
+          "rayyan ka nanha sadqa",
+          "rayyan ka nanha sadqa kahani",
+          "islami aur deeni kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -151,8 +238,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["honest shopkeeper Islamic story", "halal earnings story for kids", "kids moral stories app", "short stories"],
-        "ur_rmu": ["ایماندار دکاندار کی کہانی", "حلال کمائی کی برکت", "imaandar dukandaar kahani", "bachon ki islami stories"]
+        "en": [
+          "honest shopkeeper Islamic story",
+          "halal earnings story for kids",
+          "kids moral stories app",
+          "short stories",
+          "the honest shopkeeper story",
+          "the two stuck notes kids story",
+          "islamic & spiritual stories",
+          "honest and halal earnings always moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-049 kids story"
+        ],
+        "ur_rmu": [
+          "ایماندار دکاندار کی کہانی",
+          "حلال کمائی کی برکت",
+          "imaandar dukandaar kahani",
+          "bachon ki islami stories",
+          "آپس میں جڑے دو نوٹ",
+          "آپس میں جڑے دو نوٹ کہانی",
+          "اسلامی اور دینی کہانیاں",
+          "aapas mein jude do note",
+          "aapas mein jude do note kahani",
+          "islami aur deeni kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     },
     {
@@ -189,8 +301,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["promise keeper Islamic story", "keeping promises for kids", "Muslim moral stories app", "ages 6 to 10 reading"],
-        "ur_rmu": ["وعدہ نبھانے والا بچہ کہانی", "وعدہ پورا کرنے کی اہمیت", "wada nibhane wala bacha kahani", "bachon ki islami kahaniyan"]
+        "en": [
+          "promise keeper Islamic story",
+          "keeping promises for kids",
+          "Muslim moral stories app",
+          "ages 6 to 10 reading",
+          "the promise keeper story",
+          "usmans four oclock promise kids story",
+          "islamic & spiritual stories",
+          "keeping every promise builds strong moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-050 kids story"
+        ],
+        "ur_rmu": [
+          "وعدہ نبھانے والا بچہ کہانی",
+          "وعدہ پورا کرنے کی اہمیت",
+          "wada nibhane wala bacha kahani",
+          "bachon ki islami kahaniyan",
+          "عثمان کا چار بجے کا وعدہ",
+          "عثمان کا چار بجے کا وعدہ کہانی",
+          "اسلامی اور دینی کہانیاں",
+          "usman ka chaar baje ka wada",
+          "usman ka chaar baje ka wada kahani",
+          "islami aur deeni kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     }
   ]

@@ -1,7 +1,13 @@
 {
   "batch_id": "batch-02",
   "category_code": "C-001",
-  "story_codes": ["CS-006", "CS-007", "CS-008", "CS-009", "CS-010"],
+  "story_codes": [
+    "CS-006",
+    "CS-007",
+    "CS-008",
+    "CS-009",
+    "CS-010"
+  ],
   "stories": [
     {
       "story_code": "CS-006",
@@ -37,8 +43,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["lion and mouse original story", "kindness story for kids", "bedtime moral stories app", "animal moral tales for children"],
-        "ur_rmu": ["شیر اور چوہا نئی کہانی", "بچوں کی آسان کہانیاں", "sher aur chuhiya kahani", "choti madad badi neki story"]
+        "en": [
+          "lion and mouse original story",
+          "kindness story for kids",
+          "bedtime moral stories app",
+          "animal moral tales for children",
+          "the lion and the mouse story",
+          "babar and the lost path kids story",
+          "moral stories",
+          "lion story for kids",
+          "eco-friendly nature protection kids story",
+          "never look down on anyone moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-006 kids story"
+        ],
+        "ur_rmu": [
+          "شیر اور چوہا نئی کہانی",
+          "بچوں کی آسان کہانیاں",
+          "sher aur chuhiya kahani",
+          "choti madad badi neki story",
+          "بابر اور گمشدہ راستہ",
+          "بابر اور گمشدہ راستہ کہانی",
+          "سبق آموز کہانیاں",
+          "babar aur gumshuda rasta",
+          "babar aur gumshuda rasta kahani",
+          "sabaq aamoz kahaniyan",
+          "شیر کی کہانی",
+          "sher ki kahani",
+          "ماحول اور درخت بچانے کی کہانی"
+        ]
       }
     },
     {
@@ -75,8 +109,35 @@
         }
       },
       "seo_keywords": {
-        "en": ["ant and grasshopper new story", "hard work moral story for kids", "children story app", "ages 6 to 10 reading"],
-        "ur_rmu": ["چیونٹی اور ٹڈا کہانی", "وقت پر محنت کی کہانی", "cheenti aur tidda story in urdu", "waqt par mehnat kahani"]
+        "en": [
+          "ant and grasshopper new story",
+          "hard work moral story for kids",
+          "children story app",
+          "ages 6 to 10 reading",
+          "the ant and the grasshopper story",
+          "noors rainy day roof kids story",
+          "moral stories",
+          "insects butterflies fireflies kids story",
+          "prepare early through hard work moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-007 kids story"
+        ],
+        "ur_rmu": [
+          "چیونٹی اور ٹڈا کہانی",
+          "وقت پر محنت کی کہانی",
+          "cheenti aur tidda story in urdu",
+          "waqt par mehnat kahani",
+          "نور کی بارش والی چھت",
+          "نور کی بارش والی چھت کہانی",
+          "سبق آموز کہانیاں",
+          "noor ki barish wali chhat",
+          "noor ki barish wali chhat kahani",
+          "sabaq aamoz kahaniyan",
+          "تتلی، جگنو اور چیونٹی کی کہانی",
+          "titli aur jugnu kahani",
+          "بچوں کی سبق آموز کہانیاں"
+        ]
       }
     },
     {
@@ -113,8 +174,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["fox and grapes kids story", "don't make excuses story", "short moral stories in English", "kids story app Pakistan"],
-        "ur_rmu": ["لومڑی اور انگور نئی کہانی", "جھوٹے بہانے مت بناؤ", "lomri aur angoor kahani", "bachon ki moral stories in urdu"]
+        "en": [
+          "fox and grapes kids story",
+          "don't make excuses story",
+          "short moral stories in English",
+          "kids story app Pakistan",
+          "the fox and the grapes story",
+          "romi and the island grapes kids story",
+          "moral stories",
+          "clever fox story for kids",
+          "hedgehog and squirrel wildlife story",
+          "eco-friendly nature protection kids story",
+          "do not blame good things moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story"
+        ],
+        "ur_rmu": [
+          "لومڑی اور انگور نئی کہانی",
+          "جھوٹے بہانے مت بناؤ",
+          "lomri aur angoor kahani",
+          "bachon ki moral stories in urdu",
+          "رومی اور جزیرے کے انگور",
+          "رومی اور جزیرے کے انگور کہانی",
+          "سبق آموز کہانیاں",
+          "romi aur jazeere ke angoor",
+          "romi aur jazeere ke angoor kahani",
+          "sabaq aamoz kahaniyan",
+          "چالاک لومڑی کی کہانی",
+          "lomdi ki kahani",
+          "گلہری اور خارپشت کی کہانی"
+        ]
       }
     },
     {
@@ -151,8 +240,36 @@
         }
       },
       "seo_keywords": {
-        "en": ["little red hen modern story", "hard work pays off story for kids", "bedtime stories 6 to 10 years", "kids learning app"],
-        "ur_rmu": ["ننھی لال مرغی کی کہانی", "محنت کا پھل کہانی", "nanhi laal murghi story", "mehnat karne wala kamyab hota hai"]
+        "en": [
+          "little red hen modern story",
+          "hard work pays off story for kids",
+          "bedtime stories 6 to 10 years",
+          "kids learning app",
+          "the little red hen story",
+          "lalis mango tree swing kids story",
+          "moral stories",
+          "cat and kitten pet story",
+          "friendly puppy dog story",
+          "birds sparrow pigeon story",
+          "eco-friendly nature protection kids story",
+          "those who put in real moral",
+          "children stories ages 6 to 10"
+        ],
+        "ur_rmu": [
+          "ننھی لال مرغی کی کہانی",
+          "محنت کا پھل کہانی",
+          "nanhi laal murghi story",
+          "mehnat karne wala kamyab hota hai",
+          "لالی کا آم کے درخت والا جھولا",
+          "لالی کا آم کے درخت والا جھولا کہانی",
+          "سبق آموز کہانیاں",
+          "lali ka aam ke darakht wala jhoola",
+          "lali ka aam ke darakht wala jhoola kahani",
+          "sabaq aamoz kahaniyan",
+          "بلی اور بلی کے بچے کی کہانی",
+          "billi ki kahani",
+          "پالتو پلے کی کہانی"
+        ]
       }
     },
     {
@@ -189,8 +306,33 @@
         }
       },
       "seo_keywords": {
-        "en": ["speak the truth story for kids", "emperor's new clothes new version", "honest child moral story", "kids story app"],
-        "ur_rmu": ["سچ بولنے کی ہمت کہانی", "بادشاہ اور سچی بچی", "sach bolne ki himmat kahani", "bachon ki dilchasp kahaniyan"]
+        "en": [
+          "speak the truth story for kids",
+          "emperor's new clothes new version",
+          "honest child moral story",
+          "kids story app",
+          "the emperors new clothes story",
+          "the empty royal frame kids story",
+          "moral stories",
+          "always have the courage to moral",
+          "children stories ages 6 to 10",
+          "bilingual kids moral story",
+          "cs-010 kids story"
+        ],
+        "ur_rmu": [
+          "سچ بولنے کی ہمت کہانی",
+          "بادشاہ اور سچی بچی",
+          "sach bolne ki himmat kahani",
+          "bachon ki dilchasp kahaniyan",
+          "بادشاہ کا خالی فریم",
+          "بادشاہ کا خالی فریم کہانی",
+          "سبق آموز کہانیاں",
+          "badshah ka khali frame",
+          "badshah ka khali frame kahani",
+          "sabaq aamoz kahaniyan",
+          "بچوں کی سبق آموز کہانیاں",
+          "bachon ki urdu aur roman urdu kahaniyan"
+        ]
       }
     }
   ]

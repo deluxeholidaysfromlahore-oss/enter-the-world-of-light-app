@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T05:35:00-08:00",
+  "updatedAt": "2026-12-03T03:30:15-08:00",
   "summary": {
     "totalCategories": 63,
-    "completedCategoriesCount": 59,
-    "remainingCategoriesCount": 4,
+    "completedCategoriesCount": 63,
+    "remainingCategoriesCount": 0,
     "totalExpectedStories": 401,
-    "importedStoriesCount": 376,
-    "remainingStoriesCount": 25,
+    "importedStoriesCount": 401,
+    "remainingStoriesCount": 0,
     "totalExpectedLanguageVersions": 1203,
-    "importedLanguageVersionsCount": 1128,
-    "remainingLanguageVersionsCount": 75,
-    "copyrightSafeCount": 376,
-    "nextExpectedBatch": "batch-77"
+    "importedLanguageVersionsCount": 1203,
+    "remainingLanguageVersionsCount": 0,
+    "copyrightSafeCount": 401,
+    "nextExpectedBatch": "Complete"
   },
   "completedBatches": [
     {
@@ -926,6 +926,70 @@
         "CS-375",
         "CS-376"
       ]
+    },
+    {
+      "batch_id": "batch-77",
+      "category_code": "C-060",
+      "story_codes": [
+        "CS-377",
+        "CS-378",
+        "CS-379",
+        "CS-380",
+        "CS-381"
+      ]
+    },
+    {
+      "batch_id": "batch-78",
+      "category_code": [
+        "C-060",
+        "C-061"
+      ],
+      "story_codes": [
+        "CS-382",
+        "CS-383",
+        "CS-384",
+        "CS-385",
+        "CS-386"
+      ]
+    },
+    {
+      "batch_id": "batch-79",
+      "category_code": [
+        "C-061",
+        "C-062"
+      ],
+      "story_codes": [
+        "CS-387",
+        "CS-388",
+        "CS-389",
+        "CS-390",
+        "CS-391"
+      ]
+    },
+    {
+      "batch_id": "batch-80",
+      "category_code": [
+        "C-062",
+        "C-063"
+      ],
+      "story_codes": [
+        "CS-392",
+        "CS-393",
+        "CS-394",
+        "CS-395",
+        "CS-396"
+      ]
+    },
+    {
+      "batch_id": "batch-81",
+      "category_code": "C-063",
+      "story_codes": [
+        "CS-397",
+        "CS-398",
+        "CS-399",
+        "CS-400",
+        "CS-401"
+      ]
     }
   ],
   "completedCategories": [
@@ -987,14 +1051,13 @@
     "C-056",
     "C-057",
     "C-058",
-    "C-059"
-  ],
-  "remainingCategories": [
+    "C-059",
     "C-060",
     "C-061",
     "C-062",
     "C-063"
   ],
+  "remainingCategories": [],
   "duplicateSubmissionsLog": [
     {
       "batch": "batch-02.json (C-001: CS-006..CS-010)",

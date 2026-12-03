@@ -107,6 +107,39 @@ function resolveScreenFromLocation(): ScreenType {
   return 'home';
 }
 
+function resolveStoryRouteFromLocation(): {
+  categoryCode: string | null;
+  storyCode: string | null;
+} {
+  if (typeof window === 'undefined') return { categoryCode: null, storyCode: null };
+  try {
+    const segments = window.location.pathname
+      .split('/')
+      .map((s) => s.trim())
+      .filter(Boolean);
+
+    if (segments[0]?.toLowerCase() === 'stories') {
+      if (segments[1]?.toLowerCase() === 'category' && segments[2]) {
+        const match = /^C-\d{3}$/i.exec(segments[2]);
+        if (match) {
+          return { categoryCode: match[0].toUpperCase(), storyCode: null };
+        }
+      }
+      if (segments[1]) {
+        const storyMatch = /^CS-\d{3}$/i.exec(segments[1]);
+        if (storyMatch) {
+          return { categoryCode: null, storyCode: storyMatch[0].toUpperCase() };
+        }
+        const catMatch = /^C-\d{3}$/i.exec(segments[1]);
+        if (catMatch) {
+          return { categoryCode: catMatch[0].toUpperCase(), storyCode: null };
+        }
+      }
+    }
+  } catch {}
+  return { categoryCode: null, storyCode: null };
+}
+
 export default function App() {
   const [currentScreen, setCurrentScreen] = useState<ScreenType>(() =>
     resolveScreenFromLocation()
@@ -114,6 +147,10 @@ export default function App() {
   const [isKidsMode, setIsKidsMode] = useState<boolean>(
     () => resolveScreenFromLocation() === 'kids'
   );
+  const [storyRoute, setStoryRoute] = useState<{
+    categoryCode: string | null;
+    storyCode: string | null;
+  }>(() => resolveStoryRouteFromLocation());
   const [currentUser, setCurrentUser] = useState<User | null>(null);
   const [isAdminUnlocked, setIsAdminUnlocked] = useState<boolean>(false);
 
@@ -158,6 +195,7 @@ export default function App() {
       const resolved = resolveScreenFromLocation();
       setCurrentScreen(resolved);
       setIsKidsMode(resolved === 'kids');
+      setStoryRoute(resolveStoryRouteFromLocation());
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
@@ -241,8 +279,23 @@ export default function App() {
     } else {
       setIsKidsMode(false);
     }
+    setStoryRoute({ categoryCode: null, storyCode: null });
     setCurrentScreen(screen);
     syncBrowserUrl(screen);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleOpenStoryDeepLink = (storyCode: string) => {
+    const normalized = storyCode.toUpperCase();
+    setIsKidsMode(false);
+    setCurrentScreen('stories');
+    setStoryRoute({ categoryCode: null, storyCode: normalized });
+    try {
+      const targetUrl = `/stories/${normalized}`;
+      if (window.location.pathname !== targetUrl) {
+        window.history.pushState(null, '', targetUrl);
+      }
+    } catch {}
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -290,7 +343,12 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col antialiased">
       {/* Dynamic SEO Meta Tags, Canonical URL & Schema.org JSON-LD */}
-      <SEOHead currentScreen={currentScreen} isKidsMode={isKidsMode} />
+      <SEOHead
+        currentScreen={currentScreen}
+        isKidsMode={isKidsMode}
+        storyCode={storyRoute.storyCode}
+        categoryCode={storyRoute.categoryCode}
+      />
 
       {/* Global Top Header (Hidden in dedicated Kids Mode for simplified experience) */}
       {!isKidsMode && (
@@ -366,6 +424,11 @@ export default function App() {
               favorites={favorites}
               isAdmin={isAdmin}
               ownerEmail={currentUser?.email || undefined}
+              initialCategoryCode={storyRoute.categoryCode}
+              initialStoryCode={storyRoute.storyCode}
+              onStoryRouteChange={(categoryCode, storyCode) =>
+                setStoryRoute({ categoryCode, storyCode })
+              }
             />
           )}
 
@@ -464,6 +527,7 @@ export default function App() {
             onClose={() => setIsSearchOpen(false)}
             onSelectContent={(item) => setActiveReaderItem(item)}
             onNavigate={handleNavigate}
+            onSelectStoryCode={handleOpenStoryDeepLink}
           />
         )}
 
