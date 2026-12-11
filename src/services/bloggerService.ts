@@ -108,10 +108,13 @@ export async function saveBloggerRecord(item: BloggerItemRecord): Promise<void> 
   const collectionName = item.type === 'page' ? 'bloggerPages' : 'bloggerPosts';
   try {
     const docRef = doc(db, collectionName, item.id);
-    await setDoc(docRef, {
-      ...item,
-      updatedAt: new Date().toISOString(),
-    }, { merge: true });
+    const cleanData = Object.fromEntries(
+      Object.entries({
+        ...item,
+        updatedAt: new Date().toISOString(),
+      }).filter(([, value]) => value !== undefined)
+    );
+    await setDoc(docRef, cleanData, { merge: true });
   } catch (error) {
     handleFirestoreError(error, OperationType.WRITE, `${collectionName}/${item.id}`);
   }

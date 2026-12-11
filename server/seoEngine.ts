@@ -10,6 +10,7 @@ import type {
   SeoAuditSummary,
   PageSeoMetadata,
 } from '../src/types/seo.ts';
+import { getStoryBackendImagePath } from './storyBackendSync.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1316,6 +1317,8 @@ export function resolveDynamicRouteSeo(
 
         const title = `${story.languages.en.title} (${story.story_code}) | ${story.languages.ur.title} — ${catEn} | Enter the World of Light`;
         const metaDescription = `Read "${story.languages.en.title}" (${story.languages.ur.title} / ${story.languages.rmu.title}) in English, Urdu & Roman Urdu. Moral: ${story.languages.en.moral} Category: ${catEn}. Ideal for ages 6-10.`;
+        const storyImgPath = getStoryBackendImagePath(story.story_code);
+        const storyImageUrl = storyImgPath ? `${base}${storyImgPath}` : `${base}/app-logo.png`;
 
         const jsonLd = {
           '@context': 'https://schema.org',
@@ -1327,6 +1330,7 @@ export function resolveDynamicRouteSeo(
               alternativeHeadline: `${story.languages.ur.title} — ${story.languages.rmu.title}`,
               name: `${story.languages.en.title} | ${story.languages.ur.title}`,
               description: metaDescription,
+              image: storyImageUrl,
               url: canonicalUrl,
               mainEntityOfPage: canonicalUrl,
               inLanguage: ['en', 'ur', 'ur-Latn'],
@@ -1380,7 +1384,7 @@ export function resolveDynamicRouteSeo(
           keywords,
           ogTitle: `${story.languages.en.title} | ${story.languages.ur.title}`,
           ogDescription: `Moral: ${story.languages.en.moral} — Read in English, Urdu & Roman Urdu (${catEn}).`,
-          ogImage: `${base}/app-logo.png`,
+          ogImage: storyImageUrl,
           ogType: 'article',
           twitterCard: 'summary_large_image',
           structuredDataJsonLd: jsonLd,
@@ -1392,7 +1396,7 @@ export function resolveDynamicRouteSeo(
           ],
           crossPromotionLinks: {
             youtube: { title: 'Enter the World of Light on YouTube', url: 'https://www.youtube.com/@EntertheWorldofLight' },
-            blogger: { title: 'Official Bilingual Learning Blog', url: 'https://worldoflightofficial.blogspot.com' },
+            blogger: { title: 'Official Bilingual Learning Blog', url: 'https://entertheworldoflightandlaughter.blogspot.com' },
           },
         };
 
@@ -1493,7 +1497,7 @@ export function resolveDynamicRouteSeo(
           })),
           crossPromotionLinks: {
             youtube: { title: 'Enter the World of Light on YouTube', url: 'https://www.youtube.com/@EntertheWorldofLight' },
-            blogger: { title: 'Official Bilingual Learning Blog', url: 'https://worldoflightofficial.blogspot.com' },
+            blogger: { title: 'Official Bilingual Learning Blog', url: 'https://entertheworldoflightandlaughter.blogspot.com' },
           },
         };
 
@@ -1577,7 +1581,7 @@ export function resolveDynamicRouteSeo(
       })),
       crossPromotionLinks: {
         youtube: { title: 'Enter the World of Light on YouTube', url: 'https://www.youtube.com/@EntertheWorldofLight' },
-        blogger: { title: 'Official Bilingual Learning Blog', url: 'https://worldoflightofficial.blogspot.com' },
+        blogger: { title: 'Official Bilingual Learning Blog', url: 'https://entertheworldoflightandlaughter.blogspot.com' },
       },
     };
     const catLinksHtml = catalog.categories

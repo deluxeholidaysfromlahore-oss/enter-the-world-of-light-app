@@ -38,6 +38,7 @@ import {
   scoreCategoryExpandedSearch,
   scoreStoryExpandedSearch,
 } from '../../utils/storySearch';
+import { STORY_CHARACTER_IMAGES } from '../../data/storyCharacterImages';
 
 interface ChildrenStoriesLibraryProps {
   onFavorite?: (item: ContentItem) => void;
@@ -774,7 +775,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             ref={storyBodyRef}
             onScroll={handleStoryBodyScroll}
             dir={langContent.dir}
-            className={`px-6 sm:px-10 py-8 sm:py-10 max-w-3xl mx-auto max-h-[65vh] overflow-y-auto ${
+            className={`px-5 sm:px-10 py-6 sm:py-8 max-w-3xl mx-auto ${
               isUrdu ? 'text-right' : 'text-left'
             }`}
           >
@@ -784,7 +785,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
             </p>
 
             <h1
-              className={`font-extrabold text-slate-900 mb-6 ${
+              className={`font-extrabold text-slate-900 mb-5 ${
                 isUrdu
                   ? 'font-urdu text-3xl sm:text-4xl leading-[2.2]'
                   : 'text-2xl sm:text-3xl leading-snug'
@@ -793,7 +794,18 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
               {langContent.title}
             </h1>
 
-            <div className="border-t border-slate-100 pt-6">
+            {STORY_CHARACTER_IMAGES[selectedStory.story_code] && (
+              <figure className="mb-6 mx-auto max-w-[360px] sm:max-w-[420px] overflow-hidden rounded-2xl border border-slate-200/90 bg-slate-100 shadow-sm">
+                <img
+                  src={STORY_CHARACTER_IMAGES[selectedStory.story_code]}
+                  alt={langContent.title}
+                  referrerPolicy="no-referrer"
+                  className="w-full aspect-[4/3] object-cover block"
+                />
+              </figure>
+            )}
+
+            <div className="border-t border-slate-100 pt-5">
               {hasStoryBody ? (
                 <div className="space-y-6">
                   <div
@@ -1119,6 +1131,14 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   isUrdu ? 'text-right' : 'text-left'
                 }`}
               >
+                {STORY_CHARACTER_IMAGES[story.story_code] && (
+                  <img
+                    src={STORY_CHARACTER_IMAGES[story.story_code]}
+                    alt={langBlock.title}
+                    referrerPolicy="no-referrer"
+                    className="w-20 h-16 rounded-xl object-cover border border-slate-200 shrink-0 shadow-xs"
+                  />
+                )}
                 <div className="min-w-0 flex-1 space-y-1.5">
                   <div
                     dir="ltr"

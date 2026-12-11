@@ -18,6 +18,7 @@ export const GOOGLE_DRIVE_FOLDER_URL =
 
 export const GOOGLE_DRIVE_SCOPES = [
   'https://www.googleapis.com/auth/drive.file',
+  'https://www.googleapis.com/auth/blogger',
 ];
 
 // Initialize Firebase App instance
@@ -26,6 +27,8 @@ export const auth = getAuth(app);
 
 const provider = new GoogleAuthProvider();
 provider.addScope('https://www.googleapis.com/auth/drive.file');
+provider.addScope('https://www.googleapis.com/auth/blogger');
+provider.setCustomParameters({ prompt: 'consent select_account' });
 
 // In-memory token cache (never stored in localStorage)
 let cachedAccessToken: string | null = null;
@@ -49,7 +52,7 @@ export const initDriveAuth = (
   return onAuthStateChanged(auth, async (user: User | null) => {
     if (user && cachedAccessToken) {
       if (onAuthSuccess) onAuthSuccess(user, cachedAccessToken);
-    } else {
+    } else if (!isSigningIn) {
       cachedAccessToken = null;
       if (onAuthFailure) onAuthFailure();
     }
@@ -65,7 +68,7 @@ export const signInWithGoogleDrive = async (): Promise<{
     const result = await signInWithPopup(auth, provider);
     const credential = GoogleAuthProvider.credentialFromResult(result);
     if (!credential?.accessToken) {
-      throw new Error('Failed to get Google Drive access token from sign-in.');
+      throw new Error('Failed to get Google OAuth access token from sign-in.');
     }
     cachedAccessToken = credential.accessToken;
     return { user: result.user, accessToken: cachedAccessToken };
@@ -73,6 +76,8 @@ export const signInWithGoogleDrive = async (): Promise<{
     isSigningIn = false;
   }
 };
+
+export const signInWithGoogleBloggerAndDrive = signInWithGoogleDrive;
 
 export const logoutDrive = async () => {
   await signOut(auth);

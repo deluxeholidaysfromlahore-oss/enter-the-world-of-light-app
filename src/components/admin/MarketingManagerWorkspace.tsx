@@ -20,6 +20,7 @@ import {
   Tag,
   ExternalLink,
   Zap,
+  BookOpen,
 } from 'lucide-react';
 import {
   AppFeatureItem,
@@ -41,6 +42,7 @@ import {
 } from '../../services/marketingEngine';
 import { MASTER_APP_FEATURES_CATALOG } from '../../data/appFeaturesCatalog';
 import { PromotionCommandCenter } from './PromotionCommandCenter';
+import { StoriesBloggerStudio } from './StoriesBloggerStudio';
 
 export const MarketingManagerWorkspace: React.FC = () => {
   const [features, setFeatures] = useState<AppFeatureItem[]>(MASTER_APP_FEATURES_CATALOG);
@@ -53,7 +55,7 @@ export const MarketingManagerWorkspace: React.FC = () => {
   const [selectedSlotForPreview, setSelectedSlotForPreview] = useState<ScheduledMarketingSlot | null>(null);
   const [copiedState, setCopiedState] = useState<string | null>(null);
   const [isAddFeatureModalOpen, setIsAddFeatureModalOpen] = useState(false);
-  const [workspaceView, setWorkspaceView] = useState<'schedule' | 'promotions' | 'automation' | 'features'>('promotions');
+  const [workspaceView, setWorkspaceView] = useState<'schedule' | 'promotions' | 'stories_blogger' | 'automation' | 'features'>('stories_blogger');
   const [autoSettings, setAutoSettings] = useState({
     kidsVideosPerDay: 2,
     generalShortsPerDay: 1,
@@ -352,6 +354,18 @@ export const MarketingManagerWorkspace: React.FC = () => {
         </button>
 
         <button
+          onClick={() => setWorkspaceView('stories_blogger')}
+          className={`px-4 py-2.5 rounded-2xl text-xs font-black transition-all flex items-center gap-2 cursor-pointer shrink-0 ${
+            workspaceView === 'stories_blogger'
+              ? 'bg-gradient-to-r from-sky-600 to-indigo-700 text-white shadow-sm'
+              : 'bg-white text-sky-900 hover:bg-sky-50 border border-sky-300'
+          }`}
+        >
+          <BookOpen className="w-4 h-4 text-sky-300" />
+          <span>📖 Stories → Blogger (Direct OAuth)</span>
+        </button>
+
+        <button
           onClick={() => setWorkspaceView('promotions')}
           className={`px-4 py-2.5 rounded-2xl text-xs font-black transition-all flex items-center gap-2 cursor-pointer shrink-0 ${
             workspaceView === 'promotions'
@@ -387,6 +401,9 @@ export const MarketingManagerWorkspace: React.FC = () => {
           <span>📚 Master Features Catalog ({features.length})</span>
         </button>
       </div>
+
+      {/* STORIES TO BLOGGER DIRECT STUDIO */}
+      {workspaceView === 'stories_blogger' && <StoriesBloggerStudio />}
 
       {/* PROMOTION COMMAND CENTER (APP + YOUTUBE + BLOGGER CROSS-PROMOTION) */}
       {workspaceView === 'promotions' && <PromotionCommandCenter />}

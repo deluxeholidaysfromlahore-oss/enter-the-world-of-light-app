@@ -55,6 +55,20 @@ import {
   writeSavedScans,
   scanSingleStory,
 } from "./server/storyCopyrightScanner.ts";
+import {
+  syncStoriesToBackend,
+  getStoryBackendCatalog,
+} from "./server/storyBackendSync.ts";
+import {
+  BLOGGER_TARGETS,
+  getDriveImageCache,
+  getStoryBloggerLedger,
+  buildSingleLanguageStoryBloggerPackage,
+  publishStoryToBloggerLive,
+  resetStoryBloggerLedger,
+  syncReadyStoriesCatalogToDrive,
+  StoryPublishLanguage,
+} from "./server/storyBloggerEngine.ts";
 
 dotenv.config();
 
@@ -1542,6 +1556,155 @@ app.post("/api/stories/copyright-save-tick", (req, res) => {
   }
 });
 
+// Backend Stories & Images Auto-Sync Catalog Routes (for Blogger & Automation)
+app.get("/api/stories/backend-catalog", (req, res) => {
+  try {
+    const refresh = req.query.refresh === "true";
+    const readyOnly = req.query.readyOnly === "true";
+    const storyCode = String(req.query.storyCode || "").trim().toUpperCase();
+
+    const catalog = refresh ? syncStoriesToBackend() : getStoryBackendCatalog();
+    let stories = catalog.stories;
+
+    if (readyOnly) {
+      stories = stories.filter((s) => s.bloggerReady);
+    }
+    if (storyCode) {
+      stories = stories.filter((s) => s.storyCode === storyCode);
+    }
+
+    return res.json({
+      success: true,
+      version: catalog.version,
+      updatedAt: catalog.updatedAt,
+      summary: catalog.summary,
+      count: stories.length,
+      stories,
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Failed to load backend story catalog" });
+  }
+});
+
+app.post("/api/stories/sync-backend", (_req, res) => {
+  try {
+    const snapshot = syncStoriesToBackend();
+    return res.json({
+      success: true,
+      updatedAt: snapshot.updatedAt,
+      summary: snapshot.summary,
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Story backend sync failed" });
+  }
+});
+
+// Stories -> Google Blogger Direct Publishing & Deduplication Routes
+app.get("/api/stories/blogger-status", (_req, res) => {
+  try {
+    return res.json({
+      success: true,
+      targets: BLOGGER_TARGETS,
+      driveImageCache: getDriveImageCache(),
+      ledger: getStoryBloggerLedger(),
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Failed to load Blogger status" });
+  }
+});
+
+app.post("/api/stories/blogger-preview", (req, res) => {
+  try {
+    const storyCode = String(req.body?.storyCode || "").trim().toUpperCase();
+    const language = (String(req.body?.language || "en").trim().toLowerCase() || "en") as StoryPublishLanguage;
+    const blogId = String(req.body?.blogId || BLOGGER_TARGETS.primary_hub.id).trim();
+
+    if (!storyCode || !["en", "ur", "rmu"].includes(language)) {
+      return res.status(400).json({ success: false, error: "Valid storyCode and language (en|ur|rmu) required" });
+    }
+
+    const catalog = getStoryBackendCatalog();
+    const story = catalog.stories.find((s) => s.storyCode === storyCode);
+    if (!story) {
+      return res.status(404).json({ success: false, error: `Story ${storyCode} not found` });
+    }
+
+    const pkg = buildSingleLanguageStoryBloggerPackage(story, language, blogId);
+    return res.json({ success: true, package: pkg });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Preview build failed" });
+  }
+});
+
+app.post("/api/stories/blogger-publish", async (req, res) => {
+  try {
+    const authHeader = req.headers.authorization || "";
+    const bearerToken = authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "";
+    if (!bearerToken) {
+      return res.status(401).json({
+        success: false,
+        requiresAuth: true,
+        error: "Google OAuth token (Blogger + Drive) required. Please Sign in with Google first.",
+      });
+    }
+
+    const storyCode = String(req.body?.storyCode || "").trim().toUpperCase();
+    const language = (String(req.body?.language || "en").trim().toLowerCase() || "en") as StoryPublishLanguage;
+    const blogId = String(req.body?.blogId || BLOGGER_TARGETS.primary_hub.id).trim();
+    const forceRepublish = Boolean(req.body?.forceRepublish);
+
+    if (!storyCode || !["en", "ur", "rmu"].includes(language)) {
+      return res.status(400).json({ success: false, error: "Valid storyCode and language (en|ur|rmu) required" });
+    }
+
+    const result = await publishStoryToBloggerLive({
+      storyCode,
+      language,
+      blogId,
+      bearerToken,
+      forceRepublish,
+    });
+
+    return res.json(result);
+  } catch (error: any) {
+    return res.status(500).json({
+      success: false,
+      error: error?.message || "Live Blogger publishing failed",
+    });
+  }
+});
+
+app.post("/api/stories/drive-sync-catalog", async (req, res) => {
+  try {
+    const authHeader = req.headers.authorization || "";
+    const bearerToken = authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "";
+    if (!bearerToken) {
+      return res.status(401).json({
+        success: false,
+        requiresAuth: true,
+        error: "Google OAuth token required to upload story images and catalog to Google Drive.",
+      });
+    }
+    const maxImages = Math.min(150, Math.max(1, Number(req.body?.maxImages) || 25));
+    const result = await syncReadyStoriesCatalogToDrive(bearerToken, maxImages);
+    return res.json(result);
+  } catch (error: any) {
+    return res.status(500).json({
+      success: false,
+      error: error?.message || "Google Drive catalog sync failed",
+    });
+  }
+});
+
+app.post("/api/stories/blogger-reset-ledger", (_req, res) => {
+  try {
+    resetStoryBloggerLedger();
+    return res.json({ success: true, message: "Story Blogger ledger reset to clean state." });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Reset failed" });
+  }
+});
+
 // Direct Binary File Download Endpoint (forces proper Content-Disposition: attachment for Windows, Chrome & YouTube)
 app.get("/api/download/video", (req, res) => {
   try {
@@ -2923,6 +3086,29 @@ export { ErrorOverlay, createHotContext, injectQuery, removeStyle, updateStyle }
 
   httpServer.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
+
+    // Stories Tab & Character Images Auto-Sync to Backend Storage (startup + every 5 minutes)
+    try {
+      const storySync = syncStoriesToBackend();
+      console.log(
+        `[StoryBackendSync] Synced ${storySync.summary.totalStories} stories, ${storySync.summary.totalWithImages} images (${storySync.summary.newlySyncedImages} new), ${storySync.summary.totalBloggerReady} Blogger-ready.`
+      );
+    } catch (e) {
+      console.error("[StoryBackendSync] Initial startup sync error:", e);
+    }
+
+    setInterval(() => {
+      try {
+        const storySync = syncStoriesToBackend();
+        if (storySync.summary.newlySyncedImages > 0) {
+          console.log(
+            `[StoryBackendSync] Periodic sync saved ${storySync.summary.newlySyncedImages} new images (total: ${storySync.summary.totalWithImages}/${storySync.summary.totalStories}).`
+          );
+        }
+      } catch (e) {
+        console.error("[StoryBackendSync] Periodic sync error:", e);
+      }
+    }, 5 * 60 * 1000);
 
     // 24-Hour Kids Shorts Auto-Rotation & Google Drive Archive Engine
     // Runs automatically on server startup and verifies every 60 seconds
