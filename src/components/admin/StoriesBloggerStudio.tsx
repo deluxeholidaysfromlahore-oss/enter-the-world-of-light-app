@@ -125,12 +125,15 @@ export const StoriesBloggerStudio: React.FC = () => {
     return () => unsub();
   }, []);
 
-  const loadAll = async () => {
+  const loadAll = async (tokenOverride?: string | null) => {
     setIsLoading(true);
     try {
+      const tok = tokenOverride || accessToken || getCachedDriveToken();
       const [catRes, statusRes] = await Promise.all([
         fetch('/api/stories/backend-catalog'),
-        fetch('/api/stories/blogger-status'),
+        fetch('/api/stories/blogger-status', {
+          headers: tok ? { Authorization: `Bearer ${tok}` } : undefined,
+        }),
       ]);
       const catData = await catRes.json();
       const statusData = await statusRes.json();
@@ -150,6 +153,7 @@ export const StoriesBloggerStudio: React.FC = () => {
   };
 
   const autoDriveSyncedCountRef = useRef<number>(-1);
+  const autoBloggerSyncedTokenRef = useRef<string | null>(null);
 
   useEffect(() => {
     loadAll();
@@ -157,6 +161,11 @@ export const StoriesBloggerStudio: React.FC = () => {
 
   useEffect(() => {
     const token = accessToken || getCachedDriveToken();
+    if (token && autoBloggerSyncedTokenRef.current !== token) {
+      autoBloggerSyncedTokenRef.current = token;
+      void loadAll(token);
+      return;
+    }
     const readyCount = Number(summary?.totalWithImages || 0);
     const cachedCount = Object.keys(driveCache).length;
     if (

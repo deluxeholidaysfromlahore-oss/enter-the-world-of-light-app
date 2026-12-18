@@ -1,138 +1,14 @@
 {
-  "currentCycle": 5,
-  "cycleTitle": "Day 5: E (Elephant) • ٹ (ٹماٹر) • Number 5 • Red Color",
-  "categoryTheme": "Day 5: Letter E, Harf Ttay & Colorful Safari",
+  "currentCycle": 10,
+  "cycleTitle": "Day 10: J (Jaguar) • خ (خرگوش) • Number 10 • Playful Bunnies",
+  "categoryTheme": "Day 10: Letter J, Harf Khay & Forest Wildlife",
   "activeSpotlightSlugs": [
-    "short_e_elephant",
-    "short_urdu_ttay",
-    "short_num_5_stars",
+    "short_j_jaguar",
+    "short_urdu_khay",
+    "short_num_10_toes",
     "short_color_red"
   ],
   "activeItems": [
-    {
-      "contentId": "KID-SHORT-ENG-E",
-      "category": "Alphabet",
-      "topic": "E for Elephant (Haathi - ہاتھی)",
-      "topicSlug": "short_e_elephant",
-      "targetAge": "2-7 years",
-      "language": "en",
-      "durationSeconds": 8,
-      "script": {
-        "hook": "Hmm... E for Elephant! Haathi!",
-        "body": "Adorable 3D Pixar baby mascot explores E for Elephant (Haathi - ہاتھی)",
-        "phonics": "E for Elephant (Haathi - ہاتھی)",
-        "outro": "E is for Elephant! 🐘 Great job!"
-      },
-      "voiceText": "E is for Elephant! Haathi! A big, friendly, playful baby elephant with a long trunk! E... Elephant! Super job!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Thinking of E for Elephant (Haathi - ہاتھی)",
-          "visualType": "3d_pixar_thought_bubble",
-          "duration": 3.8,
-          "subtitles": "Hmm... E for Elephant! Haathi!",
-          "displayWord": "E for Elephant (Haathi - ہاتھی)",
-          "displayUrdu": "ہاتھی"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Displaying E for Elephant (Haathi - ہاتھی) Board",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 4.2,
-          "subtitles": "E is for Elephant! 🐘 Great job!",
-          "displayWord": "E for Elephant (Haathi - ہاتھی)",
-          "displayUrdu": "ہاتھی"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_e_elephant.mp4",
-      "audioUrl": "/storage/kids_videos/short_e_elephant.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_e_elephant_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-11-09T14:50:00.000Z"
-      },
-      "creationDate": "2026-11-09T14:50:00.000Z",
-      "completedAt": "2026-11-09T14:50:00.000Z",
-      "youtubeSeoTitle": "E for Elephant (Haathi - ہاتھی) | 3D Pixar Kids Phonics & Learning #Shorts",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: E for Elephant (Haathi - ہاتھی)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
-      "topicId": "KID-SHORT-ENG-E",
-      "videoSrc": "/storage/kids_videos/short_e_elephant.mp4",
-      "audioSrc": "/storage/kids_videos/short_e_elephant.mp3",
-      "narrationSrc": "/storage/kids_videos/short_e_elephant.mp3",
-      "title": "E for Elephant (Haathi - ہاتھی)",
-      "contentType": "Alphabet",
-      "verificationStatus": "verified",
-      "shortUrdu": "ہاتھی",
-      "urduTitle": "ہاتھی - بڑا اور پیارا ہاتھی",
-      "urduMeaning": "ہاتھی (Elephant)"
-    },
-    {
-      "contentId": "KID-SHORT-URDU-TTAY",
-      "category": "UrduQaida",
-      "topic": "Ttay se Tamatar (ٹ - ٹماٹر)",
-      "topicSlug": "short_urdu_ttay",
-      "targetAge": "2-7 years",
-      "language": "ur",
-      "durationSeconds": 7.8,
-      "script": {
-        "hook": "ٹ سے ٹماٹر! لال سرخ اور تازہ!",
-        "body": "Adorable 3D Pixar baby mascot explores Ttay se Tamatar (ٹ - ٹماٹر)",
-        "phonics": "Ttay se Tamatar (ٹ - ٹماٹر)",
-        "outro": "ٹ سے ٹماٹر! 🍅 بہت خوب پیارے بچو!"
-      },
-      "voiceText": "Ttay se Tamatar! Laal surkh aur meetha taaza tamatar! Ttay se Tamatar! Bohat khoob!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Intro to Ttay se Tamatar (ٹ - ٹماٹر)",
-          "visualType": "3d_pixar_intro",
-          "duration": 3.8,
-          "subtitles": "ٹ سے ٹماٹر! لال سرخ اور تازہ!",
-          "displayWord": "Ttay se Tamatar (ٹ - ٹماٹر)",
-          "displayUrdu": "ٹ - ٹماٹر"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Displaying Ttay se Tamatar (ٹ - ٹماٹر) Board",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 4,
-          "subtitles": "ٹ سے ٹماٹر! 🍅 بہت خوب پیارے بچو!",
-          "displayWord": "Ttay se Tamatar (ٹ - ٹماٹر)",
-          "displayUrdu": "ٹ - ٹماٹر"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_urdu_ttay.mp4",
-      "audioUrl": "/storage/kids_videos/short_urdu_ttay.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_urdu_ttay_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-11-11T00:46:00.000Z"
-      },
-      "creationDate": "2026-11-11T00:46:00.000Z",
-      "completedAt": "2026-11-11T00:46:00.000Z",
-      "youtubeSeoTitle": "Ttay se Tamatar (ٹ - ٹماٹر) | 3D Pixar Kids Phonics & Learning #Shorts",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: Ttay se Tamatar (ٹ - ٹماٹر)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
-      "topicId": "KID-SHORT-URDU-TTAY",
-      "videoSrc": "/storage/kids_videos/short_urdu_ttay.mp4",
-      "audioSrc": "/storage/kids_videos/short_urdu_ttay.mp3",
-      "narrationSrc": "/storage/kids_videos/short_urdu_ttay.mp3",
-      "title": "Ttay se Tamatar (ٹ - ٹماٹر)",
-      "contentType": "UrduQaida",
-      "verificationStatus": "verified",
-      "shortUrdu": "ٹ - ٹماٹر",
-      "urduTitle": "ٹ - ٹماٹر (Tomato)",
-      "urduMeaning": "ٹماٹر (Tomato)"
-    },
     {
       "contentId": "KID-SHORT-COLOR-1",
       "category": "Colors",
@@ -256,13 +132,137 @@
       "shortUrdu": "اے - سیب",
       "urduTitle": "سیب (Apple)",
       "urduMeaning": "سیب"
+    },
+    {
+      "contentId": "KID-SHORT-002-B",
+      "category": "Alphabet",
+      "topic": "B for Ball (3D Drawing Short)",
+      "topicSlug": "short_b_ball",
+      "targetAge": "2-6 years",
+      "language": "en",
+      "durationSeconds": 5.5,
+      "script": {
+        "hook": "Hmm... B for Ball!",
+        "body": "Baby in sky-blue shirt leans against building blocks at 45-degree angle, then proudly shows soccer ball drawing with big dimpled smile!",
+        "phonics": "B is for Ball",
+        "outro": "B for Ball! Bouncy soccer ball!"
+      },
+      "voiceText": "Hmm... B for Ball! B for Ball! Bouncy soccer ball!",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Baby Thinking: B for Ball",
+          "visualType": "3d_pixar_thought_bubble",
+          "duration": 2.7,
+          "subtitles": "Hmm... B for Ball!",
+          "displayWord": "BALL",
+          "displayUrdu": "گیند (Ball)"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Proud Smile: Holding Ball Drawing",
+          "visualType": "3d_pixar_proud_smile",
+          "duration": 2.8,
+          "subtitles": "B for Ball! Bouncy soccer ball! ⚽",
+          "displayWord": "BALL",
+          "displayUrdu": "گیند"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/short_b_ball.mp4",
+      "audioUrl": "/storage/kids_videos/short_b_ball.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_b_ball_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-10-06T15:03:00.000Z"
+      },
+      "creationDate": "2026-10-06T12:42:00.000Z",
+      "completedAt": "2026-10-06T12:42:00.000Z",
+      "youtubeSeoTitle": "B for Ball (3D Drawing Short) 🍎 | Learn ABC Phonics for Kids #Shorts #Phonics #LearnABC",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: B for Ball (3D Drawing Short) (Alphabet)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Alphabet\n• Voice Narration: \"Hmm... B for Ball! B for Ball! Bouncy soccer ball!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #YouTubeShorts #PhonicsSong #LearnABC #AlphabetSong #ToddlerLearning #KidsAnimation #Preschool\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-SHORT-002-B",
+      "videoSrc": "/storage/kids_videos/short_b_ball.mp4",
+      "audioSrc": "/storage/kids_videos/short_b_ball.mp3",
+      "narrationSrc": "/storage/kids_videos/short_b_ball.mp3",
+      "title": "B for Ball (3D Drawing Short)",
+      "contentType": "Alphabet",
+      "verificationStatus": "verified",
+      "shortUrdu": "بی - گیند",
+      "urduTitle": "گیند (Ball)",
+      "urduMeaning": "گیند"
+    },
+    {
+      "contentId": "KID-SHORT-003-C",
+      "category": "Alphabet",
+      "topic": "C for Cat (3D Drawing Short)",
+      "topicSlug": "short_c_cat",
+      "targetAge": "2-6 years",
+      "language": "en",
+      "durationSeconds": 5.5,
+      "script": {
+        "hook": "Hmm... C for Cat!",
+        "body": "Baby in mint-green shirt sits in cozy fairy-light teepee corner with head tilted, then holds up cute ginger cat drawing!",
+        "phonics": "C is for Cat",
+        "outro": "C for Cat! Cute furry kitty!"
+      },
+      "voiceText": "Hmm... C for Cat! C for Cat! Cute furry kitty!",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Baby Thinking: C for Cat",
+          "visualType": "3d_pixar_thought_bubble",
+          "duration": 2.7,
+          "subtitles": "Hmm... C for Cat!",
+          "displayWord": "CAT",
+          "displayUrdu": "بلی (Cat)"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Proud Smile: Holding Cat Drawing",
+          "visualType": "3d_pixar_proud_smile",
+          "duration": 2.8,
+          "subtitles": "C for Cat! Cute furry kitty! 🐱",
+          "displayWord": "CAT",
+          "displayUrdu": "بلی"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/short_c_cat.mp4",
+      "audioUrl": "/storage/kids_videos/short_c_cat.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_c_cat_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-10-06T15:03:00.000Z"
+      },
+      "creationDate": "2026-10-06T12:42:00.000Z",
+      "completedAt": "2026-10-06T12:42:00.000Z",
+      "youtubeSeoTitle": "C for Cat (3D Drawing Short) 🍎 | Learn ABC Phonics for Kids #Shorts #Phonics #LearnABC",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: C for Cat (3D Drawing Short) (Alphabet)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Alphabet\n• Voice Narration: \"Hmm... C for Cat! C for Cat! Cute furry kitty!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #YouTubeShorts #PhonicsSong #LearnABC #AlphabetSong #ToddlerLearning #KidsAnimation #Preschool\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-SHORT-003-C",
+      "videoSrc": "/storage/kids_videos/short_c_cat.mp4",
+      "audioSrc": "/storage/kids_videos/short_c_cat.mp3",
+      "narrationSrc": "/storage/kids_videos/short_c_cat.mp3",
+      "title": "C for Cat (3D Drawing Short)",
+      "contentType": "Alphabet",
+      "verificationStatus": "verified",
+      "shortUrdu": "سی - بلی",
+      "urduTitle": "بلی (Cat)",
+      "urduMeaning": "بلی"
     }
   ],
   "archivedItemsCount": 24,
   "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-12-11T08:49:04.079Z",
-  "nextRotationDueAt": "2026-12-12T08:49:04.079Z",
-  "hoursRemaining": 21.5,
+  "lastRotatedAt": "2026-12-16T08:49:04.079Z",
+  "nextRotationDueAt": "2026-12-17T08:49:04.079Z",
+  "hoursRemaining": 22.5,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",
     "apiProject": "enter-the-world-web-app",

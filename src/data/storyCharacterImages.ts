@@ -1,443 +1,406 @@
 // Client-side registry of generated character illustrations mapped by story_code.
+// Served statically from /public/storage/story_images/ to avoid bundling 389 MB of static asset modules in Vite.
 // Keep this file strictly client-only (do not import in server.ts).
-import cs001Img from '../assets/images/honest_woodcutter_sample_1796733633209.jpg';
-import cs002Img from '../assets/images/garden_bell_salman_1796734582723.jpg';
-import cs003Img from '../assets/images/sunehri_hen_javed_1796734585531.jpg';
-import cs004Img from '../assets/images/light_stand_hill_1796734588138.jpg';
-import cs005Img from '../assets/images/melon_seed_raza_1796734591232.jpg';
-import cs006Img from '../assets/images/babar_lion_mimi_1796735922744.jpg';
-import cs007Img from '../assets/images/noor_ant_roof_1796734594645.jpg';
-import cs008Img from '../assets/images/romi_fox_grapes_1796735922813.jpg';
-import cs009Img from '../assets/images/lali_hen_swing_1796735925903.jpg';
-import cs010Img from '../assets/images/empty_royal_frame_1796735928845.jpg';
-import cs011Img from '../assets/images/kiku_crow_leaf_1796735930377.jpg';
-import cs012Img from '../assets/images/berry_hill_climb_1796735932428.jpg';
-import cs013Img from '../assets/images/piku_rabbit_lion_1796736858219.jpg';
-import cs014Img from '../assets/images/golu_bell_rescue_1796737982919.jpg';
-import cs015Img from '../assets/images/chiku_monkey_flute_1796736863332.jpg';
-import cs016Img from '../assets/images/tini_ant_dove_1796736865852.jpg';
-import cs017Img from '../assets/images/feroz_fox_stork_1796736867953.jpg';
-import cs018Img from '../assets/images/shera_dog_box_1796736869282.jpg';
-import cs019Img from '../assets/images/muni_bakery_night_1796737984672.jpg';
-import cs020Img from '../assets/images/tidda_frog_ox_1796737987908.jpg';
-import cs021Img from '../assets/images/milo_rooftop_rain_1796737989518.jpg';
-import cs022Img from '../assets/images/zini_cloud_bed_1796737992405.jpg';
-import cs023Img from '../assets/images/ayan_moon_lullaby_1796737993700.jpg';
-import cs024Img from '../assets/images/hiba_moonlit_garden_1796739157686.jpg';
-import cs025Img from '../assets/images/bobo_dream_ring_1796738396094.jpg';
-import cs026Img from '../assets/images/birbal_flour_jar_1796738399404.jpg';
-import cs027Img from '../assets/images/sheikh_chilli_tomatoes_1796738401484.jpg';
-import cs028Img from '../assets/images/stuck_barn_door_1796738404756.jpg';
-import cs029Img from '../assets/images/zarina_mirror_trick_1796738405545.jpg';
-import cs030Img from '../assets/images/minto_kitchen_parrot_1796738893469.jpg';
-import cs031Img from '../assets/images/zain_gold_pencils_1796738896958.jpg';
-import cs032Img from '../assets/images/sadia_clay_birdhouse_1796738899380.jpg';
-import cs033Img from '../assets/images/mina_train_track_1796738902795.jpg';
-import cs034Img from '../assets/images/kamran_kite_festival_1796738902548.jpg';
-import cs035Img from '../assets/images/hassan_grandpa_glasses_1796739146750.jpg';
-import cs036Img from '../assets/images/boond_water_drop_1796739149110.jpg';
-import cs037Img from '../assets/images/sana_hill_bridge_1796739152699.jpg';
-import cs038Img from '../assets/images/hamza_hidden_garden_1796739154708.jpg';
-import cs039Img from '../assets/images/neelu_sunflower_hill_1796739157257.jpg';
-import cs040Img from '../assets/images/zara_yellow_sailboat_1796739640978.jpg';
-import cs041Img from '../assets/images/nadia_boat_chart_1796739650439.jpg';
-import cs042Img from '../assets/images/saad_math_folder_1796739653895.jpg';
-import cs043Img from '../assets/images/neem_tree_picnic_1796739650344.jpg';
-import cs044Img from '../assets/images/zainab_volcano_fizz_1796739652806.jpg';
-import cs045Img from '../assets/images/hamza_library_books_1796739654394.jpg';
-import cs046Img from '../assets/images/bilal_ramzan_smile_1796739917568.jpg';
-import cs047Img from '../assets/images/three_eidi_boxes_1796739919311.jpg';
-import cs048Img from '../assets/images/rayyan_coin_box_1796739922615.jpg';
-import cs049Img from '../assets/images/two_stuck_notes_1796739932684.jpg';
-import cs050Img from '../assets/images/usman_promise_walk_1796739927928.jpg';
-import cs051Img from '../assets/images/dadi_blue_diary_1796739928974.jpg';
-import cs052Img from '../assets/images/adeel_mint_tea_1796740401311.jpg';
-import cs053Img from '../assets/images/dada_carrom_board_1796740403570.jpg';
-import cs054Img from '../assets/images/wooden_aeroplane_wing_1796740407487.jpg';
-import cs055Img from '../assets/images/sana_rooftop_birthday_1796740409965.jpg';
-import cs056Img from '../assets/images/museum_silver_watch_1796740411276.jpg';
-import cs057Img from '../assets/images/orchard_tin_map_1796740412952.jpg';
-import cs058Img from '../assets/images/library_book_passage_1796740691397.jpg';
-import cs059Img from '../assets/images/midnight_hedgehog_visitor_1796740693866.jpg';
-import cs060Img from '../assets/images/missing_space_book_1796740696418.jpg';
-import cs061Img from '../assets/images/zain_floating_egg_1796740698550.jpg';
-import cs062Img from '../assets/images/bipu_kind_robot_1796740701707.jpg';
-import cs063Img from '../assets/images/sunny_kitchen_rainbow_1796806835283.jpg';
-import cs064Img from '../assets/images/raza_body_adventure_1796806836335.jpg';
-import cs065Img from '../assets/images/maryam_star_tube_1796806836554.jpg';
-import cs066Img from '../assets/images/hamza_august_duty_1796806837126.jpg';
-import cs067Img from '../assets/images/bilal_mustard_morning_1796806838896.jpg';
-import cs068Img from '../assets/images/multan_three_kites_1796806838822.jpg';
-import cs069Img from '../assets/images/taxila_clay_carts_1796807501489.jpg';
-import cs070Img from '../assets/images/islamabad_green_team_1796807502451.jpg';
-import cs071Img from '../assets/images/nadia_royal_fair_1796808329403.jpg';
-import cs072Img from '../assets/images/gul_mountain_toymakers_1796807503942.jpg';
-import cs073Img from '../assets/images/zara_cloth_ladder_1796808330241.jpg';
-import cs074Img from '../assets/images/mahnoor_sleepy_valley_1796807505332.jpg';
-import cs075Img from '../assets/images/fariha_lotus_pond_1796808331163.jpg';
-import cs076Img from '../assets/images/pipi_bakery_oven_1796808332666.jpg';
-import cs077Img from '../assets/images/lumi_rainbow_ribbons_1796808333043.jpg';
-import cs078Img from '../assets/images/rimi_tree_climb_1796808334370.jpg';
-import cs079Img from '../assets/images/baba_noor_helper_1796808649168.jpg';
-import cs080Img from '../assets/images/goga_hill_rescue_1796808649388.jpg';
-import cs081Img from '../assets/images/zora_sea_turtle_1796808650196.jpg';
-import cs082Img from '../assets/images/neelam_pink_pearl_1796808650957.jpg';
-import cs083Img from '../assets/images/otto_coral_festival_1796808651614.jpg';
-import cs084Img from '../assets/images/coral_castle_shells_1796808651704.jpg';
-import cs085Img from '../assets/images/wally_ocean_trip_1796811044258.jpg';
-import cs086Img from '../assets/images/captain_sami_chest_1796811046531.jpg';
-import cs087Img from '../assets/images/zoya_crab_treasure_1796811650718.jpg';
-import cs088Img from '../assets/images/captain_star_compass_1796811048453.jpg';
-import cs089Img from '../assets/images/singing_parrots_island_1796811050872.jpg';
-import cs090Img from '../assets/images/silver_star_voyage_1796811049919.jpg';
-import cs091Img from '../assets/images/riki_pink_flowers_1796811279692.jpg';
-import cs092Img from '../assets/images/warm_sand_egg_1796811281347.jpg';
-import cs093Img from '../assets/images/bruno_guiding_call_1796811281229.jpg';
-import cs094Img from '../assets/images/waterfall_stone_bridge_1796811282273.jpg';
-import cs095Img from '../assets/images/momo_mountain_flute_1796811282495.jpg';
-import cs096Img from '../assets/images/midnight_toy_helpers_1796811650720.jpg';
-import cs097Img from '../assets/images/bahadur_silver_whistle_1796811650991.jpg';
-import cs098Img from '../assets/images/bhalu_vest_button_1796811651248.jpg';
-import cs099Img from '../assets/images/pari_dance_stage_1796813164065.jpg';
-import cs100Img from '../assets/images/tiko_nap_clock_1796813165177.jpg';
-import cs101Img from '../assets/images/chotu_pine_train_1796813165951.jpg';
-import cs102Img from '../assets/images/tezi_yellow_turn_1796813166182.jpg';
-import cs103Img from '../assets/images/zoya_wing_bicycle_1796813167621.jpg';
-import cs104Img from '../assets/images/billo_orchard_turn_1796813168216.jpg';
-import cs105Img from '../assets/images/rustam_rainy_tractor_1796814191100.jpg';
-import cs106Img from '../assets/images/adeel_cricket_sweep_1796814193378.jpg';
-import cs107Img from '../assets/images/falcons_team_football_1796814193784.jpg';
-import cs108Img from '../assets/images/sana_pink_skates_1796814194986.jpg';
-import cs109Img from '../assets/images/zain_chess_riddle_1796814196029.jpg';
-import cs110Img from '../assets/images/five_friends_tape_1796814388728.jpg';
-import cs111Img from '../assets/images/bilal_shadow_flashlight_1796814389422.jpg';
-import cs112Img from '../assets/images/hira_worry_jar_1796814389812.jpg';
-import cs113Img from '../assets/images/hamza_firm_no_1796814391402.jpg';
-import cs114Img from '../assets/images/maham_paint_magic_1796814393436.jpg';
-import cs115Img from '../assets/images/sami_brave_voice_1796814392399.jpg';
-import cs116Img from '../assets/images/zoya_rooftop_moon_1796814572963.jpg';
-import cs117Img from '../assets/images/bridge_lantern_surprise_1796814574133.jpg';
-import cs118Img from '../assets/images/barfi_red_scarf_1796814574701.jpg';
-import cs119Img from '../assets/images/yasir_jasmine_festival_1796814575796.jpg';
-import cs120Img from '../assets/images/kiran_fatima_lamps_1796814576372.jpg';
-import cs121Img from '../assets/images/zain_stone_soup_1796814577468.jpg';
-import cs122Img from '../assets/images/whistling_mountain_goats_1796814753114.jpg';
-import cs123Img from '../assets/images/moonlight_shoe_elves_1796814753570.jpg';
-import cs124Img from '../assets/images/amina_honest_pot_1796814755348.jpg';
-import cs125Img from '../assets/images/sana_silver_brush_1796814755361.jpg';
-import cs126Img from '../assets/images/daniyal_hydrant_alley_1796814755970.jpg';
-import cs127Img from '../assets/images/postman_butterfly_parcel_1796815279604.jpg';
-import cs128Img from '../assets/images/sana_honey_muffins_1796815281113.jpg';
-import cs129Img from '../assets/images/hira_star_bandaid_1796815558889.jpg';
-import cs130Img from '../assets/images/zain_space_tour_1796815283168.jpg';
-import cs131Img from '../assets/images/sara_world_postcard_1796815283303.jpg';
-import cs132Img from '../assets/images/fahad_snow_trail_1796815284797.jpg';
-import cs133Img from '../assets/images/zain_explorer_book_1796815559917.jpg';
-import cs134Img from '../assets/images/amina_desert_train_1796815560249.jpg';
-import cs135Img from '../assets/images/bilal_cloud_city_1796899232413.jpg';
-import cs136Img from '../assets/images/saad_lantern_hands_1796899233838.jpg';
-import cs137Img from '../assets/images/zoya_orchard_parrots_1796899233651.jpg';
-import cs138Img from '../assets/images/captain_courage_bridge_1796899234141.jpg';
-import cs139Img from '../assets/images/hira_quiet_hero_1796899237034.jpg';
-import cs140Img from '../assets/images/star_boy_ruler_1796899236263.jpg';
-import cs141Img from '../assets/images/four_friend_park_1796899694088.jpg';
-import cs142Img from '../assets/images/sams_secret_power_1796900016746.jpg';
-import cs143Img from '../assets/images/willow_gate_academy_1796899694041.jpg';
-import cs144Img from '../assets/images/faris_floating_feather_1796899695342.jpg';
-import cs145Img from '../assets/images/room_five_surprise_1796899698141.jpg';
-import cs146Img from '../assets/images/zoyas_purple_notebook_1796899695726.jpg';
-import cs147Img from '../assets/images/bilals_pink_foam_1796900019393.jpg';
-import cs148Img from '../assets/images/whispering_book_door_1796900637562.jpg';
-import cs149Img from '../assets/images/minas_star_lanterns_1796900018841.jpg';
-import cs150Img from '../assets/images/zogis_three_eyed_smile_1796900020071.jpg';
-import cs151Img from '../assets/images/bloop_grandma_kitchen_1796900019996.jpg';
-import cs152Img from '../assets/images/amina_telescope_map_1796900638933.jpg';
-import cs153Img from '../assets/images/captain_nadias_signal_1796900639651.jpg';
-import cs154Img from '../assets/images/talking_planets_galaxy_1796900639763.jpg';
-import cs155Img from '../assets/images/piko_garden_visit_1796900641471.jpg';
-import cs156Img from '../assets/images/zains_moon_clue_1796900639925.jpg';
-import cs157Img from '../assets/images/mishi_collar_clue_1796902674679.jpg';
-import cs158Img from '../assets/images/chini_garden_bell_1796902673338.jpg';
-import cs159Img from '../assets/images/moti_birthday_feast_1796902673847.jpg';
-import cs160Img from '../assets/images/mithu_porch_clue_1796902676530.jpg';
-import cs161Img from '../assets/images/biscuit_seed_trail_1796902675353.jpg';
-import cs162Img from '../assets/images/lulu_porch_rain_1796902675666.jpg';
-import cs163Img from '../assets/images/pet_parade_march_1796905227516.jpg';
-import cs164Img from '../assets/images/pearl_valley_peace_1796904980100.jpg';
-import cs165Img from '../assets/images/tara_coral_lanterns_1796904979707.jpg';
-import cs166Img from '../assets/images/starfish_brass_door_1796904982214.jpg';
-import cs167Img from '../assets/images/mermaid_crystal_crown_1796904983137.jpg';
-import cs168Img from '../assets/images/bubble_fin_school_1796904981698.jpg';
-import cs169Img from '../assets/images/bubble_peace_parade_1796905226838.jpg';
-import cs170Img from '../assets/images/sunburst_lost_city_1796905228243.jpg';
-import cs171Img from '../assets/images/faris_marigold_crown_1796905228699.jpg';
-import cs172Img from '../assets/images/moonlight_stream_council_1796905227981.jpg';
-import cs173Img from '../assets/images/silver_leaf_trees_1796905229072.jpg';
-import cs174Img from '../assets/images/sheru_tiger_leap_1796905446028.jpg';
-import cs175Img from '../assets/images/golden_waterfall_secret_1796905446386.jpg';
-import cs176Img from '../assets/images/jungle_egg_relay_1796905448192.jpg';
-import cs177Img from '../assets/images/animals_swap_roles_1796905448479.jpg';
-import cs178Img from '../assets/images/faris_frozen_time_1796905447746.jpg';
-import cs179Img from '../assets/images/glass_time_bubble_1796905449433.jpg';
-import cs180Img from '../assets/images/bilal_nile_papyrus_1796906280126.jpg';
-import cs181Img from '../assets/images/hamza_blue_armchair_1796906280156.jpg';
-import cs182Img from '../assets/images/zoya_future_garden_1796906281987.jpg';
-import cs183Img from '../assets/images/daniyal_royal_kitchen_1796906283374.jpg';
-import cs184Img from '../assets/images/hira_roof_door_1796906283277.jpg';
-import cs185Img from '../assets/images/raza_thought_helmet_1796906284332.jpg';
-import cs186Img from '../assets/images/sana_paint_latch_1796906410118.jpg';
-import cs187Img from '../assets/images/tariq_future_city_1796906412389.jpg';
-import cs188Img from '../assets/images/amina_muncher_park_1796906413905.jpg';
-import cs189Img from '../assets/images/bilal_sunny_cottage_1796906413971.jpg';
-import cs190Img from '../assets/images/zain_sky_bus_1796906415375.jpg';
-import cs191Img from '../assets/images/daniyal_secret_lab_1796906415166.jpg';
-import cs192Img from '../assets/images/zain_clay_jars_1796907068202.jpg';
-import cs193Img from '../assets/images/sana_fair_bag_1796907262696.jpg';
-import cs194Img from '../assets/images/bilal_hira_drink_stall_1796907071522.jpg';
-import cs195Img from '../assets/images/tariq_train_box_1796907071644.jpg';
-import cs196Img from '../assets/images/maham_bus_coins_1796907263798.jpg';
-import cs197Img from '../assets/images/farhan_chore_chart_1796907072334.jpg';
-import cs198Img from '../assets/images/bilal_kite_look_up_1796907266755.jpg';
-import cs199Img from '../assets/images/amina_password_lock_1796907266942.jpg';
-import cs200Img from '../assets/images/zoya_popup_pause_1796907266137.jpg';
-import cs201Img from '../assets/images/sami_kind_screen_1796907267537.jpg';
-import cs202Img from '../assets/images/twins_offline_hunt_1796907692951.jpg';
-import cs203Img from '../assets/images/sara_truth_check_1796907691318.jpg';
-import cs204Img from '../assets/images/amina_bottle_greenhouse_1796907692460.jpg';
-import cs205Img from '../assets/images/zain_dripping_tap_1796907694354.jpg';
-import cs206Img from '../assets/images/zero_waste_picnic_1796907695387.jpg';
-import cs207Img from '../assets/images/riverbank_turtle_rescue_1796907694176.jpg';
-import cs208Img from '../assets/images/toy_repair_workshop_1796985328754.jpg';
-import cs209Img from '../assets/images/maham_compost_barrel_1796985329195.jpg';
-import cs210Img from '../assets/images/ibn_al_haytham_camera_1796985330658.jpg';
-import cs211Img from '../assets/images/fatima_fez_library_1796985331268.jpg';
-import cs212Img from '../assets/images/al_jazari_elephant_clock_1796985330289.jpg';
-import cs213Img from '../assets/images/mariam_star_wheel_1796985331508.jpg';
-import cs214Img from '../assets/images/al_biruni_mountain_1796985676160.jpg';
-import cs215Img from '../assets/images/abbas_ibn_firnas_wings_1796985676417.jpg';
-import cs216Img from '../assets/images/jabir_science_lab_1796985678552.jpg';
-import cs217Img from '../assets/images/sami_skydome_ticket_1796985677529.jpg';
-import cs218Img from '../assets/images/poplar_lane_rain_1796985680178.jpg';
-import cs219Img from '../assets/images/daniyal_umar_eagles_1796985678953.jpg';
-
 export const STORY_CHARACTER_IMAGES: Record<string, string> = {
-  'CS-001': cs001Img,
-  'CS-002': cs002Img,
-  'CS-003': cs003Img,
-  'CS-004': cs004Img,
-  'CS-005': cs005Img,
-  'CS-006': cs006Img,
-  'CS-007': cs007Img,
-  'CS-008': cs008Img,
-  'CS-009': cs009Img,
-  'CS-010': cs010Img,
-  'CS-011': cs011Img,
-  'CS-012': cs012Img,
-  'CS-013': cs013Img,
-  'CS-014': cs014Img,
-  'CS-015': cs015Img,
-  'CS-016': cs016Img,
-  'CS-017': cs017Img,
-  'CS-018': cs018Img,
-  'CS-019': cs019Img,
-  'CS-020': cs020Img,
-  'CS-021': cs021Img,
-  'CS-022': cs022Img,
-  'CS-023': cs023Img,
-  'CS-024': cs024Img,
-  'CS-025': cs025Img,
-  'CS-026': cs026Img,
-  'CS-027': cs027Img,
-  'CS-028': cs028Img,
-  'CS-029': cs029Img,
-  'CS-030': cs030Img,
-  'CS-031': cs031Img,
-  'CS-032': cs032Img,
-  'CS-033': cs033Img,
-  'CS-034': cs034Img,
-  'CS-035': cs035Img,
-  'CS-036': cs036Img,
-  'CS-037': cs037Img,
-  'CS-038': cs038Img,
-  'CS-039': cs039Img,
-  'CS-040': cs040Img,
-  'CS-041': cs041Img,
-  'CS-042': cs042Img,
-  'CS-043': cs043Img,
-  'CS-044': cs044Img,
-  'CS-045': cs045Img,
-  'CS-046': cs046Img,
-  'CS-047': cs047Img,
-  'CS-048': cs048Img,
-  'CS-049': cs049Img,
-  'CS-050': cs050Img,
-  'CS-051': cs051Img,
-  'CS-052': cs052Img,
-  'CS-053': cs053Img,
-  'CS-054': cs054Img,
-  'CS-055': cs055Img,
-  'CS-056': cs056Img,
-  'CS-057': cs057Img,
-  'CS-058': cs058Img,
-  'CS-059': cs059Img,
-  'CS-060': cs060Img,
-  'CS-061': cs061Img,
-  'CS-062': cs062Img,
-  'CS-063': cs063Img,
-  'CS-064': cs064Img,
-  'CS-065': cs065Img,
-  'CS-066': cs066Img,
-  'CS-067': cs067Img,
-  'CS-068': cs068Img,
-  'CS-069': cs069Img,
-  'CS-070': cs070Img,
-  'CS-071': cs071Img,
-  'CS-072': cs072Img,
-  'CS-073': cs073Img,
-  'CS-074': cs074Img,
-  'CS-075': cs075Img,
-  'CS-076': cs076Img,
-  'CS-077': cs077Img,
-  'CS-078': cs078Img,
-  'CS-079': cs079Img,
-  'CS-080': cs080Img,
-  'CS-081': cs081Img,
-  'CS-082': cs082Img,
-  'CS-083': cs083Img,
-  'CS-084': cs084Img,
-  'CS-085': cs085Img,
-  'CS-086': cs086Img,
-  'CS-087': cs087Img,
-  'CS-088': cs088Img,
-  'CS-089': cs089Img,
-  'CS-090': cs090Img,
-  'CS-091': cs091Img,
-  'CS-092': cs092Img,
-  'CS-093': cs093Img,
-  'CS-094': cs094Img,
-  'CS-095': cs095Img,
-  'CS-096': cs096Img,
-  'CS-097': cs097Img,
-  'CS-098': cs098Img,
-  'CS-099': cs099Img,
-  'CS-100': cs100Img,
-  'CS-101': cs101Img,
-  'CS-102': cs102Img,
-  'CS-103': cs103Img,
-  'CS-104': cs104Img,
-  'CS-105': cs105Img,
-  'CS-106': cs106Img,
-  'CS-107': cs107Img,
-  'CS-108': cs108Img,
-  'CS-109': cs109Img,
-  'CS-110': cs110Img,
-  'CS-111': cs111Img,
-  'CS-112': cs112Img,
-  'CS-113': cs113Img,
-  'CS-114': cs114Img,
-  'CS-115': cs115Img,
-  'CS-116': cs116Img,
-  'CS-117': cs117Img,
-  'CS-118': cs118Img,
-  'CS-119': cs119Img,
-  'CS-120': cs120Img,
-  'CS-121': cs121Img,
-  'CS-122': cs122Img,
-  'CS-123': cs123Img,
-  'CS-124': cs124Img,
-  'CS-125': cs125Img,
-  'CS-126': cs126Img,
-  'CS-127': cs127Img,
-  'CS-128': cs128Img,
-  'CS-129': cs129Img,
-  'CS-130': cs130Img,
-  'CS-131': cs131Img,
-  'CS-132': cs132Img,
-  'CS-133': cs133Img,
-  'CS-134': cs134Img,
-  'CS-135': cs135Img,
-  'CS-136': cs136Img,
-  'CS-137': cs137Img,
-  'CS-138': cs138Img,
-  'CS-139': cs139Img,
-  'CS-140': cs140Img,
-  'CS-141': cs141Img,
-  'CS-142': cs142Img,
-  'CS-143': cs143Img,
-  'CS-144': cs144Img,
-  'CS-145': cs145Img,
-  'CS-146': cs146Img,
-  'CS-147': cs147Img,
-  'CS-148': cs148Img,
-  'CS-149': cs149Img,
-  'CS-150': cs150Img,
-  'CS-151': cs151Img,
-  'CS-152': cs152Img,
-  'CS-153': cs153Img,
-  'CS-154': cs154Img,
-  'CS-155': cs155Img,
-  'CS-156': cs156Img,
-  'CS-157': cs157Img,
-  'CS-158': cs158Img,
-  'CS-159': cs159Img,
-  'CS-160': cs160Img,
-  'CS-161': cs161Img,
-  'CS-162': cs162Img,
-  'CS-163': cs163Img,
-  'CS-164': cs164Img,
-  'CS-165': cs165Img,
-  'CS-166': cs166Img,
-  'CS-167': cs167Img,
-  'CS-168': cs168Img,
-  'CS-169': cs169Img,
-  'CS-170': cs170Img,
-  'CS-171': cs171Img,
-  'CS-172': cs172Img,
-  'CS-173': cs173Img,
-  'CS-174': cs174Img,
-  'CS-175': cs175Img,
-  'CS-176': cs176Img,
-  'CS-177': cs177Img,
-  'CS-178': cs178Img,
-  'CS-179': cs179Img,
-  'CS-180': cs180Img,
-  'CS-181': cs181Img,
-  'CS-182': cs182Img,
-  'CS-183': cs183Img,
-  'CS-184': cs184Img,
-  'CS-185': cs185Img,
-  'CS-186': cs186Img,
-  'CS-187': cs187Img,
-  'CS-188': cs188Img,
-  'CS-189': cs189Img,
-  'CS-190': cs190Img,
-  'CS-191': cs191Img,
-  'CS-192': cs192Img,
-  'CS-193': cs193Img,
-  'CS-194': cs194Img,
-  'CS-195': cs195Img,
-  'CS-196': cs196Img,
-  'CS-197': cs197Img,
-  'CS-198': cs198Img,
-  'CS-199': cs199Img,
-  'CS-200': cs200Img,
-  'CS-201': cs201Img,
-  'CS-202': cs202Img,
-  'CS-203': cs203Img,
-  'CS-204': cs204Img,
-  'CS-205': cs205Img,
-  'CS-206': cs206Img,
-  'CS-207': cs207Img,
-  'CS-208': cs208Img,
-  'CS-209': cs209Img,
-  'CS-210': cs210Img,
-  'CS-211': cs211Img,
-  'CS-212': cs212Img,
-  'CS-213': cs213Img,
-  'CS-214': cs214Img,
-  'CS-215': cs215Img,
-  'CS-216': cs216Img,
-  'CS-217': cs217Img,
-  'CS-218': cs218Img,
-  'CS-219': cs219Img,
+  'CS-001': '/storage/story_images/honest_woodcutter_sample_1796733633209.jpg',
+  'CS-002': '/storage/story_images/garden_bell_salman_1796734582723.jpg',
+  'CS-003': '/storage/story_images/sunehri_hen_javed_1796734585531.jpg',
+  'CS-004': '/storage/story_images/light_stand_hill_1796734588138.jpg',
+  'CS-005': '/storage/story_images/melon_seed_raza_1796734591232.jpg',
+  'CS-006': '/storage/story_images/babar_lion_mimi_1796735922744.jpg',
+  'CS-007': '/storage/story_images/noor_ant_roof_1796734594645.jpg',
+  'CS-008': '/storage/story_images/romi_fox_grapes_1796735922813.jpg',
+  'CS-009': '/storage/story_images/lali_hen_swing_1796735925903.jpg',
+  'CS-010': '/storage/story_images/empty_royal_frame_v2_1797427964541.jpg',
+  'CS-011': '/storage/story_images/kiku_crow_leaf_1796735930377.jpg',
+  'CS-012': '/storage/story_images/berry_hill_climb_1796735932428.jpg',
+  'CS-013': '/storage/story_images/piku_rabbit_lion_1796736858219.jpg',
+  'CS-014': '/storage/story_images/golu_bell_rescue_1796737982919.jpg',
+  'CS-015': '/storage/story_images/chiku_monkey_flute_1796736863332.jpg',
+  'CS-016': '/storage/story_images/tini_ant_dove_1796736865852.jpg',
+  'CS-017': '/storage/story_images/feroz_fox_stork_1796736867953.jpg',
+  'CS-018': '/storage/story_images/shera_dog_box_1796736869282.jpg',
+  'CS-019': '/storage/story_images/muni_bakery_night_1796737984672.jpg',
+  'CS-020': '/storage/story_images/tidda_frog_ox_1796737987908.jpg',
+  'CS-021': '/storage/story_images/milo_rooftop_rain_1796737989518.jpg',
+  'CS-022': '/storage/story_images/zini_cloud_bed_1796737992405.jpg',
+  'CS-023': '/storage/story_images/ayan_moon_lullaby_1796737993700.jpg',
+  'CS-024': '/storage/story_images/hiba_moonlit_garden_1796739157686.jpg',
+  'CS-025': '/storage/story_images/bobo_dream_ring_1796738396094.jpg',
+  'CS-026': '/storage/story_images/birbal_flour_jar_1796738399404.jpg',
+  'CS-027': '/storage/story_images/sheikh_chilli_tomatoes_1796738401484.jpg',
+  'CS-028': '/storage/story_images/stuck_barn_door_1796738404756.jpg',
+  'CS-029': '/storage/story_images/zarina_mirror_trick_1796738405545.jpg',
+  'CS-030': '/storage/story_images/minto_kitchen_parrot_v2_1797342185316.jpg',
+  'CS-031': '/storage/story_images/zain_gold_pencils_1796738896958.jpg',
+  'CS-032': '/storage/story_images/sadia_clay_birdhouse_1796738899380.jpg',
+  'CS-033': '/storage/story_images/mina_train_track_v3_1797428179596.jpg',
+  'CS-034': '/storage/story_images/kamran_kite_festival_1796738902548.jpg',
+  'CS-035': '/storage/story_images/hassan_grandpa_glasses_1796739146750.jpg',
+  'CS-036': '/storage/story_images/boond_water_drop_1796739149110.jpg',
+  'CS-037': '/storage/story_images/sana_hill_bridge_1796739152699.jpg',
+  'CS-038': '/storage/story_images/hamza_hidden_garden_v2_1797427963277.jpg',
+  'CS-039': '/storage/story_images/neelu_sunflower_hill_1796739157257.jpg',
+  'CS-040': '/storage/story_images/zara_yellow_sailboat_1796739640978.jpg',
+  'CS-041': '/storage/story_images/nadia_boat_chart_1796739650439.jpg',
+  'CS-042': '/storage/story_images/saad_math_folder_1796739653895.jpg',
+  'CS-043': '/storage/story_images/neem_tree_picnic_1796739650344.jpg',
+  'CS-044': '/storage/story_images/zainab_volcano_fizz_v3_1797428180192.jpg',
+  'CS-045': '/storage/story_images/hamza_library_books_1796739654394.jpg',
+  'CS-046': '/storage/story_images/bilal_ramzan_smile_1796739917568.jpg',
+  'CS-047': '/storage/story_images/three_eidi_boxes_v2_1797427966503.jpg',
+  'CS-048': '/storage/story_images/rayyan_coin_box_1796739922615.jpg',
+  'CS-049': '/storage/story_images/two_stuck_notes_1796739932684.jpg',
+  'CS-050': '/storage/story_images/usman_promise_walk_1796739927928.jpg',
+  'CS-051': '/storage/story_images/dadi_blue_diary_1796739928974.jpg',
+  'CS-052': '/storage/story_images/adeel_mint_tea_v2_1797427965063.jpg',
+  'CS-053': '/storage/story_images/dada_carrom_board_1796740403570.jpg',
+  'CS-054': '/storage/story_images/wooden_aeroplane_wing_1796740407487.jpg',
+  'CS-055': '/storage/story_images/sana_rooftop_birthday_1796740409965.jpg',
+  'CS-056': '/storage/story_images/museum_silver_watch_1796740411276.jpg',
+  'CS-057': '/storage/story_images/orchard_tin_map_1796740412952.jpg',
+  'CS-058': '/storage/story_images/library_book_passage_1796740691397.jpg',
+  'CS-059': '/storage/story_images/midnight_hedgehog_visitor_1796740693866.jpg',
+  'CS-060': '/storage/story_images/missing_space_book_1796740696418.jpg',
+  'CS-061': '/storage/story_images/zain_floating_egg_1796740698550.jpg',
+  'CS-062': '/storage/story_images/bipu_kind_robot_1796740701707.jpg',
+  'CS-063': '/storage/story_images/sunny_kitchen_rainbow_1796806835283.jpg',
+  'CS-064': '/storage/story_images/raza_body_adventure_1796806836335.jpg',
+  'CS-065': '/storage/story_images/maryam_star_tube_1796806836554.jpg',
+  'CS-066': '/storage/story_images/hamza_august_duty_v2_1797428179850.jpg',
+  'CS-067': '/storage/story_images/bilal_mustard_morning_1796806838896.jpg',
+  'CS-068': '/storage/story_images/multan_three_kites_v3_1797428910623.jpg',
+  'CS-069': '/storage/story_images/taxila_clay_carts_1796807501489.jpg',
+  'CS-070': '/storage/story_images/islamabad_green_team_1796807502451.jpg',
+  'CS-071': '/storage/story_images/nadia_royal_fair_1796808329403.jpg',
+  'CS-072': '/storage/story_images/gul_mountain_toymakers_1796807503942.jpg',
+  'CS-073': '/storage/story_images/zara_cloth_ladder_v2_1797428916255.jpg',
+  'CS-074': '/storage/story_images/mahnoor_sleepy_valley_1796807505332.jpg',
+  'CS-075': '/storage/story_images/fariha_lotus_pond_1796808331163.jpg',
+  'CS-076': '/storage/story_images/pipi_bakery_oven_1796808332666.jpg',
+  'CS-077': '/storage/story_images/lumi_rainbow_ribbons_1796808333043.jpg',
+  'CS-078': '/storage/story_images/rimi_tree_climb_1796808334370.jpg',
+  'CS-079': '/storage/story_images/baba_noor_helper_1796808649168.jpg',
+  'CS-080': '/storage/story_images/goga_hill_rescue_1796808649388.jpg',
+  'CS-081': '/storage/story_images/zora_sea_turtle_1796808650196.jpg',
+  'CS-082': '/storage/story_images/neelam_pink_pearl_1796808650957.jpg',
+  'CS-083': '/storage/story_images/otto_coral_festival_1796808651614.jpg',
+  'CS-084': '/storage/story_images/coral_castle_shells_1796808651704.jpg',
+  'CS-085': '/storage/story_images/wally_ocean_trip_1796811044258.jpg',
+  'CS-086': '/storage/story_images/captain_sami_chest_v2_1797428181786.jpg',
+  'CS-087': '/storage/story_images/zoya_crab_treasure_1796811650718.jpg',
+  'CS-088': '/storage/story_images/captain_star_compass_1796811048453.jpg',
+  'CS-089': '/storage/story_images/singing_parrots_island_1796811050872.jpg',
+  'CS-090': '/storage/story_images/silver_star_voyage_v3_1797428912412.jpg',
+  'CS-091': '/storage/story_images/riki_pink_flowers_1796811279692.jpg',
+  'CS-092': '/storage/story_images/warm_sand_egg_1796811281347.jpg',
+  'CS-093': '/storage/story_images/bruno_guiding_call_1796811281229.jpg',
+  'CS-094': '/storage/story_images/waterfall_stone_bridge_1796811282273.jpg',
+  'CS-095': '/storage/story_images/momo_mountain_flute_1796811282495.jpg',
+  'CS-096': '/storage/story_images/midnight_toy_helpers_v3_1797429198769.jpg',
+  'CS-097': '/storage/story_images/bahadur_silver_whistle_1796811650991.jpg',
+  'CS-098': '/storage/story_images/bhalu_vest_button_1796811651248.jpg',
+  'CS-099': '/storage/story_images/pari_dance_stage_1796813164065.jpg',
+  'CS-100': '/storage/story_images/tiko_nap_clock_1796813165177.jpg',
+  'CS-101': '/storage/story_images/chotu_pine_train_v3_1797429514842.jpg',
+  'CS-102': '/storage/story_images/tezi_yellow_turn_1796813166182.jpg',
+  'CS-103': '/storage/story_images/zoya_wing_bicycle_1796813167621.jpg',
+  'CS-104': '/storage/story_images/billo_orchard_turn_v2_1797428914161.jpg',
+  'CS-105': '/storage/story_images/rustam_rainy_tractor_1796814191100.jpg',
+  'CS-106': '/storage/story_images/adeel_cricket_sweep_1796814193378.jpg',
+  'CS-107': '/storage/story_images/falcons_team_football_1796814193784.jpg',
+  'CS-108': '/storage/story_images/sana_pink_skates_1796814194986.jpg',
+  'CS-109': '/storage/story_images/zain_chess_riddle_v2_1797429203675.jpg',
+  'CS-110': '/storage/story_images/five_friends_tape_1796814388728.jpg',
+  'CS-111': '/storage/story_images/bilal_shadow_flashlight_1796814389422.jpg',
+  'CS-112': '/storage/story_images/hira_worry_jar_1796814389812.jpg',
+  'CS-113': '/storage/story_images/hamza_firm_no_1796814391402.jpg',
+  'CS-114': '/storage/story_images/maham_paint_magic_1796814393436.jpg',
+  'CS-115': '/storage/story_images/sami_brave_voice_1796814392399.jpg',
+  'CS-116': '/storage/story_images/zoya_rooftop_moon_1796814572963.jpg',
+  'CS-117': '/storage/story_images/bridge_lantern_surprise_1796814574133.jpg',
+  'CS-118': '/storage/story_images/barfi_red_scarf_1796814574701.jpg',
+  'CS-119': '/storage/story_images/yasir_jasmine_festival_1796814575796.jpg',
+  'CS-120': '/storage/story_images/kiran_fatima_lamps_1796814576372.jpg',
+  'CS-121': '/storage/story_images/zain_stone_soup_1796814577468.jpg',
+  'CS-122': '/storage/story_images/whistling_mountain_goats_1796814753114.jpg',
+  'CS-123': '/storage/story_images/moonlight_shoe_elves_1796814753570.jpg',
+  'CS-124': '/storage/story_images/amina_honest_pot_1796814755348.jpg',
+  'CS-125': '/storage/story_images/sana_silver_brush_1796814755361.jpg',
+  'CS-126': '/storage/story_images/daniyal_hydrant_alley_1796814755970.jpg',
+  'CS-127': '/storage/story_images/postman_butterfly_parcel_1796815279604.jpg',
+  'CS-128': '/storage/story_images/sana_honey_muffins_v2_1797428914852.jpg',
+  'CS-129': '/storage/story_images/hira_star_bandaid_1796815558889.jpg',
+  'CS-130': '/storage/story_images/zain_space_tour_1796815283168.jpg',
+  'CS-131': '/storage/story_images/sara_world_postcard_1796815283303.jpg',
+  'CS-132': '/storage/story_images/fahad_snow_trail_1796815284797.jpg',
+  'CS-133': '/storage/story_images/zain_explorer_book_v2_1797429202852.jpg',
+  'CS-134': '/storage/story_images/amina_desert_train_1796815560249.jpg',
+  'CS-135': '/storage/story_images/bilal_cloud_city_1796899232413.jpg',
+  'CS-136': '/storage/story_images/saad_lantern_hands_1796899233838.jpg',
+  'CS-137': '/storage/story_images/zoya_orchard_parrots_1796899233651.jpg',
+  'CS-138': '/storage/story_images/captain_courage_bridge_1796899234141.jpg',
+  'CS-139': '/storage/story_images/hira_quiet_hero_1796899237034.jpg',
+  'CS-140': '/storage/story_images/star_boy_ruler_1796899236263.jpg',
+  'CS-141': '/storage/story_images/four_friend_park_1796899694088.jpg',
+  'CS-142': '/storage/story_images/sams_secret_power_1796900016746.jpg',
+  'CS-143': '/storage/story_images/willow_gate_academy_1796899694041.jpg',
+  'CS-144': '/storage/story_images/faris_floating_feather_1796899695342.jpg',
+  'CS-145': '/storage/story_images/room_five_surprise_1796899698141.jpg',
+  'CS-146': '/storage/story_images/zoyas_purple_notebook_1796899695726.jpg',
+  'CS-147': '/storage/story_images/bilals_pink_foam_1796900019393.jpg',
+  'CS-148': '/storage/story_images/whispering_book_door_1796900637562.jpg',
+  'CS-149': '/storage/story_images/minas_star_lanterns_1796900018841.jpg',
+  'CS-150': '/storage/story_images/zogis_three_eyed_smile_1796900020071.jpg',
+  'CS-151': '/storage/story_images/bloop_grandma_kitchen_1796900019996.jpg',
+  'CS-152': '/storage/story_images/amina_telescope_map_1796900638933.jpg',
+  'CS-153': '/storage/story_images/captain_nadias_signal_1796900639651.jpg',
+  'CS-154': '/storage/story_images/talking_planets_galaxy_1796900639763.jpg',
+  'CS-155': '/storage/story_images/piko_garden_visit_1796900641471.jpg',
+  'CS-156': '/storage/story_images/zains_moon_clue_1796900639925.jpg',
+  'CS-157': '/storage/story_images/mishi_collar_clue_1796902674679.jpg',
+  'CS-158': '/storage/story_images/chini_garden_bell_1796902673338.jpg',
+  'CS-159': '/storage/story_images/moti_birthday_feast_1796902673847.jpg',
+  'CS-160': '/storage/story_images/mithu_porch_clue_1796902676530.jpg',
+  'CS-161': '/storage/story_images/biscuit_seed_trail_1796902675353.jpg',
+  'CS-162': '/storage/story_images/lulu_porch_rain_1796902675666.jpg',
+  'CS-163': '/storage/story_images/pet_parade_march_1796905227516.jpg',
+  'CS-164': '/storage/story_images/pearl_valley_peace_1796904980100.jpg',
+  'CS-165': '/storage/story_images/tara_coral_lanterns_1796904979707.jpg',
+  'CS-166': '/storage/story_images/starfish_brass_door_1796904982214.jpg',
+  'CS-167': '/storage/story_images/mermaid_crystal_crown_1796904983137.jpg',
+  'CS-168': '/storage/story_images/bubble_fin_school_1796904981698.jpg',
+  'CS-169': '/storage/story_images/bubble_peace_parade_1796905226838.jpg',
+  'CS-170': '/storage/story_images/sunburst_lost_city_1796905228243.jpg',
+  'CS-171': '/storage/story_images/faris_marigold_crown_1796905228699.jpg',
+  'CS-172': '/storage/story_images/moonlight_stream_council_1796905227981.jpg',
+  'CS-173': '/storage/story_images/silver_leaf_trees_1796905229072.jpg',
+  'CS-174': '/storage/story_images/sheru_tiger_leap_1796905446028.jpg',
+  'CS-175': '/storage/story_images/golden_waterfall_secret_1796905446386.jpg',
+  'CS-176': '/storage/story_images/jungle_egg_relay_1796905448192.jpg',
+  'CS-177': '/storage/story_images/animals_swap_roles_1796905448479.jpg',
+  'CS-178': '/storage/story_images/faris_frozen_time_1796905447746.jpg',
+  'CS-179': '/storage/story_images/glass_time_bubble_1796905449433.jpg',
+  'CS-180': '/storage/story_images/bilal_nile_papyrus_1796906280126.jpg',
+  'CS-181': '/storage/story_images/hamza_blue_armchair_1796906280156.jpg',
+  'CS-182': '/storage/story_images/zoya_future_garden_1796906281987.jpg',
+  'CS-183': '/storage/story_images/daniyal_royal_kitchen_1796906283374.jpg',
+  'CS-184': '/storage/story_images/hira_roof_door_1796906283277.jpg',
+  'CS-185': '/storage/story_images/raza_thought_helmet_1796906284332.jpg',
+  'CS-186': '/storage/story_images/sana_paint_latch_1796906410118.jpg',
+  'CS-187': '/storage/story_images/tariq_future_city_1796906412389.jpg',
+  'CS-188': '/storage/story_images/amina_muncher_park_1796906413905.jpg',
+  'CS-189': '/storage/story_images/bilal_sunny_cottage_1796906413971.jpg',
+  'CS-190': '/storage/story_images/zain_sky_bus_1796906415375.jpg',
+  'CS-191': '/storage/story_images/daniyal_secret_lab_1796906415166.jpg',
+  'CS-192': '/storage/story_images/zain_clay_jars_1796907068202.jpg',
+  'CS-193': '/storage/story_images/sana_fair_bag_1796907262696.jpg',
+  'CS-194': '/storage/story_images/bilal_hira_drink_stall_1796907071522.jpg',
+  'CS-195': '/storage/story_images/tariq_train_box_1796907071644.jpg',
+  'CS-196': '/storage/story_images/maham_bus_coins_1796907263798.jpg',
+  'CS-197': '/storage/story_images/farhan_chore_chart_1796907072334.jpg',
+  'CS-198': '/storage/story_images/bilal_kite_look_up_1796907266755.jpg',
+  'CS-199': '/storage/story_images/amina_password_lock_1796907266942.jpg',
+  'CS-200': '/storage/story_images/zoya_popup_pause_1796907266137.jpg',
+  'CS-201': '/storage/story_images/sami_kind_screen_1796907267537.jpg',
+  'CS-202': '/storage/story_images/twins_offline_hunt_1796907692951.jpg',
+  'CS-203': '/storage/story_images/sara_truth_check_1796907691318.jpg',
+  'CS-204': '/storage/story_images/amina_bottle_greenhouse_1796907692460.jpg',
+  'CS-205': '/storage/story_images/zain_dripping_tap_1796907694354.jpg',
+  'CS-206': '/storage/story_images/zero_waste_picnic_1796907695387.jpg',
+  'CS-207': '/storage/story_images/riverbank_turtle_rescue_1796907694176.jpg',
+  'CS-208': '/storage/story_images/toy_repair_workshop_1796985328754.jpg',
+  'CS-209': '/storage/story_images/maham_compost_barrel_1796985329195.jpg',
+  'CS-210': '/storage/story_images/ibn_al_haytham_camera_1796985330658.jpg',
+  'CS-211': '/storage/story_images/fatima_fez_library_1796985331268.jpg',
+  'CS-212': '/storage/story_images/al_jazari_elephant_clock_1796985330289.jpg',
+  'CS-213': '/storage/story_images/mariam_star_wheel_1796985331508.jpg',
+  'CS-214': '/storage/story_images/al_biruni_mountain_1796985676160.jpg',
+  'CS-215': '/storage/story_images/abbas_ibn_firnas_wings_1796985676417.jpg',
+  'CS-216': '/storage/story_images/jabir_science_lab_1796985678552.jpg',
+  'CS-217': '/storage/story_images/sami_skydome_ticket_1796985677529.jpg',
+  'CS-218': '/storage/story_images/poplar_lane_rain_1796985680178.jpg',
+  'CS-219': '/storage/story_images/daniyal_umar_eagles_1796985678953.jpg',
+  'CS-220': '/storage/story_images/sara_secret_cubby_1797072615158.jpg',
+  'CS-221': '/storage/story_images/forgiveness_cycle_rack_clean_1797074748136.jpg',
+  'CS-222': '/storage/story_images/noor_thermos_notes_1797072618290.jpg',
+  'CS-223': '/storage/story_images/salman_listening_bench_clean_1797074749464.jpg',
+  'CS-224': '/storage/story_images/tariq_patio_lab_1797072618245.jpg',
+  'CS-225': '/storage/story_images/zoya_muddy_pots_clean_1797074750420.jpg',
+  'CS-226': '/storage/story_images/adil_green_ball_lane_clean_1797075837265.jpg',
+  'CS-227': '/storage/story_images/sana_lunch_table_clean_1797075839555.jpg',
+  'CS-228': '/storage/story_images/yasir_kindness_rockets_1797074752294.jpg',
+  'CS-229': '/storage/story_images/amina_mango_basket_clues_1797075841245.jpg',
+  'CS-230': '/storage/story_images/zain_snowy_mittens_clue_1797075840262.jpg',
+  'CS-231': '/storage/story_images/hira_paint_sneakers_mystery_1797075842410.jpg',
+  'CS-232': '/storage/story_images/sun_moon_star_code_clean_1797076020796.jpg',
+  'CS-233': '/storage/story_images/sir_kareem_brass_key_clean_1797076301281.jpg',
+  'CS-234': '/storage/story_images/twenty_steps_sunset_clue_1797076022547.jpg',
+  'CS-235': '/storage/story_images/biryani_spice_pot_rescue_1797076023195.jpg',
+  'CS-236': '/storage/story_images/maham_golden_mango_jam_1797076023247.jpg',
+  'CS-237': '/storage/story_images/tariq_blue_teacup_rolls_1797076023920.jpg',
+  'CS-238': '/storage/story_images/sara_bilal_fruit_chaat_1797076301078.jpg',
+  'CS-239': '/storage/story_images/zain_garlic_crackers_rescue_1797076301292.jpg',
+  'CS-240': '/storage/story_images/vegetable_soup_teamwork_clean_1797076675895.jpg',
+  'CS-241': '/storage/story_images/zoya_blue_gold_vase_1797076303921.jpg',
+  'CS-242': '/storage/story_images/amina_marigold_clay_palette_1797076302418.jpg',
+  'CS-243': '/storage/story_images/salman_flute_sparrow_1797076677844.jpg',
+  'CS-244': '/storage/story_images/winding_river_wall_mural_1797076677080.jpg',
+  'CS-245': '/storage/story_images/hamza_hira_kitchen_band_1797076677085.jpg',
+  'CS-246': '/storage/story_images/sana_origami_bouquet_clean_1797077460298.jpg',
+  'CS-247': '/storage/story_images/tariq_calligraphy_reed_pen_1797076681114.jpg',
+  'CS-248': '/storage/story_images/hira_zain_box_puppet_stage_1797078144924.jpg',
+  'CS-249': '/storage/story_images/sana_robot_sandwich_clean_1797077775995.jpg',
+  'CS-250': '/storage/story_images/hamza_sprinkler_debug_garden_1797077461420.jpg',
+  'CS-251': '/storage/story_images/amina_binary_beads_clean_1797077776871.jpg',
+  'CS-252': '/storage/story_images/zain_hira_book_buddy_clean_1797077778943.jpg',
+  'CS-253': '/storage/story_images/team_logic_pattern_easels_1797078146480.jpg',
+  'CS-254': '/storage/story_images/amina_steel_tray_lantern_1797078147079.jpg',
+  'CS-255': '/storage/story_images/faris_brick_patio_boys_clean_1797079996394.jpg',
+  'CS-256': '/storage/story_images/sara_bilal_shed_padlock_1797078148022.jpg',
+  'CS-257': '/storage/story_images/hamza_starry_tent_clean_1797079541382.jpg',
+  'CS-258': '/storage/story_images/sana_honey_frames_clean_1797079543266.jpg',
+  'CS-259': '/storage/story_images/raja_rooster_corn_trail_1797079542039.jpg',
+  'CS-260': '/storage/story_images/zain_yellow_ribbon_trail_1797079545156.jpg',
+  'CS-261': '/storage/story_images/amina_corn_rows_grandpa_1797079546161.jpg',
+  'CS-262': '/storage/story_images/bilal_mulberry_tubewell_morning_1797079669201.jpg',
+  'CS-263': '/storage/story_images/amina_sara_carpet_line_1797079670744.jpg',
+  'CS-264': '/storage/story_images/hira_umbrella_both_shoes_clean_1797079997725.jpg',
+  'CS-265': '/storage/story_images/hamza_tariq_twins_notebooks_1797079669750.jpg',
+  'CS-266': '/storage/story_images/sana_sami_cardboard_bridge_1797079670948.jpg',
+  'CS-267': '/storage/story_images/tariq_maham_red_bicycle_1797079997989.jpg',
+  'CS-268': '/storage/story_images/bilal_baby_hiba_welcome_1797079996997.jpg',
+  'CS-269': '/storage/story_images/sara_zain_teacup_mother_clean_1797080670470.jpg',
+  'CS-270': '/storage/story_images/hamza_sami_blanket_pact_clean_1797247776284.jpg',
+  'CS-271': '/storage/story_images/bina_honeybee_sunlight_landmarks_1797080668554.jpg',
+  'CS-272': '/storage/story_images/saba_silver_rainproof_web_1797080668743.jpg',
+  'CS-273': '/storage/story_images/safi_stork_sky_v_team_1797080670599.jpg',
+  'CS-274': '/storage/story_images/luma_firefly_garden_clean_1797080940857.jpg',
+  'CS-275': '/storage/story_images/rani_ladybug_garden_team_1797247779087.jpg',
+  'CS-276': '/storage/story_images/bilu_butterfly_lemon_twig_1797247775564.jpg',
+  'CS-277': '/storage/story_images/bilal_neem_birdhouse_garden_1797247778187.jpg',
+  'CS-278': '/storage/story_images/zoya_ant_city_discovery_1797247778876.jpg',
+  'CS-279': '/storage/story_images/tariq_soap_germ_shield_1797247778957.jpg',
+  'CS-280': '/storage/story_images/hamza_sleep_memory_helpers_1797248014088.jpg',
+  'CS-281': '/storage/story_images/sana_cool_water_flask_1797248015815.jpg',
+  'CS-282': '/storage/story_images/zain_two_minute_sand_timer_1797248017056.jpg',
+  'CS-283': '/storage/story_images/sara_sunflower_courtyard_stretches_1797248015997.jpg',
+  'CS-284': '/storage/story_images/bilal_elbow_pocket_trick_1797248017512.jpg',
+  'CS-285': '/storage/story_images/amina_green_window_break_1797248019377.jpg',
+  'CS-286': '/storage/story_images/yasir_clean_nails_garden_v2_1797249065691.jpg',
+  'CS-287': '/storage/story_images/tariq_rusty_camel_silk_road_1797248147097.jpg',
+  'CS-288': '/storage/story_images/uncle_karim_story_ribbon_1797248144829.jpg',
+  'CS-289': '/storage/story_images/amina_turquoise_tile_samarkand_1797248147726.jpg',
+  'CS-290': '/storage/story_images/farhan_linen_paper_making_1797248147076.jpg',
+  'CS-291': '/storage/story_images/hamza_mountain_pass_mules_1797248147608.jpg',
+  'CS-292': '/storage/story_images/bilal_windproof_brass_lanterns_1797249064356.jpg',
+  'CS-293': '/storage/story_images/uncle_bashir_fair_brass_scale_1797249065543.jpg',
+  'CS-294': '/storage/story_images/zain_backwards_day_school_1797249066979.jpg',
+  'CS-295': '/storage/story_images/sami_rainbow_wind_umbrella_1797249070703.jpg',
+  'CS-296': '/storage/story_images/tariq_tuesday_star_pajamas_1797249068274.jpg',
+  'CS-297': '/storage/story_images/bilal_friendly_hall_echo_1797249457328.jpg',
+  'CS-298': '/storage/story_images/zain_mismatched_socks_basket_1797249457686.jpg',
+  'CS-299': '/storage/story_images/hamza_noisy_backpack_rooster_1797249458111.jpg',
+  'CS-300': '/storage/story_images/sana_funny_salty_pitcher_v3_1797251668296.jpg',
+  'CS-301': '/storage/story_images/moti_stylish_straw_hat_1797249461611.jpg',
+  'CS-302': '/storage/story_images/pippa_grateful_rooftop_pigeon_1797249461177.jpg',
+  'CS-303': '/storage/story_images/tariq_two_rainy_columns_1797251220543.jpg',
+  'CS-304': '/storage/story_images/bilal_two_week_orchard_calendar_1797251222119.jpg',
+  'CS-305': '/storage/story_images/amina_dependable_green_bicycle_1797251222618.jpg',
+  'CS-306': '/storage/story_images/hamza_daily_alhamdulillah_jar_v2_1797251667487.jpg',
+  'CS-307': '/storage/story_images/zoya_late_blooming_red_apple_1797251222613.jpg',
+  'CS-308': '/storage/story_images/bilal_warm_neighbor_bowl_1797251667695.jpg',
+  'CS-309': '/storage/story_images/amina_three_step_picture_card_1797251671009.jpg',
+  'CS-310': '/storage/story_images/sunny_lane_park_cleanup_1797251670450.jpg',
+  'CS-311': '/storage/story_images/tariq_shaded_clay_bird_bowls_1797251670784.jpg',
+  'CS-312': '/storage/story_images/zain_silent_whisper_challenge_1797251841047.jpg',
+  'CS-313': '/storage/story_images/sana_hira_welcome_map_v2_1797252023149.jpg',
+  'CS-314': '/storage/story_images/bilal_corner_bus_sprint_1797251841953.jpg',
+  'CS-315': '/storage/story_images/amina_three_pebble_steps_1797251843925.jpg',
+  'CS-316': '/storage/story_images/tariq_six_wooden_clothespins_1797251843833.jpg',
+  'CS-317': '/storage/story_images/saad_golden_hour_football_v2_1797252024262.jpg',
+  'CS-318': '/storage/story_images/maha_bedtime_backpack_basket_v2_1797252253518.jpg',
+  'CS-319': '/storage/story_images/raza_ten_yellow_paper_squares_1797252024334.jpg',
+  'CS-320': '/storage/story_images/omar_predawn_lantern_table_v2_1797252257770.jpg',
+  'CS-321': '/storage/story_images/fiza_shining_brass_iftar_tray_1797252026393.jpg',
+  'CS-322': '/storage/story_images/areesha_flower_ring_dates_1797252258156.jpg',
+  'CS-323': '/storage/story_images/hassan_peaceful_mosque_sandals_1797252259617.jpg',
+  'CS-324': '/storage/story_images/kamran_cool_sunset_water_bag_1797252258623.jpg',
+  'CS-325': '/storage/story_images/zainab_green_gold_tin_1797252259288.jpg',
+  'CS-326': '/storage/story_images/salman_sunset_wishes_circle_1797253145455.jpg',
+  'CS-327': '/storage/story_images/adeel_gentle_classroom_words_1797253147842.jpg',
+  'CS-328': '/storage/story_images/nimra_chand_raat_bangles_1797253147649.jpg',
+  'CS-329': '/storage/story_images/faraz_eid_morning_walk_1797253149785.jpg',
+  'CS-330': '/storage/story_images/mahnoor_sheer_khurma_bowl_v3_1797253544052.jpg',
+  'CS-331': '/storage/story_images/daud_kashif_eid_kurtas_1797253152023.jpg',
+  'CS-332': '/storage/story_images/sohail_townwide_eid_greetings_1797253337961.jpg',
+  'CS-333': '/storage/story_images/iqra_glowing_reading_lamp_1797253338449.jpg',
+  'CS-334': '/storage/story_images/subhan_eid_feast_kite_1797253339096.jpg',
+  'CS-335': '/storage/story_images/hamid_whitey_eid_goat_1797253340731.jpg',
+  'CS-336': '/storage/story_images/taha_loving_goodbye_sona_1797253341135.jpg',
+  'CS-337': '/storage/story_images/aariz_three_balanced_baskets_1797253543376.jpg',
+  'CS-338': '/storage/story_images/fawad_morning_delivery_walk_1797253544433.jpg',
+  'CS-339': '/storage/story_images/zoya_bilal_sparkling_lane_1797253544095.jpg',
+  'CS-340': '/storage/story_images/sana_cozy_chair_dadi_1797253546928.jpg',
+  'CS-341': '/storage/story_images/danyal_cool_mint_lemonade_1797253545170.jpg',
+  'CS-342': '/storage/story_images/hira_golden_almond_dates_1797253815150.jpg',
+  'CS-343': '/storage/story_images/salman_crisp_friday_kurta_1797332252688.jpg',
+  'CS-344': '/storage/story_images/nadia_friday_coin_box_1797332254227.jpg',
+  'CS-345': '/storage/story_images/usman_steady_friday_walk_1797332255295.jpg',
+  'CS-346': '/storage/story_images/zainab_friday_dining_mat_1797332254601.jpg',
+  'CS-347': '/storage/story_images/rehan_peaceful_greeting_chain_1797332257768.jpg',
+  'CS-348': '/storage/story_images/farhan_calm_green_carpet_1797332257325.jpg',
+  'CS-349': '/storage/story_images/talha_tidy_mosque_shoe_rack_v3_1797332920018.jpg',
+  'CS-350': '/storage/story_images/noman_honest_bazaar_discovery_1797332874265.jpg',
+  'CS-351': '/storage/story_images/hania_calm_polite_answer_1797332875889.jpg',
+  'CS-352': '/storage/story_images/kamran_safe_shaded_shortcut_1797332876817.jpg',
+  'CS-353': '/storage/story_images/daniyal_ayan_cool_clay_pitchers_1797332878879.jpg',
+  'CS-354': '/storage/story_images/mahira_locked_friendship_trust_1797332877595.jpg',
+  'CS-355': '/storage/story_images/zeeshan_over_the_wall_smile_1797333650291.jpg',
+  'CS-356': '/storage/story_images/anaya_shady_neem_corner_v3_1797333704521.jpg',
+  'CS-357': '/storage/story_images/adeel_encouraging_park_words_1797333650613.jpg',
+  'CS-358': '/storage/story_images/laiba_pink_crystal_khewra_lamp_1797333651145.jpg',
+  'CS-359': '/storage/story_images/sarmad_hunza_binoculars_watch_1797333652475.jpg',
+  'CS-360': '/storage/story_images/saira_indus_boat_journey_1797333654796.jpg',
+  'CS-361': '/storage/story_images/fahad_rolling_art_gallery_1797336238982.jpg',
+  'CS-362': '/storage/story_images/mahnoor_ancient_ziarat_walk_1797336237371.jpg',
+  'CS-363': '/storage/story_images/hamza_coastal_sea_guardians_1797336238619.jpg',
+  'CS-364': '/storage/story_images/zainab_swat_spring_picnic_1797336237260.jpg',
+  'CS-365': '/storage/story_images/amina_six_slice_pie_puzzle_1797336240071.jpg',
+  'CS-366': '/storage/story_images/bilal_night_sky_counting_1797336240112.jpg',
+  'CS-367': '/storage/story_images/salman_handspan_treehouse_v2_1797336683263.jpg',
+  'CS-368': '/storage/story_images/hina_numbered_garden_trail_1797336648692.jpg',
+  'CS-369': '/storage/story_images/farhan_five_bowl_dates_1797336650792.jpg',
+  'CS-370': '/storage/story_images/sana_folded_butterfly_wing_1797336651098.jpg',
+  'CS-371': '/storage/story_images/tariq_monsoon_cloud_watch_1797336650835.jpg',
+  'CS-372': '/storage/story_images/maham_dawn_dew_magnifier_1797336651891.jpg',
+  'CS-373': '/storage/story_images/usman_yellow_fog_lantern_1797336980328.jpg',
+  'CS-374': '/storage/story_images/nadia_courtyard_shadow_clock_1797336980034.jpg',
+  'CS-375': '/storage/story_images/zain_pinwheel_wind_meter_1797336980346.jpg',
+  'CS-376': '/storage/story_images/ayesha_tilted_globe_lantern_1797336982635.jpg',
+  'CS-377': '/storage/story_images/komal_steady_assembly_mic_1797336982239.jpg',
+  'CS-378': '/storage/story_images/daniyal_four_voice_model_1797336982463.jpg',
+  'CS-379': '/storage/story_images/hassan_blue_twowheeler_loop_1797337289271.jpg',
+  'CS-380': '/storage/story_images/rameen_honest_firefly_question_1797337292018.jpg',
+  'CS-381': '/storage/story_images/shahzaib_four_hand_trophy_v2_1797337330912.jpg',
+  'CS-382': '/storage/story_images/taimoor_zebra_crossing_duty_v2_1797337331998.jpg',
+  'CS-383': '/storage/story_images/sana_smiling_anchor_light_v2_1797337329787.jpg',
+  'CS-384': '/storage/story_images/hamza_star_compass_book_v3_1797337409004.jpg',
+  'CS-385': '/storage/story_images/mahnoor_turquoise_book_box_v3_1797337726263.jpg',
+  'CS-386': '/storage/story_images/neha_pressed_flower_bookmark_1797337664787.jpg',
+  'CS-387': '/storage/story_images/rayyan_veranda_story_hour_v2_1797337700081.jpg',
+  'CS-388': '/storage/story_images/hira_clean_hands_atlas_v3_1797337726276.jpg',
+  'CS-389': '/storage/story_images/bilal_rainy_atlas_voyage_1797337667031.jpg',
+  'CS-390': '/storage/story_images/saad_curb_stop_rule_1797337668142.jpg',
+  'CS-391': '/storage/story_images/laiba_blue_awning_market_1797337964061.jpg',
+  'CS-392': '/storage/story_images/zain_phone_chant_booth_v2_1797338004734.jpg',
+  'CS-393': '/storage/story_images/sana_safe_kitchen_rule_v2_1797338004935.jpg',
+  'CS-394': '/storage/story_images/adeel_first_aid_tin_1797337967581.jpg',
+  'CS-395': '/storage/story_images/kamran_reflective_bike_strips_v2_1797338004722.jpg',
+  'CS-396': '/storage/story_images/fatima_jasmine_sparrow_1797337968987.jpg',
+  'CS-397': '/storage/story_images/hamza_lane_kitten_rescue_1797338313595.jpg',
+  'CS-398': '/storage/story_images/zoya_pasture_cleanup_team_1797338315114.jpg',
+  'CS-399': '/storage/story_images/umer_winter_cat_shelter_v2_1797338355812.jpg',
+  'CS-400': '/storage/story_images/taha_hedgehog_hedge_release_1797338314482.jpg',
+  'CS-401': '/storage/story_images/areeba_whisper_rabbit_garden_1797338315994.jpg',
 };

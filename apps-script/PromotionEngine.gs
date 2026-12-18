@@ -1081,6 +1081,15 @@ function publishNextSequentialStory_(forcedLang, allowSameDayManual) {
         }
       } catch (idxErr) {}
 
+      // Schedule Secondary Story Companion Page (500-700 words) 30-40 mins after Primary Story Post
+      try {
+        if (typeof scheduleStorySecondaryPageAfterPrimary_ === "function") {
+          scheduleStorySecondaryPageAfterPrimary_(entry, story, lang);
+        }
+      } catch (eSec) {
+        Logger.log("ℹ️ Secondary story page schedule note: " + eSec.message);
+      }
+
       return { success: true, entry: entry };
     }
 
@@ -1138,6 +1147,7 @@ function removeStoryAutoTriggers() {
   const fns = [
     "planDailyStoryNightSchedule",
     "runDailyStoryNightPost",
+    "runDailyStorySecondaryNightPage",
     "planDailyStoryStaggeredSchedule",
     "runStorySlot_EN",
     "runStorySlot_UR",
@@ -1151,46 +1161,75 @@ function removeStoryAutoTriggers() {
       removed++;
     }
   }
+  PropertiesService.getScriptProperties().deleteProperty("STORY_NIGHT_RECURRING_ARMED_V1");
+  PropertiesService.getScriptProperties().deleteProperty("STORY_SEC_RECURRING_ARMED_V1");
   Logger.log("🛑 Removed " + removed + " Story automation triggers (YouTube triggers untouched).");
   return removed;
 }
 
 /**
- * Nightly shifting scheduler (Asia/Karachi):
- * Arms 1 post per night between 10:00 PM and 10:59 PM PKT (22:00 - 22:59).
+ * Permanent daily recurring scheduler (Asia/Karachi):
+ * Ensures runDailyStoryNightPost has an active .everyDays(1) trigger at ~10:15 PM PKT
+ * and runDailyStorySecondaryNightPage has an active .everyDays(1) trigger at ~11:05 PM PKT
+ * so NEITHER ever expires as "Disabled".
  */
 function planDailyStoryNightSchedule() {
   const tz = STORY_AUTOMATION_CONFIG.TIMEZONE;
-  removeStorySlotTriggersOnly_();
+  const props = PropertiesService.getScriptProperties();
+  const triggers = ScriptApp.getProjectTriggers();
+  const armedRecurring = props.getProperty("STORY_NIGHT_RECURRING_ARMED_V1") === "true";
+  const secArmedRecurring = props.getProperty("STORY_SEC_RECURRING_ARMED_V1") === "true";
+  let primaryActive = 0;
+  let secondaryActive = 0;
 
-  const now = new Date();
-  const dateStr = Utilities.formatDate(now, tz, "yyyy-MM-dd");
-  const tzOffsetStr = Utilities.formatDate(now, tz, "Z"); // e.g. +0500
-  const midnightIso = dateStr + "T00:00:00" + tzOffsetStr.slice(0, 3) + ":" + tzOffsetStr.slice(3);
-  const baseMidnightMs = new Date(midnightIso).getTime();
-
-  // Random night slot between 22:00 and 22:59 PKT (10:00 PM - 11:00 PM PKT)
-  const nightOffsetMins = 22 * 60 + Math.floor(Math.random() * 58);
-  let targetTime = new Date(baseMidnightMs + nightOffsetMins * 60000);
-
-  // If installed between 22:00 and 22:55 PKT today, schedule a few minutes ahead before 23:00
-  const endWindowTime = new Date(baseMidnightMs + 22 * 60 * 60000 + 58 * 60000);
-  if (targetTime.getTime() <= Date.now() + 120000 && Date.now() + 180000 < endWindowTime.getTime()) {
-    targetTime = new Date(Date.now() + 180000);
+  for (let i = 0; i < triggers.length; i++) {
+    const fn = triggers[i].getHandlerFunction();
+    if (fn === "runDailyStoryNightPost") primaryActive++;
+    if (fn === "runDailyStorySecondaryNightPage") secondaryActive++;
   }
 
-  let statusText;
-  if (targetTime.getTime() > Date.now() + 60000) {
-    ScriptApp.newTrigger("runDailyStoryNightPost").timeBased().at(targetTime).create();
-    const fmtTime = Utilities.formatDate(targetTime, tz, "yyyy-MM-dd hh:mm a");
-    statusText = "Tonight's Story Post @ " + fmtTime + " PKT";
-    Logger.log("⏰ [STORY NIGHT SCHEDULE] Armed for " + fmtTime + " PKT (1 language/day, Office Blog)");
-  } else {
-    statusText = "10-11 PM PKT window already passed today — tomorrow 5 AM planner will arm tonight's 10-11 PM slot.";
-    Logger.log("ℹ️ [STORY NIGHT SCHEDULE] " + statusText);
+  let rebuilt = false;
+  if (!armedRecurring || primaryActive !== 1) {
+    removeStorySlotTriggersOnly_();
+    ScriptApp.newTrigger("runDailyStoryNightPost")
+      .timeBased()
+      .atHour(22)
+      .nearMinute(15)
+      .everyDays(1)
+      .inTimezone(tz)
+      .create();
+    rebuilt = true;
   }
 
-  PropertiesService.getScriptProperties().setProperty(
+  if (!secArmedRecurring || secondaryActive !== 1) {
+    if (typeof storySec_removeSecondaryTriggersOnly_ === "function") {
+      storySec_removeSecondaryTriggersOnly_();
+    } else {
+      for (let j = 0; j < triggers.length; j++) {
+        if (triggers[j].getHandlerFunction() === "runDailyStorySecondaryNightPage") {
+          ScriptApp.deleteTrigger(triggers[j]);
+        }
+      }
+    }
+    ScriptApp.newTrigger("runDailyStorySecondaryNightPage")
+      .timeBased()
+      .atHour(23)
+      .nearMinute(5)
+      .everyDays(1)
+      .inTimezone(tz)
+      .create();
+    rebuilt = true;
+  }
+
+  props.setProperty("STORY_NIGHT_RECURRING_ARMED_V1", "true");
+  props.setProperty("STORY_SEC_RECURRING_ARMED_V1", "true");
+  const statusText = rebuilt
+    ? "Permanent Daily Story Post (~10:15 PM) & Page (~11:05 PM) Re-Armed"
+    : "Permanent Daily Story Post & Page triggers already active";
+  Logger.log("⏰ [STORY NIGHT SCHEDULE] " + statusText);
+
+  const dateStr = Utilities.formatDate(new Date(), tz, "yyyy-MM-dd");
+  props.setProperty(
     STORY_AUTOMATION_CONFIG.SCHEDULE_PROP_KEY,
     JSON.stringify({ date: dateStr, status: statusText, updatedAt: new Date().toISOString() })
   );
@@ -1202,24 +1241,52 @@ function planDailyStoryStaggeredSchedule() {
 }
 
 /**
- * 1-CLICK SAFE SETUP FOR OFFICE BLOG NIGHTLY STORY POSTING (10-11 PM PKT)
+ * 1-CLICK SAFE SETUP FOR OFFICE BLOG NIGHTLY STORY AUTO-POSTING
+ * Installs permanent .everyDays(1) triggers for Primary Story (~10:15 PM PKT)
+ * and Secondary Story Page (~11:05 PM PKT) — ZERO one-time triggers!
  * Leaves all YouTube Shorts triggers 100% untouched.
  */
 function setupStoryAutoPosting24x7() {
-  Logger.log("🚀 Installing Nightly Office Blog Story Auto-Posting (10-11 PM PKT, 1 Lang/Day, Strict 3-Lang Lock)...");
+  Logger.log("🚀 Installing Permanent Nightly Office Blog Story Auto-Posting (~10:15 PM Post + ~11:05 PM Page Daily)...");
   removeStoryAutoTriggers();
 
-  // Daily planner runs around ~5:15 AM PKT without colliding with 4 AM audit or 7 PM / 8:30 PM YouTube slots
-  ScriptApp.newTrigger("planDailyStoryNightSchedule")
+  // 1. Permanent daily Primary Story Post (~10:15 PM PKT)
+  ScriptApp.newTrigger("runDailyStoryNightPost")
     .timeBased()
-    .atHour(5)
-    .nearMinute(15 + Math.floor(Math.random() * 30))
+    .atHour(22)
+    .nearMinute(15)
     .everyDays(1)
     .inTimezone(STORY_AUTOMATION_CONFIG.TIMEZONE)
     .create();
 
-  const tonightStatus = planDailyStoryNightSchedule();
-  Logger.log("🎉 Office Blog Story Auto-Posting Armed! Status: " + tonightStatus);
-  return tonightStatus;
+  // 2. Permanent daily Secondary Story Companion Page (~11:05 PM PKT)
+  ScriptApp.newTrigger("runDailyStorySecondaryNightPage")
+    .timeBased()
+    .atHour(23)
+    .nearMinute(5)
+    .everyDays(1)
+    .inTimezone(STORY_AUTOMATION_CONFIG.TIMEZONE)
+    .create();
+
+  // 3. Daily 5:20 AM health guard keeps Story triggers self-healed if ever deleted
+  ScriptApp.newTrigger("planDailyStoryNightSchedule")
+    .timeBased()
+    .atHour(5)
+    .nearMinute(20)
+    .everyDays(1)
+    .inTimezone(STORY_AUTOMATION_CONFIG.TIMEZONE)
+    .create();
+
+  const props = PropertiesService.getScriptProperties();
+  props.setProperty("STORY_NIGHT_RECURRING_ARMED_V1", "true");
+  props.setProperty("STORY_SEC_RECURRING_ARMED_V1", "true");
+  const dateStr = Utilities.formatDate(new Date(), STORY_AUTOMATION_CONFIG.TIMEZONE, "yyyy-MM-dd");
+  const statusText = "Permanent Daily Story Post (~10:15 PM) & Page (~11:05 PM) Armed";
+  props.setProperty(
+    STORY_AUTOMATION_CONFIG.SCHEDULE_PROP_KEY,
+    JSON.stringify({ date: dateStr, status: statusText, updatedAt: new Date().toISOString() })
+  );
+  Logger.log("🎉 Office Blog Story Auto-Posting Armed! Status: " + statusText);
+  return statusText;
 }
 

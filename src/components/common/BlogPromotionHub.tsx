@@ -137,8 +137,8 @@ export const BlogPromotionHub: React.FC = () => {
     >
       <div className="relative overflow-hidden rounded-2xl bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 text-white shadow-xl border border-slate-800 p-4 sm:p-6">
         {/* Subtle decorative background glows */}
-        <div className="absolute -top-20 -left-20 w-72 h-72 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -top-20 -left-20 w-72 h-72 bg-[radial-gradient(circle,rgba(14,165,233,0.14)_0%,transparent_70%)] rounded-full pointer-events-none" />
+        <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-[radial-gradient(circle,rgba(245,158,11,0.14)_0%,transparent_70%)] rounded-full pointer-events-none" />
 
         {/* Section Header */}
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-800/90">

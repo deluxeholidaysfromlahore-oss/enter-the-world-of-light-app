@@ -63,11 +63,12 @@ import {
   BLOGGER_TARGETS,
   getDriveImageCache,
   getStoryBloggerLedger,
+  syncStoryLedgerFromBloggerLive,
   buildSingleLanguageStoryBloggerPackage,
   publishStoryToBloggerLive,
   resetStoryBloggerLedger,
   syncReadyStoriesCatalogToDrive,
-  StoryPublishLanguage,
+  type StoryPublishLanguage,
 } from "./server/storyBloggerEngine.ts";
 
 dotenv.config();
@@ -1599,14 +1600,19 @@ app.post("/api/stories/sync-backend", (_req, res) => {
   }
 });
 
-// Stories -> Google Blogger Direct Publishing & Deduplication Routes
-app.get("/api/stories/blogger-status", (_req, res) => {
+app.get("/api/stories/blogger-status", async (req, res) => {
   try {
+    const authHeader = req.headers.authorization || "";
+    const bearerToken = authHeader.startsWith("Bearer ") ? authHeader.slice(7).trim() : "";
+    const ledger = bearerToken
+      ? await syncStoryLedgerFromBloggerLive(bearerToken)
+      : getStoryBloggerLedger();
+
     return res.json({
       success: true,
       targets: BLOGGER_TARGETS,
       driveImageCache: getDriveImageCache(),
-      ledger: getStoryBloggerLedger(),
+      ledger,
     });
   } catch (error: any) {
     return res.status(500).json({ success: false, error: error?.message || "Failed to load Blogger status" });

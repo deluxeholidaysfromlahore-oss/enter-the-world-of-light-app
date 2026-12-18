@@ -168,16 +168,16 @@ export function syncStoriesToBackend(): BackendStoriesCatalogSnapshot {
   let newlySyncedImages = 0;
   let manifestUpdated = false;
 
-  // Merge clientImageMap & manifestImageMap and copy assets into public/storage/story_images/
+  // Merge manifestImageMap + clientImageMap (live storyCharacterImages.ts wins on replacements)
   const mergedImageMap = new Map<string, string>(manifestImageMap);
   for (const [code, fileName] of clientImageMap.entries()) {
-    if (!mergedImageMap.has(code)) {
+    if (mergedImageMap.get(code) !== fileName) {
       mergedImageMap.set(code, fileName);
       if (manifestData && Array.isArray(manifestData.stories)) {
         const entry = manifestData.stories.find(
           (s: any) => String(s.story_code).toUpperCase() === code
         );
-        if (entry && entry.status !== "live") {
+        if (entry) {
           entry.status = "live";
           entry.asset_file = fileName;
           manifestUpdated = true;
@@ -186,8 +186,10 @@ export function syncStoriesToBackend(): BackendStoriesCatalogSnapshot {
     }
   }
 
-  // Copy/Sync image files to public/storage/story_images/
+  // Copy/Sync active image files to public/storage/story_images/ and remove old superseded files
+  const activeFileNames = new Set<string>();
   for (const [, fileName] of mergedImageMap.entries()) {
+    activeFileNames.add(fileName);
     const srcFile = path.join(SRC_IMAGES_DIR, fileName);
     const destFile = path.join(PUBLIC_STORY_IMAGES_DIR, fileName);
     if (fs.existsSync(srcFile)) {
@@ -202,6 +204,17 @@ export function syncStoriesToBackend(): BackendStoriesCatalogSnapshot {
         newlySyncedImages++;
       }
     }
+  }
+
+  try {
+    const existingPublicFiles = fs.readdirSync(PUBLIC_STORY_IMAGES_DIR);
+    for (const oldFile of existingPublicFiles) {
+      if (!activeFileNames.has(oldFile)) {
+        fs.unlinkSync(path.join(PUBLIC_STORY_IMAGES_DIR, oldFile));
+      }
+    }
+  } catch (err) {
+    console.warn("[StoryBackendSync] Old file cleanup note:", err);
   }
 
   if (manifestUpdated && manifestData) {
@@ -306,7 +319,33 @@ export function syncStoriesToBackend(): BackendStoriesCatalogSnapshot {
     stories: entries,
   };
 
-  fs.writeFileSync(BACKEND_CATALOG_PATH, JSON.stringify(snapshot, null, 2), "utf-8");
+  let shouldWriteCatalog = newlySyncedImages > 0 || manifestUpdated || !fs.existsSync(BACKEND_CATALOG_PATH);
+  if (!shouldWriteCatalog) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(BACKEND_CATALOG_PATH, "utf-8"));
+      const prevMap = new Map<string, string>();
+      for (const ps of prev?.stories || []) {
+        if (ps?.storyCode) prevMap.set(String(ps.storyCode).toUpperCase(), String(ps.imageAssetFile || ""));
+      }
+      const hasImageReplacement = entries.some(
+        (e) => prevMap.get(e.storyCode) !== String(e.imageAssetFile || "")
+      );
+      if (
+        prev?.summary?.totalStories !== entries.length ||
+        prev?.summary?.totalWithImages !== totalWithImages ||
+        prev?.summary?.totalCategories !== categoryMap.size ||
+        hasImageReplacement
+      ) {
+        shouldWriteCatalog = true;
+      }
+    } catch {
+      shouldWriteCatalog = true;
+    }
+  }
+
+  if (shouldWriteCatalog) {
+    fs.writeFileSync(BACKEND_CATALOG_PATH, JSON.stringify(snapshot, null, 2), "utf-8");
+  }
   return snapshot;
 }
 

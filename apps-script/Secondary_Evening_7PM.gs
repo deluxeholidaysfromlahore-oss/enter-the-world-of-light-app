@@ -1,44 +1,51 @@
 /**
  * ============================================================================
- * SECONDARY TRACK - SLOT 6: SHAAM / EVENING (PERMANENT STATIC PAGE)
+ * SECONDARY SLOT 6: PERMANENT STATIC PAGE paired to the Primary Short Post.
  * File Name: Secondary_Evening_7PM.gs
  * ============================================================================
- * Publishes Secondary Kids Blog Evening Static Page (~1-2h after Slot 3).
- * Requires verified successful Primary Slot 3 post published today.
+ * Runs on permanent daily ~8:30 PM PKT trigger (ZERO one-time triggers).
  */
 function runSecondary_Evening_7PM() {
-  Logger.log("🌙 [SLOT 6] Executing Secondary Evening Static Page (Paired with Slot 3)...");
+  Logger.log("[SLOT 6] Starting paired Secondary Static Page publication.");
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(20000)) {
-    Logger.log("🔒 [CONCURRENCY LOCK] Slot 6 is already executing. Aborting concurrent run.");
+    Logger.log("[SKIPPED] Another publishing operation already holds the script lock.");
     return { skipped: true, reason: "Lock busy" };
   }
   try {
-    var ledger = getPersistentLedger();
-    var todayStr = new Date().toISOString().slice(0, 10);
-    var primaryFound = false;
-    for (var i = ledger.length - 1; i >= 0; i--) {
-      if (ledger[i].slot === "primary_evening" && ledger[i].slotDate === todayStr && ledger[i].id) {
-        primaryFound = true;
-        break;
-      }
+    var today = typeof shortsPhase_todayKey_ === "function"
+      ? shortsPhase_todayKey_()
+      : Utilities.formatDate(new Date(), "Asia/Karachi", "yyyy-MM-dd");
+
+    if (typeof shortsPhase_getSlotRecord_ !== "function") {
+      throw new Error("shortsPhase_getSlotRecord_ is not defined. Please ensure 'Master Controller.gs' is saved in your Apps Script project.");
     }
-    if (!primaryFound) {
-      Logger.log("🛑 [SLOT 6 ABORTED] Primary Evening Post for today was NOT published. Refusing to publish orphaned Secondary Page.");
-      return { skipped: true, reason: "Orphaned secondary: Primary Slot 3 not found" };
+    var primary = shortsPhase_getSlotRecord_("primary_evening", today);
+    if (!primary || !primary.id || !primary.videoId) {
+      Logger.log("[ABORTED] No verified Primary evening Post exists for today (" + today + "). No orphaned Page will be created.");
+      return { skipped: true, reason: "No matching verified Primary Post for today" };
     }
 
     if (typeof publishSecondarySlot3_EveningPage !== "function") {
       throw new Error("publishSecondarySlot3_EveningPage is not defined. Please ensure 'Master Controller.gs' is saved in your Apps Script project.");
     }
     var result = publishSecondarySlot3_EveningPage();
-    if (result && !result.skipped) {
-      Logger.log("✅ [SLOT 6 COMPLETED] Published Static Page: " + result.title);
-      Logger.log("🔗 URL: " + result.url);
+    if (result && result.skipped) {
+      Logger.log("[SECONDARY NOT RECREATED] " + result.reason);
+      if (result.id && result.url) Logger.log("[EXISTING SECONDARY PAGE URL] " + result.url);
+      return result;
+    }
+    if (!result || !result.id || !result.url || result.templateFinalized === false) {
+      throw new Error("Secondary publisher did not return a fully finalized Page ID/URL.");
+    }
+    Logger.log("[SECONDARY PAGE VERIFIED] ID: " + result.id);
+    Logger.log("[SECONDARY PAGE VERIFIED] URL: " + result.url);
+    if (typeof wol_ensureAllPermanentTriggersHealthy_ === "function") {
+      wol_ensureAllPermanentTriggersHealthy_();
     }
     return result;
   } catch (err) {
-    Logger.log("❌ [SLOT 6 ERROR]: " + err.message);
+    Logger.log("[SLOT 6 FAILED] " + err.message);
     throw err;
   } finally {
     lock.releaseLock();

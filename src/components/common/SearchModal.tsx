@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { Search, X, BookOpen, Sparkles, ArrowRight } from 'lucide-react';
 import { ContentItem, ScreenType } from '../../types';
 import {
@@ -8,7 +8,6 @@ import {
   VIDEOS_ITEMS,
   SHORTS_ITEMS,
 } from '../../data/mockData';
-import { CHILDREN_STORIES_MASTER } from '../../data/childrenStoriesData';
 import {
   buildStorySearchIndex,
   expandStorySearchQuery,
@@ -32,6 +31,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 }) => {
   const [query, setQuery] = useState('');
   const [activeCategory, setActiveCategory] = useState<string>('all');
+  const [indexedLibraryStories, setIndexedLibraryStories] = useState<
+    ReturnType<typeof buildStorySearchIndex>[] | null
+  >(null);
 
   const allItems: ContentItem[] = useMemo(() => {
     return [
@@ -43,14 +45,30 @@ export const SearchModal: React.FC<SearchModalProps> = ({
     ];
   }, []);
 
-  const indexedLibraryStories = useMemo(
-    () => CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s)),
-    []
-  );
-
   const expandedSearch = useMemo(() => expandStorySearchQuery(query), [query]);
 
+  useEffect(() => {
+    if (!isOpen || indexedLibraryStories !== null) return;
+    if (expandedSearch.normalizedQuery.length < 2) return;
+    if (activeCategory !== 'all' && activeCategory !== 'Kids Stories') return;
+
+    let cancelled = false;
+    import('../../data/childrenStoriesData')
+      .then((mod) => {
+        if (cancelled) return;
+        setIndexedLibraryStories(
+          mod.CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s))
+        );
+      })
+      .catch(() => {});
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, indexedLibraryStories, expandedSearch.normalizedQuery, activeCategory]);
+
   const matchedLibraryStories = useMemo(() => {
+    if (!indexedLibraryStories) return [];
     if (activeCategory !== 'all' && activeCategory !== 'Kids Stories') return [];
     const q = expandedSearch.normalizedQuery;
     if (!q) return [];

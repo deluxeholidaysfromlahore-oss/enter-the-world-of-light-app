@@ -144,7 +144,7 @@ export const ContentCard: React.FC<ContentCardProps> = ({
         </div>
 
         {/* Ambient subtle light glow in background */}
-        <div className="absolute -bottom-8 -right-8 w-36 h-36 rounded-full bg-white/20 blur-2xl group-hover:scale-125 transition-transform" />
+        <div className="absolute -bottom-8 -right-8 w-36 h-36 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.24)_0%,transparent_70%)] group-hover:scale-125 transition-transform pointer-events-none" />
 
         <div className="z-10 space-y-1">
           {item.titleUrdu && (

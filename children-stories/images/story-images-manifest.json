@@ -1,13 +1,13 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-11T02:42:00.000Z",
+  "updated_at": "2026-12-15T04:40:00.000Z",
   "note": "Backend registry for story character illustrations. Updated per 6-image batch, then synced live to the app.",
   "summary": {
     "total_stories": 401,
-    "total_generated": 219,
-    "live_on_app": 219,
+    "total_generated": 401,
+    "live_on_app": 401,
     "staged_in_backend": 0,
-    "pending": 182,
+    "pending": 0,
     "completed_categories": [
       "C-001",
       "C-002",
@@ -45,16 +45,35 @@
       "C-034",
       "C-035",
       "C-036",
-      "C-037"
+      "C-037",
+      "C-038",
+      "C-039",
+      "C-040",
+      "C-041",
+      "C-042",
+      "C-043",
+      "C-044",
+      "C-045",
+      "C-046",
+      "C-047",
+      "C-048",
+      "C-049",
+      "C-050",
+      "C-051",
+      "C-052",
+      "C-053",
+      "C-054",
+      "C-055",
+      "C-056",
+      "C-057",
+      "C-058",
+      "C-059",
+      "C-060",
+      "C-061",
+      "C-062",
+      "C-063"
     ],
-    "next_batch_codes": [
-      "CS-220",
-      "CS-221",
-      "CS-222",
-      "CS-223",
-      "CS-224",
-      "CS-225"
-    ]
+    "next_batch_codes": []
   },
   "stories": [
     {
@@ -144,7 +163,7 @@
       "title_en": "The Empty Royal Frame",
       "title_ur": "بادشاہ کا خالی فریم",
       "status": "live",
-      "asset_file": "empty_royal_frame_1796735928845.jpg",
+      "asset_file": "empty_royal_frame_v2_1797427964541.jpg",
       "characters": "King Shahzeb (middle-aged male) & Amina (8yo female, distinct face)"
     },
     {
@@ -324,7 +343,7 @@
       "title_en": "Minto's Funny Kitchen Speech",
       "title_ur": "منٹو طوطے کی مزے دار باتیں",
       "status": "live",
-      "asset_file": "minto_kitchen_parrot_1796738893469.jpg",
+      "asset_file": "minto_kitchen_parrot_v2_1797342185316.jpg",
       "characters": "Minto (playful male green parrot), Dadi Jaan (elderly female) & Dada Jaan (elderly male) laughing with family"
     },
     {
@@ -351,7 +370,7 @@
       "title_en": "The Wooden Train Track",
       "title_ur": "لکڑی کی پیاری ریل گاڑی",
       "status": "live",
-      "asset_file": "mina_train_track_1796738902795.jpg",
+      "asset_file": "mina_train_track_v3_1797428179596.jpg",
       "characters": "Mina (7yo female, short bob with star clip) & Tuba (7yo female, two pigtails, distinct face)"
     },
     {
@@ -396,7 +415,7 @@
       "title_en": "The Rooftop Green Corner",
       "title_ur": "چھپا ہوا باغیچہ",
       "status": "live",
-      "asset_file": "hamza_hidden_garden_1796739154708.jpg",
+      "asset_file": "hamza_hidden_garden_v2_1797427963277.jpg",
       "characters": "Hamza (10yo male, curly hair, green shirt) & Tariq (10yo male, eyeglasses, striped shirt, distinct from CS-001)"
     },
     {
@@ -450,7 +469,7 @@
       "title_en": "The Missing Volcano Fizz",
       "title_ur": "سائنس میلے کا غائب جھاگ",
       "status": "live",
-      "asset_file": "zainab_volcano_fizz_1796739652806.jpg",
+      "asset_file": "zainab_volcano_fizz_v3_1797428180192.jpg",
       "characters": "Zainab (10yo female, braid, pouring vinegar), Asad (10yo male cheering) & Sara (10yo female clapping by plant table)"
     },
     {
@@ -477,7 +496,7 @@
       "title_en": "The Best Eid Gift",
       "title_ur": "عیدی کے تین ڈبے",
       "status": "live",
-      "asset_file": "three_eidi_boxes_1796739919311.jpg",
+      "asset_file": "three_eidi_boxes_v2_1797427966503.jpg",
       "characters": "Amina (8yo female), Hamza (10yo male), Zain (6yo male) with 3 Eidi boxes & Fariha (7yo female spinning in pink Eid shoes)"
     },
     {
@@ -522,7 +541,7 @@
       "title_en": "The Mint Tea Surprise",
       "title_ur": "امی کے لیے پودینے کی چائے",
       "status": "live",
-      "asset_file": "adeel_mint_tea_1796740401311.jpg",
+      "asset_file": "adeel_mint_tea_v2_1797427965063.jpg",
       "characters": "Adeel (8yo male, pale-green polo) bringing mint tea & painted mint pot to Ammi (warm female on porch)"
     },
     {
@@ -648,7 +667,7 @@
       "title_en": "Hamza's 14th August Duty",
       "title_ur": "پاکستان کا ننھا ہیرو",
       "status": "live",
-      "asset_file": "hamza_august_duty_1796806837126.jpg",
+      "asset_file": "hamza_august_duty_v2_1797428179850.jpg",
       "characters": "Hamza (9yo male, green patriotic tee) & Salman (14yo male, white shalwar kameez) guarding broken drain with bricks & orange warning stick"
     },
     {
@@ -666,7 +685,7 @@
       "title_en": "The Multan School Kite Contest",
       "title_ur": "تین پتنگوں کی کہانی",
       "status": "live",
-      "asset_file": "multan_three_kites_1796806838822.jpg",
+      "asset_file": "multan_three_kites_v3_1797428910623.jpg",
       "characters": "Usman (9yo male), Yasir (9yo male, green vest, spool), Zoya (9yo female, braid) & Coach Tariq (male teacher with trophy cup)"
     },
     {
@@ -711,7 +730,7 @@
       "title_en": "Zara and the Cloth Ribbon Ladder",
       "title_ur": "زارا اور رسی والی سیڑھی",
       "status": "live",
-      "asset_file": "zara_cloth_ladder_1796808330241.jpg",
+      "asset_file": "zara_cloth_ladder_v2_1797428916255.jpg",
       "characters": "Zara (10yo female), Safa (white pigeon), Baker Uncle Karim (male) & daughter (female)"
     },
     {
@@ -828,7 +847,7 @@
       "title_en": "Captain Sami's Sweet Coconut Chest",
       "title_ur": "کپتان سمیع کا خزانے والا صندوق",
       "status": "live",
-      "asset_file": "captain_sami_chest_1796811046531.jpg",
+      "asset_file": "captain_sami_chest_v2_1797428181786.jpg",
       "characters": "Captain Sami (young male sailor), crew & village fishermen & children"
     },
     {
@@ -864,7 +883,7 @@
       "title_en": "The Silver Star Voyage",
       "title_ur": "ستاروں کے پیچھے چلنے والا جہاز",
       "status": "live",
-      "asset_file": "silver_star_voyage_1796811049919.jpg",
+      "asset_file": "silver_star_voyage_v3_1797428912412.jpg",
       "characters": "Farhan (9yo male sailor) & dolphins"
     },
     {
@@ -918,7 +937,7 @@
       "title_en": "The Midnight Eraser Helpers",
       "title_ur": "جس رات کھلونے جاگ اٹھے",
       "status": "live",
-      "asset_file": "midnight_toy_helpers_1796811650720.jpg",
+      "asset_file": "midnight_toy_helpers_v3_1797429198769.jpg",
       "characters": "Zoomy (red car), Rustam (wooden camel), Mishi (plush cat) & sleeping Zain"
     },
     {
@@ -963,7 +982,7 @@
       "title_en": "Chotu's Pine Village Trip",
       "title_ur": "چھوٹو کا پہاڑی گاؤں والا سفر",
       "status": "live",
-      "asset_file": "chotu_pine_train_1796813165951.jpg",
+      "asset_file": "chotu_pine_train_v3_1797429514842.jpg",
       "characters": "Chotu (green mail train engine), Uncle Bashir (male driver) & cheering schoolchildren"
     },
     {
@@ -990,7 +1009,7 @@
       "title_en": "Billo's Smart Orchard Turn",
       "title_ur": "غلط راستے پر مڑنے والی بس",
       "status": "live",
-      "asset_file": "billo_orchard_turn_1796813168216.jpg",
+      "asset_file": "billo_orchard_turn_v2_1797428914161.jpg",
       "characters": "Billo (yellow school bus), Uncle Majeed (male driver), melon seller & students"
     },
     {
@@ -1035,7 +1054,7 @@
       "title_en": "Grandpa Rashid's Two-Move Riddle",
       "title_ur": "شطرنج کے بورڈ کا راز",
       "status": "live",
-      "asset_file": "zain_chess_riddle_1796814196029.jpg",
+      "asset_file": "zain_chess_riddle_v2_1797429203675.jpg",
       "characters": "Zain (10yo male), Tariq (10yo male), Grandpa Rashid (elderly male) & brown pony"
     },
     {
@@ -1206,7 +1225,7 @@
       "title_en": "Sana's Fifty Honey Muffins",
       "title_ur": "ننھی نانبائی کا پہلا بڑا آرڈر",
       "status": "live",
-      "asset_file": "sana_honey_muffins_1796815281113.jpg",
+      "asset_file": "sana_honey_muffins_v2_1797428914852.jpg",
       "characters": "Sana (10yo female) & Mother packing boxes of golden honey-oat muffins"
     },
     {
@@ -1251,7 +1270,7 @@
       "title_en": "Zain's Neighborhood Explorer Book",
       "title_ur": "مہروں سے بھرا پاسپورٹ",
       "status": "live",
-      "asset_file": "zain_explorer_book_1796815559917.jpg",
+      "asset_file": "zain_explorer_book_v2_1797429202852.jpg",
       "characters": "Zain (8yo male), Dada Jan & potter Uncle Rashid at clay workshop"
     },
     {
@@ -2033,1638 +2052,1638 @@
       "category_code": "C-038",
       "title_en": "Sara's Secret Cubby Note",
       "title_ur": "خودداری کا خیال اور خاموش ہمدردی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sara_secret_cubby_1797072615158.jpg",
+      "characters": "Sara (9yo girl)"
     },
     {
       "story_code": "CS-221",
       "category_code": "C-038",
       "title_en": "Forgiveness at the Cycle Rack",
       "title_ur": "انا پر معافی اور دوستی کی جیت",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "forgiveness_cycle_rack_clean_1797074748136.jpg",
+      "characters": "Bilal (9yo boy) & Hamza (9yo boy)"
     },
     {
       "story_code": "CS-222",
       "category_code": "C-038",
       "title_en": "Noor's Thermos and Science Notes",
       "title_ur": "بیمار دوست کے لیے نوٹس اور گرم سوپ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "noor_thermos_notes_1797072618290.jpg",
+      "characters": "Noor (10yo girl) & sick friend Mina"
     },
     {
       "story_code": "CS-223",
       "category_code": "C-038",
       "title_en": "Salman's Calm Listening Bench",
       "title_ur": "پریشان ہم جماعت کی بات سننا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "salman_listening_bench_clean_1797074749464.jpg",
+      "characters": "Salman (9yo boy) & Kamran (9yo boy)"
     },
     {
       "story_code": "CS-224",
       "category_code": "C-038",
       "title_en": "Hamza and Tariq's Sunny Patio Lab",
       "title_ur": "معذور دوست طارق کا مضبوط سہارا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_patio_lab_1797072618245.jpg",
+      "characters": "Tariq (10yo boy in wheelchair), Hamza (10yo boy) & Miss Nadia"
     },
     {
       "story_code": "CS-225",
       "category_code": "C-038",
       "title_en": "Zoya's Muddy Hands Over Selfies",
       "title_ur": "دکھاوے کی باتوں بمقابلہ سچی مدد",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zoya_muddy_pots_clean_1797074750420.jpg",
+      "characters": "Zoya (9yo girl) & Maham (9yo girl)"
     },
     {
       "story_code": "CS-226",
       "category_code": "C-038",
       "title_en": "Adil's Green Ball on Cedar Lane",
       "title_ur": "نئے اجنبی پڑوسی کی مدد اور دوستی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "adil_green_ball_lane_clean_1797075837265.jpg",
+      "characters": "Faris (9yo boy), Mother & Adil (8yo boy)"
     },
     {
       "story_code": "CS-227",
       "category_code": "C-038",
       "title_en": "Sana's Bright Lunch Table",
       "title_ur": "کھانے کی میز پر خالی جگہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_lunch_table_clean_1797075839555.jpg",
+      "characters": "Sana (9yo girl), Maham (9yo girl) & Hiba (9yo girl)"
     },
     {
       "story_code": "CS-228",
       "category_code": "C-038",
       "title_en": "Yasir's Kindness Over Teasing",
       "title_ur": "چھیڑ چھاڑ کبھی مزے کی نہیں ہوتی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "yasir_kindness_rockets_1797074752294.jpg",
+      "characters": "Yasir (10yo boy) & Bilal (10yo boy with round glasses)"
     },
     {
       "story_code": "CS-229",
       "category_code": "C-039",
       "title_en": "Amina's Mango Basket Clues",
       "title_ur": "غائب ہونے والے آموں کا معمہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_mango_basket_clues_1797075841245.jpg",
+      "characters": "Amina (10yo girl), Grandpa Bashir & gray garden squirrel"
     },
     {
       "story_code": "CS-230",
       "category_code": "C-039",
       "title_en": "Zain's Snowy Veranda Clue",
       "title_ur": "برف میں خشک دستانوں کا سراغ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_snowy_mittens_clue_1797075840262.jpg",
+      "characters": "Zain (9yo boy) & Yasir (10yo boy)"
     },
     {
       "story_code": "CS-231",
       "category_code": "C-039",
       "title_en": "Hira's Wet Bench Paint Mystery",
       "title_ur": "جوتوں پر ہرے رنگ کا نشان",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hira_paint_sneakers_mystery_1797075842410.jpg",
+      "characters": "Hira (10yo girl), Tariq (10yo boy) & Kamran (10yo boy)"
     },
     {
       "story_code": "CS-232",
       "category_code": "C-039",
       "title_en": "The Sun, Moon and Star Code",
       "title_ur": "بلیک بورڈ پر لکھا خفیہ کوڈ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sun_moon_star_code_clean_1797076020796.jpg",
+      "characters": "Bilal (9yo boy), Sana (9yo girl) & Miss Nadia"
     },
     {
       "story_code": "CS-233",
       "category_code": "C-039",
       "title_en": "Tracking Sir Kareem's Brass Key",
       "title_ur": "اسکول کی ٹرافی والی گمشدہ چابی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sir_kareem_brass_key_clean_1797076301281.jpg",
+      "characters": "Hira (10yo girl), Daniyal (10yo boy) & Principal Sir Kareem"
     },
     {
       "story_code": "CS-234",
       "category_code": "C-039",
       "title_en": "Twenty Steps Away from Sunset",
       "title_ur": "ڈوبتے سورج سے سمت کا سراغ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "twenty_steps_sunset_clue_1797076022547.jpg",
+      "characters": "Zain (9yo boy) & Tariq (9yo boy)"
     },
     {
       "story_code": "CS-235",
       "category_code": "C-040",
       "title_en": "Amina and Hamza's Spicy Pot Rescue",
       "title_ur": "بریانی کے مصالحے والی گڑبڑ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "biryani_spice_pot_rescue_1797076023195.jpg",
+      "characters": "Mother, Amina (10yo girl) & Hamza (10yo boy)"
     },
     {
       "story_code": "CS-236",
       "category_code": "C-040",
       "title_en": "Maham's Golden Mango Recipe Card",
       "title_ur": "دادی جان کے آم کے جام کی خاص ترکیب",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "maham_golden_mango_jam_1797076023247.jpg",
+      "characters": "Grandma Fatima, Maham (8yo girl) & Mother"
     },
     {
       "story_code": "CS-237",
       "category_code": "C-040",
       "title_en": "Tariq's Blue Teacup Rolls",
       "title_ur": "ناپنے والے کپ کے بغیر روٹی پکانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_blue_teacup_rolls_1797076023920.jpg",
+      "characters": "Tariq (9yo boy) & Grandpa Kareem"
     },
     {
       "story_code": "CS-238",
       "category_code": "C-040",
       "title_en": "Sara and Bilal's Fresh Bowl",
       "title_ur": "رنگین فروٹ چاٹ کا مقابلہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sara_bilal_fruit_chaat_1797076301078.jpg",
+      "characters": "Sara (10yo girl), Bilal (10yo boy), Principal Sir Kareem & Nurse Fatima"
     },
     {
       "story_code": "CS-239",
       "category_code": "C-040",
       "title_en": "Zain's Crispy Garlic Crackers",
       "title_ur": "جلے ہوئے پراٹھے بچانے کا منصوبہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_garlic_crackers_rescue_1797076301292.jpg",
+      "characters": "Zain (9yo boy) & older sister Hira"
     },
     {
       "story_code": "CS-240",
       "category_code": "C-040",
       "title_en": "Who Rules the Soup Pot?",
       "title_ur": "سبزیوں کی پیاری دوستی اور ٹیم ورک",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "vegetable_soup_teamwork_clean_1797076675895.jpg",
+      "characters": "Grandpa, Bilal (8yo boy) & Aunt Fatima"
     },
     {
       "story_code": "CS-241",
       "category_code": "C-041",
       "title_en": "Zoya's Blue and Gold Vase",
       "title_ur": "مٹی کے گلدان پر سنہری دراڑیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zoya_blue_gold_vase_1797076303921.jpg",
+      "characters": "Zoya (10yo girl) & Aunt Nadia"
     },
     {
       "story_code": "CS-242",
       "category_code": "C-041",
       "title_en": "Amina's Marigold and Clay Palette",
       "title_ur": "پتوں اور مٹی سے تصویر بنانے والی لڑکی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_marigold_clay_palette_1797076302418.jpg",
+      "characters": "Amina (9yo girl)"
     },
     {
       "story_code": "CS-243",
       "category_code": "C-041",
       "title_en": "Salman's Tune for One Sparrow",
       "title_ur": "شرمیلے بانسری نواز کی پہلی دھن",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "salman_flute_sparrow_1797076677844.jpg",
+      "characters": "Salman (8yo boy), garden sparrow, Grandpa Kareem & cousins"
     },
     {
       "story_code": "CS-244",
       "category_code": "C-041",
       "title_en": "The Winding River Wall",
       "title_ur": "محلے کی دیوار پر مشترکہ رنگین تصویر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "winding_river_wall_mural_1797076677080.jpg",
+      "characters": "Sana (10yo girl), Bilal (10yo boy) & neighborhood kids"
     },
     {
       "story_code": "CS-245",
       "category_code": "C-041",
       "title_en": "Hamza and Hira's Rainy Kitchen Band",
       "title_ur": "باورچی خانے کے برتنوں سے خوشگوار دھنیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_hira_kitchen_band_1797076677085.jpg",
+      "characters": "Hamza (9yo boy), Hira (7yo girl) & Mother"
     },
     {
       "story_code": "CS-246",
       "category_code": "C-041",
       "title_en": "Sana's Never-Wilting Paper Bouquet",
       "title_ur": "کاغذ کو تہہ کر کے بنایا گیا باغ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_origami_bouquet_clean_1797077460298.jpg",
+      "characters": "Aunt Fatima & Sana (10yo girl)"
     },
     {
       "story_code": "CS-247",
       "category_code": "C-041",
       "title_en": "Tariq's Reed Pen Greeting Card",
       "title_ur": "دادی جان کے ساتھ خوشخطی سیکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_calligraphy_reed_pen_1797076681114.jpg",
+      "characters": "Grandma Fatima & Tariq (9yo boy)"
     },
     {
       "story_code": "CS-248",
       "category_code": "C-041",
       "title_en": "Hira and Zain's Box Stage",
       "title_ur": "گتے کا پیارا کٹھ پتلی تھیٹر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hira_zain_box_puppet_stage_1797078144924.jpg",
+      "characters": "Hira (8yo girl), Zain (8yo boy) & young neighborhood audience kids"
     },
     {
       "story_code": "CS-249",
       "category_code": "C-042",
       "title_en": "Sana's Robot Sandwich Instructions",
       "title_ur": "سینڈوچ بنانے والی مرحلہ وار غلطی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_robot_sandwich_clean_1797077775995.jpg",
+      "characters": "Sana (7yo girl) & Bilal (10yo boy)"
     },
     {
       "story_code": "CS-250",
       "category_code": "C-042",
       "title_en": "Hamza's Three-Step Sprinkler Check",
       "title_ur": "باغ کے فوارے کی خرابی ڈھونڈنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_sprinkler_debug_garden_1797077461420.jpg",
+      "characters": "Hamza (9yo boy) & Uncle Tariq"
     },
     {
       "story_code": "CS-251",
       "category_code": "C-042",
       "title_en": "Amina's Blue and White Code",
       "title_ur": "بائنری موتیوں والا خفیہ کڑا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_binary_beads_clean_1797077776871.jpg",
+      "characters": "Amina (10yo girl), Sara (10yo girl), Yasir (10yo boy) & Miss Nadia"
     },
     {
       "story_code": "CS-252",
       "category_code": "C-042",
       "title_en": "Zain and Hira's Book-Buddy Rule",
       "title_ur": "کلاس روم کے مددگار پروگرام کو سکھانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_hira_book_buddy_clean_1797077778943.jpg",
+      "characters": "Zain (10yo boy), Hira (10yo girl) & Miss Nadia"
     },
     {
       "story_code": "CS-253",
       "category_code": "C-042",
       "title_en": "Team Logic's Four Pattern Boards",
       "title_ur": "ترتیب والی پہیلیوں کی ریلے دوڑ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "team_logic_pattern_easels_1797078146480.jpg",
+      "characters": "Bilal (9yo boy), Sara (9yo girl) & Tariq (9yo boy)"
     },
     {
       "story_code": "CS-254",
       "category_code": "C-042",
       "title_en": "Amina's Steel Tray Beam",
       "title_ur": "بجلی جانے پر حاضر دماغی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_steel_tray_lantern_1797078147079.jpg",
+      "characters": "Amina (10yo girl), Grandma Fatima & young cousins"
     },
     {
       "story_code": "CS-255",
       "category_code": "C-042",
       "title_en": "Faris's Red-Brick Picnic Plan",
       "title_ur": "وہ ہوشیار جواب جس نے پکنک بچا لی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "faris_brick_patio_boys_clean_1797079996394.jpg",
+      "characters": "Faris (9yo boy), Uncle Bashir & three boy cousins"
     },
     {
       "story_code": "CS-256",
       "category_code": "C-042",
       "title_en": "Sara's Three-Try Number Lock",
       "title_ur": "تین کوششوں میں بند دروازہ کھولنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sara_bilal_shed_padlock_1797078148022.jpg",
+      "characters": "Sara (10yo girl) & Bilal (8yo boy)"
     },
     {
       "story_code": "CS-257",
       "category_code": "C-043",
       "title_en": "Hamza's Starry Meadow Tent",
       "title_ur": "خیمے میں پہلی رات",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_starry_tent_clean_1797079541382.jpg",
+      "characters": "Hamza (9yo boy), Tariq (9yo boy) & Uncle Kareem"
     },
     {
       "story_code": "CS-258",
       "category_code": "C-043",
       "title_en": "Sana and the Five Honey Frames",
       "title_ur": "چچا کے فارم پر شہد اتارنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_honey_frames_clean_1797079543266.jpg",
+      "characters": "Sana (10yo girl) & Uncle Bashir"
     },
     {
       "story_code": "CS-259",
       "category_code": "C-043",
       "title_en": "Raja's Trail of Corn Kernels",
       "title_ur": "گرین بارن فارم کا کھویا ہوا مرغا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "raja_rooster_corn_trail_1797079542039.jpg",
+      "characters": "Bilal (8yo boy), Zoya (7yo girl) & Raja (rooster)"
     },
     {
       "story_code": "CS-260",
       "category_code": "C-043",
       "title_en": "Zain's Yellow Ribbon Fork",
       "title_ur": "پہاڑوں میں قطب نما اور راستے کے نشان",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_yellow_ribbon_trail_1797079545156.jpg",
+      "characters": "Zain (10yo boy), Hira (8yo girl), Yasir (10yo boy) & Miss Nadia"
     },
     {
       "story_code": "CS-261",
       "category_code": "C-043",
       "title_en": "Amina's Straight Cotton String",
       "title_ur": "دادا جان کے ساتھ مکئی کی قطاریں لگانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_corn_rows_grandpa_1797079546161.jpg",
+      "characters": "Grandpa Bashir & Amina (9yo girl)"
     },
     {
       "story_code": "CS-262",
       "category_code": "C-043",
       "title_en": "Bilal's Cool Mulberry Morning",
       "title_ur": "ٹیوب ویل کے پاس صبح کی ٹھنڈی ہوا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_mulberry_tubewell_morning_1797079669201.jpg",
+      "characters": "Bilal (9yo boy), Salman (10yo boy) & Uncle Kareem"
     },
     {
       "story_code": "CS-263",
       "category_code": "C-044",
       "title_en": "Amina and Sara's Carpet Line",
       "title_ur": "کمرے کے بیچ چاک کی لکیر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_sara_carpet_line_1797079670744.jpg",
+      "characters": "Amina (10yo girl) & Sara (8yo girl)"
     },
     {
       "story_code": "CS-264",
       "category_code": "C-044",
       "title_en": "Hira's Green Umbrella Rescue",
       "title_ur": "بارش والے دن بڑی بہن کی مدد",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hira_umbrella_both_shoes_clean_1797079997725.jpg",
+      "characters": "Hira (10yo girl) & Zain (7yo boy)"
     },
     {
       "story_code": "CS-265",
       "category_code": "C-044",
       "title_en": "Hamza and Tariq's Blue Notebooks",
       "title_ur": "جس دن جڑواں بھائیوں کی کاپیاں بدل گئیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_tariq_twins_notebooks_1797079669750.jpg",
+      "characters": "Hamza & Tariq (9yo twin boys)"
     },
     {
       "story_code": "CS-266",
       "category_code": "C-044",
       "title_en": "Sami's Cardboard Tube Pillars",
       "title_ur": "چھوٹے بھائی کا شاندار خیال",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_sami_cardboard_bridge_1797079670948.jpg",
+      "characters": "Sana (10yo girl) & Sami (6yo boy)"
     },
     {
       "story_code": "CS-267",
       "category_code": "C-044",
       "title_en": "Tariq and Maham's Red Bicycle",
       "title_ur": "مشترکہ لال سائیکل کا وعدہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_maham_red_bicycle_1797079997989.jpg",
+      "characters": "Tariq (10yo boy) & Maham (8yo girl)"
     },
     {
       "story_code": "CS-268",
       "category_code": "C-044",
       "title_en": "Bilal's Big Brother Badge",
       "title_ur": "ننھی بہن کا گھر میں خوشگوار استقبال",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_baby_hiba_welcome_1797079996997.jpg",
+      "characters": "Bilal (9yo boy), Mother, Grandma Fatima & baby Hiba"
     },
     {
       "story_code": "CS-269",
       "category_code": "C-044",
       "title_en": "The Mint-Green Teacup Fix",
       "title_ur": "امی کا ٹوٹا ہوا چائے کا کپ جوڑنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sara_zain_teacup_mother_clean_1797080670470.jpg",
+      "characters": "Sara (9yo girl), Zain (7yo boy) & Mother"
     },
     {
       "story_code": "CS-270",
       "category_code": "C-044",
       "title_en": "The Blanket Tent Reading Pact",
       "title_ur": "لحاف میں خفیہ ٹارچ کے ساتھ پڑھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_sami_blanket_pact_clean_1797247776284.jpg",
+      "characters": "Hamza (10yo boy), Sami (7yo boy) & Mother"
     },
     {
       "story_code": "CS-271",
       "category_code": "C-045",
       "title_en": "Bina's Sunlight Landmarks",
       "title_ur": "خوشبو کا راستہ بھول جانے والی شہد کی مکھی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bina_honeybee_sunlight_landmarks_1797080668554.jpg",
+      "characters": "Bina (young female honeybee)"
     },
     {
       "story_code": "CS-272",
       "category_code": "C-045",
       "title_en": "Saba's Silver Rainproof Web",
       "title_ur": "مکڑی کا بارش سے محفوظ چاندی جیسا جالا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "saba_silver_rainproof_web_1797080668743.jpg",
+      "characters": "Saba (female silver spider) & Koko (male cricket)"
     },
     {
       "story_code": "CS-273",
       "category_code": "C-045",
       "title_en": "Safi and the Sky V-Team",
       "title_ur": "سفید بگلے کا لمبا فضائی سفر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "safi_stork_sky_v_team_1797080670599.jpg",
+      "characters": "Safi (young white stork), Aunt Safa & V-team flock"
     },
     {
       "story_code": "CS-274",
       "category_code": "C-045",
       "title_en": "Luma's Little Amber Lantern",
       "title_ur": "باغ کا راستہ روشن کرنے والا جگنو",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "luma_firefly_garden_clean_1797080940857.jpg",
+      "characters": "Luma (firefly), firefly neighbors & three baby hedgehogs"
     },
     {
       "story_code": "CS-275",
       "category_code": "C-045",
       "title_en": "Rani's Polka-Dot Garden Team",
       "title_ur": "نقطوں والی بھونریوں کا ٹیم ورک",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "rani_ladybug_garden_team_1797247779087.jpg",
+      "characters": "Rani (female red ladybug) & garden ladybug helpers"
     },
     {
       "story_code": "CS-276",
       "category_code": "C-045",
       "title_en": "Bilu's Quiet Lemon Twig",
       "title_ur": "ننھی سنڈی کا صبر بھرا خول",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilu_butterfly_lemon_twig_1797247775564.jpg",
+      "characters": "Bilu (blue-and-gold butterfly) & Chini (garden sparrow)"
     },
     {
       "story_code": "CS-277",
       "category_code": "C-045",
       "title_en": "Bilal's Shady Neem Birdhouse",
       "title_ur": "نیم کے درخت پر پرندوں کا آرام دہ گھر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_neem_birdhouse_garden_1797247778187.jpg",
+      "characters": "Bilal (10yo boy), Maham (7yo girl) & Grandpa Kareem"
     },
     {
       "story_code": "CS-278",
       "category_code": "C-045",
       "title_en": "Zoya's Ant City Discovery",
       "title_ur": "چیونٹیاں زیرِ زمین شہر کیسے بناتی ہیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zoya_ant_city_discovery_1797247778876.jpg",
+      "characters": "Zoya (9yo girl), Sami (5yo boy) & Uncle Tariq"
     },
     {
       "story_code": "CS-279",
       "category_code": "C-046",
       "title_en": "Tariq's Twenty-Second Peppermint Shield",
       "title_ur": "صابن کا نادیدہ جراثیم سے بچانے والا غلاف",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_soap_germ_shield_1797247778957.jpg",
+      "characters": "Tariq (8yo boy) & Amina (12yo girl)"
     },
     {
       "story_code": "CS-280",
       "category_code": "C-046",
       "title_en": "Hamza's Sleepy Memory Helpers",
       "title_ur": "دماغ آٹھ گھنٹے کی نیند کو کیوں پسند کرتا ہے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_sleep_memory_helpers_1797248014088.jpg",
+      "characters": "Hamza (9yo boy) & sleepy star-sprite memory helpers"
     },
     {
       "story_code": "CS-281",
       "category_code": "C-046",
       "title_en": "Sana's Cool Green Water Flask",
       "title_ur": "پیاسے دوڑنے والے کا پانی کا وقفہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_cool_water_flask_1797248015815.jpg",
+      "characters": "Sana (10yo girl) & Coach Tariq"
     },
     {
       "story_code": "CS-282",
       "category_code": "C-046",
       "title_en": "Zain's Two-Minute Sand Timer",
       "title_ur": "وہ رات جب دانتوں کے کیڑے بھاگ گئے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_two_minute_sand_timer_1797248017056.jpg",
+      "characters": "Zain (8yo boy)"
     },
     {
       "story_code": "CS-283",
       "category_code": "C-046",
       "title_en": "Sara's Sunflower Courtyard Stretches",
       "title_ur": "دھوپ بھرے صحن میں صبح کی ہلکی ورزش",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sara_sunflower_courtyard_stretches_1797248015997.jpg",
+      "characters": "Sara (9yo girl) & Grandpa Kareem (70yo)"
     },
     {
       "story_code": "CS-284",
       "category_code": "C-046",
       "title_en": "Bilal's Elbow Pocket Trick",
       "title_ur": "چھینک ڈھانپو، دوستوں کو محفوظ رکھو",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_elbow_pocket_trick_1797248017512.jpg",
+      "characters": "Bilal (10yo boy), Hamza (10yo boy) & Miss Nadia"
     },
     {
       "story_code": "CS-285",
       "category_code": "C-046",
       "title_en": "Amina's Green Window Break",
       "title_ur": "روشن اسکرین سے آنکھوں کو آرام دینا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_green_window_break_1797248019377.jpg",
+      "characters": "Amina (10yo girl)"
     },
     {
       "story_code": "CS-286",
       "category_code": "C-046",
       "title_en": "Yasir's Green Star Friday Club",
       "title_ur": "صاف ناخن اور ستھرے ہاتھ والا کلب",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "yasir_clean_nails_garden_v2_1797249065691.jpg",
+      "characters": "Yasir (9yo boy), Hamza, Sara & Miss Nadia"
     },
     {
       "story_code": "CS-287",
       "category_code": "C-047",
       "title_en": "Tariq and Rusty the Gentle Camel",
       "title_ur": "شاہراہِ ریشم کا نوجوان اونٹ والا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_rusty_camel_silk_road_1797248147097.jpg",
+      "characters": "Tariq (10yo boy) & Rusty (gentle camel)"
     },
     {
       "story_code": "CS-288",
       "category_code": "C-047",
       "title_en": "Uncle Karim's Story Ribbon",
       "title_ur": "ریشم کے بدلے کہانی سننے والا تاجر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "uncle_karim_story_ribbon_1797248144829.jpg",
+      "characters": "Uncle Karim, Bilal (9yo boy) & Grandma"
     },
     {
       "story_code": "CS-289",
       "category_code": "C-047",
       "title_en": "Amina's Turquoise Glaze Secret",
       "title_ur": "سمرقند کا نیلی ٹائلیں بنانے والا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_turquoise_tile_samarkand_1797248147726.jpg",
+      "characters": "Amina (10yo girl) & Grandpa Yusuf"
     },
     {
       "story_code": "CS-290",
       "category_code": "C-047",
       "title_en": "Farhan's Smooth Linen Pages",
       "title_ur": "پرانے قصبے میں کاغذ بنانے کا راز",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "farhan_linen_paper_making_1797248147076.jpg",
+      "characters": "Farhan (9yo boy) & Uncle Tariq"
     },
     {
       "story_code": "CS-291",
       "category_code": "C-047",
       "title_en": "Hamza's High Mountain Load",
       "title_ur": "پہاڑی درے کے پار نمک اور مصالحے کے تھیلے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_mountain_pass_mules_1797248147608.jpg",
+      "characters": "Hamza (10yo boy), Salman & pack mules"
     },
     {
       "story_code": "CS-292",
       "category_code": "C-047",
       "title_en": "Bilal's Wind-Proof Brass Lanterns",
       "title_ur": "سرد رات میں قافلے کی روشن لالٹینیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_windproof_brass_lanterns_1797249064356.jpg",
+      "characters": "Bilal (10yo boy), Uncle Kareem, camel & pack mule"
     },
     {
       "story_code": "CS-293",
       "category_code": "C-047",
       "title_en": "Uncle Bashir's Fair Brass Scale",
       "title_ur": "پرانے بازار میں دیانتدارانہ ناپ تول",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "uncle_bashir_fair_brass_scale_1797249065543.jpg",
+      "characters": "Sana (9yo girl), Uncle Bashir & Grandma"
     },
     {
       "story_code": "CS-294",
       "category_code": "C-048",
       "title_en": "Zain's Upside-Down Juice Mix-Up",
       "title_ur": "میپل اسکول میں مزے دار الٹا دن",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_backwards_day_school_1797249066979.jpg",
+      "characters": "Zain (9yo boy), Hira (girl cousin) & Miss Nadia"
     },
     {
       "story_code": "CS-295",
       "category_code": "C-048",
       "title_en": "Sami's Rainbow Wind Ride",
       "title_ur": "تیز ہوا میں بھاگتی ہوئی چھتری",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sami_rainbow_wind_umbrella_1797249070703.jpg",
+      "characters": "Sami (8yo boy), Uncle Kareem & orange tabby cat"
     },
     {
       "story_code": "CS-296",
       "category_code": "C-048",
       "title_en": "Tariq's Tuesday Star Pajamas",
       "title_ur": "پاجامہ دن کی بڑی مزاحیہ گڑبڑ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_tuesday_star_pajamas_1797249068274.jpg",
+      "characters": "Tariq (10yo boy), Hamza & Miss Nadia"
     },
     {
       "story_code": "CS-297",
       "category_code": "C-048",
       "title_en": "Bilal's Friendly Hall Echo",
       "title_ur": "خالی ہال میں گونجتی ہوئی آواز",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_friendly_hall_echo_1797249457328.jpg",
+      "characters": "Bilal (8yo boy), Sara (6yo girl) & Uncle Kareem"
     },
     {
       "story_code": "CS-298",
       "category_code": "C-048",
       "title_en": "Zain's Funny Striped-and-Starry Feet",
       "title_ur": "ایک ٹوکری میں دس بے جوڑ جرابیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_mismatched_socks_basket_1797249457686.jpg",
+      "characters": "Zain (9yo boy) & sister Amina"
     },
     {
       "story_code": "CS-299",
       "category_code": "C-048",
       "title_en": "Hamza's Noisy Backpack Rooster",
       "title_ur": "جس دن الارم گھڑی دوپہر کو بجی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_noisy_backpack_rooster_1797249458111.jpg",
+      "characters": "Hamza (10yo boy), Miss Nadia & classmates"
     },
     {
       "story_code": "CS-300",
       "category_code": "C-048",
       "title_en": "Sana's Funny Salty Pitcher",
       "title_ur": "چینی کے بجائے نمک والا لیموں پانی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_funny_salty_pitcher_v3_1797251668296.jpg",
+      "characters": "Sana (8yo girl), Tariq (9yo boy), Maham (8yo girl) & Aunt Fatima"
     },
     {
       "story_code": "CS-301",
       "category_code": "C-048",
       "title_en": "Moti's Stylish Straw Sun Hat",
       "title_ur": "پڑوسی کی بکری کے سر پر دادا جان کی ٹوپی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "moti_stylish_straw_hat_1797249461611.jpg",
+      "characters": "Hira (7yo girl), Zain (9yo boy), Grandpa Bashir & Moti (goat)"
     },
     {
       "story_code": "CS-302",
       "category_code": "C-049",
       "title_en": "Pippa's Thankful Morning Seeds",
       "title_ur": "چھت پر شکر گزار ننھا کبوتر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "pippa_grateful_rooftop_pigeon_1797249461177.jpg",
+      "characters": "Pippa (gray-and-white pigeon) & Kuku (garden myna)"
     },
     {
       "story_code": "CS-303",
       "category_code": "C-049",
       "title_en": "Tariq's Two Rainy Columns",
       "title_ur": "بارش کے دن نعمتیں گننا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_two_rainy_columns_1797251220543.jpg",
+      "characters": "Tariq (9yo boy), Grandma Fatima & Zoya (7yo girl)"
     },
     {
       "story_code": "CS-304",
       "category_code": "C-049",
       "title_en": "Bilal's Two-Week Orchard Calendar",
       "title_ur": "میٹھی کھجوروں کا صبر سے انتظار",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_two_week_orchard_calendar_1797251222119.jpg",
+      "characters": "Bilal (8yo boy) & Uncle Bashir"
     },
     {
       "story_code": "CS-305",
       "category_code": "C-049",
       "title_en": "Amina's Dependable Green Bicycle",
       "title_ur": "جو ہمارے پاس ہے اس پر خوش رہنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_dependable_green_bicycle_1797251222618.jpg",
+      "characters": "Amina (10yo girl) & Rima (10yo girl)"
     },
     {
       "story_code": "CS-306",
       "category_code": "C-049",
       "title_en": "Hamza's Daily Alhamdulillah Jar",
       "title_ur": "چھوٹی خوشیوں پر الحمدللہ کہنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_daily_alhamdulillah_jar_v2_1797251667487.jpg",
+      "characters": "Hamza (9yo boy), Sara (7yo girl) & Mother"
     },
     {
       "story_code": "CS-307",
       "category_code": "C-049",
       "title_en": "Zoya's Late-Blooming Red Apple",
       "title_ur": "وہ ہرا سیب جسے وقت درکار تھا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zoya_late_blooming_red_apple_1797251222613.jpg",
+      "characters": "Zoya (9yo girl) & Mother"
     },
     {
       "story_code": "CS-308",
       "category_code": "C-050",
       "title_en": "Bilal's Warm Neighbor Bowl",
       "title_ur": "پڑوسی کو گرم سوپ بانٹنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_warm_neighbor_bowl_1797251667695.jpg",
+      "characters": "Bilal (10yo boy), Mother & Grandma Salma"
     },
     {
       "story_code": "CS-309",
       "category_code": "C-050",
       "title_en": "Amina's Three-Step Picture Card",
       "title_ur": "دادا جان کو ویڈیو کال کرنا سکھانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_three_step_picture_card_1797251671009.jpg",
+      "characters": "Amina (9yo girl) & Grandpa Kareem"
     },
     {
       "story_code": "CS-310",
       "category_code": "C-050",
       "title_en": "Forty Minutes in Sunny Lane Park",
       "title_ur": "محلے کا پارک مل کر صاف کرنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sunny_lane_park_cleanup_1797251670450.jpg",
+      "characters": "Hamza (10yo boy), Sara (8yo girl), Yasir & neighborhood helpers"
     },
     {
       "story_code": "CS-311",
       "category_code": "C-050",
       "title_en": "Tariq's Shaded Clay Bird Bowls",
       "title_ur": "گرمیوں کی چھتوں پر پانی کے پیالے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_shaded_clay_bird_bowls_1797251670784.jpg",
+      "characters": "Tariq (8yo boy), dusty-brown sparrows & gray doves"
     },
     {
       "story_code": "CS-312",
       "category_code": "C-050",
       "title_en": "Zain's Silent Whisper Challenge",
       "title_ur": "آرام کرتے بزرگوں کے قریب آواز دھیمی رکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_silent_whisper_challenge_1797251841047.jpg",
+      "characters": "Zain (10yo boy), Yasir (9yo boy) & neighborhood boys"
     },
     {
       "story_code": "CS-313",
       "category_code": "C-050",
       "title_en": "Sana and Hira's Welcome Map",
       "title_ur": "گلی میں آنے والے نئے خاندان کا استقبال",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_hira_welcome_map_v2_1797252023149.jpg",
+      "characters": "Sana (10yo girl), Hira (7yo girl), Maham (8yo girl) & parents"
     },
     {
       "story_code": "CS-314",
       "category_code": "C-051",
       "title_en": "Bilal's Corner Bus Sprint",
       "title_ur": "ہمیشہ \"پانچ منٹ اور\" کہنے والا لڑکا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_corner_bus_sprint_1797251841953.jpg",
+      "characters": "Bilal (9yo boy), Father & Hamza"
     },
     {
       "story_code": "CS-315",
       "category_code": "C-051",
       "title_en": "Amina's Three Pebble Steps",
       "title_ur": "ایک وقت میں ایک کام جیت دلاتا ہے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_three_pebble_steps_1797251843925.jpg",
+      "characters": "Amina (10yo girl) & Grandpa Kareem"
     },
     {
       "story_code": "CS-316",
       "category_code": "C-051",
       "title_en": "Tariq's Six Wooden Clothespins",
       "title_ur": "صبح کی چیک لسٹ والی دوڑ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_six_wooden_clothespins_1797251843833.jpg",
+      "characters": "Tariq (8yo boy) & Aunt Nadia"
     },
     {
       "story_code": "CS-317",
       "category_code": "C-051",
       "title_en": "Saad's Golden-Hour Football Rule",
       "title_ur": "شام کے کھیل سے پہلے ہوم ورک",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "saad_golden_hour_football_v2_1797252024262.jpg",
+      "characters": "Saad (9yo boy) & Mother"
     },
     {
       "story_code": "CS-318",
       "category_code": "C-051",
       "title_en": "Maha's Bedtime Backpack Basket",
       "title_ur": "ہر صبح دس منٹ کی بچت",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "maha_bedtime_backpack_basket_v2_1797252253518.jpg",
+      "characters": "Maha (10yo girl) & Aunt Saima"
     },
     {
       "story_code": "CS-319",
       "category_code": "C-051",
       "title_en": "Raza's Ten Yellow Paper Squares",
       "title_ur": "بڑے مقصد کی طرف ننھے قدم",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "raza_ten_yellow_paper_squares_1797252024334.jpg",
+      "characters": "Raza (9yo boy) & Grandpa Saleem"
     },
     {
       "story_code": "CS-320",
       "category_code": "C-052",
       "title_en": "Omar's Pre-Dawn Lantern Table",
       "title_ur": "دادا جان کے ساتھ سحری کا وقت",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "omar_predawn_lantern_table_v2_1797252257770.jpg",
+      "characters": "Omar (8yo boy), Grandpa Yusuf, Nadia (6yo girl) & Mother"
     },
     {
       "story_code": "CS-321",
       "category_code": "C-052",
       "title_en": "Fiza's Shining Brass Iftar Tray",
       "title_ur": "محلے کی چمکتی افطار ٹرے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "fiza_shining_brass_iftar_tray_1797252026393.jpg",
+      "characters": "Fiza (9yo girl), Father & Baba Rafiq"
     },
     {
       "story_code": "CS-322",
       "category_code": "C-052",
       "title_en": "Areesha's Flower Ring of Dates",
       "title_ur": "مغرب سے پہلے کھجوریں سجانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "areesha_flower_ring_dates_1797252258156.jpg",
+      "characters": "Areesha (7yo girl) & Talha (9yo boy)"
     },
     {
       "story_code": "CS-323",
       "category_code": "C-052",
       "title_en": "Hassan's Peaceful Mosque Sandals",
       "title_ur": "شام کی مسجد میں دھیمے قدم",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hassan_peaceful_mosque_sandals_1797252259617.jpg",
+      "characters": "Hassan (8yo boy), Usman (8yo boy) & Father"
     },
     {
       "story_code": "CS-324",
       "category_code": "C-052",
       "title_en": "Kamran's Cool Sunset Water Bag",
       "title_ur": "غروب سے پہلے ٹھنڈا پانی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "kamran_cool_sunset_water_bag_1797252258623.jpg",
+      "characters": "Kamran (10yo boy), Maryam (8yo girl) & Uncle Tariq"
     },
     {
       "story_code": "CS-325",
       "category_code": "C-052",
       "title_en": "Zainab's Green-and-Gold Tin",
       "title_ur": "رمضان کی نیکی کا ڈبہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zainab_green_gold_tin_1797252259288.jpg",
+      "characters": "Zainab (9yo girl), Hamza (7yo boy) & Grandma"
     },
     {
       "story_code": "CS-326",
       "category_code": "C-052",
       "title_en": "Salman's Worldwide Sunset Wishes",
       "title_ur": "افطار پر سب کے لیے بھلائی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "salman_sunset_wishes_circle_1797253145455.jpg",
+      "characters": "Salman (9yo boy), Rabia (7yo girl), Ammi & Grandpa Haroon"
     },
     {
       "story_code": "CS-327",
       "category_code": "C-052",
       "title_en": "Adeel's Gentle Classroom Words",
       "title_ur": "روزے میں عدیل کے نرم الفاظ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "adeel_gentle_classroom_words_1797253147842.jpg",
+      "characters": "Adeel (10yo boy), Furqan (10yo boy) & Miss Humaira"
     },
     {
       "story_code": "CS-328",
       "category_code": "C-053",
       "title_en": "Nimra's Chand Raat Bangle Box",
       "title_ur": "چاند رات کی چوڑیاں اور مہندی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "nimra_chand_raat_bangles_1797253147649.jpg",
+      "characters": "Nimra (9yo girl), Laiba (8yo girl), toddler brother & Auntie Parveen"
     },
     {
       "story_code": "CS-329",
       "category_code": "C-053",
       "title_en": "Faraz's Sunny Eid Morning Walk",
       "title_ur": "سب کا مل کر عیدگاہ جانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "faraz_eid_morning_walk_1797253149785.jpg",
+      "characters": "Faraz (9yo boy), Grandpa Bashir, Rayyan & Uncle Karim"
     },
     {
       "story_code": "CS-330",
       "category_code": "C-053",
       "title_en": "Mahnoor's Cardamom Eid Pudding",
       "title_ur": "دادی جان کا میٹھا شیر خورمہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "mahnoor_sheer_khurma_bowl_v3_1797253544052.jpg",
+      "characters": "Mahnoor (8yo girl), Grandma Nazeer & Saim (7yo boy)"
     },
     {
       "story_code": "CS-331",
       "category_code": "C-053",
       "title_en": "Daud and Kashif's Sky-Blue Kurtas",
       "title_ur": "عید کی صبح کے لیے دو نئے کرتے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "daud_kashif_eid_kurtas_1797253152023.jpg",
+      "characters": "Daud (10yo boy) & Kashif (7yo boy)"
     },
     {
       "story_code": "CS-332",
       "category_code": "C-053",
       "title_en": "Sohail's Townwide Eid Greetings",
       "title_ur": "پورے شہر میں سلام اور گلے ملنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sohail_townwide_eid_greetings_1797253337961.jpg",
+      "characters": "Sohail (9yo boy), Father, Auntie Shamim & cousins"
     },
     {
       "story_code": "CS-333",
       "category_code": "C-053",
       "title_en": "Iqra's Glowing Reading Lamp Gift",
       "title_ur": "عیدی سے خریدا گیا خاص تحفہ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "iqra_glowing_reading_lamp_1797253338449.jpg",
+      "characters": "Iqra (9yo girl), Jawad (7yo boy) & Grandma"
     },
     {
       "story_code": "CS-334",
       "category_code": "C-053",
       "title_en": "Subhan's Sunny Eid Feast Seat",
       "title_ur": "ننھے طارق کو عید کے کھانے پر بلانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "subhan_eid_feast_kite_1797253339096.jpg",
+      "characters": "Subhan (10yo boy), Tariq (6yo boy), Grandma Zahida & Mother"
     },
     {
       "story_code": "CS-335",
       "category_code": "C-054",
       "title_en": "Hamid's Fluffy Courtyard Friend Whitey",
       "title_ur": "عید کے سفید بکرے کی دیکھ بھال",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamid_whitey_eid_goat_1797253340731.jpg",
+      "characters": "Hamid (9yo boy), Lubna (7yo girl) & Whitey (white goat)"
     },
     {
       "story_code": "CS-336",
       "category_code": "C-054",
       "title_en": "Taha's Loving Goodbye to Sona",
       "title_ur": "اپنے بکرے کو پیار سے الوداع کہنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "taha_loving_goodbye_sona_1797253341135.jpg",
+      "characters": "Taha (8yo boy), Father, Mother & Sona (golden goat)"
     },
     {
       "story_code": "CS-337",
       "category_code": "C-054",
       "title_en": "Aariz's Three Balanced Holiday Baskets",
       "title_ur": "بقرہ عید کی تین برابر ٹوکریاں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "aariz_three_balanced_baskets_1797253543376.jpg",
+      "characters": "Aariz (9yo boy), Mariam (8yo girl) & Father"
     },
     {
       "story_code": "CS-338",
       "category_code": "C-054",
       "title_en": "Fawad's Swift Morning Delivery Walk",
       "title_ur": "دوپہر سے پہلے حصے تقسیم کرنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "fawad_morning_delivery_walk_1797253544433.jpg",
+      "characters": "Fawad (10yo boy), Father & Auntie Sakina"
     },
     {
       "story_code": "CS-339",
       "category_code": "C-054",
       "title_en": "Zoya and Bilal's Sparkling Brick Lane",
       "title_ur": "بقرہ عید کے بعد صاف ستھری گلیاں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zoya_bilal_sparkling_lane_1797253544095.jpg",
+      "characters": "Zoya (9yo girl) & Bilal (8yo boy)"
     },
     {
       "story_code": "CS-340",
       "category_code": "C-054",
       "title_en": "Sana's Cozy Cushion Chair for Dadi",
       "title_ur": "دادی جان کو بقرہ عید کے کھانے پر بلانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_cozy_chair_dadi_1797253546928.jpg",
+      "characters": "Sana (8yo girl), Hamza (6yo boy) & Grandma Dadi"
     },
     {
       "story_code": "CS-341",
       "category_code": "C-054",
       "title_en": "Danyal's Cool Mint Lemonade Jug",
       "title_ur": "مددگاروں کے لیے لیموں پانی بنانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "danyal_cool_mint_lemonade_1797253545170.jpg",
+      "characters": "Danyal (10yo boy), Maham (7yo girl) & Uncle Salim"
     },
     {
       "story_code": "CS-342",
       "category_code": "C-054",
       "title_en": "Hira's Golden Almond Date Boxes",
       "title_ur": "بقرہ عید پر پڑوسیوں میں میٹھی کھجوریں بانٹنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hira_golden_almond_dates_1797253815150.jpg",
+      "characters": "Hira (9yo girl), Saad (7yo boy), Auntie Yasmin & Uncle Thomas"
     },
     {
       "story_code": "CS-343",
       "category_code": "C-055",
       "title_en": "Salman's Crisp White Friday Kurta",
       "title_ur": "جمعہ کی صبح غسل، عطر اور صاف کپڑے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "salman_crisp_friday_kurta_1797332252688.jpg",
+      "characters": "Salman (9yo boy) & Father"
     },
     {
       "story_code": "CS-344",
       "category_code": "C-055",
       "title_en": "Nadia's Quiet Friday Coin Jar",
       "title_ur": "جمعہ کے صدقہ ڈبے میں سکہ ڈالنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "nadia_friday_coin_box_1797332254227.jpg",
+      "characters": "Nadia (8yo girl) & Father"
     },
     {
       "story_code": "CS-345",
       "category_code": "C-055",
       "title_en": "Usman's Steady Friday Footsteps",
       "title_ur": "جمعہ کے لیے دادا جان کا ہاتھ تھام کر چلنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "usman_steady_friday_walk_1797332255295.jpg",
+      "characters": "Usman (9yo boy) & Grandpa Kareem"
     },
     {
       "story_code": "CS-346",
       "category_code": "C-055",
       "title_en": "Zainab's Warm Friday Dining Mat",
       "title_ur": "نماز کے بعد گھر والوں کا جمعہ کا کھانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zainab_friday_dining_mat_1797332254601.jpg",
+      "characters": "Zainab (8yo girl), Grandpa, Mother, Father, Tariq & young cousin"
     },
     {
       "story_code": "CS-347",
       "category_code": "C-055",
       "title_en": "Rehan's Peaceful Greeting Chain",
       "title_ur": "السلام علیکم سے سلامتی پھیلانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "rehan_peaceful_greeting_chain_1797332257768.jpg",
+      "characters": "Rehan (9yo boy), Postman Uncle Raza & Fruit Seller Uncle Iqbal"
     },
     {
       "story_code": "CS-348",
       "category_code": "C-055",
       "title_en": "Farhan's Calm Spot on the Green Carpet",
       "title_ur": "جمعہ کے اجتماع میں خاموشی سے سننا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "farhan_calm_green_carpet_1797332257325.jpg",
+      "characters": "Farhan (8yo boy), Father, Cousin Waqas & Imam Uncle"
     },
     {
       "story_code": "CS-349",
       "category_code": "C-055",
       "title_en": "Talha's Tidy Mosque Shoe Rack",
       "title_ur": "مسجد میں جوتے ترتیب سے رکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "talha_tidy_mosque_shoe_rack_v3_1797332920018.jpg",
+      "characters": "Talha (10yo boy), Uncle Bashir & 2 friends"
     },
     {
       "story_code": "CS-350",
       "category_code": "C-056",
       "title_en": "Noman's Honest Bazaar Discovery",
       "title_ur": "بازار میں گمشدہ بٹوا واپس لوٹانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "noman_honest_bazaar_discovery_1797332874265.jpg",
+      "characters": "Noman (9yo boy), Mother, Haris & Uncle Majeed"
     },
     {
       "story_code": "CS-351",
       "category_code": "C-056",
       "title_en": "Hania's Calm Polite Answer",
       "title_ur": "والدین اور بزرگوں سے نرمی سے بات کرنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hania_calm_polite_answer_1797332875889.jpg",
+      "characters": "Hania (8yo girl) & Mother"
     },
     {
       "story_code": "CS-352",
       "category_code": "C-056",
       "title_en": "Kamran's Safe Shaded Shortcut",
       "title_ur": "راستے سے کانٹے دار ٹہنی ہٹانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "kamran_safe_shaded_shortcut_1797332876817.jpg",
+      "characters": "Kamran (10yo boy), Grandpa Bashir & 2 toddlers"
     },
     {
       "story_code": "CS-353",
       "category_code": "C-056",
       "title_en": "Daniyal and Ayan's Cool Clay Pitchers",
       "title_ur": "بزرگ کے لیے بھاری مٹکا اٹھانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "daniyal_ayan_cool_clay_pitchers_1797332878879.jpg",
+      "characters": "Daniyal (9yo boy), Ayan (8yo boy) & Dadi Haleema"
     },
     {
       "story_code": "CS-354",
       "category_code": "C-056",
       "title_en": "Mahira's Locked Friendship Trust",
       "title_ur": "دوست کا راز امانت سے محفوظ رکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "mahira_locked_friendship_trust_1797332877595.jpg",
+      "characters": "Mahira (10yo girl) & Rimsha (9yo girl)"
     },
     {
       "story_code": "CS-355",
       "category_code": "C-056",
       "title_en": "Zeeshan's Gentle Over-the-Wall Smile",
       "title_ur": "سخت بات کا جواب نرمی سے دینا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zeeshan_over_the_wall_smile_1797333650291.jpg",
+      "characters": "Zeeshan (9yo boy) & Neighbor Salman (12yo boy)"
     },
     {
       "story_code": "CS-356",
       "category_code": "C-056",
       "title_en": "Anaya's Shady Neem Tree Corner",
       "title_ur": "گلی میں سایہ دار درخت لگانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "anaya_shady_neem_corner_v3_1797333704521.jpg",
+      "characters": "Anaya (10yo girl), Father & 4 neighborhood boys"
     },
     {
       "story_code": "CS-357",
       "category_code": "C-056",
       "title_en": "Adeel's Encouraging Park Bench Words",
       "title_ur": "دل جوڑ دینے والے میٹھے الفاظ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "adeel_encouraging_park_words_1797333650613.jpg",
+      "characters": "Adeel (9yo boy) & Saad (9yo boy)"
     },
     {
       "story_code": "CS-358",
       "category_code": "C-057",
       "title_en": "Laiba's Pink Crystal Khewra Lamp",
       "title_ur": "کھیوڑہ کی کان کا نمک والا چراغ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "laiba_pink_crystal_khewra_lamp_1797333651145.jpg",
+      "characters": "Laiba (10yo girl), Father & Guide Uncle Rafiq"
     },
     {
       "story_code": "CS-359",
       "category_code": "C-057",
       "title_en": "Sarmad's Quiet Hunza Binoculars Watch",
       "title_ur": "ہنزہ کی برفیلی چوٹیاں اور برفانی چیتا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sarmad_hunza_binoculars_watch_1797333652475.jpg",
+      "characters": "Sarmad (9yo boy), Cousin Shahzaib (12yo boy) & wild snow leopard"
     },
     {
       "story_code": "CS-360",
       "category_code": "C-057",
       "title_en": "Saira's Gentle Indus Boat Journey",
       "title_ur": "دریائے سندھ میں کشتی کا سفر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "saira_indus_boat_journey_1797333654796.jpg",
+      "characters": "Saira (10yo girl), Bilal (7yo boy), Grandpa Karim, Uncle Qasim & Indus dolphins"
     },
     {
       "story_code": "CS-361",
       "category_code": "C-057",
       "title_en": "Fahad's Rolling Art Gallery Journey",
       "title_ur": "شاہراہ قراقرم کے رنگین ٹرک",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "fahad_rolling_art_gallery_1797336238982.jpg",
+      "characters": "Fahad (8yo boy), Uncle Tariq & Driver Uncle Sher Dil"
     },
     {
       "story_code": "CS-362",
       "category_code": "C-057",
       "title_en": "Mahnoor's Ancient Ziarat Walk",
       "title_ur": "وادی زیارت کے صنوبر کے جنگلات",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "mahnoor_ancient_ziarat_walk_1797336237371.jpg",
+      "characters": "Mahnoor (10yo girl), Rayyan (7yo boy) & Ranger Uncle Gulzar"
     },
     {
       "story_code": "CS-363",
       "category_code": "C-057",
       "title_en": "Hamza's Coastal Sea-Root Guardians",
       "title_ur": "کراچی کے سمندر کنارے تمر کے درخت",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_coastal_sea_guardians_1797336238619.jpg",
+      "characters": "Hamza (9yo boy), Teacher Miss Rubina & 2 classmates"
     },
     {
       "story_code": "CS-364",
       "category_code": "C-057",
       "title_en": "Zainab's Crystal Swat Spring Picnic",
       "title_ur": "وادی سوات کے ٹھنڈے چشمے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zainab_swat_spring_picnic_1797336237260.jpg",
+      "characters": "Zainab (8yo girl), Cousin Tariq (11yo boy) & Cousin Sana (6yo girl)"
     },
     {
       "story_code": "CS-365",
       "category_code": "C-058",
       "title_en": "Amina's Golden Six-Slice Pie Puzzle",
       "title_ur": "تکون پائی کا گمشدہ ٹکڑا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "amina_six_slice_pie_puzzle_1797336240071.jpg",
+      "characters": "Amina (9yo girl), Zayd (6yo boy) & Father"
     },
     {
       "story_code": "CS-366",
       "category_code": "C-058",
       "title_en": "Bilal's Night Sky Skip-Counting Map",
       "title_ur": "دس اور دو کے جوڑوں میں ستارے گننا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_night_sky_counting_1797336240112.jpg",
+      "characters": "Bilal (7yo boy) & Sister Hira (11yo girl)"
     },
     {
       "story_code": "CS-367",
       "category_code": "C-058",
       "title_en": "Salman's Handspan Treehouse Blueprint",
       "title_ur": "فیتے کے بغیر درخت گھر کی پیمائش",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "salman_handspan_treehouse_v2_1797336683263.jpg",
+      "characters": "Salman (9yo boy) & Carpenter Uncle Naveed"
     },
     {
       "story_code": "CS-368",
       "category_code": "C-058",
       "title_en": "Hina's Numbered Lavender Garden Trail",
       "title_ur": "طاق اور جفت اعداد والے باغ کے پتھر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hina_numbered_garden_trail_1797336648692.jpg",
+      "characters": "Hina (8yo girl), Daniyal (5yo boy) & Grandma"
     },
     {
       "story_code": "CS-369",
       "category_code": "C-058",
       "title_en": "Farhan's Fair Five-Bowl Date Division",
       "title_ur": "پانچ دوستوں میں بیس کھجوروں کی برابر تقسیم",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "farhan_five_bowl_dates_1797336650792.jpg",
+      "characters": "Farhan (10yo boy) & 4 teammates"
     },
     {
       "story_code": "CS-370",
       "category_code": "C-058",
       "title_en": "Sana's Folded Mirror Butterfly Wing",
       "title_ur": "ہم آہنگ پروں والی تتلی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_folded_butterfly_wing_1797336651098.jpg",
+      "characters": "Sana (9yo girl) & Brother Omar (12yo boy)"
     },
     {
       "story_code": "CS-371",
       "category_code": "C-059",
       "title_en": "Tariq's July Sea-Wind Cloud Watch",
       "title_ur": "مون سون کے بادل ٹھنڈی ہوا کیوں لاتے ہیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "tariq_monsoon_cloud_watch_1797336650835.jpg",
+      "characters": "Tariq (7yo boy) & Auntie Nighat"
     },
     {
       "story_code": "CS-372",
       "category_code": "C-059",
       "title_en": "Maham's Dawn Rose-Dew Magnifier",
       "title_ur": "گلاب کی پتیوں پر صبح کی شبنم",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "maham_dawn_dew_magnifier_1797336651891.jpg",
+      "characters": "Maham (8yo girl) & Father"
     },
     {
       "story_code": "CS-373",
       "category_code": "C-059",
       "title_en": "Usman's Bright Yellow Fog-Lantern Morning",
       "title_ur": "جب دھند نے صبح کی اسکول بس چھپا دی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "usman_yellow_fog_lantern_1797336980328.jpg",
+      "characters": "Usman (9yo boy) & Mother"
     },
     {
       "story_code": "CS-374",
       "category_code": "C-059",
       "title_en": "Nadia's Courtyard Chalk Shadow Clock",
       "title_ur": "دوپہر اور شام کے سائے پکڑنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "nadia_courtyard_shadow_clock_1797336980034.jpg",
+      "characters": "Nadia (10yo girl) & Grandfather Kareem"
     },
     {
       "story_code": "CS-375",
       "category_code": "C-059",
       "title_en": "Zain's Pinwheel Wind-Speed Meter",
       "title_ur": "ہوا ناپنے والی ننھی پون چکی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_pinwheel_wind_meter_1797336980346.jpg",
+      "characters": "Zain (9yo boy) & Sister Mariam (8yo girl)"
     },
     {
       "story_code": "CS-376",
       "category_code": "C-059",
       "title_en": "Ayesha's Tilted Globe Lantern Experiment",
       "title_ur": "سردیوں کی راتیں لمبی کیوں لگتی ہیں",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "ayesha_tilted_globe_lantern_1797336982635.jpg",
+      "characters": "Ayesha (7yo girl) & Father"
     },
     {
       "story_code": "CS-377",
       "category_code": "C-060",
       "title_en": "Komal's Steady Morning Assembly Microphone",
       "title_ur": "بغیر خوف کے اسکول اسمبلی کی قیادت",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "komal_steady_assembly_mic_1797336982239.jpg",
+      "characters": "Komal (9yo girl), Miss Farhana & uniformed students"
     },
     {
       "story_code": "CS-378",
       "category_code": "C-060",
       "title_en": "Daniyal's Four-Voice Science Model",
       "title_ur": "ہر ساتھی کا مشورہ توجہ سے سننا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "daniyal_four_voice_model_1797336982463.jpg",
+      "characters": "Daniyal (10yo boy), Haris (9yo boy), Bilal & Zoya (8yo girl)"
     },
     {
       "story_code": "CS-379",
       "category_code": "C-060",
       "title_en": "Hassan's Courageous Blue Two-Wheeler Loop",
       "title_ur": "سائیکل سے گرنے کے بعد دوبارہ کوشش",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hassan_blue_twowheeler_loop_1797337289271.jpg",
+      "characters": "Hassan (8yo boy) & Father"
     },
     {
       "story_code": "CS-380",
       "category_code": "C-060",
       "title_en": "Rameen's Honest Firefly Discovery Question",
       "title_ur": "ہمت سے \"ابھی نہیں جانتا\" کہنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "rameen_honest_firefly_question_1797337292018.jpg",
+      "characters": "Rameen (9yo girl), Teacher Miss Saba & classmates"
     },
     {
       "story_code": "CS-381",
       "category_code": "C-060",
       "title_en": "Shahzaib's Four-Hand Trophy Ceremony",
       "title_ur": "ٹیم کی جیت میں سب کو شریک کرنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "shahzaib_four_hand_trophy_v2_1797337330912.jpg",
+      "characters": "Shahzaib (10yo boy), Hira (9yo girl), Raza (9yo boy), Mariam (9yo girl) & Principal Miss Samina"
     },
     {
       "story_code": "CS-382",
       "category_code": "C-060",
       "title_en": "Taimoor's Calm Zebra-Crossing Duty",
       "title_ur": "چھوٹے بچے کو حفاظت سے سڑک پار کرانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "taimoor_zebra_crossing_duty_v2_1797337331998.jpg",
+      "characters": "Taimoor (10yo boy), Zayd (6yo boy), Warden Uncle Bashir & Zayd's older sister"
     },
     {
       "story_code": "CS-383",
       "category_code": "C-060",
       "title_en": "Sana's Smiling Front-Row Anchor Light",
       "title_ur": "اسٹیج کے ڈر کو پُرسکون توجہ میں بدلنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_smiling_anchor_light_v2_1797337329787.jpg",
+      "characters": "Sana (9yo girl), Grandma & parents"
     },
     {
       "story_code": "CS-384",
       "category_code": "C-061",
       "title_en": "Hamza's Forgotten Star-Compass Library Treasure",
       "title_ur": "دھول بھری کتاب جو کسی نے نہ لی",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_star_compass_book_v3_1797337409004.jpg",
+      "characters": "Hamza (8yo boy) & Librarian Miss Mehwish"
     },
     {
       "story_code": "CS-385",
       "category_code": "C-061",
       "title_en": "Mahnoor's Turquoise Street Book Cupboard",
       "title_ur": "گلی میں مفت کتابوں کا چھوٹا ڈبہ بنانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "mahnoor_turquoise_book_box_v3_1797337726263.jpg",
+      "characters": "Mahnoor (9yo girl) & Brother Adeel (12yo boy)"
     },
     {
       "story_code": "CS-386",
       "category_code": "C-061",
       "title_en": "Neha's Garden-Petal Reading Ribbons",
       "title_ur": "دبائے ہوئے پھولوں کا بُک مارک",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "neha_pressed_flower_bookmark_1797337664787.jpg",
+      "characters": "Neha (8yo girl)"
     },
     {
       "story_code": "CS-387",
       "category_code": "C-061",
       "title_en": "Rayyan's Sunset Veranda Story Hour",
       "title_ur": "دادا جان کو بلند آواز سے کہانیاں سنانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "rayyan_veranda_story_hour_v2_1797337700081.jpg",
+      "characters": "Rayyan (9yo boy), Grandpa Bashir & Little Sister Sara (6yo girl)"
     },
     {
       "story_code": "CS-388",
       "category_code": "C-061",
       "title_en": "Hira's Clean-Hands Wildlife Atlas Promise",
       "title_ur": "لائبریری کی کتابوں کو پیار سے تھامنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hira_clean_hands_atlas_v3_1797337726276.jpg",
+      "characters": "Hira (8yo girl) & Auntie Farhana"
     },
     {
       "story_code": "CS-389",
       "category_code": "C-061",
       "title_en": "Bilal's Cozy Rainy-Day Atlas Voyage",
       "title_ur": "ایک کتاب کے اندر دنیا کی سیر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "bilal_rainy_atlas_voyage_1797337667031.jpg",
+      "characters": "Bilal (10yo boy) & Mother"
     },
     {
       "story_code": "CS-390",
       "category_code": "C-062",
       "title_en": "Saad's Three-Second Curb Stop Rule",
       "title_ur": "پار کرنے سے پہلے بائیں اور دائیں دیکھو",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "saad_curb_stop_rule_1797337668142.jpg",
+      "characters": "Saad (7yo boy) & Sister Amina (10yo girl)"
     },
     {
       "story_code": "CS-391",
       "category_code": "C-062",
       "title_en": "Laiba's Blue-Awning Market Stay Rule",
       "title_ur": "بازار میں محفوظ حدود کے اندر رہنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "laiba_blue_awning_market_1797337964061.jpg",
+      "characters": "Laiba (8yo girl), Mother & Shopkeeper Uncle Rashid"
     },
     {
       "story_code": "CS-392",
       "category_code": "C-062",
       "title_en": "Zain's Musical Four-Beat Phone Chant",
       "title_ur": "والدین کا فون نمبر زبانی یاد رکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zain_phone_chant_booth_v2_1797338004734.jpg",
+      "characters": "Zain (7yo boy), Grandfather & Security Guard Uncle Rasheed"
     },
     {
       "story_code": "CS-393",
       "category_code": "C-062",
       "title_en": "Sana's Safe One-Step Kitchen Rule",
       "title_ur": "گرم برتنوں اور چولہے سے ہاتھ محفوظ رکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "sana_safe_kitchen_rule_v2_1797338004935.jpg",
+      "characters": "Sana (9yo girl) & Father"
     },
     {
       "story_code": "CS-394",
       "category_code": "C-062",
       "title_en": "Adeel's Ready-for-Anything Travel Tin",
       "title_ur": "ابتدائی طبی امداد کے ڈبے میں کیا ہوتا ہے",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "adeel_first_aid_tin_1797337967581.jpg",
+      "characters": "Adeel (10yo boy) & Uncle Tariq"
     },
     {
       "story_code": "CS-395",
       "category_code": "C-062",
       "title_en": "Kamran's Bright Evening Wheel Stripes",
       "title_ur": "شام کی سائیکل پر چمکدار پٹیاں لگانا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "kamran_reflective_bike_strips_v2_1797338004722.jpg",
+      "characters": "Kamran (10yo boy), Cousin Bilal (7yo boy) & Father"
     },
     {
       "story_code": "CS-396",
       "category_code": "C-063",
       "title_en": "Fatima's Gentle Jasmine-Box Sparrow",
       "title_ur": "صحن میں زخمی ننھی چڑیا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "fatima_jasmine_sparrow_1797337968987.jpg",
+      "characters": "Fatima (8yo girl), Mother & House Sparrow"
     },
     {
       "story_code": "CS-397",
       "category_code": "C-063",
       "title_en": "Hamza's Careful Lane Rescue",
       "title_ur": "گلی میں پھنسے بلی کے بچے کا بچاؤ",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "hamza_lane_kitten_rescue_1797338313595.jpg",
+      "characters": "Hamza (9yo boy), Uncle Nadeem, Kitten & Mother Cat"
     },
     {
       "story_code": "CS-398",
       "category_code": "C-063",
       "title_en": "Zoya's Green Pasture Clean-Up Team",
       "title_ur": "چراگاہوں سے پلاسٹک کی تھیلیاں دور رکھنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "zoya_pasture_cleanup_team_1797338315114.jpg",
+      "characters": "Zoya (10yo girl), Daniyal (8yo boy), Mahnoor (7yo girl) & Grandpa Anwar"
     },
     {
       "story_code": "CS-399",
       "category_code": "C-063",
       "title_en": "Umer's Cozy Porch Shelter Box",
       "title_ur": "گلی کی بلیوں کے لیے سردیوں کا آرام دہ گھر",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "umer_winter_cat_shelter_v2_1797338355812.jpg",
+      "characters": "Umer (8yo boy), Sister Mariam & Two Stray Cats"
     },
     {
       "story_code": "CS-400",
       "category_code": "C-063",
       "title_en": "Taha's Prickly Garden Hedge Guest",
       "title_ur": "ننھے خارپشت کو جھاڑیوں میں واپس چھوڑنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "taha_hedgehog_hedge_release_1797338314482.jpg",
+      "characters": "Taha (9yo boy), Auntie Nadia & Baby Hedgehog"
     },
     {
       "story_code": "CS-401",
       "category_code": "C-063",
       "title_en": "Areeba's Soft-Whisper Rabbit Garden",
       "title_ur": "خاموش پالتو جانوروں سے نرمی سے پیش آنا",
-      "status": "pending",
-      "asset_file": null,
-      "characters": null
+      "status": "live",
+      "asset_file": "areeba_whisper_rabbit_garden_1797338315994.jpg",
+      "characters": "Areeba (7yo girl), Auntie Rubina, Two White Rabbits & Budgie"
     }
   ],
   "production_rules": {
@@ -3672,6 +3691,11 @@
     "approved_date": "2026-12-08",
     "batch_limit_per_message": 6,
     "workflow": "Read exact story heading + EN/UR/RMU text -> verify male/female/animal genders -> enforce unique distinct face/hair/skin/outfit -> generate 6 images (4:3, 3D Pixar storybook style, no text/letters/watermarks, no bindi on Pakistani/Muslim characters) -> update backend manifest first -> update src/data/storyCharacterImages.ts live -> compile & lint.",
-    "ui_layout_rule": "Story heading stays on top -> centered balanced 4:3 image (max-w-[360px] sm:max-w-[420px], zero crop) -> full EN/UR/RMU story text + Moral directly visible below with NO cramped max-h scroll clipping. Card thumbnail stays compact beside heading. Never modify any story title, body, moral, or word_count."
+    "ui_layout_rule": "Story heading stays on top -> centered balanced 4:3 image (max-w-[360px] sm:max-w-[420px], zero crop) -> full EN/UR/RMU story text + Moral directly visible below with NO cramped max-h scroll clipping. Card thumbnail stays compact beside heading. Never modify any story title, body, moral, or word_count.",
+    "deferred_cleanup_record": {
+      "note": "All 401/401 story illustrations inspected 1-by-1 and verified clean (zero text, zero bindis, 4:3 Pixar CGI).",
+      "clear_defects": [],
+      "minor_cases": []
+    }
   }
 }

@@ -183,25 +183,42 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     }
   }, [initialCategoryCode, initialStoryCode]);
 
-  const indexedStories = useMemo(
-    () => CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s)),
-    []
-  );
-
-  const indexedByCategory = useMemo(() => {
-    const map = new Map<string, typeof indexedStories>();
-    for (const item of indexedStories) {
-      const arr = map.get(item.story.category_code) || [];
-      arr.push(item);
-      map.set(item.story.category_code, arr);
+  const storiesByCategory = useMemo(() => {
+    const map = new Map<string, StoryRecord[]>();
+    for (const story of CHILDREN_STORIES_MASTER) {
+      const arr = map.get(story.category_code);
+      if (arr) {
+        arr.push(story);
+      } else {
+        map.set(story.category_code, [story]);
+      }
     }
     return map;
-  }, [indexedStories]);
+  }, []);
 
   const expandedSearch = useMemo(
     () => expandStorySearchQuery(searchQuery),
     [searchQuery]
   );
+
+  // Build heavy concatenated lowercase full-text search indexes only when searching
+  const indexedStories = useMemo(() => {
+    if (!expandedSearch.normalizedQuery) return [];
+    return CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s));
+  }, [expandedSearch.normalizedQuery]);
+
+  const indexedByCategory = useMemo(() => {
+    const map = new Map<string, typeof indexedStories>();
+    for (const item of indexedStories) {
+      const arr = map.get(item.story.category_code);
+      if (arr) {
+        arr.push(item);
+      } else {
+        map.set(item.story.category_code, [item]);
+      }
+    }
+    return map;
+  }, [indexedStories]);
 
   const selectedCategory: StoryCategoryRecord | null = useMemo(() => {
     if (!selectedCategoryCode) return null;
@@ -214,12 +231,17 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
 
   const categoryStories: StoryRecord[] = useMemo(() => {
     if (!selectedCategoryCode) return [];
+    if (!expandedSearch.normalizedQuery) {
+      return [...(storiesByCategory.get(selectedCategoryCode) || [])].sort(
+        (a, b) => a.story_number_in_category - b.story_number_in_category
+      );
+    }
     const list = indexedByCategory.get(selectedCategoryCode) || [];
     return list
       .filter((indexed) => matchesStoryExpandedSearch(indexed, expandedSearch))
       .map((indexed) => indexed.story)
       .sort((a, b) => a.story_number_in_category - b.story_number_in_category);
-  }, [selectedCategoryCode, indexedByCategory, expandedSearch]);
+  }, [selectedCategoryCode, storiesByCategory, indexedByCategory, expandedSearch]);
 
   const selectedStory: StoryRecord | null = useMemo(() => {
     if (!selectedStoryCode) return null;
@@ -327,8 +349,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   const filteredCategories = useMemo(() => {
     if (!expandedSearch.normalizedQuery) {
       return CHILDREN_STORY_CATEGORIES.filter((cat) => {
-        const catIndexed = indexedByCategory.get(cat.category_code) || [];
-        return catIndexed.length > 0;
+        const list = storiesByCategory.get(cat.category_code);
+        return Boolean(list && list.length > 0);
       });
     }
     return CHILDREN_STORY_CATEGORIES
@@ -341,7 +363,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       .filter((entry): entry is { cat: StoryCategoryRecord; score: number } => Boolean(entry))
       .sort((a, b) => b.score - a.score || a.cat.category_order - b.cat.category_order)
       .map((entry) => entry.cat);
-  }, [indexedByCategory, expandedSearch]);
+  }, [storiesByCategory, indexedByCategory, expandedSearch]);
 
   const allMatchedStoriesFromSearch = useMemo(() => {
     if (!expandedSearch.normalizedQuery || expandedSearch.normalizedQuery.length < 2) {
@@ -799,6 +821,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                 <img
                   src={STORY_CHARACTER_IMAGES[selectedStory.story_code]}
                   alt={langContent.title}
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full aspect-[4/3] object-cover block"
                 />
@@ -1135,6 +1159,8 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   <img
                     src={STORY_CHARACTER_IMAGES[story.story_code]}
                     alt={langBlock.title}
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="w-20 h-16 rounded-xl object-cover border border-slate-200 shrink-0 shadow-xs"
                   />
@@ -1357,9 +1383,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
           {filteredCategories.map((cat) => {
             const catTitle = getCategoryTitle(cat, selectedLanguage);
             const catDesc = getCategoryDescription(cat, selectedLanguage);
-            const catStories = CHILDREN_STORIES_MASTER.filter(
-              (s) => s.category_code === cat.category_code
-            );
+            const catStories = storiesByCategory.get(cat.category_code) || [];
             const catReadCount = catStories.filter((s) =>
               Boolean(readingProgressMap[s.story_code]?.isRead)
             ).length;

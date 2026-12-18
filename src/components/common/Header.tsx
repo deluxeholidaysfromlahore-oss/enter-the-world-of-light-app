@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import {
   Search,
   Bell,
@@ -31,9 +31,12 @@ import {
 import { User } from 'firebase/auth';
 import { BrandLogo } from './BrandLogo';
 import { ScreenType } from '../../types';
-import { AppPromotionModal } from './AppPromotionModal';
 import { reloadApp } from '../../services/contentService';
 import { PWAInstallButton } from '../pwa/PWAInstallButton';
+
+const AppPromotionModal = lazy(() =>
+  import('./AppPromotionModal').then((m) => ({ default: m.AppPromotionModal }))
+);
 
 interface HeaderProps {
   currentScreen: ScreenType;
@@ -550,10 +553,14 @@ export const Header: React.FC<HeaderProps> = ({
       )}
 
       {/* Interactive App Promotion & Viral Sharing Modal */}
-      <AppPromotionModal
-        isOpen={isPromoteModalOpen}
-        onClose={() => setIsPromoteModalOpen(false)}
-      />
+      {isPromoteModalOpen && (
+        <Suspense fallback={null}>
+          <AppPromotionModal
+            isOpen={isPromoteModalOpen}
+            onClose={() => setIsPromoteModalOpen(false)}
+          />
+        </Suspense>
+      )}
     </header>
   );
 };

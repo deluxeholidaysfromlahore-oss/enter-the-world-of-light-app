@@ -4,13 +4,14 @@
  * File Name: Primary_Evening_7PM.gs
  * ============================================================================
  * Publishes Primary Blog 3 Evening Post: Chronological YouTube Short Deep-Dive.
- * Upon success, dynamically arms paired Secondary Evening Page (60-120 min delay).
+ * Companion Secondary Page runs on permanent daily 8:30 PM PKT trigger
+ * (ZERO one-time triggers).
  */
 function runPrimary_Evening_7PM() {
-  Logger.log("🌙 [SLOT 3] Executing Primary Evening Post (YouTube Short Deep-Dive)...");
+  Logger.log("[SLOT 3] Starting oldest-first YouTube Short Blogger publication.");
   var lock = LockService.getScriptLock();
   if (!lock.tryLock(20000)) {
-    Logger.log("🔒 [CONCURRENCY LOCK] Slot 3 is already executing. Aborting concurrent run.");
+    Logger.log("[SKIPPED] Another publishing operation already holds the script lock.");
     return { skipped: true, reason: "Lock busy" };
   }
   try {
@@ -18,15 +19,27 @@ function runPrimary_Evening_7PM() {
       throw new Error("publishPrimarySlot3_EveningPost is not defined. Please ensure 'Master Controller.gs' is saved in your Apps Script project.");
     }
     var result = publishPrimarySlot3_EveningPost();
-    if (result && !result.skipped && result.id) {
-      Logger.log("✅ [SLOT 3 COMPLETED] Published: " + result.title);
-      Logger.log("🔗 URL: " + result.url);
-      var delayMins = 70 + Math.floor(Math.random() * 40);
-      schedulePairedSecondarySlot("runSecondary_Evening_7PM", delayMins);
+    if (result && result.skipped) {
+      Logger.log("[PRIMARY NOT RECREATED] " + result.reason);
+      if (result.id && result.url) Logger.log("[EXISTING PRIMARY URL] " + result.url);
+      return result;
     }
+    if (!result || !result.id || !result.url) {
+      throw new Error("Publisher returned no verified Blogger Post ID/URL.");
+    }
+    Logger.log("[PRIMARY POST RESULT] ID: " + result.id);
+    Logger.log("[PRIMARY POST RESULT] URL: " + result.url);
+    if (result.templateFinalized === false) {
+      Logger.log("[SECONDARY NOT SCHEDULED] Primary template finalization is pending; fix it before pairing.");
+      return result;
+    }
+    if (typeof wol_ensureAllPermanentTriggersHealthy_ === "function") {
+      wol_ensureAllPermanentTriggersHealthy_();
+    }
+    Logger.log("[SECONDARY PAGE] Daily 8:30 PM PKT permanent recurring trigger (runSecondary_Evening_7PM) will publish the companion Page.");
     return result;
   } catch (err) {
-    Logger.log("❌ [SLOT 3 ERROR]: " + err.message);
+    Logger.log("[SLOT 3 FAILED] " + err.message);
     throw err;
   } finally {
     lock.releaseLock();

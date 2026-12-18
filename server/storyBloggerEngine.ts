@@ -2,7 +2,7 @@ import fs from "fs";
 import path from "path";
 import {
   getStoryBackendCatalog,
-  BackendStoryCatalogEntry,
+  type BackendStoryCatalogEntry,
 } from "./storyBackendSync.ts";
 
 export type StoryPublishLanguage = "en" | "ur" | "rmu";
@@ -135,7 +135,7 @@ export async function ensureStoryImageOnDrive(
 
   const cache = getDriveImageCache();
   const existing = cache[code];
-  if (existing && !forceReupload && existing.publicImageUrl) {
+  if (existing && !forceReupload && existing.publicImageUrl && existing.fileName === story.imageAssetFile) {
     return existing;
   }
 
@@ -966,6 +966,79 @@ export function resetStoryBloggerLedger(): void {
   writeJsonMap(STORY_BLOGGER_LEDGER_FILE, {});
 }
 
+export async function syncStoryLedgerFromBloggerLive(
+  bearerToken: string
+): Promise<Record<string, StoryBloggerLedgerEntry>> {
+  const ledger = getStoryBloggerLedger();
+  const targets = [BLOGGER_TARGETS.primary_hub, BLOGGER_TARGETS.secondary_kids];
+  let updated = false;
+
+  for (const blog of targets) {
+    try {
+      let pageToken = "";
+      let page = 0;
+      do {
+        page++;
+        const url =
+          `https://www.googleapis.com/blogger/v3/blogs/${encodeURIComponent(blog.id)}/posts?maxResults=100` +
+          `&fields=nextPageToken,items(id,url,title,labels,published)` +
+          (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : "");
+        const res = await fetch(url, {
+          headers: { Authorization: `Bearer ${bearerToken}` },
+        });
+        if (!res.ok) break;
+        const data: any = await res.json().catch(() => ({}));
+        const items: any[] = Array.isArray(data.items) ? data.items : [];
+
+        for (const it of items) {
+          const title = String(it.title || "");
+          const labels: string[] = Array.isArray(it.labels) ? it.labels : [];
+          const codeMatch = (title + " " + labels.join(" ")).match(/\b(CS-\d+)\b/i);
+          if (!codeMatch || !it.id || !it.url) continue;
+
+          const code = codeMatch[1].toUpperCase();
+          let lang: StoryPublishLanguage | null = null;
+          if (labels.includes("English Moral Stories")) lang = "en";
+          else if (labels.includes("Urdu Stories")) lang = "ur";
+          else if (labels.includes("Roman Urdu Stories")) lang = "rmu";
+          else if (/Parent Guide/i.test(title)) lang = "en";
+          else if (/اردو کہانی/i.test(title)) lang = "ur";
+          else if (/Bachon Ki Sabaq Amoz/i.test(title)) lang = "rmu";
+
+          if (!lang) continue;
+          const key = `${code}|${lang}|${blog.id}`;
+          if (!ledger[key]) {
+            ledger[key] = {
+              key,
+              storyCode: code,
+              language: lang,
+              blogId: blog.id,
+              blogDomain: blog.domain,
+              postId: String(it.id),
+              postUrl: String(it.url),
+              title,
+              wordCount: 550,
+              publicImageUrl: null,
+              labels,
+              publishedAt: String(it.published || new Date().toISOString()),
+            };
+            updated = true;
+          }
+        }
+
+        pageToken = data.nextPageToken || "";
+      } while (pageToken && page < 5);
+    } catch {
+      // Non-fatal if one blog fetch fails
+    }
+  }
+
+  if (updated) {
+    writeJsonMap(STORY_BLOGGER_LEDGER_FILE, ledger);
+  }
+  return ledger;
+}
+
 /**
  * Syncs ready story images (public Drive CDN links) and writes/updates
  * `stories_blogger_catalog_ready.json` inside Google Drive folder `1xF20AGja1DPmxS1NV1sXWOt84LLi3wN4`
@@ -990,7 +1063,7 @@ export async function syncReadyStoriesCatalogToDrive(
 
   let newlyUploadedImages = 0;
   for (const st of readyStories) {
-    if (cache[st.storyCode]?.publicImageUrl) continue;
+    if (cache[st.storyCode]?.publicImageUrl && cache[st.storyCode]?.fileName === st.imageAssetFile) continue;
     if (newlyUploadedImages >= maxNewImagesPerRun) break;
     try {
       await ensureStoryImageOnDrive(st.storyCode, bearerToken, folderId, false);

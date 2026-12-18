@@ -110,10 +110,12 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   }, [activeShortModal, kidsShorts, homeShortIndex]);
 
   React.useEffect(() => {
+    let cancelled = false;
     // 1. Fetch 24-Hour Active Rotation Batch to sync Home Screen frame with Kids Mode
     fetch('/api/kids-video/daily-rotation')
       .then((res) => res.json())
       .then((data) => {
+        if (cancelled) return;
         if (data.rotation) {
           setRotationInfo({
             cycleTitle: data.rotation.cycleTitle,
@@ -128,21 +130,26 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         return fetch('/api/kids-video/pipeline')
           .then((r) => r.json())
           .then((pData) => {
-            if (pData.items && pData.items.length > 0) {
+            if (!cancelled && pData.items && pData.items.length > 0) {
               setKidsShorts(pData.items);
             }
           });
       })
-      .catch((err) => console.error('Failed to load shorts on home screen:', err));
+      .catch((err) => {
+        if (!cancelled) console.error('Failed to load shorts on home screen:', err);
+      });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   return (
     <div className="space-y-16 sm:space-y-20 pb-20">
       {/* 1. Hero / Featured Content */}
       <section className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-sky-800 via-sky-700 to-indigo-950 text-white p-6 sm:p-10 lg:p-12 shadow-xl border border-sky-600/30">
-        {/* Soft atmospheric ambient halos */}
-        <div className="absolute -right-24 -bottom-24 w-96 h-96 rounded-full bg-amber-400/20 blur-3xl pointer-events-none" />
-        <div className="absolute -left-12 -top-12 w-80 h-80 rounded-full bg-sky-400/25 blur-3xl pointer-events-none" />
+        {/* Soft atmospheric ambient halos (radial gradient avoids GPU blur buffer) */}
+        <div className="absolute -right-24 -bottom-24 w-96 h-96 rounded-full bg-[radial-gradient(circle,rgba(251,191,36,0.22)_0%,transparent_70%)] pointer-events-none" />
+        <div className="absolute -left-12 -top-12 w-80 h-80 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.24)_0%,transparent_70%)] pointer-events-none" />
 
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-12 items-center">
           {/* Left Column: Headline, Description & CTAs */}
@@ -216,14 +223,14 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <div className="lg:col-span-5 xl:col-span-5 w-full flex justify-center">
             <div className="w-full max-w-[420px] relative group">
               {/* Soft colorful backdrop glow */}
-              <div className="absolute -inset-2 bg-gradient-to-r from-amber-400 via-pink-400 to-sky-400 rounded-[2.5rem] blur-xl opacity-30 group-hover:opacity-50 transition duration-500" />
+              <div className="absolute -inset-2 bg-[radial-gradient(circle,rgba(251,191,36,0.28)_0%,rgba(244,114,182,0.18)_45%,transparent_75%)] rounded-[2.5rem] pointer-events-none" />
 
               {/* Physical Tablet Bezel Frame */}
               <div className="relative rounded-[2.2rem] bg-slate-950 p-3 sm:p-4 border-2 border-slate-700/80 shadow-2xl shadow-indigo-950/80">
                 {/* Tablet Top Notch / Camera Bar */}
                 <div className="flex items-center justify-between px-2.5 pb-2.5 text-xs text-slate-400 select-none">
                   <div className="flex items-center gap-1.5 font-bold text-amber-300">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                    <span className="w-2 h-2 rounded-full bg-emerald-400" />
                     <span className="text-[11px] tracking-wide">KIDS TABLET</span>
                   </div>
                   {/* Front camera lens */}
@@ -734,7 +741,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           />
           {rotationInfo && (
             <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-100 text-amber-900 border border-amber-300 text-xs font-bold self-start sm:self-auto shrink-0">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600 animate-spin" />
+              <Sparkles className="w-3.5 h-3.5 text-amber-600" />
               <span>{rotationInfo.cycleTitle || "24-Hour Active Rotation"}</span>
             </div>
           )}
