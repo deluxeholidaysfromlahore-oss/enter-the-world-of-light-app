@@ -111,12 +111,18 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
   React.useEffect(() => {
     let cancelled = false;
+    const safeFetchJson = async (url: string) => {
+      const res = await fetch(url);
+      const contentType = res.headers.get('content-type') || '';
+      if (!res.ok || !contentType.includes('application/json')) return null;
+      return res.json();
+    };
+
     // 1. Fetch 24-Hour Active Rotation Batch to sync Home Screen frame with Kids Mode
-    fetch('/api/kids-video/daily-rotation')
-      .then((res) => res.json())
+    safeFetchJson('/api/kids-video/daily-rotation')
       .then((data) => {
         if (cancelled) return;
-        if (data.rotation) {
+        if (data?.rotation) {
           setRotationInfo({
             cycleTitle: data.rotation.cycleTitle,
             hoursRemaining: data.rotation.hoursRemaining,
@@ -127,16 +133,14 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           }
         }
         // Fallback to general pipeline if rotation items pending
-        return fetch('/api/kids-video/pipeline')
-          .then((r) => r.json())
-          .then((pData) => {
-            if (!cancelled && pData.items && pData.items.length > 0) {
-              setKidsShorts(pData.items);
-            }
-          });
+        return safeFetchJson('/api/kids-video/pipeline').then((pData) => {
+          if (!cancelled && pData?.items && pData.items.length > 0) {
+            setKidsShorts(pData.items);
+          }
+        });
       })
-      .catch((err) => {
-        if (!cancelled) console.error('Failed to load shorts on home screen:', err);
+      .catch(() => {
+        // Static hosts without /api backend fall back gracefully to bundled SHORTS_ITEMS
       });
     return () => {
       cancelled = true;

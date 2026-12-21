@@ -1,4 +1,4 @@
-import React, { useState, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import {
   Search,
   Bell,
@@ -20,22 +20,28 @@ import {
   Sparkles,
   Compass,
   ChevronRight,
+  ChevronDown,
   ExternalLink,
   Youtube,
   MessageCircle,
   Share2,
   Trophy,
-  Award,
   RotateCcw,
+  Download,
+  MoreHorizontal,
 } from 'lucide-react';
 import { User } from 'firebase/auth';
 import { BrandLogo } from './BrandLogo';
 import { ScreenType } from '../../types';
 import { reloadApp } from '../../services/contentService';
 import { PWAInstallButton } from '../pwa/PWAInstallButton';
+import { usePWAInstall } from '../../hooks/usePWAInstall';
 
 const AppPromotionModal = lazy(() =>
   import('./AppPromotionModal').then((m) => ({ default: m.AppPromotionModal }))
+);
+const InstallAppModal = lazy(() =>
+  import('../pwa/InstallAppModal').then((m) => ({ default: m.InstallAppModal }))
 );
 
 interface HeaderProps {
@@ -68,7 +74,39 @@ export const Header: React.FC<HeaderProps> = ({
   isAdmin: propIsAdmin,
 }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isMoreMenuOpen, setIsMoreMenuOpen] = useState(false);
   const [isPromoteModalOpen, setIsPromoteModalOpen] = useState(false);
+  const [isInstallModalOpen, setIsInstallModalOpen] = useState(false);
+  const moreMenuRef = useRef<HTMLDivElement>(null);
+  const { isInstallable, isInstalled, install } = usePWAInstall();
+
+  useEffect(() => {
+    if (!isMoreMenuOpen) return;
+    const handleOutsideClick = (e: MouseEvent) => {
+      if (moreMenuRef.current && !moreMenuRef.current.contains(e.target as Node)) {
+        setIsMoreMenuOpen(false);
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsMoreMenuOpen(false);
+    };
+    document.addEventListener('mousedown', handleOutsideClick);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isMoreMenuOpen]);
+
+  const handleInstallFromMore = async () => {
+    setIsMoreMenuOpen(false);
+    if (isInstallable) {
+      const result = await install();
+      if (result === 'accepted') return;
+    }
+    setIsInstallModalOpen(true);
+  };
+
   const displayName = user?.displayName || user?.email?.split('@')[0] || 'Learner';
   const initial = (displayName[0] || 'U').toUpperCase();
   const ADMIN_EMAILS = ['deluxeholidaysfromlahore@gmail.com'];
@@ -76,6 +114,7 @@ export const Header: React.FC<HeaderProps> = ({
 
   const handleNavClick = (screen: ScreenType) => {
     setIsMobileMenuOpen(false);
+    setIsMoreMenuOpen(false);
     onNavigate(screen);
   };
 
@@ -102,15 +141,15 @@ export const Header: React.FC<HeaderProps> = ({
           />
         </div>
 
-        {/* Zone 2: Primary Desktop & Tablet Navigation Links (Visible on xl) */}
-        <nav className="hidden xl:flex items-center gap-1 text-sm font-semibold text-slate-600">
+        {/* Zone 2: Primary Desktop Navigation Links (Visible on xl) */}
+        <nav className="hidden xl:flex items-center gap-0.5 text-sm font-semibold text-slate-600 min-w-0">
           {navItems.map((item) => {
             const isActive = currentScreen === item.s;
             return (
               <button
                 key={item.s}
                 onClick={() => onNavigate(item.s)}
-                className={`px-3 py-2 rounded-xl transition-all cursor-pointer ${
+                className={`px-2.5 py-2 rounded-xl transition-all cursor-pointer whitespace-nowrap ${
                   isActive
                     ? 'text-sky-700 bg-sky-50 font-bold shadow-xs'
                     : 'text-slate-600 hover:text-sky-600 hover:bg-slate-50'
@@ -122,144 +161,210 @@ export const Header: React.FC<HeaderProps> = ({
           })}
         </nav>
 
-        {/* Zone 3: Actions (Responsive on Mobile, Tablet & Desktop) */}
-        <div className="flex items-center gap-1 sm:gap-2 shrink-0">
-          {/* Quick Search Trigger */}
+        {/* Zone 3: Compact Actions (Search Icon -> More... -> Bell -> Sign In) */}
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          {/* Compact Search Icon (Placed directly before More...) */}
           <button
             onClick={onOpenSearch}
             aria-label="Search repository"
-            className="flex items-center gap-1.5 p-2 sm:px-3 sm:py-2 text-xs sm:text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200/80 rounded-xl transition-colors border border-slate-200/60 shadow-xs min-h-[38px] sm:min-h-[40px] cursor-pointer"
+            title="Search (⌘K)"
+            className="flex items-center justify-center p-2 sm:p-2.5 text-slate-600 bg-slate-100 hover:bg-slate-200/80 hover:text-slate-900 rounded-xl transition-colors border border-slate-200/70 shadow-2xs min-h-[38px] sm:min-h-[40px] min-w-[38px] sm:min-w-[40px] cursor-pointer"
           >
-            <Search className="w-4 h-4 text-slate-500" />
-            <span className="hidden md:inline">Search...</span>
-            <kbd className="hidden xl:inline text-[10px] font-mono bg-white border border-slate-300 rounded px-1.5 py-0.5 text-slate-500 shadow-2xs">
-              ⌘K
-            </kbd>
+            <Search className="w-4 h-4" />
           </button>
 
-          {/* Public Memory & Cache Cleaner Option (Responsive) */}
-          {onOpenCacheCleaner && (
+          {/* Desktop More... Dropdown Menu (Houses secondary actions to prevent header overflow) */}
+          <div ref={moreMenuRef} className="hidden xl:block relative">
             <button
-              onClick={onOpenCacheCleaner}
-              className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-amber-900 bg-amber-50 hover:bg-amber-100 rounded-xl transition-all border border-amber-200/90 shadow-2xs min-h-[38px] sm:min-h-[40px] cursor-pointer"
-              title="Clear Extra Cache & Free Memory (App Memory & Cache Saver)"
-            >
-              <Zap className="w-3.5 h-3.5 text-amber-500 fill-amber-400 shrink-0" />
-              <span className="hidden sm:inline">Free Memory</span>
-            </button>
-          )}
-
-          {/* Quick Reload App Button (Direct 1-click refresh to prevent memory exhaustion) */}
-          <button
-            onClick={() => reloadApp(true)}
-            className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-2.5 py-1.5 sm:py-2 text-xs font-bold text-sky-800 bg-sky-50 hover:bg-sky-100 rounded-xl transition-all border border-sky-200/90 shadow-2xs min-h-[38px] sm:min-h-[40px] cursor-pointer"
-            title="Reload App (ایپ ری لوڈ کریں) - Frees all browser memory"
-          >
-            <RotateCcw className="w-3.5 h-3.5 text-sky-600 shrink-0" />
-            <span className="hidden xl:inline">Reload</span>
-          </button>
-
-          {/* Desktop Only: Google Blogger Syndication Chat 15 (Admin only) */}
-          {isAdmin && (
-            <button
-              onClick={() => onNavigate('blogger')}
-              className={`hidden 2xl:flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-bold transition-all min-h-[40px] cursor-pointer ${
-                currentScreen === 'blogger'
-                  ? 'bg-sky-600 text-white shadow-xs'
-                  : 'text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200/80'
+              type="button"
+              onClick={() => setIsMoreMenuOpen((prev) => !prev)}
+              aria-expanded={isMoreMenuOpen}
+              aria-haspopup="menu"
+              aria-label="More actions"
+              className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-bold border transition-all min-h-[40px] cursor-pointer whitespace-nowrap ${
+                isMoreMenuOpen
+                  ? 'bg-sky-600 text-white border-sky-600 shadow-sm'
+                  : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200/90 shadow-2xs'
               }`}
-              title="Chat 15: Google Blogger & YouTube Shorts Syndication"
             >
-              <Globe className="w-3.5 h-3.5 shrink-0" />
-              <span>Blogger Chat</span>
+              <MoreHorizontal className="w-4 h-4 shrink-0" />
+              <span>More</span>
+              <ChevronDown
+                className={`w-3.5 h-3.5 transition-transform ${isMoreMenuOpen ? 'rotate-180' : ''}`}
+              />
             </button>
-          )}
 
-          {/* Official YouTube Channel (Distinct Red Button) */}
-          <a
-            href="https://www.youtube.com/@EntertheWorldofLight"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden md:flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-red-600 hover:bg-red-700 text-white shadow-xs transition-colors min-h-[40px] cursor-pointer shrink-0"
-            title="Official YouTube Channel (@EntertheWorldofLight)"
-          >
-            <Youtube className="w-4 h-4 fill-white text-red-600" />
-            <span className="hidden xl:inline">YouTube</span>
-          </a>
+            {isMoreMenuOpen && (
+              <div
+                role="menu"
+                className="absolute right-0 top-full mt-2 w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 p-2.5 space-y-1.5 z-50 animate-in fade-in zoom-in-95 duration-150"
+              >
+                {/* Kids Mode */}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsMoreMenuOpen(false);
+                    onToggleKidsMode();
+                  }}
+                  className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-extrabold transition-colors cursor-pointer ${
+                    isKidsMode
+                      ? 'bg-amber-400 text-amber-950 ring-2 ring-amber-300'
+                      : 'bg-amber-100/90 hover:bg-amber-200 text-amber-950 border border-amber-300/70'
+                  }`}
+                >
+                  <span className="flex items-center gap-2">
+                    <Baby className="w-4 h-4 text-amber-800" />
+                    <span>{isKidsMode ? 'Exit Kids Mode' : 'Kids Mode'}</span>
+                  </span>
+                  <ChevronRight className="w-3.5 h-3.5 opacity-70" />
+                </button>
 
-          {/* Official WhatsApp Channel (Distinct Green Button) */}
-          <a
-            href="https://whatsapp.com/channel/0029VasZV4a60eBd8TwfTg1f"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden md:flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs transition-colors min-h-[40px] cursor-pointer shrink-0"
-            title="Official WhatsApp Community Channel"
-          >
-            <MessageCircle className="w-4 h-4" />
-            <span className="hidden xl:inline">WhatsApp</span>
-          </a>
+                {/* Achievements */}
+                {onOpenAchievements && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsMoreMenuOpen(false);
+                      onOpenAchievements();
+                    }}
+                    className="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold text-amber-900 hover:bg-amber-50 transition-colors cursor-pointer"
+                  >
+                    <Trophy className="w-4 h-4 text-amber-600 fill-amber-400 shrink-0" />
+                    <span>Achievements &amp; Badges</span>
+                  </button>
+                )}
 
-          {/* Download the App (Direct 1-Tap PWA Install / Backend Link) */}
-          <PWAInstallButton variant="header" label="Download the App" />
+                {/* Free Memory */}
+                {onOpenCacheCleaner && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsMoreMenuOpen(false);
+                      onOpenCacheCleaner();
+                    }}
+                    className="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold text-amber-900 hover:bg-amber-50 transition-colors cursor-pointer"
+                    title="Clear Extra Cache & Free Memory"
+                  >
+                    <Zap className="w-4 h-4 text-amber-500 fill-amber-400 shrink-0" />
+                    <span>Free Memory</span>
+                  </button>
+                )}
 
-          {/* Promote & Share App Button */}
-          <button
-            onClick={() => setIsPromoteModalOpen(true)}
-            className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white shadow-xs transition-all min-h-[38px] sm:min-h-[40px] cursor-pointer shrink-0 active:scale-95"
-            title="Promote & Share App on WhatsApp, Facebook, X, QR Code"
-          >
-            <Share2 className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white" />
-            <span className="hidden sm:inline">Promote App</span>
-            <span className="sm:hidden text-[11px] font-black">Share</span>
-          </button>
+                {/* Reload App */}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsMoreMenuOpen(false);
+                    reloadApp(true);
+                  }}
+                  className="w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold text-sky-800 hover:bg-sky-50 transition-colors cursor-pointer"
+                >
+                  <RotateCcw className="w-4 h-4 text-sky-600 shrink-0" />
+                  <span>Reload App</span>
+                </button>
 
-          {/* Kids Mode Switcher (Fully responsive on mobile, tablet & desktop) */}
-          <button
-            onClick={onToggleKidsMode}
-            className={`flex items-center gap-1 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all min-h-[38px] sm:min-h-[40px] shadow-xs cursor-pointer ${
-              isKidsMode
-                ? 'bg-amber-400 text-amber-950 shadow-md shadow-amber-300/50 ring-2 ring-amber-300'
-                : 'bg-amber-100/90 hover:bg-amber-200 text-amber-950 border border-amber-300/70'
-            }`}
-            title="Switch to Kids Mode"
-          >
-            <Baby className="w-4 h-4 text-amber-700" />
-            <span className="hidden sm:inline">Kids Mode</span>
-            <span className="sm:hidden text-[11px] font-black">Kids</span>
-          </button>
+                <div className="my-1 border-t border-slate-100" />
 
-          {/* Desktop Only: Admin Panel Toggle (Admin only) */}
-          {isAdmin && (
-            <button
-              onClick={() => onNavigate(currentScreen === 'admin' ? 'home' : 'admin')}
-              className={`hidden lg:flex p-2.5 rounded-xl text-xs font-semibold transition-colors min-h-[40px] min-w-[40px] items-center justify-center cursor-pointer ${
-                currentScreen === 'admin'
-                  ? 'bg-slate-900 text-white shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/60'
-              }`}
-              title="Admin Console"
-            >
-              <ShieldCheck className="w-4 h-4" />
-            </button>
-          )}
+                {/* YouTube */}
+                <a
+                  href="https://www.youtube.com/@EntertheWorldofLight"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setIsMoreMenuOpen(false)}
+                  className="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold text-white bg-red-600 hover:bg-red-700 transition-colors"
+                >
+                  <span className="flex items-center gap-2">
+                    <Youtube className="w-4 h-4 fill-white text-red-600 shrink-0" />
+                    <span>YouTube</span>
+                  </span>
+                  <ExternalLink className="w-3.5 h-3.5 opacity-80" />
+                </a>
 
-          {/* Achievements & Badges Drawer Trigger */}
-          {onOpenAchievements && (
-            <button
-              onClick={onOpenAchievements}
-              aria-label="Achievements & Badges"
-              className="p-2 sm:p-2.5 text-amber-700 bg-amber-50 hover:bg-amber-100 rounded-xl border border-amber-200/90 transition-colors min-h-[38px] sm:min-h-[40px] min-w-[38px] sm:min-w-[40px] flex items-center justify-center cursor-pointer shadow-2xs"
-              title="Achievements & Virtual Badges"
-            >
-              <Trophy className="w-4 h-4 fill-amber-400 text-amber-600" />
-            </button>
-          )}
+                {/* WhatsApp */}
+                <a
+                  href="https://whatsapp.com/channel/0029VasZV4a60eBd8TwfTg1f"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setIsMoreMenuOpen(false)}
+                  className="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 transition-colors"
+                >
+                  <span className="flex items-center gap-2">
+                    <MessageCircle className="w-4 h-4 shrink-0" />
+                    <span>WhatsApp</span>
+                  </span>
+                  <ExternalLink className="w-3.5 h-3.5 opacity-80" />
+                </a>
+
+                {/* Download the App */}
+                {!isInstalled && (
+                  <button
+                    type="button"
+                    onClick={handleInstallFromMore}
+                    className="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-sky-600 to-blue-700 hover:from-sky-700 hover:to-blue-800 transition-colors cursor-pointer"
+                  >
+                    <span className="flex items-center gap-2">
+                      <Download className="w-4 h-4 shrink-0" />
+                      <span>Download the App</span>
+                    </span>
+                    <span className="text-[10px] bg-white/20 px-1.5 py-0.5 rounded-full">Install</span>
+                  </button>
+                )}
+
+                {/* Promote App */}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setIsMoreMenuOpen(false);
+                    setIsPromoteModalOpen(true);
+                  }}
+                  className="w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 transition-colors cursor-pointer"
+                >
+                  <span className="flex items-center gap-2">
+                    <Share2 className="w-4 h-4 shrink-0" />
+                    <span>Promote App</span>
+                  </span>
+                  <span className="text-[10px] bg-white/20 px-1.5 py-0.5 rounded-full">Share</span>
+                </button>
+
+                {/* Admin-only Controls */}
+                {isAdmin && (
+                  <>
+                    <div className="my-1 border-t border-slate-100" />
+                    <button
+                      type="button"
+                      onClick={() => handleNavClick('blogger')}
+                      className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+                        currentScreen === 'blogger'
+                          ? 'bg-sky-600 text-white'
+                          : 'text-sky-800 hover:bg-sky-50'
+                      }`}
+                    >
+                      <Globe className="w-4 h-4 shrink-0" />
+                      <span>Blogger Chat</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleNavClick(currentScreen === 'admin' ? 'home' : 'admin')}
+                      className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+                        currentScreen === 'admin'
+                          ? 'bg-slate-900 text-white'
+                          : 'text-slate-700 hover:bg-slate-100'
+                      }`}
+                    >
+                      <ShieldCheck className="w-4 h-4 shrink-0" />
+                      <span>Admin Console</span>
+                    </button>
+                  </>
+                )}
+              </div>
+            )}
+          </div>
 
           {/* Notifications Bell */}
           <button
             onClick={onOpenNotifications}
             aria-label="Notifications"
-            className="relative p-2 sm:p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl border border-slate-200/60 transition-colors min-h-[38px] sm:min-h-[40px] min-w-[38px] sm:min-w-[40px] flex items-center justify-center cursor-pointer"
+            className="relative p-2 sm:p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl border border-slate-200/70 transition-colors min-h-[38px] sm:min-h-[40px] min-w-[38px] sm:min-w-[40px] flex items-center justify-center cursor-pointer"
           >
             <Bell className="w-4 h-4" />
             {unreadCount > 0 && (
@@ -294,7 +399,7 @@ export const Header: React.FC<HeaderProps> = ({
             ) : (
               <button
                 onClick={onOpenAuth || (() => onNavigate('profile'))}
-                className="flex items-center gap-1 px-3 py-1.5 bg-sky-600 hover:bg-sky-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs min-h-[38px] cursor-pointer"
+                className="flex items-center gap-1 px-3 py-1.5 bg-sky-600 hover:bg-sky-700 text-white rounded-xl text-xs font-bold transition-all shadow-xs min-h-[38px] sm:min-h-[40px] cursor-pointer whitespace-nowrap"
               >
                 <UserIcon className="w-3.5 h-3.5" />
                 <span>Sign In</span>
@@ -313,9 +418,9 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
       </div>
 
-      {/* Mobile Responsive Navigation Drawer / Sheet */}
+      {/* Mobile & Tablet Responsive Navigation Drawer / Sheet */}
       {isMobileMenuOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-16 sm:top-20 bottom-0 z-50 bg-slate-950/60 backdrop-blur-xs flex justify-end animate-in fade-in">
+        <div className="xl:hidden fixed inset-x-0 top-16 sm:top-20 bottom-0 z-50 bg-slate-950/60 backdrop-blur-xs flex justify-end animate-in fade-in">
           {/* Backdrop Click to close */}
           <div
             className="flex-1"
@@ -558,6 +663,16 @@ export const Header: React.FC<HeaderProps> = ({
           <AppPromotionModal
             isOpen={isPromoteModalOpen}
             onClose={() => setIsPromoteModalOpen(false)}
+          />
+        </Suspense>
+      )}
+
+      {/* Install App Modal (Triggered from Desktop More... Menu) */}
+      {isInstallModalOpen && (
+        <Suspense fallback={null}>
+          <InstallAppModal
+            isOpen={isInstallModalOpen}
+            onClose={() => setIsInstallModalOpen(false)}
           />
         </Suspense>
       )}

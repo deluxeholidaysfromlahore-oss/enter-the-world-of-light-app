@@ -1,11 +1,11 @@
 {
-  "currentCycle": 10,
-  "cycleTitle": "Day 10: J (Jaguar) • خ (خرگوش) • Number 10 • Playful Bunnies",
-  "categoryTheme": "Day 10: Letter J, Harf Khay & Forest Wildlife",
+  "currentCycle": 15,
+  "cycleTitle": "Day 15: O (Owl) • ز (زرافہ) • Number 5 • Wise Forest",
+  "categoryTheme": "Day 15: Letter O, Harf Zay & Night Explorers",
   "activeSpotlightSlugs": [
-    "short_j_jaguar",
-    "short_urdu_khay",
-    "short_num_10_toes",
+    "short_o_owl",
+    "short_urdu_zay",
+    "short_num_5_stars",
     "short_color_red"
   ],
   "activeItems": [
@@ -260,9 +260,9 @@
   ],
   "archivedItemsCount": 24,
   "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-12-16T08:49:04.079Z",
-  "nextRotationDueAt": "2026-12-17T08:49:04.079Z",
-  "hoursRemaining": 22.5,
+  "lastRotatedAt": "2026-12-21T08:49:04.079Z",
+  "nextRotationDueAt": "2026-12-22T08:49:04.079Z",
+  "hoursRemaining": 23.7,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",
     "apiProject": "enter-the-world-web-app",

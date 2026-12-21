@@ -3079,10 +3079,22 @@ export { ErrorOverlay, createHotContext, injectQuery, removeStyle, updateStyle }
     app.use(express.static(distPath, { index: false }));
     app.use(express.static(path.resolve(__dirname, "public"), { maxAge: '1h' }));
     app.get("*", (req, res) => {
+      const reqPath = req.path;
+      if (reqPath.startsWith("/api/")) {
+        return res.status(404).json({ error: "API route not found" });
+      }
+      if (
+        reqPath.startsWith("/storage/") ||
+        reqPath.startsWith("/assets/") ||
+        reqPath.startsWith("/children-stories/") ||
+        /\.[a-z0-9]{1,8}$/i.test(reqPath)
+      ) {
+        return res.status(404).send("Not found");
+      }
       try {
         const rawHtml = fs.readFileSync(distIndexPath, "utf-8");
         const origin = resolvePublicSeoOrigin(req);
-        const seoHtml = injectSeoIntoHtml(rawHtml, req.path, origin);
+        const seoHtml = injectSeoIntoHtml(rawHtml, reqPath, origin);
         res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).send(seoHtml);
       } catch {
         res.sendFile(distIndexPath);
