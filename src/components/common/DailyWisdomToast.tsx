@@ -5,11 +5,15 @@ import { DailyWisdomSnapshot, dailyWisdomService } from '../../services/dailyWis
 interface DailyWisdomToastProps {
   snapshot: DailyWisdomSnapshot;
   onNavigateToDaily: () => void;
+  onDismiss?: () => void;
+  onMarkRead?: () => void;
 }
 
 export const DailyWisdomToast: React.FC<DailyWisdomToastProps> = ({
   snapshot,
   onNavigateToDaily,
+  onDismiss,
+  onMarkRead,
 }) => {
   if (!snapshot.shouldShowBanner) return null;
 
@@ -43,7 +47,10 @@ export const DailyWisdomToast: React.FC<DailyWisdomToastProps> = ({
 
         <button
           type="button"
-          onClick={() => dailyWisdomService.dismissBanner()}
+          onClick={() => {
+            dailyWisdomService.dismissBanner();
+            onDismiss?.();
+          }}
           aria-label="Dismiss Daily Wisdom notification"
           className="p-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white transition-colors cursor-pointer shrink-0"
         >
@@ -73,7 +80,10 @@ export const DailyWisdomToast: React.FC<DailyWisdomToastProps> = ({
         <div className="flex items-center justify-between gap-2 pt-1">
           <button
             type="button"
-            onClick={() => dailyWisdomService.markAsRead()}
+            onClick={() => {
+              dailyWisdomService.markAsRead();
+              onMarkRead?.();
+            }}
             className="px-3 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-extrabold flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Heart, Sparkles, CheckCircle2, Star, Volume2 } from 'lucide-react';
-import { KIDS_GROW_DATA } from '../../data/kidsData';
+import { KIDS_GROW_DATA } from '../../data/kidsCoreData';
 import { KidsGrowItem } from '../../types/kids';
 import { KidsAudioButton } from './KidsAudioButton';
 import { kidsAudio } from '../../services/kidsAudio';

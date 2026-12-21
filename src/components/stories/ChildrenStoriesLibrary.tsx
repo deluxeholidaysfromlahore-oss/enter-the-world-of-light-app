@@ -26,6 +26,9 @@ import {
 import {
   CHILDREN_STORY_CATEGORIES,
   CHILDREN_STORIES_MASTER,
+  areStoryBodiesLoaded,
+  loadAllStoryBodies,
+  subscribeStoryBodies,
 } from '../../data/childrenStoriesData';
 import {
   readingProgressService,
@@ -47,6 +50,7 @@ interface ChildrenStoriesLibraryProps {
   ownerEmail?: string;
   initialCategoryCode?: string | null;
   initialStoryCode?: string | null;
+  initialLanguage?: StoryLanguageCode | null;
   onRouteChange?: (categoryCode: string | null, storyCode: string | null) => void;
   embeddedInKidsMode?: boolean;
   onStoryReadReward?: () => void;
@@ -69,6 +73,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   ownerEmail,
   initialCategoryCode = null,
   initialStoryCode = null,
+  initialLanguage = null,
   onRouteChange,
   embeddedInKidsMode = false,
   onStoryReadReward,
@@ -95,7 +100,9 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   );
 
   // Selected reading/browsing language (en | ur | rmu)
-  const [selectedLanguage, setSelectedLanguage] = useState<StoryLanguageCode>('en');
+  const [selectedLanguage, setSelectedLanguage] = useState<StoryLanguageCode>(
+    initialLanguage || 'en'
+  );
 
   // Search filter
   const [searchQuery, setSearchQuery] = useState('');
@@ -114,6 +121,42 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   const [scanMap, setScanMap] = useState<Record<string, CopyrightScanResult>>({});
   const [isScanning, setIsScanning] = useState(false);
   const [scanFeedback, setScanFeedback] = useState<string | null>(null);
+  const [storiesVersion, setStoriesVersion] = useState<number>(() =>
+    areStoryBodiesLoaded() ? 1 : 0
+  );
+  const [isLoadingStoryBodies, setIsLoadingStoryBodies] = useState<boolean>(
+    () => !areStoryBodiesLoaded()
+  );
+
+  useEffect(() => {
+    if (areStoryBodiesLoaded()) {
+      setIsLoadingStoryBodies(false);
+      return;
+    }
+    let cancelled = false;
+    const unsub = subscribeStoryBodies(() => {
+      if (!cancelled) {
+        setStoriesVersion((v) => v + 1);
+        setIsLoadingStoryBodies(false);
+      }
+    });
+    loadAllStoryBodies()
+      .then(() => {
+        if (!cancelled) {
+          setStoriesVersion((v) => v + 1);
+          setIsLoadingStoryBodies(false);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setIsLoadingStoryBodies(false);
+        }
+      });
+    return () => {
+      cancelled = true;
+      unsub();
+    };
+  }, []);
 
   const ownerHeaders = useMemo(() => {
     const headers: Record<string, string> = {
@@ -155,8 +198,11 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     };
   }, [isAdmin, ownerHeaders]);
 
-  // Sync external deep-link route changes (e.g. popstate / search modal / tab reset)
+  // Sync external deep-link route changes (e.g. popstate / search modal / daily story popup / tab reset)
   useEffect(() => {
+    if (initialLanguage) {
+      setSelectedLanguage(initialLanguage);
+    }
     if (initialStoryCode) {
       const found = CHILDREN_STORIES_MASTER.find(
         (s) => s.story_code.toUpperCase() === initialStoryCode.toUpperCase()
@@ -181,7 +227,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       setSelectedCategoryCode(null);
       setSelectedStoryCode(null);
     }
-  }, [initialCategoryCode, initialStoryCode]);
+  }, [initialCategoryCode, initialStoryCode, initialLanguage]);
 
   const storiesByCategory = useMemo(() => {
     const map = new Map<string, StoryRecord[]>();
@@ -194,7 +240,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       }
     }
     return map;
-  }, []);
+  }, [storiesVersion]);
 
   const expandedSearch = useMemo(
     () => expandStorySearchQuery(searchQuery),
@@ -205,7 +251,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   const indexedStories = useMemo(() => {
     if (!expandedSearch.normalizedQuery) return [];
     return CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s));
-  }, [expandedSearch.normalizedQuery]);
+  }, [expandedSearch.normalizedQuery, storiesVersion]);
 
   const indexedByCategory = useMemo(() => {
     const map = new Map<string, typeof indexedStories>();
@@ -249,7 +295,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       CHILDREN_STORIES_MASTER.find((s) => s.story_code === selectedStoryCode) ||
       null
     );
-  }, [selectedStoryCode]);
+  }, [selectedStoryCode, storiesVersion]);
 
   const toContentItem = (story: StoryRecord): ContentItem => ({
     id: story.story_code,
@@ -343,7 +389,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
       prevStory: idx > 0 ? list[idx - 1] : null,
       nextStory: idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null,
     };
-  }, [selectedStory]);
+  }, [selectedStory, storiesVersion]);
 
   // Filtered categories & quick-matched headings when searching (with semantic synonym clusters & relevance ranking)
   const filteredCategories = useMemo(() => {
@@ -861,6 +907,13 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                     </div>
                   )}
                 </div>
+              ) : isLoadingStoryBodies ? (
+                <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-6 sm:p-8 flex items-center justify-center gap-3 text-sky-700">
+                  <Loader2 className="w-5 h-5 animate-spin shrink-0" />
+                  <span className="text-sm font-semibold">
+                    {isUrdu ? 'کہانی لوڈ ہو رہی ہے...' : 'Loading story text...'}
+                  </span>
+                </div>
               ) : (
                 <div className="rounded-2xl border border-slate-200 bg-slate-50/80 p-6 sm:p-8 space-y-3">
                   <div className="flex items-center gap-2.5 text-sky-700 font-bold text-sm sm:text-base">
@@ -1341,25 +1394,37 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   key={story.story_code}
                   onClick={() => handleOpenStory(story)}
                   dir={langBlock.dir}
-                  className={`p-3 rounded-xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-300 transition-colors cursor-pointer ${
+                  className={`p-3 rounded-xl bg-slate-50 hover:bg-sky-50 border border-slate-200/80 hover:border-sky-300 transition-colors cursor-pointer flex items-center gap-3 ${
                     langBlock.dir === 'rtl' ? 'text-right' : 'text-left'
                   }`}
                 >
-                  <span
-                    className="block text-[11px] font-mono text-sky-700 font-bold"
-                    dir="ltr"
-                  >
-                    {story.category_code} · {story.story_code} · {langBlock.lang_code}
-                  </span>
-                  <span
-                    className={`block font-bold text-slate-900 mt-0.5 ${
-                      langBlock.dir === 'rtl'
-                        ? 'font-urdu text-lg leading-[2.1]'
-                        : 'text-sm'
-                    }`}
-                  >
-                    {langBlock.title}
-                  </span>
+                  {STORY_CHARACTER_IMAGES[story.story_code] && (
+                    <img
+                      src={STORY_CHARACTER_IMAGES[story.story_code]}
+                      alt={langBlock.title}
+                      loading="lazy"
+                      decoding="async"
+                      referrerPolicy="no-referrer"
+                      className="w-14 h-11 rounded-lg object-cover border border-slate-200 shrink-0"
+                    />
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <span
+                      className="block text-[11px] font-mono text-sky-700 font-bold"
+                      dir="ltr"
+                    >
+                      {story.category_code} · {story.story_code} · {langBlock.lang_code}
+                    </span>
+                    <span
+                      className={`block font-bold text-slate-900 mt-0.5 ${
+                        langBlock.dir === 'rtl'
+                          ? 'font-urdu text-lg leading-[2.1]'
+                          : 'text-sm'
+                      }`}
+                    >
+                      {langBlock.title}
+                    </span>
+                  </div>
                 </button>
               );
             })}

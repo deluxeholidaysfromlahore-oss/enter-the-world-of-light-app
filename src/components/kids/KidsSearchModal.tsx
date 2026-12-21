@@ -1,7 +1,5 @@
-import React, { useState, useMemo } from 'react';
-import { Search, X, Sparkles, BookOpen, Gamepad2, PenTool, Compass, Star } from 'lucide-react';
-import { KIDS_LEARN_CATEGORIES, KIDS_STORIES_DATA, KIDS_PRACTICE_ITEMS } from '../../data/kidsData';
-import { DUA_NAZM_LIBRARY } from './KidsMusicSection';
+import React, { useState, useMemo, useEffect } from 'react';
+import { Search, X, BookOpen } from 'lucide-react';
 import { kidsAudio } from '../../services/kidsAudio';
 
 interface KidsSearchModalProps {
@@ -16,96 +14,115 @@ export const KidsSearchModal: React.FC<KidsSearchModalProps> = ({
   onSelectItem,
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
+  const [allSearchable, setAllSearchable] = useState<any[]>([]);
+  const [isLoadingIndex, setIsLoadingIndex] = useState(false);
 
-  // Collect all searchable internal items
-  const allSearchable = useMemo(() => {
-    const list: any[] = [];
+  // Lazy-load search data only when modal opens so Kids Mode startup stays ultra-light
+  useEffect(() => {
+    if (!isOpen || allSearchable.length > 0) return;
+    let cancelled = false;
+    setIsLoadingIndex(true);
 
-    // Lessons
-    KIDS_LEARN_CATEGORIES.forEach((cat) => {
-      cat.items.forEach((item) => {
-        list.push({
-          id: item.id,
-          title: item.title,
-          titleUrdu: item.titleUrdu,
-          category: cat.name,
-          categoryUrdu: cat.nameUrdu,
-          emoji: item.emoji,
-          description: item.description,
-          type: 'learn',
-          itemRef: item,
+    Promise.all([
+      import('../../data/kidsExpandedLearn'),
+      import('../../data/kidsStories'),
+      import('../../data/kidsPracticeData'),
+      import('../../data/kidsAudioLibraryData'),
+    ])
+      .then(([learnMod, storiesMod, practiceMod, audioMod]) => {
+        if (cancelled) return;
+        const list: any[] = [];
+
+        learnMod.ALL_KIDS_LEARN_CATEGORIES.forEach((cat) => {
+          cat.items.forEach((item) => {
+            list.push({
+              id: item.id,
+              title: item.title,
+              titleUrdu: item.titleUrdu,
+              category: cat.name,
+              categoryUrdu: cat.nameUrdu,
+              emoji: item.emoji,
+              description: item.description,
+              type: 'learn',
+              itemRef: item,
+            });
+          });
         });
+
+        storiesMod.ALL_KIDS_STORIES.forEach((st) => {
+          list.push({
+            id: st.id,
+            title: st.title,
+            titleUrdu: st.titleUrdu,
+            category: st.category,
+            categoryUrdu: 'کہانی',
+            emoji: '✨',
+            description: st.description,
+            type: 'stories',
+            itemRef: st,
+          });
+        });
+
+        practiceMod.ALL_KIDS_PRACTICE_ITEMS.forEach((pr) => {
+          list.push({
+            id: pr.id,
+            title: `${pr.name} (${pr.char})`,
+            titleUrdu: pr.nameUrdu,
+            category: 'Practice & Tracing',
+            categoryUrdu: 'خوش خطی',
+            emoji: pr.exampleEmoji,
+            description: pr.guideHint,
+            type: 'practice',
+            itemRef: pr,
+          });
+        });
+
+        const games = [
+          { id: 'gm-memory', title: 'Animal Memory Match', titleUrdu: 'میموری گیم', category: 'Play Arcade', emoji: '🃏', type: 'play' },
+          { id: 'gm-balloon', title: 'Color Balloon Pop', titleUrdu: 'غبارے پھوڑیں', category: 'Play Arcade', emoji: '🎈', type: 'play' },
+          { id: 'gm-count', title: 'Star Count Safari', titleUrdu: 'گنتی کا سفر', category: 'Play Arcade', emoji: '🔢', type: 'play' },
+          { id: 'gm-rhythm', title: 'Xylophone Beats', titleUrdu: 'موسیقی اور دھنیں', category: 'Play Arcade', emoji: '🎵', type: 'play' },
+          { id: 'gm-pattern', title: 'Think Patterns', titleUrdu: 'ذہنی معمہ', category: 'Think & Logic', emoji: '🧩', type: 'think' },
+        ];
+        games.forEach((g) => list.push(g));
+
+        audioMod.MASTER_AUDIO_LIBRARY_ITEMS.forEach((d) => {
+          list.push({
+            id: d.id,
+            title: d.title,
+            titleUrdu: d.titleUrdu,
+            category: d.categoryTitle,
+            categoryUrdu: d.contentType,
+            emoji: d.categoryEmoji,
+            description: d.romanDescription,
+            type: 'music',
+            itemRef: d,
+          });
+        });
+
+        setAllSearchable(list);
+      })
+      .finally(() => {
+        if (!cancelled) setIsLoadingIndex(false);
       });
-    });
 
-    // Stories
-    KIDS_STORIES_DATA.forEach((st) => {
-      list.push({
-        id: st.id,
-        title: st.title,
-        titleUrdu: st.titleUrdu,
-        category: st.category,
-        categoryUrdu: 'کہانی',
-        emoji: '✨',
-        description: st.description,
-        type: 'stories',
-        itemRef: st,
-      });
-    });
-
-    // Practice items
-    KIDS_PRACTICE_ITEMS.forEach((pr) => {
-      list.push({
-        id: pr.id,
-        title: `${pr.name} (${pr.char})`,
-        titleUrdu: pr.nameUrdu,
-        category: 'Practice & Tracing',
-        categoryUrdu: 'خوش خطی',
-        emoji: pr.exampleEmoji,
-        description: pr.guideHint,
-        type: 'practice',
-        itemRef: pr,
-      });
-    });
-
-    // Games
-    const games = [
-      { id: 'gm-memory', title: 'Animal Memory Match', titleUrdu: 'میموری گیم', category: 'Play Arcade', emoji: '🃏', type: 'play' },
-      { id: 'gm-balloon', title: 'Color Balloon Pop', titleUrdu: 'غبارے پھوڑیں', category: 'Play Arcade', emoji: '🎈', type: 'play' },
-      { id: 'gm-count', title: 'Star Count Safari', titleUrdu: 'گنتی کا سفر', category: 'Play Arcade', emoji: '🔢', type: 'play' },
-      { id: 'gm-rhythm', title: 'Xylophone Beats', titleUrdu: 'موسیقی اور دھنیں', category: 'Play Arcade', emoji: '🎵', type: 'play' },
-      { id: 'gm-pattern', title: 'Think Patterns', titleUrdu: 'ذہنی معمہ', category: 'Think & Logic', emoji: '🧩', type: 'think' },
-    ];
-    games.forEach((g) => list.push(g));
-
-    // Dua, Azkar & Nazm tracks (Audio Type A & B)
-    DUA_NAZM_LIBRARY.forEach((d) => {
-      list.push({
-        id: d.id,
-        title: d.title,
-        titleUrdu: d.titleUrdu,
-        category: d.categoryTitle,
-        categoryUrdu: d.contentType,
-        emoji: d.categoryEmoji,
-        description: d.romanDescription,
-        type: 'music',
-        itemRef: d,
-      });
-    });
-
-    return list;
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, allSearchable.length]);
 
   const results = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
     if (!q) return [];
-    return allSearchable.filter(
-      (item) =>
-        item.title.toLowerCase().includes(q) ||
-        (item.titleUrdu && item.titleUrdu.includes(q)) ||
-        (item.category && item.category.toLowerCase().includes(q)) ||
-        (item.description && item.description.toLowerCase().includes(q))
-    ).slice(0, 10);
+    return allSearchable
+      .filter(
+        (item) =>
+          item.title.toLowerCase().includes(q) ||
+          (item.titleUrdu && item.titleUrdu.includes(q)) ||
+          (item.category && item.category.toLowerCase().includes(q)) ||
+          (item.description && item.description.toLowerCase().includes(q))
+      )
+      .slice(0, 10);
   }, [searchTerm, allSearchable]);
 
   if (!isOpen) return null;
@@ -142,8 +159,8 @@ export const KidsSearchModal: React.FC<KidsSearchModalProps> = ({
 
         {/* Quick Tag Suggestions if search is empty */}
         {!searchTerm && (
-          <div className="space-y-2 py-2">
-            <span className="text-xs font-black uppercase text-sky-800 tracking-wider">
+          <div className="space-y-3 py-2">
+            <span className="text-xs font-black uppercase text-sky-800 tracking-wider block">
               Popular Safe Topics:
             </span>
             <div className="flex flex-wrap gap-2">
@@ -151,24 +168,53 @@ export const KidsSearchModal: React.FC<KidsSearchModalProps> = ({
                 <button
                   key={tag}
                   onClick={() => setSearchTerm(tag)}
-                  className="px-3 py-1.5 bg-sky-50 hover:bg-sky-100 text-sky-900 rounded-xl text-xs font-bold border border-sky-200 transition-colors"
+                  className="px-3 py-1.5 bg-sky-50 hover:bg-sky-100 text-sky-900 rounded-xl text-xs font-bold border border-sky-200 transition-colors cursor-pointer"
                 >
                   {tag}
                 </button>
               ))}
             </div>
+
+            <button
+              onClick={() => {
+                kidsAudio.playPopSound();
+                onSelectItem({ id: 'open-stories-library' }, 'stories_library');
+                onClose();
+              }}
+              className="w-full mt-1 p-3 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-black flex items-center justify-between gap-2 shadow-sm transition-colors cursor-pointer"
+            >
+              <span className="flex items-center gap-2">
+                <BookOpen className="w-4 h-4" />
+                <span>Read More Stories (مزید کہانیاں)</span>
+              </span>
+              <span>Open →</span>
+            </button>
           </div>
         )}
 
         {/* Results List */}
         <div className="flex-1 overflow-y-auto space-y-2 pr-1">
-          {searchTerm && results.length === 0 ? (
-            <div className="text-center py-10 space-y-2 text-slate-400">
+          {searchTerm && isLoadingIndex ? (
+            <div className="text-center py-8 text-xs font-bold text-slate-500">
+              Searching safe kids library...
+            </div>
+          ) : searchTerm && results.length === 0 ? (
+            <div className="text-center py-8 space-y-3 text-slate-400">
               <div className="text-3xl">🔍</div>
               <h4 className="text-sm font-black text-slate-700">No match found</h4>
               <p className="text-xs text-slate-500">
-                Try searching for "Lion", "Alif", "Numbers", or "Story".
+                Try searching for "Lion", "Alif", "Numbers", or browse the full stories library.
               </p>
+              <button
+                onClick={() => {
+                  kidsAudio.playPopSound();
+                  onSelectItem({ id: 'open-stories-library' }, 'stories_library');
+                  onClose();
+                }}
+                className="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-black cursor-pointer"
+              >
+                📖 Browse Read More Stories
+              </button>
             </div>
           ) : (
             results.map((res) => (

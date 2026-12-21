@@ -25,11 +25,7 @@ import {
 } from 'lucide-react';
 import { ContentItem } from '../../types';
 import { KidsSectionType, KidsStoryItem } from '../../types/kids';
-import {
-  KIDS_PRACTICE_ITEMS,
-  KIDS_STORIES_DATA,
-  KIDS_DAILY_QUESTS,
-} from '../../data/kidsData';
+import { KIDS_DAILY_QUESTS } from '../../data/kidsCoreData';
 import { kidsAudio, KIDS_SUPPORTED_LANGUAGES, KidsVoiceLang } from '../../services/kidsAudio';
 import { kidsStorage } from '../../services/kidsStorage';
 import { KidsThemeProvider, useKidsTheme } from '../../services/kidsTheme';
@@ -55,6 +51,7 @@ import { KidsAudioButton } from '../kids/KidsAudioButton';
 import { FooterSocialLinks } from '../common/FooterSocialLinks';
 import { User as FirebaseUser } from 'firebase/auth';
 const KidsVideoLessonsSection = lazy(() => import('../kids/KidsVideoLessonsSection').then((m) => ({ default: m.KidsVideoLessonsSection })));
+const KidsStoriesGridSection = lazy(() => import('../kids/KidsStoriesGridSection').then((m) => ({ default: m.KidsStoriesGridSection })));
 const ChildrenStoriesLibrary = lazy(() => import('../stories/ChildrenStoriesLibrary').then((m) => ({ default: m.ChildrenStoriesLibrary })));
 
 interface KidsModeScreenProps {
@@ -281,7 +278,11 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
   };
 
   const handleOpenFromSearch = (item: any, type: string) => {
-    if (type === 'stories') {
+    if (type === 'stories_library') {
+      setActiveStory(null);
+      setStoryLengthFilter('library');
+      setActiveSection('stories');
+    } else if (type === 'stories') {
       setActiveStory(item);
     } else if (type === 'learn') {
       setActiveSection('learn');
@@ -672,10 +673,7 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                     Trace English letters, Urdu Haroof-e-Tahajji, and numbers with finger or mouse!
                   </p>
                 </div>
-                <KidsTracingCanvas
-                  items={KIDS_PRACTICE_ITEMS}
-                  onEarnStar={handleEarnStar}
-                />
+                <KidsTracingCanvas onEarnStar={handleEarnStar} />
               </div>
             )}
 
@@ -692,7 +690,7 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                 </div>
 
                 {/* Story Length Filter Tabs */}
-                <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none justify-start sm:justify-center">
+                <div className="flex flex-wrap items-center gap-1.5 pb-1 justify-center">
                   {[
                     { id: 'all', label: 'All Stories (تمام کہانیاں)', icon: '📚' },
                     { id: '3min', label: '3-Min Quick (مختصر)', icon: '⚡' },
@@ -753,111 +751,15 @@ const KidsModeScreenContent: React.FC<KidsModeScreenProps> = ({
                     />
                   </Suspense>
                 ) : (
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                  {KIDS_STORIES_DATA.filter((st) => {
-                    if (storyLengthFilter === 'all') return true;
-                    return st.lengthCategory === storyLengthFilter;
-                  }).map((st) => {
-                    const isFav = !!storyFavorites[st.id];
-                    const isSaved = !!storyBookmarks[st.id];
-
-                    return (
-                      <div
-                        key={st.id}
-                        className="bg-white rounded-3xl p-5 border-2 border-slate-200/80 hover:border-slate-300 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4"
-                      >
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="px-2.5 py-1 bg-slate-50 text-slate-700 text-[10px] font-black rounded-xl border border-slate-200">
-                              {st.category}
-                            </span>
-
-                            {/* Action buttons: Favorite & Bookmark */}
-                            <div className="flex items-center gap-1">
-                              <button
-                                onClick={(e) => handleStoryFav(st, e)}
-                                className={`p-1.5 rounded-xl border transition-colors ${
-                                  isFav
-                                    ? 'bg-rose-50 text-rose-600 border-rose-200'
-                                    : 'bg-slate-50 text-slate-400 hover:text-rose-500 border-slate-200'
-                                }`}
-                                title={isFav ? 'Remove Favorite' : 'Save to Favorites'}
-                              >
-                                <Heart className={`w-3.5 h-3.5 ${isFav ? 'fill-rose-500' : ''}`} />
-                              </button>
-
-                              <button
-                                onClick={(e) => handleStorySave(st, e)}
-                                className={`p-1.5 rounded-xl border transition-colors ${
-                                  isSaved
-                                    ? 'bg-sky-100 text-sky-700 border-sky-300'
-                                    : 'bg-slate-50 text-slate-400 hover:text-sky-600 border-slate-200'
-                                }`}
-                                title={isSaved ? 'Remove Bookmark' : 'Save Story'}
-                              >
-                                <Bookmark className={`w-3.5 h-3.5 ${isSaved ? 'fill-sky-600' : ''}`} />
-                              </button>
-
-                              <span className="text-xs font-bold text-amber-600 pl-1">
-                                +{st.rewardStars}⭐
-                              </span>
-                            </div>
-                          </div>
-
-                          <h3 className="text-base sm:text-lg font-black text-slate-900 leading-snug">
-                            {st.title}
-                          </h3>
-
-                          <h4 className="text-sm font-bold text-slate-700 font-urdu text-right">
-                            {st.titleUrdu}
-                          </h4>
-
-                          <p className="text-xs text-slate-600 line-clamp-2">
-                            {st.description}
-                          </p>
-                        </div>
-
-                        <div className="pt-2 flex items-center justify-between border-t border-slate-100">
-                          <KidsAudioButton
-                            textToSpeak={`${st.title}. ${st.description}`}
-                            lang="en"
-                            label="Preview"
-                            size="sm"
-                            className="bg-slate-50 text-slate-800 border-slate-200"
-                          />
-
-                          <button
-                            onClick={() => {
-                              kidsAudio.playPopSound();
-                              kidsStorage.addRecentlyViewed({
-                                contentId: st.id,
-                                title: st.title,
-                                titleUrdu: st.titleUrdu,
-                                category: 'Stories',
-                                type: 'story',
-                                emoji: '✨',
-                              });
-                              kidsStorage.updateContinueLearning({
-                                contentId: st.id,
-                                title: st.title,
-                                titleUrdu: st.titleUrdu,
-                                category: 'Stories',
-                                section: 'stories',
-                                progressPercent: 50,
-                                emoji: '✨',
-                              });
-                              setActiveStory(st);
-                            }}
-                            className={`px-4 py-2 bg-gradient-to-r ${currentTheme.gradient} hover:opacity-90 active:scale-95 text-white font-black text-xs rounded-xl shadow-sm transition-all flex items-center gap-1`}
-                          >
-                            <span>Read & Listen</span>
-                            <ChevronRight className="w-3.5 h-3.5" />
-                          </button>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
+                  <KidsStoriesGridSection
+                    lengthFilter={storyLengthFilter}
+                    themeGradient={currentTheme.gradient}
+                    storyFavorites={storyFavorites}
+                    storyBookmarks={storyBookmarks}
+                    onToggleFavorite={handleStoryFav}
+                    onToggleBookmark={handleStorySave}
+                    onOpenStory={(st) => setActiveStory(st)}
+                  />
                 )}
               </div>
             )}

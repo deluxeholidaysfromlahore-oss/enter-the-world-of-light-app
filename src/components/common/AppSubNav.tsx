@@ -12,6 +12,7 @@ import {
   Compass,
   Baby,
   Bot,
+  Info,
   ChevronLeft,
   ChevronRight,
 } from 'lucide-react';
@@ -51,6 +52,7 @@ export const AppSubNav: React.FC<AppSubNavProps> = ({
     { s: 'daily', label: 'Daily Sparks', labelUrdu: 'روزانہ', icon: Calendar, accentColor: 'bg-teal-600' },
     { s: 'explore', label: 'Explore', labelUrdu: 'دریافت', icon: Compass, accentColor: 'bg-cyan-600' },
     { s: 'ai', label: 'AI Helper', labelUrdu: 'اے آئی', icon: Bot, accentColor: 'bg-purple-600' },
+    { s: 'about', label: 'About', labelUrdu: 'تعارف', icon: Info, accentColor: 'bg-slate-800' },
     { s: 'kids', label: 'Kids Portal', labelUrdu: 'بچے', icon: Baby, accentColor: 'bg-amber-500', isKids: true },
   ];
 

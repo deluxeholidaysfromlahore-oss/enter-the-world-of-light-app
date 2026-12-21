@@ -3,6 +3,7 @@ import http from "http";
 import path from "path";
 import fs from "fs";
 import crypto from "crypto";
+import zlib from "zlib";
 import { fileURLToPath } from "url";
 import dotenv from "dotenv";
 import { GoogleGenAI } from "@google/genai";
@@ -1557,6 +1558,181 @@ app.post("/api/stories/copyright-save-tick", (req, res) => {
   }
 });
 
+// Single-request cached bundle of all 401 story batch records (eliminates 81 parallel ESM JSON imports)
+let cachedMasterBatchesRaw: Buffer | null = null;
+let cachedMasterBatchesGzip: Buffer | null = null;
+let cachedMasterBatchesMtime = 0;
+
+app.get("/api/stories/master-batches", (req, res) => {
+  try {
+    const batchesDir = path.join(process.cwd(), "children-stories", "batches");
+    const dirStat = fs.existsSync(batchesDir) ? fs.statSync(batchesDir) : null;
+    const latestMtime = dirStat ? dirStat.mtimeMs : 0;
+
+    if (!cachedMasterBatchesRaw || !cachedMasterBatchesGzip || latestMtime > cachedMasterBatchesMtime) {
+      const stories: any[] = [];
+      if (fs.existsSync(batchesDir)) {
+        const files = fs
+          .readdirSync(batchesDir)
+          .filter((f) => /^batch-.*\.json$/i.test(f))
+          .sort();
+
+        for (const file of files) {
+          const raw = JSON.parse(fs.readFileSync(path.join(batchesDir, file), "utf-8"));
+          const list = Array.isArray(raw) ? raw : raw && Array.isArray(raw.stories) ? raw.stories : [];
+          for (const item of list) {
+            if (item && item.story_code) {
+              stories.push(item);
+            }
+          }
+        }
+      }
+
+      cachedMasterBatchesRaw = Buffer.from(JSON.stringify({ success: true, count: stories.length, stories }), "utf-8");
+      cachedMasterBatchesGzip = zlib.gzipSync(cachedMasterBatchesRaw, { level: 6 });
+      cachedMasterBatchesMtime = latestMtime;
+    }
+
+    res.setHeader("Content-Type", "application/json; charset=utf-8");
+    res.setHeader("Cache-Control", "public, max-age=300");
+    res.setHeader("Vary", "Accept-Encoding");
+
+    const acceptEncoding = String(req.headers["accept-encoding"] || "");
+    if (acceptEncoding.includes("gzip") && cachedMasterBatchesGzip) {
+      res.setHeader("Content-Encoding", "gzip");
+      return res.status(200).send(cachedMasterBatchesGzip);
+    }
+    return res.status(200).send(cachedMasterBatchesRaw);
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Failed to load story batches" });
+  }
+});
+
+// Lightweight daily story spotlight endpoint (<1KB) to keep initial boot tiny
+let cachedSpotlightMeta: {
+  topics: Array<{ category_code: string; story_code: string; en: string; ur: string; rmu: string }>;
+  descriptions: Record<string, { en: string; ur: string; rmu: string }>;
+  categories: Map<string, { category_name_en: string; category_name_ur: string; category_name_rmu: string }>;
+  imageByCode: Map<string, string>;
+} | null = null;
+
+function getSpotlightMeta() {
+  if (cachedSpotlightMeta) return cachedSpotlightMeta;
+  const root = process.cwd();
+  const catsPath = path.join(root, "children-stories", "categories", "categories.json");
+  const topicsPath = path.join(root, "children-stories", "categories", "topics-index.json");
+  const catalogPath = path.join(root, "public", "storage", "stories_blogger_catalog.json");
+
+  const categories = new Map<string, { category_name_en: string; category_name_ur: string; category_name_rmu: string }>();
+  if (fs.existsSync(catsPath)) {
+    const rawCats = JSON.parse(fs.readFileSync(catsPath, "utf-8"));
+    for (const c of rawCats.categories || []) {
+      if (c?.category_code) categories.set(c.category_code, c);
+    }
+  }
+
+  let topics: Array<{ category_code: string; story_code: string; en: string; ur: string; rmu: string }> = [];
+  let descriptions: Record<string, { en: string; ur: string; rmu: string }> = {};
+  if (fs.existsSync(topicsPath)) {
+    const rawTopics = JSON.parse(fs.readFileSync(topicsPath, "utf-8"));
+    topics = rawTopics.topics || [];
+    descriptions = rawTopics.descriptions || {};
+  }
+
+  const imageByCode = new Map<string, string>();
+  if (fs.existsSync(catalogPath)) {
+    const rawCatalog = JSON.parse(fs.readFileSync(catalogPath, "utf-8"));
+    for (const s of rawCatalog.stories || []) {
+      if (s?.storyCode && s?.backendImagePath) {
+        imageByCode.set(String(s.storyCode).toUpperCase(), s.backendImagePath);
+      }
+    }
+  }
+
+  cachedSpotlightMeta = { topics, descriptions, categories, imageByCode };
+  return cachedSpotlightMeta;
+}
+
+app.get("/api/stories/spotlight-today", (req, res) => {
+  try {
+    const meta = getSpotlightMeta();
+    const totalStories = meta.topics.length;
+    if (totalStories === 0) {
+      return res.json({ success: false, error: "No topics available" });
+    }
+
+    const DAY_MS = 24 * 60 * 60 * 1000;
+    const ROTATION_EPOCH_DAY = Math.floor(Date.UTC(2026, 11, 21) / DAY_MS);
+    const LANG_SEQ = ["en", "ur", "rmu"] as const;
+    const LANG_LABELS: Record<(typeof LANG_SEQ)[number], { label: string; short: string }> = {
+      en: { label: "English", short: "EN" },
+      ur: { label: "اردو", short: "UR" },
+      rmu: { label: "Roman Urdu", short: "RMU" },
+    };
+
+    const rawDay = Number(req.query.day);
+    const now = new Date();
+    const dayNumber =
+      Number.isFinite(rawDay) && rawDay > 0
+        ? Math.floor(rawDay)
+        : Math.floor(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) / DAY_MS);
+
+    const totalSteps = totalStories * LANG_SEQ.length;
+    const stepOffset = (((dayNumber - ROTATION_EPOCH_DAY) % totalSteps) + totalSteps) % totalSteps;
+    const storyIndex = Math.floor(stepOffset / LANG_SEQ.length);
+    const langIndex = stepOffset % LANG_SEQ.length;
+    const language = LANG_SEQ[langIndex];
+    const topic = meta.topics[storyIndex];
+    const cat = meta.categories.get(topic.category_code);
+    const descMeta = meta.descriptions[topic.category_code];
+
+    const heading =
+      language === "ur" ? topic.ur || topic.en : language === "rmu" ? topic.rmu || topic.en : topic.en;
+    const categoryName =
+      language === "ur"
+        ? cat?.category_name_ur || cat?.category_name_en || topic.category_code
+        : language === "rmu"
+        ? cat?.category_name_rmu || cat?.category_name_en || topic.category_code
+        : cat?.category_name_en || topic.category_code;
+    const categoryDescription =
+      language === "ur"
+        ? descMeta?.ur || descMeta?.en || ""
+        : language === "rmu"
+        ? descMeta?.rmu || descMeta?.en || ""
+        : descMeta?.en || "";
+
+    const nextStepOffset = (stepOffset + 1) % totalSteps;
+    const nextStoryIndex = Math.floor(nextStepOffset / LANG_SEQ.length);
+    const nextLang = LANG_SEQ[nextStepOffset % LANG_SEQ.length];
+    const nextTopic = meta.topics[nextStoryIndex];
+    const nextLabel =
+      nextStoryIndex === storyIndex
+        ? LANG_LABELS[nextLang].label
+        : `${nextTopic.story_code} · ${LANG_LABELS[nextLang].short}`;
+
+    res.setHeader("Cache-Control", "public, max-age=300");
+    return res.json({
+      success: true,
+      story: {
+        storyCode: topic.story_code,
+        storyIndex,
+        totalStories,
+        categoryCode: topic.category_code,
+        language,
+        languageLabel: LANG_LABELS[language].label,
+        heading,
+        categoryName,
+        categoryDescription,
+        imageUrl: meta.imageByCode.get(topic.story_code.toUpperCase()) || "",
+        isRtl: language === "ur",
+        nextLabel,
+      },
+    });
+  } catch (error: any) {
+    return res.status(500).json({ success: false, error: error?.message || "Failed to load daily story spotlight" });
+  }
+});
+
 // Backend Stories & Images Auto-Sync Catalog Routes (for Blogger & Automation)
 app.get("/api/stories/backend-catalog", (req, res) => {
   try {
@@ -1597,6 +1773,98 @@ app.post("/api/stories/sync-backend", (_req, res) => {
     });
   } catch (error: any) {
     return res.status(500).json({ success: false, error: error?.message || "Story backend sync failed" });
+  }
+});
+
+// Unified Official Publications Hub status & 1-click backend sync
+app.get("/api/hub/status", (_req, res) => {
+  try {
+    const catalog = getStoryBackendCatalog();
+    const seoSummary = getSeoAuditSummary();
+    const triads = getCrossPromotionTriads();
+    const ledger = getStoryBloggerLedger();
+
+    return res.json({
+      success: true,
+      updatedAt: catalog.updatedAt,
+      summary: {
+        totalCategories: catalog.summary.totalCategories,
+        totalStories: catalog.summary.totalStories,
+        totalWithImages: catalog.summary.totalWithImages,
+        totalBloggerReady: catalog.summary.totalBloggerReady,
+        totalSeoKeywords: seoSummary.totalKeywords,
+        totalTriads: triads.length,
+        publishedBlogPosts: Object.keys(ledger.stories || {}).length,
+      },
+      blogs: {
+        primary: "https://entertheworldoflightandlaughter.blogspot.com",
+        insights: "https://entertheworldoflightinsights.blogspot.com",
+      },
+    });
+  } catch (error: any) {
+    return res.status(500).json({
+      success: false,
+      error: error?.message || "Failed to load publications hub status",
+    });
+  }
+});
+
+app.post("/api/hub/one-click-sync", async (_req, res) => {
+  try {
+    // 1. Re-sync all 401 stories, 63 categories & 401 images into the Blogger-ready backend catalog
+    const snapshot = syncStoriesToBackend();
+
+    // 2. Bust in-memory caches so clients get the freshest story payloads immediately
+    cachedMasterBatchesRaw = null;
+    cachedMasterBatchesGzip = null;
+    cachedMasterBatchesMtime = 0;
+    cachedSpotlightMeta = null;
+
+    // 3. Refresh SEO keyword discovery & cross-promotion links (gracefully degrades if AI key absent/quota limited)
+    let seoResult: {
+      newKeywordsAdded?: number;
+      keywordsUpgraded?: number;
+      changesLogged?: number;
+      message?: string;
+    } | null = null;
+    let seoNote = "SEO discovery cycle skipped";
+    try {
+      const cycle = await runSeoDiscoveryCycle(ai);
+      seoResult = cycle;
+      seoNote = cycle?.message || "SEO keywords & cross-links refreshed";
+    } catch (seoErr: any) {
+      seoNote = `Catalog synced; SEO cycle note: ${seoErr?.message || "skipped"}`;
+    }
+
+    const seoSummary = getSeoAuditSummary();
+    const triads = getCrossPromotionTriads();
+    const ledger = getStoryBloggerLedger();
+
+    return res.json({
+      success: true,
+      syncedAt: new Date().toISOString(),
+      message: `Synced ${snapshot.summary.totalStories} stories, ${snapshot.summary.totalWithImages} images, ${seoSummary.totalKeywords} SEO keywords & ${triads.length} cross-links.`,
+      seoNote,
+      seoDelta: {
+        newKeywordsAdded: seoResult?.newKeywordsAdded || 0,
+        keywordsUpgraded: seoResult?.keywordsUpgraded || 0,
+        changesLogged: seoResult?.changesLogged || 0,
+      },
+      summary: {
+        totalCategories: snapshot.summary.totalCategories,
+        totalStories: snapshot.summary.totalStories,
+        totalWithImages: snapshot.summary.totalWithImages,
+        totalBloggerReady: snapshot.summary.totalBloggerReady,
+        totalSeoKeywords: seoSummary.totalKeywords,
+        totalTriads: triads.length,
+        publishedBlogPosts: Object.keys(ledger.stories || {}).length,
+      },
+    });
+  } catch (error: any) {
+    return res.status(500).json({
+      success: false,
+      error: error?.message || "One-click publications hub sync failed",
+    });
   }
 });
 

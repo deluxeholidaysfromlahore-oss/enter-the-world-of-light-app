@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { BookOpen, Clock, LayoutGrid, ScrollText, Library } from 'lucide-react';
 import { ContentItem } from '../../types';
+import { StoryLanguageCode } from '../../types/stories';
 import { SectionHeader } from '../common/SectionHeader';
 import { STORIES_ITEMS } from '../../data/mockData';
 import { STORIES_PROFILES } from '../../data/directoryData';
@@ -15,6 +16,7 @@ interface StoriesScreenProps {
   ownerEmail?: string;
   initialCategoryCode?: string | null;
   initialStoryCode?: string | null;
+  initialLanguage?: StoryLanguageCode | null;
   onStoryRouteChange?: (categoryCode: string | null, storyCode: string | null) => void;
 }
 
@@ -26,6 +28,7 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
   ownerEmail,
   initialCategoryCode = null,
   initialStoryCode = null,
+  initialLanguage = null,
   onStoryRouteChange,
 }) => {
   const [activeTab, setActiveTab] = useState<'library' | 'directory' | 'feed'>('library');
@@ -118,6 +121,7 @@ export const StoriesScreen: React.FC<StoriesScreenProps> = ({
           ownerEmail={ownerEmail}
           initialCategoryCode={initialCategoryCode}
           initialStoryCode={initialStoryCode}
+          initialLanguage={initialLanguage}
           onRouteChange={onStoryRouteChange}
         />
       ) : activeTab === 'directory' ? (

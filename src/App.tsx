@@ -3,42 +3,45 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect, lazy, Suspense } from 'react';
+import React, { useState, useEffect, Suspense } from 'react';
 import { User } from 'firebase/auth';
 import { ScreenType, ContentItem } from './types';
+import { StoryLanguageCode } from './types/stories';
+import { lazyWithRetry } from './utils/lazyWithRetry';
 import { Header } from './components/common/Header';
 import { AppSubNav } from './components/common/AppSubNav';
 import { BottomNav } from './components/common/BottomNav';
 import { BrandLogo } from './components/common/BrandLogo';
 import { HomeScreen } from './components/screens/HomeScreen';
 import { SEOHead } from './components/common/SEOHead';
-import { BlogPromotionHub } from './components/common/BlogPromotionHub';
 import { FooterSocialLinks } from './components/common/FooterSocialLinks';
 
-// Code-split secondary screens & heavy modals so initial boot only loads HomeScreen
-const SplashScreen = lazy(() => import('./components/screens/SplashScreen').then((m) => ({ default: m.SplashScreen })));
-const LearnScreen = lazy(() => import('./components/screens/LearnScreen').then((m) => ({ default: m.LearnScreen })));
-const PlayScreen = lazy(() => import('./components/screens/PlayScreen').then((m) => ({ default: m.PlayScreen })));
-const PracticeScreen = lazy(() => import('./components/screens/PracticeScreen').then((m) => ({ default: m.PracticeScreen })));
-const ExploreScreen = lazy(() => import('./components/screens/ExploreScreen').then((m) => ({ default: m.ExploreScreen })));
-const PoetryScreen = lazy(() => import('./components/screens/PoetryScreen').then((m) => ({ default: m.PoetryScreen })));
-const StoriesScreen = lazy(() => import('./components/screens/StoriesScreen').then((m) => ({ default: m.StoriesScreen })));
-const VideosScreen = lazy(() => import('./components/screens/VideosScreen').then((m) => ({ default: m.VideosScreen })));
-const ShortsScreen = lazy(() => import('./components/screens/ShortsScreen').then((m) => ({ default: m.ShortsScreen })));
-const DailyScreen = lazy(() => import('./components/screens/DailyScreen').then((m) => ({ default: m.DailyScreen })));
-const ProfileScreen = lazy(() => import('./components/screens/ProfileScreen').then((m) => ({ default: m.ProfileScreen })));
-const KidsModeScreen = lazy(() => import('./components/screens/KidsModeScreen').then((m) => ({ default: m.KidsModeScreen })));
-const AIAssistantScreen = lazy(() => import('./components/screens/AIAssistantScreen').then((m) => ({ default: m.AIAssistantScreen })));
-const AdminPanelScreen = lazy(() => import('./components/screens/AdminPanelScreen').then((m) => ({ default: m.AdminPanelScreen })));
-const BloggerChatScreen = lazy(() => import('./components/chat/BloggerChatScreen').then((m) => ({ default: m.BloggerChatScreen })));
-const AdminLockGate = lazy(() => import('./components/common/AdminLockGate').then((m) => ({ default: m.AdminLockGate })));
-const ReaderModal = lazy(() => import('./components/common/ReaderModal').then((m) => ({ default: m.ReaderModal })));
-const VideoPlayerModal = lazy(() => import('./components/common/VideoPlayerModal').then((m) => ({ default: m.VideoPlayerModal })));
-const SearchModal = lazy(() => import('./components/common/SearchModal').then((m) => ({ default: m.SearchModal })));
-const NotificationModal = lazy(() => import('./components/common/NotificationModal').then((m) => ({ default: m.NotificationModal })));
-const AuthModal = lazy(() => import('./components/common/AuthModal').then((m) => ({ default: m.AuthModal })));
-const CacheCleanerModal = lazy(() => import('./components/common/CacheCleanerModal').then((m) => ({ default: m.CacheCleanerModal })));
-const DailyWisdomToast = lazy(() => import('./components/common/DailyWisdomToast').then((m) => ({ default: m.DailyWisdomToast })));
+// Code-split secondary screens & heavy modals with transient-network retry protection
+const SplashScreen = lazyWithRetry(() => import('./components/screens/SplashScreen').then((m) => ({ default: m.SplashScreen })));
+const LearnScreen = lazyWithRetry(() => import('./components/screens/LearnScreen').then((m) => ({ default: m.LearnScreen })));
+const PlayScreen = lazyWithRetry(() => import('./components/screens/PlayScreen').then((m) => ({ default: m.PlayScreen })));
+const PracticeScreen = lazyWithRetry(() => import('./components/screens/PracticeScreen').then((m) => ({ default: m.PracticeScreen })));
+const ExploreScreen = lazyWithRetry(() => import('./components/screens/ExploreScreen').then((m) => ({ default: m.ExploreScreen })));
+const PoetryScreen = lazyWithRetry(() => import('./components/screens/PoetryScreen').then((m) => ({ default: m.PoetryScreen })));
+const StoriesScreen = lazyWithRetry(() => import('./components/screens/StoriesScreen').then((m) => ({ default: m.StoriesScreen })));
+const VideosScreen = lazyWithRetry(() => import('./components/screens/VideosScreen').then((m) => ({ default: m.VideosScreen })));
+const ShortsScreen = lazyWithRetry(() => import('./components/screens/ShortsScreen').then((m) => ({ default: m.ShortsScreen })));
+const DailyScreen = lazyWithRetry(() => import('./components/screens/DailyScreen').then((m) => ({ default: m.DailyScreen })));
+const ProfileScreen = lazyWithRetry(() => import('./components/screens/ProfileScreen').then((m) => ({ default: m.ProfileScreen })));
+const KidsModeScreen = lazyWithRetry(() => import('./components/screens/KidsModeScreen').then((m) => ({ default: m.KidsModeScreen })));
+const AIAssistantScreen = lazyWithRetry(() => import('./components/screens/AIAssistantScreen').then((m) => ({ default: m.AIAssistantScreen })));
+const AdminPanelScreen = lazyWithRetry(() => import('./components/screens/AdminPanelScreen').then((m) => ({ default: m.AdminPanelScreen })));
+const AboutScreen = lazyWithRetry(() => import('./components/screens/AboutScreen').then((m) => ({ default: m.AboutScreen })));
+const BloggerChatScreen = lazyWithRetry(() => import('./components/chat/BloggerChatScreen').then((m) => ({ default: m.BloggerChatScreen })));
+const AdminLockGate = lazyWithRetry(() => import('./components/common/AdminLockGate').then((m) => ({ default: m.AdminLockGate })));
+const ReaderModal = lazyWithRetry(() => import('./components/common/ReaderModal').then((m) => ({ default: m.ReaderModal })));
+const VideoPlayerModal = lazyWithRetry(() => import('./components/common/VideoPlayerModal').then((m) => ({ default: m.VideoPlayerModal })));
+const SearchModal = lazyWithRetry(() => import('./components/common/SearchModal').then((m) => ({ default: m.SearchModal })));
+const NotificationModal = lazyWithRetry(() => import('./components/common/NotificationModal').then((m) => ({ default: m.NotificationModal })));
+const AuthModal = lazyWithRetry(() => import('./components/common/AuthModal').then((m) => ({ default: m.AuthModal })));
+const CacheCleanerModal = lazyWithRetry(() => import('./components/common/CacheCleanerModal').then((m) => ({ default: m.CacheCleanerModal })));
+const DailyWisdomToast = lazyWithRetry(() => import('./components/common/DailyWisdomToast').then((m) => ({ default: m.DailyWisdomToast })));
+const DailyStoryToast = lazyWithRetry(() => import('./components/common/DailyStoryToast').then((m) => ({ default: m.DailyStoryToast })));
 
 // Services
 import {
@@ -49,6 +52,10 @@ import {
   logWatchHistory,
 } from './services/firebase';
 import { dailyWisdomService, DailyWisdomSnapshot } from './services/dailyWisdomService';
+import {
+  dailyStorySpotlightService,
+  DailyStorySpotlightSnapshot,
+} from './services/dailyStorySpotlightService';
 import { readingProgressService } from './services/readingProgressService';
 
 const VALID_SCREENS: ScreenType[] = [
@@ -68,6 +75,7 @@ const VALID_SCREENS: ScreenType[] = [
   'ai',
   'blogger',
   'admin',
+  'about',
 ];
 
 function resolveScreenFromLocation(): ScreenType {
@@ -150,6 +158,7 @@ export default function App() {
   const [storyRoute, setStoryRoute] = useState<{
     categoryCode: string | null;
     storyCode: string | null;
+    language?: StoryLanguageCode | null;
   }>(() => resolveStoryRouteFromLocation());
   const [currentUser, setCurrentUser] = useState<User | null>(null);
   const [isAdminUnlocked, setIsAdminUnlocked] = useState<boolean>(false);
@@ -173,20 +182,35 @@ export default function App() {
     dailyWisdomService.getSnapshot()
   );
 
+  // Daily Story Spotlight state (opens right after Daily Wisdom is closed)
+  const [storySpotlightSnap, setStorySpotlightSnap] = useState<DailyStorySpotlightSnapshot>(() =>
+    dailyStorySpotlightService.getSnapshot()
+  );
+
   // Favorites state
   const [favorites, setFavorites] = useState<Record<string, boolean>>({
     'poet-1': true,
     'story-1': true,
   });
 
-  // Check for first visit of the calendar day & subscribe to Daily Wisdom updates
+  // Check for first visit of the calendar day & subscribe to Daily Wisdom + Daily Story updates
   useEffect(() => {
     const initialSnap = dailyWisdomService.checkAndTriggerFirstDailyVisit();
     setWisdomSnap(initialSnap);
     const unsubWisdom = dailyWisdomService.subscribe((snap) => {
       setWisdomSnap(snap);
     });
-    return () => unsubWisdom();
+    const unsubStory = dailyStorySpotlightService.subscribe((snap) => {
+      setStorySpotlightSnap(snap);
+    });
+    const rolloverInterval = window.setInterval(() => {
+      dailyStorySpotlightService.checkDayRollover();
+    }, 60 * 1000);
+    return () => {
+      unsubWisdom();
+      unsubStory();
+      window.clearInterval(rolloverInterval);
+    };
   }, []);
 
   // Sync browser Back/Forward navigation
@@ -285,11 +309,11 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleOpenStoryDeepLink = (storyCode: string) => {
+  const handleOpenStoryDeepLink = (storyCode: string, language?: StoryLanguageCode) => {
     const normalized = storyCode.toUpperCase();
     setIsKidsMode(false);
     setCurrentScreen('stories');
-    setStoryRoute({ categoryCode: null, storyCode: normalized });
+    setStoryRoute({ categoryCode: null, storyCode: normalized, language: language || null });
     try {
       const targetUrl = `/stories/${normalized}`;
       if (window.location.pathname !== targetUrl) {
@@ -426,8 +450,13 @@ export default function App() {
               ownerEmail={currentUser?.email || undefined}
               initialCategoryCode={storyRoute.categoryCode}
               initialStoryCode={storyRoute.storyCode}
+              initialLanguage={storyRoute.language || null}
               onStoryRouteChange={(categoryCode, storyCode) =>
-                setStoryRoute({ categoryCode, storyCode })
+                setStoryRoute((prev) => ({
+                  categoryCode,
+                  storyCode,
+                  language: prev.language || null,
+                }))
               }
             />
           )}
@@ -479,6 +508,13 @@ export default function App() {
                 onAdminVerified={() => setIsAdminUnlocked(true)}
               />
             ))}
+
+          {currentScreen === 'about' && (
+            <AboutScreen
+              onNavigate={handleNavigate}
+              onToggleKidsMode={handleToggleKidsMode}
+            />
+          )}
 
           {currentScreen === 'admin' &&
             (isAdmin ? (
@@ -557,16 +593,26 @@ export default function App() {
         {!isKidsMode && wisdomSnap.shouldShowBanner && (
           <DailyWisdomToast
             snapshot={wisdomSnap}
+            onDismiss={() => dailyStorySpotlightService.triggerAfterWisdomDismiss()}
+            onMarkRead={() => dailyStorySpotlightService.triggerAfterWisdomDismiss()}
             onNavigateToDaily={() => {
               dailyWisdomService.markAsRead();
               handleNavigate('daily');
             }}
           />
         )}
-      </Suspense>
 
-      {/* Official Blogger Network & SEO Promotion Hub */}
-      {!isKidsMode && <BlogPromotionHub />}
+        {!isKidsMode &&
+          !wisdomSnap.shouldShowBanner &&
+          storySpotlightSnap.shouldShowBanner && (
+            <DailyStoryToast
+              snapshot={storySpotlightSnap}
+              onOpenStory={(storyCode, language) =>
+                handleOpenStoryDeepLink(storyCode, language)
+              }
+            />
+          )}
+      </Suspense>
 
       {/* Quick Nav Footer Bar for Development & Exploration */}
       {!isKidsMode && (
@@ -605,6 +651,7 @@ export default function App() {
                 { s: 'profile', label: 'Profile' },
                 { s: 'kids', label: 'Kids Mode' },
                 { s: 'ai', label: 'AI Assistant' },
+                { s: 'about', label: 'About Us' },
                 ...(isAdmin
                   ? [
                       { s: 'blogger', label: 'Blogger Chat (15)' },

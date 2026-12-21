@@ -119,13 +119,20 @@ export async function fetchResolvedPageMetadata(pathname: string): Promise<PageS
 // -----------------------------------------------------------------------------
 // Dynamic Client-Side Document Head SEO Manager (DOM Synchronization)
 // -----------------------------------------------------------------------------
+const pageMetadataCache = new Map<string, PageSeoMetadata>();
+
 export async function applyClientHeadSEO(
   slug: string,
   options?: { storyCode?: string | null; categoryCode?: string | null }
 ): Promise<void> {
   try {
-    let meta: PageSeoMetadata | null = null;
-    if (slug === 'stories' && (options?.storyCode || options?.categoryCode)) {
+    const cacheKey =
+      slug === 'stories' && (options?.storyCode || options?.categoryCode)
+        ? `stories:${options.storyCode || ''}:${options.categoryCode || ''}`
+        : slug;
+
+    let meta: PageSeoMetadata | null = pageMetadataCache.get(cacheKey) || null;
+    if (!meta && slug === 'stories' && (options?.storyCode || options?.categoryCode)) {
       const targetPath = options.storyCode
         ? `/stories/${options.storyCode}`
         : `/stories/category/${options.categoryCode}`;
@@ -135,6 +142,7 @@ export async function applyClientHeadSEO(
       meta = await fetchPageMetadata(slug);
     }
     if (!meta) return;
+    pageMetadataCache.set(cacheKey, meta);
 
     // 1. Update Title
     if (meta.title) {

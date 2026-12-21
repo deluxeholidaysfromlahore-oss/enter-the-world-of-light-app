@@ -11,7 +11,7 @@ import {
   ChevronLeft,
   ChevronRight,
 } from 'lucide-react';
-import { KIDS_LEARN_CATEGORIES } from '../../data/kidsData';
+import { ALL_KIDS_LEARN_CATEGORIES as KIDS_LEARN_CATEGORIES } from '../../data/kidsExpandedLearn';
 import { KidsLearnCategory, KidsLearnItem } from '../../types/kids';
 import { KidsAudioButton } from './KidsAudioButton';
 import { kidsAudio } from '../../services/kidsAudio';

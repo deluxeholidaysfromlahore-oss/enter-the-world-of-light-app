@@ -338,10 +338,12 @@ export function initPWAAutoSync(): () => void {
       }
     }
 
-    // Deferred initial version sync so first paint stays snappy
-    setTimeout(() => {
-      void checkForAppUpdateNow(false);
-    }, 3000);
+    // Deferred initial version sync (production only — prevents redundant dev refresh calls)
+    if (!import.meta.env.DEV) {
+      setTimeout(() => {
+        void checkForAppUpdateNow(false);
+      }, 3000);
+    }
   }
 
   const handleFocusOrVisibility = () => {

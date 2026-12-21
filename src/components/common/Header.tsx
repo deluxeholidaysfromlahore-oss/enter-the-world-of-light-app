@@ -29,6 +29,7 @@ import {
   RotateCcw,
   Download,
   MoreHorizontal,
+  Info,
 } from 'lucide-react';
 import { User } from 'firebase/auth';
 import { BrandLogo } from './BrandLogo';
@@ -249,6 +250,20 @@ export const Header: React.FC<HeaderProps> = ({
                     <span>Free Memory</span>
                   </button>
                 )}
+
+                {/* About Us */}
+                <button
+                  type="button"
+                  onClick={() => handleNavClick('about')}
+                  className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+                    currentScreen === 'about'
+                      ? 'bg-slate-900 text-white'
+                      : 'text-slate-800 hover:bg-slate-100'
+                  }`}
+                >
+                  <Info className={`w-4 h-4 shrink-0 ${currentScreen === 'about' ? 'text-amber-300' : 'text-sky-600'}`} />
+                  <span>About Us (ہمارے بارے میں)</span>
+                </button>
 
                 {/* Reload App */}
                 <button
@@ -507,6 +522,7 @@ export const Header: React.FC<HeaderProps> = ({
                 { s: 'shorts' as ScreenType, label: 'Shorts & Wisdom', icon: Video, color: 'text-purple-600' },
                 { s: 'daily' as ScreenType, label: 'Daily Sparks', icon: Calendar, color: 'text-teal-600' },
                 { s: 'explore' as ScreenType, label: 'Explore All Collections', icon: Compass, color: 'text-slate-700' },
+                { s: 'about' as ScreenType, label: 'About Us (ہمارے بارے میں)', icon: Info, color: 'text-sky-700' },
               ].map((item) => {
                 const isActive = currentScreen === item.s;
                 const Icon = item.icon;

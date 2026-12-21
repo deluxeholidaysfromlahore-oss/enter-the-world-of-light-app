@@ -45,7 +45,7 @@ export const AdminLockGate: React.FC<AdminLockGateProps> = ({
           Admin Console &amp; Blogger Engine
         </h2>
         <p className="text-sm text-slate-600 leading-relaxed max-w-md mx-auto">
-          Yeh area public visitors ke lie hidden aur locked hai. Is module ko sirf authorized owner (<span className="font-semibold text-slate-900">deluxeholidaysfromlahore@gmail.com</span>) hi access kar sakte hain.
+          Yeh area public visitors ke lie hidden aur locked hai. Is module ko sirf authorized owner (<span className="font-semibold text-slate-900">EntertheWorldofLight@gmail.com</span>) hi access kar sakte hain.
         </p>
       </div>
 

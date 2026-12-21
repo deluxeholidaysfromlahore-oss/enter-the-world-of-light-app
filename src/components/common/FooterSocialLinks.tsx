@@ -143,12 +143,19 @@ const renderBrandIcon = (id: string) => {
 interface FooterSocialLinksProps {
   className?: string;
   centered?: boolean;
+  excludeIds?: string[];
 }
 
 export const FooterSocialLinks: React.FC<FooterSocialLinksProps> = ({
   className = '',
   centered = false,
+  excludeIds = [],
 }) => {
+  const items =
+    excludeIds.length > 0
+      ? FOOTER_SOCIAL_ITEMS.filter((item) => !excludeIds.includes(item.id))
+      : FOOTER_SOCIAL_ITEMS;
+
   return (
     <div
       className={`flex flex-wrap items-center gap-1.5 sm:gap-2 ${
@@ -156,7 +163,7 @@ export const FooterSocialLinks: React.FC<FooterSocialLinksProps> = ({
       } ${className}`}
       aria-label="Official Social Media Links"
     >
-      {FOOTER_SOCIAL_ITEMS.map((item) => (
+      {items.map((item) => (
         <a
           key={item.id}
           href={item.url}

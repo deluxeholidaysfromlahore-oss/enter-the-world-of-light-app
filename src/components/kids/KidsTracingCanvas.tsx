@@ -10,17 +10,18 @@ import {
   Star,
 } from 'lucide-react';
 import { KidsPracticeItem } from '../../types/kids';
+import { ALL_KIDS_PRACTICE_ITEMS } from '../../data/kidsPracticeData';
 import { kidsAudio } from '../../services/kidsAudio';
 import { kidsStorage } from '../../services/kidsStorage';
 import { KidsAudioButton } from './KidsAudioButton';
 
 interface KidsTracingCanvasProps {
-  items: KidsPracticeItem[];
+  items?: KidsPracticeItem[];
   onEarnStar: () => void;
 }
 
 export const KidsTracingCanvas: React.FC<KidsTracingCanvasProps> = ({
-  items,
+  items = ALL_KIDS_PRACTICE_ITEMS,
   onEarnStar,
 }) => {
   const [currentIndex, setCurrentIndex] = useState(0);

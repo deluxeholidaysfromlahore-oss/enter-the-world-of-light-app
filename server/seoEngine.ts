@@ -1044,6 +1044,57 @@ export function getPageSeoMetadata(slug: string, originUrl: string): PageSeoMeta
         },
       };
 
+    case 'about':
+      return {
+        slug: 'about',
+        title: 'About Us | Enter the World of Light & Laughter',
+        metaDescription:
+          'Discover why we built Enter the World of Light & Laughter, what we are creating across 401 trilingual kids stories, Urdu poetry, phonics, and our official twin Blogger publications.',
+        canonicalUrl: `${base}/about`,
+        keywords: [
+          'About Enter the World of Light',
+          'Bilingual kids learning mission',
+          'Urdu English Roman Urdu stories',
+          'Educational platform Pakistan',
+          'Light and Laughter publications',
+        ],
+        ogTitle: 'About Enter the World of Light & Laughter',
+        ogDescription:
+          'Our story, mission, active roadmap, and official Blogger publications for safe bilingual learning.',
+        ogImage: `${base}/storage/promo_videos/home_og.png`,
+        ogType: 'website',
+        twitterCard: 'summary_large_image',
+        structuredDataJsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'AboutPage',
+          name: 'About Enter the World of Light & Laughter',
+          url: `${base}/about`,
+          description:
+            'Mission, vision, active projects, and official publications behind Enter the World of Light & Laughter.',
+        },
+        h1: 'About Enter the World of Light & Laughter',
+        subheadings: [
+          'Why We Built This Platform',
+          'What We Are Building Right Now',
+          'Official Twin Blogger Publications',
+        ],
+        internalLinks: [
+          { label: 'Explore 401 Stories', href: '/stories' },
+          { label: 'Classical Urdu Poetry', href: '/poetry' },
+          { label: 'Kids Mode', href: '/kids' },
+        ],
+        crossPromotionLinks: {
+          youtube: {
+            title: 'Official YouTube Channel (@EntertheWorldofLight)',
+            url: 'https://www.youtube.com/@EntertheWorldofLight',
+          },
+          blogger: {
+            title: 'Official Primary Blog',
+            url: 'https://entertheworldoflightandlaughter.blogspot.com',
+          },
+        },
+      };
+
     default:
       // Home / Global Default
       return {

@@ -54,7 +54,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({
 
     let cancelled = false;
     import('../../data/childrenStoriesData')
-      .then((mod) => {
+      .then(async (mod) => {
+        await mod.loadAllStoryBodies();
         if (cancelled) return;
         setIndexedLibraryStories(
           mod.CHILDREN_STORIES_MASTER.map((s) => buildStorySearchIndex(s))

@@ -14,7 +14,8 @@ export type ScreenType =
   | 'kids'
   | 'ai'
   | 'blogger'
-  | 'admin';
+  | 'admin'
+  | 'about';
 
 export interface BrandLink {
   name: string;
