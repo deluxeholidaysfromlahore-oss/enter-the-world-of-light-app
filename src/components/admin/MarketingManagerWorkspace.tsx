@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { sanitizeHtml } from '../../utils/sanitizeHtml';
 import {
   Sparkles,
   Calendar,
@@ -957,7 +958,7 @@ export const MarketingManagerWorkspace: React.FC = () => {
               </div>
               <div
                 className="p-4 bg-slate-50 border border-slate-200 rounded-2xl max-h-80 overflow-y-auto text-xs"
-                dangerouslySetInnerHTML={{ __html: selectedSlotForPreview.blogPackage.contentHtml }}
+                dangerouslySetInnerHTML={{ __html: sanitizeHtml(selectedSlotForPreview.blogPackage.contentHtml) }}
               />
             </div>
           </div>

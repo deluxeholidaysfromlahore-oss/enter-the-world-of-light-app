@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { sanitizeHtml } from '../../utils/sanitizeHtml';
 import {
   Globe,
   Film,
@@ -671,7 +672,7 @@ Then output a complete ready-to-save Google 2026 syndication record with:
             <div className="flex-1 overflow-y-auto p-6 bg-slate-100">
               <div
                 className="bg-white p-6 rounded-2xl shadow-xs"
-                dangerouslySetInnerHTML={{ __html: previewItem.contentHtml }}
+                dangerouslySetInnerHTML={{ __html: sanitizeHtml(previewItem.contentHtml) }}
               />
             </div>
 

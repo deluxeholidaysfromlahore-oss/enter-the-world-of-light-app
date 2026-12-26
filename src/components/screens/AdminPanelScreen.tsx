@@ -34,16 +34,19 @@ import {
   Copy,
   ExternalLink,
   Sparkles,
+  Download,
+  Lock,
 } from 'lucide-react';
 import { fetchIntegrationAudit } from '../../services/contentService';
-import { IntegrationAuditReport } from '../../types';
+import { IntegrationAuditReport, UserRegistrationRecord, BloggerItemRecord } from '../../types';
 import {
   fetchBloggerRecords,
   saveBloggerRecord,
   generateBloggerPageHtml,
   generateBloggerPostHtml,
 } from '../../services/bloggerService';
-import { BloggerItemRecord } from '../../types';
+import { getAllUserRegistrationsForAdmin } from '../../services/firebase';
+import { escapeCsvCell } from '../../utils/sanitizeHtml';
 import { MarketingManagerWorkspace } from '../admin/MarketingManagerWorkspace';
 import { SeoCommandCenter } from '../admin/SeoCommandCenter';
 
@@ -57,6 +60,9 @@ export const AdminPanelScreen: React.FC = () => {
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   const [bloggerRecords, setBloggerRecords] = useState<BloggerItemRecord[]>([]);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [registeredUsers, setRegisteredUsers] = useState<UserRegistrationRecord[]>([]);
+  const [isLoadingUsers, setIsLoadingUsers] = useState(false);
+  const [usersError, setUsersError] = useState<string | null>(null);
 
   const loadAudit = async () => {
     setIsVerifying(true);
@@ -79,10 +85,64 @@ export const AdminPanelScreen: React.FC = () => {
     }
   };
 
+  const loadRegisteredUsers = async () => {
+    setIsLoadingUsers(true);
+    setUsersError(null);
+    try {
+      const list = await getAllUserRegistrationsForAdmin();
+      setRegisteredUsers(list);
+    } catch {
+      setUsersError(
+        'Could not load registered users. Make sure you are signed in with your verified admin account (deluxeholidaysfromlahore@gmail.com).'
+      );
+    } finally {
+      setIsLoadingUsers(false);
+    }
+  };
+
+  const handleExportUsersCsv = () => {
+    const header = [
+      'Timestamp',
+      'UID',
+      'First Name',
+      'Surname',
+      'Full Name',
+      'Email Address',
+      'Contact Number',
+      'Account Method',
+      'Role',
+    ];
+    const rows = registeredUsers.map((u) => [
+      escapeCsvCell(u.createdAt),
+      escapeCsvCell(u.uid),
+      escapeCsvCell(u.firstName),
+      escapeCsvCell(u.surname),
+      escapeCsvCell(u.fullName),
+      escapeCsvCell(u.email),
+      escapeCsvCell(u.contactNumber),
+      escapeCsvCell(u.authMethod),
+      escapeCsvCell(u.role),
+    ]);
+    const csv = [header.map(escapeCsvCell).join(','), ...rows.map((r) => r.join(','))].join('\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `registered-users-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
   useEffect(() => {
     loadAudit();
     loadBlogger();
   }, []);
+
+  useEffect(() => {
+    if (activeSection === 'Users') {
+      loadRegisteredUsers();
+    }
+  }, [activeSection]);
 
   const sections = [
     { label: 'Auto SEO & Discovery', icon: Sparkles },
@@ -646,6 +706,113 @@ export const AdminPanelScreen: React.FC = () => {
             </div>
           )}
         </div>
+      ) : activeSection === 'Users' ? (
+            /* Admin-Only Registered Users & Excel/Google Sheet Export */
+            <div className="space-y-4">
+              <div className="bg-white rounded-3xl border border-slate-200/80 shadow-xs overflow-hidden">
+                <div className="p-5 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
+                      <Lock className="w-4 h-4 text-emerald-600" />
+                      <span>Registered Users (Admin Only)</span>
+                    </h3>
+                    <p className="text-xs text-slate-500 mt-0.5">
+                      Protected private records from the Join Us form. Passwords are never stored here.
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      onClick={loadRegisteredUsers}
+                      disabled={isLoadingUsers}
+                      className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+                    >
+                      <RefreshCw className={`w-3.5 h-3.5 ${isLoadingUsers ? 'animate-spin' : ''}`} />
+                      <span>Refresh</span>
+                    </button>
+                    <button
+                      onClick={handleExportUsersCsv}
+                      disabled={registeredUsers.length === 0}
+                      className="px-3.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+                    >
+                      <Download className="w-3.5 h-3.5" />
+                      <span>Export Excel / CSV</span>
+                    </button>
+                  </div>
+                </div>
+
+                {usersError && (
+                  <div className="m-4 p-3 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-700 flex items-center gap-2">
+                    <AlertCircle className="w-4 h-4 shrink-0" />
+                    <span>{usersError}</span>
+                  </div>
+                )}
+
+                <div className="px-5 pt-3 flex items-center justify-between gap-3 flex-wrap">
+                  <div className="relative flex-1 min-w-[200px] max-w-xs">
+                    <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+                    <input
+                      type="text"
+                      value={searchTerm}
+                      onChange={(e) => setSearchTerm(e.target.value)}
+                      placeholder="Filter by name, email, or phone..."
+                      className="w-full pl-8 pr-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-700 focus:outline-none focus:ring-1 focus:ring-sky-500"
+                    />
+                  </div>
+                  <span className="text-xs font-semibold text-slate-500">
+                    Total: {registeredUsers.length} account(s)
+                  </span>
+                </div>
+
+                <div className="overflow-x-auto mt-3">
+                  <table className="w-full text-left border-collapse text-xs">
+                    <thead>
+                      <tr className="bg-slate-50/80 border-y border-slate-100 text-slate-500 font-semibold">
+                        <th className="py-3 px-4">Full Name</th>
+                        <th className="py-3 px-4">Email Address</th>
+                        <th className="py-3 px-4">Contact Number</th>
+                        <th className="py-3 px-4">Joined</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 text-slate-700">
+                      {registeredUsers
+                        .filter((u) => {
+                          const q = searchTerm.trim().toLowerCase();
+                          if (!q) return true;
+                          return (
+                            u.fullName.toLowerCase().includes(q) ||
+                            u.email.toLowerCase().includes(q) ||
+                            u.contactNumber.toLowerCase().includes(q)
+                          );
+                        })
+                        .map((u) => (
+                          <tr key={u.uid} className="hover:bg-slate-50/60">
+                            <td className="py-3 px-4 font-semibold text-slate-900">{u.fullName}</td>
+                            <td className="py-3 px-4 font-mono text-[11px]">{u.email}</td>
+                            <td className="py-3 px-4 font-mono text-[11px]">{u.contactNumber}</td>
+                            <td className="py-3 px-4 text-slate-500">
+                              {u.createdAt ? new Date(u.createdAt).toLocaleString() : '—'}
+                            </td>
+                          </tr>
+                        ))}
+                      {!isLoadingUsers && registeredUsers.length === 0 && (
+                        <tr>
+                          <td colSpan={4} className="py-8 px-4 text-center text-slate-400">
+                            No manual Join Us registrations recorded yet.
+                          </td>
+                        </tr>
+                      )}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div className="bg-sky-50 border border-sky-200/80 rounded-2xl p-4 text-xs text-sky-900 space-y-1">
+                <p className="font-bold">Auto Google Sheet Sync (Private Admin Sheet)</p>
+                <p className="text-sky-800/90 leading-relaxed">
+                  To receive new signups automatically in Google Sheets, deploy <code className="bg-white px-1.5 py-0.5 rounded font-mono">apps-script/UserRegistrationsSync.gs</code> in your admin Google Sheet (keep Share set to Restricted), then set <code className="bg-white px-1.5 py-0.5 rounded font-mono">USER_SIGNUPS_SHEET_WEBHOOK_URL</code> and <code className="bg-white px-1.5 py-0.5 rounded font-mono">USER_SIGNUPS_SHEET_SECRET</code> in your server environment. You can also export an Excel-ready CSV anytime using the green button above.
+                </p>
+              </div>
+            </div>
       ) : activeSection === 'Integrations & APIs' ? (
             /* Google Ecosystem 2026 Master Linking Hub */
             <div className="space-y-6">

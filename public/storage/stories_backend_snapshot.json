@@ -1,0 +1,83 @@
+{
+  "savedAt": "2026-12-23T10:27:58.517Z",
+  "module": "stories",
+  "version": "2.0.0",
+  "summary": {
+    "totalCategories": 63,
+    "totalStories": 401,
+    "totalBatches": 81,
+    "totalLanguageVersions": 1203,
+    "totalImagesInPublicStorage": 401,
+    "totalLiveImagesInManifest": 401,
+    "totalBloggerReady": 401,
+    "totalCopyrightScanned": 401,
+    "totalCopyrightSafeTicked": 401,
+    "totalBloggerPostsLoggedLocally": 0
+  },
+  "completedFeatures": {
+    "libraryAndCategories": {
+      "screen": "src/components/screens/StoriesScreen.tsx",
+      "component": "src/components/stories/ChildrenStoriesLibrary.tsx",
+      "dataLoader": "src/data/childrenStoriesData.ts",
+      "apiEndpoint": "/api/stories/master-batches",
+      "details": "63 categories, 401 stories (CS-001 to CS-401), 1,203 language versions (English, Urdu, Roman Urdu, 180-220 words each). Loaded via 1 cached gzipped API request instead of 81 parallel JSON imports."
+    },
+    "dailyStorySpotlight": {
+      "service": "src/services/dailyStorySpotlightService.ts",
+      "component": "src/components/common/DailyStoryToast.tsx",
+      "apiEndpoint": "/api/stories/spotlight-today",
+      "rotationSequence": "CS-001 EN -> UR -> RMU -> CS-002 EN -> ... (24h local day rotation)",
+      "details": "Lightweight <1KB cached endpoint triggered after closing Daily Wisdom popup, showing daily heading and circular related story image."
+    },
+    "copyrightScanner": {
+      "backendEngine": "server/storyCopyrightScanner.ts",
+      "reportFile": "children-stories/reports/copyright-scans.json",
+      "apiEndpoints": [
+        "/api/stories/copyright-status",
+        "/api/stories/copyright-scan",
+        "/api/stories/copyright-save-tick"
+      ],
+      "details": "Owner-authorized originality & duplicate scanner with Safe tick saved for all 401 stories."
+    },
+    "bloggerAndDriveSync": {
+      "studioComponent": "src/components/admin/StoriesBloggerStudio.tsx",
+      "backendSyncEngine": "server/storyBackendSync.ts",
+      "bloggerEngine": "server/storyBloggerEngine.ts",
+      "driveService": "src/services/googleDriveService.ts",
+      "catalogFile": "public/storage/stories_blogger_catalog.json",
+      "ledgerFile": "public/storage/story_blogger_ledger.json",
+      "blogs": [
+        {
+          "id": "5550406854147347257",
+          "domain": "https://entertheworldoflightandlaughter.blogspot.com",
+          "role": "Primary Hub"
+        },
+        {
+          "id": "3870971020533851761",
+          "domain": "https://entertheworldoflightinsights.blogspot.com",
+          "role": "Secondary Kids Blog"
+        }
+      ],
+      "driveFolderId": "1xF20AGja1DPmxS1NV1sXWOt84LLi3wN4",
+      "details": "Backend catalog of all 401 stories + 401 synced illustrations ready for Blogger & Google Apps Script 24/7 automation."
+    },
+    "youtubeShortsPromoStudio": {
+      "studioComponent": "src/components/admin/YouTubeShortsPromoStudio.tsx",
+      "posterRenderer": "src/utils/youtubeShortPosterRenderer.ts",
+      "excelExporter": "src/utils/youtubeShortsSeoExcel.ts",
+      "frameTemplate": "public/assets/shorts_template/shorts_frame_overlay.png",
+      "excelFilename": "YouTube_Shorts_401_Stories_SEO_Titles.xlsx",
+      "driveParentFolderId": "1AUAbU2i8t7yjQ5hSq0lIIoHyNfDW-4AS",
+      "driveSubfolderName": "YouTube Shorts Promo - 401 Stories",
+      "details": "Generates 1080x1920 (9:16) YouTube Shorts promotional posters using the 3D transparent frame overlay & Google Fonts (Lilita One, Luckiest Guy, Baloo 2, Montserrat), plus SEO Excel workbook with titles, keywords, hashtags, and story/blog links."
+    }
+  },
+  "sourceFilesChecked": {
+    "batchesDir": "children-stories/batches",
+    "categoriesJson": "children-stories/categories/categories.json",
+    "topicsIndexJson": "children-stories/categories/topics-index.json",
+    "imagesManifestJson": "children-stories/images/story-images-manifest.json",
+    "copyrightScansJson": "children-stories/reports/copyright-scans.json",
+    "publicStoryImagesDir": "public/storage/story_images"
+  }
+}

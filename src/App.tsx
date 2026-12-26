@@ -39,6 +39,7 @@ const VideoPlayerModal = lazyWithRetry(() => import('./components/common/VideoPl
 const SearchModal = lazyWithRetry(() => import('./components/common/SearchModal').then((m) => ({ default: m.SearchModal })));
 const NotificationModal = lazyWithRetry(() => import('./components/common/NotificationModal').then((m) => ({ default: m.NotificationModal })));
 const AuthModal = lazyWithRetry(() => import('./components/common/AuthModal').then((m) => ({ default: m.AuthModal })));
+const JoinUsModal = lazyWithRetry(() => import('./components/common/JoinUsModal').then((m) => ({ default: m.JoinUsModal })));
 const CacheCleanerModal = lazyWithRetry(() => import('./components/common/CacheCleanerModal').then((m) => ({ default: m.CacheCleanerModal })));
 const DailyWisdomToast = lazyWithRetry(() => import('./components/common/DailyWisdomToast').then((m) => ({ default: m.DailyWisdomToast })));
 const DailyStoryToast = lazyWithRetry(() => import('./components/common/DailyStoryToast').then((m) => ({ default: m.DailyStoryToast })));
@@ -161,12 +162,12 @@ export default function App() {
     language?: StoryLanguageCode | null;
   }>(() => resolveStoryRouteFromLocation());
   const [currentUser, setCurrentUser] = useState<User | null>(null);
-  const [isAdminUnlocked, setIsAdminUnlocked] = useState<boolean>(false);
 
   const ADMIN_EMAILS = ['deluxeholidaysfromlahore@gmail.com'];
   const isAdmin = Boolean(
-    (currentUser?.email && ADMIN_EMAILS.includes(currentUser.email.toLowerCase().trim())) ||
-      isAdminUnlocked
+    currentUser?.email &&
+      currentUser.emailVerified &&
+      ADMIN_EMAILS.includes(currentUser.email.toLowerCase().trim())
   );
 
   // Modals state
@@ -175,6 +176,7 @@ export default function App() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [isAuthOpen, setIsAuthOpen] = useState(false);
+  const [isJoinUsOpen, setIsJoinUsOpen] = useState(false);
   const [isCacheCleanerOpen, setIsCacheCleanerOpen] = useState(false);
 
   // Daily Wisdom first-visit state
@@ -204,6 +206,7 @@ export default function App() {
       setStorySpotlightSnap(snap);
     });
     const rolloverInterval = window.setInterval(() => {
+      dailyWisdomService.checkDayRollover();
       dailyStorySpotlightService.checkDayRollover();
     }, 60 * 1000);
     return () => {
@@ -212,6 +215,53 @@ export default function App() {
       window.clearInterval(rolloverInterval);
     };
   }, []);
+
+  // Schedule 3rd popup ("Join Us") 12 minutes after the 2 existing popups clear
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (currentUser || isKidsMode || isAuthOpen) return;
+    const bothInitialPopupsDone =
+      !wisdomSnap.shouldShowBanner && !storySpotlightSnap.shouldShowBanner;
+    if (!bothInitialPopupsDone) return;
+
+    const todayKey = new Date().toISOString().slice(0, 10);
+    const dismissedKey = `join_us_popup_dismissed_${todayKey}`;
+    try {
+      if (
+        window.localStorage.getItem(dismissedKey) === '1' ||
+        window.sessionStorage.getItem(dismissedKey) === '1'
+      ) {
+        return;
+      }
+    } catch {
+      // ignore storage access issues
+    }
+
+    const JOIN_US_DELAY_MS = 12 * 60 * 1000; // 12 minutes (within 10-15 min range)
+    const timer = window.setTimeout(() => {
+      setIsJoinUsOpen(true);
+    }, JOIN_US_DELAY_MS);
+
+    return () => window.clearTimeout(timer);
+  }, [
+    currentUser,
+    isKidsMode,
+    isAuthOpen,
+    wisdomSnap.shouldShowBanner,
+    storySpotlightSnap.shouldShowBanner,
+  ]);
+
+  const dismissJoinUsForToday = () => {
+    setIsJoinUsOpen(false);
+    try {
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const dismissedKey = `join_us_popup_dismissed_${todayKey}`;
+      window.localStorage.setItem(dismissedKey, '1');
+      window.sessionStorage.setItem(dismissedKey, '1');
+    } catch {
+      // ignore storage errors
+    }
+  };
 
   // Sync browser Back/Forward navigation
   useEffect(() => {
@@ -505,7 +555,6 @@ export default function App() {
                 currentUser={currentUser}
                 onOpenAuth={() => setIsAuthOpen(true)}
                 onNavigateHome={() => handleNavigate('home')}
-                onAdminVerified={() => setIsAdminUnlocked(true)}
               />
             ))}
 
@@ -524,7 +573,6 @@ export default function App() {
                 currentUser={currentUser}
                 onOpenAuth={() => setIsAuthOpen(true)}
                 onNavigateHome={() => handleNavigate('home')}
-                onAdminVerified={() => setIsAdminUnlocked(true)}
               />
             ))}
         </Suspense>
@@ -580,6 +628,14 @@ export default function App() {
             isOpen={isAuthOpen}
             onClose={() => setIsAuthOpen(false)}
             onSuccess={() => setIsAuthOpen(false)}
+          />
+        )}
+
+        {isJoinUsOpen && !currentUser && (
+          <JoinUsModal
+            isOpen={isJoinUsOpen}
+            onClose={dismissJoinUsForToday}
+            onSuccess={dismissJoinUsForToday}
           />
         )}
 

@@ -1312,8 +1312,8 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
                 <div className="grid grid-cols-1 gap-1.5 text-[10px] font-mono">
                   <div className="bg-black/50 p-2 rounded-lg">
                     <span className="text-slate-400">YouTube API Key: </span>
-                    <span className="text-emerald-300 font-bold">AIzaSyDSxKQ4w57CfnQyr83C-Ws-kaGKXRK9_Ro</span>
-                    <span className="ml-2 text-emerald-400 font-sans text-[9px] bg-emerald-500/20 px-1 py-0.5 rounded">✓ Saved in Backend & Secrets</span>
+                    <span className="text-emerald-300 font-bold">Configured via Server Secrets</span>
+                    <span className="ml-2 text-emerald-400 font-sans text-[9px] bg-emerald-500/20 px-1 py-0.5 rounded">✓ Hidden from Public</span>
                   </div>
                   <div className="bg-black/50 p-2 rounded-lg">
                     <span className="text-slate-400">Web Client ID: </span>

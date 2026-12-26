@@ -1,9 +1,11 @@
 import { StoryLanguageCode } from '../types/stories';
 import { getLocalDateKey } from './dailyWisdomService';
+import { CHILDREN_STORIES_MASTER, CHILDREN_STORY_CATEGORIES } from '../data/childrenStoriesData';
 
 const STORAGE_KEY = 'ewll_daily_story_spotlight_v1';
 const CACHE_KEY = 'ewll_daily_story_cache_v1';
 const DAY_MS = 24 * 60 * 60 * 1000;
+const STORY_ROTATION_EPOCH_DAY = Math.floor(Date.UTC(2026, 11, 21) / DAY_MS);
 
 export function getLocalDayNumber(date: Date = new Date()): number {
   return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / DAY_MS);
@@ -36,20 +38,73 @@ export interface DailyStorySpotlightSnapshot {
   shouldShowBanner: boolean;
 }
 
-const DEFAULT_FALLBACK_STORY: DailyStorySpotlightItem = {
-  storyCode: 'CS-001',
-  storyIndex: 0,
-  totalStories: 401,
-  categoryCode: 'C-001',
-  language: 'en',
-  languageLabel: 'English',
-  heading: "The Honest Woodcutter's Choice",
-  categoryName: 'Moral Stories',
-  categoryDescription: 'Timeless tales teaching honesty, kindness, hard work, and wise choices.',
-  imageUrl: '',
-  isRtl: false,
-  nextLabel: 'اردو',
-};
+const LANG_SEQUENCE: { code: StoryLanguageCode; label: string; short: string }[] = [
+  { code: 'en', label: 'English', short: 'EN' },
+  { code: 'ur', label: 'اردو', short: 'UR' },
+  { code: 'rmu', label: 'Roman Urdu', short: 'RMU' },
+];
+
+function buildSequentialFallbackStory(date: Date = new Date()): DailyStorySpotlightItem {
+  const totalStories = CHILDREN_STORIES_MASTER.length || 1;
+  const dayNum = getLocalDayNumber(date);
+  const storyIndex = (((dayNum - STORY_ROTATION_EPOCH_DAY) % totalStories) + totalStories) % totalStories;
+  const langIndex = (((dayNum - STORY_ROTATION_EPOCH_DAY) % LANG_SEQUENCE.length) + LANG_SEQUENCE.length) % LANG_SEQUENCE.length;
+  const lang = LANG_SEQUENCE[langIndex];
+  const record = CHILDREN_STORIES_MASTER[storyIndex];
+  if (!record) {
+    return {
+      storyCode: 'CS-001',
+      storyIndex: 0,
+      totalStories: 401,
+      categoryCode: 'C-001',
+      language: 'en',
+      languageLabel: 'English',
+      heading: "The Honest Woodcutter's Choice",
+      categoryName: 'Moral Stories',
+      categoryDescription: 'Timeless tales teaching honesty, kindness, hard work, and wise choices.',
+      imageUrl: '',
+      isRtl: false,
+      nextLabel: 'CS-002 · UR',
+    };
+  }
+  const cat = CHILDREN_STORY_CATEGORIES.find((c) => c.category_code === record.category_code);
+  const nextIndex = (storyIndex + 1) % totalStories;
+  const nextLang = LANG_SEQUENCE[(langIndex + 1) % LANG_SEQUENCE.length];
+  const nextRecord = CHILDREN_STORIES_MASTER[nextIndex];
+  const heading =
+    lang.code === 'ur'
+      ? record.languages.ur.title || record.topic
+      : lang.code === 'rmu'
+      ? record.languages.rmu.title || record.topic
+      : record.languages.en.title || record.topic;
+  const categoryName =
+    lang.code === 'ur'
+      ? cat?.category_name_ur || cat?.category_name || record.category_code
+      : lang.code === 'rmu'
+      ? cat?.category_name_rmu || cat?.category_name || record.category_code
+      : cat?.category_name || record.category_code;
+  const categoryDescription =
+    lang.code === 'ur'
+      ? cat?.category_description_ur || cat?.category_description || ''
+      : lang.code === 'rmu'
+      ? cat?.category_description_rmu || cat?.category_description || ''
+      : cat?.category_description || '';
+
+  return {
+    storyCode: record.story_code,
+    storyIndex,
+    totalStories,
+    categoryCode: record.category_code,
+    language: lang.code,
+    languageLabel: lang.label,
+    heading,
+    categoryName,
+    categoryDescription,
+    imageUrl: '',
+    isRtl: lang.code === 'ur',
+    nextLabel: `${nextRecord?.story_code || 'CS-001'} · ${nextLang.short}`,
+  };
+}
 
 type StorySpotlightListener = (snapshot: DailyStorySpotlightSnapshot) => void;
 
@@ -177,7 +232,7 @@ class DailyStorySpotlightService {
     const story =
       this.cachedDateKey === today && this.cachedStory
         ? this.cachedStory
-        : DEFAULT_FALLBACK_STORY;
+        : buildSequentialFallbackStory(now);
 
     return {
       story,

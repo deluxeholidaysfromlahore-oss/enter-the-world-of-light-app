@@ -5,6 +5,8 @@ import {
   signInWithPopup,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
+  updateProfile,
+  sendPasswordResetEmail,
   signOut,
   onAuthStateChanged,
   User,
@@ -22,12 +24,14 @@ import {
   collection,
   query,
   where,
+  orderBy,
   onSnapshot,
 } from 'firebase/firestore';
 import firebaseConfig from '../../firebase-applet-config.json';
 import {
   UserAccount,
   UserProfileData,
+  UserRegistrationRecord,
   FavoriteRecord,
   LearningProgressRecord,
   WatchHistoryRecord,
@@ -158,6 +162,137 @@ export async function registerWithEmail(
   return result.user;
 }
 
+export interface ManualSignupInput {
+  firstName: string;
+  surname: string;
+  email: string;
+  contactNumber: string;
+  password: string;
+}
+
+export async function registerManualAccount(
+  input: ManualSignupInput
+): Promise<{ user: User; sheetSynced: boolean }> {
+  const firstName = input.firstName.trim();
+  const surname = input.surname.trim();
+  const email = input.email.trim().toLowerCase();
+  const contactNumber = input.contactNumber.trim();
+  const fullName = `${firstName} ${surname}`.trim();
+  const createdAt = new Date().toISOString();
+
+  // Password is handled solely by Firebase Auth (hashed & salted). Never stored in Firestore or Sheets!
+  const result = await createUserWithEmailAndPassword(auth, email, input.password);
+  const user = result.user;
+
+  try {
+    await updateProfile(user, { displayName: fullName });
+  } catch {
+    // Non-fatal if displayName update fails
+  }
+
+  // Write core account record (role strictly 'user' for manual signups)
+  const userRef = doc(db, 'users', user.uid);
+  const newAccount: UserAccount = {
+    uid: user.uid,
+    email,
+    displayName: fullName,
+    firstName,
+    surname,
+    contactNumber,
+    authMethod: 'manual_email',
+    photoURL: '',
+    role: 'user',
+    xp: 120,
+    streak: 1,
+    createdAt,
+  };
+  await setDoc(userRef, newAccount);
+
+  // Write profile record
+  const profileRef = doc(db, 'profiles', user.uid);
+  const newProfile: UserProfileData = {
+    uid: user.uid,
+    displayName: fullName,
+    bio: 'Explorer of Light & Laughter',
+    avatar: '',
+    preferredLanguage: 'both',
+    ageGroup: 'all',
+    badges: ['badge-welcome'],
+    updatedAt: createdAt,
+  };
+  await setDoc(profileRef, newProfile);
+
+  // Write PII-isolated registration record (readable only by owner & verified admin)
+  const regRef = doc(db, 'userRegistrations', user.uid);
+  const registrationRecord: UserRegistrationRecord = {
+    uid: user.uid,
+    firstName,
+    surname,
+    fullName,
+    email,
+    contactNumber,
+    authMethod: 'manual_email',
+    role: 'user',
+    sheetSynced: false,
+    createdAt,
+  };
+  await setDoc(regRef, registrationRecord);
+
+  // Best-effort server-side Google Sheet webhook forward (requires backend server + env vars)
+  let sheetSynced = false;
+  try {
+    const idToken = await user.getIdToken();
+    const res = await fetch('/api/users/sheet-sync', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${idToken}`,
+      },
+      body: JSON.stringify({
+        firstName,
+        surname,
+        email,
+        contactNumber,
+        createdAt,
+      }),
+    });
+    const contentType = res.headers.get('content-type') || '';
+    if (res.ok && contentType.includes('application/json')) {
+      const payload = await res.json();
+      sheetSynced = Boolean(payload?.synced);
+    }
+  } catch {
+    // Non-blocking: Firestore record is already safely saved
+  }
+
+  return { user, sheetSynced };
+}
+
+export async function sendPasswordReset(email: string): Promise<void> {
+  await sendPasswordResetEmail(auth, email.trim().toLowerCase());
+}
+
+export async function getCurrentUserIdToken(): Promise<string | null> {
+  const user = auth.currentUser;
+  if (!user) return null;
+  try {
+    return await user.getIdToken();
+  } catch {
+    return null;
+  }
+}
+
+export async function getAllUserRegistrationsForAdmin(): Promise<UserRegistrationRecord[]> {
+  const path = 'userRegistrations';
+  try {
+    const q = query(collection(db, path), orderBy('createdAt', 'desc'));
+    const snap = await getDocs(q);
+    return snap.docs.map((d) => d.data() as UserRegistrationRecord);
+  } catch (error) {
+    handleFirestoreError(error, OperationType.LIST, path);
+  }
+}
+
 export async function logoutUser(): Promise<void> {
   await signOut(auth);
 }
@@ -180,12 +315,15 @@ export async function syncUserProfile(user: User, customName?: string) {
   try {
     const existing = await getDoc(userRef);
     if (!existing.exists()) {
+      const isVerifiedAdmin =
+        user.email?.toLowerCase() === 'deluxeholidaysfromlahore@gmail.com' &&
+        user.emailVerified === true;
       const newAccount: UserAccount = {
         uid: user.uid,
         email: user.email || '',
         displayName,
         photoURL: user.photoURL || '',
-        role: user.email === 'deluxeholidaysfromlahore@gmail.com' ? 'admin' : 'user',
+        role: isVerifiedAdmin ? 'admin' : 'user',
         xp: 120,
         streak: 1,
         createdAt: new Date().toISOString(),

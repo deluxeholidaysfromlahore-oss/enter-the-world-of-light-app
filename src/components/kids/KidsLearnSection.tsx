@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Sparkles,
   Star,
@@ -25,14 +25,63 @@ interface KidsLearnSectionProps {
   onOpenVideos?: () => void;
 }
 
+function resolveTopicAlias(rawTopic: string): string {
+  const clean = rawTopic.toLowerCase().trim();
+  if (!clean) return '';
+  if (clean === 'a-for-apple' || clean === 'apple') return 'eng-a';
+  if (clean === 'b-for-ball' || clean === 'b-for-butterfly' || clean === 'ball') return 'eng-b';
+  const letterMatch = /^([a-z])-for-[a-z-]+$/.exec(clean);
+  if (letterMatch) return `eng-${letterMatch[1]}`;
+  if (/^letter-[a-z]$/.test(clean)) return `eng-${clean.slice(-1)}`;
+  return clean;
+}
+
+function resolveInitialLearnRoute(): { catId: string; topicId: string | null } {
+  if (typeof window === 'undefined') return { catId: 'english', topicId: null };
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const rawCat = (params.get('cat') || params.get('category') || '').toLowerCase().trim();
+    const rawTopic = resolveTopicAlias(params.get('topic') || params.get('item') || '');
+
+    if (rawTopic) {
+      for (const cat of KIDS_LEARN_CATEGORIES) {
+        if (cat.items.some((item) => item.id.toLowerCase() === rawTopic)) {
+          return { catId: cat.id, topicId: rawTopic };
+        }
+      }
+    }
+
+    if (rawCat && KIDS_LEARN_CATEGORIES.some((cat) => cat.id.toLowerCase() === rawCat)) {
+      const matched = KIDS_LEARN_CATEGORIES.find((cat) => cat.id.toLowerCase() === rawCat)!;
+      return { catId: matched.id, topicId: rawTopic || null };
+    }
+  } catch {}
+  return { catId: 'english', topicId: null };
+}
+
 export const KidsLearnSection: React.FC<KidsLearnSectionProps> = ({
   onEarnStar,
   onOpenItem,
   onOpenVideos,
 }) => {
   const { currentTheme } = useKidsTheme();
-  const [selectedCatId, setSelectedCatId] = useState<string>('english');
+  const initialRoute = React.useMemo(() => resolveInitialLearnRoute(), []);
+  const [selectedCatId, setSelectedCatId] = useState<string>(initialRoute.catId);
+  const [highlightedTopicId, setHighlightedTopicId] = useState<string | null>(
+    initialRoute.topicId
+  );
   const scrollCatRef = React.useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!highlightedTopicId) return;
+    const timer = window.setTimeout(() => {
+      const el = document.getElementById(`kids-topic-${highlightedTopicId}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }, 180);
+    return () => window.clearTimeout(timer);
+  }, [highlightedTopicId, selectedCatId]);
 
   const scrollLeft = () => {
     kidsAudio.playPopSound();
@@ -179,6 +228,15 @@ export const KidsLearnSection: React.FC<KidsLearnSectionProps> = ({
                 key={cat.id}
                 onClick={() => {
                   setSelectedCatId(cat.id);
+                  setHighlightedTopicId(null);
+                  try {
+                    const url = new URL(window.location.href);
+                    url.searchParams.set('screen', 'kids');
+                    url.searchParams.set('tab', 'learn');
+                    url.searchParams.set('cat', cat.id);
+                    url.searchParams.delete('topic');
+                    window.history.replaceState(null, '', `${url.pathname}${url.search}`);
+                  } catch {}
                   kidsAudio.playPopSound();
                 }}
                 className={`px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-2xl font-black text-xs sm:text-sm flex items-center gap-2 shrink-0 transition-all border-2 shadow-sm ${
@@ -237,8 +295,13 @@ export const KidsLearnSection: React.FC<KidsLearnSectionProps> = ({
           return (
             <div
               key={item.id}
+              id={`kids-topic-${item.id.toLowerCase()}`}
               onClick={() => handleCardTap(item)}
-              className="bg-white rounded-3xl p-5 border-2 border-sky-100 hover:border-sky-300 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4 cursor-pointer"
+              className={`bg-white rounded-3xl p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4 cursor-pointer border-2 ${
+                highlightedTopicId === item.id.toLowerCase()
+                  ? 'border-amber-500 ring-4 ring-amber-200/80 shadow-lg'
+                  : 'border-sky-100 hover:border-sky-300'
+              }`}
             >
               {/* Top row */}
               <div className="flex items-start gap-4">

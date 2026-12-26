@@ -103,12 +103,29 @@ export interface UserAccount {
   uid: string;
   email: string;
   displayName: string;
+  firstName?: string;
+  surname?: string;
+  contactNumber?: string;
+  authMethod?: 'google' | 'email' | 'manual_email';
   photoURL?: string;
   role: 'user' | 'admin' | 'kid';
   xp: number;
   streak: number;
   createdAt: string;
   updatedAt?: string;
+}
+
+export interface UserRegistrationRecord {
+  uid: string;
+  firstName: string;
+  surname: string;
+  fullName: string;
+  email: string;
+  contactNumber: string;
+  authMethod: 'manual_email';
+  role: 'user';
+  sheetSynced?: boolean;
+  createdAt: string;
 }
 
 export interface UserProfileData {

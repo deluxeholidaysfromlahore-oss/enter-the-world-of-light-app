@@ -42,6 +42,7 @@ import {
   scoreStoryExpandedSearch,
 } from '../../utils/storySearch';
 import { STORY_CHARACTER_IMAGES } from '../../data/storyCharacterImages';
+import { getCurrentUserIdToken } from '../../services/firebase';
 
 interface ChildrenStoriesLibraryProps {
   onFavorite?: (item: ContentItem) => void;
@@ -158,18 +159,16 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     };
   }, []);
 
-  const ownerHeaders = useMemo(() => {
+  const getOwnerAuthHeaders = async (): Promise<Record<string, string>> => {
     const headers: Record<string, string> = {
       'Content-Type': 'application/json',
     };
-    if (ownerEmail) {
-      headers['x-owner-email'] = ownerEmail;
-    }
-    if (isAdmin) {
-      headers['x-admin-unlocked'] = 'true';
+    const token = await getCurrentUserIdToken();
+    if (token) {
+      headers['Authorization'] = `Bearer ${token}`;
     }
     return headers;
-  }, [isAdmin, ownerEmail]);
+  };
 
   // Subscribe to reading progress updates
   useEffect(() => {
@@ -181,11 +180,12 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     };
   }, []);
 
-  // Load saved copyright scan records only for owner
+  // Load saved copyright scan records only for verified owner
   useEffect(() => {
     if (!isAdmin) return;
     let cancelled = false;
-    fetch('/api/stories/copyright-status', { headers: ownerHeaders })
+    getOwnerAuthHeaders()
+      .then((headers) => fetch('/api/stories/copyright-status', { headers }))
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (!cancelled && data?.success && data.scans) {
@@ -196,7 +196,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
     return () => {
       cancelled = true;
     };
-  }, [isAdmin, ownerHeaders]);
+  }, [isAdmin, ownerEmail]);
 
   // Sync external deep-link route changes (e.g. popstate / search modal / daily story popup / tab reset)
   useEffect(() => {
@@ -528,9 +528,10 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
         ? CHILDREN_STORIES_MASTER.find((s) => s.story_code === storyCode)
         : undefined;
 
+      const headers = await getOwnerAuthHeaders();
       const res = await fetch('/api/stories/copyright-scan', {
         method: 'POST',
-        headers: ownerHeaders,
+        headers,
         body: JSON.stringify({
           scope,
           storyCode,
@@ -575,9 +576,10 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
   const handleToggleSafeTick = async (storyCode: string, nextValue: boolean) => {
     if (!isAdmin) return;
     try {
+      const headers = await getOwnerAuthHeaders();
       const res = await fetch('/api/stories/copyright-save-tick', {
         method: 'POST',
-        headers: ownerHeaders,
+        headers,
         body: JSON.stringify({ storyCode, safeTickSaved: nextValue }),
       });
       const data = await res.json();

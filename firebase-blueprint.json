@@ -8,6 +8,10 @@
         "uid": { "type": "string", "maxLength": 128 },
         "email": { "type": "string", "format": "email", "maxLength": 256 },
         "displayName": { "type": "string", "maxLength": 128 },
+        "firstName": { "type": "string", "maxLength": 80 },
+        "surname": { "type": "string", "maxLength": 80 },
+        "contactNumber": { "type": "string", "maxLength": 32 },
+        "authMethod": { "type": "string", "enum": ["google", "email", "manual_email"], "maxLength": 32 },
         "photoURL": { "type": "string", "maxLength": 1024 },
         "role": { "type": "string", "enum": ["user", "admin", "kid"], "maxLength": 32 },
         "xp": { "type": "number" },
@@ -16,6 +20,24 @@
         "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": ["uid", "email", "displayName", "role", "createdAt"]
+    },
+    "UserRegistration": {
+      "title": "UserRegistration",
+      "description": "Private admin-and-owner-only manual account registration details (never stores passwords)",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "firstName": { "type": "string", "maxLength": 80 },
+        "surname": { "type": "string", "maxLength": 80 },
+        "fullName": { "type": "string", "maxLength": 161 },
+        "email": { "type": "string", "format": "email", "maxLength": 256 },
+        "contactNumber": { "type": "string", "maxLength": 32 },
+        "authMethod": { "type": "string", "enum": ["manual_email"], "maxLength": 32 },
+        "role": { "type": "string", "enum": ["user"], "maxLength": 16 },
+        "sheetSynced": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "firstName", "surname", "fullName", "email", "contactNumber", "authMethod", "role", "createdAt"]
     },
     "UserProfile": {
       "title": "UserProfile",
@@ -144,6 +166,10 @@
     "/users/{userId}": {
       "schema": "User",
       "description": "User account authentication documents"
+    },
+    "/userRegistrations/{userId}": {
+      "schema": "UserRegistration",
+      "description": "Private owner-create / admin-only list manual registration records"
     },
     "/profiles/{userId}": {
       "schema": "UserProfile",

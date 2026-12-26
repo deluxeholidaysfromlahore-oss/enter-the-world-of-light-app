@@ -71,6 +71,19 @@ import {
   syncReadyStoriesCatalogToDrive,
   type StoryPublishLanguage,
 } from "./server/storyBloggerEngine.ts";
+import {
+  KIDS_SEO_VERCEL_APP_URL,
+  KIDS_SEO_BLOGGER_URL,
+  KIDS_SEO_DEV_APP_URL,
+  KIDS_SEO_PUBLISHED_APP_URL,
+  buildKidsSeoCsv,
+  buildKidsSeoXlsxBuffer,
+  buildPhase2SeoRowsFromRecord,
+  buildPhase3SeoRowsFromRecord,
+  checkSingleUrlStatus,
+  loadKidsSeoPayload,
+  type KidsSeoUrlMode,
+} from "./server/kidsSeoSheetBuilder.ts";
 
 dotenv.config();
 
@@ -81,7 +94,107 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const isProduction = process.env.NODE_ENV === "production";
 
-app.use(express.json());
+app.disable("x-powered-by");
+app.set("trust proxy", 1);
+app.use(express.json({ limit: "1mb" }));
+
+// App-wide HTTP security headers (omit X-Frame-Options so AI Studio iframe preview works)
+app.use((_req, res, next) => {
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
+  res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+  res.setHeader("X-DNS-Prefetch-Control", "off");
+  if (isProduction) {
+    res.setHeader("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  }
+  next();
+});
+
+// Lightweight in-memory rate limiter for /api/* routes (no extra dependencies)
+const rateBuckets = new Map<string, { count: number; resetAt: number }>();
+function createRateLimiter(maxRequests: number, windowMs: number) {
+  return (req: express.Request, res: express.Response, next: express.NextFunction) => {
+    const ip = String(req.ip || req.socket.remoteAddress || "unknown").slice(0, 64);
+    const key = `${req.baseUrl}:${ip}:${maxRequests}`;
+    const now = Date.now();
+    const bucket = rateBuckets.get(key);
+    if (!bucket || now > bucket.resetAt) {
+      rateBuckets.set(key, { count: 1, resetAt: now + windowMs });
+      if (rateBuckets.size > 5000) {
+        for (const [k, v] of rateBuckets) {
+          if (now > v.resetAt) rateBuckets.delete(k);
+        }
+      }
+      return next();
+    }
+    bucket.count += 1;
+    if (bucket.count > maxRequests) {
+      return res.status(429).json({
+        success: false,
+        error: "Too many requests. Please slow down and try again shortly.",
+      });
+    }
+    return next();
+  };
+}
+app.use("/api", createRateLimiter(180, 60 * 1000));
+const strictAuthRateLimiter = createRateLimiter(20, 60 * 1000);
+
+// Load Firebase Web API key dynamically from firebase-applet-config.json or env (never hardcoded)
+let firebaseWebApiKey = process.env.FIREBASE_WEB_API_KEY || "";
+if (!firebaseWebApiKey) {
+  try {
+    const cfgPath = path.resolve(__dirname, "firebase-applet-config.json");
+    if (fs.existsSync(cfgPath)) {
+      const cfg = JSON.parse(fs.readFileSync(cfgPath, "utf8"));
+      if (cfg && typeof cfg.apiKey === "string") {
+        firebaseWebApiKey = cfg.apiKey;
+      }
+    }
+  } catch {
+    // ignore missing config
+  }
+}
+
+interface VerifiedFirebaseUser {
+  uid: string;
+  email: string;
+  emailVerified: boolean;
+}
+
+async function verifyFirebaseIdToken(req: express.Request): Promise<VerifiedFirebaseUser | null> {
+  const authHeader = String(req.headers["authorization"] || "");
+  const match = /^Bearer\s+(.+)$/i.exec(authHeader.trim());
+  if (!match || !firebaseWebApiKey) return null;
+  const idToken = match[1].trim();
+  if (idToken.length < 20 || idToken.length > 4096) return null;
+  try {
+    const resp = await fetch(
+      `https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${encodeURIComponent(firebaseWebApiKey)}`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ idToken }),
+      }
+    );
+    if (!resp.ok) return null;
+    const data: any = await resp.json();
+    const user = Array.isArray(data?.users) ? data.users[0] : null;
+    if (!user?.localId) return null;
+    return {
+      uid: String(user.localId),
+      email: String(user.email || "").toLowerCase().trim(),
+      emailVerified: Boolean(user.emailVerified),
+    };
+  } catch {
+    return null;
+  }
+}
+
+function sanitizeSheetCell(value: unknown, maxLen = 200): string {
+  const str = String(value ?? "").replace(/[\r\n]+/g, " ").trim().slice(0, maxLen);
+  return /^[=+\-@\t\r]/.test(str) ? `'${str}` : str;
+}
 
 // Ensure Service Worker, manifest, HTML shell, and app sync APIs never get stale HTTP caching
 app.use((req, res, next) => {
@@ -137,10 +250,7 @@ if (geminiApiKey) {
 const YOUTUBE_CHANNEL_ID = "UCvCzFP5EPsV4Vp6l6GGuvyg";
 const YOUTUBE_UPLOADS_PLAYLIST_ID = "UUvCzFP5EPsV4Vp6l6GGuvyg";
 
-// Server-side backend credentials (kept private on server proxy, never exposed to client)
-if (!process.env.YOUTUBE_API_KEY) {
-  process.env.YOUTUBE_API_KEY = "AIzaSyDSxKQ4w57CfnQyr83C-Ws-kaGKXRK9_Ro";
-}
+// Server-side backend credentials (strictly from environment secrets, never hardcoded)
 export const GOOGLE_WEB_CLIENT_ID = process.env.GOOGLE_WEB_CLIENT_ID || "886208799724-u0vmh04v159p52j5873jtvveld5labbm.apps.googleusercontent.com";
 export const APPS_SCRIPT_CLIENT_ID = process.env.APPS_SCRIPT_CLIENT_ID || "886208799724-j34q9po6ms87og6ocper2fmrn4vg51k9.apps.googleusercontent.com";
 export const GOOGLE_CLOUD_PROJECT_ID = "enter-the-world-web-app";
@@ -1407,32 +1517,98 @@ app.get("/api/copyright/audit-summary", (_req, res) => {
 });
 
 // -----------------------------------------------------------------------------
-// Owner-Only Children's Stories Copyright & Copy-Claim Scanner (Private)
+// Authenticated Manual User Registration -> Private Admin Google Sheet Sync
+// -----------------------------------------------------------------------------
+app.post("/api/users/sheet-sync", strictAuthRateLimiter, async (req, res) => {
+  const verifiedUser = await verifyFirebaseIdToken(req);
+  if (!verifiedUser) {
+    return res.status(401).json({ success: false, error: "Authentication required" });
+  }
+
+  const body = req.body || {};
+  const firstName = sanitizeSheetCell(body.firstName, 80);
+  const surname = sanitizeSheetCell(body.surname, 80);
+  const email = sanitizeSheetCell(body.email, 256).toLowerCase();
+  const contactNumber = sanitizeSheetCell(body.contactNumber, 32);
+  const createdAt = sanitizeSheetCell(body.createdAt || new Date().toISOString(), 64);
+
+  if (!firstName || !surname || !email || !contactNumber) {
+    return res.status(400).json({ success: false, error: "All fields are required" });
+  }
+  if (!verifiedUser.email || email !== verifiedUser.email) {
+    return res.status(403).json({ success: false, error: "Email does not match signed-in account" });
+  }
+  if (!/^[0-9+()\-\s]+$/.test(contactNumber)) {
+    return res.status(400).json({ success: false, error: "Invalid contact number format" });
+  }
+
+  const webhookUrl = String(process.env.USER_SIGNUPS_SHEET_WEBHOOK_URL || "").trim();
+  const webhookSecret = String(process.env.USER_SIGNUPS_SHEET_SECRET || "").trim();
+
+  if (!webhookUrl || !webhookSecret || webhookSecret.length < 16) {
+    return res.status(200).json({ success: true, synced: false, configured: false });
+  }
+
+  // Strict allowlist check: only forward to official Google Apps Script HTTPS endpoint
+  let parsedWebhook: URL;
+  try {
+    parsedWebhook = new URL(webhookUrl);
+  } catch {
+    return res.status(500).json({ success: false, error: "Invalid sheet webhook configuration" });
+  }
+  if (
+    parsedWebhook.protocol !== "https:" ||
+    parsedWebhook.hostname !== "script.google.com" ||
+    !parsedWebhook.pathname.startsWith("/macros/s/")
+  ) {
+    return res.status(500).json({ success: false, error: "Sheet webhook host not allowed" });
+  }
+
+  try {
+    const forwardRes = await fetch(parsedWebhook.toString(), {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        secret: webhookSecret,
+        uid: verifiedUser.uid,
+        firstName,
+        surname,
+        email: verifiedUser.email,
+        contactNumber,
+        authMethod: "manual_email",
+        createdAt,
+      }),
+    });
+    if (!forwardRes.ok) {
+      return res.status(502).json({ success: false, synced: false, error: "Sheet sync failed" });
+    }
+    return res.status(200).json({ success: true, synced: true });
+  } catch {
+    return res.status(502).json({ success: false, synced: false, error: "Sheet sync unreachable" });
+  }
+});
+
+// -----------------------------------------------------------------------------
+// Owner-Only Children's Stories Copyright & Copy-Claim Scanner (Strictly Verified)
 // -----------------------------------------------------------------------------
 const STORY_OWNER_EMAILS = ["deluxeholidaysfromlahore@gmail.com"];
-const STORY_OWNER_PINS = ["7860", "deluxe2026"];
 
-function verifyStoryOwnerRequest(req: express.Request): { ok: boolean; actor: string } {
-  const email = String(req.headers["x-owner-email"] || "").toLowerCase().trim();
-  const pin = String(req.headers["x-admin-pin"] || "").trim();
-  const unlockedFlag = String(req.headers["x-admin-unlocked"] || "").trim() === "true";
-
-  if (email && STORY_OWNER_EMAILS.includes(email)) {
-    return { ok: true, actor: email };
-  }
-  if (pin && STORY_OWNER_PINS.includes(pin)) {
-    return { ok: true, actor: "owner-pin-session" };
-  }
-  if (unlockedFlag) {
-    return { ok: true, actor: "owner-admin-session" };
+async function verifyStoryOwnerRequest(req: express.Request): Promise<{ ok: boolean; actor: string }> {
+  const verifiedUser = await verifyFirebaseIdToken(req);
+  if (
+    verifiedUser &&
+    verifiedUser.emailVerified &&
+    STORY_OWNER_EMAILS.includes(verifiedUser.email)
+  ) {
+    return { ok: true, actor: verifiedUser.email };
   }
   return { ok: false, actor: "" };
 }
 
-app.get("/api/stories/copyright-status", (req, res) => {
-  const authCheck = verifyStoryOwnerRequest(req);
+app.get("/api/stories/copyright-status", strictAuthRateLimiter, async (req, res) => {
+  const authCheck = await verifyStoryOwnerRequest(req);
   if (!authCheck.ok) {
-    return res.status(403).json({ success: false, error: "Owner authorization required" });
+    return res.status(403).json({ success: false, error: "Verified owner authorization required" });
   }
   try {
     const scans = readSavedScans();
@@ -1447,10 +1623,10 @@ app.get("/api/stories/copyright-status", (req, res) => {
   }
 });
 
-app.post("/api/stories/copyright-scan", (req, res) => {
-  const authCheck = verifyStoryOwnerRequest(req);
+app.post("/api/stories/copyright-scan", strictAuthRateLimiter, async (req, res) => {
+  const authCheck = await verifyStoryOwnerRequest(req);
   if (!authCheck.ok) {
-    return res.status(403).json({ success: false, error: "Owner authorization required" });
+    return res.status(403).json({ success: false, error: "Verified owner authorization required" });
   }
   try {
     const body = req.body || {};
@@ -1515,10 +1691,10 @@ app.post("/api/stories/copyright-scan", (req, res) => {
   }
 });
 
-app.post("/api/stories/copyright-save-tick", (req, res) => {
-  const authCheck = verifyStoryOwnerRequest(req);
+app.post("/api/stories/copyright-save-tick", strictAuthRateLimiter, async (req, res) => {
+  const authCheck = await verifyStoryOwnerRequest(req);
   if (!authCheck.ok) {
-    return res.status(403).json({ success: false, error: "Owner authorization required" });
+    return res.status(403).json({ success: false, error: "Verified owner authorization required" });
   }
   try {
     const body = req.body || {};
@@ -1677,10 +1853,10 @@ app.get("/api/stories/spotlight-today", (req, res) => {
         ? Math.floor(rawDay)
         : Math.floor(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) / DAY_MS);
 
-    const totalSteps = totalStories * LANG_SEQ.length;
-    const stepOffset = (((dayNumber - ROTATION_EPOCH_DAY) % totalSteps) + totalSteps) % totalSteps;
-    const storyIndex = Math.floor(stepOffset / LANG_SEQ.length);
-    const langIndex = stepOffset % LANG_SEQ.length;
+    const dayOffset = Math.max(0, dayNumber - ROTATION_EPOCH_DAY);
+    // Strict 24-hour sequential story topic rotation: CS-001 -> CS-002 -> ... -> CS-401 -> CS-001
+    const storyIndex = (((dayNumber - ROTATION_EPOCH_DAY) % totalStories) + totalStories) % totalStories;
+    const langIndex = (((dayOffset) % LANG_SEQ.length) + LANG_SEQ.length) % LANG_SEQ.length;
     const language = LANG_SEQ[langIndex];
     const topic = meta.topics[storyIndex];
     const cat = meta.categories.get(topic.category_code);
@@ -1701,14 +1877,10 @@ app.get("/api/stories/spotlight-today", (req, res) => {
         ? descMeta?.rmu || descMeta?.en || ""
         : descMeta?.en || "";
 
-    const nextStepOffset = (stepOffset + 1) % totalSteps;
-    const nextStoryIndex = Math.floor(nextStepOffset / LANG_SEQ.length);
-    const nextLang = LANG_SEQ[nextStepOffset % LANG_SEQ.length];
+    const nextStoryIndex = (storyIndex + 1) % totalStories;
+    const nextLang = LANG_SEQ[(langIndex + 1) % LANG_SEQ.length];
     const nextTopic = meta.topics[nextStoryIndex];
-    const nextLabel =
-      nextStoryIndex === storyIndex
-        ? LANG_LABELS[nextLang].label
-        : `${nextTopic.story_code} · ${LANG_LABELS[nextLang].short}`;
+    const nextLabel = `${nextTopic.story_code} · ${LANG_LABELS[nextLang].short}`;
 
     res.setHeader("Cache-Control", "public, max-age=300");
     return res.json({
@@ -3191,6 +3363,86 @@ app.post("/api/seo/config", (req, res) => {
   }
 });
 
+// Kids Mode SEO Master Sheet (Phase 1, 2, 3 tailored tabs + live GitHub/Vercel public URLs)
+function resolveSeoMode(rawMode: unknown): KidsSeoUrlMode {
+  if (rawMode === "dev") return "dev";
+  if (rawMode === "published") return "published";
+  return "vercel";
+}
+
+app.get("/api/kids-shorts/seo-sheet.json", (req, res) => {
+  try {
+    const mode = resolveSeoMode(req.query.mode);
+    const payload = loadKidsSeoPayload(__dirname, mode);
+    const phase2Rows = buildPhase2SeoRowsFromRecord(__dirname, mode);
+    const phase3Rows = buildPhase3SeoRowsFromRecord(__dirname, mode);
+    res.setHeader("Cache-Control", "no-store");
+    res.json({
+      ...payload,
+      phase2Rows,
+      phase3Rows,
+    });
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed loading Kids SEO sheet JSON." });
+  }
+});
+
+app.get("/api/kids-shorts/seo-sheet.csv", (req, res) => {
+  try {
+    const mode = resolveSeoMode(req.query.mode);
+    const payload = loadKidsSeoPayload(__dirname, mode);
+    const csv = buildKidsSeoCsv(payload);
+    res.setHeader("Content-Type", "text/csv; charset=utf-8");
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader(
+      "Content-Disposition",
+      `attachment; filename="kids_mode_seo_master_sheet_${mode}.csv"`
+    );
+    res.send(csv);
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed generating Kids SEO sheet CSV." });
+  }
+});
+
+app.get("/api/kids-shorts/seo-sheet.xlsx", async (req, res) => {
+  try {
+    const mode = resolveSeoMode(req.query.mode);
+    const payload = loadKidsSeoPayload(__dirname, mode);
+    const phase2Rows = buildPhase2SeoRowsFromRecord(__dirname, mode);
+    const phase3Rows = buildPhase3SeoRowsFromRecord(__dirname, mode);
+    const buffer = await buildKidsSeoXlsxBuffer(payload, phase2Rows, phase3Rows);
+    res.setHeader(
+      "Content-Type",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    );
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader(
+      "Content-Disposition",
+      `attachment; filename="kids_mode_seo_master_sheet_${mode}.xlsx"`
+    );
+    res.send(buffer);
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed generating Kids SEO sheet XLSX." });
+  }
+});
+
+app.get("/api/kids-shorts/check-url-status", async (_req, res) => {
+  try {
+    const [vercel, blogger, dev, published] = await Promise.all([
+      checkSingleUrlStatus(`${KIDS_SEO_VERCEL_APP_URL}/?screen=kids&tab=learn&cat=english&topic=eng-a`),
+      checkSingleUrlStatus(KIDS_SEO_BLOGGER_URL),
+      checkSingleUrlStatus(`${KIDS_SEO_DEV_APP_URL}/?screen=kids&tab=learn&cat=english&topic=eng-a`),
+      checkSingleUrlStatus(
+        `${KIDS_SEO_PUBLISHED_APP_URL}/?screen=kids&tab=learn&cat=english&topic=eng-a`
+      ),
+    ]);
+    res.setHeader("Cache-Control", "no-store");
+    res.json({ vercel, blogger, dev, published, checkedAt: new Date().toISOString() });
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed checking app URL status." });
+  }
+});
+
 // Return structured JSON 404 for unknown /api/* routes before SPA/Vite fallback
 app.all("/api/*", (req, res) => {
   res.status(404).json({
@@ -3202,6 +3454,7 @@ app.all("/api/*", (req, res) => {
 // -----------------------------------------------------------------------------
 // Vite middleware in dev or static files in production
 // -----------------------------------------------------------------------------
+
 async function startServer() {
   const httpServer = http.createServer(app);
 

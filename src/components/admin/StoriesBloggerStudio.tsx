@@ -16,6 +16,7 @@ import {
   ShieldCheck,
   Upload,
   AlertCircle,
+  Film,
   X,
 } from 'lucide-react';
 import { User } from 'firebase/auth';
@@ -26,6 +27,8 @@ import {
   signInWithGoogleBloggerAndDrive,
 } from '../../services/googleDriveService';
 import { saveBloggerRecord } from '../../services/bloggerService';
+import { YouTubeShortsPromoStudio } from './YouTubeShortsPromoStudio';
+import { KidsModeShortsPromoStudio } from './KidsModeShortsPromoStudio';
 
 type StoryLang = 'en' | 'ur' | 'rmu';
 
@@ -88,6 +91,7 @@ export const StoriesBloggerStudio: React.FC = () => {
   const [accessToken, setAccessToken] = useState<string | null>(() => getCachedDriveToken());
   const [isSigningIn, setIsSigningIn] = useState(false);
 
+  const [studioTab, setStudioTab] = useState<'kids_shorts' | 'shorts' | 'blogger'>('kids_shorts');
   const [stories, setStories] = useState<CatalogStory[]>([]);
   const [summary, setSummary] = useState<any>(null);
   const [ledger, setLedger] = useState<Record<string, LedgerEntry>>({});
@@ -169,6 +173,7 @@ export const StoriesBloggerStudio: React.FC = () => {
     const readyCount = Number(summary?.totalWithImages || 0);
     const cachedCount = Object.keys(driveCache).length;
     if (
+      studioTab === 'blogger' &&
       token &&
       !isLoading &&
       !isDriveSyncing &&
@@ -178,7 +183,7 @@ export const StoriesBloggerStudio: React.FC = () => {
       autoDriveSyncedCountRef.current = readyCount;
       void handleSyncToDriveForAppsScript();
     }
-  }, [accessToken, isLoading, summary?.totalWithImages, Object.keys(driveCache).length]);
+  }, [studioTab, accessToken, isLoading, summary?.totalWithImages, Object.keys(driveCache).length]);
 
   const handleGoogleConnect = async () => {
     setIsSigningIn(true);
@@ -474,7 +479,63 @@ export const StoriesBloggerStudio: React.FC = () => {
         </div>
       </div>
 
-      {/* Status Alert */}
+      {/* Studio Mode Switcher */}
+      <div className="flex flex-wrap items-center gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200 w-fit">
+        <button
+          onClick={() => setStudioTab('kids_shorts')}
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-black cursor-pointer transition-all ${
+            studioTab === 'kids_shorts'
+              ? 'bg-amber-500 text-white shadow-sm'
+              : 'text-slate-700 hover:bg-white/70'
+          }`}
+        >
+          <ImageIcon className="w-4 h-4" />
+          <span>Kids Mode Shorts 9:16 → Drive</span>
+        </button>
+        <button
+          onClick={() => setStudioTab('shorts')}
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-black cursor-pointer transition-all ${
+            studioTab === 'shorts'
+              ? 'bg-red-600 text-white shadow-sm'
+              : 'text-slate-700 hover:bg-white/70'
+          }`}
+        >
+          <Film className="w-4 h-4" />
+          <span>YouTube Shorts 9:16 → Drive</span>
+        </button>
+        <button
+          onClick={() => setStudioTab('blogger')}
+          className={`inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-black cursor-pointer transition-all ${
+            studioTab === 'blogger'
+              ? 'bg-sky-700 text-white shadow-sm'
+              : 'text-slate-700 hover:bg-white/70'
+          }`}
+        >
+          <Globe className="w-4 h-4" />
+          <span>Stories → Blogger 2026</span>
+        </button>
+      </div>
+
+      {studioTab === 'kids_shorts' ? (
+        <KidsModeShortsPromoStudio
+          accessToken={accessToken}
+          oauthUserEmail={oauthUser?.email}
+          onConnectGoogle={handleGoogleConnect}
+          isSigningIn={isSigningIn}
+        />
+      ) : studioTab === 'shorts' ? (
+        <YouTubeShortsPromoStudio
+          stories={stories}
+          accessToken={accessToken}
+          oauthUserEmail={oauthUser?.email}
+          onConnectGoogle={handleGoogleConnect}
+          isSigningIn={isSigningIn}
+          bloggerLedger={ledger}
+          selectedBlogId={selectedBlogId}
+        />
+      ) : (
+        <>
+          {/* Status Alert */}
       {statusMessage && (
         <div
           className={`rounded-2xl p-4 border flex items-start justify-between gap-3 text-xs font-semibold ${
@@ -835,6 +896,8 @@ export const StoriesBloggerStudio: React.FC = () => {
             </div>
           </div>
         </div>
+      )}
+        </>
       )}
     </div>
   );

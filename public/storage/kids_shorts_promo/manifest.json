@@ -1,0 +1,920 @@
+{
+  "updatedAt": "2026-12-24T09:20:46.923Z",
+  "parentDriveFolderId": "1xF20AGja1DPmxS1NV1sXWOt84LLi3wN4",
+  "subfolderName": "Kids Mode",
+  "totalPosters": 67,
+  "targetTotalPosters": 88,
+  "remainingSubTopicsCount": 21,
+  "optionalPolishNotes": [
+    "KT-54 (Sparrow): minor double em-dash in title ('Sparrow — / — Chirper')",
+    "KT-55 (Blue Whale): minor repeated word in title ('Blue Whale / Whale — Giant')"
+  ],
+  "remainingPosters": [
+    "KT-51: Peacock — Rainbow Feather Dancer (Birds)",
+    "KT-52: Parrot — Cheerful Talking Bird (Birds)",
+    "KT-53: Eagle — Sky King (Birds)",
+    "KT-56: Sea Turtle — Ancient Swimmer (Ocean)",
+    "KT-57: Octopus — Master of Camouflage (Ocean)",
+    "KT-58: Tyrannosaurus Rex / T-Rex (Dinosaurs)",
+    "KT-59: Triceratops — Three-Horned Shield (Dinosaurs)",
+    "KT-60: Brachiosaurus — Tall Tree Grazer (Dinosaurs)",
+    "KT-61: The Brain — Super Commander (Human Body)",
+    "KT-62: The Heart — Faithful Pump (Human Body)",
+    "KT-63: The Lungs — Fresh Air Balloon (Human Body)",
+    "KT-64: Pakistan (Countries)",
+    "KT-65: Saudi Arabia (Countries)",
+    "KT-66: Türkiye (Countries)",
+    "KT-67: Red — Lal (Colors)",
+    "KT-68: Blue — Neela (Colors)",
+    "KT-69: Green — Sabz (Colors)",
+    "KT-70: Yellow — Peela (Colors)",
+    "KT-71: Circle — Gol Daera (Shapes)",
+    "KT-72: Square — Chaukor (Shapes)",
+    "KT-73: Triangle — Tikon (Shapes)"
+  ],
+  "posters": [
+    {
+      "code": "KM-001",
+      "group": "Main",
+      "title": "A for Apple (Sample)",
+      "titleUrdu": "اے فار ایپل",
+      "badge": "KIDS MODE · LEARN ABC",
+      "theme": "Sunny Amber · Sky Blue · Emerald",
+      "fileName": "KM-001_A_for_Apple_Short.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KM-001_A_for_Apple_Short.jpg?v=2"
+    },
+    {
+      "code": "KL-01",
+      "group": "Main",
+      "title": "English & Phonics (A to Z)",
+      "titleUrdu": "انگریزی اور صوتیات (A تا Z)",
+      "badge": "KIDS MODE · PHONICS",
+      "theme": "Coral Red · Golden Yellow",
+      "fileName": "KL-01_English_Phonics_A_to_Z.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-01_English_Phonics_A_to_Z.jpg"
+    },
+    {
+      "code": "KL-02",
+      "group": "Main",
+      "title": "Urdu Haroof (Alif to Yay)",
+      "titleUrdu": "اردو حروفِ تہجی",
+      "badge": "KIDS MODE · URDU QAIDA",
+      "theme": "Royal Emerald · Antique Gold",
+      "fileName": "KL-02_Urdu_Haroof_Alif_to_Yay.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-02_Urdu_Haroof_Alif_to_Yay.jpg"
+    },
+    {
+      "code": "KL-03",
+      "group": "Main",
+      "title": "Math & Counting 1 to 10",
+      "titleUrdu": "ریاضی اور گنتی",
+      "badge": "KIDS MODE · MATH FUN",
+      "theme": "Royal Blue · Lemon Yellow",
+      "fileName": "KL-03_Math_Counting_1_to_10.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-03_Math_Counting_1_to_10.jpg"
+    },
+    {
+      "code": "KL-04",
+      "group": "Main",
+      "title": "Science Wonders",
+      "titleUrdu": "سائنسی کمالات",
+      "badge": "KIDS MODE · DISCOVERY",
+      "theme": "Teal Cyan · Glowing Amber",
+      "fileName": "KL-04_Science_Wonders.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-04_Science_Wonders.jpg"
+    },
+    {
+      "code": "KL-05",
+      "group": "Main",
+      "title": "Animal Friends & Real Voices",
+      "titleUrdu": "پیارے جانور اور ان کی آوازیں",
+      "badge": "KIDS MODE · SOUNDS",
+      "theme": "Jungle Lime · Terracotta",
+      "fileName": "KL-05_Animal_Friends_Real_Voices.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-05_Animal_Friends_Real_Voices.jpg"
+    },
+    {
+      "code": "KL-06",
+      "group": "Main",
+      "title": "Space & Cosmos",
+      "titleUrdu": "خلائی سفر اور ستارے",
+      "badge": "KIDS MODE · EXPLORE",
+      "theme": "Cosmic Indigo · Starlight Gold",
+      "fileName": "KL-06_Space_and_Cosmos.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-06_Space_and_Cosmos.jpg"
+    },
+    {
+      "code": "KL-07",
+      "group": "Main",
+      "title": "The 8 Planets",
+      "titleUrdu": "آٹھ سیارے",
+      "badge": "KIDS MODE · SOLAR SYSTEM",
+      "theme": "Midnight Sapphire · Sunset Orange",
+      "fileName": "KL-07_The_8_Planets.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-07_The_8_Planets.jpg"
+    },
+    {
+      "code": "KL-08",
+      "group": "Main",
+      "title": "Feathered Birds",
+      "titleUrdu": "پیارے پرندے",
+      "badge": "KIDS MODE · NATURE",
+      "theme": "Sky Turquoise · Coral Pink",
+      "fileName": "KL-08_Feathered_Birds.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-08_Feathered_Birds.jpg"
+    },
+    {
+      "code": "KL-09",
+      "group": "Main",
+      "title": "Ocean Wonders",
+      "titleUrdu": "سمندری عجائبات",
+      "badge": "KIDS MODE · UNDERWATER",
+      "theme": "Deep Ocean Teal · Coral Peach",
+      "fileName": "KL-09_Ocean_Wonders.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-09_Ocean_Wonders.jpg"
+    },
+    {
+      "code": "KL-10",
+      "group": "Main",
+      "title": "Dinosaur Era",
+      "titleUrdu": "ڈائنوسار کا دور",
+      "badge": "KIDS MODE · PREHISTORIC",
+      "theme": "Forest Olive · Volcanic Amber",
+      "fileName": "KL-10_Dinosaur_Era.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-10_Dinosaur_Era.jpg"
+    },
+    {
+      "code": "KL-11",
+      "group": "Main",
+      "title": "Human Body Marvels",
+      "titleUrdu": "انسانی جسم کے کمالات",
+      "badge": "KIDS MODE · HEALTH",
+      "theme": "Berry Rose · Soft Sky Blue",
+      "fileName": "KL-11_Human_Body_Marvels.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-11_Human_Body_Marvels.jpg"
+    },
+    {
+      "code": "KL-12",
+      "group": "Main",
+      "title": "Countries & World",
+      "titleUrdu": "دنیا کے ممالک",
+      "badge": "KIDS MODE · GEOGRAPHY",
+      "theme": "Cerulean Blue · Travel Gold",
+      "fileName": "KL-12_Countries_and_World.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-12_Countries_and_World.jpg"
+    },
+    {
+      "code": "KL-13",
+      "group": "Main",
+      "title": "Rainbow Colors",
+      "titleUrdu": "رنگ برنگی دنیا",
+      "badge": "KIDS MODE · COLORS",
+      "theme": "Pastel Rainbow · Cloud White",
+      "fileName": "KL-13_Rainbow_Colors.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-13_Rainbow_Colors.jpg"
+    },
+    {
+      "code": "KL-14",
+      "group": "Main",
+      "title": "Geometry Shapes",
+      "titleUrdu": "ہندسی اشکال",
+      "badge": "KIDS MODE · SHAPES",
+      "theme": "Royal Purple · Tangerine Orange",
+      "fileName": "KL-14_Geometry_Shapes.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KL-14_Geometry_Shapes.jpg"
+    },
+    {
+      "code": "KT-01",
+      "group": "Math",
+      "title": "1 — One Sun",
+      "titleUrdu": "۱ — ایک سورج",
+      "badge": "KIDS MODE · MATH 1",
+      "theme": "Sky Blue · Sunny Gold",
+      "fileName": "KT-01_Math_1_One_Sun.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-01_Math_1_One_Sun.jpg"
+    },
+    {
+      "code": "KT-02",
+      "group": "Math",
+      "title": "2 — Two Eyes",
+      "titleUrdu": "۲ — دو آنکھیں",
+      "badge": "KIDS MODE · MATH 2",
+      "theme": "Periwinkle · Soft Peach",
+      "fileName": "KT-02_Math_2_Two_Eyes.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-02_Math_2_Two_Eyes.jpg"
+    },
+    {
+      "code": "KT-03",
+      "group": "Math",
+      "title": "3 — Three Wheels",
+      "titleUrdu": "۳ — تین پہیے",
+      "badge": "KIDS MODE · MATH 3",
+      "theme": "Rickshaw Emerald · Marigold",
+      "fileName": "KT-03_Math_3_Three_Wheels.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-03_Math_3_Three_Wheels.jpg"
+    },
+    {
+      "code": "KT-04",
+      "group": "Math",
+      "title": "4 — Four Seasons",
+      "titleUrdu": "۴ — چار موسم",
+      "badge": "KIDS MODE · MATH 4",
+      "theme": "4-Season Teal · Orange · Yellow · Pink",
+      "fileName": "KT-04_Math_4_Four_Seasons.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-04_Math_4_Four_Seasons.jpg"
+    },
+    {
+      "code": "KT-05",
+      "group": "Math",
+      "title": "5 — Five Fingers",
+      "titleUrdu": "۵ — پانچ انگلیاں",
+      "badge": "KIDS MODE · MATH 5",
+      "theme": "Coral Red · Turquoise",
+      "fileName": "KT-05_Math_5_Five_Fingers.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-05_Math_5_Five_Fingers.jpg"
+    },
+    {
+      "code": "KT-06",
+      "group": "Math",
+      "title": "6 — Six Insect Legs",
+      "titleUrdu": "۶ — چھ ٹانگیں",
+      "badge": "KIDS MODE · MATH 6",
+      "theme": "Meadow Lime · Ladybug Red",
+      "fileName": "KT-06_Math_6_Six_Legs.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-06_Math_6_Six_Legs.jpg"
+    },
+    {
+      "code": "KT-07",
+      "group": "Math",
+      "title": "7 — Seven Rainbow Colors",
+      "titleUrdu": "۷ — قوسِ قزح کے سات رنگ",
+      "badge": "KIDS MODE · MATH 7",
+      "theme": "Rainbow Spectrum · Cloud White",
+      "fileName": "KT-07_Math_7_Seven_Colors.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-07_Math_7_Seven_Colors.jpg"
+    },
+    {
+      "code": "KT-08",
+      "group": "Math",
+      "title": "8 — Octopus Arms",
+      "titleUrdu": "۸ — آکٹوپس کے آٹھ بازو",
+      "badge": "KIDS MODE · MATH 8",
+      "theme": "Berry Purple · Aqua Teal",
+      "fileName": "KT-08_Math_8_Octopus_Arms.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-08_Math_8_Octopus_Arms.jpg"
+    },
+    {
+      "code": "KT-09",
+      "group": "Math",
+      "title": "9 — Nine Digits",
+      "titleUrdu": "۹ — نو ہندسے",
+      "badge": "KIDS MODE · MATH 9",
+      "theme": "Royal Indigo · Mint Teal",
+      "fileName": "KT-09_Math_9_Nine_Digits.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-09_Math_9_Nine_Digits.jpg"
+    },
+    {
+      "code": "KT-10",
+      "group": "Math",
+      "title": "10 — Ten Toes",
+      "titleUrdu": "۱۰ — دس انگلیاں",
+      "badge": "KIDS MODE · MATH 10",
+      "theme": "Berry Pink · Butter Yellow",
+      "fileName": "KT-10_Math_10_Ten_Toes.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-10_Math_10_Ten_Toes.jpg"
+    },
+    {
+      "code": "KT-11",
+      "group": "Science",
+      "title": "How Clouds Make Rain",
+      "titleUrdu": "بادل بارش کیسے بناتے ہیں؟",
+      "badge": "KIDS MODE · SCIENCE",
+      "theme": "Aqua Sky Blue · Cloud White",
+      "fileName": "KT-11_Sci_Water_Cycle.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-11_Sci_Water_Cycle.jpg"
+    },
+    {
+      "code": "KT-12",
+      "group": "Science",
+      "title": "Plant Kitchen (Photosynthesis)",
+      "titleUrdu": "پودے کھانا کیسے پکاتے ہیں؟",
+      "badge": "KIDS MODE · SCIENCE",
+      "theme": "Fresh Sprout Green · Terracotta",
+      "fileName": "KT-12_Sci_Plant_Kitchen.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-12_Sci_Plant_Kitchen.jpg"
+    },
+    {
+      "code": "KT-13",
+      "group": "Science",
+      "title": "Rainbows & Light",
+      "titleUrdu": "قوسِ قزح اور روشنی کے رنگ",
+      "badge": "KIDS MODE · SCIENCE",
+      "theme": "Lavender Violet · Prismatic Gold",
+      "fileName": "KT-13_Sci_Rainbows_Light.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-13_Sci_Rainbows_Light.jpg"
+    },
+    {
+      "code": "KT-14",
+      "group": "Science",
+      "title": "The 5 Human Senses",
+      "titleUrdu": "انسان کی پانچ حسیں",
+      "badge": "KIDS MODE · SCIENCE",
+      "theme": "Apricot Orange · Sky Teal",
+      "fileName": "KT-14_Sci_5_Human_Senses.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-14_Sci_5_Human_Senses.jpg"
+    },
+    {
+      "code": "KT-15",
+      "group": "Science",
+      "title": "Magic Magnets",
+      "titleUrdu": "مقناطیس اور اس کی کشش",
+      "badge": "KIDS MODE · SCIENCE",
+      "theme": "Electric Cobalt · Magnet Red",
+      "fileName": "KT-15_Sci_Magic_Magnets.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-15_Sci_Magic_Magnets.jpg"
+    },
+    {
+      "code": "KT-16",
+      "group": "Science",
+      "title": "Sound Waves & Vibrations",
+      "titleUrdu": "آواز اور ہوا کی لہریں",
+      "badge": "KIDS MODE · SCIENCE",
+      "theme": "Magenta Berry Pink · Bright Cyan",
+      "fileName": "KT-16_Sci_Sound_Waves.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-16_Sci_Sound_Waves.jpg"
+    },
+    {
+      "code": "KT-17",
+      "group": "Animals",
+      "title": "Lion — Savannah King",
+      "titleUrdu": "شیر — جنگل کا بادشاہ",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Golden Savannah Amber · Chestnut",
+      "fileName": "KT-17_Ani_Lion.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-17_Ani_Lion.jpg"
+    },
+    {
+      "code": "KT-18",
+      "group": "Animals",
+      "title": "Tiger — Royal Hunter",
+      "titleUrdu": "ٹائیگر — دھاری دار شکاری",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Tangerine Orange · Charcoal Stripe",
+      "fileName": "KT-18_Ani_Tiger.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-18_Ani_Tiger.jpg"
+    },
+    {
+      "code": "KT-19",
+      "group": "Animals",
+      "title": "Cat — Playful Kitten",
+      "titleUrdu": "بلی — چنچل مانو",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Peach Blossom · Mint Aqua",
+      "fileName": "KT-19_Ani_Cat.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-19_Ani_Cat.jpg"
+    },
+    {
+      "code": "KT-20",
+      "group": "Animals",
+      "title": "Dog — Best Friend",
+      "titleUrdu": "کتا — وفادار ساتھی",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Caramel Tan · Sky Blue",
+      "fileName": "KT-20_Ani_Dog.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-20_Ani_Dog.jpg"
+    },
+    {
+      "code": "KT-21",
+      "group": "Animals",
+      "title": "Cow — Gentle Farm Friend",
+      "titleUrdu": "گائے — صحت بخش دودھ دینے والی",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Pasture Meadow Green · Barn Red",
+      "fileName": "KT-21_Ani_Cow.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-21_Ani_Cow.jpg"
+    },
+    {
+      "code": "KT-22",
+      "group": "Animals",
+      "title": "Elephant — Gentle Giant",
+      "titleUrdu": "ہاتھی — مہربان دیو قامت دوست",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Slate Periwinkle · Jungle Green",
+      "fileName": "KT-22_Ani_Elephant.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-22_Ani_Elephant.jpg"
+    },
+    {
+      "code": "KT-23",
+      "group": "Animals",
+      "title": "Horse — Swift Galloper",
+      "titleUrdu": "گھوڑا — تیز رفتار شہسوار",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Mahogany Brown · Prairie Sage",
+      "fileName": "KT-23_Ani_Horse.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-23_Ani_Horse.jpg"
+    },
+    {
+      "code": "KT-24",
+      "group": "Animals",
+      "title": "Sheep — Fluffy Wool",
+      "titleUrdu": "بھیڑ — نرم و ملائم اون والی",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Cloud White · Clover · Lavender",
+      "fileName": "KT-24_Ani_Sheep.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-24_Ani_Sheep.jpg"
+    },
+    {
+      "code": "KT-25",
+      "group": "Animals",
+      "title": "Duck — Pond Swimmer",
+      "titleUrdu": "بطخ — تالاب کی پیاری تیراک",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Pond Teal Blue · Duckling Yellow",
+      "fileName": "KT-25_Ani_Duck.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-25_Ani_Duck.jpg"
+    },
+    {
+      "code": "KT-26",
+      "group": "Animals",
+      "title": "Rooster — Sunrise Alarm",
+      "titleUrdu": "مرغ — صبح سویرے جگانے والا",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Sunrise Coral · Crimson Red",
+      "fileName": "KT-26_Ani_Rooster.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-26_Ani_Rooster.jpg"
+    },
+    {
+      "code": "KT-27",
+      "group": "Animals",
+      "title": "Frog — Pond Hopper",
+      "titleUrdu": "مینڈک — تالاب کا سبز چھلانگ باز",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Emerald Lime · Lilypad Pink",
+      "fileName": "KT-27_Ani_Frog.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-27_Ani_Frog.jpg"
+    },
+    {
+      "code": "KT-28",
+      "group": "Animals",
+      "title": "Monkey — Tree Acrobat",
+      "titleUrdu": "بندر — درختوں کا چست کھلاڑی",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Jungle Olive · Banana Yellow",
+      "fileName": "KT-28_Ani_Monkey.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-28_Ani_Monkey.jpg"
+    },
+    {
+      "code": "KT-29",
+      "group": "Animals",
+      "title": "Rabbit — Quick Hopper",
+      "titleUrdu": "خرگوش — چست اور پھرتیلا",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Pastel Mint · Carrot Orange",
+      "fileName": "KT-29_Ani_Rabbit.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-29_Ani_Rabbit.jpg"
+    },
+    {
+      "code": "KT-30",
+      "group": "Animals",
+      "title": "Honey Bee — Pollinator",
+      "titleUrdu": "شہد کی مکھی — میٹھا شہد بنانے والی",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Honeycomb Goldenrod · Espresso",
+      "fileName": "KT-30_Ani_Honey_Bee.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-30_Ani_Honey_Bee.jpg"
+    },
+    {
+      "code": "KT-31",
+      "group": "Animals",
+      "title": "Dolphin — Ocean Acrobat",
+      "titleUrdu": "ڈولفن — سمندر کی مسکراتی دوست",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Lagoon Cyan · Pearl White",
+      "fileName": "KT-31_Ani_Dolphin.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-31_Ani_Dolphin.jpg"
+    },
+    {
+      "code": "KT-32",
+      "group": "Animals",
+      "title": "Panda — Bamboo Lover",
+      "titleUrdu": "پانڈا — بانس کھانے والا پیارا ریچھ",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Bamboo Jade Green · Panda Black",
+      "fileName": "KT-32_Ani_Panda.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-32_Ani_Panda.jpg"
+    },
+    {
+      "code": "KT-33",
+      "group": "Animals",
+      "title": "Kangaroo — High Jumper",
+      "titleUrdu": "کینگرو — آسٹریلیا کا اچھلنے والا دوست",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Outback Terracotta · Sand",
+      "fileName": "KT-33_Ani_Kangaroo.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-33_Ani_Kangaroo.jpg"
+    },
+    {
+      "code": "KT-34",
+      "group": "Animals",
+      "title": "Giraffe — Tallest Friend",
+      "titleUrdu": "زرافہ — سب سے لمبا جانور",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Sunset Ochre · Acacia Brown",
+      "fileName": "KT-34_Ani_Giraffe.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-34_Ani_Giraffe.jpg"
+    },
+    {
+      "code": "KT-35",
+      "group": "Animals",
+      "title": "Penguin — Ice Swimmer",
+      "titleUrdu": "پینگوئن — برف کا پیارا تیراک",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Glacier Ice Blue · Navy",
+      "fileName": "KT-35_Ani_Penguin.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-35_Ani_Penguin.jpg"
+    },
+    {
+      "code": "KT-36",
+      "group": "Animals",
+      "title": "Owl — Night Watchman",
+      "titleUrdu": "الو — رات کا سمجھدار پرندہ",
+      "badge": "KIDS MODE · ANIMALS",
+      "theme": "Starry Midnight Plum · Moonlight Gold",
+      "fileName": "KT-36_Ani_Owl.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-36_Ani_Owl.jpg"
+    },
+    {
+      "code": "KT-37",
+      "group": "Space",
+      "title": "The Sun — Day Star",
+      "titleUrdu": "سورج — دن کا چمکتا ستارہ",
+      "badge": "KIDS MODE · SPACE",
+      "theme": "Solar Gold · Tangerine Flare",
+      "fileName": "KT-37_Spc_Sun.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-37_Spc_Sun.jpg"
+    },
+    {
+      "code": "KT-38",
+      "group": "Space",
+      "title": "The Moon — Night Friend",
+      "titleUrdu": "چاند — رات کا ساتھی",
+      "badge": "KIDS MODE · SPACE",
+      "theme": "Moonlight Silver · Indigo",
+      "fileName": "KT-38_Spc_Moon.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-38_Spc_Moon.jpg"
+    },
+    {
+      "code": "KT-39",
+      "group": "Space",
+      "title": "Stars & Constellations",
+      "titleUrdu": "ٹمٹماتے ستارے اور کہکشائیں",
+      "badge": "KIDS MODE · SPACE",
+      "theme": "Twilight Navy · Starlight Gold",
+      "fileName": "KT-39_Spc_Stars.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-39_Spc_Stars.jpg"
+    },
+    {
+      "code": "KT-40",
+      "group": "Space",
+      "title": "Milky Way Galaxy",
+      "titleUrdu": "ہماری کہکشاں (ملکی وے)",
+      "badge": "KIDS MODE · SPACE",
+      "theme": "Nebula Magenta · Cyan Stardust",
+      "fileName": "KT-40_Spc_Milky_Way.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-40_Spc_Milky_Way.jpg"
+    },
+    {
+      "code": "KT-41",
+      "group": "Space",
+      "title": "Astronauts in Space",
+      "titleUrdu": "خلاباز اور خلائی مشن",
+      "badge": "KIDS MODE · SPACE",
+      "theme": "Orbital White · Cobalt · Orange",
+      "fileName": "KT-41_Spc_Astronauts.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-41_Spc_Astronauts.jpg"
+    },
+    {
+      "code": "KT-42",
+      "group": "Space",
+      "title": "Space Rockets",
+      "titleUrdu": "خلائی راکٹ",
+      "badge": "KIDS MODE · SPACE",
+      "theme": "Blastoff Crimson · Chrome Silver",
+      "fileName": "KT-42_Spc_Rockets.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-42_Spc_Rockets.jpg"
+    },
+    {
+      "code": "KT-43",
+      "group": "Planets",
+      "title": "1. Mercury — Closest to Sun",
+      "titleUrdu": "۱. عطارد (Mercury)",
+      "badge": "KIDS MODE · PLANET 1",
+      "theme": "Graphite Slate · Bronze Copper",
+      "fileName": "KT-43_Pln_1_Mercury.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-43_Pln_1_Mercury.jpg"
+    },
+    {
+      "code": "KT-44",
+      "group": "Planets",
+      "title": "2. Venus — Hottest Planet",
+      "titleUrdu": "۲. زہرہ (Venus)",
+      "badge": "KIDS MODE · PLANET 2",
+      "theme": "Volcanic Amber · Cream Coral",
+      "fileName": "KT-44_Pln_2_Venus.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-44_Pln_2_Venus.jpg"
+    },
+    {
+      "code": "KT-45",
+      "group": "Planets",
+      "title": "3. Earth — Our Home",
+      "titleUrdu": "۳. زمین (Earth)",
+      "badge": "KIDS MODE · PLANET 3",
+      "theme": "Ocean Blue · Continent Green",
+      "fileName": "KT-45_Pln_3_Earth.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-45_Pln_3_Earth.jpg"
+    },
+    {
+      "code": "KT-46",
+      "group": "Planets",
+      "title": "4. Mars — Red Planet",
+      "titleUrdu": "۴. مریخ (Mars)",
+      "badge": "KIDS MODE · PLANET 4",
+      "theme": "Canyon Red · Terracotta Sand",
+      "fileName": "KT-46_Pln_4_Mars.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-46_Pln_4_Mars.jpg"
+    },
+    {
+      "code": "KT-47",
+      "group": "Planets",
+      "title": "5. Jupiter — Giant",
+      "titleUrdu": "۵. مشتری (Jupiter)",
+      "badge": "KIDS MODE · PLANET 5",
+      "theme": "Butterscotch Caramel · Sienna",
+      "fileName": "KT-47_Pln_5_Jupiter.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-47_Pln_5_Jupiter.jpg"
+    },
+    {
+      "code": "KT-48",
+      "group": "Planets",
+      "title": "6. Saturn — Rings",
+      "titleUrdu": "۶. زحل (Saturn)",
+      "badge": "KIDS MODE · PLANET 6",
+      "theme": "Champagne Gold · Deep Indigo",
+      "fileName": "KT-48_Pln_6_Saturn.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-48_Pln_6_Saturn.jpg"
+    },
+    {
+      "code": "KT-49",
+      "group": "Planets",
+      "title": "7. Uranus — Ice Giant",
+      "titleUrdu": "۷. یورینس (Uranus)",
+      "badge": "KIDS MODE · PLANET 7",
+      "theme": "Glacial Mint · Frost White",
+      "fileName": "KT-49_Pln_7_Uranus.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-49_Pln_7_Uranus.jpg"
+    },
+    {
+      "code": "KT-50",
+      "group": "Planets",
+      "title": "8. Neptune — Windy Giant",
+      "titleUrdu": "۸. نیپچون (Neptune)",
+      "badge": "KIDS MODE · PLANET 8",
+      "theme": "Royal Sapphire · Ice Silver",
+      "fileName": "KT-50_Pln_8_Neptune.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-50_Pln_8_Neptune.jpg"
+    },
+    {
+      "code": "KT-51",
+      "group": "Birds",
+      "title": "Peacock — Rainbow Feather Dancer",
+      "titleUrdu": "مور — خوبصورت پروں والا بادشاہ",
+      "badge": "KIDS MODE · BIRDS",
+      "theme": "Iridescent Peacock Teal · Royal Emerald · Gold Feather",
+      "fileName": "KT-51_Brd_Peacock.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-51_Brd_Peacock.jpg"
+    },
+    {
+      "code": "KT-52",
+      "group": "Birds",
+      "title": "Parrot — Cheerful Talking Bird",
+      "titleUrdu": "طوطا — بولنے والا دوست",
+      "badge": "KIDS MODE · BIRDS",
+      "theme": "Tropical Macaw Scarlet · Parrot Lime · Sunshine Yellow",
+      "fileName": "KT-52_Brd_Parrot.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-52_Brd_Parrot.jpg"
+    },
+    {
+      "code": "KT-53",
+      "group": "Birds",
+      "title": "Eagle — Sky King",
+      "titleUrdu": "عقاب — بلند پرواز شاہین",
+      "badge": "KIDS MODE · BIRDS",
+      "theme": "Alpine Slate Brown · Snow Crest White · Sky Amber",
+      "fileName": "KT-53_Brd_Eagle.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-53_Brd_Eagle.jpg"
+    },
+    {
+      "code": "KT-54",
+      "group": "Birds",
+      "title": "Sparrow — Garden Chirper",
+      "titleUrdu": "چڑیا — گھر آنگن کی رونق",
+      "badge": "KIDS MODE · BIRDS",
+      "theme": "Cinnamon Oat · Leaf Green",
+      "fileName": "KT-54_Brd_Sparrow.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-54_Brd_Sparrow.jpg"
+    },
+    {
+      "code": "KT-55",
+      "group": "Ocean",
+      "title": "Blue Whale — Gentle Giant",
+      "titleUrdu": "بلیو وہیل — سمندر کی ملکہ",
+      "badge": "KIDS MODE · OCEAN",
+      "theme": "Abyssal Marine · Aquamarine",
+      "fileName": "KT-55_Ocn_Blue_Whale.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-55_Ocn_Blue_Whale.jpg"
+    },
+    {
+      "code": "KT-56",
+      "group": "Ocean",
+      "title": "Sea Turtle — Ancient Swimmer",
+      "titleUrdu": "سمندری کچھی — لمبی عمر والا تیراک",
+      "badge": "KIDS MODE · OCEAN",
+      "theme": "Reef Seafoam Green · Coral Sand · Turquoise Water",
+      "fileName": "KT-56_Ocn_Sea_Turtle.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-56_Ocn_Sea_Turtle.jpg"
+    },
+    {
+      "code": "KT-57",
+      "group": "Ocean",
+      "title": "Octopus — Master of Camouflage",
+      "titleUrdu": "آکٹوپس — رنگ بدلنے والا کمال",
+      "badge": "KIDS MODE · OCEAN",
+      "theme": "Bioluminescent Plum · Coral Pink · Glowing Teal",
+      "fileName": "KT-57_Ocn_Octopus.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-57_Ocn_Octopus.jpg"
+    },
+    {
+      "code": "KT-58",
+      "group": "Dinosaurs",
+      "title": "Tyrannosaurus Rex (T-Rex)",
+      "titleUrdu": "ٹی ریکس — ڈائنوسار کا بادشاہ",
+      "badge": "KIDS MODE · DINOSAURS",
+      "theme": "Volcanic Moss Green · Lava Amber · Fossil Stone",
+      "fileName": "KT-58_Dino_T_Rex.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-58_Dino_T_Rex.jpg"
+    },
+    {
+      "code": "KT-59",
+      "group": "Dinosaurs",
+      "title": "Triceratops — Three-Horned Shield",
+      "titleUrdu": "ٹرائی سیراٹوپس — تین سینگوں والا",
+      "badge": "KIDS MODE · DINOSAURS",
+      "theme": "Prehistoric Rust Orange · Fern Green · Sandstone",
+      "fileName": "KT-59_Dino_Triceratops.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-59_Dino_Triceratops.jpg"
+    },
+    {
+      "code": "KT-60",
+      "group": "Dinosaurs",
+      "title": "Brachiosaurus — Tall Tree Grazer",
+      "titleUrdu": "براکیو ساروس — اونچی گردن والا",
+      "badge": "KIDS MODE · DINOSAURS",
+      "theme": "Sage Canopy Green · Sunrise Gold · Sky Mint",
+      "fileName": "KT-60_Dino_Brachiosaurus.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-60_Dino_Brachiosaurus.jpg"
+    },
+    {
+      "code": "KT-61",
+      "group": "Human Body",
+      "title": "The Brain — Super Commander",
+      "titleUrdu": "دماغ — سوچنے اور سمجھنے کی مشین",
+      "badge": "KIDS MODE · HUMAN BODY",
+      "theme": "Bubblegum Rose Pink · Electric Cyan · Gold Spark",
+      "fileName": "KT-61_Bdy_Brain.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-61_Bdy_Brain.jpg"
+    },
+    {
+      "code": "KT-62",
+      "group": "Human Body",
+      "title": "The Heart — Faithful Pump",
+      "titleUrdu": "دل — زندگی کی دھڑکن",
+      "badge": "KIDS MODE · HUMAN BODY",
+      "theme": "Warm Ruby Red · Soft Blush Cream · Gold Pulse",
+      "fileName": "KT-62_Bdy_Heart.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-62_Bdy_Heart.jpg"
+    },
+    {
+      "code": "KT-63",
+      "group": "Human Body",
+      "title": "The Lungs — Fresh Air Balloon",
+      "titleUrdu": "پھیپھڑے — صاف ہوا کا ذریعہ",
+      "badge": "KIDS MODE · HUMAN BODY",
+      "theme": "Breezy Sky Aqua · Peach Coral · Cloud White",
+      "fileName": "KT-63_Bdy_Lungs.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-63_Bdy_Lungs.jpg"
+    },
+    {
+      "code": "KT-64",
+      "group": "Countries",
+      "title": "Pakistan — High Peaks & Green Fields",
+      "titleUrdu": "پاکستان — خوبصورت دیس",
+      "badge": "KIDS MODE · COUNTRIES",
+      "theme": "Crescent Emerald Green · Crescent White · Mountain Gold",
+      "fileName": "KT-64_Cnt_Pakistan.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-64_Cnt_Pakistan.jpg"
+    },
+    {
+      "code": "KT-65",
+      "group": "Countries",
+      "title": "Saudi Arabia — Land of the Harams",
+      "titleUrdu": "سعودی عرب — برکتوں والی سرزمین",
+      "badge": "KIDS MODE · COUNTRIES",
+      "theme": "Palm Forest Green · Desert Gold · Warm Ivory",
+      "fileName": "KT-65_Cnt_Saudi_Arabia.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-65_Cnt_Saudi_Arabia.jpg"
+    },
+    {
+      "code": "KT-66",
+      "group": "Countries",
+      "title": "Türkiye — Bridge Between Continents",
+      "titleUrdu": "ترکیہ — براعظموں کا سنگم",
+      "badge": "KIDS MODE · COUNTRIES",
+      "theme": "Bosphorus Tulip Red · Iznik Turquoise · Warm Gold",
+      "fileName": "KT-66_Cnt_Turkiye.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-66_Cnt_Turkiye.jpg"
+    },
+    {
+      "code": "KT-67",
+      "group": "Colors",
+      "title": "Red — Lal (لال)",
+      "titleUrdu": "لال سرخ",
+      "badge": "KIDS MODE · COLORS",
+      "theme": "Strawberry Crimson Red · Glossy Cherry · Cream",
+      "fileName": "KT-67_Col_Red.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-67_Col_Red.jpg"
+    },
+    {
+      "code": "KT-68",
+      "group": "Colors",
+      "title": "Blue — Neela (نیلا)",
+      "titleUrdu": "نیلا رنگ",
+      "badge": "KIDS MODE · COLORS",
+      "theme": "Bright Cerulean Blue · Cornflower · Silver",
+      "fileName": "KT-68_Col_Blue.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-68_Col_Blue.jpg"
+    },
+    {
+      "code": "KT-69",
+      "group": "Colors",
+      "title": "Green — Sabz (سبز)",
+      "titleUrdu": "سبز ہرا",
+      "badge": "KIDS MODE · COLORS",
+      "theme": "Lush Apple Green · Mint Leaf · Lemon Trim",
+      "fileName": "KT-69_Col_Green.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-69_Col_Green.jpg"
+    },
+    {
+      "code": "KT-70",
+      "group": "Colors",
+      "title": "Yellow — Peela (پیلا)",
+      "titleUrdu": "پیلا رنگ",
+      "badge": "KIDS MODE · COLORS",
+      "theme": "Sunshine Marigold Yellow · Banana Gold · Sky",
+      "fileName": "KT-70_Col_Yellow.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-70_Col_Yellow.jpg"
+    },
+    {
+      "code": "KT-71",
+      "group": "Shapes",
+      "title": "Circle — Gol Daera (گول دائرہ)",
+      "titleUrdu": "گول دائرہ",
+      "badge": "KIDS MODE · SHAPES",
+      "theme": "Tangerine Round Orange · Teal Ring · Cream",
+      "fileName": "KT-71_Shp_Circle.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-71_Shp_Circle.jpg"
+    },
+    {
+      "code": "KT-72",
+      "group": "Shapes",
+      "title": "Square — Chaukor (چوکور)",
+      "titleUrdu": "چوکور (مربع)",
+      "badge": "KIDS MODE · SHAPES",
+      "theme": "Royal Cobalt Block · Sunny Yellow · Mint",
+      "fileName": "KT-72_Shp_Square.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-72_Shp_Square.jpg"
+    },
+    {
+      "code": "KT-73",
+      "group": "Shapes",
+      "title": "Triangle — Tikon (تکون)",
+      "titleUrdu": "تکون (مثلث)",
+      "badge": "KIDS MODE · SHAPES",
+      "theme": "Grape Violet Prism · Coral Peach · Gold",
+      "fileName": "KT-73_Shp_Triangle.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/KT-73_Shp_Triangle.jpg"
+    }
+  ],
+  "totalCompleted": 88,
+  "totalRemaining": 0,
+  "remainingQueue": []
+}

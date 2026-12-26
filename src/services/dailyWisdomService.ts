@@ -156,13 +156,23 @@ export function getLocalDateKey(date: Date = new Date()): string {
   return `${year}-${month}-${day}`;
 }
 
-export function getDailyWisdomForDate(dateKey: string = getLocalDateKey()): DailyWisdomItem {
-  // Deterministic day-index selection so every calendar day highlights a distinct wisdom card
-  let hash = 0;
-  for (let i = 0; i < dateKey.length; i++) {
-    hash = (hash * 31 + dateKey.charCodeAt(i)) >>> 0;
+const DAY_MS = 24 * 60 * 60 * 1000;
+const WISDOM_ROTATION_EPOCH_DAY = Math.floor(Date.UTC(2026, 11, 21) / DAY_MS);
+
+function getDayNumberFromDateKey(dateKey: string): number {
+  const parts = dateKey.split('-').map((p) => Number(p));
+  if (parts.length === 3 && parts.every((n) => Number.isFinite(n))) {
+    return Math.floor(Date.UTC(parts[0], parts[1] - 1, parts[2]) / DAY_MS);
   }
-  const index = hash % DAILY_WISDOM_COLLECTION.length;
+  const now = new Date();
+  return Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / DAY_MS);
+}
+
+export function getDailyWisdomForDate(dateKey: string = getLocalDateKey()): DailyWisdomItem {
+  // Strict 24-hour sequential rotation: wisdom-01 -> wisdom-02 -> ... -> wisdom-14 -> wisdom-01
+  const dayNumber = getDayNumberFromDateKey(dateKey);
+  const total = DAILY_WISDOM_COLLECTION.length;
+  const index = (((dayNumber - WISDOM_ROTATION_EPOCH_DAY) % total) + total) % total;
   return DAILY_WISDOM_COLLECTION[index];
 }
 
@@ -179,10 +189,12 @@ type WisdomListener = (snapshot: DailyWisdomSnapshot) => void;
 class DailyWisdomService {
   private state: DailyWisdomState;
   private firstVisitToday: boolean = false;
+  private lastKnownDateKey: string;
   private listeners: Set<WisdomListener> = new Set();
 
   constructor() {
     this.state = this.loadState();
+    this.lastKnownDateKey = getLocalDateKey();
   }
 
   private loadState(): DailyWisdomState {
@@ -331,6 +343,18 @@ class DailyWisdomService {
         },
         { merge: true }
       ).catch(() => {});
+    }
+  }
+
+  /**
+   * Checks if the 24-hour local calendar day rolled over while the app stayed open
+   * and advances Daily Wisdom to the next sequential topic automatically.
+   */
+  public checkDayRollover(): void {
+    const today = getLocalDateKey();
+    if (today !== this.lastKnownDateKey) {
+      this.lastKnownDateKey = today;
+      this.checkAndTriggerFirstDailyVisit();
     }
   }
 }

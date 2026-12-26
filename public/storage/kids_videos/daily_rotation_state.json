@@ -1,11 +1,11 @@
 {
-  "currentCycle": 15,
-  "cycleTitle": "Day 15: O (Owl) • ز (زرافہ) • Number 5 • Wise Forest",
-  "categoryTheme": "Day 15: Letter O, Harf Zay & Night Explorers",
+  "currentCycle": 20,
+  "cycleTitle": "Day 20: T (Tiger) • ع (عینک) • Number 10 • Reading Smart",
+  "categoryTheme": "Day 20: Letter T, Harf Ain & Brave Predators",
   "activeSpotlightSlugs": [
-    "short_o_owl",
-    "short_urdu_zay",
-    "short_num_5_stars",
+    "short_t_tiger",
+    "short_urdu_ain",
+    "short_num_10_toes",
     "short_color_red"
   ],
   "activeItems": [
@@ -260,9 +260,9 @@
   ],
   "archivedItemsCount": 24,
   "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-12-21T08:49:04.079Z",
-  "nextRotationDueAt": "2026-12-22T08:49:04.079Z",
-  "hoursRemaining": 21.3,
+  "lastRotatedAt": "2026-12-26T08:49:04.079Z",
+  "nextRotationDueAt": "2026-12-27T08:49:04.079Z",
+  "hoursRemaining": 21.6,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",
     "apiProject": "enter-the-world-web-app",
