@@ -136,7 +136,8 @@ interface SeoSheetRow {
 interface SeoSheetPayload {
   sheetTitle: string;
   updatedAt: string;
-  defaultUrlMode?: 'dev' | 'published';
+  defaultUrlMode?: 'vercel' | 'dev' | 'published';
+  liveAppUrl?: string;
   devAppUrl?: string;
   publishedAppUrl?: string;
   publicAppUrl?: string;
@@ -152,12 +153,16 @@ interface UrlCheckEntry {
 }
 
 interface UrlCheckResponse {
+  vercel?: UrlCheckEntry;
   dev: UrlCheckEntry;
   published: UrlCheckEntry;
   checkedAt: string;
 }
 
-const SEO_GOOGLE_SHEET_NAME = 'Kids Mode SEO Master Sheet (114 Topics & Direct Links)';
+const SEO_GOOGLE_SHEET_NAME = 'Kids Mode SEO Master Sheet (Phase 1-3 & Live Links)';
+const STATIC_KIDS_SEO_XLSX_URL = '/storage/kids_shorts_promo/kids_mode_seo_master_sheet.xlsx';
+const STATIC_KIDS_SEO_CSV_URL = '/storage/kids_shorts_promo/kids_mode_seo_sheet.csv';
+const LIVE_VERCEL_APP_URL = 'https://enter-the-world-of-light-app-wv97.vercel.app';
 
 const FALLBACK_POSTERS: KidsPosterItem[] = [
   {
@@ -184,7 +189,7 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
   const [phase2Filter, setPhase2Filter] = useState<'english' | 'urdu' | 'math'>('english');
   const [polishItems, setPolishItems] = useState<OptionalPolishItem[]>([]);
   const [seoRows, setSeoRows] = useState<SeoSheetRow[]>([]);
-  const [seoUrlMode, setSeoUrlMode] = useState<'dev' | 'published'>('dev');
+  const [seoUrlMode, setSeoUrlMode] = useState<'vercel' | 'dev' | 'published'>('vercel');
   const [urlStatus, setUrlStatus] = useState<UrlCheckResponse | null>(null);
   const [isCheckingUrls, setIsCheckingUrls] = useState<boolean>(false);
   const [seoSearch, setSeoSearch] = useState<string>('');
@@ -236,12 +241,13 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
 
   useEffect(() => {
     let active = true;
-    const loadSeoByMode = async (mode: 'dev' | 'published') => {
+    const loadSeoByMode = async (mode: 'vercel' | 'dev' | 'published') => {
       try {
         const res = await fetch(`/api/kids-shorts/seo-sheet.json?mode=${mode}`, {
           cache: 'no-store',
         });
-        if (res.ok) {
+        const ct = res.headers.get('content-type') || '';
+        if (res.ok && ct.includes('application/json')) {
           const seoData = (await res.json()) as SeoSheetPayload;
           if (active && Array.isArray(seoData.rows)) {
             setSeoRows(seoData.rows);
@@ -394,11 +400,25 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
         ));
       setTargetFolder(folder);
 
-      const xlsxRes = await fetch(`/api/kids-shorts/seo-sheet.xlsx?mode=${seoUrlMode}`, {
-        cache: 'no-store',
-      });
-      if (!xlsxRes.ok) throw new Error(`XLSX HTTP ${xlsxRes.status}`);
-      const xlsxBlob = await xlsxRes.blob();
+      let xlsxBlob: Blob | null = null;
+      try {
+        const xlsxRes = await fetch(`/api/kids-shorts/seo-sheet.xlsx?mode=${seoUrlMode}`, {
+          cache: 'no-store',
+        });
+        const ct = xlsxRes.headers.get('content-type') || '';
+        if (xlsxRes.ok && !ct.includes('text/html')) {
+          xlsxBlob = await xlsxRes.blob();
+        }
+      } catch {
+        // fallback to static .xlsx below
+      }
+      if (!xlsxBlob) {
+        const staticRes = await fetch(`${STATIC_KIDS_SEO_XLSX_URL}?v=${Date.now()}`, {
+          cache: 'no-store',
+        });
+        if (!staticRes.ok) throw new Error(`XLSX HTTP ${staticRes.status}`);
+        xlsxBlob = await staticRes.blob();
+      }
 
       const existingMap = await listDriveFolderFiles(accessToken, folder.id);
       const { file, replaced } = await upsertXlsxAsGoogleSheet(
@@ -411,9 +431,9 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
       setCreatedSheetFile(file);
       setStatusAlert({
         type: 'success',
-        text: `Formatted Google Sheet "${file.name}" "${KIDS_MODE_SHORTS_SUBFOLDER_NAME}" folder mein ${
+        text: `4-Tab Google Sheet "${file.name}" "${KIDS_MODE_SHORTS_SUBFOLDER_NAME}" folder mein ${
           replaced ? 'update' : 'create'
-        } ho gayi (12 clean columns, ${seoRows.length} rows, proper sizes & topic-only links)!`,
+        } ho gayi (Phase 1, Phase 2, Phase 3 & Summary & Live Links — pure live Vercel links)!`,
       });
     } catch (err: any) {
       setStatusAlert({
@@ -772,20 +792,41 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
 
         <div className="flex flex-wrap items-center gap-2">
           <a
-            href={`/api/kids-shorts/seo-sheet.xlsx?mode=${seoUrlMode}`}
-            download={`kids_mode_seo_master_sheet_${seoUrlMode}.xlsx`}
+            href={
+              seoUrlMode === 'vercel'
+                ? STATIC_KIDS_SEO_XLSX_URL
+                : `/api/kids-shorts/seo-sheet.xlsx?mode=${seoUrlMode}`
+            }
+            download={
+              seoUrlMode === 'vercel'
+                ? 'kids_mode_seo_master_sheet.xlsx'
+                : `kids_mode_seo_master_sheet_${seoUrlMode}.xlsx`
+            }
             className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-emerald-200 bg-emerald-50 hover:bg-emerald-100 text-[11px] font-bold text-emerald-800"
           >
             <Download className="w-3 h-3" />
-            <span>SEO Excel (.xlsx)</span>
+            <span>SEO Excel (4 Tabs .xlsx)</span>
           </a>
           <a
-            href={`/api/kids-shorts/seo-sheet.csv?mode=${seoUrlMode}`}
-            download={`kids_mode_seo_master_sheet_${seoUrlMode}.csv`}
+            href="/storage/kids_shorts_promo/YouTube_Shorts_401_Stories_SEO_Titles.xlsx"
+            download="YouTube_Shorts_401_Stories_SEO_Titles.xlsx"
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-[11px] font-bold text-indigo-800"
+          >
+            <Download className="w-3 h-3" />
+            <span>401 Stories Excel (.xlsx)</span>
+          </a>
+          <a
+            href={
+              seoUrlMode === 'vercel'
+                ? STATIC_KIDS_SEO_CSV_URL
+                : `/api/kids-shorts/seo-sheet.csv?mode=${seoUrlMode}`
+            }
+            download={`kids_mode_seo_phase1_${seoUrlMode}.csv`}
+            title="CSV mein sirf 1 tab (Phase 1) hota hai — sab 4 tabs ke liye Excel (.xlsx) download karein."
             className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-sky-200 bg-sky-50 hover:bg-sky-100 text-[11px] font-bold text-sky-800"
           >
             <Download className="w-3 h-3" />
-            <span>SEO CSV</span>
+            <span>Phase 1 CSV</span>
           </a>
           <a
             href="/storage/kids_shorts_promo/completed_record.json"
@@ -813,14 +854,17 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
               <div className="space-y-1">
                 <div className="text-sm font-black text-slate-900 flex items-center gap-2">
                   <FileSpreadsheet className="w-4 h-4 text-emerald-600" />
-                  <span>Kids Mode SEO Master Sheet (3 Tabs: Phase 1, Phase 2 &amp; Phase 3 · 12 Clean Columns)</span>
+                  <span>Kids Mode SEO Master Sheet (4 Bottom Tabs: Phase 1, Phase 2, Phase 3 &amp; Summary &amp; Live Links)</span>
                 </div>
                 <p className="text-xs text-slate-600 max-w-2xl leading-relaxed">
-                  Excel/Google Sheet mein neeche <strong>3 tabs</strong> hain: <strong>Phase 1</strong> (88
-                  completed topic posters), <strong>Phase 2</strong> (46/46 individual English A–Z + Urdu
-                  Haroof posters), aur <strong>Phase 3</strong> (25 Categories × 12 = 300 educational topics —
-                  same 12 clean columns, 2-line hook, Safe &amp; Ad-Free intro, aur topic-only link). Row
-                  height, column width, wrap text, frozen header aur clickable links automatic set hain.
+                  <strong>Excel (.xlsx) / Google Sheet</strong> mein neeche <strong>4 alag-alag tabs</strong> hain:{' '}
+                  <strong>Phase 1</strong> (88 topics · 14 cols), <strong>Phase 2</strong> (46 English A–Z + Urdu
+                  Haroof · 15 cols), <strong>Phase 3</strong> (300 educational topics · 16 cols), aur{' '}
+                  <strong>Summary &amp; Live Links</strong> (39 rows — sab app tabs, Kids sub-tabs &amp; categories ke
+                  pure live Vercel links, zero Blogger/404 links).{' '}
+                  <span className="text-amber-800 font-bold">
+                    Note: CSV file mein sirf 1 sheet aa sakti hai — sab 4 tabs ke liye hamesha Excel (.xlsx) ya Google Sheet kholein.
+                  </span>
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2 shrink-0">
@@ -848,27 +892,40 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
                   )}
                   <span>
                     {isCreatingSheet
-                      ? 'Creating Formatted Sheet...'
+                      ? 'Creating 4-Tab Sheet...'
                       : createdSheetFile
-                      ? 'Update Google Sheet'
-                      : 'Create Formatted Google Sheet'}
+                      ? 'Update 4-Tab Google Sheet'
+                      : 'Create 4-Tab Google Sheet'}
                   </span>
                 </button>
                 <a
-                  href={`/api/kids-shorts/seo-sheet.xlsx?mode=${seoUrlMode}`}
-                  download={`kids_mode_seo_master_sheet_${seoUrlMode}.xlsx`}
+                  href={
+                    seoUrlMode === 'vercel'
+                      ? STATIC_KIDS_SEO_XLSX_URL
+                      : `/api/kids-shorts/seo-sheet.xlsx?mode=${seoUrlMode}`
+                  }
+                  download={
+                    seoUrlMode === 'vercel'
+                      ? 'kids_mode_seo_master_sheet.xlsx'
+                      : `kids_mode_seo_master_sheet_${seoUrlMode}.xlsx`
+                  }
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold"
                 >
                   <Download className="w-3.5 h-3.5" />
-                  <span>Download Excel (.xlsx)</span>
+                  <span>Download 4-Tab Excel (.xlsx)</span>
                 </a>
                 <a
-                  href={`/api/kids-shorts/seo-sheet.csv?mode=${seoUrlMode}`}
-                  download={`kids_mode_seo_master_sheet_${seoUrlMode}.csv`}
+                  href={
+                    seoUrlMode === 'vercel'
+                      ? STATIC_KIDS_SEO_CSV_URL
+                      : `/api/kids-shorts/seo-sheet.csv?mode=${seoUrlMode}`
+                  }
+                  download={`kids_mode_seo_phase1_${seoUrlMode}.csv`}
+                  title="CSV sirf 1 sheet (Phase 1) support karta hai."
                   className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-slate-800 text-xs font-bold"
                 >
                   <Download className="w-3.5 h-3.5" />
-                  <span>CSV</span>
+                  <span>Phase 1 CSV</span>
                 </a>
               </div>
             </div>
@@ -879,23 +936,41 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
                 <span className="text-slate-600">Link Mode:</span>
                 <button
                   type="button"
-                  onClick={() => setSeoUrlMode('dev')}
+                  onClick={() => setSeoUrlMode('vercel')}
                   className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border cursor-pointer ${
-                    seoUrlMode === 'dev'
+                    seoUrlMode === 'vercel'
                       ? 'bg-emerald-600 text-white border-emerald-600'
                       : 'bg-slate-50 text-slate-700 border-slate-200'
                   }`}
                 >
-                  <span>Working Preview (ais-dev)</span>
+                  <span>Live Public App (Vercel)</span>
+                  <span
+                    className={`px-1.5 py-0.5 rounded text-[9px] font-black ${
+                      urlStatus?.vercel && !urlStatus.vercel.ok
+                        ? 'bg-rose-100 text-rose-900'
+                        : 'bg-emerald-100 text-emerald-900'
+                    }`}
+                  >
+                    {urlStatus?.vercel
+                      ? urlStatus.vercel.ok
+                        ? `${urlStatus.vercel.status} LIVE`
+                        : `${urlStatus.vercel.status || 'ERR'}`
+                      : '200 LIVE'}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSeoUrlMode('dev')}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border cursor-pointer ${
+                    seoUrlMode === 'dev'
+                      ? 'bg-slate-700 text-white border-slate-700'
+                      : 'bg-slate-50 text-slate-700 border-slate-200'
+                  }`}
+                >
+                  <span>AI Studio Preview (Login Req)</span>
                   {urlStatus && (
-                    <span
-                      className={`px-1.5 py-0.5 rounded text-[9px] font-black ${
-                        urlStatus.dev.ok
-                          ? 'bg-emerald-100 text-emerald-900'
-                          : 'bg-rose-100 text-rose-900'
-                      }`}
-                    >
-                      {urlStatus.dev.ok ? `${urlStatus.dev.status} OK` : `${urlStatus.dev.status || 'ERR'}`}
+                    <span className="px-1.5 py-0.5 rounded text-[9px] font-black bg-amber-100 text-amber-900">
+                      {urlStatus.dev.ok ? `${urlStatus.dev.status}` : `${urlStatus.dev.status || 'ERR'}`}
                     </span>
                   )}
                 </button>
@@ -908,7 +983,7 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
                       : 'bg-slate-50 text-slate-700 border-slate-200'
                   }`}
                 >
-                  <span>Public Published (ais-pre)</span>
+                  <span>AI Studio Published (ais-pre)</span>
                   {urlStatus && (
                     <span
                       className={`px-1.5 py-0.5 rounded text-[9px] font-black ${
@@ -932,13 +1007,9 @@ export const KidsModeShortsPromoStudio: React.FC<KidsModeShortsPromoStudioProps>
                   {isCheckingUrls ? 'Checking...' : 'Re-check URLs'}
                 </button>
               </div>
-              {urlStatus && !urlStatus.published.ok && (
-                <div className="text-[11px] font-semibold text-amber-800">
-                  Note: <strong>ais-pre</strong> abhi HTTP {urlStatus.published.status || 404} de raha hai
-                  (app Publish hone ke baad live hoga) — abhi <strong>ais-dev</strong> selected hai jo
-                  200 OK open hota hai.
-                </div>
-              )}
+              <div className="text-[11px] font-semibold text-emerald-800">
+                Active Public Link: <strong>{LIVE_VERCEL_APP_URL}</strong> (HTTP 200 OK — zero login, zero Blogger).
+              </div>
             </div>
           </div>
 

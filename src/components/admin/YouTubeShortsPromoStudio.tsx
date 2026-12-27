@@ -212,7 +212,40 @@ export const YouTubeShortsPromoStudio: React.FC<YouTubeShortsPromoStudioProps> =
     }
   };
 
-  const handleDownloadExcel = () => {
+  const fetchStyledStoriesWorkbookBlob = async (
+    linksMap: Map<string, string>
+  ): Promise<Blob> => {
+    try {
+      const apiRes = await fetch('/api/stories/seo-sheet.xlsx', { cache: 'no-store' });
+      const ct = apiRes.headers.get('content-type') || '';
+      if (apiRes.ok && !ct.includes('text/html')) {
+        return await apiRes.blob();
+      }
+    } catch {
+      // Fallback to static pre-built ExcelJS file below
+    }
+    try {
+      const staticRes = await fetch(
+        `/storage/kids_shorts_promo/${SHORTS_SEO_EXCEL_FILENAME}?v=${Date.now()}`,
+        { cache: 'no-store' }
+      );
+      const ct = staticRes.headers.get('content-type') || '';
+      if (staticRes.ok && !ct.includes('text/html')) {
+        return await staticRes.blob();
+      }
+    } catch {
+      // Fallback to client SheetJS builder below
+    }
+    return buildShortsSeoWorkbookBlob({
+      stories: readyStories,
+      driveLinksByFileName: linksMap,
+      channelHandle: channelHandle.trim() || '/@EntertheWorldofLight',
+      bloggerLedger,
+      selectedBlogId,
+    });
+  };
+
+  const handleDownloadExcel = async () => {
     if (readyStories.length === 0) return;
     setIsDownloadingExcel(true);
     try {
@@ -220,13 +253,7 @@ export const YouTubeShortsPromoStudio: React.FC<YouTubeShortsPromoStudioProps> =
       if (sampleResult?.file?.name && sampleResult?.file?.webViewLink) {
         linksMap.set(sampleResult.file.name, sampleResult.file.webViewLink);
       }
-      const blob = buildShortsSeoWorkbookBlob({
-        stories: readyStories,
-        driveLinksByFileName: linksMap,
-        channelHandle: channelHandle.trim() || '/@EntertheWorldofLight',
-        bloggerLedger,
-        selectedBlogId,
-      });
+      const blob = await fetchStyledStoriesWorkbookBlob(linksMap);
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
@@ -237,7 +264,7 @@ export const YouTubeShortsPromoStudio: React.FC<YouTubeShortsPromoStudioProps> =
       URL.revokeObjectURL(url);
       setActionAlert({
         type: 'success',
-        text: `Downloaded ${SHORTS_SEO_EXCEL_FILENAME} (${readyStories.length} stories with SEO YouTube titles, keywords & descriptions).`,
+        text: `Downloaded ${SHORTS_SEO_EXCEL_FILENAME} (${readyStories.length} stories with EN/UR/RMU SEO titles, descriptions & live clickable links).`,
       });
     } catch (err: any) {
       setActionAlert({
@@ -306,13 +333,7 @@ export const YouTubeShortsPromoStudio: React.FC<YouTubeShortsPromoStudioProps> =
         }
       });
 
-      const excelBlob = buildShortsSeoWorkbookBlob({
-        stories: readyStories,
-        driveLinksByFileName: linksMap,
-        channelHandle: channelHandle.trim() || '/@EntertheWorldofLight',
-        bloggerLedger,
-        selectedBlogId,
-      });
+      const excelBlob = await fetchStyledStoriesWorkbookBlob(linksMap);
       const excelUpsert = await upsertBlobToDriveFolder(
         accessToken,
         folder.id,
@@ -460,13 +481,7 @@ export const YouTubeShortsPromoStudio: React.FC<YouTubeShortsPromoStudioProps> =
                   checkpointLinks.set(name, f.webViewLink);
                 }
               });
-              const checkpointExcel = buildShortsSeoWorkbookBlob({
-                stories: readyStories,
-                driveLinksByFileName: checkpointLinks,
-                channelHandle: channelHandle.trim() || '/@EntertheWorldofLight',
-                bloggerLedger,
-                selectedBlogId,
-              });
+              const checkpointExcel = await fetchStyledStoriesWorkbookBlob(checkpointLinks);
               const resExcel = await upsertBlobToDriveFolder(
                 accessToken,
                 folder.id,
@@ -524,13 +539,7 @@ export const YouTubeShortsPromoStudio: React.FC<YouTubeShortsPromoStudioProps> =
             linksMap.set(name, f.webViewLink);
           }
         });
-        const excelBlob = buildShortsSeoWorkbookBlob({
-          stories: readyStories,
-          driveLinksByFileName: linksMap,
-          channelHandle: channelHandle.trim() || '/@EntertheWorldofLight',
-          bloggerLedger,
-          selectedBlogId,
-        });
+        const excelBlob = await fetchStyledStoriesWorkbookBlob(linksMap);
         await upsertBlobToDriveFolder(
           accessToken,
           folder.id,

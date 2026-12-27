@@ -35,6 +35,24 @@ import {
   SHORTS_ITEMS,
   FEATURED_COLLECTIONS,
 } from '../../data/mockData';
+import { CHILDREN_STORY_CATEGORIES } from '../../data/childrenStoriesData';
+
+const STORY_CARD_GRADIENTS = [
+  'from-rose-500 via-pink-600 to-purple-900',
+  'from-violet-600 via-purple-700 to-indigo-950',
+  'from-orange-500 via-rose-500 to-red-800',
+  'from-cyan-500 via-teal-600 to-blue-900',
+];
+
+const FEATURED_STORY_CATEGORIES = CHILDREN_STORY_CATEGORIES.slice(0, 4).map((cat, idx) => ({
+  id: cat.category_code,
+  code: cat.category_code,
+  title: cat.category_name,
+  titleUrdu: cat.category_name_ur,
+  description: cat.category_description,
+  storiesCount: cat.story_count ?? cat.expected_story_count,
+  gradient: STORY_CARD_GRADIENTS[idx % STORY_CARD_GRADIENTS.length],
+}));
 
 interface HomeScreenProps {
   onNavigate: (screen: ScreenType) => void;
@@ -552,6 +570,52 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <span>Resume Lesson</span>
           <ArrowRight className="w-4 h-4" />
         </button>
+      </section>
+
+      {/* 3b. Featured Children's Stories (4 Gradient Boxes) */}
+      <section>
+        <SectionHeader
+          kicker="Story World"
+          title="Children's Stories & Tales"
+          titleUrdu="بچوں کی کہانیاں اور داستانیں"
+          description="Timeless bilingual tales in English, Urdu, and Roman Urdu — fostering wisdom, kindness, and imagination."
+          actionText="View All Stories"
+          onAction={() => onNavigate('stories')}
+        />
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {FEATURED_STORY_CATEGORIES.map((story) => (
+            <button
+              key={story.id}
+              type="button"
+              onClick={() => onNavigate('stories')}
+              className={`group text-left p-6 rounded-2xl bg-gradient-to-br ${story.gradient} text-white shadow-lg hover:shadow-2xl transition-all cursor-pointer flex flex-col justify-between min-h-[220px]`}
+            >
+              <div className="w-full">
+                <div className="flex items-center justify-between text-xs sm:text-sm text-white/90 mb-2 font-medium">
+                  <span className="font-bold">Stories</span>
+                  <span className="font-mono">{story.storiesCount} stories</span>
+                </div>
+                {story.titleUrdu && (
+                  <p className="font-urdu text-base text-amber-200 text-right leading-normal mb-1">
+                    {story.titleUrdu}
+                  </p>
+                )}
+                <h3 className="text-lg font-extrabold text-white group-hover:text-amber-200 transition-colors leading-snug">
+                  {story.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-white/85 line-clamp-2 mt-2 leading-relaxed">
+                  {story.description}
+                </p>
+              </div>
+
+              <div className="w-full mt-5 pt-3.5 border-t border-white/20 flex items-center justify-between text-xs sm:text-sm text-white font-bold">
+                <span>Read Stories</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </button>
+          ))}
+        </div>
       </section>
 
       {/* 4. Today's Highlights */}

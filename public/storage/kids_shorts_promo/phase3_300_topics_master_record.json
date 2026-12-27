@@ -1,6 +1,6 @@
 {
   "recordName": "Phase 3 — Master Kids Educational Collection (25 Categories × 12 Topics = 300 Topics)",
-  "updatedAt": "2026-12-25T12:54:21.291Z",
+  "updatedAt": "2026-12-27T09:31:41.113Z",
   "dualPurposeWorkflow": {
     "videos": "Saved inside the app (Kids Mode learning videos)",
     "images": "9:16 promotional posters for YouTube Shorts & social sharing (tracked in Excel/Google Sheet)"
@@ -9,11 +9,11 @@
     "totalCategories": 25,
     "topicsPerCategory": 12,
     "totalTopics": 300,
-    "newPromoPostersCompleted": 157,
-    "existingPromoPostersInPhase1Or2": 57,
-    "newPromoPostersPending": 86,
+    "newPromoPostersCompleted": 231,
+    "existingPromoPostersInPhase1Or2": 52,
+    "newPromoPostersPending": 17,
     "appVideosPending": 300,
-    "lastUpdated": "2026-12-26T10:56:16.927Z"
+    "lastUpdated": "2026-12-27T09:31:41.113Z"
   },
   "categories": [
     {
@@ -3088,10 +3088,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "Elevator",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-209_machines_elevator.jpg"
+      "plannedPromoFileName": "P3-209_machines_elevator.jpg",
+      "fileName": "P3-209_machines_elevator.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-209_machines_elevator.jpg",
+      "bytes": 735753,
+      "colorTheme": "Golden Lobby Amber & Sky Blue"
     },
     {
       "code": "P3-210",
@@ -3099,10 +3103,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "Sewing Machine",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-210_machines_sewing_machine.jpg"
+      "plannedPromoFileName": "P3-210_machines_sewing_machine.jpg",
+      "fileName": "P3-210_machines_sewing_machine.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-210_machines_sewing_machine.jpg",
+      "bytes": 725463,
+      "colorTheme": "Pastel Lavender Pink & Craft Cream"
     },
     {
       "code": "P3-211",
@@ -3110,10 +3118,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "Vacuum Cleaner",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-211_machines_vacuum_cleaner.jpg"
+      "plannedPromoFileName": "P3-211_machines_vacuum_cleaner.jpg",
+      "fileName": "P3-211_machines_vacuum_cleaner.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-211_machines_vacuum_cleaner.jpg",
+      "bytes": 739684,
+      "colorTheme": "Vibrant Coral Orange & Living Room Cream"
     },
     {
       "code": "P3-212",
@@ -3121,10 +3133,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "3D Printer",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-212_machines_3d_printer.jpg"
+      "plannedPromoFileName": "P3-212_machines_3d_printer.jpg",
+      "fileName": "P3-212_machines_3d_printer.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-212_machines_3d_printer.jpg",
+      "bytes": 760755,
+      "colorTheme": "Futuristic Indigo Blue & Neon Cyan"
     },
     {
       "code": "P3-213",
@@ -3147,10 +3163,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "Traffic Lights",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-214_machines_traffic_lights.jpg"
+      "plannedPromoFileName": "P3-214_machines_traffic_lights.jpg",
+      "fileName": "P3-214_machines_traffic_lights.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-214_machines_traffic_lights.jpg",
+      "bytes": 754360,
+      "colorTheme": "Sunny City Sky Blue & Golden Street"
     },
     {
       "code": "P3-215",
@@ -3158,10 +3178,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "Wind Turbine",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-215_machines_wind_turbine.jpg"
+      "plannedPromoFileName": "P3-215_machines_wind_turbine.jpg",
+      "fileName": "P3-215_machines_wind_turbine.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-215_machines_wind_turbine.jpg",
+      "bytes": 665094,
+      "colorTheme": "Breezy Sky Blue & Emerald Hill"
     },
     {
       "code": "P3-216",
@@ -3169,10 +3193,14 @@
       "categoryName": "Inventions & Machines",
       "categorySlug": "machines",
       "topic": "Water Pump",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-216_machines_water_pump.jpg"
+      "plannedPromoFileName": "P3-216_machines_water_pump.jpg",
+      "fileName": "P3-216_machines_water_pump.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-216_machines_water_pump.jpg",
+      "bytes": 838798,
+      "colorTheme": "Sapphire Water Blue & Meadow Green"
     },
     {
       "code": "P3-217",
@@ -3180,10 +3208,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Happiness",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-217_senses_feelings_happiness.jpg"
+      "plannedPromoFileName": "P3-217_senses_feelings_happiness.jpg",
+      "fileName": "P3-217_senses_feelings_happiness.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-217_senses_feelings_happiness.jpg",
+      "bytes": 812415,
+      "colorTheme": "Sunny Yellow & Warm Soft Peach"
     },
     {
       "code": "P3-218",
@@ -3191,10 +3223,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Sadness",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-218_senses_feelings_sadness.jpg"
+      "plannedPromoFileName": "P3-218_senses_feelings_sadness.jpg",
+      "fileName": "P3-218_senses_feelings_sadness.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-218_senses_feelings_sadness.jpg",
+      "bytes": 644705,
+      "colorTheme": "Periwinkle Blue & Pastel Lavender"
     },
     {
       "code": "P3-219",
@@ -3202,10 +3238,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Anger",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-219_senses_feelings_anger.jpg"
+      "plannedPromoFileName": "P3-219_senses_feelings_anger.jpg",
+      "fileName": "P3-219_senses_feelings_anger.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-219_senses_feelings_anger.jpg",
+      "bytes": 672707,
+      "colorTheme": "Sunset Coral Red & Calming Mint Teal"
     },
     {
       "code": "P3-220",
@@ -3213,10 +3253,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Surprise",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-220_senses_feelings_surprise.jpg"
+      "plannedPromoFileName": "P3-220_senses_feelings_surprise.jpg",
+      "fileName": "P3-220_senses_feelings_surprise.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-220_senses_feelings_surprise.jpg",
+      "bytes": 753403,
+      "colorTheme": "Electric Magenta Pink & Sunny Gold"
     },
     {
       "code": "P3-221",
@@ -3224,10 +3268,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Fear",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-221_senses_feelings_fear.jpg"
+      "plannedPromoFileName": "P3-221_senses_feelings_fear.jpg",
+      "fileName": "P3-221_senses_feelings_fear.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-221_senses_feelings_fear.jpg",
+      "bytes": 711697,
+      "colorTheme": "Twilight Indigo & Warm Nightlight Gold"
     },
     {
       "code": "P3-222",
@@ -3235,10 +3283,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Love & Kindness",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-222_senses_feelings_love_kindness.jpg"
+      "plannedPromoFileName": "P3-222_senses_feelings_love_kindness.jpg",
+      "fileName": "P3-222_senses_feelings_love_kindness.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-222_senses_feelings_love_kindness.jpg",
+      "bytes": 794364,
+      "colorTheme": "Rosy Pastel Pink & Golden Sunlight"
     },
     {
       "code": "P3-223",
@@ -3246,10 +3298,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Sense of Touch",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-223_senses_feelings_sense_of_touch.jpg"
+      "plannedPromoFileName": "P3-223_senses_feelings_sense_of_touch.jpg",
+      "fileName": "P3-223_senses_feelings_sense_of_touch.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-223_senses_feelings_sense_of_touch.jpg",
+      "bytes": 705397,
+      "colorTheme": "Warm Peach & Gentle Sky Blue"
     },
     {
       "code": "P3-224",
@@ -3257,10 +3313,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Sense of Taste",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-224_senses_feelings_sense_of_taste.jpg"
+      "plannedPromoFileName": "P3-224_senses_feelings_sense_of_taste.jpg",
+      "fileName": "P3-224_senses_feelings_sense_of_taste.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-224_senses_feelings_sense_of_taste.jpg",
+      "bytes": 757697,
+      "colorTheme": "Berry Pink & Sunny Lemon Yellow"
     },
     {
       "code": "P3-225",
@@ -3268,10 +3328,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Sense of Smell",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-225_senses_feelings_sense_of_smell.jpg"
+      "plannedPromoFileName": "P3-225_senses_feelings_sense_of_smell.jpg",
+      "fileName": "P3-225_senses_feelings_sense_of_smell.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-225_senses_feelings_sense_of_smell.jpg",
+      "bytes": 808721,
+      "colorTheme": "Lavender Mint & Morning Cream"
     },
     {
       "code": "P3-226",
@@ -3279,10 +3343,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Sense of Hearing",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-226_senses_feelings_sense_of_hearing.jpg"
+      "plannedPromoFileName": "P3-226_senses_feelings_sense_of_hearing.jpg",
+      "fileName": "P3-226_senses_feelings_sense_of_hearing.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-226_senses_feelings_sense_of_hearing.jpg",
+      "bytes": 795751,
+      "colorTheme": "Turquoise Aqua & Buttercup Gold"
     },
     {
       "code": "P3-227",
@@ -3290,10 +3358,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Sense of Sight",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-227_senses_feelings_sense_of_sight.jpg"
+      "plannedPromoFileName": "P3-227_senses_feelings_sense_of_sight.jpg",
+      "fileName": "P3-227_senses_feelings_sense_of_sight.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-227_senses_feelings_sense_of_sight.jpg",
+      "bytes": 817994,
+      "colorTheme": "Sparkling Sky Blue & Rainbow Meadow"
     },
     {
       "code": "P3-228",
@@ -3301,10 +3373,14 @@
       "categoryName": "Human Senses & Feelings",
       "categorySlug": "senses-feelings",
       "topic": "Brain & Emotions",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-228_senses_feelings_brain_emotions.jpg"
+      "plannedPromoFileName": "P3-228_senses_feelings_brain_emotions.jpg",
+      "fileName": "P3-228_senses_feelings_brain_emotions.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-228_senses_feelings_brain_emotions.jpg",
+      "bytes": 693825,
+      "colorTheme": "Dreamy Lavender Violet & Sunrise Gold"
     },
     {
       "code": "P3-229",
@@ -3312,10 +3388,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Cow",
-      "promoImageStatus": "EXISTS_IN_EARLIER_PHASE",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": "KT-21",
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-229_farm_cow.jpg"
+      "plannedPromoFileName": "P3-229_farm_cow.jpg",
+      "fileName": "P3-229_farm_cow.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-229_farm_cow.jpg",
+      "bytes": 770844,
+      "colorTheme": "Meadow Pasture Green & Barn Sky Blue"
     },
     {
       "code": "P3-230",
@@ -3323,10 +3403,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Goat",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-230_farm_goat.jpg"
+      "plannedPromoFileName": "P3-230_farm_goat.jpg",
+      "fileName": "P3-230_farm_goat.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-230_farm_goat.jpg",
+      "bytes": 828067,
+      "colorTheme": "Alpine Sky Blue & Clover Green"
     },
     {
       "code": "P3-231",
@@ -3334,10 +3418,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Sheep",
-      "promoImageStatus": "EXISTS_IN_EARLIER_PHASE",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": "KT-24",
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-231_farm_sheep.jpg"
+      "plannedPromoFileName": "P3-231_farm_sheep.jpg",
+      "fileName": "P3-231_farm_sheep.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-231_farm_sheep.jpg",
+      "bytes": 712466,
+      "colorTheme": "Pastel Sky Blue & Emerald Pasture"
     },
     {
       "code": "P3-232",
@@ -3345,10 +3433,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Horse",
-      "promoImageStatus": "EXISTS_IN_EARLIER_PHASE",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": "KT-23",
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-232_farm_horse.jpg"
+      "plannedPromoFileName": "P3-232_farm_horse.jpg",
+      "fileName": "P3-232_farm_horse.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-232_farm_horse.jpg",
+      "bytes": 756604,
+      "colorTheme": "Golden Hayfield Amber & Morning Sky Blue"
     },
     {
       "code": "P3-233",
@@ -3356,10 +3448,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Chicken",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-233_farm_chicken.jpg"
+      "plannedPromoFileName": "P3-233_farm_chicken.jpg",
+      "fileName": "P3-233_farm_chicken.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-233_farm_chicken.jpg",
+      "bytes": 797536,
+      "colorTheme": "Barnyard Gold & Bright Sky Blue"
     },
     {
       "code": "P3-234",
@@ -3367,10 +3463,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Duck",
-      "promoImageStatus": "EXISTS_IN_EARLIER_PHASE",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": "KT-25",
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-234_farm_duck.jpg"
+      "plannedPromoFileName": "P3-234_farm_duck.jpg",
+      "fileName": "P3-234_farm_duck.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-234_farm_duck.jpg",
+      "bytes": 754171,
+      "colorTheme": "Pond Aqua Blue & Sunny Meadow Green"
     },
     {
       "code": "P3-235",
@@ -3378,10 +3478,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Rabbit",
-      "promoImageStatus": "EXISTS_IN_EARLIER_PHASE",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": "KT-29",
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-235_farm_rabbit.jpg"
+      "plannedPromoFileName": "P3-235_farm_rabbit.jpg",
+      "fileName": "P3-235_farm_rabbit.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-235_farm_rabbit.jpg",
+      "bytes": 725260,
+      "colorTheme": "Clover Garden Green & Pastel Peach"
     },
     {
       "code": "P3-236",
@@ -3389,10 +3493,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Donkey",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-236_farm_donkey.jpg"
+      "plannedPromoFileName": "P3-236_farm_donkey.jpg",
+      "fileName": "P3-236_farm_donkey.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-236_farm_donkey.jpg",
+      "bytes": 815897,
+      "colorTheme": "Sunlit Barn Amber & Dusty Sky Blue"
     },
     {
       "code": "P3-237",
@@ -3400,10 +3508,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Farm Tractor",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-237_farm_farm_tractor.jpg"
+      "plannedPromoFileName": "P3-237_farm_farm_tractor.jpg",
+      "fileName": "P3-237_farm_farm_tractor.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-237_farm_farm_tractor.jpg",
+      "bytes": 861212,
+      "colorTheme": "Barn Crimson Red & Golden Wheat Sky"
     },
     {
       "code": "P3-238",
@@ -3411,10 +3523,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Growing Crops",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-238_farm_growing_crops.jpg"
+      "plannedPromoFileName": "P3-238_farm_growing_crops.jpg",
+      "fileName": "P3-238_farm_growing_crops.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-238_farm_growing_crops.jpg",
+      "bytes": 817739,
+      "colorTheme": "Emerald Field Green & Morning Gold"
     },
     {
       "code": "P3-239",
@@ -3422,10 +3538,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Milk Production",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-239_farm_milk_production.jpg"
+      "plannedPromoFileName": "P3-239_farm_milk_production.jpg",
+      "fileName": "P3-239_farm_milk_production.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-239_farm_milk_production.jpg",
+      "bytes": 717430,
+      "colorTheme": "Creamy Pearl White & Pasture Sky Blue"
     },
     {
       "code": "P3-240",
@@ -3433,10 +3553,14 @@
       "categoryName": "Farm Life",
       "categorySlug": "farm",
       "topic": "Farm Harvest",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-240_farm_farm_harvest.jpg"
+      "plannedPromoFileName": "P3-240_farm_farm_harvest.jpg",
+      "fileName": "P3-240_farm_farm_harvest.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-240_farm_farm_harvest.jpg",
+      "bytes": 812942,
+      "colorTheme": "Golden Autumn Amber & Sunset Sky"
     },
     {
       "code": "P3-241",
@@ -3444,10 +3568,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Rainforest",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-241_habitats_rainforest.jpg"
+      "plannedPromoFileName": "P3-241_habitats_rainforest.jpg",
+      "fileName": "P3-241_habitats_rainforest.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-241_habitats_rainforest.jpg",
+      "bytes": 849866,
+      "colorTheme": "Emerald Jungle Green & Sunlit Mist Gold"
     },
     {
       "code": "P3-242",
@@ -3455,10 +3583,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Desert",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-242_habitats_desert.jpg"
+      "plannedPromoFileName": "P3-242_habitats_desert.jpg",
+      "fileName": "P3-242_habitats_desert.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-242_habitats_desert.jpg",
+      "bytes": 760929,
+      "colorTheme": "Golden Sand Dune Amber & Oasis Turquoise"
     },
     {
       "code": "P3-243",
@@ -3466,10 +3598,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Arctic",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-243_habitats_arctic.jpg"
+      "plannedPromoFileName": "P3-243_habitats_arctic.jpg",
+      "fileName": "P3-243_habitats_arctic.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-243_habitats_arctic.jpg",
+      "bytes": 743826,
+      "colorTheme": "Frosty Glacier Blue & Aurora Mint Violet"
     },
     {
       "code": "P3-244",
@@ -3477,10 +3613,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Grassland",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-244_habitats_grassland.jpg"
+      "plannedPromoFileName": "P3-244_habitats_grassland.jpg",
+      "fileName": "P3-244_habitats_grassland.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-244_habitats_grassland.jpg",
+      "bytes": 813742,
+      "colorTheme": "Golden Savanna Sunset & Cerulean Sky"
     },
     {
       "code": "P3-245",
@@ -3488,10 +3628,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Tropical Forest",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-245_habitats_tropical_forest.jpg"
+      "plannedPromoFileName": "P3-245_habitats_tropical_forest.jpg",
+      "fileName": "P3-245_habitats_tropical_forest.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-245_habitats_tropical_forest.jpg",
+      "bytes": 823645,
+      "colorTheme": "Lime Emerald Foliage & Sunset Turquoise"
     },
     {
       "code": "P3-246",
@@ -3499,10 +3643,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Coral Reef",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-246_habitats_coral_reef.jpg"
+      "plannedPromoFileName": "P3-246_habitats_coral_reef.jpg",
+      "fileName": "P3-246_habitats_coral_reef.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-246_habitats_coral_reef.jpg",
+      "bytes": 859581,
+      "colorTheme": "Ocean Aqua Blue & Rainbow Coral Pink"
     },
     {
       "code": "P3-247",
@@ -3510,10 +3658,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Wetlands",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-247_habitats_wetlands.jpg"
+      "plannedPromoFileName": "P3-247_habitats_wetlands.jpg",
+      "fileName": "P3-247_habitats_wetlands.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-247_habitats_wetlands.jpg",
+      "bytes": 763810,
+      "colorTheme": "Serene Marsh Teal & Golden Reed"
     },
     {
       "code": "P3-248",
@@ -3521,10 +3673,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Mountains",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-248_habitats_mountains.jpg"
+      "plannedPromoFileName": "P3-248_habitats_mountains.jpg",
+      "fileName": "P3-248_habitats_mountains.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-248_habitats_mountains.jpg",
+      "bytes": 822258,
+      "colorTheme": "Alpine Sky Blue & Snow Peak Sunrise"
     },
     {
       "code": "P3-249",
@@ -3532,10 +3688,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Rivers",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-249_habitats_rivers.jpg"
+      "plannedPromoFileName": "P3-249_habitats_rivers.jpg",
+      "fileName": "P3-249_habitats_rivers.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-249_habitats_rivers.jpg",
+      "bytes": 901445,
+      "colorTheme": "Sapphire River Blue & Emerald Valley"
     },
     {
       "code": "P3-250",
@@ -3543,10 +3703,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Lakes",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-250_habitats_lakes.jpg"
+      "plannedPromoFileName": "P3-250_habitats_lakes.jpg",
+      "fileName": "P3-250_habitats_lakes.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-250_habitats_lakes.jpg",
+      "bytes": 740481,
+      "colorTheme": "Mirror Turquoise Blue & Sunset Peach"
     },
     {
       "code": "P3-251",
@@ -3554,10 +3718,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Caves",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-251_habitats_caves.jpg"
+      "plannedPromoFileName": "P3-251_habitats_caves.jpg",
+      "fileName": "P3-251_habitats_caves.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-251_habitats_caves.jpg",
+      "bytes": 783860,
+      "colorTheme": "Amethyst Crystal Violet & Lantern Amber"
     },
     {
       "code": "P3-252",
@@ -3565,10 +3733,14 @@
       "categoryName": "Amazing Habitats",
       "categorySlug": "habitats",
       "topic": "Mangrove Forest",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-252_habitats_mangrove_forest.jpg"
+      "plannedPromoFileName": "P3-252_habitats_mangrove_forest.jpg",
+      "fileName": "P3-252_habitats_mangrove_forest.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-252_habitats_mangrove_forest.jpg",
+      "bytes": 827521,
+      "colorTheme": "Coastal Teal Emerald & Sunlit Lagoon Gold"
     },
     {
       "code": "P3-253",
@@ -3576,10 +3748,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Healthy Breakfast",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-253_nutrition_healthy_breakfast.jpg"
+      "plannedPromoFileName": "P3-253_nutrition_healthy_breakfast.jpg",
+      "fileName": "P3-253_nutrition_healthy_breakfast.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-253_nutrition_healthy_breakfast.jpg",
+      "bytes": 756796,
+      "colorTheme": "Warm Sunrise Orange & Cozy Kitchen Cream"
     },
     {
       "code": "P3-254",
@@ -3587,10 +3763,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Fruits & Vitamins",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-254_nutrition_fruits_vitamins.jpg"
+      "plannedPromoFileName": "P3-254_nutrition_fruits_vitamins.jpg",
+      "fileName": "P3-254_nutrition_fruits_vitamins.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-254_nutrition_fruits_vitamins.jpg",
+      "bytes": 810483,
+      "colorTheme": "Orchard Berry Red & Sunny Sky Blue"
     },
     {
       "code": "P3-255",
@@ -3598,10 +3778,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Milk & Calcium",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-255_nutrition_milk_calcium.jpg"
+      "plannedPromoFileName": "P3-255_nutrition_milk_calcium.jpg",
+      "fileName": "P3-255_nutrition_milk_calcium.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-255_nutrition_milk_calcium.jpg",
+      "bytes": 708423,
+      "colorTheme": "Creamy Royal Blue & Fresh Meadow Green"
     },
     {
       "code": "P3-256",
@@ -3609,10 +3793,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Protein Foods",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-256_nutrition_protein_foods.jpg"
+      "plannedPromoFileName": "P3-256_nutrition_protein_foods.jpg",
+      "fileName": "P3-256_nutrition_protein_foods.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-256_nutrition_protein_foods.jpg",
+      "bytes": 727848,
+      "colorTheme": "Warm Terracotta Coral & Golden Sparkle"
     },
     {
       "code": "P3-257",
@@ -3620,10 +3808,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Healthy Snacks",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-257_nutrition_healthy_snacks.jpg"
+      "plannedPromoFileName": "P3-257_nutrition_healthy_snacks.jpg",
+      "fileName": "P3-257_nutrition_healthy_snacks.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-257_nutrition_healthy_snacks.jpg",
+      "bytes": 772928,
+      "colorTheme": "Fresh Mint Forest Green & Sunny Lemon"
     },
     {
       "code": "P3-258",
@@ -3631,10 +3823,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Bread Making",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-258_nutrition_bread_making.jpg"
+      "plannedPromoFileName": "P3-258_nutrition_bread_making.jpg",
+      "fileName": "P3-258_nutrition_bread_making.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-258_nutrition_bread_making.jpg",
+      "bytes": 769973,
+      "colorTheme": "Golden Bakery Amber & Cinnamon Brown"
     },
     {
       "code": "P3-259",
@@ -3642,10 +3838,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Honey Production",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-259_nutrition_honey_production.jpg"
+      "plannedPromoFileName": "P3-259_nutrition_honey_production.jpg",
+      "fileName": "P3-259_nutrition_honey_production.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-259_nutrition_honey_production.jpg",
+      "bytes": 811831,
+      "colorTheme": "Radiant Honeycomb Gold & Meadow Sky Blue"
     },
     {
       "code": "P3-260",
@@ -3653,10 +3853,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Chocolate Making",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-260_nutrition_chocolate_making.jpg"
+      "plannedPromoFileName": "P3-260_nutrition_chocolate_making.jpg",
+      "fileName": "P3-260_nutrition_chocolate_making.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-260_nutrition_chocolate_making.jpg",
+      "bytes": 802591,
+      "colorTheme": "Rich Cocoa Brown & Warm Caramel Gold"
     },
     {
       "code": "P3-261",
@@ -3664,10 +3868,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Ice Cream Making",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-261_nutrition_ice_cream_making.jpg"
+      "plannedPromoFileName": "P3-261_nutrition_ice_cream_making.jpg",
+      "fileName": "P3-261_nutrition_ice_cream_making.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-261_nutrition_ice_cream_making.jpg",
+      "bytes": 747050,
+      "colorTheme": "Pastel Strawberry Pink & Mint Cream"
     },
     {
       "code": "P3-262",
@@ -3675,10 +3883,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Water & Hydration",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-262_nutrition_water_hydration.jpg"
+      "plannedPromoFileName": "P3-262_nutrition_water_hydration.jpg",
+      "fileName": "P3-262_nutrition_water_hydration.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-262_nutrition_water_hydration.jpg",
+      "bytes": 794107,
+      "colorTheme": "Crystal Aqua Blue & Ocean Splash White"
     },
     {
       "code": "P3-263",
@@ -3686,10 +3898,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Food Groups",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-263_nutrition_food_groups.jpg"
+      "plannedPromoFileName": "P3-263_nutrition_food_groups.jpg",
+      "fileName": "P3-263_nutrition_food_groups.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-263_nutrition_food_groups.jpg",
+      "bytes": 724277,
+      "colorTheme": "Rainbow Plate Teal & Sunny Pastel Cream"
     },
     {
       "code": "P3-264",
@@ -3697,10 +3913,14 @@
       "categoryName": "Food & Nutrition",
       "categorySlug": "nutrition",
       "topic": "Balanced Diet",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-264_nutrition_balanced_diet.jpg"
+      "plannedPromoFileName": "P3-264_nutrition_balanced_diet.jpg",
+      "fileName": "P3-264_nutrition_balanced_diet.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-264_nutrition_balanced_diet.jpg",
+      "bytes": 740863,
+      "colorTheme": "Rainbow Mint Emerald & Golden Sun"
     },
     {
       "code": "P3-265",
@@ -3708,10 +3928,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Traffic Signs",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-265_road_safety_traffic_signs.jpg"
+      "plannedPromoFileName": "P3-265_road_safety_traffic_signs.jpg",
+      "fileName": "P3-265_road_safety_traffic_signs.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-265_road_safety_traffic_signs.jpg",
+      "bytes": 766871,
+      "colorTheme": "Cerulean Sky Blue & Crimson Red"
     },
     {
       "code": "P3-266",
@@ -3719,10 +3943,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Traffic Signals",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-266_road_safety_traffic_signals.jpg"
+      "plannedPromoFileName": "P3-266_road_safety_traffic_signals.jpg",
+      "fileName": "P3-266_road_safety_traffic_signals.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-266_road_safety_traffic_signals.jpg",
+      "bytes": 758788,
+      "colorTheme": "Sunny City Sky Blue & Signal Red-Amber-Green"
     },
     {
       "code": "P3-267",
@@ -3730,10 +3958,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "School Bus",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-267_road_safety_school_bus.jpg"
+      "plannedPromoFileName": "P3-267_road_safety_school_bus.jpg",
+      "fileName": "P3-267_road_safety_school_bus.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-267_road_safety_school_bus.jpg",
+      "bytes": 780728,
+      "colorTheme": "Sunny School Bus Yellow & Sky Blue"
     },
     {
       "code": "P3-268",
@@ -3741,10 +3973,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Fire Truck",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-268_road_safety_fire_truck.jpg"
+      "plannedPromoFileName": "P3-268_road_safety_fire_truck.jpg",
+      "fileName": "P3-268_road_safety_fire_truck.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-268_road_safety_fire_truck.jpg",
+      "bytes": 823667,
+      "colorTheme": "Heroic Fire Engine Red & Sunset Gold"
     },
     {
       "code": "P3-269",
@@ -3752,10 +3988,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Ambulance",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-269_road_safety_ambulance.jpg"
+      "plannedPromoFileName": "P3-269_road_safety_ambulance.jpg",
+      "fileName": "P3-269_road_safety_ambulance.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-269_road_safety_ambulance.jpg",
+      "bytes": 689587,
+      "colorTheme": "Pearl White Aqua & Royal Blue"
     },
     {
       "code": "P3-270",
@@ -3763,10 +4003,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Police Car",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-270_road_safety_police_car.jpg"
+      "plannedPromoFileName": "P3-270_road_safety_police_car.jpg",
+      "fileName": "P3-270_road_safety_police_car.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-270_road_safety_police_car.jpg",
+      "bytes": 779395,
+      "colorTheme": "Sapphire Navy Blue & Beacon Gold"
     },
     {
       "code": "P3-271",
@@ -3774,10 +4018,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Bicycle Safety",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-271_road_safety_bicycle_safety.jpg"
+      "plannedPromoFileName": "P3-271_road_safety_bicycle_safety.jpg",
+      "fileName": "P3-271_road_safety_bicycle_safety.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-271_road_safety_bicycle_safety.jpg",
+      "bytes": 798302,
+      "colorTheme": "Meadow Park Green & Turquoise Sky"
     },
     {
       "code": "P3-272",
@@ -3785,10 +4033,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Road Crossings",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-272_road_safety_road_crossings.jpg"
+      "plannedPromoFileName": "P3-272_road_safety_road_crossings.jpg",
+      "fileName": "P3-272_road_safety_road_crossings.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-272_road_safety_road_crossings.jpg",
+      "bytes": 797220,
+      "colorTheme": "Cobalt Sky Blue & Safety Vest Gold"
     },
     {
       "code": "P3-273",
@@ -3796,10 +4048,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Railway Crossing",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-273_road_safety_railway_crossing.jpg"
+      "plannedPromoFileName": "P3-273_road_safety_railway_crossing.jpg",
+      "fileName": "P3-273_road_safety_railway_crossing.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-273_road_safety_railway_crossing.jpg",
+      "bytes": 815963,
+      "colorTheme": "Sunset Hill Sky & Crimson Express Red"
     },
     {
       "code": "P3-274",
@@ -3807,10 +4063,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Seat Belts",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-274_road_safety_seat_belts.jpg"
+      "plannedPromoFileName": "P3-274_road_safety_seat_belts.jpg",
+      "fileName": "P3-274_road_safety_seat_belts.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-274_road_safety_seat_belts.jpg",
+      "bytes": 737369,
+      "colorTheme": "Pastel Mint Teal & Golden Buckle Cream"
     },
     {
       "code": "P3-275",
@@ -3818,10 +4078,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Pedestrian Safety",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-275_road_safety_pedestrian_safety.jpg"
+      "plannedPromoFileName": "P3-275_road_safety_pedestrian_safety.jpg",
+      "fileName": "P3-275_road_safety_pedestrian_safety.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-275_road_safety_pedestrian_safety.jpg",
+      "bytes": 824749,
+      "colorTheme": "Forest Teal Sidewalk & Sunny Sky Gold"
     },
     {
       "code": "P3-276",
@@ -3829,10 +4093,14 @@
       "categoryName": "Vehicles & Road Safety",
       "categorySlug": "road-safety",
       "topic": "Emergency Vehicles",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-276_road_safety_emergency_vehicles.jpg"
+      "plannedPromoFileName": "P3-276_road_safety_emergency_vehicles.jpg",
+      "fileName": "P3-276_road_safety_emergency_vehicles.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-276_road_safety_emergency_vehicles.jpg",
+      "bytes": 785773,
+      "colorTheme": "Royal Crimson Rescue & Sky Blue Gold"
     },
     {
       "code": "P3-277",
@@ -3840,10 +4108,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Eid-ul-Fitr",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-277_festivals_eid_ul_fitr.jpg"
+      "plannedPromoFileName": "P3-277_festivals_eid_ul_fitr.jpg",
+      "fileName": "P3-277_festivals_eid_ul_fitr.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-277_festivals_eid_ul_fitr.jpg",
+      "bytes": 820804,
+      "colorTheme": "Twilight Emerald Teal & Crescent Lantern Gold"
     },
     {
       "code": "P3-278",
@@ -3851,10 +4123,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Eid-ul-Adha",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-278_festivals_eid_ul_adha.jpg"
+      "plannedPromoFileName": "P3-278_festivals_eid_ul_adha.jpg",
+      "fileName": "P3-278_festivals_eid_ul_adha.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-278_festivals_eid_ul_adha.jpg",
+      "bytes": 860439,
+      "colorTheme": "Sunset Amber Teal & Festive Bunting Gold"
     },
     {
       "code": "P3-279",
@@ -3862,10 +4138,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Christmas",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-279_festivals_christmas.jpg"
+      "plannedPromoFileName": "P3-279_festivals_christmas.jpg",
+      "fileName": "P3-279_festivals_christmas.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-279_festivals_christmas.jpg",
+      "bytes": 870190,
+      "colorTheme": "Winter Sapphire Blue & Holly Red Gold"
     },
     {
       "code": "P3-280",
@@ -3873,10 +4153,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Diwali",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-280_festivals_diwali.jpg"
+      "plannedPromoFileName": "P3-280_festivals_diwali.jpg",
+      "fileName": "P3-280_festivals_diwali.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-280_festivals_diwali.jpg",
+      "bytes": 870854,
+      "colorTheme": "Royal Purple Magenta & Diya Saffron Gold"
     },
     {
       "code": "P3-281",
@@ -3884,10 +4168,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Halloween",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-281_festivals_halloween.jpg"
+      "plannedPromoFileName": "P3-281_festivals_halloween.jpg",
+      "fileName": "P3-281_festivals_halloween.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-281_festivals_halloween.jpg",
+      "bytes": 803251,
+      "colorTheme": "Twilight Plum Purple & Pumpkin Orange Gold"
     },
     {
       "code": "P3-282",
@@ -3895,10 +4183,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "New Year",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-282_festivals_new_year.jpg"
+      "plannedPromoFileName": "P3-282_festivals_new_year.jpg",
+      "fileName": "P3-282_festivals_new_year.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-282_festivals_new_year.jpg",
+      "bytes": 879017,
+      "colorTheme": "Midnight Sapphire Indigo & Fireworks Gold"
     },
     {
       "code": "P3-283",
@@ -3906,10 +4198,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Birthday Celebrations",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-283_festivals_birthday_celebrations.jpg"
+      "plannedPromoFileName": "P3-283_festivals_birthday_celebrations.jpg",
+      "fileName": "P3-283_festivals_birthday_celebrations.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-283_festivals_birthday_celebrations.jpg",
+      "bytes": 773162,
+      "colorTheme": "Pastel Confetti Sky & Magenta Cake Pink"
     },
     {
       "code": "P3-284",
@@ -4099,5 +4395,5 @@
       "plannedPromoFileName": "P3-300_environment_protect_our_planet.jpg"
     }
   ],
-  "quotaNote": "2026-12-26: gemini-3.1-flash-image hit daily quota (25/day limit; retry in ~21h) after generating P3-213. P3-209 Elevator had a duplicate Safe & Ad-Free badge and was NOT copied. Next resume: regenerate clean P3-209, then P3-210, P3-211, P3-212, P3-214, P3-215, P3-216 (Cat 18), then Cats 19-25."
+  "quotaNote": "Daily gemini-3.1-flash-image quota (25/day limit) reached after generating P3-283 Birthday Celebrations on 2026-12-27. Retry in ~22h28m to finish final 17 posters (P3-284..P3-300)."
 }

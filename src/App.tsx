@@ -119,10 +119,16 @@ function resolveScreenFromLocation(): ScreenType {
 function resolveStoryRouteFromLocation(): {
   categoryCode: string | null;
   storyCode: string | null;
+  language?: StoryLanguageCode | null;
 } {
-  if (typeof window === 'undefined') return { categoryCode: null, storyCode: null };
+  if (typeof window === 'undefined') return { categoryCode: null, storyCode: null, language: null };
   try {
-    const segments = window.location.pathname
+    const parsedUrl = new URL(window.location.href);
+    const rawLang = (parsedUrl.searchParams.get('lang') || '').toLowerCase().trim();
+    const language: StoryLanguageCode | null =
+      rawLang === 'en' || rawLang === 'ur' || rawLang === 'rmu' ? rawLang : null;
+
+    const segments = parsedUrl.pathname
       .split('/')
       .map((s) => s.trim())
       .filter(Boolean);
@@ -131,22 +137,23 @@ function resolveStoryRouteFromLocation(): {
       if (segments[1]?.toLowerCase() === 'category' && segments[2]) {
         const match = /^C-\d{3}$/i.exec(segments[2]);
         if (match) {
-          return { categoryCode: match[0].toUpperCase(), storyCode: null };
+          return { categoryCode: match[0].toUpperCase(), storyCode: null, language };
         }
       }
       if (segments[1]) {
         const storyMatch = /^CS-\d{3}$/i.exec(segments[1]);
         if (storyMatch) {
-          return { categoryCode: null, storyCode: storyMatch[0].toUpperCase() };
+          return { categoryCode: null, storyCode: storyMatch[0].toUpperCase(), language };
         }
         const catMatch = /^C-\d{3}$/i.exec(segments[1]);
         if (catMatch) {
-          return { categoryCode: catMatch[0].toUpperCase(), storyCode: null };
+          return { categoryCode: catMatch[0].toUpperCase(), storyCode: null, language };
         }
       }
     }
+    return { categoryCode: null, storyCode: null, language };
   } catch {}
-  return { categoryCode: null, storyCode: null };
+  return { categoryCode: null, storyCode: null, language: null };
 }
 
 export default function App() {
@@ -365,8 +372,8 @@ export default function App() {
     setCurrentScreen('stories');
     setStoryRoute({ categoryCode: null, storyCode: normalized, language: language || null });
     try {
-      const targetUrl = `/stories/${normalized}`;
-      if (window.location.pathname !== targetUrl) {
+      const targetUrl = language ? `/stories/${normalized}?lang=${language}` : `/stories/${normalized}`;
+      if (`${window.location.pathname}${window.location.search}` !== targetUrl) {
         window.history.pushState(null, '', targetUrl);
       }
     } catch {}

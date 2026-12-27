@@ -368,7 +368,7 @@ const SEED_GSC_INSIGHTS: GscQueryInsight[] = [
   {
     id: 'gsc-01',
     query: 'Urdu Haroof e Tahajji with picture and audio',
-    pageUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/kids',
+    pageUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/kids',
     category: 'Kids Urdu',
     audience: 'kids',
     impressions: 14200,
@@ -382,7 +382,7 @@ const SEED_GSC_INSIGHTS: GscQueryInsight[] = [
   {
     id: 'gsc-02',
     query: 'Mirza Ghalib famous ghazals in Urdu text',
-    pageUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/poetry',
+    pageUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/poetry',
     category: 'Classical Poetry',
     audience: 'main_app',
     impressions: 21500,
@@ -398,7 +398,7 @@ const SEED_GSC_INSIGHTS: GscQueryInsight[] = [
   {
     id: 'gsc-03',
     query: 'kids moral stories in Urdu audio format',
-    pageUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/kids',
+    pageUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/kids',
     category: 'Kids Stories',
     audience: 'kids',
     impressions: 9800,
@@ -412,7 +412,7 @@ const SEED_GSC_INSIGHTS: GscQueryInsight[] = [
   {
     id: 'gsc-04',
     query: 'free speed math quiz game for students',
-    pageUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/play',
+    pageUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/play',
     category: 'Mental Math',
     audience: 'main_app',
     impressions: 11200,
@@ -428,7 +428,7 @@ const SEED_GSC_INSIGHTS: GscQueryInsight[] = [
   {
     id: 'gsc-05',
     query: 'Urdu poetry audio recitation online',
-    pageUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/poetry',
+    pageUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/poetry',
     category: 'Poetry Audio',
     audience: 'main_app',
     impressions: 8900,
@@ -442,7 +442,7 @@ const SEED_GSC_INSIGHTS: GscQueryInsight[] = [
   {
     id: 'gsc-06',
     query: 'ABC animal tracing phonics game',
-    pageUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/kids',
+    pageUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/kids',
     category: 'Kids Tracing',
     audience: 'kids',
     impressions: 6400,
@@ -470,11 +470,11 @@ const SEED_TRIADS: CrossPromotionTriad[] = [
     youtubeVideoId: 'f5w_QoR0D2I',
     youtubeTitle: 'Urdu Haroof-e-Tahajji Phonics for Little Stars | Enter the World of Light',
     youtubeUrl: 'https://www.youtube.com/watch?v=f5w_QoR0D2I',
-    bloggerUrl: 'https://worldoflightofficial.blogspot.com/2026/09/urdu-haroof-tahajji-kids-guide.html',
+    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/',
     bloggerTitle: 'Comprehensive Guide to Teaching Urdu Alphabet & Phonics to Early Learners',
     focusKeywords: ['Urdu Haroof', 'Haroof e Tahajji', 'Urdu Phonics for Kids', 'Bilingual Learning'],
     backlinkStatus: 'verified',
-    utmAppUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/kids?utm_source=youtube&utm_medium=video_description&utm_campaign=haroof_tahajji',
+    utmAppUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/kids?utm_source=youtube&utm_medium=video_description&utm_campaign=haroof_tahajji',
     lastSyncedAt: new Date().toISOString(),
   },
   {
@@ -488,11 +488,11 @@ const SEED_TRIADS: CrossPromotionTriad[] = [
     youtubeVideoId: 'video-poetry-01',
     youtubeTitle: 'The Soul of Mirza Ghalib: Timeless Couplets & Reflections | Enter the World of Light',
     youtubeUrl: 'https://www.youtube.com/@EntertheWorldofLight',
-    bloggerUrl: 'https://worldoflightofficial.blogspot.com/2026/09/mirza-ghalib-ghazals-with-translation.html',
+    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/',
     bloggerTitle: 'Understanding Mirza Ghalib: Philosophical Dimensions of Classical Urdu Poetry',
     focusKeywords: ['Mirza Ghalib', 'Urdu Ghazal', 'Ghalib Shayari', 'Rekhta Poetry Reader'],
     backlinkStatus: 'verified',
-    utmAppUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/poetry?utm_source=blogger&utm_medium=article_backlink&utm_campaign=ghalib_collection',
+    utmAppUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/poetry?utm_source=blogger&utm_medium=article_backlink&utm_campaign=ghalib_collection',
     lastSyncedAt: new Date().toISOString(),
   },
   {
@@ -506,11 +506,11 @@ const SEED_TRIADS: CrossPromotionTriad[] = [
     youtubeVideoId: 'video-math-01',
     youtubeTitle: 'Multiply Any 2-Digit Number in 3 Seconds! Mental Math Tricks | World of Light',
     youtubeUrl: 'https://www.youtube.com/@EntertheWorldofLight',
-    bloggerUrl: 'https://worldoflightofficial.blogspot.com/2026/09/mental-math-hacks-speed-calculation.html',
+    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/',
     bloggerTitle: 'Mastering Mental Arithmetic: Practical Speed Math Methods for Daily Life',
     focusKeywords: ['Speed Math', 'Mental Calculation', 'Math Puzzles Online', 'Brain Training'],
     backlinkStatus: 'verified',
-    utmAppUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/play?utm_source=youtube&utm_medium=shorts_pinned_comment&utm_campaign=speed_math',
+    utmAppUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/play?utm_source=youtube&utm_medium=shorts_pinned_comment&utm_campaign=speed_math',
     lastSyncedAt: new Date().toISOString(),
   },
   {
@@ -524,11 +524,11 @@ const SEED_TRIADS: CrossPromotionTriad[] = [
     youtubeVideoId: 'video-story-01',
     youtubeTitle: 'The Kind Deer in the Forest of Wonder | Animated Urdu Bedtime Story for Children',
     youtubeUrl: 'https://www.youtube.com/@EntertheWorldofLight',
-    bloggerUrl: 'https://worldoflightofficial.blogspot.com/2026/09/urdu-moral-stories-kids-bedtime.html',
+    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/',
     bloggerTitle: 'Cultivating Kindness Through Storytelling: Urdu Moral Stories for Young Minds',
     focusKeywords: ['Kids Urdu Story', 'Moral Parables', 'Bedtime Tales', 'Kindness for Kids'],
     backlinkStatus: 'verified',
-    utmAppUrl: 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/kids?utm_source=blogger&utm_medium=editorial_embed&utm_campaign=kind_deer_story',
+    utmAppUrl: 'https://enter-the-world-of-light-app-wv97.vercel.app/kids?utm_source=blogger&utm_medium=editorial_embed&utm_campaign=kind_deer_story',
     lastSyncedAt: new Date().toISOString(),
   },
 ];
@@ -948,7 +948,7 @@ export function getPageSeoMetadata(slug: string, originUrl: string): PageSeoMeta
           },
           blogger: {
             title: 'Read Parent Guides & Activity Ideas on Blogger',
-            url: 'https://worldoflightofficial.blogspot.com',
+            url: 'https://entertheworldoflightandlaughter.blogspot.com',
           },
         },
       };
@@ -1001,7 +1001,7 @@ export function getPageSeoMetadata(slug: string, originUrl: string): PageSeoMeta
           },
           blogger: {
             title: 'Read Deep Literary Analyses on Blogger',
-            url: 'https://worldoflightofficial.blogspot.com',
+            url: 'https://entertheworldoflightandlaughter.blogspot.com',
           },
         },
       };
@@ -1039,7 +1039,7 @@ export function getPageSeoMetadata(slug: string, originUrl: string): PageSeoMeta
           },
           blogger: {
             title: 'Read In-Depth Tutorials on Blogger',
-            url: 'https://worldoflightofficial.blogspot.com',
+            url: 'https://entertheworldoflightandlaughter.blogspot.com',
           },
         },
       };
@@ -1146,7 +1146,7 @@ export function getPageSeoMetadata(slug: string, originUrl: string): PageSeoMeta
           },
           blogger: {
             title: 'Official Google Blogger Publication',
-            url: 'https://worldoflightofficial.blogspot.com',
+            url: 'https://entertheworldoflightandlaughter.blogspot.com',
           },
         },
       };

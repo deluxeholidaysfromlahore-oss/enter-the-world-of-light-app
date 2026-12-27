@@ -22,7 +22,7 @@ const MASTER_SENTINEL_CONFIG = {
   
   // Official Channels (Strictly Channel Links, NO raw phone numbers)
   WHATSAPP_CHANNEL_URL: "https://whatsapp.com/channel/0029VasZV4a60eBd8TwfTg1f",
-  WEB_APP_URL: "https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app",
+  WEB_APP_URL: "https://enter-the-world-of-light-app-wv97.vercel.app",
   
   // Anti-Spam Safety: Minimum 3.5 hours spacing between automated posts
   MIN_POST_SPACING_HOURS: 3.5,

@@ -22,13 +22,19 @@ import {
   subscribeToPWASync,
 } from '../../services/pwaAutoSync';
 
-const DEFAULT_SHARED_APP_URL = 'https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app';
+const DEFAULT_SHARED_APP_URL = 'https://enter-the-world-of-light-app-wv97.vercel.app';
 const OFFICIAL_LOGO = '/pwa-192x192.png';
 
 function getActiveAppBaseUrl(): string {
   if (typeof window !== 'undefined') {
     const { origin, hostname } = window.location;
-    if (hostname && hostname !== 'localhost' && hostname !== '127.0.0.1') {
+    if (
+      hostname &&
+      hostname !== 'localhost' &&
+      hostname !== '127.0.0.1' &&
+      !hostname.includes('ais-dev-') &&
+      !hostname.includes('ais-pre-')
+    ) {
       return origin;
     }
   }

@@ -26,7 +26,7 @@ export const AppPromotionModal: React.FC<AppPromotionModalProps> = ({ isOpen, on
 
   if (!isOpen) return null;
 
-  const publicAppUrl = 'https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app';
+  const publicAppUrl = 'https://enter-the-world-of-light-app-wv97.vercel.app';
   const shareTitle = 'Enter the World of Light & Laughter';
   const shareText =
     '🌟 Assalam-o-Alaikum! Explore "Enter the World of Light & Laughter" — an educational app with 3D kids animated phonics, Urdu Qaida, moral stories, and classical Urdu poetry! Free & 100% child safe:\n' +

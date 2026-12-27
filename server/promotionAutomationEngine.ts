@@ -1218,7 +1218,7 @@ export function getEvergreenPagesCatalog(appOrigin: string): EvergreenBloggerPag
 
 export function generateDailyPromotionPack(
   targetDateStr: string = new Date().toISOString().split("T")[0],
-  appOrigin: string = "https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app"
+  appOrigin: string = "https://enter-the-world-of-light-app-wv97.vercel.app"
 ): {
   date: string;
   count: number;

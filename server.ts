@@ -84,6 +84,11 @@ import {
   loadKidsSeoPayload,
   type KidsSeoUrlMode,
 } from "./server/kidsSeoSheetBuilder.ts";
+import {
+  build401StoriesSeoCsv,
+  build401StoriesSeoXlsxBuffer,
+  loadClean401StoriesSeoRows,
+} from "./server/storiesSeoSheetBuilder.ts";
 
 dotenv.config();
 
@@ -714,9 +719,9 @@ app.get("/api/marketing/next-post-for-blogger", (req, res) => {
   const isPage = track === "primary_page" || track === "secondary_page";
   const isSecondary = track === "secondary_post" || track === "secondary_page";
   const targetBlogId = isSecondary ? SECONDARY_BLOG_ID : PRIMARY_BLOG_ID;
-  const appDevUrl = "https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app";
+  const appDevUrl = KIDS_SEO_VERCEL_APP_URL;
   const masterBlogUrl = isSecondary 
-    ? "https://www.blogger.com/blog/pages/3870971020533851761"
+    ? "https://entertheworldoflightinsights.blogspot.com"
     : "https://entertheworldoflightandlaughter.blogspot.com";
 
   const now = new Date();
@@ -2265,7 +2270,7 @@ app.post("/api/kids-video/generate-next", async (_req, res) => {
     
     // Also build the related Blogger post package (Linked to Chat 15 Blogger Engine)
     const masterBlogUrl = "https://entertheworldoflightandlaughter.blogspot.com";
-    const appDevUrl = "https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app";
+    const appDevUrl = KIDS_SEO_VERCEL_APP_URL;
     const blogTitle = `Learn ${nextTopic.topic} | Joyful Kids Phonics & Learning Guide (2026)`;
     const blogContent = `
 <h2>✨ ${nextTopic.topic} - Interactive Phonics &amp; Early Literacy Guide</h2>
@@ -2682,7 +2687,7 @@ app.get("/api/app/tabs-registry", (_req, res) => {
   }
 });
 
-const DEFAULT_SHARED_APP_URL = "https://ais-pre-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app";
+const DEFAULT_SHARED_APP_URL = KIDS_SEO_VERCEL_APP_URL;
 const APP_RELEASE_STATE_FILE = path.resolve(process.cwd(), "public/storage/chats/app_release_state.json");
 
 interface AppReleaseState {
@@ -2726,7 +2731,13 @@ function saveAppReleaseState(state: AppReleaseState): void {
 function resolveRequestBaseUrl(req: express.Request): string {
   const forwardedHost = (req.headers["x-forwarded-host"] as string)?.split(",")[0]?.trim();
   const host = forwardedHost || req.get("host") || "";
-  if (!host || host.startsWith("localhost") || host.startsWith("127.0.0.1")) {
+  if (
+    !host ||
+    host.startsWith("localhost") ||
+    host.startsWith("127.0.0.1") ||
+    host.includes("ais-dev-") ||
+    host.includes("ais-pre-")
+  ) {
     return DEFAULT_SHARED_APP_URL;
   }
   const forwardedProto = (req.headers["x-forwarded-proto"] as string)?.split(",")[0]?.trim();
@@ -3069,7 +3080,9 @@ app.get("/api/app/mobile-package", (req, res) => {
 
 function resolvePublicSeoOrigin(req: express.Request): string {
   const envUrl = (process.env.PUBLIC_APP_URL || process.env.APP_URL || "").trim();
-  if (envUrl) return envUrl.replace(/\/$/, "");
+  if (envUrl && !envUrl.includes("ais-dev-") && !envUrl.includes("ais-pre-")) {
+    return envUrl.replace(/\/$/, "");
+  }
   return resolveRequestBaseUrl(req);
 }
 
@@ -3423,6 +3436,41 @@ app.get("/api/kids-shorts/seo-sheet.xlsx", async (req, res) => {
     res.send(buffer);
   } catch (err: any) {
     res.status(500).json({ error: err?.message || "Failed generating Kids SEO sheet XLSX." });
+  }
+});
+
+app.get("/api/stories/seo-sheet.csv", (_req, res) => {
+  try {
+    const rows = loadClean401StoriesSeoRows(__dirname);
+    const csv = build401StoriesSeoCsv(rows);
+    res.setHeader("Content-Type", "text/csv; charset=utf-8");
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader(
+      "Content-Disposition",
+      `attachment; filename="YouTube_Shorts_401_Stories_SEO_Titles.csv"`
+    );
+    res.send(csv);
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed generating 401 Stories SEO CSV." });
+  }
+});
+
+app.get("/api/stories/seo-sheet.xlsx", async (_req, res) => {
+  try {
+    const rows = loadClean401StoriesSeoRows(__dirname);
+    const buffer = await build401StoriesSeoXlsxBuffer(rows);
+    res.setHeader(
+      "Content-Type",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    );
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader(
+      "Content-Disposition",
+      `attachment; filename="YouTube_Shorts_401_Stories_SEO_Titles.xlsx"`
+    );
+    res.send(buffer);
+  } catch (err: any) {
+    res.status(500).json({ error: err?.message || "Failed generating 401 Stories SEO XLSX." });
   }
 });
 

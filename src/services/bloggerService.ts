@@ -45,13 +45,13 @@ export const SEED_BLOGGER_RECORDS: BloggerItemRecord[] = [
       <li><strong>Mir Taqi Mir:</strong> The master of subtle pathos, tender ghazal cadence, and emotional authenticity.</li>
     </ul>
     <div style="text-align: center; margin-top: 20px;">
-      <a href="https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/?screen=poetry" style="display: inline-block; background: #0284c7; color: #ffffff; font-weight: bold; text-decoration: none; padding: 12px 24px; border-radius: 12px;">Explore Interactive Poetry Reader in App &rarr;</a>
+      <a href="https://enter-the-world-of-light-app-wv97.vercel.app/?screen=poetry" style="display: inline-block; background: #0284c7; color: #ffffff; font-weight: bold; text-decoration: none; padding: 12px 24px; border-radius: 12px;">Explore Interactive Poetry Reader in App &rarr;</a>
     </div>
   </div>
 </div>
     `.trim(),
     status: 'published',
-    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/p/urdu-poetry-hub.html',
+    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/',
     publishedAt: new Date().toISOString(),
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
@@ -88,12 +88,12 @@ export const SEED_BLOGGER_RECORDS: BloggerItemRecord[] = [
   <p style="font-size: 16px;">This couplet teaches that our surface realities are deeply influenced by perception. When we change our inner mindset, our outer horizon transforms with light and joy.</p>
 
   <div style="text-align: center; margin: 30px 0;">
-    <a href="https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/?screen=shorts" style="display: inline-block; background: #dc2626; color: #ffffff; font-weight: bold; text-decoration: none; padding: 12px 28px; border-radius: 12px; box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);">Watch More Shorts in the App &rarr;</a>
+    <a href="https://enter-the-world-of-light-app-wv97.vercel.app/?screen=shorts" style="display: inline-block; background: #dc2626; color: #ffffff; font-weight: bold; text-decoration: none; padding: 12px 28px; border-radius: 12px; box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);">Watch More Shorts in the App &rarr;</a>
   </div>
 </div>
     `.trim(),
     status: 'published',
-    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/2026/10/ghalib-philosophy-short.html',
+    bloggerUrl: 'https://entertheworldoflightandlaughter.blogspot.com/',
     publishedAt: new Date().toISOString(),
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
@@ -190,7 +190,7 @@ export const GOOGLE_BLOGGER_YOUTUBE_2026_SPECS = {
   },
 };
 
-const APP_BASE_URL = 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app';
+const APP_BASE_URL = 'https://enter-the-world-of-light-app-wv97.vercel.app';
 
 /**
  * Generates Google 2026 Schema.org JSON-LD Structured Data

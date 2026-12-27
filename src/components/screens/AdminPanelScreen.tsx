@@ -972,13 +972,13 @@ export const AdminPanelScreen: React.FC = () => {
                     <div>
                       <span className="font-bold text-slate-800">1. Web App Link:</span>
                       <div className="font-mono text-[10px] text-slate-600 break-all select-all bg-white p-1 rounded mt-0.5 border border-slate-100">
-                        https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app/?utm_source=youtube&amp;utm_medium=bio
+                        https://enter-the-world-of-light-app-wv97.vercel.app/?utm_source=youtube&amp;utm_medium=bio
                       </div>
                     </div>
                     <div>
                       <span className="font-bold text-slate-800">2. Blogger Link:</span>
                       <div className="font-mono text-[10px] text-slate-600 break-all select-all bg-white p-1 rounded mt-0.5 border border-slate-100">
-                        https://entertheworldoflight.blogspot.com/?utm_source=youtube&amp;utm_medium=bio
+                        https://entertheworldoflightandlaughter.blogspot.com/?utm_source=youtube&amp;utm_medium=bio
                       </div>
                     </div>
                   </div>

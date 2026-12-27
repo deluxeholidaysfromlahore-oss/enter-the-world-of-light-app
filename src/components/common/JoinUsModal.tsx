@@ -66,9 +66,9 @@ function validateSignupFields(values: {
   }
 
   if (!last) {
-    errs.surname = 'Surname is required.';
+    errs.surname = 'Last name is required.';
   } else if (last.length < 2 || !NAME_RE.test(last)) {
-    errs.surname = 'Enter a valid surname (letters only, min 2 chars).';
+    errs.surname = 'Enter a valid last name (letters only, min 2 chars).';
   }
 
   if (!email) {
@@ -417,7 +417,7 @@ export const JoinUsModal: React.FC<JoinUsModalProps> = ({
                       if (touched.firstName) markAndValidate('firstName', { firstName: val });
                     }}
                     onBlur={() => markAndValidate('firstName')}
-                    placeholder="e.g. Ayesha"
+                    placeholder="First Name"
                     className={inputClass(Boolean(touched.firstName && fieldErrors.firstName))}
                   />
                 </div>
@@ -428,7 +428,7 @@ export const JoinUsModal: React.FC<JoinUsModalProps> = ({
 
               <div>
                 <label className="block text-xs font-semibold text-slate-700 mb-1">
-                  Surname <span className="text-rose-500">*</span>
+                  Last Name <span className="text-rose-500">*</span>
                 </label>
                 <div className="relative flex items-center">
                   <User className="absolute left-3 w-4 h-4 text-slate-400" />
@@ -443,7 +443,7 @@ export const JoinUsModal: React.FC<JoinUsModalProps> = ({
                       if (touched.surname) markAndValidate('surname', { surname: val });
                     }}
                     onBlur={() => markAndValidate('surname')}
-                    placeholder="e.g. Khan"
+                    placeholder="Last Name"
                     className={inputClass(Boolean(touched.surname && fieldErrors.surname))}
                   />
                 </div>

@@ -360,7 +360,7 @@ export async function generateContentPackage(
   const contentId = `marketing-${Date.now()}-${feature.id}`;
   const shortId = `short-${Date.now()}-${feature.id.replace('feat-', '')}`;
   const masterBlogUrl = 'https://entertheworldoflightandlaughter.blogspot.com';
-  const appDevUrl = 'https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app';
+  const appDevUrl = 'https://enter-the-world-of-light-app-wv97.vercel.app';
 
   // Primary vs Secondary Angle
   const isPrimary = campaignType === 'primary';

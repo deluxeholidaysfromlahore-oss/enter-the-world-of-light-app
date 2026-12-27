@@ -19,7 +19,7 @@
 
 const DRIVE_CONFIG = {
   FOLDER_ID: "1xF20AGja1DPmxS1NV1sXWOt84LLi3wN4",
-  API_BASE_URL: "https://ais-dev-qw4kgkghab5s5tnujz2mi3-542015737009.asia-east1.run.app",
+  API_BASE_URL: "https://enter-the-world-of-light-app-wv97.vercel.app",
   GOOGLE_PROJECT: "enter-the-world-web-app",
   APPS_SCRIPT_CLIENT_ID: "886208799724-j34q9po6ms87og6ocper2fmrn4vg51k9.apps.googleusercontent.com",
   WEB_CLIENT_ID: "886208799724-u0vmh04v159p52j5873jtvveld5labbm.apps.googleusercontent.com"
