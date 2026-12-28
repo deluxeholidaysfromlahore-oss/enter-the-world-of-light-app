@@ -52,6 +52,11 @@ import {
   removeFavorite,
   logWatchHistory,
 } from './services/firebase';
+import {
+  AdminInviteRecord,
+  checkIsAuthorizedAdmin,
+  listAdminInvites,
+} from './services/adminSecurity';
 import { dailyWisdomService, DailyWisdomSnapshot } from './services/dailyWisdomService';
 import {
   dailyStorySpotlightService,
@@ -169,13 +174,17 @@ export default function App() {
     language?: StoryLanguageCode | null;
   }>(() => resolveStoryRouteFromLocation());
   const [currentUser, setCurrentUser] = useState<User | null>(null);
+  const [adminAccess, setAdminAccess] = useState<{
+    isAdmin: boolean;
+    isOwner: boolean;
+    checking: boolean;
+  }>({ isAdmin: false, isOwner: false, checking: false });
+  // STRICTLY memory-only (never localStorage/sessionStorage) so every open prompts for the 4-digit PIN
+  const [isAdminPinUnlocked, setIsAdminPinUnlocked] = useState(false);
+  const [acceptedInviteAlerts, setAcceptedInviteAlerts] = useState<AdminInviteRecord[]>([]);
 
-  const ADMIN_EMAILS = ['deluxeholidaysfromlahore@gmail.com'];
-  const isAdmin = Boolean(
-    currentUser?.email &&
-      currentUser.emailVerified &&
-      ADMIN_EMAILS.includes(currentUser.email.toLowerCase().trim())
-  );
+  const isAdmin = adminAccess.isAdmin;
+  const isOwnerAdmin = adminAccess.isOwner;
 
   // Modals state
   const [activeReaderItem, setActiveReaderItem] = useState<ContentItem | null>(null);
@@ -282,28 +291,62 @@ export default function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
-  // Subscribe to real Firebase Authentication
+  // Subscribe to real Firebase Authentication & resolve owner/invited admin access
   useEffect(() => {
+    let active = true;
     const unsubscribe = subscribeToAuth(async (user) => {
+      if (!active) return;
       setCurrentUser(user);
-      if (user) {
-        readingProgressService.loadFromFirebase(user.uid).catch(() => {});
-        try {
-          const userFavs = await getFavorites(user.uid);
-          if (userFavs && userFavs.length > 0) {
-            const favMap: Record<string, boolean> = {};
-            userFavs.forEach((f) => {
-              favMap[f.contentId] = true;
-            });
-            setFavorites(favMap);
-          }
-        } catch (e) {
-          console.warn('Could not fetch user favorites from cloud:', e);
+      setIsAdminPinUnlocked(false);
+
+      if (!user) {
+        setAdminAccess({ isAdmin: false, isOwner: false, checking: false });
+        setAcceptedInviteAlerts([]);
+        return;
+      }
+
+      setAdminAccess((prev) => ({ ...prev, checking: true }));
+      const resolved = await checkIsAuthorizedAdmin(user);
+      if (active) {
+        setAdminAccess({
+          isAdmin: resolved.isAdmin,
+          isOwner: resolved.isOwner,
+          checking: false,
+        });
+      }
+
+      if (active && resolved.isOwner) {
+        listAdminInvites()
+          .then((list) => {
+            if (!active) return;
+            setAcceptedInviteAlerts(
+              list.filter((inv) => inv.status === 'accepted' && inv.ownerNotified === false)
+            );
+          })
+          .catch(() => {});
+      } else if (active) {
+        setAcceptedInviteAlerts([]);
+      }
+
+      readingProgressService.loadFromFirebase(user.uid).catch(() => {});
+      try {
+        const userFavs = await getFavorites(user.uid);
+        if (active && userFavs && userFavs.length > 0) {
+          const favMap: Record<string, boolean> = {};
+          userFavs.forEach((f) => {
+            favMap[f.contentId] = true;
+          });
+          setFavorites(favMap);
         }
+      } catch (e) {
+        console.warn('Could not fetch user favorites from cloud:', e);
       }
     });
 
-    return () => unsubscribe();
+    return () => {
+      active = false;
+      unsubscribe();
+    };
   }, []);
 
   const toggleFavorite = async (item: ContentItem) => {
@@ -359,6 +402,10 @@ export default function App() {
       setIsKidsMode(true);
     } else {
       setIsKidsMode(false);
+    }
+    // Re-lock Admin Panel / Blogger whenever navigating away to a public screen
+    if (screen !== 'admin' && screen !== 'blogger') {
+      setIsAdminPinUnlocked(false);
     }
     setStoryRoute({ categoryCode: null, storyCode: null });
     setCurrentScreen(screen);
@@ -441,7 +488,7 @@ export default function App() {
           onOpenCacheCleaner={() => setIsCacheCleanerOpen(true)}
           isKidsMode={isKidsMode}
           onToggleKidsMode={handleToggleKidsMode}
-          unreadCount={1 + (wisdomSnap.unread ? 1 : 0)}
+          unreadCount={1 + (wisdomSnap.unread ? 1 : 0) + acceptedInviteAlerts.length}
           user={currentUser}
           onOpenAuth={() => setIsAuthOpen(true)}
           isAdmin={isAdmin}
@@ -551,17 +598,25 @@ export default function App() {
           )}
 
           {currentScreen === 'ai' && (
-            <AIAssistantScreen isKidsMode={isKidsMode} onNavigate={handleNavigate} />
+            <AIAssistantScreen
+              isKidsMode={isKidsMode}
+              onNavigate={handleNavigate}
+              isAdmin={isAdmin}
+            />
           )}
 
           {currentScreen === 'blogger' &&
-            (isAdmin ? (
+            (isAdmin && isAdminPinUnlocked ? (
               <BloggerChatScreen onNavigate={handleNavigate} />
             ) : (
               <AdminLockGate
                 currentUser={currentUser}
+                isAuthorizedAdmin={isAdmin}
+                isOwnerAdmin={isOwnerAdmin}
+                isCheckingAccess={adminAccess.checking}
                 onOpenAuth={() => setIsAuthOpen(true)}
                 onNavigateHome={() => handleNavigate('home')}
+                onUnlocked={() => setIsAdminPinUnlocked(true)}
               />
             ))}
 
@@ -573,13 +628,29 @@ export default function App() {
           )}
 
           {currentScreen === 'admin' &&
-            (isAdmin ? (
-              <AdminPanelScreen />
+            (isAdmin && isAdminPinUnlocked ? (
+              <AdminPanelScreen
+                currentUser={currentUser}
+                isOwnerAdmin={isOwnerAdmin}
+                onLockAdmin={() => {
+                  setIsAdminPinUnlocked(false);
+                  handleNavigate('home');
+                }}
+                onInvitesChanged={(list) =>
+                  setAcceptedInviteAlerts(
+                    list.filter((inv) => inv.status === 'accepted' && inv.ownerNotified === false)
+                  )
+                }
+              />
             ) : (
               <AdminLockGate
                 currentUser={currentUser}
+                isAuthorizedAdmin={isAdmin}
+                isOwnerAdmin={isOwnerAdmin}
+                isCheckingAccess={adminAccess.checking}
                 onOpenAuth={() => setIsAuthOpen(true)}
                 onNavigateHome={() => handleNavigate('home')}
+                onUnlocked={() => setIsAdminPinUnlocked(true)}
               />
             ))}
         </Suspense>
@@ -591,6 +662,7 @@ export default function App() {
           currentScreen={currentScreen}
           onNavigate={handleNavigate}
           onToggleKidsMode={handleToggleKidsMode}
+          isAdmin={isAdmin}
         />
       )}
 
@@ -627,6 +699,8 @@ export default function App() {
             isOpen={isNotificationsOpen}
             onClose={() => setIsNotificationsOpen(false)}
             onNavigateToDaily={() => handleNavigate('daily')}
+            acceptedInvites={isOwnerAdmin ? acceptedInviteAlerts : []}
+            onOpenAdmin={isOwnerAdmin ? () => handleNavigate('admin') : undefined}
           />
         )}
 

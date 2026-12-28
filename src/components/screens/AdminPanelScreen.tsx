@@ -37,6 +37,7 @@ import {
   Download,
   Lock,
 } from 'lucide-react';
+import { User } from 'firebase/auth';
 import { fetchIntegrationAudit } from '../../services/contentService';
 import { IntegrationAuditReport, UserRegistrationRecord, BloggerItemRecord } from '../../types';
 import {
@@ -49,8 +50,23 @@ import { getAllUserRegistrationsForAdmin } from '../../services/firebase';
 import { escapeCsvCell } from '../../utils/sanitizeHtml';
 import { MarketingManagerWorkspace } from '../admin/MarketingManagerWorkspace';
 import { SeoCommandCenter } from '../admin/SeoCommandCenter';
+import { QuickGoogleSheetsBar } from '../admin/QuickGoogleSheetsBar';
+import { AdminAccessManager } from '../admin/AdminAccessManager';
+import { AdminInviteRecord } from '../../services/adminSecurity';
 
-export const AdminPanelScreen: React.FC = () => {
+interface AdminPanelScreenProps {
+  currentUser?: User | null;
+  isOwnerAdmin?: boolean;
+  onLockAdmin?: () => void;
+  onInvitesChanged?: (invites: AdminInviteRecord[]) => void;
+}
+
+export const AdminPanelScreen: React.FC<AdminPanelScreenProps> = ({
+  currentUser = null,
+  isOwnerAdmin = false,
+  onLockAdmin,
+  onInvitesChanged,
+}) => {
   const [activeSection, setActiveSection] = useState<string>('Auto SEO & Discovery');
   const [bloggerSubView, setBloggerSubView] = useState<'marketing' | 'classic'>('marketing');
   const [searchTerm, setSearchTerm] = useState('');
@@ -93,7 +109,7 @@ export const AdminPanelScreen: React.FC = () => {
       setRegisteredUsers(list);
     } catch {
       setUsersError(
-        'Could not load registered users. Make sure you are signed in with your verified admin account (deluxeholidaysfromlahore@gmail.com).'
+        'Could not load registered users. Make sure you are signed in with a verified authorized admin account.'
       );
     } finally {
       setIsLoadingUsers(false);
@@ -232,14 +248,37 @@ export const AdminPanelScreen: React.FC = () => {
             </p>
           </div>
         </div>
-        <button
-          onClick={() => setShowAddModal(true)}
-          className="px-4 py-2 bg-sky-600 hover:bg-sky-500 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors"
-        >
-          <Plus className="w-4 h-4" />
-          <span>New Entry</span>
-        </button>
+        <div className="flex items-center gap-2 shrink-0">
+          {onLockAdmin && (
+            <button
+              type="button"
+              onClick={onLockAdmin}
+              className="px-3.5 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-amber-300 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+            >
+              <Lock className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Lock Panel</span>
+            </button>
+          )}
+          <button
+            onClick={() => setShowAddModal(true)}
+            className="px-4 py-2 bg-sky-600 hover:bg-sky-500 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+          >
+            <Plus className="w-4 h-4" />
+            <span>New Entry</span>
+          </button>
+        </div>
       </div>
+
+      {/* Security, Allowed Admin Gmails & Personal 4-Digit Login PIN Manager */}
+      <AdminAccessManager
+        currentUser={currentUser}
+        isOwnerAdmin={isOwnerAdmin}
+        onLockAdmin={onLockAdmin}
+        onInvitesChanged={onInvitesChanged}
+      />
+
+      {/* One-Click Google Sheets Bar (always visible at top of Admin) */}
+      <QuickGoogleSheetsBar />
 
       {/* Success Notification Banner */}
       {successMessage && (

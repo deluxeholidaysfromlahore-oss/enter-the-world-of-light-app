@@ -26,12 +26,14 @@ interface BottomNavProps {
   currentScreen: ScreenType;
   onNavigate: (screen: ScreenType) => void;
   onToggleKidsMode?: () => void;
+  isAdmin?: boolean;
 }
 
 export const BottomNav: React.FC<BottomNavProps> = ({
   currentScreen,
   onNavigate,
   onToggleKidsMode,
+  isAdmin = false,
 }) => {
   const [isAllTabsOpen, setIsAllTabsOpen] = useState(false);
 
@@ -164,24 +166,28 @@ export const BottomNav: React.FC<BottomNavProps> = ({
       color: 'text-blue-600',
       bgColor: 'bg-blue-50 border-blue-200',
     },
-    {
-      s: 'blogger',
-      label: 'Blogger Chat',
-      labelUrdu: 'بلاگر اور پبلشنگ چیٹ',
-      description: 'Blogger syndication, live publishing channel & shorts feeds',
-      icon: Globe,
-      color: 'text-emerald-700',
-      bgColor: 'bg-emerald-50 border-emerald-200',
-    },
-    {
-      s: 'admin',
-      label: 'Admin Console',
-      labelUrdu: 'ایڈمن کنٹرول پینل',
-      description: 'Platform metrics, content analytics & management controls',
-      icon: ShieldCheck,
-      color: 'text-slate-700',
-      bgColor: 'bg-slate-100 border-slate-300',
-    },
+    ...(isAdmin
+      ? [
+          {
+            s: 'blogger' as ScreenType,
+            label: 'Blogger Chat',
+            labelUrdu: 'بلاگر اور پبلشنگ چیٹ',
+            description: 'Blogger syndication, live publishing channel & shorts feeds',
+            icon: Globe,
+            color: 'text-emerald-700',
+            bgColor: 'bg-emerald-50 border-emerald-200',
+          },
+          {
+            s: 'admin' as ScreenType,
+            label: 'Admin Console',
+            labelUrdu: 'ایڈمن کنٹرول پینل',
+            description: 'Platform metrics, content analytics & management controls',
+            icon: ShieldCheck,
+            color: 'text-slate-700',
+            bgColor: 'bg-slate-100 border-slate-300',
+          },
+        ]
+      : []),
   ];
 
   // Dynamic 4th tab based on what user is currently viewing
@@ -204,9 +210,13 @@ export const BottomNav: React.FC<BottomNavProps> = ({
       case 'profile':
         return { label: 'Profile', screen: 'profile' as ScreenType, icon: User };
       case 'blogger':
-        return { label: 'Blogger', screen: 'blogger' as ScreenType, icon: Globe };
+        return isAdmin
+          ? { label: 'Blogger', screen: 'blogger' as ScreenType, icon: Globe }
+          : { label: 'Explore', screen: 'explore' as ScreenType, icon: Compass };
       case 'admin':
-        return { label: 'Admin', screen: 'admin' as ScreenType, icon: ShieldCheck };
+        return isAdmin
+          ? { label: 'Admin', screen: 'admin' as ScreenType, icon: ShieldCheck }
+          : { label: 'Explore', screen: 'explore' as ScreenType, icon: Compass };
       default:
         return { label: 'Explore', screen: 'explore' as ScreenType, icon: Compass };
     }
@@ -228,7 +238,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({
       {/* 1. FIXED BOTTOM NAVIGATION BAR DOCK */}
       <nav
         aria-label="Mobile Bottom Navigation"
-        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-xl border-t border-slate-200/90 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe transition-all"
+        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-200 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe transition-all"
       >
         <div className="grid grid-cols-5 h-16 max-w-lg mx-auto px-1">
           {/* Tab 1: Home */}
@@ -370,7 +380,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({
 
       {/* 2. SLIDE-UP BOTTOM SHEET: ALL TABS & SECTIONS (تمام ٹیپس) */}
       {isAllTabsOpen && (
-        <div className="lg:hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex flex-col justify-end animate-in fade-in duration-200">
+        <div className="lg:hidden fixed inset-0 z-50 bg-slate-950/75 flex flex-col justify-end animate-in fade-in duration-200">
           {/* Backdrop Click to dismiss */}
           <div
             className="flex-1"
@@ -451,7 +461,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({
 
             {/* Bottom quick action bar */}
             <div className="p-3.5 bg-slate-50 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-slate-600">
-              <span>Light & Laughter • 16 Active Hubs</span>
+              <span>Light &amp; Laughter • {allTabsCatalog.length} Active Hubs</span>
               <button
                 onClick={() => setIsAllTabsOpen(false)}
                 className="px-4 py-2 bg-slate-200 hover:bg-slate-300 text-slate-800 rounded-xl"

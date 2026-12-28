@@ -24,9 +24,14 @@ import { GOOGLE_DRIVE_FOLDER_ID, GOOGLE_DRIVE_FOLDER_URL } from '../../services/
 interface AIAssistantScreenProps {
   isKidsMode?: boolean;
   onNavigate?: (screen: ScreenType) => void;
+  isAdmin?: boolean;
 }
 
-export const AIAssistantScreen: React.FC<AIAssistantScreenProps> = ({ isKidsMode = false, onNavigate }) => {
+export const AIAssistantScreen: React.FC<AIAssistantScreenProps> = ({
+  isKidsMode = false,
+  onNavigate,
+  isAdmin = false,
+}) => {
   const [messages, setMessages] = useState<
     { id?: string; sender: 'ai' | 'user'; text: string; time: string; urdu?: string; linkedFromChat?: string }[]
   >([
@@ -188,7 +193,7 @@ export const AIAssistantScreen: React.FC<AIAssistantScreenProps> = ({ isKidsMode
             <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
             <span>{transferToast}</span>
           </div>
-          {onNavigate && (
+          {isAdmin && onNavigate && (
             <button
               onClick={() => onNavigate('blogger')}
               className="px-2.5 py-1 bg-emerald-600 text-white rounded-lg text-[11px] font-bold hover:bg-emerald-700"
@@ -199,45 +204,47 @@ export const AIAssistantScreen: React.FC<AIAssistantScreenProps> = ({ isKidsMode
         </div>
       )}
 
-      {/* Interconnection & Google Drive Sync Status Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 p-3 bg-gradient-to-r from-sky-50 via-indigo-50 to-amber-50 rounded-2xl border border-sky-100 shadow-2xs">
-        <div className="flex flex-wrap items-center gap-3 text-xs">
-          <div className="flex items-center gap-1.5 font-bold text-sky-800 bg-white/90 px-3 py-1.5 rounded-xl border border-sky-200/80 shadow-2xs">
-            <Link2 className="w-3.5 h-3.5 text-sky-600" />
-            <span>🔗 Linked with Chat #15 (Blogger Studio)</span>
+      {/* Interconnection & Google Drive Sync Status Bar (Admin-only) */}
+      {isAdmin && (
+        <div className="flex flex-wrap items-center justify-between gap-3 p-3 bg-gradient-to-r from-sky-50 via-indigo-50 to-amber-50 rounded-2xl border border-sky-100 shadow-2xs">
+          <div className="flex flex-wrap items-center gap-3 text-xs">
+            <div className="flex items-center gap-1.5 font-bold text-sky-800 bg-white/90 px-3 py-1.5 rounded-xl border border-sky-200/80 shadow-2xs">
+              <Link2 className="w-3.5 h-3.5 text-sky-600" />
+              <span>🔗 Linked with Chat #15 (Blogger Studio)</span>
+            </div>
+
+            <a
+              href={GOOGLE_DRIVE_FOLDER_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 font-semibold text-emerald-800 bg-white/90 hover:bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200/80 shadow-2xs transition-colors"
+              title="Open Google Drive Backup Folder"
+            >
+              <Folder className="w-3.5 h-3.5 text-emerald-600" />
+              <span>📁 Drive: Ai Studio - Kids Mode Data Save ({GOOGLE_DRIVE_FOLDER_ID.substring(0, 8)}...) ↗</span>
+            </a>
           </div>
 
-          <a
-            href={GOOGLE_DRIVE_FOLDER_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-1.5 font-semibold text-emerald-800 bg-white/90 hover:bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200/80 shadow-2xs transition-colors"
-            title="Open Google Drive Backup Folder"
-          >
-            <Folder className="w-3.5 h-3.5 text-emerald-600" />
-            <span>📁 Drive: Ai Studio - Kids Mode Data Save ({GOOGLE_DRIVE_FOLDER_ID.substring(0, 8)}...) ↗</span>
-          </a>
-        </div>
+          <div className="flex items-center gap-2">
+            {onNavigate && (
+              <button
+                onClick={() => onNavigate('blogger')}
+                className="text-xs font-bold text-sky-700 hover:text-sky-900 bg-white px-3 py-1.5 rounded-xl border border-sky-200 transition-colors shadow-2xs"
+              >
+                Switch to Chat #15 ↗
+              </button>
+            )}
 
-        <div className="flex items-center gap-2">
-          {onNavigate && (
             <button
-              onClick={() => onNavigate('blogger')}
-              className="text-xs font-bold text-sky-700 hover:text-sky-900 bg-white px-3 py-1.5 rounded-xl border border-sky-200 transition-colors shadow-2xs"
+              onClick={handleResetChat}
+              className="p-1.5 text-slate-400 hover:text-slate-700 bg-white hover:bg-slate-100 rounded-xl border border-slate-200 transition-colors"
+              title="Reset Chat 13 conversation"
             >
-              Switch to Chat #15 ↗
+              <RotateCcw className="w-3.5 h-3.5" />
             </button>
-          )}
-
-          <button
-            onClick={handleResetChat}
-            className="p-1.5 text-slate-400 hover:text-slate-700 bg-white hover:bg-slate-100 rounded-xl border border-slate-200 transition-colors"
-            title="Reset Chat 13 conversation"
-          >
-            <RotateCcw className="w-3.5 h-3.5" />
-          </button>
+          </div>
         </div>
-      </div>
+      )}
 
       {/* Mode Switcher */}
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -269,22 +276,24 @@ export const AIAssistantScreen: React.FC<AIAssistantScreenProps> = ({ isKidsMode
             <HelpCircle className="w-3.5 h-3.5 text-emerald-500" />
             <span>Quiz Generator</span>
           </button>
-          <button
-            onClick={() => {
-              if (onNavigate) {
-                onNavigate('blogger');
-              } else {
-                setActiveMode('blogger');
-              }
-            }}
-            className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-colors ${
-              activeMode === 'blogger' ? 'bg-sky-600 text-white shadow-xs' : 'text-sky-700 bg-sky-50 hover:bg-sky-100'
-            }`}
-            title="Linked with Blogger Studio"
-          >
-            <Globe className="w-3.5 h-3.5" />
-            <span>Blogger Chat (15) 🔗</span>
-          </button>
+          {isAdmin && (
+            <button
+              onClick={() => {
+                if (onNavigate) {
+                  onNavigate('blogger');
+                } else {
+                  setActiveMode('blogger');
+                }
+              }}
+              className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-colors ${
+                activeMode === 'blogger' ? 'bg-sky-600 text-white shadow-xs' : 'text-sky-700 bg-sky-50 hover:bg-sky-100'
+              }`}
+              title="Linked with Blogger Studio"
+            >
+              <Globe className="w-3.5 h-3.5" />
+              <span>Blogger Chat (15) 🔗</span>
+            </button>
+          )}
         </div>
 
         <div className="flex items-center gap-2 text-xs font-medium text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
@@ -382,7 +391,7 @@ export const AIAssistantScreen: React.FC<AIAssistantScreenProps> = ({ isKidsMode
                     {m.time}
                   </span>
 
-                  {m.sender === 'ai' && (
+                  {isAdmin && m.sender === 'ai' && (
                     <button
                       onClick={() => handleTransferToBlogger(m.text)}
                       className="inline-flex items-center gap-1 text-[10px] font-bold text-sky-600 hover:text-sky-800 hover:bg-sky-50 px-2 py-0.5 rounded-md transition-colors cursor-pointer"

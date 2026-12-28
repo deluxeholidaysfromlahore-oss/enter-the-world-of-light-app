@@ -39,8 +39,6 @@ import {
 
 import { User } from 'firebase/auth';
 
-const ADMIN_EMAILS = ['deluxeholidaysfromlahore@gmail.com'];
-
 interface KidsVideoLessonsSectionProps {
   onEarnStar?: () => void;
   currentUser?: User | null;
@@ -162,12 +160,10 @@ export function getUrduTitleForVideo(video?: { topicSlug?: string; topic?: strin
 
 export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = ({
   onEarnStar,
-  currentUser,
+  currentUser: _currentUser,
   isAdmin: propIsAdmin,
 }) => {
-  const isUserAdmin = Boolean(
-    propIsAdmin || (currentUser?.email && ADMIN_EMAILS.includes(currentUser.email.toLowerCase().trim()))
-  );
+  const isUserAdmin = Boolean(propIsAdmin);
   const [videos, setVideos] = useState<KidsVideoItem[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [activeVideo, setActiveVideo] = useState<KidsVideoItem | null>(null);

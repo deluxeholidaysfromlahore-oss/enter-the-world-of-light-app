@@ -16,9 +16,26 @@ service cloud.firestore {
       return isSignedIn() && request.auth.uid == userId;
     }
 
+    function isValidEmailDocId(id) {
+      return id is string && id.size() >= 5 && id.size() <= 256 &&
+        id.matches('^[^\\s@/]+@[^\\s@/]+\\.[^\\s@/]+$');
+    }
+
+    function isOwnerAdmin() {
+      return isSignedIn() &&
+        request.auth.token.email is string &&
+        request.auth.token.email_verified == true &&
+        (request.auth.token.email == "deluxeholidaysfromlahore@gmail.com" ||
+         request.auth.token.email.lower() == "deluxeholidaysfromlahore@gmail.com");
+    }
+
     function isAdmin() {
       return isSignedIn() && (
-        (request.auth.token.email == "deluxeholidaysfromlahore@gmail.com" && request.auth.token.email_verified == true) ||
+        isOwnerAdmin() ||
+        (request.auth.token.email is string &&
+         request.auth.token.email_verified == true &&
+         isValidEmailDocId(request.auth.token.email.lower()) &&
+         exists(/databases/$(database)/documents/adminInvites/$(request.auth.token.email.lower()))) ||
         exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
         exists(/databases/$(database)/documents/adminUsers/$(request.auth.uid))
       );
@@ -132,6 +149,54 @@ service cloud.firestore {
         data.type in ['post', 'page'] &&
         data.title is string && data.title.size() <= 256 &&
         data.status in ['draft', 'published', 'scheduled'];
+    }
+
+    function isValidAdminInvite(data) {
+      return data.keys().hasAll(['email', 'addedBy', 'createdAt']) &&
+        data.keys().hasOnly([
+          'email', 'label', 'addedBy', 'createdAt',
+          'status', 'acceptedAt', 'acceptedUid', 'lastActiveAt', 'ownerNotified'
+        ]) &&
+        isValidEmail(data.email) &&
+        data.email == data.email.lower() &&
+        (!('label' in data) || (data.label is string && data.label.size() <= 80)) &&
+        isValidEmail(data.addedBy) &&
+        data.createdAt is string && data.createdAt.size() <= 64 &&
+        (!('status' in data) || (data.status in ['pending', 'accepted'])) &&
+        (!('acceptedAt' in data) || (data.acceptedAt is string && data.acceptedAt.size() <= 64)) &&
+        (!('acceptedUid' in data) || (data.acceptedUid is string && data.acceptedUid.size() <= 128)) &&
+        (!('lastActiveAt' in data) || (data.lastActiveAt is string && data.lastActiveAt.size() <= 64)) &&
+        (!('ownerNotified' in data) || data.ownerNotified is bool);
+    }
+
+    function isValidAdminPersonalPin(data) {
+      return data.keys().hasAll(['uid', 'email', 'hash', 'salt', 'iterations', 'algorithm', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'hash', 'salt', 'iterations', 'algorithm', 'updatedAt']) &&
+        data.uid is string && data.uid == request.auth.uid && data.uid.size() <= 128 &&
+        isValidEmail(data.email) &&
+        request.auth.token.email is string &&
+        data.email.lower() == request.auth.token.email.lower() &&
+        data.hash is string && data.hash.size() >= 32 && data.hash.size() <= 256 &&
+        data.hash.matches('^[a-f0-9]+$') &&
+        data.salt is string && data.salt.size() >= 16 && data.salt.size() <= 128 &&
+        data.salt.matches('^[a-f0-9]+$') &&
+        data.iterations is number && data.iterations >= 50000 && data.iterations <= 500000 &&
+        data.algorithm == 'PBKDF2-SHA256' &&
+        data.updatedAt is string && data.updatedAt.size() <= 64;
+    }
+
+    function isValidAdminPinConfig(data) {
+      return data.keys().hasAll(['hash', 'salt', 'iterations', 'algorithm', 'updatedBy', 'updatedAt']) &&
+        data.keys().hasOnly(['hash', 'salt', 'iterations', 'algorithm', 'updatedBy', 'updatedAt']) &&
+        data.hash is string && data.hash.size() >= 32 && data.hash.size() <= 256 &&
+        data.hash.matches('^[a-f0-9]+$') &&
+        data.salt is string && data.salt.size() >= 16 && data.salt.size() <= 128 &&
+        data.salt.matches('^[a-f0-9]+$') &&
+        data.iterations is number && data.iterations >= 50000 && data.iterations <= 500000 &&
+        data.algorithm == 'PBKDF2-SHA256' &&
+        isValidEmail(data.updatedBy) &&
+        data.updatedBy.lower() == request.auth.token.email.lower() &&
+        data.updatedAt is string && data.updatedAt.size() <= 64;
     }
 
     // 1. Users collection (Strictly private: owner or verified admin only)
@@ -318,11 +383,11 @@ service cloud.firestore {
       allow delete: if isValidId(id) && isSignedIn() && (existing().parentId == request.auth.uid || isAdmin());
     }
 
-    // 6. Admin Collections (Locked down against enumeration)
+    // 6. Admin Collections (Locked down against enumeration & privilege escalation)
     match /adminUsers/{id} {
       allow read: if isAdmin();
-      allow create, update: if isAdmin() && isValidAdminRecord(incoming());
-      allow delete: if isAdmin();
+      allow create, update: if isOwnerAdmin() && isValidAdminRecord(incoming());
+      allow delete: if isOwnerAdmin();
     }
     match /adminSettings/{id} {
       allow read: if true; // Public system settings (maintenance banner, app version)
@@ -331,8 +396,54 @@ service cloud.firestore {
     }
     match /admins/{id} {
       allow get: if isValidId(id) && (isOwner(id) || isAdmin());
-      allow list: if isAdmin();
-      allow write: if isAdmin();
+      allow list: if isOwnerAdmin();
+      allow write: if isOwnerAdmin();
+    }
+    match /adminInvites/{inviteEmail} {
+      allow get: if isValidEmailDocId(inviteEmail) && (
+        isOwnerAdmin() ||
+        (isSignedIn() &&
+         request.auth.token.email is string &&
+         request.auth.token.email_verified == true &&
+         request.auth.token.email.lower() == inviteEmail)
+      );
+      allow list: if isOwnerAdmin();
+      allow create: if isValidEmailDocId(inviteEmail) && isOwnerAdmin() &&
+        isValidAdminInvite(incoming()) &&
+        incoming().email == inviteEmail &&
+        incoming().addedBy.lower() == request.auth.token.email.lower();
+      allow update: if isValidEmailDocId(inviteEmail) && isValidAdminInvite(incoming()) && (
+        (isOwnerAdmin() && incoming().email == inviteEmail) ||
+        (isSignedIn() &&
+         request.auth.token.email is string &&
+         request.auth.token.email_verified == true &&
+         request.auth.token.email.lower() == inviteEmail &&
+         incoming().email == existing().email &&
+         incoming().addedBy == existing().addedBy &&
+         incoming().createdAt == existing().createdAt &&
+         incoming().diff(existing()).affectedKeys().hasOnly([
+           'status', 'acceptedAt', 'acceptedUid', 'lastActiveAt', 'ownerNotified'
+         ]) &&
+         incoming().status == 'accepted' &&
+         incoming().acceptedUid == request.auth.uid &&
+         (!('ownerNotified' in incoming()) ||
+          incoming().ownerNotified == false ||
+          ('ownerNotified' in existing() && incoming().ownerNotified == existing().ownerNotified)))
+      );
+      allow delete: if isValidEmailDocId(inviteEmail) && isOwnerAdmin();
+    }
+    match /adminSecurity/pinHash {
+      allow get: if isOwnerAdmin();
+      allow list: if false;
+      allow create, update: if isOwnerAdmin() && isValidAdminPinConfig(incoming());
+      allow delete: if isOwnerAdmin();
+    }
+    match /adminPins/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId) && isAdmin();
+      allow list: if false;
+      allow create, update: if isValidId(userId) && isOwner(userId) && isAdmin() &&
+        isValidAdminPersonalPin(incoming());
+      allow delete: if isValidId(userId) && (isOwner(userId) || isOwnerAdmin());
     }
 
     // 7. Google Blogger Syndication Collections (Admin-only writes)

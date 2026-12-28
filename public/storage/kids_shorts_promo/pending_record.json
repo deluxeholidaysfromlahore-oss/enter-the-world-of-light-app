@@ -1,6 +1,6 @@
 {
-  "status": "PHASE_1_COMPLETE",
-  "updatedAt": "2026-12-24T09:20:46.730Z",
+  "status": "ALL_COMPLETE",
+  "updatedAt": "2026-12-28T08:12:39.166Z",
   "quotaInfo": {
     "model": "gemini-3.1-flash-image",
     "reason": "Daily image generation limit reached (25/day per user)",
@@ -8,20 +8,7 @@
   },
   "totalPending": 0,
   "countsByGroup": {},
-  "optionalPolishItems": [
-    {
-      "code": "KT-54",
-      "fileName": "KT-54_Brd_Sparrow.jpg",
-      "group": "Birds",
-      "note": "Minor double em-dash in title ('Sparrow — / — Chirper'). Image already saved in completed_record.json."
-    },
-    {
-      "code": "KT-55",
-      "fileName": "KT-55_Ocn_Blue_Whale.jpg",
-      "group": "Ocean",
-      "note": "Minor repeated word in title ('Blue Whale / Whale — Giant'). Image already saved in completed_record.json."
-    }
-  ],
+  "optionalPolishItems": [],
   "posters": [],
   "workflowOrder": [
     "Phase 1 (DONE — 88/88 completed): All topic posters saved in completed_record.json.",

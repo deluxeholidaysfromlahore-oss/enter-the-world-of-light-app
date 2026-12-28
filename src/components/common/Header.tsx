@@ -110,8 +110,7 @@ export const Header: React.FC<HeaderProps> = ({
 
   const displayName = user?.displayName || user?.email?.split('@')[0] || 'Learner';
   const initial = (displayName[0] || 'U').toUpperCase();
-  const ADMIN_EMAILS = ['deluxeholidaysfromlahore@gmail.com'];
-  const isAdmin = Boolean(propIsAdmin || (user?.email && ADMIN_EMAILS.includes(user.email.toLowerCase().trim())));
+  const isAdmin = Boolean(propIsAdmin);
 
   const handleNavClick = (screen: ScreenType) => {
     setIsMobileMenuOpen(false);
@@ -131,7 +130,7 @@ export const Header: React.FC<HeaderProps> = ({
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-xs transition-colors">
+    <header className="sticky top-0 z-40 w-full bg-white border-b border-slate-200 shadow-xs transition-colors">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-1.5 sm:gap-4">
         {/* Zone 1: Brand Wordmark & Emblem */}
         <div className="flex items-center shrink-0 min-w-0">
@@ -435,7 +434,7 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Mobile & Tablet Responsive Navigation Drawer / Sheet */}
       {isMobileMenuOpen && (
-        <div className="xl:hidden fixed inset-x-0 top-16 sm:top-20 bottom-0 z-50 bg-slate-950/60 backdrop-blur-xs flex justify-end animate-in fade-in">
+        <div className="xl:hidden fixed inset-x-0 top-16 sm:top-20 bottom-0 z-50 bg-slate-950/75 flex justify-end animate-in fade-in">
           {/* Backdrop Click to close */}
           <div
             className="flex-1"
@@ -495,7 +494,7 @@ export const Header: React.FC<HeaderProps> = ({
               className="p-3.5 bg-gradient-to-r from-amber-400 to-amber-500 text-amber-950 rounded-2xl shadow-sm cursor-pointer flex items-center justify-between transition-transform active:scale-95"
             >
               <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-xl bg-white/30 backdrop-blur-xs flex items-center justify-center text-lg">
+                <div className="w-9 h-9 rounded-xl bg-white/35 flex items-center justify-center text-lg">
                   👶
                 </div>
                 <div>

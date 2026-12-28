@@ -106,7 +106,7 @@ export const AppSubNav: React.FC<AppSubNavProps> = ({
   };
 
   return (
-    <div className="w-full bg-white/95 backdrop-blur-md border-b border-slate-200/90 sticky top-16 sm:top-20 z-30 transition-all shadow-2xs">
+    <div className="w-full bg-white border-b border-slate-200 sticky top-16 sm:top-20 z-30 transition-all shadow-2xs">
       <div className="max-w-7xl mx-auto px-2 sm:px-6 relative flex items-center">
         {/* Left Arrow Button (Aagay / Peechay Scroll Button) */}
         <button

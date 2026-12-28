@@ -1,17 +1,22 @@
 import React, { useEffect, useState } from 'react';
-import { X, Flame, Sparkles, BookOpen, Bell, CheckCircle2, Sun } from 'lucide-react';
+import { X, Flame, Sparkles, BookOpen, Bell, CheckCircle2, Sun, ShieldCheck } from 'lucide-react';
 import { dailyWisdomService, DailyWisdomSnapshot } from '../../services/dailyWisdomService';
+import { AdminInviteRecord } from '../../services/adminSecurity';
 
 interface NotificationModalProps {
   isOpen: boolean;
   onClose: () => void;
   onNavigateToDaily: () => void;
+  acceptedInvites?: AdminInviteRecord[];
+  onOpenAdmin?: () => void;
 }
 
 export const NotificationModal: React.FC<NotificationModalProps> = ({
   isOpen,
   onClose,
   onNavigateToDaily,
+  acceptedInvites = [],
+  onOpenAdmin,
 }) => {
   const [wisdomSnap, setWisdomSnap] = useState<DailyWisdomSnapshot>(() =>
     dailyWisdomService.getSnapshot()
@@ -85,6 +90,41 @@ export const NotificationModal: React.FC<NotificationModalProps> = ({
         </div>
 
         <div className="p-3 space-y-2.5 max-h-[70vh] overflow-y-auto">
+          {/* Owner-only Admin Invite Accepted Notifications */}
+          {acceptedInvites.length > 0 && (
+            <div className="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-1.5 text-xs font-black text-emerald-900">
+                  <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <span>Admin Access Accepted ({acceptedInvites.length})</span>
+                </div>
+                <span className="text-[10px] font-black bg-emerald-600 text-white px-2 py-0.5 rounded-full">
+                  New
+                </span>
+              </div>
+              <ul className="space-y-1.5 text-[11px] text-emerald-950">
+                {acceptedInvites.map((inv) => (
+                  <li key={inv.email} className="leading-snug">
+                    <span className="font-mono font-bold">{inv.email}</span>
+                    {inv.label ? ` (${inv.label})` : ''} ne access accept karke apna personal 4-digit PIN set kar liya hai.
+                  </li>
+                ))}
+              </ul>
+              {onOpenAdmin && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    onClose();
+                    onOpenAdmin();
+                  }}
+                  className="w-full py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold cursor-pointer"
+                >
+                  Open Admin Panel
+                </button>
+              )}
+            </div>
+          )}
+
           {/* Pinned Today's Daily Wisdom Notification Card */}
           <div className="p-3.5 rounded-2xl bg-gradient-to-br from-amber-50 via-white to-orange-50/70 border border-amber-200/90 space-y-2 shadow-2xs">
             <div className="flex items-center justify-between gap-2">

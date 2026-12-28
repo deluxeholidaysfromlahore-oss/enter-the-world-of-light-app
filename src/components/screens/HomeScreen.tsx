@@ -35,24 +35,48 @@ import {
   SHORTS_ITEMS,
   FEATURED_COLLECTIONS,
 } from '../../data/mockData';
-import { CHILDREN_STORY_CATEGORIES } from '../../data/childrenStoriesData';
-
-const STORY_CARD_GRADIENTS = [
-  'from-rose-500 via-pink-600 to-purple-900',
-  'from-violet-600 via-purple-700 to-indigo-950',
-  'from-orange-500 via-rose-500 to-red-800',
-  'from-cyan-500 via-teal-600 to-blue-900',
+const FEATURED_STORY_CATEGORIES = [
+  {
+    id: 'C-001',
+    code: 'C-001',
+    title: 'Moral Stories',
+    titleUrdu: 'سبق آموز کہانیاں',
+    description:
+      'Timeless tales teaching honesty, kindness, hard work, and wise choices. Includes 10 original bilingual stories (CS-001..CS-010) in English, Urdu, and Roman Urdu with moral lessons.',
+    storiesCount: 10,
+    gradient: 'from-rose-500 via-pink-600 to-purple-900',
+  },
+  {
+    id: 'C-002',
+    code: 'C-002',
+    title: 'Animal Stories',
+    titleUrdu: 'جنگل اور جانوروں کی کہانیاں',
+    description:
+      'Playful animal kingdom adventures filled with wit, patience, and friendship. Includes 10 original bilingual stories (CS-011..CS-020) in English, Urdu, and Roman Urdu with moral lessons.',
+    storiesCount: 10,
+    gradient: 'from-violet-600 via-purple-700 to-indigo-950',
+  },
+  {
+    id: 'C-003',
+    code: 'C-003',
+    title: 'Bedtime Stories',
+    titleUrdu: 'سونے کے وقت کی پیاری کہانیاں',
+    description:
+      'Gentle, soothing nighttime tales for peaceful dreams. Includes 5 original bilingual stories (CS-021..CS-025) in English, Urdu, and Roman Urdu with moral lessons.',
+    storiesCount: 5,
+    gradient: 'from-orange-500 via-rose-500 to-red-800',
+  },
+  {
+    id: 'C-004',
+    code: 'C-004',
+    title: 'Clever & Funny Stories',
+    titleUrdu: 'سمجھداری اور مزاحیہ کہانیاں',
+    description:
+      'Witty, humorous stories celebrating quick thinking and laughter. Includes 5 original bilingual stories (CS-026..CS-030) in English, Urdu, and Roman Urdu with moral lessons.',
+    storiesCount: 5,
+    gradient: 'from-cyan-500 via-teal-600 to-blue-900',
+  },
 ];
-
-const FEATURED_STORY_CATEGORIES = CHILDREN_STORY_CATEGORIES.slice(0, 4).map((cat, idx) => ({
-  id: cat.category_code,
-  code: cat.category_code,
-  title: cat.category_name,
-  titleUrdu: cat.category_name_ur,
-  description: cat.category_description,
-  storiesCount: cat.story_count ?? cat.expected_story_count,
-  gradient: STORY_CARD_GRADIENTS[idx % STORY_CARD_GRADIENTS.length],
-}));
 
 interface HomeScreenProps {
   onNavigate: (screen: ScreenType) => void;
@@ -176,7 +200,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-12 items-center">
           {/* Left Column: Headline, Description & CTAs */}
           <div className="lg:col-span-7 xl:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-wider uppercase bg-white/20 px-4 py-1.5 rounded-full text-amber-200 backdrop-blur-md border border-white/20">
+            <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold tracking-wider uppercase bg-white/15 px-4 py-1.5 rounded-full text-amber-200 border border-white/25">
               <Sparkles className="w-4 h-4 text-amber-300" />
               <span>Multi-Purpose Cultural & Learning Platform</span>
             </div>
@@ -195,7 +219,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </p>
 
             {/* Kids Portal Special Feature Highlights */}
-            <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-semibold text-amber-100 bg-amber-400/15 border border-amber-300/30 px-4 py-2.5 rounded-2xl backdrop-blur-sm max-w-2xl">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-semibold text-amber-100 bg-amber-950/35 border border-amber-300/35 px-4 py-2.5 rounded-2xl max-w-2xl">
               <span className="inline-flex items-center gap-1.5 font-bold text-amber-300">
                 <Baby className="w-4 h-4" /> Kids Portal Highlights:
               </span>
@@ -226,7 +250,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
               <button
                 onClick={() => onNavigate('learn')}
-                className="px-5 py-3.5 bg-white/20 hover:bg-white/30 text-white font-extrabold text-sm sm:text-base rounded-2xl transition-all backdrop-blur-md border border-white/30 flex items-center gap-2 shadow-xs cursor-pointer"
+                className="px-5 py-3.5 bg-white/20 hover:bg-white/30 text-white font-extrabold text-sm sm:text-base rounded-2xl transition-all border border-white/30 flex items-center gap-2 shadow-xs cursor-pointer"
               >
                 <BookOpen className="w-4 h-4 text-sky-200" />
                 <span>Start Learning</span>
@@ -234,7 +258,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
               <button
                 onClick={() => onNavigate('daily')}
-                className="px-5 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold text-sm sm:text-base rounded-2xl transition-all backdrop-blur-md border border-white/20 cursor-pointer"
+                className="px-5 py-3.5 bg-white/15 hover:bg-white/25 text-white font-bold text-sm sm:text-base rounded-2xl transition-all border border-white/25 cursor-pointer"
               >
                 Today's Highlights
               </button>
@@ -307,7 +331,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   </div>
 
                   {/* Interactive Kids Category Tabs */}
-                  <div className="grid grid-cols-4 gap-1.5 my-2.5 bg-black/20 p-1 rounded-xl backdrop-blur-xs">
+                  <div className="grid grid-cols-4 gap-1.5 my-2.5 bg-black/25 p-1 rounded-xl">
                     <button
                       type="button"
                       onClick={(e) => {
@@ -369,7 +393,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   {/* Dynamic Interactive Preview Card */}
                   <div
                     onClick={onToggleKidsMode}
-                    className="flex-1 rounded-2xl bg-white/15 backdrop-blur-md border border-white/30 p-3 flex flex-col justify-between cursor-pointer hover:bg-white/20 transition-all group/card shadow-sm"
+                    className="flex-1 rounded-2xl bg-white/18 border border-white/30 p-3 flex flex-col justify-between cursor-pointer hover:bg-white/25 transition-all group/card shadow-sm"
                   >
                     {kidsPreviewTab === 'qaida' && (
                       <div className="space-y-2">
@@ -854,7 +878,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   <span className="font-extrabold bg-amber-500 text-white px-2.5 py-0.5 rounded-full text-[11px] shadow-sm">
                     {category}
                   </span>
-                  <span className="font-mono text-white/90 bg-black/60 backdrop-blur-xs px-2 py-0.5 rounded text-[10px] font-bold">
+                  <span className="font-mono text-white/95 bg-black/75 px-2 py-0.5 rounded text-[10px] font-bold">
                     {duration}
                   </span>
                 </div>
@@ -896,7 +920,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         <div
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/85 backdrop-blur-md"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/92"
         >
           <div className="relative w-full max-w-md max-h-[95vh] bg-slate-900 text-white rounded-3xl shadow-2xl flex flex-col overflow-hidden border-2 border-amber-400">
             <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-800 bg-slate-950">

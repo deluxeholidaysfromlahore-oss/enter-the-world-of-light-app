@@ -59,7 +59,7 @@ export const MobileAppSyncOverlay: React.FC = () => {
         <div
           role="status"
           aria-live="polite"
-          className="fixed top-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-slate-900/95 text-white px-4 py-2.5 text-xs font-bold shadow-xl border border-sky-400/40 backdrop-blur-md"
+          className="fixed top-4 right-4 z-50 flex items-center gap-2.5 rounded-2xl bg-slate-900 text-white px-4 py-2.5 text-xs font-bold shadow-xl border border-sky-400/40"
         >
           <RefreshCw className={`w-4 h-4 text-sky-400 shrink-0 ${syncState.isUpdating ? 'animate-spin' : ''}`} />
           <span>New update synced — updating app...</span>

@@ -160,6 +160,52 @@
         "creationDate": { "type": "string", "format": "date-time" }
       },
       "required": ["contentId", "category", "topic", "topicSlug", "status", "creationDate"]
+    },
+    "AdminInvite": {
+      "title": "AdminInvite",
+      "description": "Owner-managed email allowlist for granting Admin Panel access to additional verified Google accounts with acceptance tracking",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 256 },
+        "label": { "type": "string", "maxLength": 80 },
+        "addedBy": { "type": "string", "format": "email", "maxLength": 256 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "status": { "type": "string", "enum": ["pending", "accepted"], "maxLength": 16 },
+        "acceptedAt": { "type": "string", "format": "date-time" },
+        "acceptedUid": { "type": "string", "maxLength": 128 },
+        "lastActiveAt": { "type": "string", "format": "date-time" },
+        "ownerNotified": { "type": "boolean" }
+      },
+      "required": ["email", "addedBy", "createdAt"]
+    },
+    "AdminPersonalPin": {
+      "title": "AdminPersonalPin",
+      "description": "Private per-admin salted PBKDF2-SHA256 hash for each admin's own personal 4-digit login code",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "format": "email", "maxLength": 256 },
+        "hash": { "type": "string", "maxLength": 256 },
+        "salt": { "type": "string", "maxLength": 128 },
+        "iterations": { "type": "number" },
+        "algorithm": { "type": "string", "enum": ["PBKDF2-SHA256"], "maxLength": 32 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "hash", "salt", "iterations", "algorithm", "updatedAt"]
+    },
+    "AdminSecurityPin": {
+      "title": "AdminSecurityPin",
+      "description": "Salted PBKDF2 hash metadata for the 4-digit Admin Panel login code (never stores plaintext PIN)",
+      "type": "object",
+      "properties": {
+        "hash": { "type": "string", "maxLength": 256 },
+        "salt": { "type": "string", "maxLength": 128 },
+        "iterations": { "type": "number" },
+        "algorithm": { "type": "string", "enum": ["PBKDF2-SHA256"], "maxLength": 32 },
+        "updatedBy": { "type": "string", "format": "email", "maxLength": 256 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["hash", "salt", "iterations", "algorithm", "updatedBy", "updatedAt"]
     }
   },
   "firestore": {
@@ -286,6 +332,18 @@
     "/kids_video_pipeline/{pipelineId}": {
       "schema": "KidsVideoPipelineItem",
       "description": "Kids automated educational video generation pipeline records and completed media assets"
+    },
+    "/adminInvites/{inviteEmail}": {
+      "schema": "AdminInvite",
+      "description": "Owner-only email allowlist granting verified Google accounts access to Admin Console and Blogger Engine"
+    },
+    "/adminSecurity/{docId}": {
+      "schema": "AdminSecurityPin",
+      "description": "Legacy owner-configured salted PBKDF2-SHA256 hash fallback for the 4-digit Admin Panel unlock code"
+    },
+    "/adminPins/{userId}": {
+      "schema": "AdminPersonalPin",
+      "description": "Strictly private per-admin personal 4-digit PIN hash (each authorized admin creates and manages only their own PIN)"
     }
   }
 }

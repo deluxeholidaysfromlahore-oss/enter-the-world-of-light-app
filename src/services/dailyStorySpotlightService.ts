@@ -1,6 +1,5 @@
 import { StoryLanguageCode } from '../types/stories';
 import { getLocalDateKey } from './dailyWisdomService';
-import { CHILDREN_STORIES_MASTER, CHILDREN_STORY_CATEGORIES } from '../data/childrenStoriesData';
 
 const STORAGE_KEY = 'ewll_daily_story_spotlight_v1';
 const CACHE_KEY = 'ewll_daily_story_cache_v1';
@@ -44,29 +43,53 @@ const LANG_SEQUENCE: { code: StoryLanguageCode; label: string; short: string }[]
   { code: 'rmu', label: 'Roman Urdu', short: 'RMU' },
 ];
 
-function buildSequentialFallbackStory(date: Date = new Date()): DailyStorySpotlightItem {
+const LIGHTWEIGHT_DEFAULT_STORY: DailyStorySpotlightItem = {
+  storyCode: 'CS-001',
+  storyIndex: 0,
+  totalStories: 401,
+  categoryCode: 'C-001',
+  language: 'en',
+  languageLabel: 'English',
+  heading: "The Honest Woodcutter's Choice",
+  categoryName: 'Moral Stories',
+  categoryDescription: 'Timeless tales teaching honesty, kindness, hard work, and wise choices.',
+  imageUrl: '',
+  isRtl: false,
+  nextLabel: 'CS-002 · UR',
+};
+
+function buildLightweightPlaceholder(date: Date = new Date()): DailyStorySpotlightItem {
+  const totalStories = 401;
+  const dayNum = getLocalDayNumber(date);
+  const storyIndex = (((dayNum - STORY_ROTATION_EPOCH_DAY) % totalStories) + totalStories) % totalStories;
+  const langIndex = (((dayNum - STORY_ROTATION_EPOCH_DAY) % LANG_SEQUENCE.length) + LANG_SEQUENCE.length) % LANG_SEQUENCE.length;
+  const lang = LANG_SEQUENCE[langIndex];
+  const nextIndex = (storyIndex + 1) % totalStories;
+  const nextLang = LANG_SEQUENCE[(langIndex + 1) % LANG_SEQUENCE.length];
+  const pad = (n: number) => String(n + 1).padStart(3, '0');
+
+  return {
+    ...LIGHTWEIGHT_DEFAULT_STORY,
+    storyCode: `CS-${pad(storyIndex)}`,
+    storyIndex,
+    totalStories,
+    language: lang.code,
+    languageLabel: lang.label,
+    isRtl: lang.code === 'ur',
+    nextLabel: `CS-${pad(nextIndex)} · ${nextLang.short}`,
+  };
+}
+
+async function loadSequentialFallbackStory(date: Date = new Date()): Promise<DailyStorySpotlightItem> {
+  const { CHILDREN_STORIES_MASTER, CHILDREN_STORY_CATEGORIES } = await import('../data/childrenStoriesData');
   const totalStories = CHILDREN_STORIES_MASTER.length || 1;
   const dayNum = getLocalDayNumber(date);
   const storyIndex = (((dayNum - STORY_ROTATION_EPOCH_DAY) % totalStories) + totalStories) % totalStories;
   const langIndex = (((dayNum - STORY_ROTATION_EPOCH_DAY) % LANG_SEQUENCE.length) + LANG_SEQUENCE.length) % LANG_SEQUENCE.length;
   const lang = LANG_SEQUENCE[langIndex];
   const record = CHILDREN_STORIES_MASTER[storyIndex];
-  if (!record) {
-    return {
-      storyCode: 'CS-001',
-      storyIndex: 0,
-      totalStories: 401,
-      categoryCode: 'C-001',
-      language: 'en',
-      languageLabel: 'English',
-      heading: "The Honest Woodcutter's Choice",
-      categoryName: 'Moral Stories',
-      categoryDescription: 'Timeless tales teaching honesty, kindness, hard work, and wise choices.',
-      imageUrl: '',
-      isRtl: false,
-      nextLabel: 'CS-002 · UR',
-    };
-  }
+  if (!record) return buildLightweightPlaceholder(date);
+
   const cat = CHILDREN_STORY_CATEGORIES.find((c) => c.category_code === record.category_code);
   const nextIndex = (storyIndex + 1) % totalStories;
   const nextLang = LANG_SEQUENCE[(langIndex + 1) % LANG_SEQUENCE.length];
@@ -189,14 +212,24 @@ class DailyStorySpotlightService {
     const dayNum = getLocalDayNumber(date);
     fetch(`/api/stories/spotlight-today?day=${dayNum}`)
       .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
+      .then(async (data) => {
         if (data?.success && data.story?.storyCode) {
           this.saveCachedStory(today, data.story as DailyStorySpotlightItem);
           this.notify();
+          return;
         }
+        const fallback = await loadSequentialFallbackStory(date);
+        this.saveCachedStory(today, fallback);
+        this.notify();
       })
-      .catch(() => {
-        // Keep lightweight default story gracefully if API unreachable
+      .catch(async () => {
+        try {
+          const fallback = await loadSequentialFallbackStory(date);
+          this.saveCachedStory(today, fallback);
+          this.notify();
+        } catch {
+          // Keep lightweight default story gracefully
+        }
       })
       .finally(() => {
         if (this.inFlightDateKey === today) {
@@ -232,7 +265,7 @@ class DailyStorySpotlightService {
     const story =
       this.cachedDateKey === today && this.cachedStory
         ? this.cachedStory
-        : buildSequentialFallbackStory(now);
+        : buildLightweightPlaceholder(now);
 
     return {
       story,

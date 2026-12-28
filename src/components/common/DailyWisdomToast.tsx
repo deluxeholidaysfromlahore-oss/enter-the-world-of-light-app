@@ -29,7 +29,7 @@ export const DailyWisdomToast: React.FC<DailyWisdomToastProps> = ({
       {/* Top Amber-Sky Accent Header */}
       <div className="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 px-4 py-2.5 text-white flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
-          <div className="w-7 h-7 rounded-xl bg-white/20 backdrop-blur-xs flex items-center justify-center shrink-0">
+          <div className="w-7 h-7 rounded-xl bg-white/25 flex items-center justify-center shrink-0">
             <Sun className="w-4 h-4 text-amber-100" />
           </div>
           <div className="min-w-0">

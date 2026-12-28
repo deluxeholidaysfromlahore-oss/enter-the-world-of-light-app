@@ -35,7 +35,7 @@ export const DailyStoryToast: React.FC<DailyStoryToastProps> = ({
       {/* Top Sky-Indigo Header matching Daily Wisdom Toast */}
       <div className="bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-600 px-4 py-2.5 text-white flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
-          <div className="w-7 h-7 rounded-xl bg-white/20 backdrop-blur-xs flex items-center justify-center shrink-0">
+          <div className="w-7 h-7 rounded-xl bg-white/25 flex items-center justify-center shrink-0">
             <BookOpen className="w-4 h-4 text-sky-50" />
           </div>
           <div className="min-w-0">

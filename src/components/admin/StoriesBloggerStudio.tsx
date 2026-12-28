@@ -363,8 +363,11 @@ export const StoriesBloggerStudio: React.FC = () => {
           `${lang.toUpperCase()}: ${data.alreadyPublished ? 'Already Live' : 'Published'} (ID ${entry.postId})`
         );
 
-        // Mirror metadata to Firestore /bloggerPosts if signed in as admin
-        if (oauthUser?.email === 'deluxeholidaysfromlahore@gmail.com') {
+        // Mirror metadata to Firestore /bloggerPosts if signed in as verified owner
+        if (
+          oauthUser?.emailVerified &&
+          oauthUser?.email?.toLowerCase().trim() === 'deluxeholidaysfromlahore@gmail.com'
+        ) {
           try {
             await saveBloggerRecord({
               id: `story_${entry.storyCode}_${entry.language}`,

@@ -132,8 +132,7 @@ export async function testConnection(): Promise<boolean> {
   }
 }
 
-// Auto-run connection test on module load
-testConnection().catch(() => {});
+// Connection test is invoked on demand (e.g. Admin diagnostics) to avoid eager boot streams.
 
 // -----------------------------------------------------------------------------
 // Authentication Services

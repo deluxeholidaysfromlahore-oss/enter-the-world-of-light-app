@@ -1593,6 +1593,60 @@ app.post("/api/users/sheet-sync", strictAuthRateLimiter, async (req, res) => {
   }
 });
 
+// Optional owner email alert when an invited Gmail accepts Admin Panel access & creates their personal PIN
+app.post("/api/admin/invite-accepted-notify", strictAuthRateLimiter, async (req, res) => {
+  const verifiedUser = await verifyFirebaseIdToken(req);
+  if (!verifiedUser || !verifiedUser.email || !verifiedUser.emailVerified) {
+    return res.status(401).json({ success: false, error: "Verified authentication required" });
+  }
+
+  const webhookUrl = String(process.env.ADMIN_NOTIFY_WEBHOOK_URL || "").trim();
+  const webhookSecret = String(process.env.ADMIN_NOTIFY_WEBHOOK_SECRET || "").trim();
+  if (!webhookUrl || !webhookSecret || webhookSecret.length < 16) {
+    return res.status(200).json({ success: true, emailed: false, configured: false });
+  }
+
+  let parsedWebhook: URL;
+  try {
+    parsedWebhook = new URL(webhookUrl);
+  } catch {
+    return res.status(500).json({ success: false, error: "Invalid notify webhook configuration" });
+  }
+  if (
+    parsedWebhook.protocol !== "https:" ||
+    parsedWebhook.hostname !== "script.google.com" ||
+    !parsedWebhook.pathname.startsWith("/macros/s/")
+  ) {
+    return res.status(500).json({ success: false, error: "Notify webhook host not allowed" });
+  }
+
+  const body = req.body || {};
+  const label = sanitizeSheetCell(body.label || "", 80);
+  const acceptedAt = sanitizeSheetCell(body.acceptedAt || new Date().toISOString(), 64);
+
+  try {
+    const forwardRes = await fetch(parsedWebhook.toString(), {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        secret: webhookSecret,
+        type: "admin_invite_accepted",
+        ownerEmail: "deluxeholidaysfromlahore@gmail.com",
+        invitedEmail: verifiedUser.email.toLowerCase(),
+        acceptedUid: verifiedUser.uid,
+        label,
+        acceptedAt,
+      }),
+    });
+    if (!forwardRes.ok) {
+      return res.status(502).json({ success: false, emailed: false, error: "Notification webhook failed" });
+    }
+    return res.status(200).json({ success: true, emailed: true });
+  } catch {
+    return res.status(502).json({ success: false, emailed: false, error: "Notification webhook unreachable" });
+  }
+});
+
 // -----------------------------------------------------------------------------
 // Owner-Only Children's Stories Copyright & Copy-Claim Scanner (Strictly Verified)
 // -----------------------------------------------------------------------------

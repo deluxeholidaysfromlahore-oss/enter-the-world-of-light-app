@@ -9,11 +9,11 @@
     "totalCategories": 25,
     "topicsPerCategory": 12,
     "totalTopics": 300,
-    "newPromoPostersCompleted": 231,
+    "newPromoPostersCompleted": 248,
     "existingPromoPostersInPhase1Or2": 52,
-    "newPromoPostersPending": 17,
+    "newPromoPostersPending": 0,
     "appVideosPending": 300,
-    "lastUpdated": "2026-12-27T09:31:41.113Z"
+    "lastUpdated": "2026-12-28T08:05:41.028Z"
   },
   "categories": [
     {
@@ -4213,10 +4213,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Chinese New Year",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-284_festivals_chinese_new_year.jpg"
+      "plannedPromoFileName": "P3-284_festivals_chinese_new_year.jpg",
+      "fileName": "P3-284_festivals_chinese_new_year.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-284_festivals_chinese_new_year.jpg",
+      "bytes": 810873,
+      "colorTheme": "Crimson Lantern Red & Festive Gold"
     },
     {
       "code": "P3-285",
@@ -4224,10 +4228,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Holi",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-285_festivals_holi.jpg"
+      "plannedPromoFileName": "P3-285_festivals_holi.jpg",
+      "fileName": "P3-285_festivals_holi.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-285_festivals_holi.jpg",
+      "bytes": 750395,
+      "colorTheme": "Rainbow Gulal Pink, Turquoise & Violet"
     },
     {
       "code": "P3-286",
@@ -4235,10 +4243,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Easter",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-286_festivals_easter.jpg"
+      "plannedPromoFileName": "P3-286_festivals_easter.jpg",
+      "fileName": "P3-286_festivals_easter.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-286_festivals_easter.jpg",
+      "bytes": 702454,
+      "colorTheme": "Pastel Mint Meadow & Lavender Egg"
     },
     {
       "code": "P3-287",
@@ -4246,10 +4258,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Thanksgiving",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-287_festivals_thanksgiving.jpg"
+      "plannedPromoFileName": "P3-287_festivals_thanksgiving.jpg",
+      "fileName": "P3-287_festivals_thanksgiving.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-287_festivals_thanksgiving.jpg",
+      "bytes": 809333,
+      "colorTheme": "Golden Autumn Maple & Harvest Amber"
     },
     {
       "code": "P3-288",
@@ -4257,10 +4273,14 @@
       "categoryName": "Festivals & Celebrations",
       "categorySlug": "festivals",
       "topic": "Children's Day",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-288_festivals_children_s_day.jpg"
+      "plannedPromoFileName": "P3-288_festivals_children_s_day.jpg",
+      "fileName": "P3-288_festivals_children_s_day.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-288_festivals_children_s_day.jpg",
+      "bytes": 865361,
+      "colorTheme": "Sunny Turquoise Sky & Rainbow Balloon"
     },
     {
       "code": "P3-289",
@@ -4268,10 +4288,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Save Water",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-289_environment_save_water.jpg"
+      "plannedPromoFileName": "P3-289_environment_save_water.jpg",
+      "fileName": "P3-289_environment_save_water.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-289_environment_save_water.jpg",
+      "bytes": 733886,
+      "colorTheme": "Crystal Aqua Drop & Ocean Teal"
     },
     {
       "code": "P3-290",
@@ -4279,10 +4303,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Plant More Trees",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-290_environment_plant_more_trees.jpg"
+      "plannedPromoFileName": "P3-290_environment_plant_more_trees.jpg",
+      "fileName": "P3-290_environment_plant_more_trees.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-290_environment_plant_more_trees.jpg",
+      "bytes": 825923,
+      "colorTheme": "Sunlit Forest Emerald & Leaf Gold"
     },
     {
       "code": "P3-291",
@@ -4290,10 +4318,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Recycling",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-291_environment_recycling.jpg"
+      "plannedPromoFileName": "P3-291_environment_recycling.jpg",
+      "fileName": "P3-291_environment_recycling.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-291_environment_recycling.jpg",
+      "bytes": 731531,
+      "colorTheme": "Fresh Mint Park & Primary Eco Bins"
     },
     {
       "code": "P3-292",
@@ -4301,10 +4333,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Reduce Plastic",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-292_environment_reduce_plastic.jpg"
+      "plannedPromoFileName": "P3-292_environment_reduce_plastic.jpg",
+      "fileName": "P3-292_environment_reduce_plastic.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-292_environment_reduce_plastic.jpg",
+      "bytes": 732583,
+      "colorTheme": "Coastal Turquoise & Coral Breeze"
     },
     {
       "code": "P3-293",
@@ -4312,10 +4348,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Air Pollution",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-293_environment_air_pollution.jpg"
+      "plannedPromoFileName": "P3-293_environment_air_pollution.jpg",
+      "fileName": "P3-293_environment_air_pollution.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-293_environment_air_pollution.jpg",
+      "bytes": 673572,
+      "colorTheme": "Slate Cloud to Fresh Mint Blue Sky"
     },
     {
       "code": "P3-294",
@@ -4323,10 +4363,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Water Pollution",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-294_environment_water_pollution.jpg"
+      "plannedPromoFileName": "P3-294_environment_water_pollution.jpg",
+      "fileName": "P3-294_environment_water_pollution.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-294_environment_water_pollution.jpg",
+      "bytes": 774076,
+      "colorTheme": "Murky River to Sparkling Sapphire Blue"
     },
     {
       "code": "P3-295",
@@ -4334,10 +4378,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Global Warming",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-295_environment_global_warming.jpg"
+      "plannedPromoFileName": "P3-295_environment_global_warming.jpg",
+      "fileName": "P3-295_environment_global_warming.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-295_environment_global_warming.jpg",
+      "bytes": 741792,
+      "colorTheme": "Warm Amber Sun & Cool Arctic Blue"
     },
     {
       "code": "P3-296",
@@ -4345,10 +4393,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Clean Energy",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-296_environment_clean_energy.jpg"
+      "plannedPromoFileName": "P3-296_environment_clean_energy.jpg",
+      "fileName": "P3-296_environment_clean_energy.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-296_environment_clean_energy.jpg",
+      "bytes": 764704,
+      "colorTheme": "Azure Sky, Solar Blue & Golden Sun"
     },
     {
       "code": "P3-297",
@@ -4356,10 +4408,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Wildlife Protection",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-297_environment_wildlife_protection.jpg"
+      "plannedPromoFileName": "P3-297_environment_wildlife_protection.jpg",
+      "fileName": "P3-297_environment_wildlife_protection.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-297_environment_wildlife_protection.jpg",
+      "bytes": 843493,
+      "colorTheme": "Golden Safari Sanctuary & Forest Green"
     },
     {
       "code": "P3-298",
@@ -4367,10 +4423,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Ocean Conservation",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-298_environment_ocean_conservation.jpg"
+      "plannedPromoFileName": "P3-298_environment_ocean_conservation.jpg",
+      "fileName": "P3-298_environment_ocean_conservation.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-298_environment_ocean_conservation.jpg",
+      "bytes": 861546,
+      "colorTheme": "Coral Reef Turquoise & Ocean Sapphire"
     },
     {
       "code": "P3-299",
@@ -4378,10 +4438,14 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Composting",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-299_environment_composting.jpg"
+      "plannedPromoFileName": "P3-299_environment_composting.jpg",
+      "fileName": "P3-299_environment_composting.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-299_environment_composting.jpg",
+      "bytes": 851738,
+      "colorTheme": "Garden Leaf Green & Warm Terracotta Soil"
     },
     {
       "code": "P3-300",
@@ -4389,11 +4453,15 @@
       "categoryName": "Earth & Environment",
       "categorySlug": "environment",
       "topic": "Protect Our Planet",
-      "promoImageStatus": "PENDING",
+      "promoImageStatus": "COMPLETED",
       "existingPromoCode": null,
       "appVideoStatus": "PENDING",
-      "plannedPromoFileName": "P3-300_environment_protect_our_planet.jpg"
+      "plannedPromoFileName": "P3-300_environment_protect_our_planet.jpg",
+      "fileName": "P3-300_environment_protect_our_planet.jpg",
+      "assetUrl": "/storage/kids_shorts_promo/P3-300_environment_protect_our_planet.jpg",
+      "bytes": 824553,
+      "colorTheme": "Eco Emerald Horizon & Starry Indigo Sky"
     }
   ],
-  "quotaNote": "Daily gemini-3.1-flash-image quota (25/day limit) reached after generating P3-283 Birthday Celebrations on 2026-12-27. Retry in ~22h28m to finish final 17 posters (P3-284..P3-300)."
+  "quotaNote": "All 300/300 Phase 3 promo posters are 100% covered (248 new + 52 existing in Phase 1/2, 0 pending)."
 }
