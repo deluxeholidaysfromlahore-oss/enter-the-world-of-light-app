@@ -1002,7 +1002,7 @@
         "sceneNumber": 2,
         "title": "Displaying F for Fish (3D Phonics Short) Board",
         "visualType": "3d_pixar_proud_smile",
-        "duration": 4.0,
+        "duration": 4,
         "subtitles": "Splashing in clear water! F... Fish! 🐟",
         "displayWord": "F for Fish (3D Phonics Short)",
         "displayUrdu": "ایف - مچھلی"
@@ -1042,7 +1042,7 @@
     "topicSlug": "short_urdu_pay",
     "targetAge": "2-7 years",
     "language": "ur",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "پ سے پتنگ! نیلے آسمان پر ہوا میں لہراتی!",
       "body": "Adorable 3D Pixar baby mascot explores Pay se Patang (پ - پتنگ)",
@@ -1104,7 +1104,7 @@
     "topicSlug": "short_num_3_rickshaw",
     "targetAge": "2-7 years",
     "language": "en",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "Number 3! One, Two, Three!",
       "body": "Adorable 3D Pixar baby mascot explores Number 3 - Three Rickshaws (3D Counting)",
@@ -1166,7 +1166,7 @@
     "topicSlug": "short_g_giraffe",
     "targetAge": "2-7 years",
     "language": "en",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "G is for Giraffe! A gentle tall giraffe!",
       "body": "Adorable 3D Pixar baby mascot explores G for Giraffe (3D Phonics Short)",
@@ -1228,7 +1228,7 @@
     "topicSlug": "short_urdu_tay",
     "targetAge": "2-7 years",
     "language": "ur",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "ت سے تتلی! پھولوں پر رنگ بکھیرنے والی!",
       "body": "Adorable 3D Pixar baby mascot explores Tay se Titli (ت - تتلی)",
@@ -1352,7 +1352,7 @@
     "topicSlug": "short_h_horse",
     "targetAge": "2-7 years",
     "language": "en",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "H is for Horse! Clip clop clip clop!",
       "body": "Adorable 3D Pixar baby mascot explores H for Horse (3D Phonics Short)",
@@ -1436,7 +1436,7 @@
         "sceneNumber": 2,
         "title": "Displaying Ttay se Tamatar (ٹ - ٹماٹر) Board",
         "visualType": "3d_pixar_proud_smile",
-        "duration": 4.0,
+        "duration": 4,
         "subtitles": "ٹ سے ٹماٹر! 🍅 بہت خوب پیارے بچو!",
         "displayWord": "Ttay se Tamatar (ٹ - ٹماٹر)",
         "displayUrdu": "ٹ - ٹماٹر"
@@ -1476,7 +1476,7 @@
     "topicSlug": "short_num_4_frogs",
     "targetAge": "2-7 years",
     "language": "en",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "Number 4! One, Two, Three, Four!",
       "body": "Adorable 3D Pixar baby mascot explores Number 4 - Four Leaping Frogs (3D Counting)",
@@ -1538,7 +1538,7 @@
     "topicSlug": "short_i_island",
     "targetAge": "2-7 years",
     "language": "en",
-    "durationSeconds": 8.0,
+    "durationSeconds": 8,
     "script": {
       "hook": "I is for Island! A sunny tropical paradise!",
       "body": "Adorable 3D Pixar baby mascot explores I for Island (3D Phonics Short)",
@@ -1716,5 +1716,439 @@
     "shortUrdu": "نیلا رنگ",
     "urduTitle": "نیلا رنگ - نیلا سمندر اور ڈولفن",
     "urduMeaning": "نیلا رنگ (Blue)"
+  },
+  {
+    "contentId": "KID-SCI-001-VOLCANO",
+    "category": "Science Wonders",
+    "topic": "Volcano Eruption (3D Science Short)",
+    "topicSlug": "short_sci_volcano",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 10.3,
+    "script": {
+      "hook": "Hmm... How does a volcano erupt?",
+      "body": "Baby scientist in sage-teal shirt thinks with a glowing volcano thought cloud, then proudly holds up his volcano crayon drawing!",
+      "phonics": "VOLCANO",
+      "outro": "Volcano! Hot glowing lava bursts from deep inside Earth!"
+    },
+    "voiceText": "Hmm... Volcano Eruption! Deep inside Earth, hot glowing lava pushes up and erupts like steam! Awesome science!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: VOLCANO",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5.2,
+        "subtitles": "Hmm... How does a volcano erupt?",
+        "displayWord": "VOLCANO",
+        "displayUrdu": "آتش فشاں پھٹنا (Volcano Eruption)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing VOLCANO Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5.2,
+        "subtitles": "Volcano! Hot glowing lava bursts from deep inside Earth!",
+        "displayWord": "VOLCANO",
+        "displayUrdu": "آتش فشاں"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_volcano.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_volcano.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_volcano_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:22:12.072Z"
+    },
+    "creationDate": "2026-12-30T14:22:12.072Z",
+    "completedAt": "2026-12-30T14:22:12.072Z",
+    "youtubeSeoTitle": "Volcano Eruption (3D Science Short) 🌋 | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Volcano Eruption (3D Science Short) (Science Wonders)\n\n✨ Watch our cute 3D baby scientist explore \"VOLCANO\" in this fun educational Short!\n\n📖 Lesson Highlights:\n• Category: Science Wonders\n• Voice Narration: \"Hmm... Volcano Eruption! Deep inside Earth, hot glowing lava pushes up and erupts like steam! Awesome science!\"\n• Duration: 10.3 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+    "topicId": "KID-SCI-001-VOLCANO",
+    "videoSrc": "/storage/kids_videos/short_sci_volcano.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_volcano.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_volcano.mp3",
+    "title": "Volcano Eruption (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "آتش فشاں",
+    "urduTitle": "آتش فشاں پھٹنا (Volcano Eruption)",
+    "urduMeaning": "آتش فشاں"
+  },
+  {
+    "contentId": "KID-SCI-002-FLOATING",
+    "category": "Science Wonders",
+    "topic": "Floating & Sinking (3D Science Short)",
+    "topicSlug": "short_sci_floating",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 9.9,
+    "script": {
+      "hook": "Hmm... What floats and what sinks?",
+      "body": "Baby explorer in sky-blue shirt wonders about floating and sinking, then joyfully shows his sailboat and duck water drawing!",
+      "phonics": "FLOAT & SINK",
+      "outro": "Light boats float on top, heavy spoons sink below!"
+    },
+    "voiceText": "Hmm... Floating and Sinking! Light wooden boats float happily on water, while heavy metal spoons sink down! Amazing!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: FLOAT & SINK",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5,
+        "subtitles": "Hmm... What floats and what sinks?",
+        "displayWord": "FLOAT & SINK",
+        "displayUrdu": "تیرنا اور ڈوبنا (Floating & Sinking)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing FLOAT & SINK Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5,
+        "subtitles": "Light boats float on top, heavy spoons sink below!",
+        "displayWord": "FLOAT & SINK",
+        "displayUrdu": "تیرنا اور ڈوبنا"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_floating.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_floating.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_floating_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:22:12.072Z"
+    },
+    "creationDate": "2026-12-30T14:22:12.072Z",
+    "completedAt": "2026-12-30T14:22:12.072Z",
+    "youtubeSeoTitle": "Floating & Sinking (3D Science Short) ⛵ | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Floating & Sinking (3D Science Short) (Science Wonders)\n\n✨ Watch our cute 3D baby scientist explore \"FLOAT & SINK\" in this fun educational Short!\n\n📖 Lesson Highlights:\n• Category: Science Wonders\n• Voice Narration: \"Hmm... Floating and Sinking! Light wooden boats float happily on water, while heavy metal spoons sink down! Amazing!\"\n• Duration: 9.9 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+    "topicId": "KID-SCI-002-FLOATING",
+    "videoSrc": "/storage/kids_videos/short_sci_floating.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_floating.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_floating.mp3",
+    "title": "Floating & Sinking (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "تیرنا اور ڈوبنا",
+    "urduTitle": "تیرنا اور ڈوبنا (Floating & Sinking)",
+    "urduMeaning": "تیرنا اور ڈوبنا"
+  },
+  {
+    "contentId": "KID-SCI-003-DAYNIGHT",
+    "category": "Science Wonders",
+    "topic": "Day & Night (3D Science Short)",
+    "topicSlug": "short_sci_day_night",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 10.3,
+    "script": {
+      "hook": "Hmm... Why do we have day and night?",
+      "body": "Baby astronomer in pastel-lavender shirt imagines Earth in day and night, then smiles holding up his sun, Earth, and moon drawing!",
+      "phonics": "DAY & NIGHT",
+      "outro": "Earth spins slowly! Sun brings day, stars bring night!"
+    },
+    "voiceText": "Hmm... Day and Night! Planet Earth spins slowly around! The sunny side enjoys daytime, and the starry side rests at night!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: DAY & NIGHT",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5.1,
+        "subtitles": "Hmm... Why do we have day and night?",
+        "displayWord": "DAY & NIGHT",
+        "displayUrdu": "دن اور رات (Day & Night)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing DAY & NIGHT Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5.1,
+        "subtitles": "Earth spins slowly! Sun brings day, stars bring night!",
+        "displayWord": "DAY & NIGHT",
+        "displayUrdu": "دن اور رات"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_day_night.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_day_night.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_day_night_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:22:12.072Z"
+    },
+    "creationDate": "2026-12-30T14:22:12.072Z",
+    "completedAt": "2026-12-30T14:22:12.072Z",
+    "youtubeSeoTitle": "Day & Night (3D Science Short) 🌗 | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Day & Night (3D Science Short) (Science Wonders)\n\n✨ Watch our cute 3D baby scientist explore \"DAY & NIGHT\" in this fun educational Short!\n\n📖 Lesson Highlights:\n• Category: Science Wonders\n• Voice Narration: \"Hmm... Day and Night! Planet Earth spins slowly around! The sunny side enjoys daytime, and the starry side rests at night!\"\n• Duration: 10.3 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+    "topicId": "KID-SCI-003-DAYNIGHT",
+    "videoSrc": "/storage/kids_videos/short_sci_day_night.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_day_night.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_day_night.mp3",
+    "title": "Day & Night (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "دن اور رات",
+    "urduTitle": "دن اور رات (Day & Night)",
+    "urduMeaning": "دن اور رات"
+  },
+  {
+    "contentId": "KID-SCI-004-EARTHQUAKES",
+    "category": "Science Wonders",
+    "topic": "Earthquakes (3D Science Short)",
+    "topicSlug": "short_sci_earthquakes",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 10.5,
+    "script": {
+      "hook": "Hmm... What makes the ground shake?",
+      "body": "Baby geologist in warm-amber shirt imagines shifting rock layers, then proudly holds up his colorful Earth layers drawing!",
+      "phonics": "EARTHQUAKE",
+      "outro": "Earthquakes! Giant rock plates shift gently deep below!"
+    },
+    "voiceText": "Hmm... Earthquakes! Giant rock plates beneath our feet slowly bump and shift, making the ground wiggle! Stay safe and calm!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: EARTHQUAKE",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5.2,
+        "subtitles": "Hmm... What makes the ground shake?",
+        "displayWord": "EARTHQUAKE",
+        "displayUrdu": "زلزلے (Earthquakes)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing EARTHQUAKE Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5.2,
+        "subtitles": "Earthquakes! Giant rock plates shift gently deep below!",
+        "displayWord": "EARTHQUAKE",
+        "displayUrdu": "زلزلے"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_earthquakes.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_earthquakes.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_earthquakes_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:22:12.072Z"
+    },
+    "creationDate": "2026-12-30T14:22:12.072Z",
+    "completedAt": "2026-12-30T14:22:12.072Z",
+    "youtubeSeoTitle": "Earthquakes (3D Science Short) 🌍 | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Earthquakes (3D Science Short) (Science Wonders)\n\n✨ Watch our cute 3D baby scientist explore \"EARTHQUAKE\" in this fun educational Short!\n\n📖 Lesson Highlights:\n• Category: Science Wonders\n• Voice Narration: \"Hmm... Earthquakes! Giant rock plates beneath our feet slowly bump and shift, making the ground wiggle! Stay safe and calm!\"\n• Duration: 10.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+    "topicId": "KID-SCI-004-EARTHQUAKES",
+    "videoSrc": "/storage/kids_videos/short_sci_earthquakes.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_earthquakes.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_earthquakes.mp3",
+    "title": "Earthquakes (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "زلزلے",
+    "urduTitle": "زلزلے (Earthquakes)",
+    "urduMeaning": "زلزلے"
+  },
+  {
+    "contentId": "KID-SCI-005-TORNADOES",
+    "category": "Science Wonders",
+    "topic": "Tornadoes (3D Science Short)",
+    "topicSlug": "short_sci_tornadoes",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 10.3,
+    "script": {
+      "hook": "Hmm... How does a tornado spin?",
+      "body": "Baby weather explorer in mint-aqua shirt imagines a swirling wind funnel, then happily presents his sunny meadow tornado drawing!",
+      "phonics": "TORNADO",
+      "outro": "Tornado! Warm and cool air swirl into a spinning funnel!"
+    },
+    "voiceText": "Hmm... Tornadoes! Rising warm air meets cool storm clouds and swirls super fast into a spinning wind funnel! Whoosh!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: TORNADO",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5.2,
+        "subtitles": "Hmm... How does a tornado spin?",
+        "displayWord": "TORNADO",
+        "displayUrdu": "بگولا / طوفانی ہوا (Tornadoes)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing TORNADO Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5.2,
+        "subtitles": "Tornado! Warm and cool air swirl into a spinning funnel!",
+        "displayWord": "TORNADO",
+        "displayUrdu": "بگولا طوفان"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_tornadoes.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_tornadoes.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_tornadoes_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:22:12.072Z"
+    },
+    "creationDate": "2026-12-30T14:22:12.072Z",
+    "completedAt": "2026-12-30T14:22:12.072Z",
+    "youtubeSeoTitle": "Tornadoes (3D Science Short) 🌪️ | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Tornadoes (3D Science Short) (Science Wonders)\n\n✨ Watch our cute 3D baby scientist explore \"TORNADO\" in this fun educational Short!\n\n📖 Lesson Highlights:\n• Category: Science Wonders\n• Voice Narration: \"Hmm... Tornadoes! Rising warm air meets cool storm clouds and swirls super fast into a spinning wind funnel! Whoosh!\"\n• Duration: 10.3 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+    "topicId": "KID-SCI-005-TORNADOES",
+    "videoSrc": "/storage/kids_videos/short_sci_tornadoes.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_tornadoes.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_tornadoes.mp3",
+    "title": "Tornadoes (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "بگولا طوفان",
+    "urduTitle": "بگولا / طوفانی ہوا (Tornadoes)",
+    "urduMeaning": "بگولا طوفان"
+  },
+  {
+    "contentId": "KID-SCI-006-GRAVITY",
+    "category": "Science Wonders",
+    "topic": "Gravity (3D Science Short)",
+    "topicSlug": "short_sci_gravity",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 10.3,
+    "script": {
+      "hook": "Hmm... Why do apples fall down?",
+      "body": "Baby scientist in coral-peach shirt ponders a falling red apple, then beams pointing at his apple tree gravity drawing!",
+      "phonics": "GRAVITY",
+      "outro": "Gravity! The invisible pull holding us gently on Earth!"
+    },
+    "voiceText": "Hmm... Gravity! Drop a shiny red apple and it falls straight down! Gravity is Earth invisible hug pulling everything gently down!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: GRAVITY",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5.2,
+        "subtitles": "Hmm... Why do apples fall down?",
+        "displayWord": "GRAVITY",
+        "displayUrdu": "کششِ ثقل (Gravity)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing GRAVITY Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5.2,
+        "subtitles": "Gravity! The invisible pull holding us gently on Earth!",
+        "displayWord": "GRAVITY",
+        "displayUrdu": "کششِ ثقل"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_gravity.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_gravity.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_gravity_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:22:12.072Z"
+    },
+    "creationDate": "2026-12-30T14:22:12.072Z",
+    "completedAt": "2026-12-30T14:22:12.072Z",
+    "youtubeSeoTitle": "Gravity (3D Science Short) 🍎 | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Gravity (3D Science Short) (Science Wonders)\n\n✨ Watch our cute 3D baby scientist explore \"GRAVITY\" in this fun educational Short!\n\n📖 Lesson Highlights:\n• Category: Science Wonders\n• Voice Narration: \"Hmm... Gravity! Drop a shiny red apple and it falls straight down! Gravity is Earth invisible hug pulling everything gently down!\"\n• Duration: 10.3 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+    "topicId": "KID-SCI-006-GRAVITY",
+    "videoSrc": "/storage/kids_videos/short_sci_gravity.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_gravity.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_gravity.mp3",
+    "title": "Gravity (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "کششِ ثقل",
+    "urduTitle": "کششِ ثقل (Gravity)",
+    "urduMeaning": "کششِ ثقل"
+  },
+  {
+    "contentId": "KID-SCI-007-SOLAR",
+    "category": "Science Wonders",
+    "topic": "Solar Energy (3D Science Short)",
+    "topicSlug": "short_sci_solar_energy",
+    "targetAge": "2-8 years",
+    "language": "en",
+    "durationSeconds": 10.7,
+    "script": {
+      "hook": "Hmm... How does sunlight make electricity?",
+      "body": "Baby scientist in sunny-yellow shirt wonders about rooftop solar panels, then beams holding up his sun and solar house drawing!",
+      "phonics": "SOLAR ENERGY",
+      "outro": "Solar Energy! Bright sunshine makes clean green power!"
+    },
+    "voiceText": "Hmm... Solar Energy! Bright sunny beams hit shiny rooftop solar panels and turn clean sunlight into electricity! Awesome!",
+    "scenes": [
+      {
+        "sceneNumber": 1,
+        "title": "Baby Thinking: SOLAR ENERGY",
+        "visualType": "3d_pixar_thought_bubble",
+        "duration": 5.3,
+        "subtitles": "Hmm... How does sunlight make electricity?",
+        "displayWord": "SOLAR ENERGY",
+        "displayUrdu": "شمسی توانائی (Solar Energy)"
+      },
+      {
+        "sceneNumber": 2,
+        "title": "Proud Smile: Showing SOLAR ENERGY Drawing",
+        "visualType": "3d_pixar_proud_smile",
+        "duration": 5.3,
+        "subtitles": "Solar Energy! Bright sunshine makes clean green power!",
+        "displayWord": "SOLAR ENERGY",
+        "displayUrdu": "شمسی توانائی"
+      }
+    ],
+    "status": "completed",
+    "videoUrl": "/storage/kids_videos/short_sci_solar_energy.mp4",
+    "audioUrl": "/storage/kids_videos/short_sci_solar_energy.mp3",
+    "thumbnailUrl": "/storage/kids_videos/short_sci_solar_energy_thumb.jpg",
+    "copyrightAudit": {
+      "status": "verified_100_percent_safe",
+      "visualOriginality": "100% Proprietary AI CGI",
+      "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+      "coppaCompliant": true,
+      "youtube2026Ready": true,
+      "checkedAt": "2026-12-30T14:28:35.952Z"
+    },
+    "creationDate": "2026-12-30T14:28:35.952Z",
+    "completedAt": "2026-12-30T14:28:35.952Z",
+    "youtubeSeoTitle": "Solar Energy (3D Science Short) ☀️ | Kids Science Learning Shorts #Shorts #KidsScience",
+    "youtubeSeoDescription": "Learn how clean sunshine powers solar panels and bright homes with our cute 3D baby scientist! 100% original CGI & narration.",
+    "topicId": "KID-SCI-007-SOLAR",
+    "videoSrc": "/storage/kids_videos/short_sci_solar_energy.mp4",
+    "audioSrc": "/storage/kids_videos/short_sci_solar_energy.mp3",
+    "narrationSrc": "/storage/kids_videos/short_sci_solar_energy.mp3",
+    "title": "Solar Energy (3D Science Short)",
+    "contentType": "Science Wonders",
+    "verificationStatus": "verified",
+    "shortUrdu": "شمسی توانائی",
+    "urduTitle": "شمسی توانائی (Solar Energy)",
+    "urduMeaning": "شمسی توانائی"
   }
 ]

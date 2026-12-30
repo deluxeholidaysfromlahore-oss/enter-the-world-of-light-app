@@ -1,7 +1,9 @@
 import { KidsLearnCategory, KidsLearnItem } from '../types/kids';
 import { KIDS_ENGLISH_ALPHABETS, KIDS_URDU_HAROOF } from './kidsAlphabets';
+import { MISSING_ITEMS_BY_CATEGORY, NEW_CATEGORIES_PART_1 } from './kidsNewTopicsPart1';
+import { NEW_CATEGORIES_PART_2 } from './kidsNewTopicsPart2';
 
-export const ALL_KIDS_LEARN_CATEGORIES: KidsLearnCategory[] = [
+const BASE_KIDS_LEARN_CATEGORIES: KidsLearnCategory[] = [
   {
     id: 'english',
     name: 'English & Phonics (A to Z)',
@@ -960,4 +962,19 @@ export const ALL_KIDS_LEARN_CATEGORIES: KidsLearnCategory[] = [
       },
     ],
   },
+];
+
+export const ALL_KIDS_LEARN_CATEGORIES: KidsLearnCategory[] = [
+  ...BASE_KIDS_LEARN_CATEGORIES.map((cat) => {
+    const extras = MISSING_ITEMS_BY_CATEGORY[cat.id];
+    if (!extras || extras.length === 0) return cat;
+    const existingIds = new Set(cat.items.map((it) => it.id));
+    const uniqueExtras = extras.filter((it) => !existingIds.has(it.id));
+    return {
+      ...cat,
+      items: [...cat.items, ...uniqueExtras],
+    };
+  }),
+  ...NEW_CATEGORIES_PART_1,
+  ...NEW_CATEGORIES_PART_2,
 ];

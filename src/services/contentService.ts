@@ -105,7 +105,7 @@ export interface YouTubeChannelInfo {
 export async function fetchYouTubeChannel(): Promise<YouTubeChannelInfo> {
   try {
     const res = await fetch('/api/youtube/channel');
-    if (res.ok) {
+    if (res.ok && (res.headers.get('content-type') || '').includes('application/json')) {
       return await res.json();
     }
   } catch (err) {
@@ -131,7 +131,7 @@ export interface YouTubeFetchResult {
 export async function fetchYouTubeVideos(isShorts = false): Promise<YouTubeFetchResult> {
   try {
     const res = await fetch(`/api/youtube/videos?shorts=${isShorts}&maxResults=16`);
-    if (res.ok) {
+    if (res.ok && (res.headers.get('content-type') || '').includes('application/json')) {
       const data = await res.json();
       const rawList = data.items || data.data?.items || [];
       if (data.configured && Array.isArray(rawList) && rawList.length > 0) {

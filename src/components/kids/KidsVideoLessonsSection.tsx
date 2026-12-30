@@ -28,7 +28,11 @@ import {
   SkipForward,
 } from 'lucide-react';
 import { KidsVideoItem } from '../../types/kidsVideo';
-import { fetchKidsVideoPipeline, triggerKidsVideoGeneration } from '../../services/kidsVideoService';
+import {
+  fetchKidsVideoPipeline,
+  getDirectKidsVideoUrl,
+  triggerKidsVideoGeneration,
+} from '../../services/kidsVideoService';
 import { kidsAudio } from '../../services/kidsAudio';
 import {
   signInWithGoogleDrive,
@@ -128,6 +132,15 @@ const VIDEO_URDU_DICTIONARY: Record<string, { short: string; full: string }> = {
   short_color_green: { short: 'سبز رنگ', full: 'سبز رنگ - ہرا طوطا اور سرسبز پتے' },
   short_color_yellow: { short: 'پیلا رنگ', full: 'پیلا رنگ - سورج اور سورج مکھی' },
   short_color_blue: { short: 'نیلا رنگ', full: 'نیلا رنگ - نیلا سمندر اور ڈولفن' },
+
+  // Science Wonders (Batch 1)
+  short_sci_volcano: { short: 'آتش فشاں', full: 'آتش فشاں پھٹنا (Volcano Eruption)' },
+  short_sci_floating: { short: 'تیرنا اور ڈوبنا', full: 'تیرنا اور ڈوبنا (Floating & Sinking)' },
+  short_sci_day_night: { short: 'دن اور رات', full: 'دن اور رات (Day & Night)' },
+  short_sci_earthquakes: { short: 'زلزلے', full: 'زلزلے (Earthquakes)' },
+  short_sci_tornadoes: { short: 'بگولا طوفان', full: 'بگولا / طوفانی ہوا (Tornadoes)' },
+  short_sci_gravity: { short: 'کششِ ثقل', full: 'کششِ ثقل (Gravity)' },
+  short_sci_solar_energy: { short: 'شمسی توانائی', full: 'شمسی توانائی (Solar Energy)' },
 };
 
 export function getUrduTitleForVideo(video?: { topicSlug?: string; topic?: string; title?: string; shortUrdu?: string; urduTitle?: string } | null): string {
@@ -154,6 +167,13 @@ export function getUrduTitleForVideo(video?: { topicSlug?: string; topic?: strin
   if (lowerTopic.includes('bird')) return 'ننھی چڑیا';
   if (lowerTopic.includes('mango')) return 'آم (Mango)';
   if (lowerTopic.includes('red')) return 'لال رنگ';
+  if (lowerTopic.includes('volcano')) return 'آتش فشاں';
+  if (lowerTopic.includes('floating') || lowerTopic.includes('sinking')) return 'تیرنا اور ڈوبنا';
+  if (lowerTopic.includes('day') && lowerTopic.includes('night')) return 'دن اور رات';
+  if (lowerTopic.includes('earthquake')) return 'زلزلے';
+  if (lowerTopic.includes('tornado')) return 'بگولا طوفان';
+  if (lowerTopic.includes('gravity')) return 'کششِ ثقل';
+  if (lowerTopic.includes('solar')) return 'شمسی توانائی';
   if (lowerTopic.includes('number 1') || lowerTopic.includes('num 1')) return '۱ - ایک سورج';
   return 'تعلیمی ویڈیو';
 }
@@ -170,7 +190,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
   const [isGenerating, setIsGenerating] = useState<boolean>(false);
   const [generationMsg, setGenerationMsg] = useState<string | null>(null);
 
-  const [activeTabMode, setActiveTabMode] = useState<'today' | 'all'>('today');
+  const [activeTabMode, setActiveTabMode] = useState<'today' | 'all'>('all');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [showCreatorSeo, setShowCreatorSeo] = useState<boolean>(false);
   const [copiedField, setCopiedField] = useState<'title' | 'desc' | 'tags' | 'all' | null>(null);
@@ -180,7 +200,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
   const [showCreatorHubModal, setShowCreatorHubModal] = useState<boolean>(false);
   const [hubSelectedVideo, setHubSelectedVideo] = useState<KidsVideoItem | null>(null);
   const [autoNextEnabled, setAutoNextEnabled] = useState<boolean>(true);
-  const [archiveVisibleCount, setArchiveVisibleCount] = useState<number>(12);
+  const [archiveVisibleCount, setArchiveVisibleCount] = useState<number>(28);
 
   // Google Drive state
   const [isDriveSyncing, setIsDriveSyncing] = useState<boolean>(false);
@@ -201,22 +221,34 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
   }, []);
 
   const loadRotationState = async () => {
-    try {
-      const res = await fetch('/api/kids-video/daily-rotation');
-      if (res.ok) {
-        const data = await res.json();
-        if (data.rotation) {
-          setRotationState((prev: any) => {
-            // If the 24h cycle advanced automatically in background, refresh pipeline videos to sync cards
-            if (prev && prev.currentCycle !== data.rotation.currentCycle) {
-              loadPipelineVideos();
-            }
-            return data.rotation;
-          });
-        }
+    const fetchJsonSafe = async (url: string) => {
+      try {
+        const res = await fetch(url);
+        const contentType = res.headers.get('content-type') || '';
+        if (!res.ok || !contentType.includes('application/json')) return null;
+        return await res.json();
+      } catch {
+        return null;
       }
-    } catch (e) {
-      console.error('Failed to load rotation state:', e);
+    };
+
+    try {
+      const apiData = await fetchJsonSafe('/api/kids-video/daily-rotation');
+      const raw = apiData?.rotation
+        ? apiData.rotation
+        : await fetchJsonSafe('/storage/kids_videos/daily_rotation_state.json');
+      const rotation = raw?.rotation || raw;
+      if (rotation && (rotation.currentCycle !== undefined || Array.isArray(rotation.activeSpotlightSlugs))) {
+        setRotationState((prev: any) => {
+          // If the 24h cycle advanced automatically in background, refresh pipeline videos to sync cards
+          if (prev && prev.currentCycle !== rotation.currentCycle) {
+            loadPipelineVideos();
+          }
+          return rotation;
+        });
+      }
+    } catch {
+      // Static hosts continue seamlessly with default spotlight slugs
     }
   };
 
@@ -321,7 +353,14 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
       ? (todayVideos.length > 0 ? todayVideos : videos.slice(0, 4))
       : (selectedCategory === 'All'
           ? videos
-          : videos.filter((v) => v.category.toLowerCase() === selectedCategory.toLowerCase()));
+          : videos.filter((v) => {
+              const cat = (v.category || '').toLowerCase();
+              const sel = selectedCategory.toLowerCase();
+              if (sel === 'urdu letters') {
+                return cat === 'urdu letters' || cat === 'urduqaida' || cat.includes('urdu');
+              }
+              return cat === sel;
+            }));
 
   // Active playlist for modal popup navigation & auto-advance
   const activePlaylist = displayedVideos.length > 0 ? displayedVideos : videos;
@@ -362,7 +401,15 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [activeVideo, activePlaylist, currentVideoIndex]);
 
-  const categories = ['All', 'Alphabet', 'Numbers', 'Kids Stories', 'Urdu Letters', 'Animals', 'Fruits', 'Colors'];
+  const baseCategories = ['All', 'Alphabet', 'Numbers', 'Kids Stories', 'Urdu Letters', 'Animals', 'Fruits', 'Colors', 'Science Wonders'];
+  const extraCategories = Array.from(
+    new Set(
+      videos
+        .map((v) => v.category)
+        .filter((cat): cat is string => Boolean(cat) && cat !== 'UrduQaida' && !baseCategories.some((b) => b.toLowerCase() === cat.toLowerCase()))
+    )
+  );
+  const categories = [...baseCategories, ...extraCategories];
 
   return (
     <div className="space-y-6">
@@ -387,23 +434,25 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
             child-safe cartoon animations, and authentic phonics narration.
           </p>
 
-          {/* Action Triggers */}
-          <div className="pt-2 flex flex-wrap items-center gap-3">
-            <button
-              onClick={handleGenerateNextLesson}
-              disabled={isGenerating}
-              className="px-5 py-2.5 bg-white text-orange-600 hover:bg-amber-50 font-black text-xs sm:text-sm rounded-2xl shadow-sm hover:shadow transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
-            >
-              <Sparkles className={`w-4 h-4 ${isGenerating ? 'animate-spin' : ''}`} />
-              <span>{isGenerating ? 'Rendering...' : '🚀 Generate Next Lesson (Auto-Pick)'}</span>
-            </button>
+          {/* Action Triggers (Admin Only for server rendering) */}
+          {isUserAdmin && (
+            <div className="pt-2 flex flex-wrap items-center gap-3">
+              <button
+                onClick={handleGenerateNextLesson}
+                disabled={isGenerating}
+                className="px-5 py-2.5 bg-white text-orange-600 hover:bg-amber-50 font-black text-xs sm:text-sm rounded-2xl shadow-sm hover:shadow transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
+              >
+                <Sparkles className={`w-4 h-4 ${isGenerating ? 'animate-spin' : ''}`} />
+                <span>{isGenerating ? 'Rendering...' : '🚀 Generate Next Lesson (Auto-Pick)'}</span>
+              </button>
 
-            {generationMsg && (
-              <span className="text-xs font-black bg-black/40 px-3 py-1.5 rounded-xl text-amber-200">
-                {generationMsg}
-              </span>
-            )}
-          </div>
+              {generationMsg && (
+                <span className="text-xs font-black bg-black/40 px-3 py-1.5 rounded-xl text-amber-200">
+                  {generationMsg}
+                </span>
+              )}
+            </div>
+          )}
         </div>
 
         {/* Decorative Watermark */}
@@ -435,18 +484,20 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
             </p>
           </div>
 
-          <div className="pt-1 flex items-center justify-between">
-            <button
-              onClick={handleManualRotateAdvance}
-              disabled={isRotating}
-              className="px-3.5 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 active:scale-98 text-white font-black text-xs flex items-center gap-1.5 shadow-xs transition-all cursor-pointer disabled:opacity-50"
-              title="Switch Spotlight content to next day immediately"
-            >
-              <RefreshCw className={`w-3.5 h-3.5 ${isRotating ? "animate-spin" : ""}`} />
-              <span>{isRotating ? "Switching..." : "Spotlight Now"}</span>
-            </button>
-            <span className="text-[10px] text-slate-500">Manual instant switch or 24h auto</span>
-          </div>
+          {isUserAdmin && (
+            <div className="pt-1 flex items-center justify-between">
+              <button
+                onClick={handleManualRotateAdvance}
+                disabled={isRotating}
+                className="px-3.5 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 active:scale-98 text-white font-black text-xs flex items-center gap-1.5 shadow-xs transition-all cursor-pointer disabled:opacity-50"
+                title="Switch Spotlight content to next day immediately"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 ${isRotating ? "animate-spin" : ""}`} />
+                <span>{isRotating ? "Switching..." : "Spotlight Now"}</span>
+              </button>
+              <span className="text-[10px] text-slate-500">Manual instant switch or 24h auto</span>
+            </div>
+          )}
         </div>
 
         {/* Google Drive Status Box: Admin Safe-Side Backup vs Public Download Hub */}
@@ -577,7 +628,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
             onClick={() => {
               kidsAudio.playPopSound();
               setActiveTabMode('all');
-              setArchiveVisibleCount(12);
+              setArchiveVisibleCount(28);
             }}
             className={`px-4 py-2 rounded-xl text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer ${
               activeTabMode === 'all'
@@ -630,7 +681,7 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
                 onClick={() => {
                   kidsAudio.playPopSound();
                   setSelectedCategory(cat);
-                  setArchiveVisibleCount(12);
+                  setArchiveVisibleCount(28);
                 }}
                 className={`px-4 py-2 rounded-2xl text-xs font-black transition-all shrink-0 cursor-pointer ${
                   isSelected
@@ -941,7 +992,8 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
               <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
                 <div className="flex items-center gap-2">
                   <a
-                    href={`/api/download/video?file=${activeVideo.topicSlug || activeVideo.videoUrl?.split('/').pop() || 'short'}.mp4`}
+                    href={getDirectKidsVideoUrl(activeVideo)}
+                    download={`${activeVideo.topicSlug || 'kids-video'}.mp4`}
                     className="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black flex items-center gap-1.5 transition-colors shadow-xs"
                     title="Direct Clean MP4 Video Download (1080x1920)"
                   >
@@ -1202,7 +1254,8 @@ export const KidsVideoLessonsSection: React.FC<KidsVideoLessonsSectionProps> = (
                 <div className="pt-2 flex items-center justify-between border-t border-slate-800">
                   <span className="text-[11px] text-slate-400">1080x1920 MP4 Video • 5.5s</span>
                   <a
-                    href={`/api/download/video?file=${hubSelectedVideo.topicSlug}.mp4`}
+                    href={getDirectKidsVideoUrl(hubSelectedVideo)}
+                    download={`${hubSelectedVideo.topicSlug || 'kids-video'}.mp4`}
                     className="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs flex items-center gap-1.5 shadow-xs"
                   >
                     <Download className="w-3.5 h-3.5" />

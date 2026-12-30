@@ -13,25 +13,67 @@ import { KidsVideoItem } from '../types/kidsVideo';
 const COLLECTION_NAME = 'kids_video_pipeline';
 
 /**
- * Loads the list of all kids videos from backend and syncs with Firestore
+ * Returns a direct static MP4 URL for downloading/playing a kids video without relying on /api/download/video.
  */
-export async function fetchKidsVideoPipeline(): Promise<KidsVideoItem[]> {
+export function getDirectKidsVideoUrl(video: Partial<KidsVideoItem> | null | undefined): string {
+  if (!video) return '';
+  if (video.videoUrl && (video.videoUrl.startsWith('/') || video.videoUrl.startsWith('http'))) {
+    return video.videoUrl;
+  }
+  const slug = (video.topicSlug || '').trim();
+  if (slug) {
+    return `/storage/kids_videos/${slug.endsWith('.mp4') ? slug : `${slug}.mp4`}`;
+  }
+  return '';
+}
+
+function extractVideoList(payload: unknown): KidsVideoItem[] {
+  if (Array.isArray(payload)) {
+    return payload as KidsVideoItem[];
+  }
+  if (payload && typeof payload === 'object' && Array.isArray((payload as { items?: unknown }).items)) {
+    return (payload as { items: KidsVideoItem[] }).items;
+  }
+  return [];
+}
+
+async function safeFetchJson(url: string): Promise<unknown | null> {
+  const res = await fetch(url);
+  const contentType = res.headers.get('content-type') || '';
+  if (!res.ok || !contentType.includes('application/json')) return null;
+  return res.json();
+}
+
+/**
+ * Loads the list of all kids videos from backend, static public manifest, or Firestore.
+ */
+export async function fetchKidsVideoPipeline(options?: { syncToFirestore?: boolean }): Promise<KidsVideoItem[]> {
   try {
-    // 1. Fetch from server endpoint first (which reads the persistent storage manifest)
-    const res = await fetch('/api/kids-video/pipeline');
-    if (res.ok) {
-      const data = await res.json();
-      if (data.items && data.items.length > 0) {
-        // Sync items to Firestore in background
-        syncVideosToFirestore(data.items).catch(() => {});
-        return data.items;
+    // 1. Try server endpoint first (active in full-stack dev/server runtime)
+    const data = await safeFetchJson('/api/kids-video/pipeline');
+    const items = extractVideoList(data);
+    if (items.length > 0) {
+      if (options?.syncToFirestore) {
+        syncVideosToFirestore(items).catch(() => {});
       }
+      return items;
     }
-  } catch (err) {
-    console.warn('[KidsVideoService] Could not reach /api/kids-video/pipeline, attempting Firestore fallback...', err);
+  } catch {
+    // Continue to static manifest fallback
   }
 
-  // 2. Fallback to Firestore if server route is not ready
+  try {
+    // 2. Fallback to static public manifest (works directly on Vercel / static hosting)
+    const staticData = await safeFetchJson('/storage/kids_videos/pipeline_manifest.json');
+    const staticItems = extractVideoList(staticData);
+    if (staticItems.length > 0) {
+      return staticItems;
+    }
+  } catch {
+    // Continue to Firestore fallback
+  }
+
+  // 3. Fallback to Firestore if server route and static manifest are unavailable
   try {
     const colRef = collection(db, COLLECTION_NAME);
     const q = query(colRef, orderBy('creationDate', 'desc'));

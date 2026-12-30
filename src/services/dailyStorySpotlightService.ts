@@ -211,7 +211,11 @@ class DailyStorySpotlightService {
     this.inFlightDateKey = today;
     const dayNum = getLocalDayNumber(date);
     fetch(`/api/stories/spotlight-today?day=${dayNum}`)
-      .then((res) => (res.ok ? res.json() : null))
+      .then((res) =>
+        res.ok && (res.headers.get('content-type') || '').includes('application/json')
+          ? res.json()
+          : null
+      )
       .then(async (data) => {
         if (data?.success && data.story?.storyCode) {
           this.saveCachedStory(today, data.story as DailyStorySpotlightItem);

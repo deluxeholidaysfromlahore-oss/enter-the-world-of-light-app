@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import {
   Search,
   ArrowLeft,
@@ -39,6 +39,12 @@ interface CategoryDirectoryProps {
   favorites?: Record<string, boolean>;
   /** Optional custom container CSS classes */
   className?: string;
+  /** Optional initial display language for poems and reader */
+  defaultLanguage?: 'both' | 'urdu' | 'english';
+  /** Optional flag to show exact counts computed from actual readable items */
+  useActualCounts?: boolean;
+  /** Optional variant label mode ('urdu' | 'english') */
+  directoryVariant?: 'urdu' | 'english';
 }
 
 export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
@@ -51,6 +57,9 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
   onFavorite,
   favorites = {},
   className = '',
+  defaultLanguage = 'both',
+  useActualCounts = false,
+  directoryVariant = 'urdu',
 }) => {
   // Navigation State:
   // selectedProfileId: null means showing the Rekhta-style Index of Poets list
@@ -74,10 +83,84 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
 
   // Reader Preferences
   const [readerFontSize, setReaderFontSize] = useState<'normal' | 'large' | 'huge'>('large');
-  const [showTranslation, setShowTranslation] = useState<boolean>(true);
+  const [readerLanguage, setReaderLanguage] = useState<'both' | 'urdu' | 'english'>(defaultLanguage);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [bookmarkedId, setBookmarkedId] = useState<string | null>(null);
   const [shareSuccess, setShareSuccess] = useState<boolean>(false);
+
+  useEffect(() => {
+    setReaderLanguage(defaultLanguage);
+  }, [defaultLanguage]);
+
+  // Reset navigation if profiles set switches (e.g., Urdu Poetry <-> English Poetry)
+  useEffect(() => {
+    setSelectedProfileId(initialProfileId || null);
+    setActiveCategoryId(null);
+    setActiveSubcategoryId(null);
+    setActiveReaderItem(null);
+    setSelectedEra('all');
+    setSelectedLetter('ALL');
+    setSearchQuery('');
+  }, [profiles, initialProfileId]);
+
+  const getCategoryItemCount = (cat: DirectoryCategory) => {
+    if (cat.subcategories && cat.subcategories.length > 0) {
+      return cat.subcategories.reduce((acc, sub) => acc + (sub.items?.length || 0), 0);
+    }
+    return cat.items?.length || 0;
+  };
+
+  const getEffectiveCounts = (profile: DirectoryProfile) => {
+    if (!useActualCounts) return profile.counts;
+    const computed: {
+      sher?: number;
+      ghazal?: number;
+      nazm?: number;
+      ebook?: number;
+      theme?: number;
+      naat?: number;
+    } = {};
+    for (const cat of profile.categories) {
+      const cnt = getCategoryItemCount(cat);
+      if (cnt <= 0) continue;
+      if (cat.key === 'sher') computed.sher = (computed.sher || 0) + cnt;
+      else if (cat.key === 'poetry') computed.ghazal = (computed.ghazal || 0) + cnt;
+      else if (cat.key === 'poems') computed.nazm = (computed.nazm || 0) + cnt;
+      else if (cat.key === 'books') computed.ebook = (computed.ebook || 0) + cnt;
+      else if (cat.key === 'themes') computed.theme = (computed.theme || 0) + cnt;
+      else if (cat.key === 'naat') computed.naat = (computed.naat || 0) + cnt;
+    }
+    return computed;
+  };
+
+  const formatCategoryCountLabel = (cat: DirectoryCategory) => {
+    if (!useActualCounts) return cat.countLabel;
+    const cnt = getCategoryItemCount(cat);
+    if (directoryVariant === 'english') {
+      if (cat.key === 'sher') return `${cnt} ${cnt === 1 ? 'line' : 'lines'}`;
+      if (cat.key === 'books') return `${cnt} ${cnt === 1 ? 'book' : 'books'}`;
+      return `${cnt} ${cnt === 1 ? 'poem' : 'poems'}`;
+    }
+    if (cat.key === 'sher') return `${cnt} sher`;
+    if (cat.key === 'poetry') return `${cnt} ${cnt === 1 ? 'ghazal' : 'ghazals'}`;
+    if (cat.key === 'poems') return `${cnt} ${cnt === 1 ? 'nazm' : 'nazms'}`;
+    if (cat.key === 'books') return `${cnt} ${cnt === 1 ? 'book' : 'books'}`;
+    if (cat.key === 'themes') return `${cnt} ${cnt === 1 ? 'theme' : 'themes'}`;
+    if (cat.key === 'naat') return `${cnt} naat`;
+    return `${cnt} ${cnt === 1 ? 'entry' : 'entries'}`;
+  };
+
+  const availableEraTabs = useMemo(() => {
+    const allTabs: { label: string; value: PoetEraType | 'all' }[] = [
+      { label: 'ALL POETS', value: 'all' },
+      { label: 'CLASSICAL', value: 'classical' },
+      { label: 'MODERN', value: 'modern' },
+      { label: 'WOMEN POETS', value: 'women' },
+      { label: 'PROGRESSIVE', value: 'progressive' },
+    ];
+    const presentEras = new Set(profiles.map((p) => p.era).filter(Boolean));
+    return allTabs.filter((t) => t.value === 'all' || presentEras.has(t.value));
+  }, [profiles]);
 
   // Alphabet characters for A-Z bar
   const alphabet = useMemo(
@@ -298,30 +381,51 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
               </p>
             </div>
 
-            {/* Rekhta Era Filter Tabs */}
-            <div className="mt-6 flex items-center gap-2 overflow-x-auto pb-1 border-b border-stone-200/60">
-              {[
-                { label: 'ALL POETS', value: 'all' },
-                { label: 'CLASSICAL', value: 'classical' },
-                { label: 'MODERN', value: 'modern' },
-                { label: 'WOMEN POETS', value: 'women' },
-                { label: 'PROGRESSIVE', value: 'progressive' },
-              ].map((tab) => (
-                <button
-                  key={tab.value}
-                  onClick={() => {
-                    setSelectedEra(tab.value as PoetEraType | 'all');
-                    setSelectedLetter('ALL');
-                  }}
-                  className={`px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer whitespace-nowrap border-b-2 -mb-[1px] ${
-                    selectedEra === tab.value
-                      ? 'border-sky-600 text-sky-700'
-                      : 'border-transparent text-stone-600 hover:text-stone-950'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
+            {/* Top Row: Kicker + Compact Dual-Language Switcher */}
+            <div className="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-200/60 pb-2">
+              {/* Rekhta Era Filter Tabs */}
+              <div className="flex items-center gap-2 overflow-x-auto pb-1">
+                {availableEraTabs.map((tab) => (
+                  <button
+                    key={tab.value}
+                    onClick={() => {
+                      setSelectedEra(tab.value as PoetEraType | 'all');
+                      setSelectedLetter('ALL');
+                    }}
+                    className={`px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer whitespace-nowrap border-b-2 -mb-[1px] ${
+                      selectedEra === tab.value
+                        ? 'border-sky-600 text-sky-700'
+                        : 'border-transparent text-stone-600 hover:text-stone-950'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                ))}
+              </div>
+
+              {/* Directory Language Toggle */}
+              <div className="inline-flex items-center gap-1 p-1 bg-stone-100 rounded-xl border border-stone-200/70 self-start sm:self-auto shrink-0">
+                {(
+                  [
+                    { id: 'urdu', label: 'اردو' },
+                    { id: 'english', label: 'English' },
+                    { id: 'both', label: 'Both' },
+                  ] as const
+                ).map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => setReaderLanguage(opt.id)}
+                    className={`px-3 py-1 text-xs font-bold rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
+                      readerLanguage === opt.id
+                        ? 'bg-sky-600 text-white shadow-2xs'
+                        : 'text-stone-600 hover:text-stone-900'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
             </div>
 
             {/* Search Input Bar */}
@@ -415,14 +519,19 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
                   <div className="flex-1 min-w-0 space-y-1.5 w-full">
                     {/* Poet Name & Urdu Script */}
                     <div className="flex items-baseline justify-between gap-2 flex-wrap">
-                      <h3
-                        onClick={() => handleOpenProfile(poet.id)}
-                        className="text-base sm:text-lg font-bold text-stone-900 group-hover:text-sky-700 transition-colors cursor-pointer tracking-tight"
-                      >
-                        {poet.name}
-                      </h3>
-                      {poet.nameUrdu && (
-                        <span className="font-urdu text-lg sm:text-xl font-bold text-stone-700 text-right leading-relaxed">
+                      {(readerLanguage !== 'urdu' || !poet.nameUrdu) && (
+                        <h3
+                          onClick={() => handleOpenProfile(poet.id)}
+                          className="text-base sm:text-lg font-bold text-stone-900 group-hover:text-sky-700 transition-colors cursor-pointer tracking-tight break-words"
+                        >
+                          {poet.name}
+                        </h3>
+                      )}
+                      {poet.nameUrdu && readerLanguage !== 'english' && (
+                        <span
+                          onClick={() => handleOpenProfile(poet.id)}
+                          className="font-urdu text-lg sm:text-xl font-bold text-stone-800 group-hover:text-sky-700 transition-colors cursor-pointer text-right leading-relaxed"
+                        >
                           {poet.nameUrdu}
                         </span>
                       )}
@@ -445,99 +554,93 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
                     </div>
 
                     {/* Short Description (Safe line clamp without overflow) */}
-                    {poet.introduction && (
+                    {readerLanguage === 'urdu' && poet.introductionUrdu ? (
+                      <p className="font-urdu text-sm sm:text-base text-stone-700 line-clamp-2 leading-loose text-right break-words pt-0.5">
+                        {poet.introductionUrdu}
+                      </p>
+                    ) : poet.introduction ? (
                       <p className="text-xs sm:text-sm text-stone-600 line-clamp-2 leading-relaxed break-words pt-0.5">
                         {poet.introduction}
                       </p>
-                    )}
+                    ) : null}
 
                     {/* ========================================================
                         CRITICAL REKHTA INTERACTIVE CATEGORY DOTS
-                        (As shown in rekhta.org_poets-1.png)
                         When hovered, turns bright blue (#0284c7) with pointer!
                         When clicked, opens that poet's category works!
                         ======================================================== */}
-                    <div className="pt-2 flex items-center gap-x-2.5 gap-y-1 text-xs font-semibold text-stone-700 uppercase tracking-wide flex-wrap">
-                      {/* Sher Count Link */}
-                      {poet.counts?.sher !== undefined && poet.counts.sher > 0 && (
-                        <button
-                          onClick={() => handleOpenProfile(poet.id, 'sher')}
-                          className="hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center"
-                          title={`View ${poet.counts.sher} Sher by ${poet.name}`}
-                        >
-                          <span>{poet.counts.sher} SHER</span>
-                        </button>
-                      )}
+                    {(() => {
+                      const effective = getEffectiveCounts(poet);
+                      const countTokens: { label: string; key: string; title: string; bold?: boolean }[] = [];
+                      if (effective?.sher !== undefined && effective.sher > 0) {
+                        countTokens.push({
+                          label: `${effective.sher} ${directoryVariant === 'english' ? (effective.sher === 1 ? 'LINE' : 'LINES') : 'SHER'}`,
+                          key: 'sher',
+                          title: `View ${effective.sher} ${directoryVariant === 'english' ? 'Lines' : 'Sher'} by ${poet.name}`,
+                        });
+                      }
+                      if (effective?.ghazal !== undefined && effective.ghazal > 0) {
+                        countTokens.push({
+                          label: `${effective.ghazal} GHAZAL`,
+                          key: 'poetry',
+                          title: `View ${effective.ghazal} Ghazals by ${poet.name}`,
+                        });
+                      }
+                      if (effective?.ebook !== undefined && effective.ebook > 0) {
+                        countTokens.push({
+                          label: `${effective.ebook} E-BOOK`,
+                          key: 'books',
+                          title: `View ${effective.ebook} E-Books / Collections by ${poet.name}`,
+                          bold: true,
+                        });
+                      }
+                      if (effective?.nazm !== undefined && effective.nazm > 0) {
+                        countTokens.push({
+                          label: `${effective.nazm} ${directoryVariant === 'english' ? (effective.nazm === 1 ? 'POEM' : 'POEMS') : 'NAZM'}`,
+                          key: 'poems',
+                          title: `View ${effective.nazm} ${directoryVariant === 'english' ? 'Poems' : 'Nazms'} by ${poet.name}`,
+                        });
+                      }
+                      if (effective?.theme !== undefined && effective.theme > 0) {
+                        countTokens.push({
+                          label: `${effective.theme} THEMES`,
+                          key: 'themes',
+                          title: `View ${effective.theme} Themes by ${poet.name}`,
+                        });
+                      }
+                      if (effective?.naat !== undefined && effective.naat > 0) {
+                        countTokens.push({
+                          label: `${effective.naat} NAAT`,
+                          key: 'naat',
+                          title: `View ${effective.naat} Naat & Hamd by ${poet.name}`,
+                        });
+                      }
 
-                      {poet.counts?.sher !== undefined && poet.counts.ghazal !== undefined && (
-                        <span aria-hidden="true" className="text-stone-300">●</span>
-                      )}
+                      if (countTokens.length === 0) return null;
 
-                      {/* Ghazal Count Link */}
-                      {poet.counts?.ghazal !== undefined && poet.counts.ghazal > 0 && (
-                        <button
-                          onClick={() => handleOpenProfile(poet.id, 'poetry')}
-                          className="hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center"
-                          title={`View ${poet.counts.ghazal} Ghazals by ${poet.name}`}
-                        >
-                          <span>{poet.counts.ghazal} GHAZAL</span>
-                        </button>
-                      )}
-
-                      {poet.counts?.ghazal !== undefined && poet.counts.ebook !== undefined && (
-                        <span aria-hidden="true" className="text-stone-300">●</span>
-                      )}
-
-                      {/* E-Book Count Link (Exactly as zoomed in rekhta.org_poets-1.png!) */}
-                      {poet.counts?.ebook !== undefined && poet.counts.ebook > 0 && (
-                        <button
-                          onClick={() => handleOpenProfile(poet.id, 'books')}
-                          className="hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center font-bold"
-                          title={`View ${poet.counts.ebook} E-Books / Collections by ${poet.name}`}
-                        >
-                          <span>{poet.counts.ebook} E-BOOK</span>
-                        </button>
-                      )}
-
-                      {poet.counts?.nazm !== undefined && poet.counts.nazm > 0 && (
-                        <>
-                          <span aria-hidden="true" className="text-stone-300">●</span>
-                          <button
-                            onClick={() => handleOpenProfile(poet.id, 'poems')}
-                            className="hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center"
-                            title={`View ${poet.counts.nazm} Nazms by ${poet.name}`}
-                          >
-                            <span>{poet.counts.nazm} NAZM</span>
-                          </button>
-                        </>
-                      )}
-
-                      {poet.counts?.theme !== undefined && poet.counts.theme > 0 && (
-                        <>
-                          <span aria-hidden="true" className="text-stone-300">●</span>
-                          <button
-                            onClick={() => handleOpenProfile(poet.id, 'themes')}
-                            className="hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center"
-                            title={`View ${poet.counts.theme} Themes by ${poet.name}`}
-                          >
-                            <span>{poet.counts.theme} THEMES</span>
-                          </button>
-                        </>
-                      )}
-
-                      {poet.counts?.naat !== undefined && poet.counts.naat > 0 && (
-                        <>
-                          <span aria-hidden="true" className="text-stone-300">●</span>
-                          <button
-                            onClick={() => handleOpenProfile(poet.id, 'naat')}
-                            className="hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center"
-                            title={`View ${poet.counts.naat} Naat & Hamd by ${poet.name}`}
-                          >
-                            <span>{poet.counts.naat} NAAT</span>
-                          </button>
-                        </>
-                      )}
-                    </div>
+                      return (
+                        <div className="pt-2 flex items-center gap-x-2.5 gap-y-1 text-xs font-semibold text-stone-700 uppercase tracking-wide flex-wrap">
+                          {countTokens.map((tok, idx) => (
+                            <React.Fragment key={tok.key}>
+                              {idx > 0 && (
+                                <span aria-hidden="true" className="text-stone-300">
+                                  ●
+                                </span>
+                              )}
+                              <button
+                                onClick={() => handleOpenProfile(poet.id, tok.key)}
+                                className={`hover:text-sky-600 cursor-pointer transition-colors duration-150 py-0.5 inline-flex items-center ${
+                                  tok.bold ? 'font-bold' : ''
+                                }`}
+                                title={tok.title}
+                              >
+                                <span>{tok.label}</span>
+                              </button>
+                            </React.Fragment>
+                          ))}
+                        </div>
+                      );
+                    })()}
                   </div>
 
                   {/* Right Button: Open Profile Card */}
@@ -669,7 +772,7 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
 
                       {/* Explicit "(Click to View)" or count indicator */}
                       <div className="pt-2.5 mt-1 border-t border-stone-200/60 flex items-center justify-between text-[11px] text-stone-500 font-medium">
-                        <span className="font-mono tabular-nums">{category.countLabel}</span>
+                        <span className="font-mono tabular-nums">{formatCategoryCountLabel(category)}</span>
                         <span className="text-sky-600 font-bold group-hover:translate-x-0.5 transition-transform">
                           (Click to View)
                         </span>
@@ -725,7 +828,7 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
                   {activeCategory.title}
                 </h2>
                 <span className="text-xs font-mono font-medium text-stone-600 px-2.5 py-0.5 bg-stone-100 rounded-md">
-                  {activeCategory.countLabel}
+                  {formatCategoryCountLabel(activeCategory)}
                 </span>
               </div>
               {activeCategory.description && (
@@ -786,26 +889,38 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
                     {/* Left Details */}
                     <div className="flex-1 min-w-0 space-y-2">
                       <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                        <h4
-                          onClick={() => handleOpenReader(item)}
-                          className="text-base sm:text-lg font-bold text-stone-900 hover:text-sky-700 transition-colors cursor-pointer break-words"
-                        >
-                          {item.title}
-                        </h4>
-                        {item.titleUrdu && (
-                          <span className="font-urdu text-lg sm:text-xl font-bold text-stone-800 text-right leading-loose break-words">
+                        {(readerLanguage !== 'urdu' || !item.titleUrdu) && (
+                          <h4
+                            onClick={() => handleOpenReader(item)}
+                            className="text-base sm:text-lg font-bold text-stone-900 hover:text-sky-700 transition-colors cursor-pointer break-words"
+                          >
+                            {item.title}
+                          </h4>
+                        )}
+                        {item.titleUrdu && readerLanguage !== 'english' && (
+                          <span
+                            onClick={() => handleOpenReader(item)}
+                            className="font-urdu text-lg sm:text-xl font-bold text-stone-800 hover:text-sky-700 transition-colors cursor-pointer text-right leading-loose break-words"
+                          >
                             {item.titleUrdu}
                           </span>
                         )}
                       </div>
 
-                      {/* Couplet preview with generous Urdu line-height so dots never clip */}
-                      {item.contentBodyUrdu ? (
+                      {/* Verse preview obeying language switcher with generous Urdu line-height */}
+                      {readerLanguage !== 'english' && item.contentBodyUrdu ? (
                         <p
                           onClick={() => handleOpenReader(item)}
                           className="font-urdu text-lg sm:text-xl text-stone-800 leading-loose text-right line-clamp-2 cursor-pointer hover:text-sky-900 transition-colors py-1 break-words"
                         >
-                          {item.contentBodyUrdu.split('\n').slice(0, 2).join(' / ')}
+                          {item.contentBodyUrdu.split('\n').filter(Boolean).slice(0, 2).join(' / ')}
+                        </p>
+                      ) : readerLanguage === 'english' && item.contentBody ? (
+                        <p
+                          onClick={() => handleOpenReader(item)}
+                          className="font-serif italic text-sm sm:text-base text-stone-700 leading-relaxed line-clamp-2 cursor-pointer hover:text-sky-900 transition-colors py-1 break-words"
+                        >
+                          {item.contentBody.split('\n').filter(Boolean).slice(0, 2).join(' / ')}
                         </p>
                       ) : item.description ? (
                         <p className="text-xs sm:text-sm text-stone-600 line-clamp-2 break-words">
@@ -902,7 +1017,7 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
             </button>
 
             {/* Reader Action Controls */}
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {/* Font Size Toggle */}
               <div className="flex items-center gap-1 p-1 bg-stone-100 rounded-xl border border-stone-200/60">
                 <button
@@ -937,18 +1052,30 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
                 </button>
               </div>
 
-              {/* Translation toggle if both Urdu & English present */}
+              {/* 3-Way Language Switcher (Urdu | English | Both) */}
               {activeReaderItem.contentBody && activeReaderItem.contentBodyUrdu && (
-                <button
-                  onClick={() => setShowTranslation((prev) => !prev)}
-                  className={`px-3 py-1.5 text-xs font-semibold rounded-xl border transition-colors cursor-pointer ${
-                    showTranslation
-                      ? 'bg-stone-900 text-white border-stone-900'
-                      : 'bg-white text-stone-700 border-stone-200 hover:bg-stone-100'
-                  }`}
-                >
-                  {showTranslation ? 'Hide Translation' : 'Show Translation'}
-                </button>
+                <div className="flex items-center gap-1 p-1 bg-stone-100 rounded-xl border border-stone-200/70">
+                  {(
+                    [
+                      { id: 'urdu', label: 'اردو' },
+                      { id: 'english', label: 'English' },
+                      { id: 'both', label: 'Both' },
+                    ] as const
+                  ).map((opt) => (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => setReaderLanguage(opt.id)}
+                      className={`px-2.5 sm:px-3 py-1 text-xs font-bold rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
+                        readerLanguage === opt.id
+                          ? 'bg-sky-600 text-white shadow-2xs'
+                          : 'text-stone-600 hover:text-stone-900'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
               )}
 
               {/* Copy */}
@@ -1029,52 +1156,87 @@ export const CategoryDirectory: React.FC<CategoryDirectoryProps> = ({
               {activeCategory?.title} {activeReaderItem.subcategory ? `· ${activeReaderItem.subcategory}` : ''}
             </div>
 
-            {activeReaderItem.titleUrdu && (
-              <h2 className="font-urdu text-3xl sm:text-4xl font-bold text-stone-900 leading-loose py-1">
+            {activeReaderItem.titleUrdu && (readerLanguage !== 'english' || !activeReaderItem.title) && (
+              <h2 className="font-urdu text-3xl sm:text-4xl font-bold text-stone-900 leading-loose py-1 break-words">
                 {activeReaderItem.titleUrdu}
               </h2>
             )}
 
-            <h3 className="text-xl sm:text-2xl font-serif font-bold text-stone-800">
-              {activeReaderItem.title}
-            </h3>
+            {(readerLanguage !== 'urdu' || !activeReaderItem.titleUrdu) && (
+              <h3 className="text-xl sm:text-2xl font-serif font-bold text-stone-800 break-words">
+                {activeReaderItem.title}
+              </h3>
+            )}
 
             <p className="text-xs sm:text-sm text-stone-600 font-medium">
-              — {activeReaderItem.poetName || activeReaderItem.author || currentProfile.name}
+              — {readerLanguage === 'urdu'
+                ? activeReaderItem.poetName || activeReaderItem.author || currentProfile.name
+                : activeReaderItem.author || activeReaderItem.poetName || currentProfile.name}
             </p>
           </div>
 
           {/* Dedicated Reader Container with Zero Overflow */}
           <div className="max-w-3xl mx-auto bg-stone-50/70 p-7 sm:p-12 rounded-3xl border border-stone-200/90 shadow-2xs space-y-8 overflow-hidden">
-            {/* Nastaliq text container with generous line height */}
-            {activeReaderItem.contentBodyUrdu && (
-              <div
-                className={`font-urdu font-bold text-stone-950 text-right leading-[2.4] whitespace-pre-line dir-rtl py-2 break-words selection:bg-amber-200 selection:text-amber-950 ${
-                  readerFontSize === 'normal'
-                    ? 'text-2xl sm:text-3xl'
-                    : readerFontSize === 'large'
-                    ? 'text-3xl sm:text-4xl'
-                    : 'text-4xl sm:text-5xl'
-                }`}
-              >
-                {activeReaderItem.contentBodyUrdu}
-              </div>
-            )}
+            {/* Order primary language first for English Poetry mode */}
+            {(() => {
+              const hasUrdu = Boolean(activeReaderItem.contentBodyUrdu);
+              const hasEnglish = Boolean(activeReaderItem.contentBody);
+              const showUrdu = hasUrdu && (readerLanguage === 'urdu' || readerLanguage === 'both' || !hasEnglish);
+              const showEnglish = hasEnglish && (readerLanguage === 'english' || readerLanguage === 'both' || !hasUrdu);
 
-            {/* English translation / commentary */}
-            {showTranslation && activeReaderItem.contentBody && (
-              <div
-                className={`pt-6 border-t border-stone-200/80 font-serif italic text-stone-700 leading-relaxed whitespace-pre-line break-words ${
-                  readerFontSize === 'normal'
-                    ? 'text-base sm:text-lg'
-                    : readerFontSize === 'large'
-                    ? 'text-lg sm:text-xl'
-                    : 'text-xl sm:text-2xl'
-                }`}
-              >
-                {activeReaderItem.contentBody}
-              </div>
-            )}
+              const urduBlock = showUrdu ? (
+                <div
+                  key="urdu-block"
+                  className={`font-urdu font-bold text-stone-950 text-right leading-[2.4] whitespace-pre-line dir-rtl py-2 break-words selection:bg-sky-200 selection:text-sky-950 ${
+                    readerFontSize === 'normal'
+                      ? 'text-2xl sm:text-3xl'
+                      : readerFontSize === 'large'
+                      ? 'text-3xl sm:text-4xl'
+                      : 'text-4xl sm:text-5xl'
+                  }`}
+                >
+                  {activeReaderItem.contentBodyUrdu}
+                </div>
+              ) : null;
+
+              const englishBlock = showEnglish ? (
+                <div
+                  key="english-block"
+                  className={`font-serif text-stone-800 leading-relaxed whitespace-pre-line break-words selection:bg-sky-200 selection:text-sky-950 ${
+                    readerLanguage === 'english' ? '' : 'italic text-stone-700'
+                  } ${
+                    readerFontSize === 'normal'
+                      ? 'text-base sm:text-lg'
+                      : readerFontSize === 'large'
+                      ? 'text-lg sm:text-xl'
+                      : 'text-xl sm:text-2xl'
+                  }`}
+                >
+                  {activeReaderItem.contentBody}
+                </div>
+              ) : null;
+
+              if (readerLanguage === 'both' && showUrdu && showEnglish) {
+                return directoryVariant === 'english' ? (
+                  <>
+                    {englishBlock}
+                    <div className="pt-6 border-t border-stone-200/80">{urduBlock}</div>
+                  </>
+                ) : (
+                  <>
+                    {urduBlock}
+                    <div className="pt-6 border-t border-stone-200/80">{englishBlock}</div>
+                  </>
+                );
+              }
+
+              return (
+                <>
+                  {urduBlock}
+                  {englishBlock}
+                </>
+              );
+            })()}
           </div>
 
           {/* Bottom Back Button */}

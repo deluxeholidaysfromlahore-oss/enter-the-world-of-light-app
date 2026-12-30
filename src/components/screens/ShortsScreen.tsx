@@ -16,13 +16,33 @@ export const ShortsScreen: React.FC = () => {
 
   const loadPromoShorts = async () => {
     setIsLoading(true);
+    const fetchJsonSafe = async (url: string) => {
+      try {
+        const res = await fetch(url);
+        const contentType = res.headers.get('content-type') || '';
+        if (!res.ok || !contentType.includes('application/json')) return null;
+        return await res.json();
+      } catch {
+        return null;
+      }
+    };
+
     try {
-      const pRes = await fetch('/api/promo-video/pipeline');
-      if (pRes.ok) {
-        const pData = await pRes.json();
-        if (pData.items) {
-          setPromoVideos(pData.items);
-        }
+      const apiData = await fetchJsonSafe('/api/promo-video/pipeline');
+      const apiItems = Array.isArray(apiData?.items) ? apiData.items : [];
+      if (apiItems.length > 0) {
+        setPromoVideos(apiItems);
+        return;
+      }
+
+      const staticData = await fetchJsonSafe('/storage/promo_videos/promo_pipeline_manifest.json');
+      const staticItems = Array.isArray(staticData)
+        ? staticData
+        : Array.isArray(staticData?.items)
+          ? staticData.items
+          : [];
+      if (staticItems.length > 0) {
+        setPromoVideos(staticItems);
       }
     } catch {
       // Ignore promo pipeline fetch errors gracefully
@@ -240,7 +260,8 @@ export const ShortsScreen: React.FC = () => {
             <div className="p-4 bg-slate-950 flex items-center justify-between gap-3 text-xs">
               <span className="text-slate-400 font-medium">1080x1920 HD • Sound on 🔊</span>
               <a
-                href={`/api/download/video?file=${activePromoModal.videoUrl.split('/').pop()}`}
+                href={activePromoModal.videoUrl}
+                download={activePromoModal.videoUrl?.split('/').pop() || 'promo-short.mp4'}
                 className="px-4 py-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-xl shadow-xs"
               >
                 Download MP4

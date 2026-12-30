@@ -108,7 +108,7 @@ export async function fetchPageMetadata(slug: string): Promise<PageSeoMetadata> 
 export async function fetchResolvedPageMetadata(pathname: string): Promise<PageSeoMetadata | null> {
   try {
     const res = await fetch(`/api/seo/resolve?path=${encodeURIComponent(pathname)}`);
-    if (!res.ok) return null;
+    if (!res.ok || !(res.headers.get('content-type') || '').includes('application/json')) return null;
     const data = await res.json();
     return data.metadata || null;
   } catch {

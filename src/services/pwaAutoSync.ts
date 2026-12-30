@@ -163,7 +163,7 @@ export async function checkForAppUpdateNow(force = false): Promise<PWASyncState>
       headers: { Accept: 'application/json', 'Cache-Control': 'no-cache' },
     });
 
-    if (res.ok) {
+    if (res.ok && (res.headers.get('content-type') || '').includes('application/json')) {
       const data: AppVersionInfo = await res.json();
       const newSignature =
         data.buildSignature || `${data.version}-${data.lastScannedAt}-${data.totalMainTabs}-${data.totalKidsSubTabs}`;
@@ -179,7 +179,7 @@ export async function checkForAppUpdateNow(force = false): Promise<PWASyncState>
       if (force || !localStorage.getItem(TABS_REGISTRY_CACHE_KEY)) {
         try {
           const regRes = await fetch(`/api/app/tabs-registry?_t=${now}`, { cache: 'no-store' });
-          if (regRes.ok) {
+          if (regRes.ok && (regRes.headers.get('content-type') || '').includes('application/json')) {
             const regJson = await regRes.json();
             if (regJson?.registry) {
               localStorage.setItem(

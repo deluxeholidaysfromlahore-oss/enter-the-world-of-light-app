@@ -154,36 +154,60 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   React.useEffect(() => {
     let cancelled = false;
     const safeFetchJson = async (url: string) => {
-      const res = await fetch(url);
-      const contentType = res.headers.get('content-type') || '';
-      if (!res.ok || !contentType.includes('application/json')) return null;
-      return res.json();
+      try {
+        const res = await fetch(url);
+        const contentType = res.headers.get('content-type') || '';
+        if (!res.ok || !contentType.includes('application/json')) return null;
+        return await res.json();
+      } catch {
+        return null;
+      }
     };
 
-    // 1. Fetch 24-Hour Active Rotation Batch to sync Home Screen frame with Kids Mode
-    safeFetchJson('/api/kids-video/daily-rotation')
-      .then((data) => {
-        if (cancelled) return;
-        if (data?.rotation) {
+    const loadHomeShorts = async () => {
+      // 1. Try live API rotation, then static daily_rotation_state.json
+      const apiRotation = await safeFetchJson('/api/kids-video/daily-rotation');
+      const staticRotation = apiRotation?.rotation
+        ? null
+        : await safeFetchJson('/storage/kids_videos/daily_rotation_state.json');
+      const rotation = apiRotation?.rotation || staticRotation?.rotation || staticRotation;
+
+      if (cancelled) return;
+      if (rotation) {
+        if (rotation.cycleTitle) {
           setRotationInfo({
-            cycleTitle: data.rotation.cycleTitle,
-            hoursRemaining: data.rotation.hoursRemaining,
+            cycleTitle: rotation.cycleTitle,
+            hoursRemaining: rotation.hoursRemaining ?? 24,
           });
-          if (data.rotation.activeItems && data.rotation.activeItems.length > 0) {
-            setKidsShorts(data.rotation.activeItems);
-            return;
-          }
         }
-        // Fallback to general pipeline if rotation items pending
-        return safeFetchJson('/api/kids-video/pipeline').then((pData) => {
-          if (!cancelled && pData?.items && pData.items.length > 0) {
-            setKidsShorts(pData.items);
-          }
-        });
-      })
-      .catch(() => {
-        // Static hosts without /api backend fall back gracefully to bundled SHORTS_ITEMS
-      });
+        if (Array.isArray(rotation.activeItems) && rotation.activeItems.length > 0) {
+          setKidsShorts(rotation.activeItems);
+          return;
+        }
+      }
+
+      // 2. Fallback to live pipeline API, then static pipeline_manifest.json
+      const apiPipeline = await safeFetchJson('/api/kids-video/pipeline');
+      const staticPipeline = apiPipeline?.items?.length
+        ? null
+        : await safeFetchJson('/storage/kids_videos/pipeline_manifest.json');
+      const items = Array.isArray(apiPipeline?.items)
+        ? apiPipeline.items
+        : Array.isArray(staticPipeline)
+          ? staticPipeline
+          : Array.isArray(staticPipeline?.items)
+            ? staticPipeline.items
+            : [];
+
+      if (!cancelled && items.length > 0) {
+        setKidsShorts(items);
+      }
+    };
+
+    loadHomeShorts().catch(() => {
+      // Keep bundled SHORTS_ITEMS as ultimate fallback
+    });
+
     return () => {
       cancelled = true;
     };
@@ -1042,7 +1066,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </button>
 
                 <a
-                  href={`/api/download/video?file=${activeShortModal.topicSlug || activeShortModal.videoUrl?.split('/').pop() || 'short'}.mp4`}
+                  href={
+                    activeShortModal.videoUrl ||
+                    (activeShortModal.topicSlug
+                      ? `/storage/kids_videos/${activeShortModal.topicSlug}.mp4`
+                      : '#')
+                  }
+                  download={`${activeShortModal.topicSlug || 'kids-short'}.mp4`}
                   className="px-3.5 py-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black rounded-xl shadow-xs text-xs"
                 >
                   Download MP4
