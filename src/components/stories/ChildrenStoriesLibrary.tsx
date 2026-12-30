@@ -42,6 +42,7 @@ import {
   scoreStoryExpandedSearch,
 } from '../../utils/storySearch';
 import { STORY_CHARACTER_IMAGES } from '../../data/storyCharacterImages';
+import { STORY_CATEGORY_ICONS } from '../../data/storyCategoryIcons';
 import { getCurrentUserIdToken } from '../../services/firebase';
 
 interface ChildrenStoriesLibraryProps {
@@ -1458,6 +1459,17 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
               ? catStories.filter((s) => scanMap[s.story_code]?.safeTickSaved)
                   .length
               : 0;
+            const customCatIcon = STORY_CATEGORY_ICONS[cat.category_code];
+            const thumbStory = customCatIcon
+              ? null
+              : catStories.find((s) =>
+                  Boolean(STORY_CHARACTER_IMAGES[s.story_code])
+                );
+            const catThumbUrl =
+              customCatIcon ||
+              (thumbStory
+                ? STORY_CHARACTER_IMAGES[thumbStory.story_code]
+                : null);
 
             return (
               <button
@@ -1468,7 +1480,7 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                   isUrdu ? 'text-right' : 'text-left'
                 }`}
               >
-                <div className="space-y-2">
+                <div className="space-y-3">
                   <div
                     dir="ltr"
                     className={`flex items-center justify-between gap-2 text-xs text-slate-500 ${
@@ -1483,25 +1495,40 @@ export const ChildrenStoriesLibrary: React.FC<ChildrenStoriesLibraryProps> = ({
                     </span>
                   </div>
 
-                  <h3
-                    className={`font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors ${
-                      isUrdu
-                        ? 'font-urdu text-xl sm:text-2xl leading-[2.2]'
-                        : 'text-lg leading-snug'
-                    }`}
-                  >
-                    {catTitle}
-                  </h3>
+                  <div className="flex items-start gap-3.5 sm:gap-4">
+                    {catThumbUrl && (
+                      <div className="w-16 h-16 sm:w-[72px] sm:h-[72px] rounded-2xl overflow-hidden shrink-0 border border-slate-200/80 bg-slate-100 shadow-xs">
+                        <img
+                          src={catThumbUrl}
+                          alt={catTitle}
+                          loading="lazy"
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        />
+                      </div>
+                    )}
 
-                  <p
-                    className={`text-slate-600 line-clamp-2 ${
-                      isUrdu
-                        ? 'font-urdu text-base leading-[2.1]'
-                        : 'text-xs sm:text-sm leading-relaxed'
-                    }`}
-                  >
-                    {catDesc}
-                  </p>
+                    <div className="min-w-0 flex-1 space-y-1">
+                      <h3
+                        className={`font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors ${
+                          isUrdu
+                            ? 'font-urdu text-xl sm:text-2xl leading-[2.0]'
+                            : 'text-base sm:text-lg leading-snug'
+                        }`}
+                      >
+                        {catTitle}
+                      </h3>
+
+                      <p
+                        className={`text-slate-600 line-clamp-2 ${
+                          isUrdu
+                            ? 'font-urdu text-base leading-[1.9]'
+                            : 'text-xs sm:text-sm leading-relaxed'
+                        }`}
+                      >
+                        {catDesc}
+                      </p>
+                    </div>
+                  </div>
                 </div>
 
                 <div
