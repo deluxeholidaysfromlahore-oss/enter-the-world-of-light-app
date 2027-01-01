@@ -1,115 +1,53 @@
 {
-  "currentCycle": 24,
-  "cycleTitle": "Day 24: X (Xylophone) • م (مور) • Number 4 • Proud Peacock",
-  "categoryTheme": "Day 24: Letter X, Harf Meem & Rainbow Chimes",
+  "currentCycle": 25,
+  "cycleTitle": "Day 25: Y (Yak) • آ (آم) • Number 5 • Snowy Peaks",
+  "categoryTheme": "Day 25: Letter Y, Harf Alif Madd & Mountain Safari",
   "activeSpotlightSlugs": [
-    "short_x_xylophone",
-    "short_urdu_meem",
-    "short_num_4_frogs",
-    "short_fruit_mango"
+    "short_y_yak",
+    "short_urdu_alif_madd",
+    "short_num_5_stars",
+    "short_color_red"
   ],
   "activeItems": [
     {
-      "contentId": "KID-SHORT-NUM-4",
-      "category": "Numbers",
-      "topic": "Number 4 - Four Leaping Frogs (3D Counting)",
-      "topicSlug": "short_num_4_frogs",
-      "targetAge": "2-7 years",
-      "language": "en",
-      "durationSeconds": 8,
-      "script": {
-        "hook": "Number 4! One, Two, Three, Four!",
-        "body": "Adorable 3D Pixar baby mascot explores Number 4 - Four Leaping Frogs (3D Counting)",
-        "phonics": "Number 4 - Four Leaping Frogs (3D Counting)",
-        "outro": "Four Happy Leaping Frogs! 🐸 Wonderful!"
-      },
-      "voiceText": "Number 4! Let's count together: One, Two, Three, Four! Four happy little green frogs! Wonderful!",
-      "scenes": [
-        {
-          "sceneNumber": 1,
-          "title": "Intro to Number 4 - Four Leaping Frogs (3D Counting)",
-          "visualType": "3d_pixar_intro",
-          "duration": 3.8,
-          "subtitles": "Number 4! One, Two, Three, Four!",
-          "displayWord": "Number 4 - Four Leaping Frogs (3D Counting)",
-          "displayUrdu": "۴ - چار مینڈک"
-        },
-        {
-          "sceneNumber": 2,
-          "title": "Displaying Number 4 - Four Leaping Frogs (3D Counting) Board",
-          "visualType": "3d_pixar_proud_smile",
-          "duration": 4.2,
-          "subtitles": "Four Happy Leaping Frogs! 🐸 Wonderful!",
-          "displayWord": "Number 4 - Four Leaping Frogs (3D Counting)",
-          "displayUrdu": "۴ - چار مینڈک"
-        }
-      ],
-      "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_num_4_frogs.mp4",
-      "audioUrl": "/storage/kids_videos/short_num_4_frogs.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_num_4_frogs_thumb.jpg",
-      "copyrightAudit": {
-        "status": "verified_100_percent_safe",
-        "visualOriginality": "100% Proprietary AI CGI 3D Pixar Mascot",
-        "audioOriginality": "Zero Copyrighted Music (Pure Generated Voice Narration)",
-        "coppaCompliant": true,
-        "youtube2026Ready": true,
-        "checkedAt": "2026-11-11T00:46:00.000Z"
-      },
-      "creationDate": "2026-11-11T00:46:00.000Z",
-      "completedAt": "2026-11-11T00:46:00.000Z",
-      "youtubeSeoTitle": "Number 4 - Four Leaping Frogs (3D Counting) | 3D Pixar Kids Phonics & Learning #Shorts",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Lesson: Number 4 - Four Leaping Frogs (3D Counting)\n100% Genuine 3D Pixar Baby Mascot Character Lesson.",
-      "topicId": "KID-SHORT-NUM-4",
-      "videoSrc": "/storage/kids_videos/short_num_4_frogs.mp4",
-      "audioSrc": "/storage/kids_videos/short_num_4_frogs.mp3",
-      "narrationSrc": "/storage/kids_videos/short_num_4_frogs.mp3",
-      "title": "Number 4 - Four Leaping Frogs (3D Counting)",
-      "contentType": "Numbers",
-      "verificationStatus": "verified",
-      "shortUrdu": "۴ - چار مینڈک",
-      "urduTitle": "نمبر ۴ - چار مینڈک (Four Frogs)",
-      "urduMeaning": "چار (Four)"
-    },
-    {
-      "contentId": "KID-SHORT-FRUIT-1",
-      "category": "Fruits",
-      "topic": "Mango (Aam - آم)",
-      "topicSlug": "short_fruit_mango",
+      "contentId": "KID-SHORT-COLOR-1",
+      "category": "Colors",
+      "topic": "Red Color (Laal Rang - لال رنگ)",
+      "topicSlug": "short_color_red",
       "targetAge": "2-7 years",
       "language": "en",
       "durationSeconds": 5.5,
       "script": {
-        "hook": "Hmm... M for Mango! Aam!",
-        "body": "Baby in sunny yellow t-shirt on checkered picnic mat thinks of juicy golden mango, then proudly holds up Mango drawing!",
-        "phonics": "M is for Mango",
-        "outro": "Mango is the sweet King of Fruits! Yummy!"
+        "hook": "Hmm... Red Color! Laal rang!",
+        "body": "Baby in crimson shirt by wooden easel thinks of red heart and red apple, then holds up bright Red color drawing!",
+        "phonics": "Red Color",
+        "outro": "Red is for Apple, Rose and Love! So bright!"
       },
-      "voiceText": "Hmm... M for Mango! Aam! Mango is the sweet King of Fruits! Yummy!",
+      "voiceText": "Hmm... Red Color! Laal rang! Red is for Apple, Rose and Love! So bright!",
       "scenes": [
         {
           "sceneNumber": 1,
-          "title": "Picnic Mat: Golden Mango Thought Bubble",
+          "title": "Art Studio: Red Color Thought Bubble",
           "visualType": "3d_pixar_thought_bubble",
           "duration": 2.7,
-          "subtitles": "Hmm... M for Mango! Aam!",
-          "displayWord": "MANGO",
-          "displayUrdu": "آم (Mango)"
+          "subtitles": "Hmm... Red Color! Laal rang!",
+          "displayWord": "RED",
+          "displayUrdu": "لال رنگ (Red)"
         },
         {
           "sceneNumber": 2,
-          "title": "Displaying Mango Drawing",
+          "title": "Displaying Red Drawing",
           "visualType": "3d_pixar_proud_smile",
           "duration": 2.8,
-          "subtitles": "Mango is the sweet King of Fruits! Yummy! 🥭",
-          "displayWord": "MANGO",
-          "displayUrdu": "آم"
+          "subtitles": "Red is for Apple, Rose and Love! So bright! ❤️",
+          "displayWord": "RED",
+          "displayUrdu": "سرخ / لال"
         }
       ],
       "status": "completed",
-      "videoUrl": "/storage/kids_videos/short_fruit_mango.mp4",
-      "audioUrl": "/storage/kids_videos/short_fruit_mango.mp3",
-      "thumbnailUrl": "/storage/kids_videos/short_fruit_mango_thumb.jpg",
+      "videoUrl": "/storage/kids_videos/short_color_red.mp4",
+      "audioUrl": "/storage/kids_videos/short_color_red.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_color_red_thumb.jpg",
       "copyrightAudit": {
         "status": "verified_100_percent_safe",
         "visualOriginality": "100% Proprietary AI CGI",
@@ -120,18 +58,18 @@
       },
       "creationDate": "2026-10-06T15:03:00.000Z",
       "completedAt": "2026-10-06T15:03:00.000Z",
-      "youtubeSeoTitle": "M for Mango 🥭 | Delicious Fruits for Kids #Shorts #HealthyFruits",
-      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Mango (Aam - آم) (Fruits)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Fruits\n• Voice Narration: \"Hmm... M for Mango! Aam! Mango is the sweet King of Fruits! Yummy!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://enter-the-world-of-light-app-wv97.vercel.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #Mango #FruitNames #KidsNutrition #Preschool #LearnFruits #3DAnimation\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
-      "topicId": "KID-SHORT-FRUIT-1",
-      "videoSrc": "/storage/kids_videos/short_fruit_mango.mp4",
-      "audioSrc": "/storage/kids_videos/short_fruit_mango.mp3",
-      "narrationSrc": "/storage/kids_videos/short_fruit_mango.mp3",
-      "title": "Mango (Aam - آم)",
-      "contentType": "Fruits",
+      "youtubeSeoTitle": "Red Color ❤️ | Learn Colors for Toddlers #Shorts #ColorsForKids",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: Red Color (Laal Rang - لال رنگ) (Colors)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Colors\n• Voice Narration: \"Hmm... Red Color! Laal rang! Red is for Apple, Rose and Love! So bright!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://enter-the-world-of-light-app-wv97.vercel.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #ColorsForKids #RedColor #LearningColors #PreschoolActivities #ToddlerArt\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-SHORT-COLOR-1",
+      "videoSrc": "/storage/kids_videos/short_color_red.mp4",
+      "audioSrc": "/storage/kids_videos/short_color_red.mp3",
+      "narrationSrc": "/storage/kids_videos/short_color_red.mp3",
+      "title": "Red Color (Laal Rang - لال رنگ)",
+      "contentType": "Colors",
       "verificationStatus": "verified",
-      "shortUrdu": "آم (Mango)",
-      "urduTitle": "آم - پھلوں کا میٹھا بادشاہ",
-      "urduMeaning": "آم"
+      "shortUrdu": "لال رنگ",
+      "urduTitle": "لال رنگ - خوبصورت و چمکدار رنگ",
+      "urduMeaning": "لال رنگ"
     },
     {
       "contentId": "KID-SHORT-001-A",
@@ -256,13 +194,75 @@
       "shortUrdu": "بی - گیند",
       "urduTitle": "گیند (Ball)",
       "urduMeaning": "گیند"
+    },
+    {
+      "contentId": "KID-SHORT-003-C",
+      "category": "Alphabet",
+      "topic": "C for Cat (3D Drawing Short)",
+      "topicSlug": "short_c_cat",
+      "targetAge": "2-6 years",
+      "language": "en",
+      "durationSeconds": 5.5,
+      "script": {
+        "hook": "Hmm... C for Cat!",
+        "body": "Baby in mint-green shirt sits in cozy fairy-light teepee corner with head tilted, then holds up cute ginger cat drawing!",
+        "phonics": "C is for Cat",
+        "outro": "C for Cat! Cute furry kitty!"
+      },
+      "voiceText": "Hmm... C for Cat! C for Cat! Cute furry kitty!",
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "Baby Thinking: C for Cat",
+          "visualType": "3d_pixar_thought_bubble",
+          "duration": 2.7,
+          "subtitles": "Hmm... C for Cat!",
+          "displayWord": "CAT",
+          "displayUrdu": "بلی (Cat)"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "Proud Smile: Holding Cat Drawing",
+          "visualType": "3d_pixar_proud_smile",
+          "duration": 2.8,
+          "subtitles": "C for Cat! Cute furry kitty! 🐱",
+          "displayWord": "CAT",
+          "displayUrdu": "بلی"
+        }
+      ],
+      "status": "completed",
+      "videoUrl": "/storage/kids_videos/short_c_cat.mp4",
+      "audioUrl": "/storage/kids_videos/short_c_cat.mp3",
+      "thumbnailUrl": "/storage/kids_videos/short_c_cat_thumb.jpg",
+      "copyrightAudit": {
+        "status": "verified_100_percent_safe",
+        "visualOriginality": "100% Proprietary AI CGI",
+        "audioOriginality": "Zero Copyrighted Music (Pure Generated Narration)",
+        "coppaCompliant": true,
+        "youtube2026Ready": true,
+        "checkedAt": "2026-10-06T15:03:00.000Z"
+      },
+      "creationDate": "2026-10-06T12:42:00.000Z",
+      "completedAt": "2026-10-06T12:42:00.000Z",
+      "youtubeSeoTitle": "C for Cat (3D Drawing Short) 🍎 | Learn ABC Phonics for Kids #Shorts #Phonics #LearnABC",
+      "youtubeSeoDescription": "🌟 Welcome to Enter the World of Light & Laughter!\n🎬 Today's Lesson: C for Cat (3D Drawing Short) (Alphabet)\n\n✨ Watch our cute 3D baby boy learn, draw, and explore in this fun, interactive 5.5-second Short!\n\n📖 Lesson Highlights:\n• Category: Alphabet\n• Voice Narration: \"Hmm... C for Cat! C for Cat! Cute furry kitty!\"\n• Duration: 5.5 Seconds (1080x1920 Full HD Vertical)\n• Character: 3D Pixar Style Branded Mascot\n\n👶 Educational Benefits:\n• Multi-sensory visual and auditory phonics retention\n• Early speech development and vocabulary building\n• Safe, positive, screen-time for toddlers and preschoolers (Ages 2-8)\n\n🔔 Subscribe to our official channel for daily 3D animated phonics, Urdu Qaida, stories, and educational rhymes!\n🔗 Official Portal: https://enter-the-world-of-light-app-wv97.vercel.app\n\n🏷️ Viral SEO Keywords & Hashtags:\n#Shorts #YouTubeShorts #PhonicsSong #LearnABC #AlphabetSong #ToddlerLearning #KidsAnimation #Preschool\n\n✅ 100% Original AI CGI & Narration • Made for Kids (COPPA Compliant)",
+      "topicId": "KID-SHORT-003-C",
+      "videoSrc": "/storage/kids_videos/short_c_cat.mp4",
+      "audioSrc": "/storage/kids_videos/short_c_cat.mp3",
+      "narrationSrc": "/storage/kids_videos/short_c_cat.mp3",
+      "title": "C for Cat (3D Drawing Short)",
+      "contentType": "Alphabet",
+      "verificationStatus": "verified",
+      "shortUrdu": "سی - بلی",
+      "urduTitle": "بلی (Cat)",
+      "urduMeaning": "بلی"
     }
   ],
-  "archivedItemsCount": 24,
-  "totalShortsAvailable": 28,
-  "lastRotatedAt": "2026-12-30T08:49:04.079Z",
-  "nextRotationDueAt": "2026-12-31T08:49:04.079Z",
-  "hoursRemaining": 18.4,
+  "archivedItemsCount": 31,
+  "totalShortsAvailable": 35,
+  "lastRotatedAt": "2026-12-31T08:49:04.079Z",
+  "nextRotationDueAt": "2027-01-01T08:49:04.079Z",
+  "hoursRemaining": 0,
   "googleCloudLinking": {
     "primaryProject": "quick-hook-lc9s2",
     "apiProject": "enter-the-world-web-app",
@@ -280,6 +280,6 @@
     "folderUrl": "https://drive.google.com/drive/folders/1xF20AGja1DPmxS1NV1sXWOt84LLi3wN4?usp=sharing",
     "lastSyncedAt": "2026-10-06T15:06:41.482Z",
     "syncedFilesCount": 12,
-    "pendingUploads": 16
+    "pendingUploads": 23
   }
 }

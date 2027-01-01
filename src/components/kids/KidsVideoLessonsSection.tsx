@@ -141,6 +141,20 @@ const VIDEO_URDU_DICTIONARY: Record<string, { short: string; full: string }> = {
   short_sci_tornadoes: { short: 'بگولا طوفان', full: 'بگولا / طوفانی ہوا (Tornadoes)' },
   short_sci_gravity: { short: 'کششِ ثقل', full: 'کششِ ثقل (Gravity)' },
   short_sci_solar_energy: { short: 'شمسی توانائی', full: 'شمسی توانائی (Solar Energy)' },
+  short_sci_electricity: { short: 'بجلی', full: 'بجلی (Electricity)' },
+  short_sci_states_matter: { short: 'مادے کی حالتیں', full: 'مادے کی حالتیں (States of Matter)' },
+  short_sci_water_cycle: { short: 'آبی چکر', full: 'آبی چکر (Water Cycle)' },
+  short_sci_magnetism: { short: 'مقناطیس', full: 'مقناطیس اور کشش (Magnetism)' },
+  short_sci_sound_waves: { short: 'آواز کی لہریں', full: 'آواز کی لہریں (Sound Waves)' },
+
+  // Animal Friends (Batch 2)
+  short_ani_koala: { short: 'کوآلا', full: 'کوآلا (Koala)' },
+  short_ani_fox: { short: 'لومڑی', full: 'لومڑی (Fox)' },
+  short_ani_hedgehog: { short: 'خارپشت', full: 'خارپشت / ہیج ہاگ (Hedgehog)' },
+  short_ani_panda: { short: 'پانڈا', full: 'پانڈا (Giant Panda)' },
+  short_ani_kangaroo: { short: 'کینگرو', full: 'کینگرو (Kangaroo)' },
+  short_ani_red_squirrel: { short: 'سرخ گلہری', full: 'سرخ گلہری (Red Squirrel)' },
+  short_ani_polar_bear: { short: 'قطبی ریچھ', full: 'قطبی ریچھ (Polar Bear)' },
 };
 
 export function getUrduTitleForVideo(video?: { topicSlug?: string; topic?: string; title?: string; shortUrdu?: string; urduTitle?: string } | null): string {
@@ -174,6 +188,18 @@ export function getUrduTitleForVideo(video?: { topicSlug?: string; topic?: strin
   if (lowerTopic.includes('tornado')) return 'بگولا طوفان';
   if (lowerTopic.includes('gravity')) return 'کششِ ثقل';
   if (lowerTopic.includes('solar')) return 'شمسی توانائی';
+  if (lowerTopic.includes('electric')) return 'بجلی';
+  if (lowerTopic.includes('matter')) return 'مادے کی حالتیں';
+  if (lowerTopic.includes('water cycle')) return 'آبی چکر';
+  if (lowerTopic.includes('magnet')) return 'مقناطیس';
+  if (lowerTopic.includes('sound')) return 'آواز کی لہریں';
+  if (lowerTopic.includes('koala')) return 'کوآلا';
+  if (lowerTopic.includes('fox')) return 'لومڑی';
+  if (lowerTopic.includes('hedgehog')) return 'خارپشت';
+  if (lowerTopic.includes('panda')) return 'پانڈا';
+  if (lowerTopic.includes('kangaroo')) return 'کینگرو';
+  if (lowerTopic.includes('squirrel')) return 'سرخ گلہری';
+  if (lowerTopic.includes('polar bear')) return 'قطبی ریچھ';
   if (lowerTopic.includes('number 1') || lowerTopic.includes('num 1')) return '۱ - ایک سورج';
   return 'تعلیمی ویڈیو';
 }
